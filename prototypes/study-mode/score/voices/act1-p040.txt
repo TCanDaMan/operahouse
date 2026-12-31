@@ -4,14 +4,14 @@
 # Bars are counted from the first bar of page 40 = 1. Format: METHOD.md
 # Not entered: slurs, staccato dots, wedges and most accents and hairpin ends (to be added later), fingerings, pedal marks.
 # Tremolos printed with a figure (6 or 12) are entered with that number of quick notes (*6, *12).
-N kna1 treble D3 A4 | Knappen behind the scene, tenors, first group, upper staff, upper note
-N kna2 treble D3 A4 | Knappen behind the scene, tenors, first group, upper staff, lower note
-N kna3 treble D3 A4 | Knappen behind the scene, tenors, first group, lower staff, upper note
-N kna4 treble G2 A4 | Knappen behind the scene, tenors, first group, lower staff, lower note
-N kna5 treble D3 A4 | Knappen behind the scene, tenors, second group, upper staff, upper note
-N kna6 treble D3 A4 | Knappen behind the scene, tenors, second group, upper staff, lower note
-N kna7 treble D3 A4 | Knappen behind the scene, tenors, second group, lower staff, upper note
-N kna8 treble G2 A4 | Knappen behind the scene, tenors, second group, lower staff, lower note
+N kna1 treble D3 A4 | Squires offstage, group 1, tenor 1
+N kna2 treble D3 A4 | Squires offstage, group 1, tenor 2
+N kna3 treble D3 A4 | Squires offstage, group 1, tenor 3
+N kna4 treble G2 A4 | Squires offstage, group 1, tenor 4
+N kna5 treble D3 A4 | Squires offstage, group 2, tenor 1
+N kna6 treble D3 A4 | Squires offstage, group 2, tenor 2
+N kna7 treble D3 A4 | Squires offstage, group 2, tenor 3
+N kna8 treble G2 A4 | Squires offstage, group 2, tenor 4
 N ritT treble D3 A4 | Ritter (knights), tenors
 N ritB bass F2 F4 | Ritter (knights), basses
 N kn2 treble G3 G5 | Second squire (2. Knappe), alto
