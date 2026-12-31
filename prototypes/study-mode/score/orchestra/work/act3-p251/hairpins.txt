@@ -1,0 +1,49 @@
+# printed wedges, by the note where they begin: < or >, players | bar:beat; expand.py puts them into the notes.
+< tp1 tp2 tp3 tb1 tb2 tb3 | 10:1
+> tp1 tp2 tp3 tb1 tb2 tb3 | 11:1
+< hn1 | 14:1
+> hn1 | 15:2
+> tb1 | 15:4
+> tb2 tb3 tu | 15:3
+< tb1 tb2 tb3 tu | 14:3 15:1
+< cb | 13:3
+< eh bn1 bn2 vn1 vn2 va | 19:1
+< cl1 hn2 hn4 vn1 vn2 va | 23:1
+< bn1 bcl | 24:2
+> bn1 bcl | 25:1
+< ob1 | 26:2
+> ob1 | 27:1
+< vn1 vn2 va | 26:1
+< vc | 30:1
+< tp3 vn1 vn2 va vc | 44:1
+< tp1 | 47:1
+< vn1 vn2 va | 48:2
+< eh hn1 | 50:2
+> hn1 | 51:1
+< eh | 51:1 53:2 56:4
+> eh | 52:2 55:1
+< cl1 | 53:2 56:2
+> cl1 | 55:2
+< cl2 cl3 hn3 hn4 | 53:2
+> cl2 cl3 hn3 hn4 | 54:1
+< bn1 bn3 vn1 vn2 va vc cb | 51:1
+> bn1 bn2 bn3 vn1 vn2 va vc cb | 52:1
+< bn1 vn1 vn2 va vc cb | 54:1
+> bn1 bn2 vn1 vn2 va vc cb | 55:1
+< vn1 vn2 va vc cb | 56:1
+< ob1 ob2 ob3 tp3 tb2 | 56:2
+< tb1 tb3 | 56:3
+> ob2 ob3 cl1 tp3 tb1 tb2 tb3 | 57:1
+< fl2 fl3 ob2 eh cl2 cl3 bn1 bn2 bn3 bcl hp1 | 74:1
+< tp3 tb1 | 74:2
+< fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bn1 bn2 bn3 bcl cbn tb1 tb2 tb3 tu | 79:3
+> fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bn1 bn2 bn3 bcl cbn hn2 | 80:3
+> tb1 tb2 tb3 tu | 80:1
+< tp1 | 82:2
+< tp2 | 82:2
+< tb1 tb2 tb3 | 82:3
+< vn2 va | 82:2
+< vc cb | 82:1
+< fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn tp1 tp2 tp3 tb1 tb2 tb3 tu vn1 vn2 va | 104:1
+> fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn tp1 tp2 tp3 tb1 tb2 tb3 tu | 105:1
+> vn1 vn2 va | 105:3

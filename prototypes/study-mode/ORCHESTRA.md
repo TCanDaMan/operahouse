@@ -139,7 +139,7 @@ Stage players there: stp (6 trumpets in F), stb1 and stb2 (6 trombones), drum (s
 
 Rehearsal numbers: 175 at bar 22; 176 at 39; 177 at 85; 178 at 109; 179 at 130; 180 at 151; 181 at 162; 182 at 172; 183 at 198; 184 at 218; 185 at bar 1 of act2-p175.
 
-This stretch brought two additions to the format. A bar of 9/8 is written `4.5` in sections.txt. A player who is printed in 3/4 inside a 9/8 bar gets `[3/4]` in the line's head (`vc [3/4]@179 | ...`): the bar then adds up to 3 quarters and is stretched to the full 9/8. The work folder's expand.py adds shorthand for typing: `n D` = dotted eighth and sixteenth, `n*9` = nine eighths, `n*4/16`, and `a4%c5*6` = the two notes in turn as 32nds, six times (a printed two-note tremolo).
+This stretch brought two additions to the format. A bar of 9/8 is written `4.5` in sections.txt. A player who is printed in 3/4 inside a 9/8 bar gets `[3/4]` in the line's head (`vc [3/4]@179 | ...`): the bar then adds up to 3 quarters and is stretched to the full 9/8. `[4/4]` and `[6/4]` do the same for bars where winds and brass are printed in 4/4 while harps and strings have 6/4, or the other way round (act3-p251, bars 104-107 and 116-119): the bar in sections.txt has one length and the other players are stretched to it. In the marks file the beats of a stretched player are counted in the bar's own metre. The work folder's expand.py adds shorthand for typing: `n D` = dotted eighth and sixteenth, `n*9` = nine eighths, `n*4/16`, and `a4%c5*6` = the two notes in turn as 32nds, six times (a printed two-note tremolo).
 
 ## Pages of act2-p175 (vol. 2, image = bars)
 
@@ -202,3 +202,11 @@ Second reading of act2-p147, all 125 bars, by another thread (2026-12-31, 37 ima
 
 Rehearsal numbers: 269 at bar 7; 270 at 23; 271 at 34; 272 at 43; 273 at 56; 274 at 67; 275 not noted; 276 at 92; 277 at 105; 278 at 128; 279 at 141; 280 at 150; 281 at 165; 282 at 172; 283 at 183.
 
+
+## Pages of act3-p251 (vol. 3, image = bars)
+
+195 (from its 2nd bar) = 1-5; 196 = 6-8; 197 = 9-11; 198 = 12-15; 199 = 16-19; 200 = 20-29; 201 = 30-37; 202 = 38-40; sideways: 203/204 = 41-45; 205/206 = 46-50; 207/208 = 51-56; upright: 209 = 57-60 (last bar runs on); 210 = 61-65; sideways: 211/212 = 66-70; 213/214 = 71-73; 215/216 = 74-76; 217/218 = 77-79; 219/220 = 80-82; 221/222 = 83-85; 223/224 = 86-89; 225/226 = 90-94; 227/228 = 95-99; 229/230 = 100-103; 231/232 = 104-107; 233/234 = 108-111; 235/236 = 112-115; 237/238 = 116-118; 239/240 = 119-122 (end of the opera).
+
+Rehearsal numbers: 284 at bar 6; 285 at 16; 286 at 31; 287 at 38; 288 at 45; 289 at 62; 290 at 69; 291 at 79; 292 at 87; 293 at 100; 294 at 108; 295 at 116.
+
+act3-p251: 8,691 notes, 736 slurs, 330 written words, printed wedges (hairpins.txt); one reader, waits for its second reading. The marks pass found seven players left out of bar 79 (flutes 1 and 3, oboes 1 and 3, the clarinets): slurs that find no note are a good check for players left out.

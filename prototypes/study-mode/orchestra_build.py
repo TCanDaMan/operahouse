@@ -28,7 +28,7 @@ for f in sorted(glob.glob(f'{W}/notes*.txt')):
         for s in SEC:
             i0, i1 = max(st, s[0]), min(st+len(b)-1, s[1])
             if i0 > i1: continue
-            R = 'r2.' if '[3/4]' in m[1] else REST[s[2]]
+            R = 'r2.' if '[3/4]' in m[1] else 'r1' if '[4/4]' in m[1] else 'r1.' if '[6/4]' in m[1] else REST[s[2]]
             bb = [R if x == '-' else x for x in b[i0-st:i1-st+1]]
             if not all(x == R for x in bb): out[s].append(f'{m[1]}@{i0} | ' + ' | '.join(bb))
 def key(l):

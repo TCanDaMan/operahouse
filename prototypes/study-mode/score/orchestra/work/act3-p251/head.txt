@@ -1,0 +1,12 @@
+# Parsifal, Act III, act3-p251 (the spear, the healing of Amfortas, the uncovering of the Grail, the closing chorus): 122 bars, the orchestra.
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen03wagn, images 195 to 240 (page table in ORCHESTRA.md).
+# ? 24-26: the bass clarinet stands in the treble clef; typed at the bassoon's pitch.
+# ? 49: trombone 2 and violas, last eighth: C with a natural in both parts of the full score; the vocal score has C sharp.
+# ? 75: contrabassoon A flat over the E flat of the other basses, as printed.
+# ? 83-85: bassoons 1 and 2 printed with a tenor clef that must be a misprint for the bass clef.
+# ? 104, 105, 116: winds and brass printed in 4/4 while harps and strings have 6/4; the bars are equally long.
+# 14-16: trombones and tuba are printed with one flat, the others with three sharps.
+# 68: !mf stands for the printed "poco f".
+# 104-105: a wedge inside one long note stands at the note.
+# 83-86: the short slurs in harp 2's lower staff (three notes to a beat) are not typed.
+# Grace notes, not typed: violins 1 before 9 e4 f4, end of 9 b=4 c5, 38 g#5 a5, 39 a#5 b5 c#6, 58 b#4 c#5, 81-82 (g4 ab4) (c5 db5) (e=5 f5); violas 24 b#3 c#4.
