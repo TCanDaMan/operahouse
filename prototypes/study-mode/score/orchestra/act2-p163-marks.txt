@@ -1,0 +1,107 @@
+tempo 15 Sehr langsam.
+tempo 35 Ruhig. (Nicht eilen)
+tempo 39 Sehr mässig und ruhig.
+tempo 73 Etwas belebend
+tempo 110 Wieder etwas mehr zurückhaltend.
+tempo 112 Etwas belebend.
+tempo 114 Wieder weniger.
+tempo 116 Etwas belebend.
+tempo 118 Allmählich wieder langsamer.
+tempo 125 Sehr langsam.
+tempo 130 Bewegter, doch nicht schnell.
+tempo 140 Belebend.
+tempo 147 Zurückhaltend.
+tempo 148 Langsamer.
+tempo 151 Sehr langsam.
+tempo 162 Dehnend.
+tempo 166 Sehr langsam.
+tempo 171 Sehr ruhig.
+tempo 179 Nicht eilen.
+tempo 184 Belebend.
+tempo 187 Wieder etwas zurückhaltend.
+tempo 193 Gedehnt.
+tempo 195 Immer langsamer.
+tempo 198 Sehr langsam.
+tempo 206 Sehr belebend.
+tempo 208 Etwas drängend.
+tempo 209 Schnell.
+fermata all | 211
+words vn1 vn2 va vc cb | 3:1 immer pp
+words cl1 | 5:1 zart
+words ob1 | 8:1 zart
+words cb | 10:1 pizz.
+words cb | 16:1 Bogen
+words cl1 | 15:1 ausdrucksvoll
+words vn1 | 16:3.5 zart u. ausdrucksv.
+words vc | 16:1 zart
+words hn1 | 20:1 sehr zart
+words hn1 | 21:4 dim.
+words vn1 vn2 va.a va.b cb | 22:1 mit Dämpfer
+words vc.a vc.b | 24:1 mit Dämpfer
+words va.a va.b | 22:1 auf dem Griffbrett
+words vc.a vc.b | 24:1 auf dem Griffbrett
+words va vc | 28:1 pizz.
+words vn2 | 30:1 pizz.
+words va vc | 34:1 Bogen
+words vn1 | 49:1 zart
+words cb | 52:1 pizz.
+words cl1 | 55:1 dolce
+words cl1 | 58:1 dolce
+words bn1 | 60:2 dolce
+words ob1 | 73:1 ausdrucksvoll
+words cb | 73:1 pizz.
+words vn1 vn2 va | 76:1 dim.
+words ob1 | 80:1 ausdrucksvoll
+words cb | 80:1 Bogen
+words cb | 84:1 pizz.
+words cb | 85:1 Bogen
+words vn1 vn2 va vc cb | 103:1 poco cresc.
+words hn2 bn12 bn3 | 105:1 cresc.
+words vn1 vn2 va vc cb | 107:1 dim.
+words vn1 vn2 | 130:1 ohne Dämpfer
+words vc cb | 131:1 ohne Dämpfer
+words vn2 | 130:1 molto crescendo
+words ob1 | 135:1 ausdrucksvoll
+words cb | 137:3 pizz.
+words cb | 138:1 Bogen
+words vn1 vn2 va vc | 140:1 cresc.
+words eh cl1 bn1 | 143:1 cresc.
+words ob1 ob2 vn2.a vn2.b va.a va.b | 144:1 cresc.
+words hn1 | 145:1 cresc.
+words cb | 148:1 pizz.
+words cb | 149:1 Bogen
+words vn1 vn2 va | 149:1 dim.
+words cl1 | 152:1 ausdrucksvoll
+words va | 156:1 ausdrucksvoll
+words ob1 | 158:1 ausdrucksvoll
+words vc | 159:1 dim.
+words cb | 165:1 pizz.
+words eh | 166:1.5 ausdrucksvoll
+words vc | 167:1 pizz.
+words cb | 169:1 Bogen
+words cl1 | 175:2.5 zart
+words hn1 hn4 | 179:1 gedämpft
+words cl1 | 182:1 dolce
+words vn1 vn2 va vc cb | 183:1 cresc.
+words vn1 | 185:1 cresc.
+words vn1 | 187:1 dim.
+words vn2 va vc cb | 187:1 pizz.
+words cb | 189:1 pizz.
+words cb | 190:1 pizz.
+words va | 189:1 Bogen
+words vn2 | 190:1 Bogen
+words vc | 191:1 Bogen
+words vn1 | 195:1 ersterbend
+words hn1 hn2 hn3 hn4 | 198:1 gedämpft
+words hn12 | 205:2.5 ohne Dämpfer
+words vn2 va vc cb | 204:1 ohne Dämpfer
+words vn2 va vc cb | 205:1 cresc.
+words vn1 | 206:4 ohne Dämpfer
+words ob3 cl3 hn3 hn4 bn3 vn1 vn2 va vc cb | 219:1 cresc.
+words ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 vn1 vn2 va vc cb | 221:1 cresc.
+words ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 vn2 va vc cb | 223:1 cresc.
+words fl1 fl2 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 226:4 cresc.
+words vc cb | 226:3 cresc.
+words vn2 va | 227:1 cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 | 228:2 cresc.
+words bn1 bn2 bn3 vn1 vn2 va vc cb | 228:1 cresc.

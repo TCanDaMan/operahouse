@@ -10,7 +10,7 @@ STEP='cdefgab'; SEMI=dict(c=0,d=2,e=4,f=5,g=7,a=9,b=11)
 FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
 TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(0,0,0),bcl=(-2,-1,2),bell=(0,0,None),stp=(5,3,None),drum=(0,0,None))
-CROOK={('hn','E'):(-8,-5),('hn','Es'):(-9,-5),('hn','B'):(-14,-8),('hn','H'):(-13,-8),('hn','D'):(-10,-6),('tp','E'):(4,2),('tp','Es'):(3,2),('tp','C'):(0,0),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
+CROOK={('hn','E'):(-8,-5),('hn','Es'):(-9,-5),('hn','B'):(-14,-8),('hn','H'):(-13,-8),('hn','D'):(-10,-6),('hn','C'):(-12,-7),('tp','E'):(4,2),('tp','Es'):(3,2),('tp','C'):(0,0),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
 DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
 def fam(p): return re.match(r'[a-z]+',p).group() if p[:2] not in('vn','va','vc') else p[:2]
@@ -108,15 +108,15 @@ def load():
             s='' if raw.startswith('#') else raw.strip()
             if not s: continue
             if s.startswith('@bars'):
-                p=s.split(); a,z=(p[1].split('-')*2)[:2]; m=[x for x in p[2:] if re.match(r'\d/4',x)]
+                p=s.split(); a,z=(p[1].split('-')*2)[:2]; m=[x for x in p[2:] if re.match(r'\d/4|9/8',x)]
                 k=[x for x in p if x.startswith('key=')]
-                sec=(int(a),int(z),int(m[0][0]) if m else 4,int(k[0][4:]) if k else -4)
+                sec=(int(a),int(z),(F(9,2) if m[0]=='9/8' else int(m[0][0])) if m else 4,int(k[0][4:]) if k else -4)
                 for b in range(sec[0],sec[1]+1): bars[b]=dict(beats=sec[2],fifths=sec[3])
                 continue
             c=s.split('|'); head=c[0].strip(); start=sec[0]
             m=re.search(r'@(\d+)',head)
             if m: start=int(m[1]); head=head.replace(m[0],'')
-            six='[6/4]' in head; head=head.replace('[6/4]','')
+            six='[6/4]' in head; three='[3/4]' in head; head=head.replace('[6/4]','').replace('[3/4]','') # another metre than the bar's: 6/4 in 4/4, 3/4 in 9/8
             cr=re.search(r'in ([A-Z]s?)\b',head); crook=cr[1] if cr else None; head=re.sub(r'in [A-Z]s?\b','',head)
             ids=head.split()
             if start+len(c)-2>sec[1]: problems.append(f'{os.path.basename(fn)} {head}: runs past bar {sec[1]}')
@@ -124,7 +124,7 @@ def load():
             for i,txt in enumerate(c[1:]):
                 b=start+i
                 if b not in bars: continue
-                L=6 if six and bars[b]['beats']==4 else bars[b]['beats']
+                L=6 if six and bars[b]['beats']==4 else 3 if three and bars[b]['beats']==F(9,2) else bars[b]['beats']
                 ev,st=bar_events(txt.strip(),L,st,f'bar {b} {head.strip()}')
                 if len({TR.get(fam(i),(0,0,0)) for i in ids})>1: problems.append(f'bar {b} {head.strip()}: mixes transpositions')
                 f=fam(ids[0]); t=TR.get(f,(0,0,0)); semis,steps=CROOK.get((f,crook),t[:2])
