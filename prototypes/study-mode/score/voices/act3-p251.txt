@@ -68,7 +68,7 @@ S1 12 | 0+1:~B3 1+1:r 2+1:G#3 3+1:G#3
 T1 12 | 0+2:E3,G#3 2+2:D3,E#3
 V par 13 | 0+1:r 1+1:C#4=die 2+1:D#4=Wun- 3+1:E#4=de
 U1 13 | 0+1.5:C#4 1.5+.5%:D4,C#4,B#3,C#4 2+1:D#4 3+1:E#4
-# ? bar 13 D1 at 3.5: no natural is printed before B3, after a B sharp at 1.75 in another voice; entered as B natural
+# bar 13 D1 at 3.5: no natural is printed before B3, after a B sharp at 1.75 in another voice; entered as B natural. FULL SCORE p. 360: the second violins play this B without any sharp: B natural is right
 D1 13 | 0+2:B3 2+1.5:G#3 3.5+.5:B3
 S1 13 | 0+2:C#3,E#3,G#3 2+2:E#3
 T1 13 | 0+2:r 2+1.5:B2 3.5+.5:G#2

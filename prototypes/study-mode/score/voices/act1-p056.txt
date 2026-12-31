@@ -458,7 +458,7 @@ M 19 2 U1 slur 19 3.5
 M 19 2 S1 slur 20 0
 M 19 0 T1 slur 20 0
 M 19 0 S1 slur 19 2
-# ? bar 19, beat 4: a short curve starts at the C#4 of the middle voice and stops at the D#4 of the upper line; it may be a tie to the C#4 of bar 20. Compare with the full score
+# bar 19, beat 4: a short curve starts at the C#4 of the middle voice and stops at the D#4 of the upper line; it may be a tie to the C#4 of bar 20. Compare with the full score. FULL SCORE p. 84: the first violins hold C sharp over the bar line with a tie: tie entered
 U1 19 | 0+1:F#5 1+1:E#5 2+1.5:E#4 3.5+.5:D#4
 D1 19 | 0+2%:D#5,C#5,G#4,E#4 2+1%:A#3,B#3 3+1:C#4
 S1 19 | 0+2:G#3 2+2%:C#3,D#3,E#3,F##3
@@ -472,7 +472,7 @@ M 20 2 U1 tenuto
 M 20 3.5 U1 tenuto
 M 20 1 D1 slur 20 2
 U1 20 | 0+2:D#4 2+1.5:G#3,B3,E4 3.5+.5:G#3,B3,E4
-D1 20 | 0+1:C#4 1+1:B#3
+D1 20 | 0+1:~C#4 1+1:B#3
 T1 20 | 0+2:G#2,G#3 2+2~3:E2,E3
 M 21 0 U1 tenuto
 M 21 1 U1 tenuto
@@ -888,7 +888,7 @@ U1 60 | 0+.5:F4 .5+.5:Eb4 1+.75:D4 1.75+.25:C#4 2+1:C#4 3+.5:C4 3.5+.5%:^C4,D4,E
 D1 60 | 0+1.5:Bb3 1.5+.5:A3 2+.5:G3,A4 2.5+.5:Ab3,Ab4 3+.75:G4 3.75+.25:F#4
 S1 60 | 0+1:Eb3 1+1%:E3',F3,G3' 2+1:Eb3 3+1:A3
 T1 60 | 0+1:F2 1+1:E2 2+1:Eb2 3+1:D3
-# ? bar 61, beat 4: compare with the full score; the D4 in the left hand has no accidental after the Db4 of beat 2, so Db4 (= the C#4 two notes later)
+# bar 61, beat 4: compare with the full score; the D4 in the left hand has no accidental after the Db4 of beat 2, so Db4 (= the C#4 two notes later). FULL SCORE p. 89: the violas print a natural before this D4: D natural, corrected
 M 61 0 U1 slur 61 2
 M 61 0 D1 slur 61 1
 M 61 0 S1 slur 61 5/3
@@ -897,7 +897,7 @@ M 61 2 D1 slur 61 3
 M 61 2 S1 slur 61 11/3
 U1 61 | 0+.5:Bb4 .5+.5:A4 1+.75:Ab4 1.75+.25:G4 2+.5:C5 2.5+.5:B4 3+.75:Bb4 3.75+.25:A4
 D1 61 | 0+1:F4 1+1:E4 2+1:F#4 3+1:G4
-S1 61 | 0+.75:G3 .75+.25:A3 1+1%:Bb3,C4,Db4 2+.75:A3 2.75+.25:B3 3+1%:Db4,B#3,C#4
+S1 61 | 0+.75:G3 .75+.25:A3 1+1%:Bb3,C4,Db4 2+.75:A3 2.75+.25:B3 3+1%:D4,B#3,C#4
 T1 61 | 0+1:Db3 1+1:C3 2+1:Eb3 3+1:E3
 M 62 0 U (2e Vl.)
 M 62 0 L piu cresc.

@@ -1202,8 +1202,7 @@ R1 140 | 0+3:Ab3 3+1:Bbb3
 I1 140 | 0+2:r 2+2:~Db4
 L1 140 | 0+4:Fb3
 S1 140 | 0+3:Bb2 3+1:Bbb2
-# ? bar 141, first horn note: no flat is printed before this F, but it carries on the F flat before the bar line and the
-# chord below has F flat. Entered as F flat.
+# bar 141, first horn note: no flat is printed before this F, but it carries on the F flat before the bar line and the chord below has F flat. Entered as F flat. FULL SCORE p. 45: the first horn and the first violins tie F flat over the bar line: F flat is right
 M 141 0 U1 tenuto
 M 141 1 U1 tenuto
 M 141 2 L p
@@ -1212,7 +1211,7 @@ M 141 0 U >
 M 141 2 U p
 M 141 4 U !
 V gur 141 | 0+1:r 1+1:Bbb3=den 2+1.5:Bbb3=heil'- 3.5+.5:Db4=gen
-U1 141 | 0+1:Fb4 1+2:Eb4 3+1:Db4
+U1 141 | 0+1:~Fb4 1+2:Eb4 3+1:Db4
 R1 141 | 0+2:Fb3,Bbb3 2+2:Fb3,Bbb3
 L1 141 | 0+2~2:Gb2,Db3 2+2:Gb2,^Db3
 M 142 0 L1 slur 142 2
@@ -1932,7 +1931,7 @@ U1 225 | 0+.5:~C#6 .5+1.5%:D#6,E#6,F#6 2+.5:~F#6 2.5+1.5%:D#6,B5,G#5
 R1 225 | 0+1.5:F#5 1.5+.5:F#5 2+.5:~F#5 2.5+1.5%:D#5,B4,G#4
 L1 225 | 0+1:A#3 1+1:F#3,A#3 2+1.5:D#3,B3 3.5+.5:B3,D#4
 S1 225 | 0+2:D#3,C#4 2+2:G#2
-# ? bar 226: the voice's half note C#4 has lost its dot; the upper staff's inner chord (C#5, E#5) on beat 3 is a quarter with no rest after it
+# bar 226: the voice's half note C#4 has lost its dot; the upper staff's inner chord (C#5, E#5) on beat 3 is a quarter with no rest after it. FULL SCORE p. 52: the voice has a dotted half note (the dot was lost in the vocal score), as entered. The inner chord on beat 3 is only in the piano version
 M 226 0 U1 slur 226 3.5
 M 226 0 R1 accent
 M 226 0 S1 accent
@@ -2229,7 +2228,7 @@ M 269 0 U f
 M 269 0 L f
 M 269 1 U p
 M 269 1 L p
-# ? bar 269: the D4 after beat 2 has no natural in the print after the D#4 before the break; D natural entered (E major ninth chord, and D natural follows in bar 270)
+# bar 269: the D4 after beat 2 has no natural in the print after the D#4 before the break; D natural entered (E major ninth chord, and D natural follows in bar 270). FULL SCORE p. 54: the third clarinet (in A, written F without a sharp) plays D natural: D natural is right
 V gur 269 | 0+1:r 1+1.5:E3=schuf 2.5+.25:E3=er 2.75+.25:F#3=_ 3+.5:G#3=sich 3.5+.5:A3=zum
 R1 269 | 0+.5:~A4,C#5 .5+.5:D#4,F#4,B#4 1+.5:r 1.5+.5:D4,F#4,B4 2+.5:~D4,F#4,B4 2.5+.5:E4,G#4,C#5 3+.5:r 3.5+.5:D4,F#4,B4
 L1 269 | 0+1:^E2,^A2,D#3,F#3 1+1:E1,E2 2+1:B2,G#3 3+1:E1,E2
@@ -2567,10 +2566,10 @@ M 309 3 U1 accent
 M 309 3.5 U1 accent
 M 309 2 U p
 M 309 2 L p
-# ? bar 309, beat 3, lower staff: the print has B natural and C side by side over Ebb; entered as printed, though it sounds doubtful (compare the orchestral score)
+# bar 309, beat 3, lower staff: the print has B natural and C side by side over Ebb; entered as printed, though it sounds doubtful (compare the orchestral score). FULL SCORE p. 57: the trombones play B double flat, C natural and G flat over E double flat, both signs printed. The natural in the vocal score belongs to C alone, so B double flat
 U1 309 | 0+2%:Gb4,Db4,Bbb3,Gb3 2+.5:~Gb3 2.5+1.5%:Gb3,Ab3,Bbb3
 R1 309 | 0+2.5:r 2.5+1.5:Gb3
-L1 309 | 0+2*12:Bbb2,Db3 2+2:B2,C3
+L1 309 | 0+2*12:Bbb2,Db3 2+2:Bbb2,C3
 S1 309 | 0+2:Eb2 2+2:Ebb2
 W 310 0 langsam.
 W 310 .5 ausdr.

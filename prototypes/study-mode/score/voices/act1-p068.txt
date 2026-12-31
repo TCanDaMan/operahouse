@@ -150,8 +150,7 @@ V tit 22 | 0+2:r 2+1:r 3+1:Ab3=Ent-
 R1 22 | 0+3.5:Eb3,Ab3 3.5+.5:Ab3,Cb4
 L1 22 | 0+3.5:Ab2,Cb3 3.5+.5:Fb2,Fb3
 V tit 23 | 0+2:Ab3=hül- 2+.5:Ab3=let 2.5+.5:r 3+.5:r 3.5+.5:Ab3=den
-# ? bar 23, upper staff: the print has no flat before the C4. Entered as Cb4: same chord as the end of bar 22 (E major, spelled Fb),
-# and the same passage in bars 14-15 holds its chord over the bar line. To be compared with the full score.
+# bar 23, upper staff: the print has no flat before the C4. Entered as Cb4: same chord as the end of bar 22 (E major, spelled Fb), and the same passage in bars 14-15 holds its chord over the bar line. To be compared with the full score. FULL SCORE p. 105: the first trombone prints C flat: C flat is right
 U1 23 | 0+3:Cb4 3+1:Db4
 D1 23 | 0+4:Ab3
 L1 23 | 0+4:Fb2,Fb3
@@ -714,8 +713,8 @@ M 104 1 L poco cresc.
 V amf 105 | 0+.75:F3=rück .75+.25:C4=dann 1+.5:C4=flies- 1.5+.5:F3=sen, 2+1:r 3+.5:Ab3=in 3.5+.5:Ab3=die
 U1 105 | 0+1:C4,F4 1+3:x
 D1 105 | 0+2:F3 2+2:F3,Db4
-# ? bar 105 I1: the print has no flat before the second B, after the B natural of beat 1; entered as B flat (F minor scale going down). Compare with the full score
-I1 105 | 0+.5:F3 .5+.5:Ab3 1+.5:B3 1.5+.5:C4 2+.5:Db4 2.5+.5:C4 3+.5:Bb3 3.5+.5:Ab3
+# bar 105 I1: the print has no flat before the second B, after the B natural of beat 1; entered as B flat (F minor scale going down). Compare with the full score. FULL SCORE p. 111: the first clarinet gives no natural after the sharp on this note, so the same pitch as the third note, B natural; in bar 106 the violins write that same step out as D flat (= C sharp). Corrected to B natural
+I1 105 | 0+.5:F3 .5+.5:Ab3 1+.5:B3 1.5+.5:C4 2+.5:Db4 2.5+.5:C4 3+.5:B3 3.5+.5:Ab3
 L1 105 | 0+1*6:D2,Ab2 1+1*6:D2,Ab2 2+2~3:Db2,Ab2
 M 105 0 U p
 M 105 .5 U (Clar.)
@@ -727,10 +726,9 @@ M 105 .5 L <
 M 105 2 L !
 M 105 2 L p
 V amf 106 | 0+.75:G3=Welt .75+.25:G3=der 1+1.5:Bb3=Sün- 2.5+.5:G3=den- 3+.5:G3=sucht 3.5+.25:r 3.75+.25:Eb3=mit
-# ? bar 106, second-last note of the tune: the print has no natural after the C#4 of beat 2. Entered as C4: the bar repeats bar 105 a tone higher,
-# where the same note is a whole tone above the last one. To be compared with the full score.
+# bar 106, second-last note of the tune: the print has no natural after the C#4 of beat 2. Entered as C4: the bar repeats bar 105 a tone higher, where the same note is a whole tone above the last one. To be compared with the full score. FULL SCORE p. 111: the first violins print D flat 4 here, the same key as C sharp 4: corrected to C sharp
 D1 106 | 0+2:G3 2+2:G3,Eb4
-I1 106 | 0+.5:G3 .5+.5:Bb3 1+.5:C#4 1.5+.5:D4 2+.5:Eb4 2.5+.5:D4 3+.5:C4 3.5+.5:Bb3
+I1 106 | 0+.5:G3 .5+.5:Bb3 1+.5:C#4 1.5+.5:D4 2+.5:Eb4 2.5+.5:D4 3+.5:C#4 3.5+.5:Bb3
 S1 106 | 0+2:D3 2+2:x
 T1 106 | 0+1*6:E2,Bb2 1+1*6:E2,Bb2 2+2~3:Eb2,Bb2
 M 106 0 U p
@@ -866,7 +864,7 @@ M 114 .5 U p
 M 114 0 L f
 M 114 1 L p
 V amf 115 | 0+1.5:Cb4=Wun- 1.5+.5:Ab3=de 2+1:Bbb3=stach, 3+.5:r 3.5+.5:A3=aus
-# ? bar 115, upper staff: a dot printed before the chord of beat 2 seems to be a slip; the bar adds up without it
+# bar 115, upper staff: a dot printed before the chord of beat 2 seems to be a slip; the bar adds up without it. FULL SCORE p. 112: the clarinets have no such dot: a slip in the vocal score
 U1 115 | 0+.5:Bb4 .5+.5:Ab4 1+.75:Gb4 1.75+.25:F4 2+.5:F4 2.5+.5:Gb4 3+1/3:~Gb4 10/3+1/3:F4 11/3+1/3:Fb4
 D1 115 | 0+1:Cb4,Eb4 1+.5:Ebb4 1.5+.25:Db4 1.75+.25:Cb4 2+.5:Ab3,Cb4 2.5+.5:Bbb3 3+1:C4
 I1 115 | 0+1:x 1+1:Ab3 2+2:x
@@ -875,8 +873,8 @@ M 115 0 U (ausdrucksvoll)
 M 115 1 L più p
 M 115 2 U dim.
 V amf 116 | 0+.5:A3=der .5+.5:A3=mit 1+.75:B3=blut'- 1.75+.25:C4=gen 2+1:C4=Thrä- 3+.5:D#3=nen 3.5+.5:r
-# ? bar 116: the Eb4 of beat 1 is joined by a tie to the D#4 (same key on the piano). The B4 at the end has no natural in the print: entered as B, like the B3 before it
-U1 116 | 0+1:Eb4 1+2:D#4 3+.25:~D#4 3.25+.25:D#5 3.5+.5%:E5,F#5,G5,A5
+# bar 116: the Eb4 of beat 1 is joined by a tie to the D#4 (same key on the piano). The B4 at the end has no natural in the print: entered as B, like the B3 before it. FULL SCORE p. 112: the clarinet holds F flat (= E natural) over the bar line and then goes down to E flat (= D sharp). So the first note is E natural, whose natural is missing in the vocal score, and the curve is a slur, not a tie. The violas print a natural before the last B: right as entered
+U1 116 | 0+1:E4 1+2:D#4 3+.25:~D#4 3.25+.25:D#5 3.5+.5%:E5,F#5,G5,A5
 D1 116 | 0+3:F#3,A3 3+.25:~F#3,A3 3.25+.75:x
 L1 116 | 0+3~4:B1,B2 3+.25:B1 3.25+.5:B3 3.75+.25:B4
 M 116 1 U più p
@@ -1147,8 +1145,7 @@ M 142 2 L dim.
 V amf 143 | 0+1:C#4=Er- 1+.5:C4=be, 1.5+.5:r 2+.5:r 2.5+1:C4=schlies- 3.5+.25:B3=se 3.75+.25:B3=die
 U1 143 | 0+1:~C#5 1+2:C5 3+.5:~C5 3.5+.5:B4
 D1 143 | 0+2:E4 2+1:D#4 3+1:D4
-# ? bar 143, second note of the lower staff: the print has G#3, sounding the same note twice in a row. Entered as E3, the octave of the
-# bass note, as in the same figure in bar 139 (G#1, G#2, F#3, G#2 ...). To be compared with the full score.
+# ? bar 143, second note of the lower staff: the print has G#3, sounding the same note twice in a row. Entered as E3, the octave of the bass note, as in the same figure in bar 139 (G#1, G#2, F#3, G#2 ...). To be compared with the full score. FULL SCORE p. 114: the violas only repeat G sharp 3 in tremolo and the basses hold E, so this piano figure cannot be compared; E3 stays, as in bar 139
 L1 143 | 0+1%:E2,E3,G#3,E3,G#3,E3,G#3,E3 1+1*8:G#3,E3 2+2~3:G#3,E3
 V amf 144 | 0+1.5:G#3=Wun- 1.5+.5:A3=de, 2+2:r
 U1 144 | 0+.5:r .5+1:G#4 1.5+.5:A4 2+.5:r 2.5+1:G#4 3.5+.5:A4
@@ -1238,14 +1235,14 @@ V chT1 152 | 0+3:Bb3=rei- 3+1:Bb3=ne
 V chT2 152 | 0+3:G3=rei- 3+1:G3=ne
 R1 152 | 0+4:r
 L1 152 | 0+4:r
-# ? bar 153, sopranos: a dot printed after the last rest seems to be a slip
+# bar 153, sopranos: a dot printed after the last rest seems to be a slip. FULL SCORE p. 115: no dot after the rest: a slip in the vocal score
 V chS 153 | 0+3:Bb4=Thor: 3+.5:Bb4=~ 3.5+.5:r
 V chA 153 | 0+3:Eb4=Thor: 3+.5:Eb4=~ 3.5+.5:r
 V chT1 153 | 0+3:Bb3=Thor: 3+.5:Bb3=~ 3.5+.5:r
 V chT2 153 | 0+3:G3=Thor: 3+.5:G3=~ 3.5+.5:r
 R1 153 | 0+4:r
 L1 153 | 0+4:r
-# ? bar 154: after "sein" the sopranos have a comma, the altos what looks like a full stop. Entered as a comma for both; the sentence goes on
+# bar 154: after "sein" the sopranos have a comma, the altos what looks like a full stop. Entered as a comma for both; the sentence goes on. FULL SCORE p. 115: a comma after "sein" in both alto lines: comma is right
 V chS 154 | 0+1.5:A4=har- 1.5+.5:D4=re 2+1:D4=sein, 3+.5:D4=~ 3.5+.5:r
 V chA 154 | 0+1.5:A4=har- 1.5+.5:D4=re 2+1:D4=sein, 3+.5:D4=~ 3.5+.5:r
 V chT1 154 | 0+4:r
@@ -1395,7 +1392,7 @@ M 178 0 L (C-Bässe)
 R1 179 | 0+4:Cb4
 L1 179 | 0+2~3:Cb2,Cb3 2+2~3:Ab1,Ab2
 M 179 3 U !
-# ? bar 180: the Cb4 of bar 179 is joined by a tie to this B3 (the same key on the piano)
+# bar 180: the Cb4 of bar 179 is joined by a tie to this B3 (the same key on the piano). FULL SCORE p. 116: the cellos join C flat to B natural with the same curve: right as entered
 R1 180 | 0+1:B3 1+1:E3 2+1.5:F#3 3.5+.5:G3
 L1 180 | 0+4~3:G1,G2
 M 180 0 U più p

@@ -19,7 +19,7 @@
 #   Bar 124 has three slurs side by side in print, one is entered; the trill in bar 88 (beat 3) ends with two small notes.
 #   A slur that ends on 11/3 or 8/3 ends on the last repeat of a chord written once (@3), so the checker finds no note there.
 #   Bar 5: the slur on L1 crosses to the upper staff and ends on R1, beat 2. Bar 17: the tied Eb3 comes from the run in bar 16.
-# ? 28-29: the tune's G5 is typed as tied over the bar line; no tie is printed (bar 9-10 has one). For the full score.
+# 28-29: the tune's G5 is typed as tied over the bar line; no tie is printed (bar 9-10 has one). For the full score. FULL SCORE p. 121: oboes and first violins tie G5 over the bar line: the tie is right
 P first 1 6
 V alto 1 | .5+1:Ab3=Neh- 1.5+.5:C4=met 2+1:C4=hin 3+.75:Eb4=mei- 3.75+.25:F4=nen
 V alto 2 | 0+2:F4=Leib, 2.5+1:G4=neh- 3.5+.5:Ab4=met
@@ -221,7 +221,7 @@ M 31 2 U1 slur 31 7/2
 M 31 2 D1 slur 31 3
 U1 31 | 0+.5*6:G5&Bb5&C#6,G6 .5+.5*6:C#5,C#6 1+.5*6:D5,D6 1.5+.5*6:E5,E6 2+1.5:F5 3.5+.5:E5
 D1 31 | 2+1:F4,A4 3+1:Ab4
-# ? bar 31 T1, last half beat: no natural is printed before C3 after the C#3 of beats 1 and 2; entered as C3 (F minor chord). Compare with the full score
+# bar 31 T1, last half beat: no natural is printed before C3 after the C#3 of beats 1 and 2; entered as C3 (F minor chord). Compare with the full score. FULL SCORE p. 121: the violins go from D flat to C natural, natural printed: C3 is right
 T1 31 | 0+1:G2,Bb2,C#3,E3,G3 1+1:Bb2,C#3,E3,G3,Bb3 2+.5*8:D2&A2,D3 2.5+.5*8:D2&A2,D3 3+.5*8:F2&Db3,F3 3.5+.5*8:F2&C3,F3
 M 32 0 U1 slur 32 7/2
 M 32 .6 U >
@@ -277,7 +277,7 @@ M 35 3/2 U1 ^
 M 35 5/2 U1 ^
 M 35 5/2 U1 slur 35 3
 M 35 7/2 U1 slur 35 63/16
-# ? bar 35 U1, last F4: no natural is printed after the F flat of beat 2; entered as F4. Compare with the full score
+# bar 35 U1, last F4: no natural is printed after the F flat of beat 2; entered as F4. Compare with the full score. FULL SCORE p. 122: the first violins have F natural in this turn: F4 is right
 U1 35 | 0+.5:Gb4,Bb4 .5+1:F4,A4 1.5+.5:Fb4,Ab4 2+.5:^Fb4,^Ab4 2.5+.5:Eb4,G4 3+.5:^G4 3.5+.25:G4 3.75+1/16:Ab4 61/16+1/16:G4 31/8+1/16:F4 63/16+1/16:G4
 D1 35 | 0+.5:C4,Eb4 .5+1/6:Eb4 2/3+1/6:Db4 5/6+1/6:C4 1+.5:C4 1.5+.5:Db4 2+.5:^Db4 2.5+.25:^Db4 2.75+1/8:C4 23/8+1/8:Cb4 3+.5:Bb3,D4 3.5+.5:^Bb3,Db4
 T1 35 | 0+1~4:F1,F2 1+1~4:Bb1,Bb2 2+1~4:Eb2,Eb3 3+1~4:E2,E3

@@ -985,7 +985,7 @@ V c2cb 13 | 0+3:E4=fern
 V par 13 | 0+3:r
 D1 13 | 0+1/3:~F#4,C5,E5 1/3+2/3%:C5,D5 1+1%:D#5,E5,F5 2+1%:F#5,G5,A5
 S1 13 | 0+.5:~C3,E3,A3,C4 .5+1:C4,E4,F#4,A4 1.5+1:C4,E4,F#4,A4 2.5+.5:C4,E4,A4
-# ? bar 13, beat 3: a short lower curve runs from the last triplet notes to the chord of bar 14, but it does not say which note it belongs to (perhaps F sharp 5 held on as G flat 5). Not entered. Compare with the full score
+# bar 13, beat 3: a short lower curve runs from the last triplet notes to the chord of bar 14, but it does not say which note it belongs to (perhaps F sharp 5 held on as G flat 5). Not entered. Compare with the full score. FULL SCORE p. 187: third oboe and first clarinet hold F sharp 5 over the bar line as G flat 5: tie entered
 U1 13 | 0+1:F#5,A5 1+1:A5 2+1:F#5
 # bar 14
 V g2a 14 | 0+.5:Gb5=_ .5+2:r 2.5+.5:D5=Und
@@ -1000,7 +1000,7 @@ V c2cb 14 | 0+2:Eb4=_ 2+1:F4=von
 D1 14 | .75+.25:C4,Eb4 1+1:Gb4,Bb4 2+1%:B3&D4,C4&Eb4,D4&F4
 S1 14 | 0+.75:C4,Eb4 .75+.25:r 1+1:Gb3 2+1:F3
 T1 14 | 0+1:Ab3 1+2:Ab2
-U1 14 | 0+1:C5,Eb5,Gb5,Bb5
+U1 14 | 0+1:C5,Eb5,^Gb5,Bb5
 # bar 15
 V g2a 15 | 0+1.5:Eb5=willst 1.5+.5:Eb5=du 2+1/3:D5=uns 7/3+1/3:Eb5=_ 8/3+1/3:F5=nicht
 V g2b 15 | 0+3:r
@@ -1991,7 +1991,7 @@ U1 86 | 0+2:F5 2+.5:~F5 2.5+.5%:E5,F5,E5
 # bar 87
 V par 87 | 0+3:Ab3=ihr
 B1 87 | 0+3:~F3
-# ? bar 87, beats 2 to 3: one short curve under the chord F4 and A flat 4, entered as a slur from F4; it could be a tie of the A flat 4. Compare with the full score
+# ? bar 87, beats 2 to 3: one short curve under the chord F4 and A flat 4, entered as a slur from F4; it could be a tie of the A flat 4. Compare with the full score. FULL SCORE p. 193: the orchestra only has held notes here and no such curve: still open
 D1 87 | 0+1:r 1+1:F4,Ab4 2+1:Ab4
 S1 87 | 0+3:Ab3 3+g:G3,Ab3
 T1 87 | 0+3:~B2
