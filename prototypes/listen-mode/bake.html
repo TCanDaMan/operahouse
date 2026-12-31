@@ -1,0 +1,16 @@
+<script type="module">
+import {Orchestra,encodeWav} from './to/index.js';import {render,PERF} from './perf.js';import {TUNE} from './score.js';
+const PN=[['C2',36],['Ds2',39],['Fs2',42],['A2',45],['C3',48],['Ds3',51],['Fs3',54],['A3',57],['C4',60],['Ds4',63],['Fs4',66],['A4',69],['C5',72],['Ds5',75]];
+let pb;const piano=async(notes,sec)=>{const x=new OfflineAudioContext(1,Math.ceil(sec*44100),44100);pb??=await Promise.all(PN.map(async([n,m])=>[m,await x.decodeAudioData(await(await fetch(`piano/${n}v6.mp3`)).arrayBuffer())]));
+ for(const[t,m,d,v]of notes){const[r,b]=pb.reduce((a,c)=>Math.abs(c[0]-m)<Math.abs(a[0]-m)?c:a),s=x.createBufferSource(),g=x.createGain();s.buffer=b;s.playbackRate.value=2**((m-r)/12);g.gain.setValueAtTime(v,t);g.gain.setValueAtTime(v,t+d);g.gain.setTargetAtTime(0,t+d,.12);s.connect(g).connect(x.destination);s.start(t)}return x.startRendering()};
+const b64=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(new Blob([encodeWav(b)]))});
+const G=[[0,2,[63,60,56]],[2,1.5,[65,60,56,53]],[3.5,.5,[68,61,53,49]],[4,2,[68,61,53,49]],[6,.5,[70,61,49,46]],[6.5,.5,[72,63,49,46]],[7,.5,[73,65,49,46]],[7.5,.5,[75,67,49,46]],[8,4,[75,68,51,48,44]]];
+const voices=()=>{const top=[],mid=[],low=[];for(const[t,d,c]of G){top.push([t,c[0],d]);low.push([t,c.at(-1),d]);c.slice(1,-1).forEach(m=>mid.push([t,m,d]))}
+ const join=a=>{const o=[];for(const n of a){const l=o.findLast(q=>q[1]===n[1]&&Math.abs(q[0]+q[2]-n[0])<.01&&n[0]>6);l?l[2]+=n[2]:o.push([...n])}return o};return{top,mid:join(mid),low:join(low)}};
+window.bake=async k=>{const[kind,a,b,c]=k.split('-');
+ if(kind==='tune'){if(b==='orch')return b64((await render(Orchestra,a)).buf);const p=PERF[a],at=t=>p.lead+p.warp(t);return b64(await piano(TUNE.map(([t,d,m])=>[at(t),m,at(t+d)-at(t),.9]),at(22)+3))}
+ const s=60/+a,v=voices(),low=c==='low';if(b==='piano')return b64(await piano((low?v.low:[...v.top,...v.mid]).map(([t,m,d])=>[t*s+.05,m,d*s,.8]),12*s+2.5));
+ const o=new Orchestra(new OfflineAudioContext(1,1,44100)),n=(l,g)=>l.map(([t,m,d])=>[t*s+.05,m,d*s*.99,g]);
+ const parts=low?[{instrument:'trombone',notes:n(v.low,.55)},{instrument:'tuba',gain:.45,notes:n(v.low,.4)}]:[{instrument:'trumpet',notes:n(v.top,.42)},{instrument:'horn',gain:.8,notes:n(v.mid,.4)},{instrument:'trombone',gain:.5,notes:n(v.mid,.35)}];
+ const oo=new Orchestra(new OfflineAudioContext(1,1,44100),{baseUrl:new URL('samples/',location).href});return b64(await oo.render({bpm:60,parts,lengthBeats:12*s+.3},{tail:2.2,sampleRate:44100}))};
+window.perf=()=>Object.fromEntries(Object.entries(PERF).map(([k,p])=>[k,Array.from({length:49},(_,i)=>+(p.lead+p.warp(i/2)).toFixed(3))]));window.ready=1</script>

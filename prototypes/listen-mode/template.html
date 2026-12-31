@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Parsifal play-along test</title>
+<meta name="claude:search" content="A working test of listening and playing along with two short passages from Wagner's Parsifal. The notes light up as the music plays, you can switch between versions, loop one bar, slow down, mute the low brass line, sync by one tap when the music is in your headphones, or let the page follow by microphone. Dark wine-red page with a large music staff.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500&family=Noto+Music&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#470b1d;--deep:#2c0511;--rose:#f3c9cd;--ink:#fff4f2;--hot:#ff7a5c;--line:#8d4456}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:17px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.4vw,46px);padding-inline:max(5vw,16px)}.in{max-width:1160px;margin:auto}.wine{background:var(--wine)}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:clamp(28px,3.4vw,36px)}h3{font-size:19px;margin:0 0 .2em}
+p{max-width:66ch;margin:.6em 0}a{color:var(--rose)}
+button,.file{font:500 16px/1.2 "Alegreya Sans",system-ui,sans-serif;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:999px;min-height:44px;padding:8px 18px;cursor:pointer;display:inline-flex;align-items:center}
+button:hover,.file:hover{border-color:var(--rose)}button[aria-pressed=true]{background:var(--rose);color:var(--deep);border-color:var(--rose)}
+button.go{background:var(--hot);border-color:var(--hot);color:var(--deep);font-weight:700}button:disabled{opacity:.45;cursor:default}
+:focus-visible,.file:focus-within{outline:3px solid var(--hot);outline-offset:3px}.file input{position:absolute;opacity:0;width:1px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.staff{display:block;width:100%;margin:14px 0 4px}.staff text{fill:var(--ink)}
+.n{fill:var(--ink);stroke:var(--ink)}.n.on{fill:var(--hot);stroke:var(--hot)}
+.barhit{fill:transparent;cursor:pointer}.barhit:hover{fill:#ffffff12}.barhit.on{fill:#ff7a5c2b}.staff text.bn{font-size:14px;fill:var(--rose)}
+.lane{display:grid;grid-template-columns:150px minmax(0,1fr) 48px;gap:12px;align-items:center;margin:8px 0}
+.lane .bars{display:flex;height:44px;position:relative}.lane .bars button{border-radius:0;padding:0;justify-content:center;border-width:1px;min-height:44px;font-size:15px}
+.lane i{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--hot);pointer-events:none}.lane .bars button.at{background:var(--rose);color:var(--deep)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
+.small{font-size:15px;color:var(--rose)}.stat{min-height:3.2em;font-size:19px;margin:.4em 0}
+ul{padding-left:1.1em;margin:.5em 0}li{margin:.35em 0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.lane{grid-template-columns:minmax(0,1fr) 44px}.lane>button{grid-column:1/-1;justify-self:start}}
+</style></head><body>
+<div class="band wine"><div class="in">
+<h1>The passage, and something to play it against</h1>
+<div class="row" id="pass" role="group" aria-label="Passage"></div>
+<svg class="staff" id="s1" role="img" aria-label="The passage in notation"></svg>
+<div class="row"><button class="go" id="play">Play</button><button id="loop" aria-pressed="false">Loop one bar</button><span class="row" id="opts" style="margin:0"></span></div>
+<p class="small" id="hint"></p>
+<div id="lanes"></div>
+</div></div>
+
+<div class="band"><div class="in">
+<h2>When the music is somewhere else</h2>
+<p>Your streaming app plays the music. This page never touches it, so it needs another way to know where you are. Here are the two ways, on the opening tune.</p>
+<svg class="staff" id="s2" role="img" aria-label="The opening tune, following along"></svg>
+<div class="cols" style="margin-top:16px">
+<div><h3>One tap, for headphones</h3>
+<p>Start the stand-in recording. It behaves like another app: the page gets nothing from it. Tap once when the tune reaches its highest note, the seventh, marked with an arrow.</p>
+<div class="row"><button class="go" id="other">Start the stand-in</button><button id="tap" disabled>Tap now</button><button id="back" disabled aria-label="Nudge the page back">− ¼ s</button><button id="fwd" disabled aria-label="Nudge the page forward">+ ¼ s</button></div>
+<p class="stat" id="tapsay" aria-live="polite"></p></div>
+<div><h3>Listening by microphone</h3>
+<p>Play this page’s own versions out loud on a second device and hold this one nearby. The sound is worked out in your browser and is not saved or sent.</p>
+<div class="row"><button class="go" id="mic">Start listening</button><label class="file">Use a recording I have<input type="file" id="file" accept="audio/*"></label></div>
+<p class="stat" id="micsay" aria-live="polite"></p></div>
+</div></div></div>
+
+<div class="band wine"><div class="in"><div class="cols">
+<div><h2>Real recordings to put beside it</h2><p>These open in Apple Music. The opening tune starts right at the top of each prelude, so you can play against them today with the notes above on screen.</p>
+<ul id="recs"></ul>
+<p class="small">Prelude lengths are the ones Apple lists.</p></div>
+<div><h2>What is solid and what is not</h2>
+<p>The three performances of the tune are ours, made from real single-instrument samples with invented speeds. They are not famous recordings. The “old disc” has added hiss and runs through a narrow filter.</p>
+<p>The notes come from <a href="https://www.monsalvat.no/prelact1.htm">Derrick Everett’s Parsifal study</a> and have not been checked against the full score. The Grail passage is a reduction, shared out between trumpet, horn, trombone and tuba by us. The low line is not Wagner’s printed bass trombone part.</p>
+<p class="small">Orchestra samples: VSCO 2 Community Edition, public domain. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, edited.</p></div>
+</div></div></div>
+
+<script type="module">
+import {SR,N,HOP,align,Follower,fine} from './align.js';import {TUNE,tuneScore} from './score.js';
+const TIMES=/*TIMES*/;
+const $=i=>document.getElementById(i),C=60;
+// written notes: [beat, length, midi, tied to next, note number]
+const W1=[[1,1,56,1,0],[2,.5,56,0,0],[2.5,1,60,0,1],[3.5,.5,60,1,1],[4,.75,63,0,2],[4.75,.25,65,0,3],[5,1,65,1,4],[6,.5,65,0,4],[6.5,1,67,0,5],[7.5,.5,68,0,6],[8,1,67,0,7],[9,.75,60,0,8],[9.75,.25,62,0,9],[10,2,63,1,10],[12,.5,63,0,10],[12.5,.5,56,0,11],[13,.5,58,0,12],[13.5,.5,60,0,13],[14,2,61,1,14],[16,.5,61,0,14],[16.5,1,60,0,15],[17.5,.5,58,1,16],[18,1.5,58,0,16],[19.5,.5,60,0,17],[20,2,60,0,18]];
+W1[3][3]=0;W1[2][3]=1;
+const W2=[[0,2,56,0,0],[2,1.5,53,0,1],[3.5,.5,49,1,2],[4,2,49,0,2],[6,2,46,0,3],[8,4,44,0,4]];
+const ev=w=>{const o=[];for(const[t,d,m,,k]of w)o[k]?o[k].d+=d:o[k]={t,d,m};return o};
+const PASS={tune:{name:'Opening tune, bars 1 to 6',w:W1,ev:ev(W1),bars:6,first:1,clef:'treble',beams:[[4,5],[11,12],[15,16,17]]},grail:{name:'The Grail, bars 39 to 41, low line',w:W2,ev:ev(W2),bars:3,first:39,clef:'bass',beams:[]}};
+const STEP={0:[0],1:[1,'♭'],2:[1,'♮'],3:[2,'♭'],5:[3],7:[4],8:[5,'♭'],10:[6,'♭']};
+function staff(svg,P,{down=0,clef=P.clef,mark,hit}={}){
+ const W=svg.clientWidth||700,sys=P.bars>3?W<560?3:W<800?2:1:1,g=7,rowH=168,H=sys*rowH+14,out=[],xy=[];
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+ const base=clef==='bass'?18:30,line=s=>112+s*rowH,left=84,span=W-left-14,bars=P.bars/sys,X={},B=[];
+ for(let s=0;s<sys;s++){let x=0;const at=[],bs=[];for(let n=s*bars;n<(s+1)*bars;n++){bs.push([n,x]);x+=.45;if(P.w[0][0]===1&&!n){at.push([0,x]);x+=.9}
+  P.w.filter(w=>Math.floor(w[0]/4)===n).forEach(w=>{if(w[2]%12===2)x+=.35;at.push([w[0],x]);x+=.42+Math.sqrt(w[1])*.62+(w[1]===.75||w[1]===1.5?.2:0)})}
+  const k=(span-4)/x;at.forEach(([b,v])=>X[b]=[left+2+v*k,s]);bs.forEach(([n,v],i)=>B[n]=[left+2+v*k,left+2+(bs[i+1]?.[1]??x)*k,s])}
+ const bx=b=>X[b];
+ for(let s=0;s<sys;s++){const y=line(s);for(let l=0;l<5;l++)out.push(`<line x1="0" x2="${W}" y1="${y-l*2*g}" y2="${y-l*2*g}" stroke="#b8717f"/>`);
+  out.push(clef==='bass'?`<text x="4" y="${y-6*g+28}" font-size="46" font-family="Noto Music">𝄢</text>`:`<text x="4" y="${y-2*g+6}" font-size="50" font-family="Noto Music">𝄞</text>`);
+  (clef==='bass'?[2,5,1,4]:[4,7,3,6]).forEach((k,i)=>out.push(`<text x="${40+i*9}" y="${y-k*g+6}" font-size="21" font-family="Noto Music,serif">♭</text>`));
+  for(let n=s*bars;n<(s+1)*bars;n++){const[x,x2]=B[n];
+   if(hit)out.push(`<rect class="barhit" data-bar="${n}" x="${x}" y="${y-8*g-34}" width="${x2-x}" height="${8*g+70}"><title>Bar ${P.first+n}</title></rect>`);
+   out.push(`<text class="bn" x="${x+3}" y="${y-8*g-20}">${P.first+n}</text><line x1="${x2}" x2="${x2}" y1="${y}" y2="${y-8*g}" stroke="#b8717f"/>`)}}
+ const pt=P.w.map(([b,,m])=>{const k=m-down,[d]=STEP[k%12],o=Math.floor(k/12)-1,st=o*7+d-base,[x,s]=bx(b);return[x,line(s)-st*g,s,st]});
+ const up=i=>pt[i][3]<4;
+ if(P.w[0][0]===1){const y=line(0),x=bx(0)[0]-4;out.push(`<path d="M${x} ${y-6*g}l6 9q-7 6 1 13q-9-2-3 7" fill="none" stroke="#fff4f2" stroke-width="2.4"/>`)}
+ P.w.forEach(([b,d,m,tie,k],i)=>{const[x,y,s,st]=pt[i],L=line(s),beam=P.beams.find(q=>q.includes(i)),u=beam?beam.reduce((a,j)=>a+pt[j][3],0)/beam.length<4:up(i),o=[];
+  for(let q=-2;q>=st;q-=2)o.push(`<line x1="${x-12}" x2="${x+12}" y1="${L-q*g}" y2="${L-q*g}" stroke="#b8717f"/>`);for(let q=10;q<=st;q+=2)o.push(`<line x1="${x-12}" x2="${x+12}" y1="${L-q*g}" y2="${L-q*g}" stroke="#b8717f"/>`);
+  o.push(`<ellipse cx="${x}" cy="${y}" rx="8" ry="5.6" transform="rotate(-20 ${x} ${y})" ${d>=2?'fill="none" stroke-width="2.6"':'stroke-width="0"'}/>`);
+  if(d<4){const sx=u?x+7:x-7,q=u?-1:1,tip=beam?(u?Math.min(...beam.map(j=>pt[j][1])):Math.max(...beam.map(j=>pt[j][1])))+q*36:y+q*42;o.push(`<line x1="${sx}" x2="${sx}" y1="${y+q*2}" y2="${tip}" stroke-width="1.8"/>`);
+   if(!beam&&d===.5)o.push(`<path d="M${sx} ${tip}q2 ${-q*10} 9 ${-q*15}q5 ${-q*6} 1 ${-q*13}q0 ${q*9}-10 ${q*14}z" stroke-width="0"/>`);
+   if(beam&&i!==beam.at(-1))o.push(`<rect x="${sx-1}" y="${u?tip:tip-5}" width="${pt[i+1][0]-x+2}" height="5" stroke-width="0"/>`);if(d===.25)o.push(`<rect x="${sx-10}" y="${u?tip+9:tip-14}" width="11" height="4.5" stroke-width="0"/>`)}
+  if(d===.75||d===1.5)o.push(`<circle cx="${x+14}" cy="${y-(st%2?0:4)}" r="2.4" stroke-width="0"/>`);
+  if(m%12===2)o.push(`<text x="${x-19}" y="${y+6}" font-size="21" font-family="Noto Music,serif">♮</text>`);
+  if(tie){const v=u?1:-1,same=pt[i+1][2]===s,x2=same?pt[i+1][0]:W-4;o.push(`<path d="M${x+2} ${y+v*11}Q${(x+x2)/2} ${y+v*22} ${x2-2} ${y+v*11}" fill="none" stroke-width="1.7"/>`)}
+  if(mark===i)o.push(`<path d="M${x} ${L-8*g-6}l-7-13h14z" fill="#ff7a5c" stroke="none"/>`);
+  out.push(`<g class="n" data-k="${k}" pointer-events="none">${o.join('')}</g>`)});
+ svg.innerHTML=out.join('')}
+const light=(svg,P,b)=>{const k=b==null?-1:P.ev.findIndex(e=>b>=e.t&&b<e.t+e.d);svg.querySelectorAll('.n').forEach(n=>n.classList.toggle('on',+n.dataset.k===k))};
+const interp=(a,x)=>{x=Math.max(0,Math.min(a.length-1.001,x));const i=Math.floor(x);return a[i]+(x-i)*(a[i+1]-a[i])};
+const inv=(a,t)=>{if(t<a[0])return null;let i=a.findIndex(v=>v>t);return i<0?a.length-1:i-1+(t-a[i-1])/(a[i]-a[i-1])};
+
+// ---- sound: every version is a file plus a list of seconds, one per half beat
+let ctx;const AC=()=>{ctx??=new(window.AudioContext||window.webkitAudioContext)();ctx.resume();return ctx};
+const bufs={},load=f=>bufs[f]??=fetch(`audio/${f}.mp3`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>AC().decodeAudioData(b)).catch(e=>{delete bufs[f];throw e});
+const V={broad:'Slow and broad',moving:'Moving along',disc:'Old disc'},T={...TIMES};
+let pass='tune',ver='broad',snd='orch',speed=50,mine=true,clef='treble',looping=false,bar=0,own=null,cur=null,turn=0;
+const P=()=>PASS[pass],times=()=>pass==='tune'?T[ver]:Array.from({length:25},(_,i)=>.05+i*30/speed);
+const files=()=>pass==='grail'?[`grail-${speed}-${snd}-high`,`grail-${speed}-${snd}-low`]:[`tune-${ver}-${snd}`];
+const now=()=>cur?cur.at+(ctx.currentTime-cur.t0):0,beat=()=>{const b=cur&&inv(times(),now());return b==null?null:b/2};
+function stop(){turn++;if(cur){cur.src.forEach(s=>{try{s.onended=null;s.stop()}catch{}});cur=null}$('play').textContent='Play';paint()}
+async function play(from,lead=0){stop();const me=turn;AC();$('play').textContent='Loading…';let b;
+ try{b=ver==='own'&&pass==='tune'?[own]:await Promise.all(files().map(load))}catch{if(me===turn){$('play').textContent='Play';$('hint').textContent='That audio did not load. Check your connection and press Play again.'}return}
+ if(me!==turn)return;const t=times(),lp=looping,s0=lp?interp(t,bar*8):from,e0=lp?interp(t,bar*8+8):null,t0=ctx.currentTime+.08+lead;
+ const src=b.map((x,i)=>{const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=x;g.gain.value=i===1&&!mine?0:1;s.connect(g).connect(ctx.destination);if(lp){s.loop=true;s.loopStart=s0;s.loopEnd=Math.min(e0,x.duration)}s.start(t0,s0);s.g=g;return s});
+ if(lead)for(let i=0;i<4;i++){const o=ctx.createOscillator(),g=ctx.createGain(),q=t0-lead+i*lead/4;o.frequency.value=i?880:1175;g.gain.setValueAtTime(.18,q);g.gain.exponentialRampToValueAtTime(.001,q+.07);o.connect(g).connect(ctx.destination);o.start(q);o.stop(q+.08);src.push(Object.assign(o,{click:1}))}
+ cur={src,at:s0,t0,span:lp?e0-s0:0};src[0].onended=()=>{if(me===turn)stop()};$('play').textContent='Stop';requestAnimationFrame(tick)}
+function tick(){if(!cur)return;if(cur.span&&ctx.currentTime-cur.t0>cur.span)cur.t0+=cur.span;paint();
+ if(!cur.span&&beat()!=null&&beat()>=P().bars*4-.05&&ver!=='own')return stop();requestAnimationFrame(tick)}
+function paint(){const b=cur&&ctx.currentTime>=cur.t0?beat():null;light($('s1'),P(),b);
+ $('s1').querySelectorAll('.barhit').forEach(r=>r.classList.toggle('on',looping&&+r.dataset.bar===bar));
+ document.querySelectorAll('.lane').forEach(l=>{const on=l.dataset.v===ver,h=l.querySelector('i');h.hidden=!(on&&b!=null);if(on&&b!=null){const t=T[ver];h.style.left=100*(interp(t,b*2)-t[0])/LONG()+'%'}l.querySelectorAll('.bars button').forEach((x,i)=>x.classList.toggle('at',on&&b!=null&&Math.floor(b/4)===i))})}
+const LONG=()=>Math.max(...Object.values(T).map(t=>t[48]-t[0]));
+const chip=(k,v,on)=>`<button data-k="${k}" aria-pressed="${!!on}">${v}</button>`;
+function render(){
+ $('pass').innerHTML=Object.entries(PASS).map(([k,p])=>chip(k,p.name,k===pass)).join('');
+ $('opts').innerHTML=(ver==='own'&&pass==='tune'?'':chip('orch','Orchestra',snd==='orch')+chip('piano','Piano',snd==='piano'))+(pass==='grail'?chip('mine',mine?'Low line on':'Low line off: it’s yours',mine)+chip('slow','Slower',speed===36):chip('bass','Bass clef, octave down',clef==='bass'));
+ $('loop').setAttribute('aria-pressed',looping);
+ $('hint').textContent=looping?`Looping bar ${P().first+bar}. Tap another bar on the staff to move the loop.`:pass==='grail'?'Four clicks, then in. Turn the low line off and play it yourself.':'Tap a bar to start there. Switch version while it plays and you keep your place.';
+ staff($('s1'),P(),{hit:1,clef:pass==='tune'?clef:'bass',down:pass==='tune'&&clef==='bass'?12:0});
+ $('lanes').innerHTML=pass==='tune'?`<p class="small" style="margin-top:18px">Longer blocks mean a slower bar. The number at the end is seconds for all six.</p>`+Object.keys(T).map(k=>{const t=T[k];return`<div class="lane" data-v="${k}"><button data-ver="${k}" aria-pressed="${k===ver}">${V[k]}</button><div class="bars">${[0,1,2,3,4,5].map(i=>`<button data-ver="${k}" data-b="${i}" aria-label="${V[k]}, bar ${i+1}" style="width:${100*(t[i*8+8]-t[i*8])/LONG()}%">${i+1}</button>`).join('')}<i hidden></i></div><span>${Math.round(t[48]-t[0])} s</span></div>`}).join(''):'';paint()}
+const start=()=>play(pass==='tune'?Math.max(0,T[ver][0]-.4):0,pass==='grail'&&!looping?240/speed:0);
+$('play').onclick=()=>cur||$('play').textContent!=='Play'?stop():(quiet(),start());
+$('loop').onclick=()=>{const b=beat();if(b!=null)bar=Math.min(P().bars-1,Math.floor(b/4));looping=!looping;const was=cur;stop();render();if(was)start()};
+$('pass').onclick=e=>{const k=e.target.dataset.k;if(!k)return;stop();pass=k;bar=0;looping=false;render()};
+$('opts').onclick=e=>{const k=e.target.dataset.k;if(!k)return;const b=beat(),was=cur;if(k==='mine'){mine=!mine;if(cur?.src[1]?.g)cur.src[1].g.gain.setTargetAtTime(mine?1:0,ctx.currentTime,.03);return render()}
+ if(k==='bass'){clef=clef==='bass'?'treble':'bass';return render()}if(k==='slow')speed=speed===50?36:50;else snd=k;render();if(was)b==null?start():play(interp(times(),b*2))};
+$('lanes').onclick=e=>{const d=e.target.dataset;if(!d.ver)return;quiet();const b=beat(),was=cur;ver=d.ver;if(d.b){bar=+d.b;if(!looping){render();return play(interp(T[ver],bar*8))}}render();if(was||d.b)b==null||d.b?start():play(interp(T[ver],b*2))};
+$('s1').onclick=e=>{const n=e.target.dataset?.bar;if(n==null)return;quiet();bar=+n;if(looping){render();start()}else play(interp(times(),bar*8))};
+
+// ---- one tap: only the tap time and the list of seconds are used to move the page
+let sim=null,off=null,raf2;const HI=6,simV='moving';
+function endSim(){cancelAnimationFrame(raf2);if(sim){sim.s.onended=null;try{sim.s.stop()}catch{}}sim=null;off=null;$('other').textContent='Start the stand-in';['tap','back','fwd'].forEach(i=>$(i).disabled=true);light($('s2'),PASS.tune,null)}
+function quiet(){endSim();stopMic();}
+$('other').onclick=async()=>{if(sim)return endSim(),$('tapsay').textContent='';stop();quiet();AC();$('other').textContent='Loading…';let b;try{b=await load(`tune-${simV}-orch`)}catch{$('other').textContent='Start the stand-in';$('tapsay').textContent='The audio did not load. Try again.';return}
+ const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);const t0=ctx.currentTime+.1;s.start(t0);s.onended=endSim;sim={s,t0};$('other').textContent='Stop';$('tap').disabled=false;$('tapsay').textContent='Listen for the top of the climb.'};
+const verdict=()=>{const e=off-sim.t0;return Math.abs(e)<.05?'The page is within a twentieth of a second of the music.':`The page is ${Math.abs(e).toFixed(2)} seconds ${e>0?'behind':'ahead'}.`};
+$('tap').onclick=()=>{off=ctx.currentTime-(ctx.outputLatency||0)-interp(T[simV],TUNE[HI][0]*2);$('tapsay').textContent=verdict()+' Tap again on the same note, or nudge.';$('back').disabled=$('fwd').disabled=false;cancelAnimationFrame(raf2);const f=()=>{if(!sim)return;const b=inv(T[simV],ctx.currentTime-off);light($('s2'),PASS.tune,b==null?null:b/2);raf2=requestAnimationFrame(f)};f()};
+$('back').onclick=()=>{off+=.25;$('tapsay').textContent=verdict()};$('fwd').onclick=()=>{off-=.25;$('tapsay').textContent=verdict()};
+
+// ---- microphone
+let mic=null;function stopMic(){if(!mic)return;clearInterval(mic.id);mic.st.getTracks().forEach(t=>t.stop());mic=null;$('mic').textContent='Start listening';light($('s2'),PASS.tune,null)}
+$('mic').onclick=async()=>{if(mic){stopMic();$('micsay').textContent='Stopped.';return}stop();endSim();const c=AC();let st;
+ try{st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}})}catch{$('micsay').textContent='The microphone is not available here. Allow it in your browser, or use the tap instead.';return}
+ const F=new Follower(tuneScore),a=c.createAnalyser(),l=c.createBiquadFilter();l.type='lowpass';l.frequency.value=2200;a.fftSize=32768;c.createMediaStreamSource(st).connect(l).connect(a);
+ const raw=new Float32Array(32768),x=new Float32Array(N),r=c.sampleRate/SR;let due=c.currentTime+N/SR,ok=0,far=0;
+ mic={st,F,id:setInterval(()=>{let q,k=0;while(c.currentTime>=due&&k++<5){if(c.currentTime-due>1)due=c.currentTime;a.getFloatTimeDomainData(raw);const end=32767-(c.currentTime-due)*c.sampleRate;for(let i=0;i<N;i++){const p=end-(N-1-i)*r,j=Math.max(0,Math.floor(p));x[i]=raw[j]+(p-j)*((raw[j+1]??raw[j])-raw[j])}q=F.push(fine(x,0));due+=HOP/SR}
+  if(!q)return;window.__q=q;ok=q.sure>.6?ok+1:0;if(ok>4)far=Math.max(far,q.beat);if(far>20&&(q.beat>=22||q.beat<12)){stopMic();$('micsay').textContent='That is the end of the passage. Start again whenever you like.';return}if(ok>4){light($('s2'),PASS.tune,q.beat);$('micsay').textContent=`Found you: bar ${Math.min(6,Math.floor(q.beat/4)+1)}, about ${Math.round(q.bpm)} beats a minute.`}else{light($('s2'),PASS.tune,null);$('micsay').textContent=F.peak<.002?'Listening. It is very quiet so far.':'Listening. Not sure where you are yet.'}},50)};
+ $('mic').textContent='Stop listening';$('micsay').textContent='Listening.'};
+
+// ---- a file of your own: first four minutes, lined up on this device
+$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;stop();quiet();$('micsay').textContent='Lining it up with the bars…';
+ try{const d=await AC().decodeAudioData(await f.arrayBuffer()),len=Math.min(d.duration,240),o=new OfflineAudioContext(1,Math.ceil(len*SR),SR),s=o.createBufferSource();s.buffer=d;s.connect(o.destination);s.start();const x=(await o.startRendering()).getChannelData(0);await new Promise(r=>setTimeout(r,30));
+  const a=align(x,tuneScore);if(a.match<.7){$('micsay').textContent='I could not find the opening tune in the first four minutes of that file.';return}
+  const at=tuneScore.map(n=>[n.t,a.time(n.t)]),L=at.at(-1),per=(L[1]-at[0][1])/(L[0]-at[0][0]);at.unshift([0,Math.max(0,at[0][1]-per)]);at.push([24,L[1]+per*4]);
+  T.own=Array.from({length:49},(_,i)=>{const b=i/2,j=Math.max(1,at.findIndex(q=>q[0]>=b)),[b0,t0]=at[j-1],[b1,t1]=at[j];return t0+(b-b0)/(b1-b0)*(t1-t0)});own=d;V.own='Your recording';ver='own';pass='tune';render();
+  $('micsay').textContent='Found it. Your recording is now a fourth row at the top.';$('lanes').scrollIntoView({block:'center'})}catch{$('micsay').textContent='That file could not be read as audio.'}};
+
+$('recs').innerHTML=[['https://music.apple.com/song/1669284418','Hans Knappertsbusch, Bayreuth 1962','12:00'],['https://classical.music.apple.com/us/album/918305225','Reginald Goodall, Covent Garden 1971, live','14:06'],['https://music.apple.com/us/song/1591286022','Wilhelm Furtwängler, Berlin Philharmonic','14:10'],['https://classical.music.apple.com/us/album/1215664103','Roger Norrington, London Classical Players (on a Wagner collection)','10:53']].map(([u,n,d])=>`<li><a href="${u}">${n}</a>, ${d}</li>`).join('');
+const draw2=()=>staff($('s2'),PASS.tune,{mark:W1.findIndex(w=>w[4]===HI)});
+render();draw2();let lw=innerWidth;const ro=new ResizeObserver(()=>{if(innerWidth!==lw){lw=innerWidth;render();draw2()}});ro.observe(document.body);
+</script></body></html>

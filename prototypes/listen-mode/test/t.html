@@ -1,0 +1,17 @@
+<script type="module">
+import {Orchestra} from '../to/index.js';import {render,PERF} from '../perf.js';import {tuneScore} from '../score.js';import * as A from '../align.js';
+const mono=b=>{const o=new Float32Array(b.length);for(let c=0;c<b.numberOfChannels;c++){const d=b.getChannelData(c);for(let i=0;i<o.length;i++)o[i]+=d[i]/b.numberOfChannels}return o};
+async function pass(buf,rate,build){const x=new OfflineAudioContext(1,Math.ceil(buf.duration/rate*44100),44100),s=x.createBufferSource();s.buffer=buf;s.playbackRate.value=rate;build(x,s);s.start();return x.startRendering()}
+const noise=(x,g,sec)=>{const b=x.createBuffer(1,sec*44100,44100),d=b.getChannelData(0);let r=7;for(let i=0;i<d.length;i++){r=(r*16807)%2147483647;d[i]=(r/1073741823-1)*g}const s=x.createBufferSource();s.buffer=b;s.start();return s};
+const crackle=(x,sec)=>{const b=x.createBuffer(1,sec*44100,44100),d=b.getChannelData(0);let r=99;for(let k=0;k<sec*12;k++){r=(r*16807)%2147483647;const i=r%d.length;for(let j=0;j<40&&i+j<d.length;j++)d[i+j]=.25*Math.exp(-j/9)*(j%2?1:-1)}const s=x.createBufferSource();s.buffer=b;s.start();return s};
+const bq=(x,t,f)=>{const q=x.createBiquadFilter();q.type=t;q.frequency.value=f;return q};
+export const FX={clean:null,
+ old78:[.977,(x,s)=>{const h=bq(x,'highpass',220),l=bq(x,'lowpass',2600);s.connect(h).connect(l).connect(x.destination);noise(x,.012,70).connect(bq(x,'lowpass',5000)).connect(x.destination);crackle(x,70).connect(x.destination)}],
+ room:[1,(x,s)=>{const c=x.createConvolver(),n=44100*1.6,b=x.createBuffer(1,n,44100),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/9000)*.02;d[0]=.35;c.normalize=false;c.buffer=b;s.connect(bq(x,'highpass',180)).connect(c).connect(x.destination);noise(x,.006,70).connect(x.destination)}]};
+const down=async b=>{const x=new OfflineAudioContext(1,Math.ceil(b.duration*A.SR),A.SR),s=x.createBufferSource();s.buffer=b;s.connect(x.destination);s.start();return (await x.startRendering()).getChannelData(0)};
+window.run=async()=>{const res=[];for(const n in PERF){const r=await render(Orchestra,n);for(const f in FX){const rate=FX[f]?FX[f][0]:1,b=FX[f]?await pass(r.buf,rate,FX[f][1]):r.buf,x=await down(b),t0=performance.now(),a=A.align(x,tuneScore),ms=performance.now()-t0;
+ const on=r.onsets.map(t=>t/rate),err=on.map((t,i)=>a.time(tuneScore[i].t)-t);
+ const F=new A.Follower(tuneScore),fe=[],lost=[];let t1=performance.now(),sure=[];for(let i=0;(i*A.HOP+A.N)<x.length;i++){const q=F.push(A.fine(x,i*A.HOP)),now=(i*A.HOP+A.N)/A.SR;if(now>on[0]&&now<on.at(-1)){let k=on.findLastIndex(t=>t<=now),b=tuneScore[k].t+(now-on[k])/(on[k+1]-on[k])*(tuneScore[k+1].t-tuneScore[k].t);fe.push([now-on[0],q.beat-b,q.sure])}}
+ const abs=v=>v.map(Math.abs).sort((a,b)=>a-b),q=(v,p)=>+v[Math.floor((v.length-1)*p)].toFixed(2),L=fe.filter(e=>e[0]>4);
+ res.push([n,f,'offline s med/max',q(abs(err),.5),q(abs(err),1),'cents',Math.round(a.cents),'sh',a.shift,'match',a.match.toFixed(2),'ms',Math.round(ms),'| live beats med/90/max',q(abs(L.map(e=>e[1])),.5),q(abs(L.map(e=>e[1])),.9),q(abs(L.map(e=>e[1])),1),'ms/frame',((performance.now()-t1)/x.length*A.HOP).toFixed(1)].join(' '))}}return res};
+window.ready=1</script>
