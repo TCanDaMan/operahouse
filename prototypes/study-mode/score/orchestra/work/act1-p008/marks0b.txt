@@ -1,0 +1,10 @@
+slur cl1 cl2 eh bn1 bn2 | 65-69:1
+slur bn1 | 71:3-73:3 74:4-78
+slur vn1 | 71:3-72:4 73:2-73:4.5 77-78
+slur vn2 va | 71:3-72:1 73:2-73:3 77-78
+slur vc | 71:3-72:1 73:2-73:4
+words cb | 63:4 Bogen
+words vn1 | 72:3 dim. 73:3 cresc.
+words vn2 va vc | 72:4 cresc.
+words bn1 | 73 dim. 74:4 dim.
+words vn1 vn2 va vc | 81:2 cresc.

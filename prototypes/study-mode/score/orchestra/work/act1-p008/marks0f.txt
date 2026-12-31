@@ -1,0 +1,4 @@
+slur vc | 105:3-107:1
+slur vn1 vn2 va | 107:2.75-107:3 108:2.75-110:1
+words vn1 vn2 va | 108:2.75 poco cresc. 109 dim. 113 pizz.
+words vc | 108 poco cresc.

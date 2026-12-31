@@ -1,0 +1,7 @@
+< vn2 | 8:3 9:3
+< va vc cb | 8:2 9:2
+< va | 12:1
+> va | 12:3
+< hn1 hn2 | 16:2
+< vn1 vn2 va | 17:2.667 18:2.667
+# trombones and tuba swell inside their held chords in bars 17 and 18
