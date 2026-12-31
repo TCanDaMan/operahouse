@@ -1,5 +1,5 @@
 /* Chords and theory, for those who want them: a lane between the bar numbers and the first staff with the key and the name of every chord, and a card for each chord.
-   Data: chords-data.js (prototypes/theory). The prelude was read by hand and has keys, numerals and texts; everything after it was named by computer and has names only.
+   Data: chords-data.js (prototypes/theory). The prelude and the scenes in CHORDS.scenes were read by hand and have keys, numerals and texts; everything else was named by computer and has names only.
    surface.js calls: Chords.height (room for the lane), draw (every frame), tap (true when a tap was for the lane), says (what the panel tells), has, on, set. */
 const Chords=(()=>{
 const LET='CDEFGAB',STEP=[0,2,4,5,7,9,11],pc=n=>(STEP[LET.indexOf(n[0])]+[...n.slice(1)].reduce((s,c)=>s+(c==='#'?1:-1),0)+24)%12
@@ -10,7 +10,7 @@ const read=s=>{const m=s.match(/^([A-G](?:##|#|bb|b)?)(maj7|m7|m|h7|o7|o|\+|7sus
 const sign=s=>s.replace(/##/g,'𝄪').replace(/#/g,'♯').replace(/b/g,'♭'),word=n=>n[0]+({'':'','#':'-sharp',b:'-flat','##':' double sharp',bb:' double flat'}[n.slice(1)])
 const show=s=>{const c=read(s);return sign(c.r)+c.k.replace('h7','ø7').replace('o7','°7').replace(/^o$/,'°')+(c.b!==c.r?'/'+sign(c.b):'')}
 const roman=r=>r.replace('~','').replace(/^#/,'♯').replace(/\/b/,'/♭').replace(/^b/,'♭').replace('h7','ø7').replace('o7','°7').replace(/o$/,'°')
-const keyName=k=>word(k[0].toUpperCase()+k.slice(1))+(/[a-g]/.test(k[0])?' minor':' major')
+const keyName=k=>k==='-'?'No settled key':word(k[0].toUpperCase()+k.slice(1))+(/[a-g]/.test(k[0])?' minor':' major')
 /* ---------- what a chord does in its key, from its numeral */
 const JOB={I:'The home chord.',i:'The home chord.',ii:'It usually leads on to the dominant.',iii:'It shares two notes with the home chord.',IV:'The subdominant: a step away from home, with less pull than the dominant.',iv:'The subdominant: a step away from home, with less pull than the dominant.',V:'The dominant: it pulls toward the home chord.',v:'The chord on the fifth note, in its minor form. It pulls home less than the major one.',vi:'It shares two notes with the home chord and can stand in its place.',VI:'It shares two notes with the home chord and can stand in its place.',vii:'It pulls toward the home chord, as the dominant does.','#iii':'A minor chord from outside the key, two whole steps above the home note.',bVII:'A major chord from outside the key, a whole step below the home note.',bII:'A major chord from outside the key, a half step above the home note.'}
 const DEG={i:[0,0],ii:[1,2],iii:[2,4],iv:[3,5],v:[4,7],vi:[5,9],vii:[6,11]},FLAT={i:[0,0],ii:[1,2],iii:[2,3],iv:[3,5],v:[4,7],vi:[5,8],vii:[6,10]}
@@ -18,6 +18,7 @@ function job(r,key,c){
  const [a,to]=r.replace('~','').split('/'),b=a.replace(/(6|7)$/,'').replace(/[ho+]$/,''),out=[]
  if(to&&to!=='4'){const minor=/^[iv]+$/.test(to),home=up(key[0].toUpperCase()+key.slice(1),...(/[a-g]/.test(key[0])?FLAT:DEG)[to.toLowerCase()]),n=word(home)+(minor?' minor':' major');out.push(/^V|^vii/.test(a)?`It pulls toward ${n}, for a moment as if that were home.`:`It belongs to ${n} rather than to ${keyName(key)}.`)}
  else if(r==='i6/4'||r==='I6/4')out.push('The home chord with its fifth note in the bass. It is not at rest yet.')
+ else if(b==='bVII'&&/[a-g]/.test(key[0]))out.push('A major chord a whole step below the home note.')
  else out.push(a==='io'?'The home chord with its fifth lowered, so that it cannot rest.':JOB[b]||'')
  if(c.b!==c.r&&!/6\/4/.test(r))out.push(`${word(c.b)} is in the bass.`)
  if(r.endsWith('~'))out.push('Here it is only passed through.');return out.join(' ')
@@ -25,20 +26,24 @@ function job(r,key,c){
 /* ---------- the chords of one piece, with the time of each */
 let owner=null,L=null,cache={}
 function list(){
- if(!P?.s)return null;const id=P.id;if(id in cache)return cache[id];const B=P.s.core.B,H=CHORDS.hand,at=(b,t)=>B[b-1][4]+t-1,hand=id==='prelude'||id==='act1',out=[]
- if(!hand&&!CHORDS.auto[id])return cache[id]=null
- const top=id==='act1'?110:B.length;if(hand)for(const [b,t,c,r,say] of H.chords)if(b<=top)out.push({at:at(b,t),b,t,c,r,say,hand:true,key:H.keys.findLast(k=>k[0]<b||k[0]===b&&k[1]<=t)?.[2]})
+ if(!P?.s)return null;const id=P.id;if(id in cache)return cache[id];const B=P.s.core.B,at=(b,t)=>B[b-1][4]+t-1,out=[]
+ // the parts read by hand: bars a to z of this piece
+ const parts=[...(id==='prelude'?[{a:1,z:B.length,...CHORDS.hand}]:id==='act1'?[{a:1,z:110,...CHORDS.hand}]:[]),...(CHORDS.scenes?.[id]||[])],T=P.s.core.T
+ if(!parts.length&&!CHORDS.auto[id])return cache[id]=null
+ const keys=[],says=[];for(const H of parts){const ks=H.keys.filter(k=>k[0]<=H.z);for(const [b,t,c,r,say] of H.chords)if(b<=H.z)out.push({at:at(b,t),b,t,c,r,say,hand:true,key:ks.findLast(k=>k[0]<b||k[0]===b&&k[1]<=t)?.[2]})
+  keys.push(...ks.map(([b,t,k])=>({at:at(b,t),k,b})));const S=H.says.filter(p=>p[0]<=H.z);says.push(...S.map((p,i)=>[...p,(S[i+1]?.[0]??H.z+1)-1]))}
  if(id!=='prelude')for(const w of CHORDS.auto[id].split(' ')){const [b,t,c]=w.split(':');out.push({at:at(+b,+t),b:+b,t:+t,c})}
- out.forEach((c,i)=>{c.i=i;c.end=out[i+1]?.at??P.s.core.T;c.x=/^[-.]$/.test(c.c)?null:read(c.c);if(c.x)c.s=show(c.c)})
- const keys=hand?H.keys.filter(k=>k[0]<=top).map(([b,t,k])=>({at:at(b,t),k})):[],zone=[...keys];if(id!=='prelude')zone.push({at:hand?at(id==='act1'?114:1,1):0,k:null})
- zone.forEach((z,i)=>z.end=zone[i+1]?.at??P.s.core.T);return cache[id]={all:out,zone,says:hand?H.says.filter(p=>p[0]<=top):[],top:hand?top:0}
+ out.sort((a,b)=>a.at-b.at);out.forEach((c,i)=>{c.i=i;c.end=out[i+1]?.at??T;c.x=/^[-.]$/.test(c.c)?null:read(c.c);if(c.x)c.s=show(c.c)})
+ // between the parts read by hand the names come from the computer: a band without a key
+ const zone=[...keys];if(id!=='prelude'){let e=0;for(const H of [...parts,{a:B.length+1}]){const from=e?(B[e]?.[4]??T):0,to=B[H.a-1]?.[4]??T;if(to-from>.01){zone.push({at:e===110?at(114,1):from,k:null})}e=H.z}}
+ zone.sort((a,b)=>a.at-b.at);zone.forEach((z,i)=>z.end=zone[i+1]?.at??T);return cache[id]={all:out,zone,says}
 }
 const find=t=>{const a=L.all;let i=0,j=a.length;while(i<j){const m=i+j>>1;a[m].at<=t+1e-4?i=m+1:j=m}return a[i-1]}
 /* ---------- the lane */
 let on=mem.get('chords')==='1',boxes=[],seen='',cv=null,W=0,lane=0
 const has=()=>!!(L=list()),live=()=>on&&has(),H_=()=>phone()?50:58,height=()=>live()?H_():0
 // one tint for each key: near on the circle of fifths, near in colour
-const FIFTH=k=>{const n=k[0].toUpperCase()+k.slice(1);let f='FCGDAEB'.indexOf(n[0])-1+[...n.slice(1)].reduce((s,c)=>s+(c==='#'?7:-7),0);return/[a-g]/.test(k[0])?f-3:f},tint=k=>k?`hsl(${((FIFTH(k)+7)*30+20)%360} ${/[a-g]/.test(k[0])?30:52}% ${/[a-g]/.test(k[0])?80:86}%)`:'#182e2b0f'
+const FIFTH=k=>{const n=k[0].toUpperCase()+k.slice(1);let f='FCGDAEB'.indexOf(n[0])-1+[...n.slice(1)].reduce((s,c)=>s+(c==='#'?7:-7),0);return/[a-g]/.test(k[0])?f-3:f},tint=k=>k&&k!=='-'?`hsl(${((FIFTH(k)+7)*30+20)%360} ${/[a-g]/.test(k[0])?30:52}% ${/[a-g]/.test(k[0])?80:86}%)`:'#182e2b0f'
 const SERIF='Baskerville,"Times New Roman",serif',SANS='"Helvetica Neue",Arial,sans-serif'
 function draw(v){
  cv??=$('chords');if(!live()||P.scene){if(!cv.hidden){cv.hidden=true;boxes=[];seen='';$('music').style.setProperty('--lane','0px')};return}
@@ -47,7 +52,7 @@ function draw(v){
  const c=cv.getContext('2d'),X=t=>v.ox+v.ux(t)*v.k,small=phone();c.setTransform(q,0,0,q,0,0);c.clearRect(0,0,w,h);c.fillStyle='#fbf8f0';c.fillRect(0,0,w,h);c.textBaseline='alphabetic';boxes=[]
  c.save();c.beginPath();c.rect(PL,0,w,h);c.clip()
  // the keys: a band as long as each lasts, its name staying in sight
- c.font=`600 ${small?12:13}px ${SANS}`;for(const z of L.zone){const a=Math.max(PL,X(z.at)),b=Math.min(w,X(z.end));if(b<=a)continue;c.fillStyle=tint(z.k);c.fillRect(a,0,b-a-1,19);const t=z.k?keyName(z.k):'Chord names by computer, not checked',s=z.k?sign(z.k[0].toUpperCase()+z.k.slice(1))+(/[a-g]/.test(z.k[0])?' minor':''):'By computer',W_=c.measureText(t).width;c.fillStyle='#182e2b';if(b-a>W_+14)c.fillText(t,a+7,14);else if(b-a>c.measureText(s).width+8)c.fillText(s,a+4,14)}
+ c.font=`600 ${small?12:13}px ${SANS}`;for(const z of L.zone){const a=Math.max(PL,X(z.at)),b=Math.min(w,X(z.end));if(b<=a)continue;c.fillStyle=tint(z.k);c.fillRect(a,0,b-a-1,19);const t=z.k?keyName(z.k):'Chord names by computer, not checked',s=z.k==='-'?'No key':z.k?sign(z.k[0].toUpperCase()+z.k.slice(1))+(/[a-g]/.test(z.k[0])?' minor':''):'By computer',W_=c.measureText(t).width;c.fillStyle='#182e2b';if(b-a>W_+14)c.fillText(t,a+7,14);else if(b-a>c.measureText(s).width+8)c.fillText(s,a+4,14)}
  // the chords: where names would run into each other, the longer lasting ones stay. The one that sounds is always there
  const f=small?18:21,t0=g.timeAt(PL-40),t1=g.timeAt(w+20),vis=[];let i=Math.max(0,(find(t0)?.i??0));for(;i<L.all.length&&L.all[i].at<t1;i++)if(L.all[i].x)vis.push(L.all[i])
  c.font=`${f}px ${SERIF}`;const taken=[],y=small?35:39,fits=(a,b)=>taken.every(([p,q])=>b<p||a>q),rank=o=>(o===now?1e6:0)+(o.r?.endsWith('~')?-1e3:0)+(o.end-o.at)
@@ -59,7 +64,7 @@ function draw(v){
  }
  c.restore();if(PL>110){c.fillStyle='#4c5a54';c.font=`600 14px ${SANS}`;c.fillText('Key',14,14);c.fillText('Chord',14,y-1)}
  c.fillStyle='#182e2b1f';c.fillRect(0,h-1,w,1)
- if(card!==null&&P.s.on&&now&&now.i!==card&&now.x)shut_()
+ if(card!==null&&P.s.on&&card>=0&&now&&now.i!==card&&now.x)shut_()
 }
 /* ---------- the card of one chord */
 let card=null
@@ -79,19 +84,24 @@ function open(o,x){
  const step=(d,t,n)=>{const p=near(o,d);return`<button class="round" data-step="${d}" aria-label="${t}"${p?'':' disabled'}>${n}</button>`}
  el.innerHTML=`<div class="ch"><h3>${o.s}</h3><p>${word(c.r)} ${LONG[c.k]}<small>${no?`Bar ${no}, `:''}beat ${Math.floor(o.t)}</small></p>${step(-1,'The chord before',BACK)}${step(1,'The next chord',NEXT)}</div>${k.svg}`
  +(o.r?`<p class="job"><b>${roman(o.r)}</b><span><strong>${keyName(o.key)}</strong> ${job(o.r,o.key,c)}</span></p>`:'')+(o.say?`<p class="why">${o.say}</p>`:'')
- +`<div class="ga"><button class="pill hot" data-strike>${PLAY}Hear the chord</button><button class="pill" data-from>${PLAY}Play from here</button></div><p class="fine">${o.hand?'Read by hand from the full score. A chord can have more than one fair name.':'Named by computer from the notes and not checked. In the prelude it agrees with our own reading most of the time, not always.'}</p>`
+ +`<div class="ga"><button class="pill hot" data-strike>${PLAY}Hear the chord</button><button class="pill" data-from>${PLAY}Play from here</button></div><p class="fine">${o.hand?'Read by hand from the full score. A chord can have more than one fair name.':'Named by computer from the notes and not checked. Where we have read the chords ourselves, it agrees most of the time, not always.'}</p>`
  gloss(el);el.hidden=false;const w=el.offsetWidth,g=inner;g.view();const px=x??g.xAt(o.at);el.style.left=Math.max(12,Math.min(innerWidth-w-12,px-w/2))+'px';el.style.top=Math.min(lane+H_()+8,innerHeight-el.offsetHeight-12)+'px';seen='';inner.need()
+}
+function passage(p,x){ // what is said about these bars, over the music: while words are sung the panel shows the words
+ const el=$('chord'),no=b=>P.act?P.act.num(b-1):b;shutCard();card=-1;el.o=null;el.innerHTML=`<div class="ch"><h4>${p[1]}<small>Bars ${no(p[0])} to ${no(p[3])}</small></h4></div><p class="say">${p[2]}</p>`
+ gloss(el);el.hidden=false;const w=el.offsetWidth;el.style.left=Math.max(12,Math.min(innerWidth-w-12,x-w/2))+'px';el.style.top=Math.min(lane+H_()+8,innerHeight-el.offsetHeight-12)+'px'
 }
 function shut_(){card=null;const el=$('chord');if(el)el.hidden=true}
 function go(o){const K=P.s.core;if(P.s.on||K.loading)P.s.stop();K.pos=o.at+.001;regroup();P.act?.ready(K.pos).then(()=>P.s.stage.need()).catch(lost);inner.need();open(o,innerWidth*.38);strike(o)}
 function tap([x,y]){
  if(!live()||cv.hidden)return false;if(card!==null)shut_();if(y<lane||y>lane+H_())return false
+ if(y<lane+20){inner.view();const p=says(P.s.core.barAt(inner.timeAt(x))+P.s.core.first);if(p){passage(p,x);return true}}
  const hit=boxes.find(b=>x>=b[0]&&x<=b[1]);let o=hit?.[2];if(!o){inner.view();o=find(inner.timeAt(x));if(!o?.x){hint(o?.c==='.'?'Nothing sounds here.':'There is no full chord to name here.',2600);return true}}
  if(P.s.on||P.s.core.loading)P.s.stop();open(o,x);learned('chord');return true
 }
-function set(v){on=v;mem.set('chords',v?'1':'0');shut_();seen='';lastSaid='';if(v&&P?.s){P.s.core.warm().catch(()=>{});if(has())hint('Tap a chord to see its notes and what it does.',4200)};if(P?.s){P.s.stage.arrange();if(!wide)P.s.stage.focus(P.s.core.pos,350);else P.s.stage.need()}tools();say();if(open_)extra()}
+function set(v){on=v;mem.set('chords',v?'1':'0');shut_();seen='';lastSaid='';if(v&&P?.s){P.s.core.warm().catch(()=>{});if(has())hint('Tap a chord or a key to read about it.',4200)};if(P?.s){P.s.stage.arrange();if(!wide)P.s.stage.focus(P.s.core.pos,350);else P.s.stage.need()}tools();say();if(open_)extra()}
 // what is said about the harmony of this passage: [first bar, title, text, last bar]
-function says(bar){if(!live()||!L.says.length||bar>L.top)return null;const i=L.says.findLastIndex(p=>p[0]<=bar),p=L.says[i];return p&&[...p,(L.says[i+1]?.[0]??L.top+1)-1]}
+function says(bar){return live()&&L.says.findLast(p=>p[0]<=bar&&bar<=p[3])||null}
 function hands(){
  const el=$('chord');el.onclick=e=>{if(e.target.closest('.g'))return;const b=e.target.closest('button');if(!b)return;const o=el.o;if(b.dataset.step)go(near(o,+b.dataset.step));else if('strike'in b.dataset)strike(o);else if('from'in b.dataset){shut_();P.s.core.pos=o.at+.001;regroup();if(wide)dive(0);go_()}}
  document.addEventListener('pointerdown',e=>{if(card!==null&&!e.target.closest('#chord,#gloss,#cv'))shut_()},true)
