@@ -1,0 +1,2324 @@
+# Act II, the last scene: Parsifal turns Kundry away, she curses him, Klingsor throws the spear, the castle falls. To the end of the act.
+# Source: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406), printed pages 189-201.
+# Read by eye from the scan (archive.org parsifaleinbhn00wage and the same scan as PDF). Bars count from the first bar of page 189 = 1.
+# Format: METHOD.md. Tenor (Parsifal) is entered as it sounds, an octave below the print.
+# G1 (bars 224-227) = the thunder machine on the stage, printed on a staff of its own as a trilled C.
+S 189 1 1 4
+S 189 2 5 10
+S 189 3 11 17
+S 189 4 18 24
+S 190 1 25 30
+S 190 2 31 34
+S 190 3 35 38
+S 190 4 39 45
+S 190 5 46 51
+S 191 1 52 56
+S 191 2 57 61
+S 191 3 62 66
+S 191 4 67 71
+S 192 1 72 76
+S 192 2 77 80
+S 192 3 81 86
+S 192 4 87 94
+S 193 1 95 100
+S 193 2 101 104
+S 193 3 105 108
+S 193 4 109 115
+S 194 1 116 118
+S 194 2 119 122
+S 194 3 123 126
+S 194 4 127 130
+S 195 1 131 136
+S 195 2 137 140
+S 195 3 141 145
+S 195 4 146 151
+S 196 1 152 157
+S 196 2 158 162
+S 196 3 163 167
+S 196 4 168 172
+S 197 1 173 176
+S 197 2 177 180
+S 197 3 181 185
+S 197 4 186 190
+S 198 1 191 195
+S 198 2 196 200
+S 198 3 201 205
+S 198 4 206 210
+S 199 1 211 214
+S 199 2 215 217
+S 199 3 218 222
+S 199 4 223 226
+S 200 1 227 230
+S 200 2 231 233
+S 200 3 234 236
+S 200 4 237 242
+S 201 1 243 249
+S 201 2 250 253
+S 201 3 254 256
+S 201 4 257 259
+T 1 4/4
+T 41 3/4
+T 48 4/4
+T 61 3/4
+T 77 4/4
+T 159 3/4
+T 206 4/4
+K 1 -3
+K 77 0
+K 84 -3
+K 113 2
+K 159 -1
+K 206 0
+K 213 2
+N kun soprano A3 B5 | Kundry
+N par tenor C3 A4 | Parsifal
+N kli bass E2 F4 | Klingsor
+W 14 0 Immer im Zeitmaass bewegt.
+W 14 0 Immer leidenschaftlich.
+W 41 0 quarter = quarter
+W 61 0 Lebhaft.
+W 79 1 Nicht zögern.
+W 84 0 Breit.
+W 94 0 Lebhaft.
+W 144 1 ritenuto
+W 145 0 a tempo
+W 149 0 Etwas dehnend.
+W 150 0 Zurückhaltend.
+W 155 0 (Langsam.)
+W 156 2 (Wieder schnell.)
+W 159 0 quarter = quarter
+W 195 0 Etwas breiter.
+W 213 0 Etwas zurückhaltend.
+W 226 0 Wieder ganz lebhaft.
+W 247 0 rallent.
+W 249 2 accel.
+W 250 0 a tempo.
+W 255 0 rallent.
+M 1 1/3 R1 wedge
+M 1 2/3 R1 wedge
+M 1 4/3 R1 wedge
+M 1 5/3 R1 wedge
+M 1 7/3 R1 wedge
+M 1 8/3 R1 wedge
+M 1 10/3 R1 wedge
+M 1 11/3 R1 wedge
+V par 1 | 0+1:F4=mir 1+.5:r 1.5+.5:Eb4=für 2+1:F4=ei- 3+1:G4=ne
+R1 1 | 0+1%:r,F4,F4 1+1%:r,Eb4,Eb4 2+1%:r,F4,F4 3+1%:r,G4,G4
+L1 1 | 0+1%:F4,r,r 1+1%:Eb4,r,r 2+1%:F4,r,r 3+1%:G4,r,r
+M 2 0 U f
+M 2 0 L f
+M 2 1 D1 ^
+M 2 3 U <
+M 2 3 D1 slur 3 0
+M 2 3.75 U !
+V par 2 | 0+2:Ab4=Stun- 2+1:Ab3=de 3+.5:r 3.5+.5:Ab3=Ver-
+R1 2 | 0+2:Ab3,D4,Ab4 2+.5:~Ab3,D4,Ab4 2.5+1.5:r
+D1 2 | 0+1:r 1+2:C4 3+1%:^C4,Bb3,Ab3,G3,F3,Eb3
+L1 2 | 0+2:G2,C3,F3 2+.5:~G2,C3,F3 2.5+1.5:r
+M 3 0 U p
+M 3 0 L p
+M 3 0 U1 slur 4 2
+M 3 0 L1 slur 4 0
+M 3 1/3 D1 wedge
+M 3 4/3 D1 wedge
+M 3 3.5 D1 wedge
+V par 3 | 0+1.5:Ab3=ges- 1.5+.5:Ab3=sen's 2+1:Ab3=mei- 3+1:F3=ner
+U1 3 | 0+3:Ab3 3+1:F3
+D1 3 | 0+1%:D3,D3,D3 1+1%:^D3,D3,D3 2+.5:~D3 2.5+1:D3 3.5+.5:D3
+L1 3 | 0+3.5:C3 3.5+.5:B2
+S1 3 | 0+4:G2
+M 4 0 D1 wedge
+M 4 1/3 D1 wedge
+M 4 4/3 D1 wedge
+M 4 5/3 D1 wedge
+M 4 2.5 D1 wedge
+M 4 3 D1 wedge
+V par 4 | 0+2:Bb3=Sen- 2+1:Eb3=dung 3+1:r
+U1 4 | 0+2:Bb3 2+2:Eb3
+D1 4 | 0+1%:Eb3,Eb3,Eb3 1+1%:^Eb3,Eb3,Eb3 2+.5:r 2.5+.5:Eb3 3+1%:Eb3,Eb3
+L1 4 | 0+4:^G2,Bb2
+M 5 0 U1 slur 6 0
+M 5 0 L >
+M 5 1/3 D1 wedge
+M 5 4/3 D1 wedge
+M 5 2.5 D1 slur 5 3.5
+M 5 2.5 L !
+V par 5 | 0+.5:r .5+.5:C4=in 1+.5:C4=dei- 1.5+.5:C4=nes 2+1.5:C4=Arm's 3.5+.5:F3=Um-
+U1 5 | 0+3:C4 3+1:F3
+D1 5 | 0+1%:^Eb3,Eb3,Eb3 1+1%:^Eb3,Eb3,Eb3 2+.5:~Eb3 2.5+1:Eb3 3.5+.5:D3
+L1 5 | 0+4:F2,Ab2
+M 6 0 L pp trem.
+M 6 1 D1 slur 8 0
+V par 6 | 0+1:Ab3=fan- 1+1:Db3=gen! 2+2:r
+U1 6 | 0+3:Ab3 3+1:Ab3,Db4,F4
+D1 6 | 0+1:r 1+2:F3,Db4
+L1 6 | 0+2*12:F2&Ab2,Db3 2+2*12:F2&Ab2,Db3
+M 7 3 U <
+M 7 3 L <
+V par 7 | 0+3:r 3+1:A3=Auch
+R1 7 | 0+1:~Ab3,Db4,F4 1+2:Db4,F4,Ab4 3+1:Db4,F4,A4
+L1 7 | 0+2*12:F2&Ab2,Db3 2+2*12:F2&Db3,F3
+M 8 0 U1 slur 9 0
+M 8 3.5 U !
+M 8 3.5 L !
+V par 8 | 0+1.5:Bb3=dir 1.5+.5:Bb3=bin 2+1:C4=ich 3+1:Db4=zum
+U1 8 | 0+2:Bb4 2+1:C5 3+1:Db5
+R1 8 | 0+4:C4,Gb4
+L1 8 | 0+2*12:Eb2,Eb3 2+2*12:Eb2,Eb3
+M 9 0 U >
+M 9 0 L >
+M 9 0 R1 slur 10 0
+M 9 2 U !
+M 9 3 L !
+V par 9 | 0+3:D4=Heil 3+1:F#3=ge-
+U1 9 | 0+2:D5 2+.5:~D5 2.5+1.5:r
+R1 9 | 0+4:C4,F#4,A4
+L1 9 | 0+2*12:D2,D3 2+2*12:D2,D3
+M 10 0 U p
+M 10 0 L p
+M 10 2.5 U1 tenuto
+V par 10 | 0+1:G3=sandt, 1+1:r 2+2:G3=bleibst
+U1 10 | 0+2:G4 2+.5:~G4 2.5+1:G4 3.5+.5:G4
+R1 10 | 0+4:Bb3,E4
+L1 10 | 0+2*12:C#2,C#3 2+2:C#2,^C#3
+M 11 2 U <
+M 11 2 L <
+M 11 3.5 U !
+M 11 3.5 L !
+V par 11 | 0+1:G3=~ 1+2:G3=du 3+1:G3=dem
+U1 11 | 0+2:~G4 2+2:G4
+R1 11 | 0+4:A3,Eb4
+L1 11 | 0+2*8:C2,C3 2+2*12:C2,C3
+M 12 0 U >
+M 12 0 L >
+M 12 3 U !
+M 12 3 L !
+V par 12 | 0+1.5:Ab3=Seh- 1.5+.5:Eb4=nen 2+1.5:D4=ab- 3.5+.5:Ab3=ge-
+R1 12 | 0+2:Ab3,Eb4,Ab4 2+1:D4,F4,^Ab4 3+.5:~D4,F4,Ab4 3.5+.5:r
+L1 12 | 0+2:B1,B2 2+1:C2,C3 3+.5:~C2,C3 3.5+.5:r
+M 13 1 U p
+M 13 1 U <
+M 13 3.5 U !
+V par 13 | 0+1:G3=wandt. 1+2:r 3+1:G3=Die
+R1 13 | 0+1:r 1+1*4:G3,G4 2+2*8:G3,G4
+L1 13 | 0+4:r
+M 14 0 U fp
+M 14 0 L fp
+V par 14 | 0+2:Bb3=La- 2+2:Ab3=bung,
+R1 14 | 0+2*8:Eb4&Bb4,Bb3 2+1*4:Eb4&Ab4,Ab3 3+1%:Eb4&Ab4,Ab3,D4&Ab4,Ab3
+L1 14 | 0+4:Cb2,Cb3
+V par 15 | 0+1:G3=die 1+1:Bb3=dein 2+1.5:Db4=Lei- 3.5+.5:Eb4=den
+R1 15 | 0+2*8:Db4&E4&G4,G3 2+2*8:Db4&E4&G4,G3
+L1 15 | 0+4:Bb1,Bb2
+M 16 2 L <
+M 16 3.5 L !
+V par 16 | 0+2:E4=en- 2+1:G3=det, 3+1:r
+R1 16 | 0+2*8:Db4&E4,G3 2+1*4:Db4&E4,G3 3+1*4:Db4&E4,Ab3
+L1 16 | 0+3:A1,A2 3+1:Ab1,Ab2
+M 17 0 U >
+M 17 0 R1 accent
+M 17 0 L1 accent
+M 17 2.5 U !
+V par 17 | 0+1:r 1+1:E4=beut 2+1:Db4=nicht 3+1:Bb3=der
+R1 17 | 0+2*8:Bb3&Db4&E4,E3 2+.5:^E3,Bb3,Db4,E4 2.5+1.5:r
+L1 17 | 0+2:G1,G2 2+.5:~G1,G2 2.5+1.5:r
+V par 18 | 0+1:G3=Quell, 1+1:Gb3=aus 2+1:F3=dem 3+1:E3=es
+R1 18 | 0+4:r
+L1 18 | 0+4:r
+M 19 1 L <
+M 19 3.5 L !
+V par 19 | 0+2:C4=fliesst; 2+1:r 3+1:C4=das
+A1 19 | 0+1:r 1+1*4:C3,C4 2+2*8:C3,C4
+M 20 0 U mf
+M 20 0 U >
+M 20 0 L1 accent
+M 20 3.5 U !
+V par 20 | 0+2:Eb4=Heil 2+2:Db4=wird
+R1 20 | 0+2*8:Ab3&Eb4,Fb3 2+2*8:Ab3&Db4,Fb3
+L1 20 | 0+4:Fb2
+M 21 0 L p
+V par 21 | 0+1:Db4=nim- 1+1:Cb4=mer 2+1.5:Bbb3=dir 3.5+.5:Ab3=ge-
+R1 21 | 0+2*8:Bbb3&Db4,Gb3 2+2*8:Bbb3&Db4,Gb3
+L1 21 | 0+4:Eb2,Eb3
+M 22 1 U p
+M 22 1 L p
+M 22 1 L1 slur 23 0
+M 22 1 D1 slur 23 0
+M 22 3 U <
+M 22 3 L <
+V par 22 | 0+2:Ab3=spen- 2+1:Gb3=det, 3+1:r
+U1 22 | 0+1:r 1+3:Bbb3,Gb4
+D1 22 | 0+1:r 1+2:C4 3+1:Db4
+L1 22 | 0+1:r 1+2:Ebb2,Ebb3 3+1:Db2,Db3
+M 23 0 D1 slur 23 2
+M 23 2 U !
+M 23 2 L !
+V par 23 | 0+1:r 1+1:Gb3=eh' 2+1.5:Bbb3=je- 3.5+.5:Db4=ner
+U1 23 | 0+4:Bbb3,^Gb4
+D1 23 | 0+2:D4 2+2:Eb4
+L1 23 | 0+4:Cb3
+S1 23 | 0+2:Cb2 2+.5:~Cb2 2.5+1.5:r
+M 24 0 U p
+M 24 0 L p
+V par 24 | 0+1.5:Eb3=Quell 1.5+.5:Eb3=sich 2+1.5:Fb3=dir 3.5+.5:Bb3=nicht
+R1 24 | 0+1:Db4,G4 1+1:r 2+1:Db4,Bb4 3+1:r
+L1 24 | 0+1:Bb2,Eb3 1+1:r 2+1:Ab2,Fb3 3+1:r
+M 25 1 U p
+V par 25 | 0+2:Bb3=schliesst. 2+2:r
+R1 25 | 0+1:r 1+1*4:Eb4,Eb3 2+2*8:Eb4,Eb3
+D1 25 | 0+1:r 1+1:Bb3,Db4 2+2:r
+L1 25 | 0+1:r 1+1:G2 2+2:r
+M 26 0 L <
+M 26 3 L cresc.
+M 26 3.5 L !
+V par 26 | 0+3:r 3+1:Eb3=Ein
+A1 26 | 0+1*4:Eb3,Eb4 1+1*4:Eb3,Eb4 2+2*8:Eb3,Eb4
+M 27 0 U fp
+M 27 0 L fp
+M 27 0 R1 slur 28 0
+M 27 0 I1 slur 28 0
+V par 27 | 0+3:Db4=And'- 3+1:C4=res
+R1 27 | 0+3:Db4,Bbb4,Db5 3+1:C4,Ab4,C5
+I1 27 | 0+4:Gb4
+L1 27 | 0+2*8:Eb2,Eb3 2+1*4:Eb2,Eb3 3+1:Eb2
+M 28 0 U p
+M 28 1/3 L1 slur 28 3.5
+M 28 2 U <
+M 28 2 L <
+M 28 3.5 U !
+M 28 3.5 L !
+V par 28 | 0+2:B3=ist's, 2+1:r 3+1:G3=ein
+R1 28 | 0+2:G4,B4 2+.5:~G4,B4 2.5+1:G4,B4 3.5+.5:D4,G4,Bb4,D5
+D1 28 | 0+1:B3
+L1 28 | 0+1%:r,E3,B2 1+1%:E3,G3,E3 2+1%:G3,B3,G3 3+1%:^G3&B3,Bb3
+S1 28 | 0+4:E2
+M 29 0 U fp
+M 29 0 L fp
+M 29 0 R1 slur 30 2
+V par 29 | 0+3:D4=And'- 3+1:C#4=res,
+R1 29 | 0+3:D4,Bb4,D5 3+1:C#4,A4,C#5
+I1 29 | 0+4:G4
+L1 29 | 0+2*8:E2,E3 2+1*4:E2,E3 3+1:E2
+M 30 0 U più p
+V par 30 | 0+1:C4=ach! 1+.5:r 1.5+.5:C4=nach 2+1:Cb4=dem 3+1:Fb4=ich
+R1 30 | 0+2:C4,Ab4,C5 2+2:Cb4,Fb4,Cb5
+L1 30 | 0+2*8:F2,F3 2+2*8:Ab2,Ab3
+M 31 0 L1 slur 31 2
+M 31 1 U1 slur 31 3
+M 31 2 L1 slur 31 3.5
+M 31 2 L più p
+V par 31 | 0+1:Eb4=jam- 1+1:Bb3=mernd 2+2:Cb4=schmach-
+U1 31 | 0+1:r 1+1:Bb4 2+1:r 3+1:Cb5
+D1 31 | 0+2*8:Gb4,Eb4 2+2*8:D4&F4,Cb4
+L1 31 | 0+2:Bb2,Bb3 2+1.5:Bb3 3.5+.5:Ab3
+M 32 0 U più p
+M 32 0 L1 slur 32 1.5
+M 32 1 U1 slur 32 3
+M 32 2 L <
+M 32 2 L1 wedge
+M 32 7/3 L1 wedge
+M 32 3 U <
+M 32 10/3 L1 wedge
+M 32 11/3 L1 wedge
+M 32 3.75 U !
+M 32 3.75 L !
+V par 32 | 0+1:Cb4=~ 1+1:D3=ten 2+2:F3=sah,
+U1 32 | 0+1:r 1+1:Cb5 2+1:r 3+1:Ab4
+D1 32 | 0+2*8:D4&Ab4,Cb4 2+1%:F4&Ab4,Cb4,F4,Cb4 3+1%:F4&Ab4,C4,F4,Db4
+L1 32 | 0+1.5:Gb3 1.5+.5:F3 2+1%:Eb3,D3,Db3 3+1%:^Db3,C3,Cb3
+M 33 0 U p
+M 33 0 L p
+M 33 0 L <
+M 33 0 L1 slur 33 2
+M 33 1 U <
+M 33 1 U1 slur 33 2
+M 33 1.75 L !
+M 33 2 U !
+M 33 2 U >
+M 33 2 L >
+M 33 3 U !
+M 33 3 L !
+V par 33 | 0+1:r 1+1:Ab3=die 2+1.5:Bbb3=Brü- 3.5+.5:Bbb3=der
+U1 33 | 0+1:r 1+1:Ab3,Ab4 2+1:A3,A4 3+.5:~A3,A4 3.5+.5:r
+D1 33 | 0+1*4:Db4,E4 1+1*4:Db4,E4 2+1*4:Db4,F4 3+1*4:Db4,F4
+L1 33 | 0+2:Bb2,E3 2+1:A2,F3 3+.5:~A2,F3 3.5+.5:r
+M 34 0 U p
+M 34 0 L1 slur 34 2
+M 34 1 U1 slur 35 1
+M 34 2 L <
+M 34 3 U <
+M 34 4 U !
+M 34 4 L !
+V par 34 | 0+1:Ab3=dort, 1+.5:r 1.5+.5:Ab3=in 2+1.5:A3=grau- 3.5+.5:A3=sen
+U1 34 | 0+1:r 1+1:Ab3,Ab4 2+1:r 3+1:A3,A4
+D1 34 | 0+1*4:Db4,E4 1+1*4:Db4,E4 2+1*4:Db4,F4 3+1*4:Db4,F4
+L1 34 | 0+2:Bb2,E3 2+2:A2,F3
+M 35 0 U >
+M 35 0 L >
+M 35 0 U1 accent
+M 35 0 L1 accent
+M 35 1.5 U !
+M 35 1.5 L !
+M 35 2 U p
+M 35 2 L p
+M 35 2 L1 slur 36 0
+M 35 2.5 L <
+M 35 3 U <
+M 35 3 U1 slur 37 1.5
+M 35 4 U !
+M 35 4 L !
+V par 35 | 0+1:Cb4=Nö- 1+.5:Bb3=then, 1.5+.5:Bb3=den 2+1.5:Cb4=Leib 3.5+.5:Cb4=sich
+U1 35 | 0+1:Cb4,Cb5 1+1:Bb3,Bb4 2+1:r 3+1:Cb4,Cb5
+D1 35 | 0+1*4:Db4,Fb4 1+1*4:Db4,Fb4 2+1*4:Db4,F4 3+1*4:Db4,F4
+L1 35 | 0+2:Ab2,Fb3 2+2:G2,F3
+M 36 0 U >
+M 36 0 L >
+M 36 1 U !
+M 36 1.5 L !
+M 36 2 L1 slur 37 0
+M 36 3 U cresc.
+M 36 3 L cresc.
+V par 36 | 0+1.5:Bb3=quä- 1.5+.5:Bb3=len 2+1:r 3+.5:B3=und 3.5+.5:B3=er-
+U1 36 | 0+1:r 1+1:Bb3,Bb4 2+1:r 3+1:B3,B4
+D1 36 | 0+1*4:Db4,Fb4 1+1*4:Db4,Fb4 2+1*4:D4,F4 3+1*4:D4,F4
+L1 36 | 0+2:Ab2,Fb3 2+2:G2,F3
+M 37 0 L f
+M 37 2 U1 slur 37 3.75
+V par 37 | 0+1.5:D4=töd- 1.5+.5:C#4=ten. 2+2:r
+# bar 37, beat 3, upper staff: the triplet of eighths C, B, A sharp has no 3 in print
+U1 37 | 0+1.5:D5 1.5+.5:C#5 2+1%:C5,B4,A#4 3+1%:G4,E4,C#4,C4
+D1 37 | 0+2:E4,A#4
+I1 37 | 0+4:G4
+L1 37 | 0+2*8:F#2&E3,G3 2+2*8:F#2&E3,G3
+M 38 0 U1 slur 38 2
+M 38 1 U dim.
+M 38 1 L dim.
+V par 38 | 0+1:r 1+1:B3=Doch 2+1:Bb3=wer 3+1:Bb3=er-
+U1 38 | 0+2:B3 2+2:A#3
+R1 38 | 0+4:G3
+L1 38 | 0+4:F#2,C#3,E3
+M 39 0 U p
+M 39 0 L p
+V par 39 | 0+1:Bb3=kennt 1+1:D4=ihn 2+1.5:F4=klar 3.5+.5:Bb3=und
+R1 39 | 0+4:Ab3,^Bb3
+L1 39 | 0+4:F2,D3,F3
+M 40 0 U fp
+M 40 0 L fp
+M 40 3 U pp
+M 40 3 U1 slur 44 2
+V par 40 | 0+1:F#4=hell, 1+.5:r 1.5+.5:D#4=des 2+1:B3=einz'- 3+1:A3=gen
+R1 40 | 0+4:Gb3,Cb4,Eb4,Gb4
+U1 40 | 0+3:r 3+1:B4
+L1 40 | 0+4:Eb2,Eb3
+M 41 0 U pp
+M 41 0 L pp
+M 41 1 U dolce
+V par 41 | 0+3:G3=Hei-
+U1 41 | 0+1:G5 1+1:F#5 2+1:E5
+R1 41 | 0+3:G4,^B4
+L1 41 | 0+3:E3,B3,E4
+M 42 0 M1 slur 43 0
+M 42 1 M1 tenuto
+M 42 2 M1 tenuto
+V par 42 | 0+2:B3=_ 2+1:B3=les
+U1 42 | 0+2:D5 2+1:E5
+R1 42 | 0+3:G4,B4
+L1 42 | 0+3:G3,B3
+M1 42 | 0+1:G4 1+1:\F#4 2+1:E4
+V par 43 | 0+3:B3=wah-
+U1 43 | 0+1:F#5 1+1:E5 2+1:D5
+R1 43 | 0+3:F#4,B4
+L1 43 | 0+3:D3,B3,D4
+M 44 0 M1 slur 44 2
+M 44 1 M1 tenuto
+M 44 2 M1 tenuto
+V par 44 | 0+2:F#3=_ 2+1:A3=ren
+U1 44 | 0+2:C#5 2+1:D5
+R1 44 | 0+3:F#4,A4
+L1 44 | 0+3:F#3,A3
+M1 44 | 0+1:F#4 1+1:\E4 2+1:D4
+M 45 0 U molto cresc.
+M 45 0 R1 slur 46 0
+M 45 0 S1 slur 45 2
+M 45 1 L1 accent
+M 45 1 L1 slur 45 2
+M 45 2 R1 accent
+M 45 2 S1 accent
+V par 45 | 0+2:A3=Quell? 2+1:r
+R1 45 | 0+2:E4,A4,E5 2+1:Eb4,G4,A4,Eb5
+L1 45 | 0+1:r 1+1:C#4 2+1:C4
+S1 45 | 0+2:C#3,A3 2+1:C3
+M 46 0 U1 accent
+M 46 0 L1 accent
+M 46 0 L1 slur 46 2
+M 46 1 U1 slur 46 17/6
+M 46 1 D1 accent
+M 46 1 L1 accent
+M 46 2 L1 accent
+M 46 2.5 L1 accent
+V par 46 | 0+3:r
+U1 46 | 0+1:C5 1+.5:Bb4 1.5+.5:A4 2+.25:Ab4 2.25+.25:G4 2.5+.5%:F#4,Eb4,C4
+D1 46 | 0+1:Eb4,F#4 1+1:C4,Eb4
+L1 46 | 0+1:A2,A3 1+1:F#2,F#3 2+.5:Eb2,Eb3 2.5+.5:C2,C3
+M 47 0 U più f
+M 47 1 R1 slur 47 2.5
+M 47 1 L1 slur 47 2.5
+V par 47 | 0+3:r
+R1 47 | 0+1:A3 1+1.5:Ab3 2.5+.5:G3
+L1 47 | 0+1:A1,A2 1+1.5:Ab1,Ab2 2.5+.5:G1,G2
+M 48 0 R1 wedge
+M 48 1 U f
+M 48 2 L f
+M 48 2 L1 slur 48 3.5
+M 48 2.5 L <
+M 48 3.5 L !
+V par 48 | 0+.5:r .5+.5:F4=Oh, 1+3:F4=E-
+R1 48 | 0+1:G3 1+3:Bb4,Db5,F5
+L1 48 | 0+1:G1,G2 1+.5:~G1,G2 1.5+.5:r 2+1.5:G3,Bb3 3.5+.5:^G3,^Bb3,Db4,F4
+M 49 0 L f
+M 49 0 R1 ^
+M 49 0 L1 slur 50 0
+M 49 2 U dim.
+V par 49 | 0+2:F4=~ 2+1:E4=lend, 3+.5:E4=~ 3.5+.5:r
+R1 49 | 0+2*8:Db4&F4,Bb3 2+2*8:C4&E4,Bb3
+L1 49 | 0+4:G2,G3
+M 50 0 U p
+V par 50 | 0+1:r 1+.5:Eb4=al- 1.5+.5:Eb4=ler 2+1.5:Cb4=Ret- 3.5+.5:Ab3=tung
+R1 50 | 0+2:Cb4,Eb4 2+.5:~Cb4,Eb4 2.5+1.5:r
+L1 50 | 0+2:Ab3 2+.5:~Ab3 2.5+1.5:r
+S1 50 | 0+1:Ab2 1+.5:~Ab2 1.5+.5:r
+M 51 1 U f
+M 51 2 L f
+M 51 2 L1 slur 51 3.5
+M 51 2.5 L <
+M 51 3.5 L !
+V par 51 | 0+1:G3=Flucht! 1+3:r
+R1 51 | 0+1:r 1+3:C5,Eb5,G5
+L1 51 | 0+2:r 2+1.5:A3,C4 3.5+.5:^A3,^C4,Eb4,G4
+M 52 0 R1 ^
+M 52 0 L f
+M 52 0 L1 slur 53 0
+M 52 2 U dim.
+V par 52 | 0+2:r 2+2:F#4=Oh,
+R1 52 | 0+2*8:Eb4&G4,C4 2+2*8:D4&F#4,C4
+L1 52 | 0+4:A2,A3
+M 53 0 U p
+V par 53 | 0+1.5:F4=Wel- 1.5+.5:F4=ten- 2+1.5:Db4=wahn's 3.5+.5:Bb3=Um-
+R1 53 | 0+2:Db4,F4 2+.5:~Db4,F4 2.5+1.5:r
+L1 53 | 0+2:Bb3 2+.5:~Bb3 2.5+1.5:r
+S1 53 | 0+1:Bb2 1+.5:~Bb2 1.5+.5:r
+M 54 0 L f
+M 54 0 S1 tenuto
+M 54 .5 M1 slur 54 1.5
+M 54 1 U fp
+M 54 1.5 M1 tenuto
+M 54 2 U p
+M 54 2 L p
+M 54 2 S1 tenuto
+M 54 2 M1 slur 54 3
+M 54 3 M1 tenuto
+V par 54 | 0+1:Bb3=nach- 1+1:A3=ten: 2+1:r 3+.5:r 3.5+.5:E4=in
+U1 54 | 0+1:r 1+1:D5,F5,A5 2+.5:~D5,F5,A5 2.5+.5:r 3+1:E5,G#5
+S1 54 | 0+2:B2 2+2:C3
+M1 54 | 0+.5:r .5+1:B3,D4 1.5+.5:F4,A4 2+1:/F4,A4 3+.5:\E4,G#4 3.5+.5:r
+M 55 0 S1 tenuto
+M 55 .5 M1 slur 55 1.5
+M 55 1 U cresc.
+M 55 1.5 L cresc.
+M 55 1.5 M1 tenuto
+M 55 2 S1 tenuto
+M 55 2 M1 slur 55 3
+M 55 3 M1 tenuto
+V par 55 | 0+1:E4=höch- 1+1:Eb4=sten 2+1:Eb4=Hei- 3+1:D4=les
+U1 55 | 0+.5:~E5,G#5 .5+.5:r 1+1:C5,Eb5,G5 2+.5:~C5,Eb5,G5 2.5+.5:r 3+1:D5,F#5
+S1 55 | 0+2:A2 2+2:Bb2
+M1 55 | 0+.5:r .5+1:A3,C4 1.5+.5:Eb4,G4 2+1:/Eb4,G4 3+.5:\D4,F#4 3.5+.5:r
+M 56 0 S1 tenuto
+M 56 .5 M1 slur 56 1.5
+M 56 2 S1 tenuto
+M 56 2 M1 slur 56 2.5
+M 56 2.5 U1 slur 56 3.5
+M 56 3 S1 tenuto
+M 56 3 M1 slur 56 3.5
+V par 56 | 0+1:D4=heis- 1+1:Db4=ser 2+.5:Db4=Sucht 2.5+1:C4=_ 3.5+.5:r
+U1 56 | 0+.5:~D5,F#5 .5+.5:r 1+1:Bb4,Db5,F5 2+.5:~Bb4,Db5,F5 2.5+1:C5,E5 3.5+.5:C4,E4
+S1 56 | 0+2:G2 2+1:Ab2 3+1:C3
+M1 56 | 0+.5:r .5+1:G3,Bb3 1.5+.5:Db4,F4 2+.5:/Db4,F4 2.5+.5:\C4,E4 3+.5:Ab3,C4 3.5+.5:E3
+M 57 0 U f
+M 57 0 L f
+V par 57 | 0+1:r 1+1:Cb4=nach 2+1:Cb4=der 3+1:Cb4=Ver-
+R1 57 | 0+4:Ab3,Cb4,Eb4
+L1 57 | 0+2*8:F1,F2 2+2*8:F1,F2
+M 58 0 U f
+M 58 0 L f
+M 58 0 L1 ^
+M 58 .5 R1 ^
+V par 58 | 0+4:Ab4=damm-
+R1 58 | 0+.5:r .5+.5:Cb5,Eb5,Bb5 1+1%:^Cb5&^Eb5&^Bb5,A5,Ab5,F5 2+1%:E5,Eb5,Cb5,Bb4 3+.5%:Ab4,F4 3.5+.5%:E4,Eb4,Cb4
+L1 58 | 0+4:F3,Ab3,Cb4,Eb4
+M 59 0 U f
+M 59 0 L p
+M 59 1.5 U p
+M 59 1.5 U1 tenuto
+M 59 2.5 U cresc.
+M 59 2.5 U1 tenuto
+M 59 3.5 U1 tenuto
+V par 59 | 0+2:Ab4=~ 2+2:Ab3=niss
+U1 59 | 0+1.5:Ab3 1.5+1:Cb4 2.5+1:D4 3.5+.5:Eb4
+R1 59 | 0+4:Ab3
+L1 59 | 0+2*8:F2&Cb3,F3 2+2*8:F2&Cb3,F3
+M 60 .5 R1 tenuto
+M 60 1.5 R1 tenuto
+M 60 2.5 R1 slur 60 23/6
+V par 60 | 0+3:Cb4=Quell 3+.5:r 3.5+.5:F4=zu
+R1 60 | 0+.5:~Ab3,Eb4 .5+1:Cb4,Eb4,Ab4 1.5+1:Eb4,Ab4,Cb5 2.5+.5:Ab4,Cb5,D5 3+.5:^Ab4,^Cb5,Eb5 3.5+.5%:F5,G5,Ab5
+L1 60 | 0+3*12:F2&Cb3,F3 3+.5:F2,Cb3,^F3 3.5+.5:r
+M 61 1 U ff
+M 61 1 L ff
+M 61 1 L1 slur 61 2.75
+M 61 2.5 U1 slur 62 0
+V par 61 | 0+1:F4=schmach- 1+1:Ab3=ten! 2+1:r
+U1 61 | 0+1:r 1+1:Ab5 2+.5:~Ab5 2.5+.5%:Ab5,Bb5,Ab5
+R1 61 | 0+1:r 1+2:Ab4,D5
+L1 61 | 0+1:r 1+1*4:F2&Bb2,F3 2+1*4:F3&Bb3,D4
+M 62 0 R1 slur 62 2
+M 62 0 L1 slur 62 2
+M 62 .5 U1 slur 62 1
+M 62 1.5 U1 slur 62 2
+M 62 2.5 U1 slur 62 17/6
+V kun 62 | 0+3:r
+U1 62 | 0+.5:G5 .5+.5%:G5,Ab5,G5 1+.5:F#5 1.5+.5%:F#5,G5,F#5 2+.5:F5 2.5+.5%:E5,D#5,E5
+R1 62 | 0+1:Ab4 1+1:A4 2+1:Ab4
+L1 62 | 0+1:B3,D4 1+1:C4,Eb4 2+1:Bb3,D4
+S1 62 | 0+3:F3
+M 63 0 R1 accent
+M 63 0 S1 accent
+M 63 0 L1 slur 63 2.75
+M 63 2 U dim.
+V kun 63 | 0+2:r 2+1:Db5=So
+R1 63 | 0+3:G4,Bb4,Db5,F5
+L1 63 | 0+1%:Eb2,Bb2,Db3 1+1%:G3,Bb3,Db4,G4 2+1%:Bb4,/Db5,G5,Bb5
+S1 63 | 0+3:Eb2
+M 64 0 U p
+M 64 0 L p
+V kun 64 | 0+1:Eb5=war 1+1:F5=es 2+1:G5=mein
+U1 64 | 0+2:^Db5,^G5,^Bb5,Eb6 2+.5:~Db5,G5,Bb5,Eb6 2.5+.5:r
+L1 64 | 0+2:Eb3,G3,Bb3,Db4 2+.5:~Eb3,G3,Bb3,Db4 2.5+.5:r
+M 65 0 U f
+M 65 0 L f
+M 65 0 L1 slur 65 5/3
+M 65 2.5 U1 slur 66 0
+V kun 65 | 0+3:Ab5=Kuss,
+U1 65 | 0+2:Ab5 2+.5:~Ab5 2.5+.5%:Ab5,Bb5,Ab5
+R1 65 | 0+2:Ab4,D5 2+1:Bb4,D5,F5
+L1 65 | 0+1%:Bb1,Bb2,F3 1+1%:Bb3,D4,F4 2+.5:r 2.5+.5:Bb3
+S1 65 | 0+2:Bb1
+M 66 0 R1 accent
+M 66 1 L1 accent
+M 66 2 L1 accent
+M 66 2.5 U1 slur 67 0
+V kun 66 | 0+2:r 2+1:G5=der
+U1 66 | 0+2:G5 2+.5:~G5 2.5+.5%:G5,Ab5,G5
+R1 66 | 0+3:Db5
+L1 66 | 0+1*4:Db4&E4,Bb3 1+1*4:Db4&F4,Bb3 2+1*4:Db4&G4,Bb3
+M 67 0 U p
+M 67 0 L p
+M 67 1 L1 slur 67 2
+M 67 1.5 U1 slur 67 2
+M 67 2.5 U1 slur 68 0
+V kun 67 | 0+2:Gb5=Welt- 2+1:F5=hell-
+U1 67 | 0+1:F#5 1+.5:~F#5 1.5+.5%:F#5,G5,F#5 2+.5:F5 2.5+.5%:F5,Gb5,F5
+L1 67 | 0+1*4:D4,Ab4 1+1:D4,^Ab4 2+1:Eb4,A4
+S1 67 | 0+3:Cb4
+M 68 0 T1 slur 68 2.5
+M 68 .5 U1 slur 68 1
+M 68 1.5 U1 slur 68 2
+M 68 2.5 U1 slur 68 17/6
+V kun 68 | 0+1:E5=sich- 1+1:Eb5=tig 2+1:D5=dich
+U1 68 | 0+.5:E5 .5+.5%:E5,F5,E5 1+.5:Eb5 1.5+.5%:Eb5,D5,Eb5 2+.5:D5 2.5+.5%:D5,C#5,D5
+L1 68 | 0+3:^Cb4,Ab4
+T1 68 | 0+1:D4 1+1:Eb4 2+1%:E4,F4
+M 69 0 U1 slur 70 2
+M 69 0 R1 slur 70 0
+M 69 0 L1 slur 69 2.5
+M 69 .5 L <
+M 69 1 U <
+M 69 2.75 U !
+M 69 2.75 L !
+V kun 69 | 0+1:F5=mach- 1+1:Bb4=te? 2+1:r
+U1 69 | 0+3:F5
+R1 69 | 0+2%:F5,E5,Eb5,D5 2+1%:C5,Cb5,Bb4
+L1 69 | 0+.5:D4,Ab4 .5+1:D4,Ab4 1.5+1:D4,F4,Ab4 2.5+.5:D4,F4,Ab4
+S1 69 | 0+3:Bb3
+M 70 0 U f
+M 70 0 R1 tr
+M 70 0 L f
+M 70 0 L1 slur 70 2
+M 70 0 S1 slur 70 2
+M 70 2 R1 slur 70 8/3
+V kun 70 | 0+2:r 2+1:Bb4=Mein
+U1 70 | 0+1:Fb5 1+1:Eb5 2+1:D5
+R1 70 | 0+2:Ab4 2+1%:Ab4,G4,Gb4
+L1 70 | 0+1:D4 1+1:Eb4 2+1:Fb4
+S1 70 | 0+2:Cb4 2+1:Bb3
+M 71 0 U p
+M 71 0 L p
+M 71 0 R1 slur 71 2
+M 71 0 L1 slur 71 1
+M 71 1 L1 slur 71 2
+M 71 2 U1 slur 71 8/3
+V kun 71 | 0+2:Eb5=vol- 2+1/3:Eb5=~ 7/3+1/3:Fb5=_ 8/3+1/3:Eb5=_
+U1 71 | 0+2:Eb5 2+1%:Eb5,Fb5,Eb5
+R1 71 | 0+1:^Gb4,Cb5 1+1:F4 2+1:Gb4
+L1 71 | 0+1:Gb2,Gb3 1+1%:Cb4,Db4,Cb4,Db4 2+1:Cb4
+T1 71 | 1+1:G3 2+1:Gb3
+M 72 0 R1 slur 72 2
+M 72 1 L1 slur 72 2
+M 72 2 U1 slur 73 0
+V kun 72 | 0+2:D5=_ 2+1/3:D5=les 7/3+1/3:Eb5=_ 8/3+1/3:D5=_
+U1 72 | 0+2:D5 2+1%:D5,Eb5,D5
+R1 72 | 0+1:F4,Cb5 1+1:E4 2+1:F4
+L1 72 | 0+1:Gb2,G3 1+1%:Cb4,Db4,Cb4,Db4 2+1:Cb4
+T1 72 | 1+1:Ab3 2+1:G3
+M 73 0 U dolce
+M 73 0 L1 slur 74 0
+V kun 73 | 0+3:Db5=Lie-
+U1 73 | 0+3:Db5
+R1 73 | 0+3:Fb4
+I1 73 | 0+1%:Fb4,Gb4,Ab4 1+1%:^Ab4,Bb4,Cb5 2+1%:^Cb5,C5,Db5
+L1 73 | 0+2:Gb2,Ab3 2+1:A3
+M 74 0 U <
+M 74 1 U !
+M 74 1 U <
+M 74 1 L <
+M 74 1 L1 slur 74 2
+M 74 2.75 U !
+M 74 2.75 L !
+V kun 74 | 0+1:Db5=~ 1+1:Eb5=bes 2+1:Fb5=Um-
+U1 74 | 0+1%:^Db5,C5,Db5 1+1%:Eb5,D5,Eb5 2+1%:Fb5,Eb5,Fb5
+R1 74 | 0+1:Ab4 1+1:r 2+1:Bb4
+L1 74 | 0+1:Bb3 1+1:Cb4,Gb4 2+1:Db4,Fb4
+S1 74 | 0+3:Gb3
+M 75 0 U dolce
+M 75 0 L dolce
+M 75 0 U1 slur 76 2.75
+M 75 .5 L1 slur 76 2.5
+V kun 75 | 0+2:Ab5=fan- 2+.5:Gb5=gen 2.5+.5:r
+U1 75 | 0+1%:Ab5,Bb5,Ab5,Bb5 1+1%:Ab5,Bb5,Ab5,Bb5 2+1%:Ab5,Gb5,Ab5,Gb5
+R1 75 | 0+3:Cb5,Eb5
+L1 75 | 0+.5:r .5+2.5%:Cb3,Eb3,Gb3,Cb4,Eb4
+S1 75 | 0+3:Gb2
+M 76 0 U cresc.
+V kun 76 | 0+1:Eb5=lässt 1+1:Cb5=dich 2+1:Ab4=dann
+U1 76 | 0+1%:Fb5,Eb5,Fb5,Eb5 1+1%:Db5,Cb5,Db5,Cb5 2+1%:Bb4,Ab4,Bb4,Ab4
+R1 76 | 0+3%:Gb4,Cb5,Eb4,Gb4,Cb4,Eb4
+S1 76 | 0+3:~Gb2
+M 77 0 U f
+M 77 0 L f
+M 77 0 U1 slur 77 .25
+M 77 .5 U1 slur 77 .75
+M 77 .5 L1 slur 77 3.5
+M 77 1 U1 slur 77 1.25
+M 77 1.5 U1 slur 77 1.75
+M 77 2 U1 slur 77 2.25
+M 77 2.5 U1 slur 77 2.75
+M 77 3 U1 slur 77 3.25
+M 77 3.5 U1 slur 77 3.75
+M 77 3.5 L1 wedge
+V kun 77 | 0+4:B5=Gott-
+U1 77 | 0+1%:B4,C#5,B4,E5 1+1%:G#5,A5,G#5,B5 2+1%:E6,F#6,E6,F#6 3+1%:G#6,A6,G#6,A6
+R1 77 | 0+1:E4,G#4 1+1:B4,E5 2+1:B5 3+1:B5,E6
+L1 77 | 0+.5:r .5+1:E3,G#3,B3 1.5+1:G#3,B3,E4 2.5+1:E4,G#4,B4 3.5+.5:G#4,B4,E5
+S1 77 | 0+4:E2
+M 78 0 R1 wedge
+M 78 0 L1 wedge
+M 78 .5 L1 slur 78 3.5
+M 78 1 U dim.
+V kun 78 | 0+1:B5=~ 1+2:B4=heit 3+1:G4=er-
+R1 78 | 0+.5:B5,E6,G6,B6 .5+2:r 2.5+1:B3,E4 3.5+.5:B3,E4
+L1 78 | 0+.5:E3,G3,B3,E4 .5+1:E3,G3,B3,E4 1.5+1:E3,G3,B3,E4 2.5+1:E3,G3 3.5+.5:E3,G3
+M 79 0 L p
+M 79 0 S1 slur 80 0
+M 79 .5 U p
+M 79 .5 U1 slur 79 1
+M 79 .5 L1 slur 79 3.5
+M 79 1 U sf
+M 79 2 U sf
+M 79 2 U <
+M 79 2 L <
+M 79 3 U1 stacc
+M 79 3.5 R1 stacc
+M 79 3.75 U !
+M 79 3.75 L !
+V kun 79 | 0+1:G4=lan- 1+1:A#3=gen. 2+2:r
+U1 79 | 0+.5:r .5+.5%:C#4,D#4,E4,F#4 1+2:G4 3+1:C#4
+R1 79 | 0+.5:~B3,E4 .5+1.5:r 2+1.5:B3 3.5+.5:A#3
+L1 79 | 0+.5:~E3,G3 .5+1:E3,G3 1.5+1:E3,G3 2.5+1:E3,G3 3.5+.5:E3,G3
+S1 79 | 0+4:F#2
+M 80 0 U p
+M 80 0 L p
+M 80 1 L1 tr
+V kun 80 | 0+1:r 1+1:A4=Die 2+1.5:D5=Welt 3.5+.5:D5=er-
+U1 80 | 0+3:A4 3+.5:~A4 3.5+.5:r
+R1 80 | 0+.5:A3,D4 .5+1:A3,D4 1.5+1:A3,D4 2.5+1:A3,D4 3.5+.5:A3,D4
+L1 80 | 0+.5:F#2,F#3 .5+.5:r 1+3:F#2 4+g:E2,F#2
+M 81 0 L p
+M 81 0 S1 slur 82 0
+M 81 .5 U1 slur 81 1
+M 81 1 U sf
+M 81 1.5 L <
+M 81 2 U sf
+M 81 2 U <
+M 81 3 U1 stacc
+M 81 3.5 R1 stacc
+M 81 3.75 U !
+M 81 3.75 L !
+V kun 81 | 0+3:D5=lö- 3+1:E4=se,
+U1 81 | 0+.5:r .5+.5%:E4,F#4,G4,A4 1+2:Bb4 3+1:E4
+R1 81 | 0+.5:Bb3,^D4,E4 .5+1.5:r 2+1.5:D4 3.5+.5:C#4
+L1 81 | 0+.5:r .5+1:E3,G3 1.5+1:E3,G3 2.5+1:E3,G3 3.5+.5:E3,G3
+S1 81 | 0+4:G2
+M 82 0 U p
+M 82 0 L p
+M 82 1 L1 tr Bb2
+V kun 82 | 0+1:r 1+1:C5=ist 2+1:C5=diess 3+1:F4=dein
+U1 82 | 0+3:C5 3+.5:~C5 3.5+.5:r
+R1 82 | 0+.5:C4,F4 .5+1:C4,F4 1.5+1:C4,F4 2.5+1:C4,F4 3.5+.5:C4,F4
+L1 82 | 0+.5:A2,F3 .5+.5:r 1+3:A2 4+g:G2,A2
+M 83 .5 U cresc.
+M 83 .5 U1 slur 83 1
+M 83 1 U sf
+M 83 2 U sf
+M 83 3 U1 stacc
+M 83 3 S1 accent
+M 83 3.5 R1 stacc
+V kun 83 | 0+3:D5=Amt: 3+1:r
+U1 83 | 0+.5:r .5+.5%:G4,A4,Bb4,C5 1+2:D5 3+1:G4
+R1 83 | 0+.5:D4,^F4,G4 .5+1.5:r 2+1.5:F4 3.5+.5:E4
+L1 83 | 0+.5:r .5+1:G3,Bb3 1.5+1:G3,Bb3 2.5+1:G3,Bb3 3.5+.5:G3,Bb3
+S1 83 | 0+3:Bb2 3+1:Bb2
+M 84 0 U f
+M 84 0 L f
+V kun 84 | 0+1:r 1+1:Ab4=schuf 2+1:Cb5=dich 3+1:Eb5=zum
+R1 84 | 0+4:Eb4,Ab4,Cb5,Eb5
+L1 84 | 0+4:Cb3,Eb3,Ab3,Cb4
+V kun 85 | 0+3:Ab5=Gott 3+1:Eb5=die
+R1 85 | 0+1:~Eb4,Ab4,Cb5,Eb5 1+3:r
+L1 85 | 0+1:~Cb3,Eb3,Ab3,Cb4 1+3:r
+M 86 0 U p
+M 86 0 L p
+V kun 86 | 0+4:Gb5=Stun-
+R1 86 | 0+4:G#4,B4,D5,F#5
+L1 86 | 0+4:E2,B2,E3
+V kun 87 | 0+1:Ab4=de, 1+2:r 3+1:D5=für
+R1 87 | 0+4:r
+L1 87 | 0+4:r
+M 88 0 U f
+M 88 0 L f
+M 88 0 U (Bl. u. Sait.)
+V kun 88 | 0+2:A5=sie 2+1:G5=lass' 3+1:Eb5=mich
+R1 88 | 0+2:G4,C5,A5 2+2:r
+L1 88 | 0+2:Eb2,C3,Eb3 2+2:r
+V kun 89 | 0+1:C5=e- 1+1:Bb4=wig 2+1.5:A4=dann 3.5+.5:G4=ver-
+R1 89 | 0+4:r
+L1 89 | 0+4:r
+M 90 1 U f
+M 90 1 U pizz.
+M 90 1 R1 stacc
+M 90 1 L1 stacc
+V kun 90 | 0+2:D4=dammt, 2+1:r 3+1:C#5=nie
+R1 90 | 0+1:r 1+1:D4 2+2:r
+L1 90 | 0+1:r 1+1:D2,D3 2+2:r
+V kun 91 | 0+1:C#5=~ 1+2:D5=hei- 3+.5:D5=~ 3.5+.5:Eb5=le
+R1 91 | 0+4:r
+L1 91 | 0+4:r
+M 92 3 kun dim.
+V kun 92 | 0+3:Eb5=mir 3+1:Ab4=die
+R1 92 | 0+4:r
+L1 92 | 0+4:r
+V kun 93 | 0+3:G4=Wun- 3+1:F#4=de!
+R1 93 | 0+4:r
+L1 93 | 0+4:r
+M 94 0 U f
+M 94 0 L f
+M 94 0 S1 ^
+M 94 0 U (Hr. Tromp.)
+M 94 .75 R1 wedge
+M 94 1 R1 ^
+M 94 1.5 L1 slur 94 2
+M 94 2.5 L1 wedge
+M 94 3 L1 wedge
+M 94 3.5 L1 wedge
+V kun 94 | 0+4:r
+V par 94 | 0+3:r 3+1:Bb3=Er-
+R1 94 | 0+.75:Bb3,Eb4,G4 .75+.25:Bb3,Eb4,G4 1+3:Eb4,G4,Bb4
+L1 94 | 0+1.5:r 1.5+.5%:Bb2,C3,D3 2+2%:Eb3,G3,Bb3,G3
+S1 94 | 0+4:Eb2,Eb3
+M 95 0 L p
+M 95 1 R1 wedge-3.5
+M 95 1 S1 wedge-5/3
+M 95 2 U <
+M 95 3.75 U !
+V par 95 | 0+4:Eb4=lö-
+R1 95 | 0+1:~Eb4,G4,Bb4 1+1%:G4,Eb4,G4 2+2%:Eb4&C5,F4&D5,G4&Eb5,A4&F5
+L1 95 | 0+2:D3,D4 2+2:C3,C4
+S1 95 | 0+1:r 1+1%:Bb3,G3,Bb3 2+1:G3 3+1:Eb3
+M 96 0 U fp
+M 96 0 L fp
+V par 96 | 0+2:Eb4=~ 2+1:Ab3=sung, 3+1:r
+R1 96 | 0+4:Ab4,C5,Eb5,F5
+L1 96 | 0+4:F3,Ab3,C4
+S1 96 | 0+3:Bb2 3+.5:~Bb2 3.5+.5:r
+M 97 0 L fp
+M 97 0 L (Saiten)
+M 97 0 L1 slur 98 0
+V par 97 | 0+1.5:Cb4=Frev- 1.5+.5:Ab3=le- 2+1:F3=rin, 3+1:r
+R1 97 | 0+1:^Ab4,Cb5,^Eb5,^F5 1+3:r
+L1 97 | 0+4:F3,Ab3,Cb4,Eb4
+M 98 0 U p
+M 98 0 L p
+V par 98 | 0+2:Bb3=biet' 2+1:C4=ich 3+1:D4=auch
+R1 98 | 0+1:D4 1+3:r
+L1 98 | 0+1:Bb1,Bb2,F3,Ab3 1+3:r
+M 99 0 U f
+M 99 0 U (Clar.)
+M 99 0 L f
+M 99 0 L (Hrn.)
+M 99 0 R1 wedge-5/3
+M 99 0 U1 slur 99 3
+M 99 0 L1 slur 99 3.5
+M 99 2.5 R1 tenuto
+M 99 3.5 R1 tenuto
+V par 99 | 0+2:Eb4=dir. 2+2:r
+U1 99 | 0+2:Eb5 2+1:D5 3+1:C#5
+R1 99 | 0+1%:G4,G4,G4 1+1%:G4,G4,G4 2+.5:~G4 2.5+1:G4 3.5+.5:G4
+L1 99 | 0+2:Db4 2+1:D4 3+.5:Eb4 3.5+.5:E4
+S1 99 | 0+4:Bb3
+M 100 0 U p
+M 100 0 U (Vl.)
+M 100 0 L p
+M 100 0 L (Br.)
+M 100 0 L1 slur 100 3.5
+M 100 1/3 R1 wedge
+M 100 2/3 R1 wedge
+M 100 1 R1 wedge
+M 100 1.5 U1 slur 100 2
+M 100 2.5 U1 slur 100 3
+V kun 100 | 0+2:Eb5=Lass 2+1:D5=mich 3+1:C#5=dich
+U1 100 | 0+1.5:Eb5 1.5+.5:Eb5 2+.5:D5 2.5+.5:D5 3+.5:C#5 3.5+.5:C#5
+R1 100 | 0+1%:^G4,G4,G4 1+.5:G4 1.5+.5:G4 2+.5:~G4 2.5+.5:G4 3+.5:~G4 3.5+.5:G4
+L1 100 | 0+2:Db4 2+1:D4 3+.5:Eb4 3.5+.5:E4
+S1 100 | 0+4:Bb3
+M 101 0 U cresc.
+M 101 0 U (Clar.)
+M 101 0 L (Clar.)
+M 101 0 U1 slur 101 3
+M 101 1/3 R1 wedge
+M 101 2/3 R1 wedge
+M 101 1 R1 wedge
+M 101 4/3 R1 wedge
+M 101 1.5 L1 slur 101 2
+M 101 2.5 L1 slur 101 3
+V kun 101 | 0+2:Eb5=Gött- 2+1:D5=li- 3+1:C#5=chen
+U1 101 | 0+2:Eb5 2+1:D5 3+1:C#5
+R1 101 | 0+1%:^G4,G4,G4 1+1%:G4,G4,G4 2+1%:^G4,G4,G4 3+1%:^G4,G4,G4
+L1 101 | 0+1.5:Db4 1.5+.5:Db4 2+.5:D4 2.5+.5:D4 3+.5:Eb4 3.5+.5:E4
+S1 101 | 0+4:B3
+M 102 0 U (Hob.)
+M 102 0 L1 wedge
+M 102 .5 R1 tenuto
+M 102 1.5 R1 slur 102 2
+M 102 2 L1 wedge
+M 102 3 R1 slur 102 10/3
+M 102 3.5 L1 wedge
+M 102 11/3 R1 wedge
+V kun 102 | 0+2:E5=lie- 2+1:A4=ben, 3+.5:r 3.5+.5:A4=Er-
+U1 102 | 0+4:A5
+R1 102 | 0+.5:C#5,E5 .5+1:A4 1.5+.5:Bb4 2+1%:Bb4,B4,C5 3+1%:C#5,D5,E5
+L1 102 | 0+.5:A3,C#4,E4,G4 .5+1:A3,C#4,E4,G4 1.5+.5:A3,C#4,E4,G4 2+.5:A2 2.5+1:A3,C#4,E4,G4 3.5+.5:A3,C#4,E4,G4
+M 103 0 U f
+M 103 0 U (Vl.)
+M 103 0 L f
+M 103 0 L (Fag. Hr.)
+M 103 0 R1 slur 103 2/3
+M 103 0 L1 accent
+M 103 1 L1 wedge
+M 103 4/3 L1 wedge
+M 103 1.5 R1 slur 103 11/3
+M 103 5/3 L1 wedge
+M 103 2 L1 accent
+M 103 3 L1 accent
+V kun 103 | 0+4:F5=lö-
+R1 103 | 0+1%:F5&A5,E6,D6 1+.5:~D6 1.5+.5:Bb5 2+1%:^Bb5,A5,F5 3+1%:D5,G#4,A4
+L1 103 | 0+1:D3,F3,A3,D4 1+1%:A3,D4,F4 2+1:A4 3+1:D3,F3,A3,D4
+M 104 0 U dim.
+M 104 0 R1 slur 104 5/3
+M 104 0 L1 tenuto
+M 104 1 L1 slur 104 3.5
+M 104 2 R1 slur 104 11/3
+V kun 104 | 0+2:F5=~ 2+2:F4=sung
+R1 104 | 0+1%:Bb4,G5,Gb5 1+1%:F5,A4,Bb4 2+1%:C5,Db5,Bb4 3+1%:A4,Ab4,G4
+L1 104 | 0+1:Db3,F3,Bb3,Db4 1+1%:F3,Bb3,Db4 2+1%:F4,Db4,Bb3 3+1%:F3,Db3
+M 105 0 U p
+M 105 0 L p
+V kun 105 | 0+1.5:Gb4=gab'st 1.5+.5:Gb4=du 2+1:F4=dann 3+1:E4=auch
+R1 105 | 0+1:Bb3,Db4,Gb4 1+3:r
+L1 105 | 0+1:Bb1,Bb2 1+3:r
+M 106 1 L (Saiten)
+M 106 1 L1 wedge-1.75
+W 106 1 cre-
+M 106 2 R1 wedge-3.75
+W 106 2.5 scen-
+W 106 3.75 do
+V kun 106 | 0+2:C5=mir. 2+2:r
+R1 106 | 0+2:r 2+1%:F3,G3,Ab3,Bb3 3+1%:C4,Db4,D4,E4
+L1 106 | 0+1:r 1+1%:C3,Db3,D3,E3 2+2:r
+M 107 0 U f
+M 107 0 U (Hr.)
+M 107 0 L f
+M 107 0 L (Bässe)
+M 107 0 R1 ^
+M 107 .75 R1 wedge
+M 107 1 R1 ^
+M 107 3 R1 wedge
+M 107 10/3 R1 wedge
+M 107 11/3 R1 wedge
+V par 107 | 0+2:F4=Lieb' 2+.5:r 2.5+1:F4=und 3.5+.5:F4=Er-
+# ? bar 107 R1: the natural is printed only before the lower A of the horn chord; the A at the top of the half-note chord is taken as natural too
+R1 107 | 0+.75:A3,Bb3,F4 .75+.25:A3,Bb3,F4 1+2:Bb3,F4,A4 3+1%:A3&C4&F4,F3&A3&C4,A3&C4&F4
+L1 107 | 0+2:D2,D3 2+1:Db2,Db3 3+1:C2,C3
+M 108 0 U fp
+M 108 0 L fp
+M 108 1.5 L p
+M 108 1.5 R1 wedge
+M 108 1.5 L1 wedge-3.5
+M 108 1.75 U cresc.
+M 108 2 R1 wedge
+M 108 2 S1 accent
+M 108 2.5 R1 wedge
+M 108 3 R1 wedge
+M 108 3 S1 accent
+M 108 3.5 R1 wedge
+V par 108 | 0+4:Gb4=lö-
+R1 108 | 0+1%:Gb4&Bb4,Db4,Gb4&Bb4,Db4 1+1%:Gb4&Bb4,Db4,Gb4&C5,Eb4 2+1%:Ab4&Db5,Fb4,Bb4&Eb5,Gb4 3+1%:Cb5&Fb5,Ab4,Db5&Gb5,Bb4
+L1 108 | 0+1.5:r 1.5+.5:Eb3 2+2%:Fb3,Gb3,Ab3,Bb3
+S1 108 | 0+2:Bb1,Bb2 2+1:Ab2 3+1:Gb2
+M 109 0 U f
+M 109 0 L f
+V par 109 | 0+1:Gb4=~ 1+1:Eb4=sung 2+1.5:C4=soll 3.5+.5:Cb4=dir
+R1 109 | 0+1:A4,C5,Eb5,Gb5 1+.5:~A4,C5,Eb5,Gb5 1.5+2.5:r
+L1 109 | 0+1:F2,C3,Eb3,A3 1+.5:~F2,C3,Eb3,A3 1.5+2.5:r
+V par 110 | 0+2:Bb3=wer- 2+1:A3=den, 3+1:r
+R1 110 | 0+4:r
+L1 110 | 0+4:r
+M 111 0 U fp
+M 111 0 U (Saiten)
+M 111 0 L fp
+V par 111 | 0+1:r 1+1.5:Bb3=zei- 2.5+.5:C4=gest 3+1:Db4=du
+R1 111 | 0+4:Db4,E4,Bb4
+L1 111 | 0+4:Gb2,Gb3
+V par 112 | 0+2:r 2+1:Eb4=zu 3+1:E4=Am-
+R1 112 | 0+1:~Db4,E4,Bb4 1+3:r
+L1 112 | 0+1:~Gb2,Gb3 1+3:r
+M 113 2 U f
+M 113 2 R1 tenuto
+V par 113 | 0+3:G4=for- 3+1:F#4=tas
+R1 113 | 0+2:r 2+1:B4,D5,F#5,B5 3+1:r
+L1 113 | 0+2:r 2+1:F#1,F#2 3+1:r
+M 114 0 U f
+M 114 0 R1 tenuto
+V par 114 | 0+1:r 1+1:C#4=mir 2+.5:C#4=~ 2.5+.5:r 3+1:D4=den
+R1 114 | 0+1:C#4,E4,A#4 1+3:r
+L1 114 | 0+1:F#2,F#3 1+3:r
+M 115 1 U f
+M 115 1 U (Vl.)
+M 115 1 L f
+M 115 1 R1 slur 115 23/6
+M 115 1.5 L1 slur 115 3
+M 115 3 L1 wedge
+V par 115 | 0+1:B3=Weg. 1+3:r
+R1 115 | 0+1:r 1+1:D5,E#5,G#5,C#6 2+.75:~D5,E#5,G#5,C#6 2.75+.25:C6 3+.5%:B5,G#5 3.5+.5%:E#5,D5,B4
+L1 115 | 0+1.5:r 1.5+.5%:D3,E#3 2+1%:G#3,B3,D4,E#4 3+.5:G#4 3.5+.5:r
+S1 115 | 0+1:r 1+1:B1,B2 2+1:~B1,B2 3+.5:~B1,B2 3.5+.5:r
+M 116 1 U f
+M 116 1 L f
+M 116 1 R1 slur 116 23/6
+M 116 1.5 L1 slur 116 3
+M 116 3 L1 wedge
+V kun 116 | 0+3:E#5=Nie 3+.5:E#5=~ 3.5+.5:r
+R1 116 | 0+1:r 1+1:D5,E#5,G#5,C#6 2+.75:~D5,E#5,G#5,C#6 2.75+.25:C6 3+.5%:B5,G#5 3.5+.5%:E#5,D5,B4
+L1 116 | 0+1.5:r 1.5+.5%:D3,E#3 2+1%:G#3,B3,D4,E#4 3+.5:G#4 3.5+.5:r
+S1 116 | 0+1:r 1+1:B1,B2 2+1:~B1,B2 3+.5:~B1,B2 3.5+.5:r
+M 117 1 U f
+M 117 1 L f
+M 117 1 R1 slur 117 23/6
+M 117 1.5 L1 slur 117 3
+M 117 3 L1 wedge
+V kun 117 | 0+2:E#5=soll'st 2+1.5:E#5=du 3.5+.5:G#5=ihn
+R1 117 | 0+1:r 1+1:E#5,G#5,B5,D#6 2+.75:~E#5,G#5,B5,D#6 2.75+.25:D6 3+.5%:C#6,B5 3.5+.5%:G#5,E#5,D5
+L1 117 | 0+1.5:r 1.5+.5%:E#3,G#3 2+1%:B3,D4,E#4,G#4 3+.5:B4 3.5+.5:r
+S1 117 | 0+1:r 1+1:D2,D3 2+1:~D2,D3 3+.5:~D2,D3 3.5+.5:r
+M 118 1 U f
+M 118 1 L f
+M 118 1 R1 slur 118 23/6
+M 118 1 L1 slur 118 3
+V kun 118 | 0+1:G#5=fin- 1+1:B4=den! 2+2:r
+R1 118 | 0+1:r 1+.75:G#5,B5,D6,F#6 1.75+.25:E#6 2+.5%:D6,B5 2.5+.5%:G#5,G5,F#5 3+.5%:E#5,D5,B4 3.5+.5%:G#4,G4,F#4
+L1 118 | 0+1:r 1+2:E#2,B2,D3,E#3 3+.5:G#2,D3,E#3,G#3 3.5+.5:r
+M 119 0 U fp
+M 119 0 U (Vl.)
+M 119 0 L fp
+M 119 0 U1 slur 119 1
+M 119 0 L1 slur 119 3
+M 119 1.5 L <
+M 119 1.75 U1 wedge
+M 119 2 U <
+M 119 2.5 R1 slur 119 3.5
+M 119 2.75 U1 wedge
+M 119 3.5 L !
+M 119 3.75 U !
+M 119 3.75 U1 wedge
+V kun 119 | 0+1:r 1+.5:C5=Den 1.5+.5:A4=Ver- 2+1:F#5=fall'- 3+1:A4=nen,
+U1 119 | 0+.75:F4 .75+.25:E4 1+.75:D#4 1.75+.25:C5 2+.75:B4 2.75+.25:E5 3+.75:D#5 3.75+.25:F#5
+R1 119 | 0+.5:r .5+1:A3,C4 1.5+.5:A3,C4 2+.5:r 2.5+1:D#4,F#4 3.5+.5:F#4,A4
+L1 119 | 0+1:F3 1+1:F#3 2+1:A3 3+1:C4
+S1 119 | 0+2:E2 2+2:E3
+M 120 0 U fp
+M 120 0 U (Hb.)
+M 120 0 L fp
+M 120 0 L1 slur 120 3
+M 120 1.75 U1 wedge
+M 120 2.5 R1 slur 120 3.5
+M 120 2.75 U1 wedge
+M 120 3.75 U1 wedge
+V kun 120 | 0+.5:r .5+.5:C5=lass' 1+.5:C5=ihn 1.5+.5:A4=ver- 2+2:F#5=der-
+U1 120 | 0+.75:F4 .75+.25:E4 1+.75:D#4 1.75+.25:C5 2+.75:B4 2.75+.25:E5 3+.75:D#5 3.75+.25:F#5
+R1 120 | 0+.5:r .5+1:A3,C4 1.5+.5:A3,C4 2+.5:r 2.5+1:D#4,F#4 3.5+.5:F#4,A4
+L1 120 | 0+1:F3 1+1:F#3 2+1:A3 3+1:C4
+S1 120 | 0+2:E2 2+2:E3
+M 121 0 U p
+M 121 0 U (Vl.)
+M 121 0 L p
+M 121 0 L1 accent
+M 121 .75 U1 wedge
+M 121 .75 L1 wedge
+M 121 1.75 U1 wedge
+M 121 1.75 L1 wedge
+M 121 2 U <
+M 121 2 L <
+M 121 2.75 U1 wedge
+M 121 2.75 L1 wedge
+M 121 3.75 U !
+M 121 3.75 L !
+M 121 3.75 U1 wedge
+M 121 3.75 L1 wedge
+V kun 121 | 0+2:F#5=~ 2+1:A4=ben, 3+.75:r 3.75+.25:F5=den
+U1 121 | 0+.75:F#5 .75+.25:G5 1+.75:F#5 1.75+.25:G5 2+.75:F#5 2.75+.25:G5 3+.75:F#5 3.75+.25:F5
+R1 121 | 0+.5:A4,C5 .5+1:A4,C5 1.5+1:A4,C5 2.5+1:A4,C5 3.5+.5:C5
+D1 121 | 3.5+.5%:A4,G#4
+L1 121 | 0+.75:F#4 .75+.25:D#4 1+.75:F#4 1.75+.25:D#4 2+.75:F#4 2.75+.25:D#4 3+.75:F#4 3.75+.25:D4
+M 122 0 U f
+M 122 0 L fp
+M 122 0 U1 wedge
+M 122 .5 U p
+M 122 .5 U (Clar.)
+M 122 .5 U1 slur 122 3.75
+M 122 1 U fp
+V kun 122 | 0+2:E5=Un- 2+1:E5=sel'- 3+.25:E5=~ 3.25+.25:D5=_ 3.5+.25:Bb4=gen, 3.75+.25:G4=_
+U1 122 | 0+.5:D5,E5 .5+.5%:G4,Bb4,D5 1+2:E5 3+1%:^E5,D5,Bb4,G4
+L1 122 | 0+1%:Bb3&G4,Bb3&D4,Bb3&D4 1+1@3:Bb3,D4,G4 2+1@3:Bb3,D4,G4 3+1@3:Bb3,D4
+M 123 0 U fp
+M 123 0 U (Hb.)
+M 123 0 L fp
+M 123 .5 U1 slur 123 3.75
+M 123 1 U fp
+V kun 123 | 0+2:G5=Schmach- 2+1:G5=lüs- 3+.25:G5=~ 3.25+.25:E5=_ 3.5+.25:C#5=ter- 3.75+.25:A#4=nen,
+U1 123 | 0+.5:r .5+.5%:C#5,E5,F#5 1+2:G5 3+1%:^G5,E5,C#5,A#4
+R1 123 | 0+4:G4
+L1 123 | 0+1@3:A#3,C#4,E4 1+1@3:A#3,C#4,E4 2+1@3:A#3,C#4,E4 3+1@3:A#3,C#4,E4
+S1 123 | 0+4:F#3
+M 124 0 L fp
+M 124 .5 U p
+M 124 .5 U1 slur 124 3.75
+M 124 1 U fp
+V kun 124 | 0+.5:r .5+.5:E5=den 1+.5:E5=ich 1.5+.5:E5=ver- 2+1:E5=lach- 3+.25:E5=~ 3.25+.25:D5=_ 3.5+.25:Bb4=te, 3.75+.25:G4=_
+U1 124 | 0+.5:r .5+.5%:G4,Bb4,D5 1+2:E5 3+1%:^E5,D5,Bb4,G4
+L1 124 | 0+1%:Bb3&D4&G4,Bb3&D4,Bb3&D4 1+1@3:Bb3,D4,G4 2+1@3:Bb3,D4,G4 3+1@3:Bb3,D4
+M 125 0 U cresc.
+M 125 .5 U1 slur 125 1.75
+M 125 2.5 U1 slur 125 3.75
+V kun 125 | 0+.5:r .5+.5:F5=lach- 1+.25:F5=~ 1.25+.25:E5=_ 1.5+.25:C#5=te 1.75+.25:A#4=_ 2+.5:r 2.5+.5:G#5=lach- 3+.25:G#5=~ 3.25+.25:G5=_ 3.5+.25:E5=te 3.75+.25:C#5=_
+U1 125 | 0+.5:r .5+.5:F5 1+1%:^F5,E5,C#5,A#4 2+.5:r 2.5+.5:G#5 3+1%:^G#5,G5,E5,C#5
+L1 125 | 0+1@3:G3,A#3,E4 1+1@3:G3,A#3,E4 2+1@3:E3,A#3,C#4 3+1@3:E3,A#3,C#4
+M 126 0 L cresc.
+M 126 1 U f
+M 126 1 U (Bl.)
+M 126 1 U1 accent
+M 126 2 U1 accent
+M 126 3 U1 accent
+V kun 126 | 0+.5:r .5+.5:G5=ha- 1+.5:B5=ha! 1.5+2.5:r
+R1 126 | 0+1@3:E5,G5 1+1@3:E5,G5 2+1@3:F5,G#5 3+1@3:F5,A5
+U1 126 | 0+1:r 1+1:B4,B5 2+1:C#5,C#6 3+1:D5,D6
+L1 126 | 0+3:C#3,C#4 3+1:B2,B3
+M 127 0 U fp
+M 127 0 L fp
+M 127 0 U1 accent
+M 127 .25 U cresc.
+M 127 .25 L cresc.
+M 127 1 U1 accent
+M 127 2 U1 accent
+M 127 3 U1 accent
+V kun 127 | 0+1:r 1+1:D5=Ihn 2+1:E5=traf 3+.5:F5=ja 3.5+.5:F5=der
+U1 127 | 0+1:D5,E5,G5,D6 1+1:D4,D5 2+1:E4,E5 3+1:F4,F5
+R1 127 | 0+1:r 1+1@3:G4,Bb4 2+1@3:Bb4,D5 3+1@3:Bb4,D5
+L1 127 | 0+1.5:Bb2,Bb3 1.5+.5:A2,A3 2+1:G2,G3 3+1:F2,F3
+M 128 0 U f
+M 128 0 L f
+M 128 1 R1 accent
+V kun 128 | 0+3:F5=eig'- 3+1:E5=ne
+U1 128 | 0+2:F5 2+.5:~F5 2.5+1.5:r
+R1 128 | 0+1@3:G4,Bb4,D5 1+1:G4,Bb4,D5 2+.5:~G4,Bb4,D5 2.5+1.5:r
+L1 128 | 0+2:E2,E3 2+.5:~E2,E3 2.5+1.5:r
+M 129 1 U f
+M 129 1 U (Vl.)
+M 129 1 L f
+M 129 1 R1 accent
+M 129 1 L1 slur 129 3.75
+M 129 2 R1 accent
+M 129 3 R1 accent
+V kun 129 | 0+2:A5=Speer! 2+2:r
+R1 129 | 0+1:r 1+1:A4,D5,F5,A5 2+1:B4,D5,F5,B5 3+1:C5,F5,A5,C6
+L1 129 | 0+1:r 1+1%:A2,A3,A2,A3 2+1%:A2,A3,G2,G3 3+1%:F2,F3,E2,E3
+M 130 0 R1 ^
+M 130 0 L1 ^
+M 130 1 S1 accent
+M 130 2 U f
+M 130 2 L1 wedge
+M 130 2.25 R1 stacc-3.75
+V par 130 | 0+1:r 1+1:D4=Wer 2+1:D4=durft' 3+.75:D4=ihn 3.75+.25:D4=ver-
+R1 130 | 0+2:C5,F5,G#5,C6 2+1%:^C5&^F5&^G#5&^C6,B5,G#5,F5 3+1%:D5,B4,Bb4,A4
+L1 130 | 0+1%:D2,D3,D2,D3 1+1%:G#3,D4,G#3,D4 2+.5:B3,F4,G#4 2.5+1.5:r
+S1 130 | 1+1:D3
+M 131 0 U (Vl. Br.)
+M 131 0 L p
+M 131 0 L (Pk.)
+M 131 0 R1 slur 132 0
+M 131 .5 U dim.
+V par 131 | 0+.75:Ab4=wun- .75+.25:Bb3=den 1+.5:Bb3=mit 1.5+.5:Bb3=der 2+1.5:Bb3=heil'- 3.5+.5:Bb3=gen
+R1 131 | 0+4:Bb3,C#4,E4,G#4
+L1 131 | 0+2~2:D2,D3 2+2~2:D2,D3
+M 132 0 R1 slur 133 0
+V par 132 | 0+2:A3=Wehr? 2+2:r
+V kun 132 | 0+2:r 2+1:Eb5=Er.... 3+.5:Eb5=~ 3.5+.5:r
+R1 132 | 0+4:A3,C4,Eb4,G4
+L1 132 | 0+2~2:D2,D3 2+2~2:D2,D3
+M 133 0 U più p
+V kun 133 | 0+2:r 2+1.5:F#4=Er...., 3.5+.5:F#4=~
+R1 133 | 0+4:G#3,B3,D4,F#4
+L1 133 | 0+2~2:D2,D3 2+2~2:D2,D3
+M 134 0 U <
+M 134 0 R1 slur 134 2
+M 134 2 L pp
+M 134 2.25 U !
+V kun 134 | 0+4:r
+R1 134 | 0+2:~G#3,B3,D4,F#4 2+2:G3,B3,D4,G4
+L1 134 | 0+2~2:D2,D3 2+2~2:D2,D3
+M 135 0 U pp
+V kun 135 | 0+1:r 1+1:F#4=der 2+1:F#4=einst 3+.5:r 3.5+.5:F#4=mein
+R1 135 | 0+2~2:B#3&D#4&G#4,\F#3 2+2~2:/B#3&D#4&G#4,\F#3
+L1 135 | 0+4:G#1,G#2
+M 136 0 U pp
+M 136 0 U (Bl.)
+M 136 0 L pp
+M 136 0 L (Pk.)
+V kun 136 | 0+1:F#4=La- 1+1:C#4=chen 2+1:r 3+.5:r 3.5+.5:C#4=be-
+R1 136 | 0+3:C#4,F#4,A4 3+.5:~C#4,F#4,A4 3.5+.5:r
+L1 136 | 0+2~2:C#2,C#3 2+2~2:C#2,C#3
+V kun 137 | 0+2:C#4=straft: 2+2:r
+L1 137 | 0+2~2:C#2,C#3 2+2~2:C#2,C#3
+R1 137 | 0+4:r
+M 138 0 U <
+M 138 0 U (Vl.)
+M 138 0 L pp
+M 138 .5 U1 slur 138 23/6
+M 138 .9 U !
+M 138 1 U sf
+M 138 1 L sf
+M 138 1 U1 accent
+V kun 138 | 0+1:r 1+.5:r 1.5+.5:D5=Sein 2+1:D5=Fluch, 3+.5:D5=~ 3.5+.5:r
+U1 138 | 0+.5:r .5+.5%:A#4,B4,C#5 1+1:D5 2+1%:^D5,C#5,A#4,G4 3+.5%:E4,C#4 3.5+.5%:C4,B3,A#3
+D1 138 | 1+2:E4
+L1 138 | 0+.5:^C#2 .5+.5:r 1+2:C#3,G3,A#3 3+.5:~C#3,G3,A#3 3.5+.5:r
+M 139 0 U p
+M 139 .75 R1 wedge
+M 139 .75 L1 wedge
+M 139 1.75 R1 wedge
+M 139 1.75 L1 wedge
+M 139 2.75 R1 wedge
+M 139 2.75 L1 wedge
+M 139 3 U <
+M 139 3 R1 slur 139 3.25
+M 139 3 S1 slur 139 10/3
+M 139 3.5 R1 stacc-3.75
+M 139 11/3 S1 stacc
+M 139 3.9 U !
+V kun 139 | 0+2:r 2+.5:C#5=ha, 2.5+.25:r 2.75+.25:D5=mir 3+.75:D5=giebt 3.75+.25:F5=er
+# ? bar 139 R1 beat 3: no natural is printed before the A, so by rule it is A sharp; A natural entered, because the same figure a third higher in bar 140 has C natural there and the next A has a new sharp
+R1 139 | 0+.75:A#3 .75+.25:C4 1+.75:C4 1.75+.25:G#3,C#4 2+.75:A3,C#4 2.75+.25:A#3,D4 3+1%:F4,G#4,B4,D5
+D1 139 | 3+.5:B3
+L1 139 | 0+.75:C#3,E3,G3 .75+.25:C3,E3,G3 1+.75:C3,E3,G3 1.75+.25:B2,E#3 2+.75:B2,E#3 2.75+.25:Bb2,F#3 3+.5:E#3 3.5+.5:r
+S1 139 | 3+1%:A2,G#2,F2
+M 140 0 U p
+M 140 .75 R1 wedge
+M 140 .75 L1 wedge
+M 140 1.75 R1 wedge
+M 140 1.75 L1 wedge
+M 140 2.75 R1 wedge
+M 140 2.75 L1 wedge
+M 140 3 U <
+M 140 3 R1 slur 140 3.25
+M 140 3 S1 slur 140 10/3
+M 140 3.5 R1 stacc-3.75
+M 140 11/3 S1 stacc
+M 140 3.9 U !
+V kun 140 | 0+1:G4=Kraft; 1+1:r 2+.75:E5=ge- 2.75+.25:F5=_ 3+.5:F5=gen 3.5+.5:Ab5=dich
+R1 140 | 0+.75:Bb3,C#4 .75+.25:Bb3,Eb4 1+.75:Bb3,Eb4 1.75+.25:B3,E4 2+.75:C4,E4 2.75+.25:C#4,F4 3+1%:G#4,B4,D5,F5
+D1 140 | 3+.5:D4
+L1 140 | 0+.75:E3,G3 .75+.25:Eb3,G3 1+.75:Eb3,G3 1.75+.25:D3,G#3 2+.75:D3,G#3 2.75+.25:C#3,A3 3+.5:F3 3.5+.5:r
+S1 140 | 3+1%:C3,B2,G#2
+M 141 0 U p
+M 141 .75 U cresc.
+M 141 .75 R1 wedge
+M 141 .75 L1 wedge
+M 141 1.75 R1 wedge
+M 141 1.75 L1 wedge
+M 141 2.75 R1 wedge
+M 141 2.75 L1 wedge
+M 141 3 R1 slur 141 3.25
+M 141 3.5 R1 stacc-3.75
+M 141 3.75 S1 wedge
+V kun 141 | 0+1:Bb4=selbst 1+1:r 2+2/3:Bb4=ruf' 8/3+1/3:C#5=ich 3+1/3:E5=_ 10/3+2/3:G5=die
+R1 141 | 0+.75:C#4,E4 .75+.25:C#4,F#4 1+.75:C#4,F#4 1.75+.25:D4,G4 2+.75:D4,G4 2.75+.25:Eb4,Bb4 3+1%:C#5,E5,G5,Bb5
+D1 141 | 3+.5:G4
+L1 141 | 0+.75:G3,Bb3 .75+.25:F#3,Bb3 1+.75:F#3,Bb3 1.75+.25:E3,Bb3 2+.75:E3,Bb3 2.75+.25:Eb3,G3 3+1:E3
+S1 141 | 3+.75:D3 3.75+.25:C#3
+M 142 0 U f
+M 142 1 U f
+M 142 1 U (Bl. u. Sait.)
+M 142 1 U1 slur 143 0
+M 142 1 D1 tr
+M 142 1 L1 slur 143 0
+V kun 142 | 0+1:Bb5=Wehr, 1+3:r
+U1 142 | 0+1:Bb4,E5,G5,Bb5 1+1:A4,A5 2+1:G#4,G#5 3+1:G4,G5
+D1 142 | 1+3:C#5 4+g:B#4,C#5
+L1 142 | 0+1:C#2,C#3 1+1:G3 2+1:G#3 3+.5:A3 3.5+.5:Bb3
+S1 142 | 1+3:E3,E4
+M 143 1 U fp
+M 143 1 U1 slur 144 0
+M 143 1 D1 tr
+M 143 1 L1 slur 144 0
+M 143 1.25 U <
+M 143 3.9 U !
+V kun 143 | 0+2:E5=giebst 2+1.5:E5=du 3.5+.5:E5=dem
+U1 143 | 0+1:Bb4,E5,Bb5 1+1:A4,A5 2+1:G#4,G#5 3+1:G4,G5
+D1 143 | 1+3:C#5 4+g:B#4,C#5
+L1 143 | 0+1:C#3,G3,C#4 1+1:G3 2+1:G#3 3+.5:A3 3.5+.5:Bb3
+S1 143 | 1+3:E3,E4
+M 144 0 U >
+M 144 0 U1 accent
+M 144 1 U !
+M 144 1 U dim.
+M 144 1 U (Althob.)
+M 144 1 L (Fag. Hrn.)
+M 144 1 U1 slur 145 0
+M 144 1 L1 slur 144 3.5
+M 144 1 kun (zögernd)
+V kun 144 | 0+1:G5=Sün- 1+.5:Bb4=der 1.5+.5:Bb4=des 2+1:A4=Mit- 3+1:Ab4=leid's
+U1 144 | 0+1:Bb4,E5,Bb5 1+1:Bb4 2+1:A4 3+1:Ab4
+L1 144 | 0+1:C#3,G3,C#4 1+1:Ab3 2+1:A3 3+.5:Bb3 3.5+.5:B3
+S1 144 | 1+3:F3,D4
+M 145 0 U p
+M 145 2 U p
+M 145 2 U1 slur 145 23/6
+V kun 145 | 0+2:G4=Ehr'!... 2+1:r 3+1:G4=Ha..
+U1 145 | 0+2:r 2+.75:E4 2.75+.25:F#4 3+.5%:G4,A4 3.5+.5%:A#4,B4,C#5
+R1 145 | 0+4:A#3,C#4,E4,G4
+L1 145 | 0+2~2:F#2,F#3 2+2~2:F#2,F#3
+M 146 1.5 U cresc.
+M 146 3 U (Vl.)
+M 146 3 R1 slur 146 23/6
+V kun 146 | 0+1:r 1+1:D5=Wahn- 2+1:G4=sinn! 3+1:r
+R1 146 | 0+2:E4,G4,Bb4,D5 2+1:r 3+.5%:G4,A4,Bb4 3.5+.5%:C5,D5,E5
+L1 146 | 0+2~2:F#2,F#3 2+1%:F#2,F#3,F#2,F#3 3+1%:F2,F3,F2,F3
+M 147 1 kun (flehend)
+V kun 147 | 0+1:r 1+3:F5=Mit-
+R1 147 | 0+4:G4,Bb4,C#5,F5
+L1 147 | 0+2~2:E2,E3 2+2~2:E3&Bb3,C#4
+M 148 1 U (Vl. Hb.)
+M 148 1 U1 slur 149 0
+M 148 1 S1 slur 149 0
+V kun 148 | 0+1:G4=leid! 1+3:r
+U1 148 | 0+1:~G4,Bb4,C#5,F5 1+1:E5 2+1:D#5 3+1:D5
+L1 148 | 0+1:E3,Bb3,^C#4 1+1%:D4,G#4,D4,G#4 2+1%:D#4,G#4,D#4,G#4 3+1%:E4,G#4,F4,G#4
+S1 148 | 1+3:B3
+M 149 0 U mf
+M 149 1 U dim.
+M 149 1 U (Vl.)
+M 149 1 U1 slur 150 0
+M 149 1 L1 slur 150 0
+M 149 1 S1 slur 150 0
+V kun 149 | 0+1:r 1+1:E5=Mit- 2+1:Eb5=leid 3+1:D5=mit
+U1 149 | 0+1:F5 1+1:E5 2+1:Eb5 3+1:D5
+D1 149 | 0+.5:r .5+1:Ab4 1.5+1:Ab4 2.5+1:Ab4 3.5+.5:Ab4
+L1 149 | 0+1:Bb3,D4 1+1:D4 2+1:Eb4 3+.5:E4 3.5+.5:F4
+S1 149 | 1+3:B3
+T1 149 | 0+.5:^G#4
+M 150 0 U p
+M 150 1 U <
+M 150 1 U1 slur 151 0
+M 150 1 L1 slur 150 3.5
+M 150 3.75 U !
+V kun 150 | 0+1:F5=mir! 1+3:r
+U1 150 | 0+1:F5 1+1:E5 2+1:Eb5 3+1:D5
+D1 150 | 0+.5:~Ab4 .5+1:Ab4 1.5+1:Ab4 2.5+1:Ab4 3.5+.5:Ab4
+L1 150 | 0+1:Bb3,D4 1+1:D4 2+1:Eb4 3+.5:E4 3.5+.5:F4
+S1 150 | 1+3:B3
+M 151 0 U sf
+M 151 0 S1 slur 152 0
+M 151 2 U dim.
+M 151 2 U1 slur 152 0
+M 151 2 D1 slur 152 0
+M 151 2 L1 slur 152 0
+V kun 151 | 0+1:r 1+1:F5=Nur 2+1:C5=ei- 3+1:C#5=ne
+U1 151 | 0+2:F5 2+1:C5 3+1:C#5
+D1 151 | 0+2:G4 2+1:F#4 3+1:G4
+L1 151 | 0+2:C#4 2+1:D4 3+1:Eb4
+S1 151 | 0+4:Bb3
+M 152 0 U p
+M 152 0 U (Clar.)
+M 152 0 L (Fag.)
+M 152 0 U1 slur 153 0
+M 152 0 D1 slur 153 0
+M 152 0 L1 slur 153 0
+M 152 0 S1 slur 153 0
+M 152 1 U dim.
+V kun 152 | 0+3:D5=Stun- 3+1:D#5=de
+U1 152 | 0+3:D5 3+1:D#5
+D1 152 | 0+4:F#4
+L1 152 | 0+4:D4
+S1 152 | 0+2:B3 2+2:Bb3
+M 153 1 U (Saiten.)
+M 153 1 U <
+M 153 1 U1 slur 153 3.5
+M 153 1 R1 slur 153 3.75
+M 153 3 U cresc.
+M 153 3 I1 tenuto
+M 153 3.75 U !
+V kun 153 | 0+3:E5=mein! 3+1:r
+R1 153 | 0+1:G4,E5 1+1:G4 2+1:G#4 3+.75:A4 3.75+.25:Bb4
+U1 153 | 1+1:A5 2+.5:~A5 2.5+1:G#5 3.5+.5:G5
+I1 153 | 1+2:C#5,E5 3+1:C#5,E5
+L1 153 | 0+4:A3,C#4
+M 154 0 U sf
+M 154 0 U1 slur 156 1
+M 154 0 L1 slur 155 0
+M 154 0 S1 slur 155 0
+M 154 1.5 U dim.
+M 154 1.5 U >
+M 154 3.75 U !
+V kun 154 | 0+1:r 1+1:G5=Nur 2+1:D5=ei- 3+1:D#5=ne
+U1 154 | 0+2:G5 2+1:G#4,D5 3+1:A4,D#5
+L1 154 | 0+2:Eb4,A4 2+1:E4 3+1:F4
+S1 154 | 0+4:C4
+M 155 0 U p
+M 155 0 U (Holzbl.)
+M 155 0 U (ausdrucksv.)
+M 155 0 L1 slur 156 0
+M 155 0 S1 slur 156 0
+V kun 155 | 0+3:E5=Stun- 3+1:E#5=de
+U1 155 | 0+3:E5 3+1:E#5
+L1 155 | 0+4:E4,G#4
+S1 155 | 0+2:C#4 2+2:C4
+M 156 2 U (Vl.)
+M 156 2 U <
+M 156 2 R1 stacc-3.75
+M 156 2.5 L (Bässe.)
+M 156 2.5 L1 tenuto
+M 156 2.75 U cresc.
+M 156 3.5 L1 wedge
+M 156 3.75 U !
+V kun 156 | 0+1:G#5=dein... 1+2:F#5=_ 3+1:r
+U1 156 | 0+1:G#5 1+3:F#5
+R1 156 | 2+2%:F#4,G#4,A4,B4,C#5,D#5,E5,F#5
+L1 156 | 0+2:B3,D#4,A4 2+.5:~B3,D#4,A4 2.5+1:B3,D#4,F#4 3.5+.5:B3,D#4,A4
+M 157 0 U f
+M 157 0 L f
+V kun 157 | 0+1:r 1+.5:D5=und 1.5+.5:D5=des 2+.5:G5=We- 2.5+.5:F5=_ 3+.5:E5=ges 3.5+.5:r
+R1 157 | 0+1:G4,D5,E5,G5 1+3:r
+L1 157 | 0+1:Bb2,Bb3 1+3:r
+M 158 3 U p
+M 158 3 L p
+V kun 158 | 0+1:D5=sollst 1+.5:A4=du 1.5+.5:A4=ge- 2+1:Bb4=lei- 3+.5:r 3.5+.5:A4=tet
+R1 158 | 0+3:r 3+.5:C#4 3.5+.5:r
+L1 158 | 0+3:r 3+.5:A2,E3,G3 3.5+.5:r
+M 159 1 U ff
+M 159 1 U (Vl.)
+M 159 1 L ff
+M 159 1 R1 ^
+M 159 1 L1 ^
+M 159 2 L1 ^
+V kun 159 | 0+1:D4=sein! 1+2:r
+V par 159 | 0+2.5:r 2.5+.5:D4=Ver-
+R1 159 | 0+1:r 1+2:D5,F#5,G5,C6
+L1 159 | 0+1:r 1+1:B1,B2 2+1:F#3,G3,D4
+M 160 0 R1 slur 160 17/6
+M 160 0 L1 wedge
+M 160 .5 L ff
+M 160 .5 L (Bratsch.)
+M 160 .5 L1 slur 160 17/6
+V par 160 | 0+3:F4=geh',
+R1 160 | 0+.75:~D5,F#5,G5,C6 .75+.25:B5 1+1%:Bb5,A5,G#5,F#5 2+.5%:E5,Eb5 2.5+.5%:D5,B4,G#4
+L1 160 | 0+.5:B3,F#4,G4 .5+.5%:C5,B4 1+1%:Bb4,A4,G#4,F#4 2+.5%:E4,Eb4 2.5+.5%:D4,B3,G#3
+M 161 0 R1 wedge
+M 161 0 L1 wedge
+M 161 .5 U (Saiten.)
+M 161 1.5 R1 slur 161 2.75
+M 161 1.5 L1 slur 161 2.75
+V par 161 | 0+.5:r .5+1:E4=un- 1.5+.5:Eb4=se- 2+.25:Eb4=~ 2.25+.25:D4=_ 2.5+.25:B3=li- 2.75+.25:G#3=ges
+R1 161 | 0+.5:F4 .5+1:E4 1.5+.5:Eb4 2+1%:^Eb4,D4,B3,G#3
+L1 161 | 0+.5:F3 .5+1:E3 1.5+.5:Eb3 2+1%:^Eb3,D3,B2,G#2
+M 162 0 U cresc.
+M 162 0 R1 wedge
+M 162 0 L1 wedge
+M 162 1.5 R1 slur 162 17/6
+M 162 1.5 L1 slur 162 17/6
+V par 162 | 0+1:F3=Weib! 1+2:r
+R1 162 | 0+.5:A4 .5+1:G#4 1.5+.5:F4 2+.5%:^F4,E4 2.5+.5%:Eb4,D4,B3
+L1 162 | 0+.5:A3 .5+1:G#3 1.5+.5:F3 2+.5%:^F3,E3 2.5+.5%:Eb3,D3,B2
+M 163 0 R1 wedge
+M 163 0 L1 wedge
+M 163 1.5 R1 slur 163 17/6
+M 163 1.5 L1 slur 163 17/6
+R1 163 | 0+.5:C5 .5+1:B4 1.5+.5:Ab4 2+.5%:^Ab4,G4 2.5+.5%:F#4,F4,D4
+L1 163 | 0+.5:C4 .5+1:B3 1.5+.5:Ab3 2+.5%:^Ab3,G3 2.5+.5%:F#3,F3,D3
+M 164 0 R1 wedge
+M 164 0 L1 wedge
+M 164 1.5 R1 slur 164 17/6
+M 164 1.5 L1 slur 164 17/6
+R1 164 | 0+.5:Eb5 .5+1:D5 1.5+.5:B4 2+.5%:^B4,Bb4 2.5+.5%:A4,G#4,F4
+L1 164 | 0+.5:Eb4 .5+1:D4 1.5+.5:B3 2+.5%:^B3,Bb3 2.5+.5%:A3,G#3,F3
+M 165 0 U fp
+M 165 0 U (Vl.)
+M 165 0 L fp
+M 165 0 L (Celli. Br.)
+M 165 0 U1 wedge
+M 165 .5 U1 tenuto
+M 165 1.5 U1 tenuto
+M 165 2.5 U1 wedge
+V kun 165 | 0+1:r 1+1.5:F5=Hil- 2.5+.5:D5=fe!
+U1 165 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 165 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 165 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 165 | 0+3:B3
+M 166 0 U f
+M 166 0 U (Bl.)
+M 166 0 L f
+M 166 0 L (Bässe.)
+M 166 0 U1 wedge
+M 166 0 S1 accent
+M 166 .5 U1 accent
+M 166 1.5 U1 accent
+M 166 2.5 U1 wedge
+V kun 166 | 0+3:r
+U1 166 | 0+.5:Bb4,Bb5 .5+1:A4,A5 1.5+1:G#4,G#5 2.5+.5:G4,G5
+R1 166 | 0+1%:C#5&E5,C#5&E5,C#5&E5 1+1%:^C#5&^E5,C#5&E5,C#5&E5 2+1%:^C#5&^E5,C#5&E5,C#5&E5
+L1 166 | 0+1:G2,G3 1+1:G#2,G#3 2+.75:A2,A3 2.75+.25:Bb2,Bb3
+S1 166 | 0+3:E3
+M 167 0 U fp
+M 167 0 U (Vl.)
+M 167 0 L fp
+M 167 0 L1 tenuto
+M 167 .5 U1 tenuto
+M 167 1 L1 tenuto
+M 167 1.5 U1 tenuto
+M 167 2 L1 tenuto
+M 167 2.5 U1 wedge
+V kun 167 | 0+.5:r .5+1:F5=Hil- 1.5+.5:D5=fe! 2+.5:r 2.5+.5:D5=Her-
+U1 167 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 167 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 167 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 167 | 0+3:B3
+M 168 0 U f
+M 168 0 U (Bl.)
+M 168 0 L f
+M 168 0 U1 wedge
+M 168 0 S1 accent
+M 168 0 L1 tenuto
+M 168 .5 U1 accent
+M 168 1 L1 tenuto
+M 168 1.5 U1 accent
+M 168 2 L1 tenuto
+M 168 2.5 U1 wedge
+V kun 168 | 0+1:Bb5=bei! 1+.5:Bb5=~ 1.5+1.5:r
+U1 168 | 0+.5:Bb4,Bb5 .5+1:A4,A5 1.5+1:G#4,G#5 2.5+.5:G4,G5
+R1 168 | 0+1%:C#5&E5,C#5&E5,C#5&E5 1+1%:^C#5&^E5,C#5&E5,C#5&E5 2+1%:^C#5&^E5,C#5&E5,C#5&E5
+L1 168 | 0+1:G2,G3 1+1:G#2,G#3 2+.75:A2,A3 2.75+.25:Bb2,Bb3
+S1 168 | 0+3:E3
+M 169 0 U fp
+M 169 0 U (Vl.)
+M 169 0 L fp
+M 169 0 U1 wedge
+M 169 0 L1 tenuto
+M 169 .5 U1 tenuto
+M 169 1 L1 tenuto
+M 169 1.5 U1 tenuto
+M 169 2 L1 tenuto
+M 169 2.5 U1 wedge
+V kun 169 | 0+1:r 1+1:F5=Hal- 2+1/3:F5=~ 7/3+1/3:F5=tet 8/3+1/3:F5=den
+U1 169 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 169 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 169 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 169 | 0+3:B3
+M 170 0 U1 wedge
+M 170 0 L1 tenuto
+M 170 0 S1 tenuto
+M 170 .5 U1 tenuto
+M 170 1 U cresc.
+M 170 1 L1 tenuto
+M 170 1.5 U1 tenuto
+M 170 2 L1 tenuto
+M 170 2.5 U1 wedge
+V kun 170 | 0+.5:F5=Fre- .5+.5:G#4=chen! 1+1.5:r 2.5+.5:D5=Her-
+U1 170 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 170 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 170 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 170 | 0+3:B3
+M 171 0 U1 wedge
+M 171 0 L1 tenuto
+M 171 0 S1 accent
+M 171 .5 U1 tenuto
+M 171 1 L1 tenuto
+M 171 1.5 U1 tenuto
+M 171 2 L1 tenuto
+M 171 2.5 U1 wedge
+V kun 171 | 0+2:F5=bei! 2+.5:F5=~ 2.5+.5:r
+U1 171 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 171 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 171 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 171 | 0+3:Bb3
+M 172 0 L1 tenuto
+M 172 0 S1 accent
+M 172 .5 U1 tenuto
+M 172 1 L1 tenuto
+M 172 1.5 U1 tenuto
+M 172 2 L1 tenuto
+M 172 2.5 U1 wedge
+V kun 172 | 0+.5:r .5+1:D5=Wehrt 1.5+1:D5=ihm 2.5+.5:D5=die
+U1 172 | 0+.5:F5 .5+1:E5 1.5+1:Eb5 2.5+.5:D5
+R1 172 | 0+1%:G#4,G#4,G#4 1+1%:^G#4,G#4,G#4 2+1%:^G#4,G#4,G#4
+L1 172 | 0+1:D4 1+1:D#4 2+.75:E4 2.75+.25:F4
+S1 172 | 0+3:A3
+M 173 0 U p
+M 173 0 U (Vl.)
+M 173 0 L p
+M 173 0 L (Bässe.)
+M 173 0 U1 wedge
+M 173 .5 U1 tenuto
+M 173 1 U cresc.
+M 173 1 L cresc.
+M 173 1.5 U1 tenuto
+M 173 2.5 U1 wedge
+V kun 173 | 0+2:G5=We- 2+.5:C#5=ge! 2.5+.5:r
+U1 173 | 0+.5:G5 .5+1:F#5 1.5+1:F5 2.5+.5:E5
+R1 173 | 0+1%:Bb4&C#5,G4,Bb4&C#5,F#4 1+1%:Bb4&C#5,F#4,Bb4&C#5,F4 2+1%:Bb4&C#5,F4,Bb4&C#5,E4
+L1 173 | 0+1:E2,E3 1+1:F2,F3 2+.75:F#2,F#3 2.75+.25:G2,G3
+V kun 174 | 0+.5:r .5+1:D5=Wehrt 1.5+1:D5=ihm 2.5+.5:D5=die
+U1 174 | 0+.5:Ab5 .5+1:G5 1.5+1:F#5 2.5+.5:F5
+R1 174 | 0+1%:B4&D5,Ab4,B4&D5,G4 1+1%:B4&D5,G4,B4&D5,F#4 2+1%:B4&D5,F#4,B4&D5,F4
+L1 174 | 0+1:F2,F3 1+1:F#2,F#3 2+.75:G2,G3 2.75+.25:Ab2,Ab3
+M 175 0 L1 accent
+M 175 1 L1 accent
+M 175 2 L1 accent
+V kun 175 | 0+3:A5=Pfa-
+U1 175 | 0+.5:A5 .5+1:G#5 1.5+1:G5 2.5+.5:F#5
+R1 175 | 0+1%:C5&Eb5,A4,C5&Eb5,G#4 1+1%:C5&Eb5,G#4,C5&Eb5,G4 2+1%:C5&Eb5,G4,C5&Eb5,F#4
+L1 175 | 0+1:F#2,F#3 1+1:G2,G3 2+.75:G#2,G#3 2.75+.25:A2,A3
+M 176 0 L1 accent
+M 176 1 L1 accent
+M 176 2 L1 accent
+V kun 176 | 0+2:A5=~ 2+.5:A4=de! 2.5+.5:r
+U1 176 | 0+.5:A5 .5+1:G#5 1.5+1:G5 2.5+.5:F#5
+R1 176 | 0+1%:C5&Eb5,A4,C5&Eb5,G#4 1+1%:C5&Eb5,G#4,C5&Eb5,G4 2+1%:C5&Eb5,G4,C5&E5,F#4
+L1 176 | 0+1:F#2,F#3 1+1:G2,G3 2+.75:G#2,G#3 2.75+.25:A2,A3
+M 177 0 U f
+M 177 0 U (Vl.)
+M 177 0 L1 wedge-2
+M 177 1/3 L f
+M 177 .5 R1 slur 177 2
+M 177 1 R1 ^
+M 177 2.5 U f
+M 177 2.5 R1 slur 178 2.875
+R1 177 | 0+.5:^F#4,^C5,^E5,^F#5 .5+.5%:F#5,G5,A5,B5 1+1:C5,C6 2+.5:F#5 2.5+.5%:A5,B5,C6,D6
+L1 177 | 0+1/3:A2,A3 1/3+2/3%:A3&C4&E4&F#4,A3&C4&E4&F#4 1+1@3:A3,C4,E4,F#4 2+1@3:A3,C4,E4,F#4
+M 178 0 L f
+M 178 0 R1 ^
+M 178 0 L1 wedge-2
+R1 178 | 0+1:E5,E6 1+1%:^E5&^E6,C6,A5,G5 2+1%:F#5,E5,C5,B4
+L1 178 | 0+1@3:C4,E4,F#4,A4 1+1@3:C4,E4,F#4,A4 2+.5:C4,E4,F#4,A4 2.5+.5:r
+M 179 0 U f
+M 179 0 U (Saiten.)
+M 179 .75 R1 wedge
+M 179 .75 L1 wedge
+M 179 1.75 R1 wedge
+M 179 1.75 L1 wedge
+M 179 2 R1 wedge
+M 179 2 L1 wedge
+M 179 7/3 R1 wedge
+M 179 7/3 L1 wedge
+M 179 8/3 R1 wedge
+M 179 8/3 L1 wedge
+V kun 179 | 0+2.5:r 2.5+.5:Bb4=Und
+R1 179 | 0+.75:G4,Bb4 .75+.25:G4,C5 1+.75:G4,C5 1.75+.25:G4,C#5 2+1%:G4&C#5,E5,G5
+L1 179 | 0+.75:C#4,E4 .75+.25:C4,E4 1+.75:C4,E4 1.75+.25:Bb3,E4 2+1%:Bb3&E4,G3,E3
+M 180 0 U p
+M 180 .75 R1 wedge
+M 180 .75 L1 wedge
+M 180 1.75 R1 wedge
+M 180 1.75 L1 wedge
+M 180 2 U <
+M 180 2 R1 wedge
+M 180 2 L1 wedge
+M 180 7/3 R1 wedge
+M 180 7/3 L1 wedge
+M 180 8/3 R1 wedge
+M 180 8/3 L1 wedge
+M 180 2.9 U !
+V kun 180 | 0+.75:Bb4=flöh- .75+.25:C5=est 1+.75:C5=du 1.75+.25:C#5=von 2+1/3:C#5=hier, 7/3+1/3:E5=_ 8/3+1/3:G5=und
+R1 180 | 0+.75:G4,Bb4 .75+.25:G4,C5 1+.75:G4,C5 1.75+.25:G4,C#5 2+1%:G4&C#5,E5,G5
+L1 180 | 0+.75:C#4,E4 .75+.25:C4,E4 1+.75:C4,E4 1.75+.25:Bb3,E4 2+1%:Bb3&E4,G3,E3
+M 181 0 U p
+M 181 .75 R1 wedge
+M 181 .75 L1 wedge
+M 181 1.75 R1 wedge
+M 181 1.75 L1 wedge
+M 181 2 R1 wedge
+M 181 2 L1 wedge
+M 181 7/3 R1 wedge
+M 181 7/3 L1 wedge
+M 181 8/3 R1 wedge
+M 181 8/3 L1 wedge
+V kun 181 | 0+.75:Bb4=fän- .75+.25:C5=dest 1+.75:C5=al- 1.75+.25:C#5=le 2+1/3:C#5=We- 7/3+1/3:E5=ge 8/3+1/3:G5=der
+R1 181 | 0+.75:G4,Bb4 .75+.25:G4,C5 1+.75:G4,C5 1.75+.25:G4,C#5 2+1%:G4&C#5,E5,G5
+L1 181 | 0+.75:C#4,E4 .75+.25:C4,E4 1+.75:C4,E4 1.75+.25:Bb3,E4 2+1%:Bb3&E4,G3,E3
+M 182 0 U p
+M 182 .75 R1 wedge
+M 182 .75 L1 wedge
+M 182 1.75 R1 wedge
+M 182 1.75 L1 wedge
+M 182 2 U <
+M 182 2 R1 wedge
+M 182 2 L1 wedge
+M 182 7/3 R1 wedge
+M 182 7/3 L1 wedge
+M 182 8/3 R1 wedge
+M 182 8/3 L1 wedge
+M 182 2.9 U !
+V kun 182 | 0+1:A4=Welt, 1+.75:r 1.75+.25:Eb5=den 2+1:Eb5=Weg,
+R1 182 | 0+.75:A4,C5 .75+.25:A4,D5 1+.75:A4,D5 1.75+.25:A4,Eb5 2+1%:A4&Eb5,F#5,A5
+L1 182 | 0+.75:Eb4,F#4 .75+.25:D4,F#4 1+.75:D4,F#4 1.75+.25:C4,F#4 2+1%:C4&F#4,A3,F#3
+M 183 0 U p
+M 183 .75 R1 wedge
+M 183 .75 L1 wedge
+M 183 1.75 R1 wedge
+M 183 1.75 L1 wedge
+M 183 2 U <
+M 183 2 R1 wedge
+M 183 2 L1 wedge
+M 183 7/3 R1 wedge
+M 183 7/3 L1 wedge
+M 183 8/3 R1 wedge
+M 183 8/3 L1 wedge
+M 183 2.9 U !
+V kun 183 | 0+1:r 1+.75:D5=den 1.75+.25:Eb5=du 2+1:Eb5=suchst,
+R1 183 | 0+.75:A4,C5 .75+.25:A4,D5 1+.75:A4,D5 1.75+.25:A4,Eb5 2+1%:A4&Eb5,F#5,A5
+L1 183 | 0+.75:Eb4,F#4 .75+.25:D4,F#4 1+.75:D4,F#4 1.75+.25:C4,F#4 2+1%:C4&F#4,A3,F#3
+M 184 0 U p
+M 184 .75 R1 wedge
+M 184 .75 L1 wedge
+M 184 1.75 R1 wedge
+M 184 1.75 L1 wedge
+M 184 2 U cresc.
+M 184 2.75 R1 wedge
+M 184 2.75 L1 wedge
+V kun 184 | 0+1:r 1+.75:D5=dess' 1.75+.25:Eb5=_ 2+.75:Eb5=Pfa- 2.75+.25:F#5=de
+R1 184 | 0+.75:A4,C5 .75+.25:A4,D5 1+.75:A4,D5 1.75+.25:G4,Bb4,Eb5 2+.75:G4,Bb4,Eb5 2.75+.25:Bb4,Eb5,F#5
+L1 184 | 0+.75:Eb4,F#4 .75+.25:D4,F#4 1+.75:D4,F#4 1.75+.25:C3,C4 2+.75:C3,C4 2.75+.25:Bb2,Bb3
+M 185 .75 R1 wedge
+M 185 .75 L1 wedge
+M 185 1.75 R1 wedge
+M 185 1.75 L1 wedge
+M 185 2 R1 wedge
+M 185 7/3 R1 wedge
+M 185 8/3 R1 wedge
+M 185 2.75 L1 wedge
+V kun 185 | 0+1:F#5=sollst 1+1:F#5=du 2+.75:F#5=nicht 2.75+.25:A5=_
+R1 185 | 0+.75:Bb4,Eb5,F#5 .75+.25:C5,Eb5,A5 1+.75:C5,Eb5,A5 1.75+.25:C5,F#5,A5,C6 2+1%:C5&F#5&A5&C6,Eb5&Eb6,F#5&F#6
+L1 185 | 0+.75:Bb2,Bb3 .75+.25:F#2,F#3 1+.75:F#2,F#3 1.75+.25:Eb2,Eb3 2+.75:Eb2,Eb3 2.75+.25:C2,C3
+M 186 0 U f
+M 186 0 L f
+M 186 0 R1 wedge
+M 186 0 L1 slur 186 2.75
+M 186 1 U p
+M 186 1 U (Bl.)
+M 186 1 U <
+M 186 1 L p
+M 186 1 L (Saiten.)
+M 186 1 L <
+M 186 2.9 U !
+M 186 2.9 L !
+V kun 186 | 0+1:A5=fin- 1+.5:B4=den: 1.5+1:r 2.5+.5:D5=denn
+# ? bar 186, upper staff: the octave B is printed as a dotted half on beat 2, too long for the bar; entered as a half note (in bar 188 the same note fills the whole bar)
+R1 186 | 0+.5:A5,D6,F6,A6 .5+.5:r 1+2:B3,B4
+L1 186 | 0+3%:B1,B2,D2,D3,E2,E3,F2,F3,G#2,G#3,A2,A3
+M 187 0 U >
+M 187 0 L >
+M 187 0 R1 slur 187 2
+M 187 1.9 U !
+M 187 1.9 L !
+M 187 2 R1 wedge
+M 187 2 L1 wedge
+M 187 7/3 R1 wedge
+M 187 7/3 L1 wedge
+M 187 8/3 R1 wedge
+M 187 8/3 L1 wedge
+V kun 187 | 0+2:D5=Pfad' 2+1:D5=und
+R1 187 | 0+2%:Bb3,Bb4,A3,A4,Ab3,Ab4,F3,F4 2+1%:D4,Db4,C4
+L1 187 | 0+2:r 2+1%:D3,Db3,C3
+S1 187 | 0+2:Bb1,Bb2 2+.5:~Bb1,Bb2 2.5+.5:r
+M 188 0 U p
+M 188 0 L p
+M 188 0 R1 tenuto
+M 188 0 L1 slur 188 2.75
+M 188 .5 U <
+M 188 .5 L <
+M 188 2.9 U !
+M 188 2.9 L !
+V kun 188 | 0+1:F5=We- 1+1:D5=ge, 2+.5:r 2.5+.5:D5=die
+R1 188 | 0+3:B3,B4
+L1 188 | 0+3%:B1,B2,D2,D3,E2,E3,F2,F3,G#2,G#3,A2,A3
+M 189 0 U >
+M 189 0 L >
+M 189 0 R1 slur 189 2
+M 189 1.9 U !
+M 189 1.9 L !
+M 189 2 R1 wedge
+M 189 2 L1 wedge
+M 189 7/3 R1 wedge
+M 189 7/3 L1 wedge
+M 189 8/3 R1 wedge
+M 189 8/3 L1 wedge
+V kun 189 | 0+1:D5=dich 1+1.5:D5=mir 2.5+.5:D5=ent-
+R1 189 | 0+2%:Bb3,Bb4,A3,A4,Ab3,Ab4,F3,F4 2+1%:E4,Eb4,D4
+L1 189 | 0+2:r 2+1%:E3,Eb3,D3
+S1 189 | 0+2:Bb1,Bb2 2+.5:~Bb1,Bb2 2.5+.5:r
+M 190 0 U p
+M 190 0 U (Fl.)
+M 190 0 L p
+M 190 0 L1 slur 190 2.75
+M 190 0 R1 slur 191 0
+M 190 .5 U <
+M 190 .5 L <
+M 190 2.9 U !
+M 190 2.9 L !
+V kun 190 | 0+2:G5=füh- 2+1:G4=ren,
+R1 190 | 0+3:B4,E5,G5
+L1 190 | 0+3%:C#2,C#3,E2,E3,F#2,F#3,G2,G3,A#2,A#3,B2,B3
+M 191 0 L1 slur 191 8/3
+M 191 0 L >
+M 191 1/3 R1 stacc-8/3
+M 191 .7 U >
+M 191 2.9 U !
+M 191 2.9 L !
+V kun 191 | 0+2:r 2+1:E5=so
+R1 191 | 0+1%:~E5&G5,E5&G5,E5&G5 1+1%:E5&G5,G4&E5&G5,G4&E5&G5 2+1%:G4&E5&G5,G4&E5&G5,G4&E5&G5
+D1 191 | 0+1:Bb4 1+.5:~Bb4 1.5+1.5:r
+L1 191 | 0+1%:C3,C4,B2,B3 1+1%:Bb2,Bb3,G2,G3 2+1%:E2&E3,Eb2&Eb3,D2&D3
+M 192 0 U p
+M 192 0 L p
+M 192 0 L1 slur 192 2.75
+M 192 4/3 R1 stacc-8/3
+V kun 192 | 0+2:E5=~ 2+1:E5=ver-
+R1 192 | 0+1:G4,E5,G5 1+1%:~G4&E5&G5,G4&E5&G5,G4&E5&G5 2+1%:G4&E5&G5,G4&E5&G5,G4&E5&G5
+L1 192 | 0+1%:C#2,C#3,E2,E3 1+1%:F#2,F#3,G2,G3 2+1%:A#2,A#3,B2,B3
+M 193 0 U cresc.
+M 193 0 L1 slur 193 2.75
+M 193 4/3 R1 stacc-8/3
+V kun 193 | 0+3:G5=wünsch'
+R1 193 | 0+1:G4,E5,G5 1+1%:~G4&E5&G5,G4&E5&G5,G4&E5&G5 2+1%:G4&E5&G5,G4&E5&G5,G4&E5&G5
+L1 193 | 0+1%:E2,E3,G2,G3 1+1%:A2,A3,Bb2,Bb3 2+1%:C#3,C#4,D3,D4
+M 194 0 A1 slur 194 2.75
+V kun 194 | 0+1:G5=~ 1+1.5:G4=ich 2.5+.5:G4=sie
+A1 194 | 0+1%:G2&G3,/E4&G4,\Bb2&Bb3,/Bb4 1+1%:\C3,/C4&C5,\C#3,/C#4&C#5 2+1%:\E3,/E4&E5,\F3,/F4&F5
+M 195 0 U f
+M 195 0 L f
+M 195 0 L1 accent
+M 195 1.5 L1 accent
+M 195 2 L1 accent
+M 195 2.5 L1 accent
+V kun 195 | 0+2:F#4=dir: 2+1:r
+R1 195 | 0+1*6:F#4,F#5 1+1*6:F#4,F#5 2+1*6:F#4,F#5
+# ? bar 195, lower staff: the A at 1.5 is printed without a lower octave, unlike the two notes after it
+L1 195 | 0+1.5:F#3 1.5+.5:A3 2+.5:B#2,B#3 2.5+.5:C#3,C#4
+M 196 0 U p
+M 196 0 L p
+V kun 196 | 0+2:F5=Ir- 2+1:F4=re!
+R1 196 | 0+2*12:D5&F5&A5,A4 2+1*6:D5&F5&A5,A4
+L1 196 | 0+1:D3,D4 1+.5:~D3,D4 1.5+1.5:r
+M 197 0 U cresc.
+M 197 0 L1 accent
+M 197 1.5 L1 accent
+M 197 2 L1 accent
+M 197 2.5 L1 accent
+R1 197 | 0+2*12:Db5&F5&Bb5,Bb4 2+1*6:Db5&F5&Bb5,Bb4
+L1 197 | 0+1.5:Bb2,Bb3 1.5+.5:Db3,Db4 2+.5:E2,E3 2.5+.5:F2,F3
+M 198 0 U f
+M 198 0 L f
+M 198 0 L (C. Fag.)
+M 198 0 L1 accent
+M 198 1.5 L1 accent
+M 198 2 L1 accent
+M 198 2.5 L1 accent
+V kun 198 | 0+2:Gb5=Ir- 2+1:Gb4=re!
+R1 198 | 0+2*12:Db5&Gb5&Bb5,Bb4 2+1*6:Db5&Gb5&Bb5,Bb4
+# ? bar 198, lower staff: the first octave is printed as a plain quarter note; a dot is needed to fill the bar, as in bar 197
+L1 198 | 0+1.5:Gb2,Gb3 1.5+.5:Bb2,Bb3 2+.5:C2,C3 2.5+.5:Db2,Db3
+M 199 0 U (Hob.)
+M 199 0 L fp
+M 199 0 R1 slur 199 17/6
+M 199 1 L p
+M 199 1 L (Fag.)
+D1 199 | 0+1:A4 1+2:r
+R1 199 | 0+1%:F5,A5,F5,E5,G5,E5 1+1%:D5,F5,D5,B4,D5,B4 2+1%:G#4,B4,G#4,F4,A4,F4
+L1 199 | 0+1:D2,D3 1+2:D3,F3,A3
+M 200 0 R1 slur 200 17/6
+M 200 0 L1 slur 200 1
+M 200 0 D1 slur 201 1
+V kun 200 | 0+1:r 1+2:G#4=mir
+R1 200 | 0+1%:A4,F4,A4,F4,A4,F4 1+1%:G#4,E4,G#4,E4,G#4,E4 2+1%:G#4,E4,G#4,E4,G#4,E4
+D1 200 | 0+3:D4
+L1 200 | 0+1:~F3,A3 1+2:E3,G#3
+S1 200 | 0+3:B2
+M 201 0 U (Hb.)
+M 201 0 U più p
+M 201 0 R1 slur 202 0
+M 201 0 L1 slur 201 2.5
+V kun 201 | 0+1:r 1+1:G4=so 2+.5:r 2.5+.5:F#4=ver-
+R1 201 | 0+1%:G#4,E4,G#4,E4,G#4,E4 1+1%:G4,Eb4,G4,Eb4,G4,Eb4 2+1%:G4,Eb4,G4,Eb4,F#4,Eb4
+D1 201 | 0+1:~D4 1+1:Eb4 2+1:r
+L1 201 | 0+1:^E3,^G#3 1+1.5:Eb3,G3 2.5+.5:F#3
+S1 201 | 0+1:C3 1+1:~C3 2+1:A2,C3
+W 202 0 cre-scen-do
+V kun 202 | 0+2:A4=traut! 2+1:r
+U1 202 | 0+3:A3,C4,E4,A4
+A1 202 | 0+1%:F#1,F#2,A1,A2 1+1%:B1&B2,/B3,\C2&C3,/C4 2+1%:\D#2&D#3,/D#4,\E2&E3,/E4
+M 203 0 U cresc.
+M 203 0 A1 wedge-2.75
+A1 203 | 0+1%:F2&F3,/A3&C4&F4,\E2&E3,/C4&F4&A4 1+1%:\C2&C3,/E4&A4&C5,\B1&B2,/A4&C5&E5 2+1%:\A1&A2,/A4&C5&F5,\G1&G2,/A4&C5&F5
+M 204 0 U f
+M 204 0 L f
+M 204 1 U f
+M 204 1 L f
+V kun 204 | 0+1:r 1+2/3:G5=dich 5/3+2/3:E5=weih' 7/3+2/3:C#5=ich
+R1 204 | 0+1:A#4,C#5,F#5 1+1:G4,A#4,C#5,G5 2+1:r
+L1 204 | 0+1:F#1,F#2 1+1:E1,E2 2+1:r
+M 205 2 U p
+M 205 2 L p
+V kun 205 | 0+2:F#5=ihm 2+.5:F#4=zum 2.5+.5:F#4=Ge-
+R1 205 | 0+1:r 1+.5:F#4,B4,D5,F#5 1.5+.5:r 2+.5:A#3,C#4,F#4 2.5+.5:r
+L1 205 | 0+1:r 1+.5:F#1,F#2 1.5+.5:r 2+.5:F#2,F#3 2.5+.5:r
+M 206 1 U (Vl.)
+M 206 1 U f
+M 206 1 L f
+M 206 1 R1 slur 206 2.25
+M 206 2 L f
+M 206 2 L1 ^
+M 206 2.75 R1 stacc-3.75
+V kun 206 | 0+2:B4=leit'! 2+2:r
+V kli 206 | 0+3:r 3+1:D4=Halt
+R1 206 | 0+1:r 1+1:D5,F5,G#5,C#6 2+.25:~D5,F5,G#5,C#6 2.25+.75%:C6,B5,G5 3+1%:F5,D5,C#5,C5
+L1 206 | 0+2:r 2+1:F3,G#3,D4,F4 3+.5:~F3,G#3,D4,F4 3.5+.5:r
+S1 206 | 0+1:r 1+1:B1,B2 2+1:~B1,B2 3+.5:~B1,B2 3.5+.5:r
+M 207 0 U fp
+V kli 207 | 0+1:D4=~ 1+1:B3=da! 2+1:r 3+1:B3=Dich
+R1 207 | 0+2*12:F4&G#4&B4,D4 2+2*12:F4&G#4&B4,D4
+L1 207 | 0+4:r
+M 208 0 U p
+M 208 .5 L p
+M 208 .5 L (Bässe.)
+M 208 .5 L1 slur 208 1
+M 208 2.5 L1 stacc-3.5
+V kli 208 | 0+1.5:B3=bann' 1.5+.5:B3=ich 2+.5:D4=mit 2.5+.5:F4=der 3+.5:G#3=rech- 3.5+.5:A3=ten
+R1 208 | 0+2*12:F4&G#4&B4,D4 2+2*12:F4&G#4&B4,D4
+L1 208 | 0+.5:r .5+.5%:A#2,B2,C#3 1+1.5:D3 2.5+.5:F3 3+.5:G#2,G#3 3.5+.5:A2,A3
+M 209 1 U (Bl.)
+M 209 1 U f
+M 209 1 R1 ^
+M 209 1 L <
+M 209 2 R1 ^
+M 209 2.5 L cresc.
+M 209 3 R1 ^
+M 209 3.9 L !
+V kli 209 | 0+2:Bb3=Wehr! 2+2:r
+R1 209 | 0+1:^D4,F4,G4,Bb4 1+1:D4,D5 2+1:E4,E5 3+1:F4,F5
+L1 209 | 0+1:Bb2,Bb3 1+1*6:Bb3&F4,G4 2+1*6:Bb3&F4,G4 3+1*6:Bb3&D4,G4
+M 210 0 U fp
+M 210 0 L fp
+V kli 210 | 0+1:r 1+1:Bb3=Den 2+1.5:Bb3=Tho- 3.5+.5:Db4=ren
+R1 210 | 0+2*12:Bb4&Db5&F5,F4 2+2*12:Bb4&Db5&F5,F4
+L1 210 | 0+4:Bb3,Db4
+M 211 0 U cresc.
+M 211 .5 L cresc.
+M 211 .5 L1 slur 211 1
+M 211 2.5 L1 stacc-3.5
+V kli 211 | 0+1.5:Db4=stel- 1.5+.5:Db4=le 2+1:Db4=mir 3+.5:Db4=sei- 3.5+.5:Db4=nes
+R1 211 | 0+2*12:Bb4&Db5&F5,F4 2+2*12:Bb4&Db5&F5,F4
+L1 211 | 0+.5:r .5+.5%:F#2,G2,A2 1+1.5:Bb2 2.5+.5:Db3,Db4 3+.5:E2,E3 3.5+.5:F2,F3
+M 212 0 L più cresc.
+M 212 1 U (Bl.)
+M 212 1 U più cresc.
+M 212 1 R1 accent
+M 212 1 L1 ^
+M 212 2 R1 accent
+M 212 3 R1 accent
+V kli 212 | 0+3:C#4=Mei- 3+1:C#4=ster's
+R1 212 | 0+1:^F4,Bb4,Db5,F5 1+1:D#4,A4,C#5,D#5 2+1:E#4,A4,C#5,E#5 3+1:F#4,A4,C#5,F#5
+L1 212 | 0+1:Gb2,Gb3 1+1*6:F#3&A3,C#4 2+2*12:F#3&A3,C#4
+M 213 0 U ff
+M 213 0 U (Tromp.)
+M 213 0 L ff
+M 213 0 U1 ^
+M 213 0 S1 ^
+M 213 1 U ff
+M 213 1 L ff
+M 213 1 R1 wedge
+M 213 1 L1 wedge
+M 213 2 U dim.
+M 213 2 U (Harfe.)
+M 213 2 R1 slur 213 27/7
+M 213 2 L1 slur 213 3
+M 213 2.3 U >
+M 213 3 U !
+V kli 213 | 0+1:D4=Speer! 1+.5:D4=~ 1.5+2.5:r
+U1 213 | 0+4:A4,D5,F#5,A5
+R1 213 | 0+1:r 1+.5:D3 1.5+.5:r 2+1%:F#2,G2,A2,B2,C#3,D3,E3 3+1%:F#3,G3,A3,B3,C#4,D4,E4
+S1 213 | 0+4:D4,F#4
+L1 213 | 0+1:r 1+.5:D2 1.5+.5:r 2+1%:D3,E3,F#3,G3,A3,B3,C#4 3+.5:D4 3.5+.5:r
+M 214 0 U p
+M 214 0 U (Vl.)
+M 214 0 L p
+M 214 0 L (Tromp., Pos.)
+M 214 0 L1 slur 214 3.5
+M 214 2 U <
+M 214 3.5 U !
+R1 214 | 0+2*12:D6,D5 2+1*6:D6,D5 3+.5:D6 3.5+.5:G4,D5
+L1 214 | 0+3.5:B3,D4,F#4,B4 3.5+.5:G3,B3
+M 215 0 U >
+M 215 1 U p
+M 215 1.5 U !
+V par 215 | 0+.5:r .5+.5:D4=Mit 1+.5:D4=die- 1.5+.5:D4=sem 2+1.5:D4=Zei- 3.5+.5:D4=chen
+U1 215 | 0+4:G4,D5
+R1 215 | 0+1:r 1+1*6:D6,D5 2+1*6:D6,D5 3+1*6:D6,D5
+L1 215 | 0+4:G3,B3
+V par 216 | 0+2:D4=bann' 2+.5:D4=~ 2.5+.5:D4=ich 3+.75:D4=dei- 3.75+.25:G4=nen
+R1 216 | 0+4*24:D6,D5
+L1 216 | 0+4:r
+M 217 0 U p
+M 217 0 U (Vl.)
+M 217 0 L p
+M 217 0 L (Tromp.)
+M 217 0 L (zart.)
+M 217 0 L1 slur 218 0
+V par 217 | 0+2:G4=Zau- 2+1:G3=ber. 3+1:r
+R1 217 | 0+4*24:G6,G5
+L1 217 | 0+4:G4,B4,D5
+M 218 0 L p
+M 218 0 L1 slur 218 3.5
+M 218 1.5 U <
+M 218 3.5 U !
+R1 218 | 0+2*12:G6,G5 2+1*6:G6,G5 3+.5:G6 3.5+.5:C5,E5,G5
+# ? bar 218, upper staff: the last chord has no natural before C, while the lower staff and the next bar do; entered as C natural
+L1 218 | 0+3.5:E4,G4,B4,E5 3.5+.5:C4,E4,G4
+M 219 0 U >
+M 219 1 U p
+M 219 1 U (Harfe.)
+M 219 2 U !
+V par 219 | 0+3:r 3+.5:C4=Wie 3.5+.5:C4=die
+U1 219 | 0+4:C5,E5,G5
+R1 219 | 0+1:r 1+1*4:G5,G6 2+1*4:G5,G6 3+1*4:G5,G6
+L1 219 | 0+4:C4,E4,G4
+V par 220 | 0+3:E4=Wun- 3+.5:E4=de 3.5+.5:D4=er
+R1 220 | 0+2*8:G5,G6 2+2*8:G5,G6
+L1 220 | 0+4:r
+M 221 0 U p
+M 221 0 U (Vl.)
+M 221 0 L p
+M 221 0 L (Cl., Hr.)
+M 221 0 L1 slur 222 0
+V par 221 | 0+1:D4=schlies- 1+1:C4=se, 2+1:r 3+.5:C4=die 3.5+.5:C4=mit
+R1 221 | 0+2*12:C6,C5 2+2*12:C6,C5
+L1 221 | 0+4:C4,E4,G4
+M 222 0 L1 slur 222 3.5
+M 222 3.5 U p
+V par 222 | 0+1.5:C4=ihm 1.5+.5:B3=du 2+.5:B3=schlu- 2.5+.5:A3=gest, 3+1:r
+R1 222 | 0+2*12:C6,C5 2+1*6:C6,C5 3+.5:C6 3.5+.5:F4,A4,C5
+L1 222 | 0+3.5:A3,C4,E4,A4 3.5+.5:F3,A3,C4
+M 223 0 U cresc.
+V par 223 | 0+.5:r .5+.5:C4=in 1+2:C4=Trau- 3+.5:A3=er 3.5+.5:A3=und
+U1 223 | 0+4:F4,A4,C5
+R1 223 | 0+1:r 1+1*6:C6,C5 2+2*12:C6,C5
+L1 223 | 0+4:F3,A3,C4
+M 224 0 G1 p
+M 224 0 G1 tr
+V par 224 | 0+2:F4=Trüm- 2+1:A3=mer 3+1:r
+R1 224 | 0+2*12:F5&D6,D5 2+2*12:F5&D6,D5
+L1 224 | 0+4:D3,F3,A3,D4
+G1 224 | 0+4:C3
+M 225 0 G1 tr
+M 225 0 G1 <
+M 225 3 G1 cresc.
+M 225 3.5 S1 wedge
+M 225 3.9 G1 !
+V par 225 | 0+1:D4=stürz' 1+1/3:D4=~ 4/3+1/3:D4=er 5/3+1/3:D4=die 2+1:D4=trü- 3+1/3:D4=~ 10/3+1/3:D4=gen- 11/3+1/3:D4=de
+R1 225 | 0+1*6:F5&D6,D5 1+1*6:G5&E6,E5 2+1*6:A5&F6,F5 3+1*6:B5&G6,G5
+L1 225 | 0+1:A3,F4 1+1:G3,E4 2+1:F3,D4 3+1:B3,D4,G4
+S1 225 | 0+3.5:D3 3.5+.5:G2,G3
+G1 225 | 0+4:C3
+M 226 0 U ff
+M 226 0 L ff
+M 226 0 G1 f
+M 226 0 G1 tr
+M 226 1 L1 ^
+V par 226 | 0+1:A4=Pracht! 1+3:r
+R1 226 | 0+4*16:C6&E6&G6,G5
+L1 226 | 0+1:r 1+3:E3,A3,C4,E4
+S1 226 | 0+4:F#1,F#2
+G1 226 | 0+4:C3
+M 227 0 U ff
+M 227 0 L ff
+M 227 0 L (Pk.)
+M 227 0 G1 tr
+M 227 .25 R1 wedge-2.75
+M 227 3 R1 slur 227 23/6
+R1 227 | 0+1%:C6&E6&G6,F#6,E6,D#6 1+1%:C6,A5,G5,F#5 2+1%:E5,D#5,C5,A4 3+.5%:G4,F#4,E4 3.5+.5%:D#4,C4,A3
+L1 227 | 0+4*16:F#1,F#2
+G1 227 | 0+4:C3
+M 228 0 U ff
+M 228 0 U (Celli u. Contrabässe.)
+M 228 0 L ff
+M 228 0 R1 wedge-3.5
+M 228 0 L1 ^
+M 228 2 L1 ^
+R1 228 | 0+2%:F#3,A3,B#2,C#3 2+2%:D3,F3,G#2,A2
+L1 228 | 0+2*8:F#1,F#2 2+2*8:F1,F2
+M 229 0 R1 wedge-.5
+M 229 0 L1 ^
+M 229 1.5 R1 wedge-3.5
+M 229 2 L1 ^
+R1 229 | 0+2%:Bb2,C#3,r,F2 2+2%:F#2,A2,B#1,C#2
+L1 229 | 0+2*8:E1,E2 2+2*8:Eb1,Eb2
+M 230 0 L ff
+M 230 0 L (Basstuba, Contrafag. u. Pk.)
+M 230 0 L1 ^
+M 230 1 U ff
+M 230 1 U (Hlzbl. u. Pos.)
+M 230 1 R1 slur 231 .75
+R1 230 | 0+1:r 1+1%:Ab3,Ab4,Ab3,Ab4 2+1%:G3,G4,G3,G4 3+1%:F#3,F#4,F#3,F#4
+L1 230 | 0+4:D1,D2
+M 231 1 U ff
+M 231 1 R1 slur 232 .75
+R1 231 | 0+1%:A3,A4,A3,A4 1+1%:Ab3,Ab4,Ab3,Ab4 2+1%:G3,G4,G3,G4 3+1%:F#3,F#4,F#3,F#4
+L1 231 | 0+4:~D1,D2
+M 232 0 L ff
+M 232 1 L ff
+M 232 1 A1 slur 233 .75
+A1 232 | 0+1%:/A3,A4,A3,A4 1+1%:\F3,/F4,\F3,/F4 2+1%:\E3,/E4,\E3,/E4 3+1%:\D#3,/D#4,\D#3,/D#4
+S1 232 | 0+4:D2
+M 233 1 L ff
+M 233 1 A1 slur 234 .75
+A1 233 | 0+1%:/F#3,F#4,F#3,F#4 1+1%:\F3,/F4,\F3,/F4 2+1%:\E3,/E4,\E3,/E4 3+1%:\D#3,/D#4,\D#3,/D#4
+S1 233 | 0+4:~D2
+M 234 0 L ff
+M 234 1 A1 slur 235 .75
+M 234 2 L dim.
+A1 234 | 0+1%:/F#3,F#4,F#3,F#4 1+1%:\D3,/D4,\D3,/D4 2+1%:\C#3,/C#4,\C#3,/C#4 3+1%:\C3,/C4,\C3,/C4
+S1 234 | 0+4:D2
+M 235 1 A1 slur 236 .75
+A1 235 | 0+1%:\Eb3,/Eb4,\Eb3,/Eb4 1+1%:\C3,/C4,\C3,/C4 2+1%:\B2,/B3,\B2,/B3 3+1%:\A#2,/A#3,\A#2,/A#3
+S1 235 | 0+4:~D2
+M 236 1 A1 slur 237 .75
+A1 236 | 0+1%:\D3,/D4,\D3,/D4 1+1%:\Bb2,/Bb3,\Bb2,/Bb3 2+1%:\A2,/A3,\A2,/A3 3+1%:\G#2,/G#3,\G#2,/G#3
+S1 236 | 0+4:~D2
+M 237 1 A1 slur 237 3.75
+A1 237 | 0+1%:\C3,/C4,\C3,/C4 1+1%:\Ab2,/Ab3,\Ab2,/Ab3 2+1%:\G2,/G3,\G2,/G3 3+1%:\F#2,/F#3,\F#2,/F#3
+S1 237 | 0+4:~D2
+M 238 0 L (Pauke.)
+M 238 0 L sempre dim.
+M 238 0 D1 accent
+M 238 0 S1 accent
+M 238 2 D1 tenuto
+M 238 2 S1 tenuto
+R1 238 | 0+4:F3
+D1 238 | 0+1:B2 1+1:r 2+1:B2 3+1:r
+L1 238 | 0+4:F2
+S1 238 | 0+1:B1 1+1:r 2+1:B1 3+.5:r 3.5+.5%:B1,/B2,\B1
+M 239 0 D1 tenuto
+M 239 0 S1 tenuto
+M 239 0 R1 slur 239 2
+M 239 3 D1 tenuto
+M 239 3 S1 tenuto
+R1 239 | 0+2:~F3 2+2:D3
+D1 239 | 0+1:B2 1+2:r 3+1:B2
+L1 239 | 0+2:~F2 2+2:D2
+S1 239 | 0+1:B1 1+2:r 3+1:B1
+M 240 0 L p
+L1 240 | 0+4:B1,B2
+R1 240 | 0+4:r
+L1 241 | 0+4:~B1,B2
+R1 241 | 0+4:r
+M 242 2 U p
+M 242 2 U (3 Hr. gedämpft.)
+M 242 2 R1 slur 245 0
+R1 242 | 0+2:r 2+2:D#3,A3,F4
+L1 242 | 0+4:~B1,B2
+U1 243 | 0+2:E4 2+2:D#4
+R1 243 | 0+4:~A3
+D1 243 | 0+2:E3 2+1.5:E#3 3.5+.5:F#3
+L1 243 | 0+4:~B1,B2
+V par 244 | 0+1:r 1+1:B3=Du 2+2:B3=weisst,
+R1 244 | 0+4:D#3,A3,F#4
+L1 244 | 0+4:~B1,B2
+V par 245 | 0+1:r 1+1:B3=wo 2+1:B3=du 3+1:B3=mich
+R1 245 | 0+1:~D#3,A3,F#4 1+3:r
+L1 245 | 0+4:~B1,B2
+M 246 0 L pp
+M 246 0 L (Bässe.)
+M 246 2 U pp
+M 246 2 U (Hb.)
+M 246 2 U (Fag.)
+M 246 2 R1 slur 248 0
+M 246 2 D1 slur 247 3.5
+V par 246 | 0+4:D4=wie-
+R1 246 | 0+2:r 2+2:F4,Bb4
+D1 246 | 0+2:r 2+2:G#3
+L1 246 | 0+4:D2,D3
+V par 247 | 0+3:D4=~ 3+1:D4=der
+U1 247 | 0+2:A4 2+2:G#4
+R1 247 | 0+4:~F4
+D1 247 | 0+2:A3 2+1.5:A#3 3.5+.5:B3
+L1 247 | 0+4:~D2,D3
+M 248 0 L pp
+V par 248 | 0+3:D4=fin- 3+1:G#3=den
+R1 248 | 0+4:F4,B4
+L1 248 | 0+4:D3,G#3
+M 249 2 U (Vl.)
+M 249 2 U molto cresc.
+M 249 2 A1 slur 249 3.875
+V par 249 | 0+2:G#3=kannst! 2+2:r
+R1 249 | 0+4:~F4,B4
+A1 249 | 0+2:r 2+.5%:/E#4,F#4,G#4 2.5+.5%:A4,A#4,\B4 3+.5%:C#5,D5,E5 3.5+.5%:/E#5,F#5,G#5,A#5
+L1 249 | 0+4:~D3,G#3
+M 250 0 U ff
+M 250 0 U (Fl. Hb. Cl.)
+M 250 0 L ff
+M 250 0 L (Hr.)
+M 250 0 R1 ^
+M 250 0 R1 slur 251 2
+M 250 0 L1 ^
+M 250 1 L ff
+M 250 1 S1 slur 250 3
+M 250 3 D1 ^
+R1 250 | 0+4:G5,B5
+D1 250 | 0+3:r 3+1:C#4,E4,G4,B4
+L1 250 | 0+3:C#4,E4,G4,B4 3+1:r
+S1 250 | 0+1:r 1+1*4:F#1,F#2 2+1*4:F#1,F#2 3+1*4:F#1,F#2
+M 251 0 L1 slur 251 1.5
+M 251 1.5 L1 wedge
+R1 251 | 0+2:~G5,B5 2+2:A#4,F#5,A#5
+D1 251 | 0+2:~C#4,E4,G4,B4 2+2:r
+L1 251 | 0+1*4:F#2,F#3 1+.5%:F#2,F#3 1.5+.5:F#2 2+2:B#3,D#4,F#4
+M 252 .5 S1 slur 252 1.5
+M 252 1.5 S1 wedge
+M 252 2 U ff
+M 252 2 L (Tromp.)
+M 252 2 S1 ^
+M 252 2 L1 slur 253 3.5
+M 252 2 R1 slur 253 2
+R1 252 | 0+2:^A#4,E#5,^A#5 2+2:A5
+D1 252 | 0+2:r 2+2:B4,D5
+L1 252 | 0+2:B3,D4,E#4 2+2:E#4
+S1 252 | 0+.5:r .5+.5%:F#2,F#3 1+.5%:F#2,F#3 1.5+.5:F#2 2+2:F#3,B3,D4
+M 253 0 U <
+M 253 0 L <
+M 253 2.5 U (espress.)
+M 253 3.5 U !
+M 253 3.5 L !
+R1 253 | 0+2:G#5 2+2:G5
+D1 253 | 0+4:~B4,D5
+L1 253 | 0+2:F#4 2+1.5:G4 3.5+.5:G#4
+S1 253 | 0+4:~F#3,B3,D4
+M 254 0 U sf
+M 254 0 L sf
+M 254 0 R1 slur 255 0
+M 254 .5 S1 slur 254 3
+M 254 1 L <
+M 254 1.5 U cresc.
+M 254 3.75 L !
+R1 254 | 0+4:C#5,E5,G5
+D1 254 | 0+3:B4 3+1:C#4,E4,B4
+L1 254 | 0+4:F#3,C#4,E4
+S1 254 | 0+.5:r .5+.5%:F#2,F#3 1+1*4:F#2,F#3 2+1*4:F#2,F#3 3+1*4:F#2,F#3
+M 255 0 U dim.
+M 255 0 L dim.
+M 255 0 R1 slur 256 1
+M 255 0 L1 slur 255 3.5
+M 255 .5 U >
+M 255 .5 L >
+M 255 3.5 U !
+M 255 3.5 L !
+M 255 3.5 L1 wedge
+R1 255 | 0+2:G5 2+1.5:F#5 3.5+.5:E5
+D1 255 | 0+3:~C#4,E4,B4 3+1:A#4,C#5
+L1 255 | 0+1*4:F#2,F#3 1+1*4:F#2,F#3 2+1*4:F#2,F#3 3+.5%:F#2,F#3 3.5+.5:F#2
+M 256 0 U p
+M 256 0 L p
+M 256 1 L p
+M 256 1 L (Pauke.)
+R1 256 | 0+1:C#6 1+3:B5
+D1 256 | 0+4:D5,F#5
+L1 256 | 0+1:B3,D4,F#4,B4 1+3:D3,F#3
+S1 256 | 0+1:r 1+1*4:B2,B3 2+1*4:B2,B3 3+1*4:B2,B3
+M 257 1 U p
+R1 257 | 0+1:~D5,F#5,B5 1+3:B4,D5,F#5,B5
+L1 257 | 0+1:~D3,F#3 1+3:r
+S1 257 | 0+1*4:B2,B3 1+1*4:B2,B3 2+1*4:B2,B3 3+1*4:B2,B3
+M 258 .5 L più f
+M 258 1 U (Clar. Fag.)
+M 258 1 U più p
+R1 258 | 0+1:r 1+3:B3,D4,F#4,B4
+L1 258 | 0+1%:B2,B2,B1,B2 1+1*4:B1,B2 2+1*4:B1,B2 3+1*4:B1,B2
+M 259 0 L <
+M 259 1 U ff
+M 259 1 U (Tromp. Pos.)
+M 259 1 L ff
+M 259 1 L1 wedge
+M 259 1.4 L !
+M 259 1.5 L f
+M 259 2 L dim.
+M 259 2 R1 fermata
+M 259 2 S1 fermata
+M 259 2.3 L >
+M 259 3.5 L !
+M 259 3.9 L p
+R1 259 | 0+1:r 1+1:D3,F#3,B3 2+2:r
+L1 259 | 0+1:r 1+1:B1,B2 2+2:r
+S1 259 | 0+.5%:B1,B2 .5+.5:B1 1+.5:r 1.5+.5%:B1,B2 2+2*8:B1,B2
