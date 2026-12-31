@@ -1898,8 +1898,8 @@ M 166 0 U1 slur 166 2
 M 166 0 D1 slur 166 2
 M 166 2 U1 slur 167 3
 # bar 166: "Führer-losse" is how the print divides and spells it: los-se
-U1 166 | 0+2:A3,^Ab4 2+2:G3,G4
-D1 166 | 0+2:Bb3 2+1.5:C4 3.5+.5:C4
+U1 166 | 0+2:~Ab3,Ab4 2+2:G3,G4
+D1 166 | 0+2:B3 2+1.5:C4 3.5+.5:C4
 L1 166 | 0+4:E2
 M 167 0.75 U <
 M 167 2.5 U !
