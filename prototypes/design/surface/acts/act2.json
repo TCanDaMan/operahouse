@@ -2,7 +2,7 @@
  "scenes":[
  {"from":["act2-p094"],"name":"Klingsor’s castle","bars":426,"moments":[[1,"Orchestra alone"],[69,"Klingsor at his mirror"],[104,"He calls Kundry up"],[205,"Kundry refuses"],[274,"Her despair"],[303,"Klingsor on the wall"],[373,"Parsifal on the wall"]]},
  {"from":["act2-p117"],"name":"The Flower Maidens","bars":95,"moments":[[11,"The maidens rush in"],[33,"They find Parsifal"],[60,"He comes down to them"]]},
- {"from":["act2-p133"],"name":"The maidens’ waltz","bars":111},
+ {"from":["act2-p133"],"name":"The maidens’ waltz","bars":139,"moments":[[1,"The maidens come closer"],[30,"Dressed as flowers"],[46,"The waltz"],[85,"Are you flowers?"],[116,"They plead with him"]]},
  {"from":["act2-p147"],"name":"The maidens quarrel","bars":125,"moments":[[1,"They offer themselves"],[22,"They quarrel"],[50,"They mock him"],[79,"Kundry calls his name"],[111,"The maidens leave"]]},
  {"from":["act2-p163"],"name":"Kundry’s story","bars":230,"moments":[[1,"His name"],[40,"His mother, Herzeleide"],[131,"Parsifal’s grief"],[172,"The kiss"]]},
  {"from":["act2-p175"],"name":"After the kiss","bars":265,"moments":[[1,"The wound"],[35,"He remembers the Grail"],[111,"Kundry’s plea"],[261,"Parsifal answers"]]},
