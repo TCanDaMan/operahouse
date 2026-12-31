@@ -24,3 +24,6 @@ Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of 
 - Bars are numbered through the act up to the first missing part, and from 1 in each scene after it.
 - A scene counts as read twice when its data says so for at least 8% of its bars, or when it has `"checked":true`. `"draft":true` forces the Unchecked label.
 - Known gaps: grace notes are drawn but silent; the bells play on the piano; after the first prelude there is only the piano, no orchestra.
+
+## Where am I
+`where.js` holds who is on stage, what happens and which tune sounds. Make it with `python3 prototypes/writing/where.py`: Neon's texts, our corrections (`where-fixes.json`) and the list of tune places, which has only sure ones. Bars count from 1 in each scene.

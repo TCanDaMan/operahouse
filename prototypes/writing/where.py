@@ -37,5 +37,10 @@ for a in ('act1', 'act2', 'act3'):
     W[a] = {k: {'t': v.get('scene', ''), 'm': {b: [x['who'], x.get('now', '')] for b, x in v.items() if b != 'scene'}} for k, v in d.items()}
     for k, u in T[a].items(): W[a].setdefault(k, {'t': '', 'm': {}})['u'] = u
 words |= fix.get('TUNES', {})
+import re
+curl = lambda t: re.sub(r'"([^"]*)"', '“\\1”', t).replace("'", '’')
+words = {k: curl(v) for k, v in words.items()}
+for d in W.values():
+    for v in d.values(): v['t'] = curl(v['t']); v['m'] = {b: [curl(x) for x in m] for b, m in v['m'].items()}
 (H.parent / 'design/surface/where.js').write_text('/* Who is on stage, what happens and which tune sounds, scene by scene. Texts by Gemini 4 Neon, checked against the score. Made by prototypes/writing/where.py */\n'
  + 'const TUNES=' + json.dumps({k: [n, words.get(k, ''), s] for k, (n, s) in N.items()}, ensure_ascii=False, separators=(',', ':')) + '\nconst WHERE=' + json.dumps(W, ensure_ascii=False, separators=(',', ':')) + '\n')

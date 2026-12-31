@@ -1,1 +1,63 @@
-{"act1":{"Prelude":{"1":{"who":"Nobody. The curtain is closed."}},"The Grail is uncovered":{"1":{"who":"Amfortas, Gurnemanz, Parsifal, the knights, four boys"}}}}
+{
+ "act1": {
+  "Prelude": {
+   "1": {
+    "who": "Nobody. The curtain is closed."
+   }
+  },
+  "The Grail is uncovered": {
+   "1": {
+    "who": "Amfortas, Gurnemanz, Parsifal, the knights, four boys"
+   }
+  },
+  "Gurnemanz’s story": {
+   "113": {
+    "now": "Deeply moved, Gurnemanz speaks of the holy spear, remembering how he saw it wielded by the unholiest hand, and loses himself in memory."
+   },
+   "120": {
+    "now": "Gurnemanz remembers Amfortas going against Klingsor and falling into a fearfully beautiful woman's arms near the castle. Klingsor vanished laughing with the holy spear. Gurnemanz covered Amfortas's flight, but a wound burned in the King's side that will never close."
+   },
+   "287": {
+    "now": "When the aged Titurel handed rule to his son, Amfortas tried to end the magic. Now Klingsor holds the spear and thinks the Grail is nearly his. A squire says whoever brought the spear back would win fame and fortune."
+   }
+  },
+  "The swan": {
+   "4": {
+    "now": "Shouts come from the lake as a wild swan flutters weakly in and falls. A knight draws an arrow from its breast. Another says Amfortas had greeted it as a good sign. Knights and squires lead Parsifal in with his bow."
+   }
+  },
+  "Everyone leaves": {
+   "80": {
+    "now": "Gurnemanz has followed the knights out. One unseen singer sings, \"Knowing through compassion, the pure fool.\" Other unseen singers answer, \"Blessed in the faith!\" and \"Blessed!\"",
+    "who": "Nobody. Unseen voices from above"
+   }
+  }
+ },
+ "act2": {
+  "Kundry’s story": {
+   "1": {
+    "now": "Standing back, Parsifal asks why she called him. Kundry explains his dying father Gamuret gave him the name Parsifal, the pure fool. Filled with dread, Parsifal asks if she grew here; she says her home is far away."
+   }
+  },
+  "After the kiss": {
+   "1": {
+    "now": "Parsifal feels Amfortas's wound bleed inside him, then realizes the fire in his heart is terrible longing and sinful desire overpowering his senses. While Kundry stares at him in terror and amazement, he slips into a complete trance."
+   }
+  }
+ },
+ "act3": {
+  "Gurnemanz finds Kundry": {
+   "68": {
+    "now": "Gurnemanz pulls Kundry, cold and stiff, from the thorns and rubs her until she wakes with a cry. Paler and no longer wild, she gets up and sets about serving. Asked for thanks, Kundry sings hoarsely, \"To serve, to serve.\""
+   }
+  },
+  "Parsifal heals Amfortas": {
+   "11": {
+    "now": "Entering unnoticed with Gurnemanz and Kundry, Parsifal touches Amfortas's side with the spear's point. Amfortas's face lights up in holy rapture; Gurnemanz supports him. Parsifal says he now holds the office, walks to the middle, and raises the spear."
+   },
+   "42": {
+    "now": "Parsifal announces he has brought back the holy spear. Everyone gazes up at it in the highest rapture. Looking at its point, inspired, Parsifal says he sees holy blood flowing from it, longing for the kindred spring in the Grail."
+   }
+  }
+ }
+}
