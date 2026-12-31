@@ -18,7 +18,7 @@ def main(path,loose):
         if k=='S': S.append((int(h[1]),int(h[2]),int(h[3]),int(h[4]))); continue   # S page system firstbar lastbar
         if k=='C': V[h[1]]=list(V[h[2]]); continue
         if k in('P','K','W','M','X'): continue
-        if k!='V' and not re.match(r'[RLAMBUSIDT]\d$',k): bad.append(f'line {no}: unknown kind {k}'); continue
+        if k!='V' and not re.match(r'[RLAMBUSIDTG]\d$',k): bad.append(f'line {no}: unknown kind {k}'); continue
         for t in body.split():
             m=re.match(r'([\d./]+)\+([\d./]+)(~\d|%|\*\d+|@\d)?:(.+)$',t)
             if not m: bad.append(f'line {no}: cannot read {t}'); continue
