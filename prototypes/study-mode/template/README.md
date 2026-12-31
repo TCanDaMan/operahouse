@@ -9,11 +9,11 @@ For a new piece:
 `polish` in `orchestra.json` holds Tyler's notes from 2026-12-31: trumpets start soft and sit deeper in the hall; fast string arpeggios are evened out, softened and melted together (`polish.py`). `touch` holds the same ideas for the playing itself, for the next Logic recording; those numbers have not been tried in Logic.
 
 Swap a sound: change `sound` to `now` (one player, or the studio strings), `section` or `blend`.
-Not yet reusable as is: file numbers in `fullmix.py`, the tempo shaping in `perform.py` (`lean`, `SECTIONS`) and the seats of instruments the prelude doesn't use are still written for this piece.
+The file numbers in `fullmix.py` and the tempo shaping in `perform.py` (`lean`, `SECTIONS`) belong to the prelude; scenes use `scene.py` and `scenemix.py`.
 
 ## A scene of the opera
 `python3 scene.py act1-p056 STUDY_DIR` does step 1 for a scene typed on the singers' branch (STUDY_DIR is that branch's `prototypes/study-mode`). It writes `midi/scenes/NAME-orchestra.mid`, `NAME-strings.mid` (the same bowed strings for the Jam Pack sections, to blend) and `NAME.json` (track by track: patch, seat, what to check in Logic; and the second each bar starts). It plays trills as notes, reads "pizz.", "Bogen" and "cresc." from the marks file, and guesses where the bow comes back if no "Bogen" is entered (it prints each guess).
 
-Seats and sounds for bass clarinet, stage trumpets and trombones, side drum and Grail bells are Claude's choice until Tyler has heard them. `fullmix.py` still mixes only the prelude.
+Seats and sounds for bass clarinet, stage trumpets and trombones, side drum and Grail bells are Claude's choice until Tyler has heard them. After recording, `python3 scenemix.py NAME STUDY_DIR <orchestra export> <strings export> out.mp3 lines/` mixes the scene with the same rules (`--only hn3,vc` for a quick try). Balance moves for one scene go in `template/NAME.json`, in the form of `parsifal-prelude.json`. Tried with rough stand-in sounds on five players, not yet on a Logic recording.
 
 `carry` in `orchestra.json` keeps the horns over the strings (Tyler, 2026-12-31: "the horn is better").

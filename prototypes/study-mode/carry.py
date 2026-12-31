@@ -3,7 +3,7 @@ lift: dB added to a horn, by its marking.  Logic's solo horn gets much too quiet
 unison: dB for a string line while it plays the very notes of a horn.  tremolo: dB for shimmering strings under a horn's tune."""
 import json, os, numpy as np, perform as P, mix as M
 HERE=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(HERE+'/data/parsifal-prelude.json')); C=P.TEMPLATE['carry']; HZ=50
-STR=('vn1','vn2','va','vc','cb'); N=int((M.at(117)+4)*HZ)
+STR=('vn1','vn2','va','vc','cb'); N=int((M.at(M.LAST+1)+4)*HZ)
 def notes(p):
     """(start, end, midi, marking at start, at end, marks), in recorded seconds; tied notes are one"""
     L=next(l for l in D['lines'] if l['id']==p)

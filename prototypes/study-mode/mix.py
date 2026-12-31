@@ -2,8 +2,8 @@
 import subprocess, re, glob, numpy as np, build as B, perform as P
 from concurrent.futures import ThreadPoolExecutor
 SR=48000
-CK=P.Clock('whole',1,116); _q,_s=np.array(CK.pts).T
-at=lambda b,x=0:float(np.interp(float(B.t0[b])+x,_q,_s)) if b<=116 else float(_s[-1])
+LAST=max(B.t0); CK=P.Clock('whole',1,LAST); _q,_s=np.array(CK.pts).T
+at=lambda b,x=0:float(np.interp(float(B.t0[b])+x,_q,_s)) if b<=LAST else float(_s[-1])
 LINES=[(p,div,how) for p,_,_,div,how in P.order()]                     # line i is file number i+1
 def seg(f,a,z):
     y=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',f'{a:.4f}','-t',f'{z-a:.4f}','-i',f,'-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)

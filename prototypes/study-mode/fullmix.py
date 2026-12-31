@@ -3,12 +3,12 @@ Who plays, where they sit and how loud: template/orchestra.json.  Balance moves 
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
 import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K
 from multiprocessing import Pool
-from mix import SR, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
+from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
 SECTIONS={'tp1':5,'tp2':6,'tp3':7,'tb1':8,'tb2':9,'tb3':10,'hn1':1,'hn2':2,'hn3':3,'hn4':4}     # file numbers of the orchestral players
 NEW={('fl1',''):1,('fl2',''):2,('fl3',''):3,('cl1',''):4,('cl2',''):5,('cl3',''):6,('vn1',''):7,('vn1','b'):8,('vn2',''):9,('vn2','b'):10,('va',''):11,('va','b'):12,('vc',''):13,('vc','b'):14,('cb',''):15,('timp',''):16}
 PIECE=json.load(open(P.HERE+'/template/parsifal-prelude.json'))
-END=at(117)+3; POLISH=True
+END=at(LAST+1)+3; POLISH=True
 def convolve(x,ir):
     """overlap-add, one channel"""
     n=len(ir); N=2**18; h=N-n+1; H=np.fft.rfft(ir,N); y=np.zeros(len(x)+N,np.float32)
@@ -16,7 +16,7 @@ def convolve(x,ir):
     return y[:len(x)]
 def rms(y): return 20*np.log10(np.sqrt((y**2).mean())+1e-9)
 def spans(p): return [(at(n['bar'],float(n['beat'])),at(n['bar'],float(n['beat']))+0,n) for n in B.snd if n['part']==p]
-def when(q): return float(np.interp(float(q),*np.array([(x+0,y) for x,y in P.Clock('whole',1,116).pts]).T))
+def when(q): return float(np.interp(float(q),*np.array([(x+0,y) for x,y in P.Clock('whole',1,LAST).pts]).T))
 def low_bassoon(ld):
     """The contrabassoon's 11 notes were recorded an octave too low (a reading mistake, fixed 2026-12-31).  Until it is recorded again,
     each note is borrowed from the nearest pitch Logic's low bassoon really played, moved at most three semitones."""
@@ -47,8 +47,8 @@ def part(a):
         b,g=np.array(PIECE['ride'][k],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
     g=K.gain(p)
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
-    e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,117)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
-    y=(y+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
+    e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
+    y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','96k',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=3):
