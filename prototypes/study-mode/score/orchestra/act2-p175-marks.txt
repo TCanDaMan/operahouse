@@ -1,0 +1,120 @@
+tempo 26 poco rallent.
+tempo 28 Allmählich im Zeitmaass etwas nachlassend.
+tempo 33 Sehr zurückhaltend.
+tempo 35 Langsam.
+tempo 51 Etwas belebend.
+tempo 57 Zurückhaltend.
+tempo 65 poco rallent.
+tempo 66 Breit.
+tempo 71 rallentando
+tempo 80 Sehr langsam.
+tempo 101 Belebt.
+tempo 103 rallent.
+tempo 104 Sehr beschleunigend.
+tempo 106 Schnell.
+tempo 160 Sehr langsam und feierlich.
+tempo 167 Etwas beschleunigend.
+tempo 169 Wieder sehr langsam.
+tempo 177 Schnell belebend.
+tempo 181 poco rall.
+tempo 182 accel.
+tempo 183 Ziemlich bewegt.
+tempo 191 Belebend.
+tempo 194 Beruhigend.
+tempo 205 ritenuto
+tempo 207 acceler.
+tempo 209 Wieder lebhaft.
+tempo 213 Lebhaft.
+tempo 231 accel.
+tempo 236 poco riten.
+tempo 237 Im früheren Zeitmaasse. Bewegt.
+tempo 257 rallentando
+tempo 260 a tempo
+fermata all | 168
+words ob3 cl3 eh | 2:2 ausdrucksvoll
+words hn2 | 28:1 gestopft
+words cb | 28:1 pizz.
+words cb | 29:1 Bogen
+words cl1 eh vc | 38:2 ausdrucksvoll
+words cl2 eh | 41:1 ausdrucksvoll
+words ob2 | 42:1 ausdrucksvoll
+words ob1 cl1 | 44:1 ausdrucksvoll
+words ob2 cl2 vn2 | 47:1 ausdrucksvoll
+words ob1 ob2 cl1 vn1 | 49:1 ausdrucksvoll
+words vn1 vc | 64:2 ohne Dämpfer
+words vn2 va | 64:1 mit Dämpfer
+words va | 65:1 pizz.
+words va | 66:1 Bogen
+words vc cb | 75:1 ausdrucksvoll
+words hn1 | 73:2 zart
+words cl1 | 82:1 ausdrucksvoll
+words ob1 hn12 bn12 | 83:1 dolce
+words vn1.a | 84:1 allein
+words vn1.a | 85:1 sehr ausdrucksvoll
+words cl1 | 87:1 dolce
+words hn1 | 87:3 sehr zart
+words cl1 | 90:1 dolce
+words cl1 | 91:4 dolce
+words hn1 | 91:3 zart
+words vn1.a | 92:3 sehr gefühlvoll
+words vn1.a | 93:2 cresc.
+words vn1.b vn2 va | 93:1 pizz.
+words vc | 93:3 pizz.
+words vn1.a | 94:2 leidenschaftlich
+words cl1 | 95:1 zart, ausdrucksvoll
+words cb | 97:1 pizz.
+words vc | 98:1 Bogen
+words vn1 | 98:1 ausdrucksvoll
+words cb | 104:1 pizz.
+words cb | 106:1 Bogen
+words vn1 | 117:2 ausdrucksvoll
+words ob1 | 120:1 ausdrucksvoll
+words cl1 | 122:1 ausdrucksvoll
+words vn1 | 127:1 ausdrucksvoll
+words hn1 hn2 hn3 hn4 | 130:1 gestopft
+words vn2 va vc | 130:2 pizz.
+words vn2 va vc | 132:1 Bogen
+words cl3 eh | 162:2 ausdrucksvoll
+words timp | 160:1 sehr leise, aber schwer
+words cb | 162:1 pizz.
+words cb | 163:1 Bogen
+words cb | 164:1 pizz.
+words vn2 va vc cb | 168:1 pizz.
+words cl3 eh | 177:2 ausdrucksvoll
+words vn1 | 179:1 sehr leidenschaftlich
+words vn2 cb | 183:1 pizz.
+words vn2 | 185:3 Bogen
+words cb | 190:3 Bogen
+words vn2 | 191:1 sehr leidenschaftlich beschleunigend
+words fl1 fl2 | 201:1 zart
+words cl2 cl3 | 201:1 weich
+words fl1 fl2 fl3 | 207:1 accel.
+words ob1 ob2 ob3 cl2 cl3 eh | 207:2 cresc.
+words hn2 hn4 | 207:1 cresc.
+words vn1 vn2 vc | 209:1 pizz.
+words va | 209:4 pizz.
+words vn1 | 210:3 Bogen
+words vn2 va vc cb | 211:1 Bogen
+words vn1 vn2 va vc cb | 211:1 dim.
+words hn12 vn2 | 213:4 cresc.
+words vn1 vn2 va vc | 218:2 pizz.
+words vc | 218:4 Bogen
+words vn1 vn2 va | 219:1 Bogen
+words ob12 cl23 eh bn12 | 220:1 cresc.
+words vc cb | 220:1 cresc.
+words bn3 hn3 vn1 vn2 va | 221:1 cresc.
+words bn3 vn1 vn2 va vc cb | 224:1 cresc.
+words ob12 bn3 vn1 vn2 va vc cb | 227:1 dim.
+words cl1 eh hn3 bn12 | 227:3 dim.
+words vn1 | 230:3 marc.
+words cl1 | 231:1 ausdrucksvoll
+words vn1 | 231:1 sehr leidenschaftlich
+words vc | 231:3 ausdrucksvoll
+words cl1 vn2 va | 231:1 cresc.
+words ob12 | 232:3 ausdrucksvoll
+words hn1 | 239:2 ausdrucksvoll
+words bn1 | 246:1 dolce
+words cl12 bn12 | 246:1 dim.
+words ob123 eh hn12 hn34 vn2 va vc cb | 260:1 cresc.
+words vn1 | 261:1.5 cresc.
+words vn1 | 265:3 cresc.

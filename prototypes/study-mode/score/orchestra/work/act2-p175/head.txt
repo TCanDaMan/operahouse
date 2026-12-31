@@ -1,0 +1,19 @@
+# Parsifal, Act II, act2-p175 (after "Amfortas! Die Wunde!": Parsifal's vision, Kundry's plea and her curse, to "Auf Ewigkeit wär'st du verdammt mit"), 265 bars: the orchestra.
+# Source: 1906 Schott study score, plate 27200b, archive.org parsifaleinbhnen02wagn, images 233 (from its second bar) to 290 (first four bars).
+# Typed 2026-12-31 by one reader; not second-read yet. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# The solo violin of bars 84-97 ("Eine Viol. allein") is vn1.a; the other first violins are vn1.b.
+# Horn 4 in the old bass clef (bars 233-236) is entered an octave higher than printed, to sound right.
+# Flute 3 plays the piccolo in bar 168; entered as it sounds, an octave higher than printed.
+# Two-note tremolos are written out as alternating 32nds; measured tremolos marked 6 or 12 (bars 213-222) as sixteenth triplets.
+# Not in the data (no way to write them): grace notes, in bars 95 (violas), 164 and 165 (violins 2, violas), 232 (cellos, after the trill).
+# ? 15-18 bassoons 1, 2: printed under a tenor clef, but only the bass clef fits the other players; read as bass clef.
+# ? 33 low instruments and violas: A natural in the third beat, printed so for six players; the vocal score's piano has A flat.
+# ? 61 violins 1: A flat; the vocal score's piano has G in the first half.
+# ? 87, 91 violins, violas, cellos: arcs at the end of the bar lead into a rest; not entered as ties.
+# ? 84-92 strings: the short rests before the triplet pulses are printed as sixteenth rests; entered as rests of a triplet eighth where the bar needs it.
+# ? 93 horn 1: F sharp as printed (the piano agrees), though the arc and the repeated sharp look like a tie from the G sharp of bar 92.
+# ? 98-100, 160-168 clarinet in A: printed without a key signature; the notes are entered with their own signs.
+# ? 185 bassoon 2, violas: A sharp; the vocal score's piano has A natural.
+# ? 191 violas: the D of the third beat carries no sign of its own; read as D flat from the beat before.
+# ? 218 violins 1: the bar has an eighth and a quarter rest too many in print.
+# ? 248 cellos: printed with two dots and a quarter, which overfills the bar; entered with one dot.
