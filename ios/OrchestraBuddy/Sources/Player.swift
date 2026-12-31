@@ -92,6 +92,18 @@ import SwiftUI
         let h = stage.hidden(); if h.above != above { above = h.above }; if h.below != below { below = h.below }
     }
 
+    #if PROBE
+    /// For measuring only: launched with `-probe-from 620`, it plays by itself from there, with `-probe-line cl1` in front, or with `-probe-piano YES` the piano version.
+    func probe() {
+        guard kept.object(forKey: "probe-from") != nil else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [self] in
+            piano = kept.bool(forKey: "probe-piano"); pos = score.time(seconds: kept.double(forKey: "probe-from")); dive()
+            if let id = kept.string(forKey: "probe-line"), let i = score.lines.firstIndex(where: { $0.id == id }) { pin([i]) }
+            start()
+        }
+    }
+    #endif
+
     // MARK: which players are on the page
 
     private func ids(_ s: Set<Int>) -> [String] { s.map { score.lines[$0].id } }

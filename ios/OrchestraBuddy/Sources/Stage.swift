@@ -95,7 +95,7 @@ final class Stage {
         func most(_ a: [Int]) -> Double { Double(a[Int(0.965 * Double(a.count - 1))]) / 2 }
         var g = (gap: max(most(v) + 0.8, Double(notes) / 2 + 0.4, 3.4), words: 0.0)
         if p >= 0, score.lines[p].sings {
-            let under = max(most(bars.map { score.lines[p].notesDown[$0] }.sorted()) + 2.3, 3.6)
+            let under = max(most(bars.map { score.lines[p].notesDown[$0] }.sorted()) + 3, 4.2)
             g = (under + max(k < 0 ? 0 : most(bars.map { score.lines[k].marksUp[$0] }.sorted()), 1) + 1.1, 4 + under)
         }
         gaps[key] = g; return g
@@ -108,12 +108,16 @@ final class Stage {
         return y < 80 ? -y / unit + (word ? 1.5 : 0.9) + Double((word ? l.marksDown : l.notesDown)[b]) / 2 <= rows[k].y - rows[j].y - 4 + 0.1
             : (y - 160) / unit + 0.4 + Double((word ? l.marksUp : l.notesUp)[b]) / 2 <= rows[j].y - rows[k].y - 4 + 0.1
     }
+    /// Where names have no column of their own they stand above the staff: when everyone keeps one place, there is room for them under the neighbour's staff, and under its sung words.
+    private func between(_ p: Int, _ k: Int) -> Double {
+        let g = apart(p, k); return fixed && W <= 700 ? max(g.gap, 4.7 + (score.lines[p].sings ? g.words - 4 : 0)) : g.gap
+    }
     func arrange(now: Bool = false) {
         var y = 0.0, prev = -1
         for i in rows.indices {
             rows[i].up = -1; rows[i].down = -1
             if shown[i] {
-                y = prev < 0 ? max(2, apart(-1, i).gap) : y + 4 + apart(prev, i).gap
+                y = prev < 0 ? max(2, apart(-1, i).gap) : y + 4 + between(prev, i)
                 rows[i].up = prev; if prev >= 0 { rows[prev].down = i }
                 if score.lines[i].sings { rows[i].words = apart(i, -1).words }
                 prev = i
@@ -201,7 +205,8 @@ final class Stage {
         let busy = score.lines.indices.filter { i in shown[i] && score.lines[i].notes.contains { $0.at < t + 16 && $0.stop > t } }
         for r in rows where r.wanted > 0 {
             let a = r.target - 3
-            let s = busy.reduce(0.0) { $0 + (rows[$1].target >= a + 2 && rows[$1].target + 5 <= a + L / sp ? (front.contains($1) ? 20 : score.lines[$1].sings ? 4 : 1) : 0) }
+            // clear of the button at the bottom that names the players below, sung words included
+            let s = busy.reduce(0.0) { $0 + (rows[$1].target >= a + 2 && rows[$1].target + (score.lines[$1].sings ? rows[$1].words + 1 : 5) <= a + (L - 46) / sp ? (front.contains($1) ? 20 : score.lines[$1].sings ? 4 : 1) : 0) }
             if s > best.0 { best = (s, a) }
         }
         let fits = rowsH * sp <= L
@@ -417,19 +422,21 @@ final class Stage {
             var z = seek(l.notes, pos + 0.004) { $0.at } - 1
             while z >= 0, l.notes[z].at > pos - l.longest { if l.notes[z].stop > pos + 0.004 { lit = l.notes[z].head; break }; z -= 1 }
         }
+        let dash = p.width("-", .serif, size)
         var end = -99.0, q = seek(l.sung, t0 - 4) { l.heads[$0.head].at }
         p.alpha = min(r.show, s.o)
         while q < l.sung.count {
-            let w = l.sung[q], h = l.heads[w.head]; if h.at > t1 { break }
-            let next = q + 1 < l.sung.count ? l.sung[q + 1] : nil, wide = p.width(w.text, .serif, size)
-            // crowded words move along, none is ever left out
-            let gap = q > 0 && l.sung[q - 1].goesOn ? 1 : sp * 0.7, x = max(X(h), end + gap + wide / 2), y = lerp(row - sp * 2, row, v.a)
-            p.text(w.text, .serif, size, x - wide / 2, y, lit >= w.head && lit < next?.head ?? .max ? .red : .ink)
-            end = x + wide / 2
-            if w.goesOn, let next {
-                let to = X(l.heads[next.head]) - p.width(next.text, .serif, size) / 2
-                if to - end > sp * 0.9 { p.text("-", .serif, size, (end + to) / 2 - p.width("-", .serif, size) / 2, y, .ink) }
-            } else if w.over >= 0 {
+            // a little past the edge, for the hyphen that leads there
+            let w = l.sung[q], h = l.heads[w.head]; if h.at > t1 + 4 { break }
+            let next = q + 1 < l.sung.count ? l.sung[q + 1] : nil, wide = p.width(w.text, .serif, size), y = lerp(row - sp * 2, row, v.a)
+            var x = X(h) - wide / 2
+            if q > 0, l.sung[q - 1].goesOn, end > -99 {
+                // inside a word: a hyphen where one fits, else the syllables touch, so that it never looks like two words
+                if x - end > dash + 3 { p.text("-", .serif, size, (end + x - dash) / 2, y, .ink) } else { x = end + 0.3 }
+            } else { x = max(x, end + sp * 0.7) } // crowded words move along, none is ever left out
+            p.text(w.text, .serif, size, x, y, lit >= w.head && lit < next?.head ?? .max ? .red : .ink)
+            end = x + wide
+            if !w.goesOn, w.over >= 0 {
                 let to = X(l.heads[w.over]) + sp * 0.6
                 if to - end > 8 { p.rect(end + 4, y, to - end - 4, 1, .ink); end = to }
             }
@@ -508,7 +515,7 @@ final class Stage {
         // the ruler: tempo words and bar numbers
         p.alpha = a; if a > 0.05 { p.rect(0, 0, W, ruler, .paper) }
         let base = safeTop + 17, w = barX(b0 + 1) - barX(b0), avg = (barX(min(score.bars.count, b1 + 1)) - barX(b0)) / Double(b1 + 1 - b0)
-        let by = [1, 2, 5, 10, 20].first { Double($0) * min(w > 0 ? avg : 1e9, avg) > 38 } ?? 20
+        let by = [1, 2, 5, 10, 20, 50, 100].first { Double($0) * min(w > 0 ? avg : 1e9, avg) > 38 } ?? 100
         var said: [(Double, Double)] = []
         if sp > 1.6 {
             p.alpha = 1
@@ -520,21 +527,30 @@ final class Stage {
                 said.append((x - 4, e + 8))
             }
         }
-        p.alpha = lerp(0.8, 1, a)
+        p.alpha = lerp(0.8, 1, a); var free = -1e9
         for b in b0...b1 {
             let no = b + 1; if no % by != 0, !(no == 1 && by < 10) { continue }
-            let x = barX(b) + 3; if x < 2 || x > W - 14 || said.contains(where: { x + 20 > $0.0 && x < $0.1 }) { continue }
-            p.text("\(no)", .sans, 12, x, base, .quiet)
+            let x = barX(b) + 3; if x < max(2, free) || x > W - 14 || said.contains(where: { x + 20 > $0.0 && x < $0.1 }) { continue }
+            p.text("\(no)", .sans, 12, x, base, .quiet); free = x + p.width("\(no)", .sans, 12) + 4
         }
         if a < 0.75 {
             p.alpha = 1 - a / 0.75; let size = phone ? 12.0 : 14.0
             // from the right: a name that would touch later ones stands above them, so no upright runs through a name
-            var placed: [(x: Double, j: Int)] = []
+            var placed: [(x: Double, from: Double, to: Double, j: Int)] = []
+            func place(_ name: String, _ x: Double, _ from: Double, _ to: Double, _ j: Int, short: Bool = false) {
+                placed.append((x, from, to, j)); let y = bottom - 8 - Double(j) * 18
+                p.rect(x, y - 12, 1.5, 14 + (short ? 0 : Double(j) * 18), .ink); p.text(name, .sans, size, from, y, .ink)
+            }
+            var late: [(name: String, x: Double, from: Double, to: Double)] = []
             for s in (phone ? score.scenes.map { Score.Place(bar: $0.bar, name: $0.name) } : score.places).reversed() {
-                let x = barX(s.bar - 1), e = x + 11 + p.width(s.name, .sans, size), j = placed.filter { $0.x < e }.map { $0.j + 1 }.max() ?? 0
-                placed.append((x, j))
-                let y = bottom - 8 - Double(j) * 18
-                p.rect(x, y - 12, 1.5, 14 + Double(j) * 18, .ink); p.text(s.name, .sans, size, x + 5, y, .ink)
+                let x = barX(s.bar - 1), wide = p.width(s.name, .sans, size)
+                if x < W, x + 5 + wide > W - 6, xAt(score.total) <= W { late.append((s.name, x, x - 5 - wide, x - 5)); continue }
+                place(s.name, x, x + 5, x + 5 + wide, placed.filter { $0.x < x + 11 + wide }.map { $0.j + 1 }.max() ?? 0)
+            }
+            // no room before the edge: the name stands left of its upright, above the others there, and the upright stays short so that it runs through none of them
+            for s in late {
+                let j = placed.filter { $0.x < s.to + 6 && $0.x > s.from - 4 || $0.from < s.to + 6 && $0.to > s.from - 4 }.map { $0.j + 1 }.max() ?? 0
+                place(s.name, s.x, s.from, s.to, j, short: true)
             }
         }
         p.alpha = 1

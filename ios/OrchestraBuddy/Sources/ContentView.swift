@@ -143,17 +143,27 @@ private struct Foot: View {
             Button { details = true } label: {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack(alignment: .firstTextBaseline, spacing: 12) {
-                        Text(player.wide ? player.score.title : p.name).font(.custom("Baskerville", size: low ? 24 : 30)).lineLimit(1).minimumScaleFactor(0.7)
-                        if !player.wide { Text("Bars \(p.bar) to \(next)").font(.system(size: 15)).foregroundStyle(Color.dim).lineLimit(1).layoutPriority(1) }
+                        let name = player.wide ? player.score.title : p.name, bars = player.wide ? "" : "Bars \(p.bar) to \(next)"
+                        // the name is never cut short: it gets smaller, then the bar numbers go
+                        ViewThatFits(in: .horizontal) {
+                            heading(name, low ? 24 : 30, bars); heading(name, 24, bars); heading(name, 24, "").minimumScaleFactor(0.7)
+                        }
                         Spacer(minLength: 0)
                         Image(systemName: "chevron.up").font(.system(size: 16, weight: .semibold)).frame(width: 44, height: 44).background(Color.ink.opacity(0.06), in: .circle)
                     }
                     Text(player.wide ? player.score.about : p.text[player.depth])
-                        .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 4).multilineTextAlignment(.leading)
+                        .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 5).multilineTextAlignment(.leading)
                 }.contentShape(.rect)
             }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits")
             if seats { Spacer(minLength: 0); Seats(player: player).frame(maxWidth: 430) }
         }.padding(.horizontal, seats ? 32 : 16).padding(.top, low ? 8 : 18).frame(maxHeight: .infinity, alignment: .top)
+    }
+}
+
+private func heading(_ name: String, _ size: Double, _ bars: String) -> some View {
+    HStack(alignment: .firstTextBaseline, spacing: 12) {
+        Text(name).font(.custom("Baskerville", size: size)).lineLimit(1)
+        if !bars.isEmpty { Text(bars).font(.system(size: 15)).foregroundStyle(Color.dim).lineLimit(1) }
     }
 }
 

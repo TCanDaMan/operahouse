@@ -7,6 +7,9 @@ import SwiftUI
             Group {
                 if let player { ContentView(player: player) } else { Text("The music could not be opened.").font(.title2) }
             }.preferredColorScheme(.light)
+            #if PROBE
+            .onAppear { player?.probe() }
+            #endif
         }
     }
 }

@@ -96,8 +96,10 @@ final class Sound {
         if let l = laterFile {
             let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.start) * r)
             if skip < l.length {
-                later.scheduleSegment(l, startingFrame: skip, frameCount: AVAudioFrameCount(l.length - skip), at: nil); later.prepare(withFrameCount: 8192)
-                later.play(at: host(begun + max(0, seam.start - from)))
+                // started together with the recording and counted in samples: by the machine's clock the two would drift apart over ten minutes
+                let wait = AVAudioTime(sampleTime: AVAudioFramePosition((max(0, seam.start - from) * r).rounded()), atRate: r)
+                later.scheduleSegment(l, startingFrame: skip, frameCount: AVAudioFrameCount(l.length - skip), at: wait); later.prepare(withFrameCount: 8192)
+                later.play(at: host(begun))
             }
         }
         main.play(at: host(begun)); playing = true

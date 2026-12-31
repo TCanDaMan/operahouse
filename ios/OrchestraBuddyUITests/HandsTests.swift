@@ -22,6 +22,12 @@ final class HandsTests: XCTestCase {
     func shot(_ name: String) {
         let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
     }
+    /// Along the strip to a place, from 0 to 1. It is slid there from the left, because the play button covers part of the strip. The strip can be touched 7 points beyond its ends.
+    func slide(to x: Double) {
+        let strip = app.descendants(matching: .any)["Place in the piece"], w = strip.frame.width - 14
+        func on(_ x: Double) -> XCUICoordinate { strip.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0.5)).withOffset(CGVector(dx: 7 + x * w, dy: 0)) }
+        on(0.1).press(forDuration: 0.02, thenDragTo: on(x), withVelocity: 500, thenHoldForDuration: 0.15)
+    }
     /// From the whole piece to the page, at a place across it, and stopped there.
     func open(_ x: Double) { at(x, 0.4).tap(); wait(2.4); if !app.buttons["Whole piece"].exists { shot("not-opened") }; XCTAssert(app.buttons["Whole piece"].exists, "a tap opens the page"); if playing { at(0.6, 0.4).tap() }; wait(0.6) }
 
@@ -110,11 +116,12 @@ final class HandsTests: XCTestCase {
     }
     /// The prelude runs on into the first scene: the recording ends in bar 110, the sampled instruments take over, and the singers' rows come in at bar 114.
     func testRunsOnIntoTheScene() {
-        open(0.2)
-        let strip = app.descendants(matching: .any)["Place in the piece"]
-        strip.coordinate(withNormalizedOffset: CGVector(dx: 0.2775, dy: 0.5)).tap(); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
+        shot("whole-with-scene"); open(0.2)
+        slide(to: 0.2775); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
         app.buttons["Play"].tap(); wait(12); shot("crossing"); wait(26); XCTAssert(playing); XCTAssertGreaterThan(bar, 114); shot("first-scene")
-        strip.coordinate(withNormalizedOffset: CGVector(dx: 0.345, dy: 0.5)).tap(); wait(3); XCTAssert(playing); shot("singers")
+        slide(to: 0.302); wait(3); XCTAssert(playing); shot("singers")
+        // three voices close together: two squires and Gurnemanz
+        slide(to: 0.488); wait(3); XCTAssert(playing); shot("squires")
         at(0.6, 0.4).tap(); wait(1); shot("singers-stopped")
     }
     func testStopsAtTheEnd() {
