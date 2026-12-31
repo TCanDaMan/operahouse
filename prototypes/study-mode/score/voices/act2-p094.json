@@ -1,0 +1,2886 @@
+{
+ "status": "draft, not reviewed",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 94-116 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
+ },
+ "older_checked": true,
+ "poem_checked": true,
+ "self_check": {
+  "bars": [
+   90,
+   91,
+   92,
+   118,
+   133,
+   157,
+   158,
+   164,
+   165,
+   178,
+   181,
+   196,
+   197,
+   198,
+   214,
+   224,
+   368,
+   381,
+   404,
+   419
+  ],
+  "differences": [
+   {
+    "bar": 224,
+    "what": "right hand, beat 4: a C#5 struck again over a tied chord; the print has the tied chord itself as the first note of the triplet",
+    "right": "corrected"
+   }
+  ],
+  "note": "Same reader as the first reading. Not an independent error rate. The whole sung line was also read again: no wrong notes, five missing exclamation marks added."
+ },
+ "second_reading": {
+  "by": "Transcribe swan scene and first Flowermaidens",
+  "bars": [
+   7,
+   9,
+   19,
+   53,
+   59,
+   60,
+   70,
+   83,
+   86,
+   95,
+   110,
+   113,
+   119,
+   135,
+   146,
+   165,
+   177,
+   204,
+   209,
+   225,
+   226,
+   234,
+   252,
+   262,
+   280,
+   281,
+   298,
+   301,
+   321,
+   329,
+   333,
+   349,
+   355,
+   364,
+   374,
+   387,
+   388,
+   391,
+   393,
+   394,
+   402,
+   418,
+   420
+  ],
+  "differences": [
+   {
+    "bar": 391,
+    "what": "right hand, beat 2: the print has A4 and B sharp 4; A sharp 4 and B4 had been entered. The same slip ran on into bar 392 (outside the sample); both corrected",
+    "right": "second"
+   }
+  ],
+  "note": "1 of 43 bars wrong. Not fully blind: the first reader's S1 lines were seen before typing. Outside the sample, the chords that hold two neighbouring notes with a sharp or flat were looked at again on the scan: one more wrong note, bar 288 beat 4, G4 not G sharp 4, corrected. Lines of music counted on all 23 pages: 106, as typed."
+ },
+ "statements": [
+  {
+   "passage": "Klingsor at his mirror",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Die Zeit ist da.",
+   "english": "The time has come.",
+   "words": [
+    [
+     "Die Zeit",
+     "the time"
+    ],
+    [
+     "ist da",
+     "is here, has come"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor at his mirror",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Schon lockt mein Zauberschloss den Thoren, den kindisch jauchzend fern ich nahen seh'.",
+   "english": "Already my magic castle lures the fool, whom I see far off, coming nearer, shouting for joy like a child.",
+   "words": [
+    [
+     "Schon",
+     "already"
+    ],
+    [
+     "lockt",
+     "lures"
+    ],
+    [
+     "mein Zauberschloss",
+     "my magic castle"
+    ],
+    [
+     "den Thoren",
+     "the fool"
+    ],
+    [
+     "den … ich",
+     "whom I"
+    ],
+    [
+     "kindisch jauchzend",
+     "shouting for joy like a child"
+    ],
+    [
+     "fern",
+     "far off"
+    ],
+    [
+     "nahen seh'",
+     "see coming near"
+    ]
+   ],
+   "older": {
+    "corder": "Yon Fool who neareth, shouting like a child",
+    "forman": "The fool my wonder-burg has lit on, with boy's delight who shouting now is near",
+    "glyn": "for childish shouting"
+   },
+   "notes": [
+    "thor",
+    "kindisch"
+   ]
+  },
+  {
+   "passage": "Klingsor at his mirror",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Im Todesschlafe hält der Fluch sie fest, der ich den Krampf zu lösen weiss.",
+   "english": "In a sleep of death the curse holds her fast, whose cramp I know how to loosen.",
+   "words": [
+    [
+     "Im Todesschlafe",
+     "in the sleep of death"
+    ],
+    [
+     "hält … fest",
+     "holds fast"
+    ],
+    [
+     "der Fluch",
+     "the curse"
+    ],
+    [
+     "sie",
+     "her (Kundry)"
+    ],
+    [
+     "der ich",
+     "for whom I, whose (der is a \"to\" form here)"
+    ],
+    [
+     "den Krampf",
+     "the cramp, the rigid spasm"
+    ],
+    [
+     "zu lösen weiss",
+     "know how to loosen"
+    ]
+   ],
+   "older": {
+    "corder": "A deadly slumber lays its hold on her Whose anguish I can chase away.",
+    "forman": "In sleep like death the curse yet holds her fast, from whom its cramp to loose is mine.",
+    "glyn": "held by curse she lies; its iron grasp is mine to loose."
+   },
+   "notes": [
+    "sie-kundry",
+    "krampf",
+    "no-curse"
+   ]
+  },
+  {
+   "passage": "Klingsor at his mirror",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Auf denn! An's Werk!",
+   "english": "Up then! To work!",
+   "words": [
+    [
+     "Auf denn",
+     "up then"
+    ],
+    [
+     "An's Werk",
+     "to the work"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Herauf! Herauf! Zu mir!",
+   "english": "Up here! Up here! To me!",
+   "words": [
+    [
+     "Herauf",
+     "up here, up to me"
+    ],
+    [
+     "Zu mir",
+     "to me"
+    ]
+   ],
+   "notes": [
+    "poem-calls"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Dein Meister ruft dich Namenlose, Urteufelin! Höllenrose!",
+   "english": "Your master calls you, nameless one, first she-devil! Rose of hell!",
+   "words": [
+    [
+     "Dein Meister",
+     "your master"
+    ],
+    [
+     "ruft dich",
+     "calls you"
+    ],
+    [
+     "Namenlose",
+     "nameless one (a woman)"
+    ],
+    [
+     "Urteufelin",
+     "primal she-devil, she-devil from the beginning"
+    ],
+    [
+     "Höllenrose",
+     "rose of hell"
+    ]
+   ],
+   "older": {
+    "corder": "Thy Master calls thee, nameless woman: She-Lucifer! Rose of Hades!",
+    "forman": "she-fiend-of-old and devil's-flower!",
+    "glyn": "Witch primeval!"
+   },
+   "notes": [
+    "namenlose",
+    "urteufelin"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Herodias war'st du, und was noch?",
+   "english": "You were Herodias, and what else?",
+   "words": [
+    [
+     "Herodias",
+     "Herodias, wife of Herod"
+    ],
+    [
+     "war'st du",
+     "you were"
+    ],
+    [
+     "und was noch",
+     "and what else"
+    ]
+   ],
+   "older": {
+    "corder": "Herodias wert thou, and what else?",
+    "forman": "Herodias wast thou",
+    "glyn": "Herodias wert thou, and what more?"
+   },
+   "notes": [
+    "herodias"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Gundryggia dort, Kundry hier!",
+   "english": "Gundryggia there, Kundry here!",
+   "words": [
+    [
+     "Gundryggia",
+     "a name"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "Kundry",
+     "Kundry"
+    ],
+    [
+     "hier",
+     "here"
+    ]
+   ],
+   "older": {
+    "corder": "Gundryggia there, Kundry here",
+    "forman": "Gundryggia there, Kundry here."
+   },
+   "notes": [
+    "gundryggia"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Hieher! Hieher denn! Kundry! Dein Meister ruft: herauf!",
+   "english": "Here! Come here, then! Kundry! Your master calls: up here!",
+   "words": [
+    [
+     "Hieher",
+     "to this place, here"
+    ],
+    [
+     "denn",
+     "then"
+    ],
+    [
+     "Dein Meister ruft",
+     "your master calls"
+    ],
+    [
+     "herauf",
+     "up here"
+    ]
+   ],
+   "notes": [
+    "poem-calls"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Erwachst du? Ha!",
+   "english": "Are you waking? Ha!",
+   "words": [
+    [
+     "Erwachst du",
+     "are you waking"
+    ],
+    [
+     "Ha",
+     "ha"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Meinem Banne wieder verfallen heut' zur rechten Zeit.",
+   "english": "Fallen under my spell again today, at the right time.",
+   "words": [
+    [
+     "Meinem Banne",
+     "to my spell, my power"
+    ],
+    [
+     "wieder",
+     "again"
+    ],
+    [
+     "verfallen",
+     "fallen (under), fallen prey"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "zur rechten Zeit",
+     "at the right time"
+    ]
+   ],
+   "older": {
+    "corder": "To my spell again Thou succumbest now the time befits.",
+    "forman": "To my spell thou fallest once more to-day at fitting time.",
+    "glyn": "To my will again thou art fallen"
+   },
+   "notes": [
+    "bann",
+    "verfallen",
+    "poem-verfallen"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Sag', wo triebst' du dich wieder umher?",
+   "english": "Say, where have you been roaming about again?",
+   "words": [
+    [
+     "Sag'",
+     "say, tell me"
+    ],
+    [
+     "wo",
+     "where"
+    ],
+    [
+     "triebst' du dich … umher",
+     "were you roaming, hanging about"
+    ],
+    [
+     "wieder",
+     "again"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Pfui! dort bei dem Rittergesipp, wo wie ein Vieh du dich halten lässt?",
+   "english": "Pah! There with that clan of knights, where you let yourself be kept like a beast?",
+   "words": [
+    [
+     "Pfui",
+     "pah, shame"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "bei dem Rittergesipp",
+     "with the clan, the brood of knights"
+    ],
+    [
+     "wo",
+     "where"
+    ],
+    [
+     "wie ein Vieh",
+     "like a beast, like cattle"
+    ],
+    [
+     "du dich halten lässt",
+     "you let yourself be kept, treated"
+    ]
+   ],
+   "older": {
+    "corder": "There with the knights and their crew, Where as a brute they regarded thee?",
+    "forman": "Yonder, with the hero-herd",
+    "glyn": "where as a dog they do reckon thee?"
+   },
+   "notes": [
+    "gesipp",
+    "halten"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Gefällt dir's bei mir nicht besser?",
+   "english": "Do you not like it better with me?",
+   "words": [
+    [
+     "Gefällt dir's",
+     "does it please you"
+    ],
+    [
+     "bei mir",
+     "with me, at my place"
+    ],
+    [
+     "nicht besser",
+     "not better"
+    ]
+   ],
+   "notes": [
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Klingsor calls Kundry up",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Als ihren Meister du mir gefangen haha! den reinen Hüter des Grales, was jagte dich da wiederfort?",
+   "english": "When you had caught their master for me, haha! the pure keeper of the Grail, what drove you away again then?",
+   "words": [
+    [
+     "Als",
+     "when"
+    ],
+    [
+     "ihren Meister",
+     "their master (Amfortas)"
+    ],
+    [
+     "du mir gefangen",
+     "you (had) caught for me"
+    ],
+    [
+     "haha",
+     "haha"
+    ],
+    [
+     "den reinen Hüter",
+     "the pure keeper"
+    ],
+    [
+     "des Grales",
+     "of the Grail"
+    ],
+    [
+     "was jagte dich",
+     "what drove, chased you"
+    ],
+    [
+     "da",
+     "then"
+    ],
+    [
+     "wiederfort",
+     "away again"
+    ]
+   ],
+   "older": {
+    "corder": "When once their chieftain thou hadst allured me",
+    "forman": "The day thou caughtest for me their master — ha ha! — the spotless guard of the Grail",
+    "glyn": "what drove thee off thither again?"
+   },
+   "notes": [
+    "rein",
+    "als-gefangen",
+    "poem-wiederfort"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ach! Ach! Tiefe Nacht.. Wahnsinn... Oh! Wuth....",
+   "english": "Ah! Ah! Deep night.. Madness... Oh! Rage....",
+   "words": [
+    [
+     "Ach",
+     "ah, alas"
+    ],
+    [
+     "Tiefe Nacht",
+     "deep night"
+    ],
+    [
+     "Wahnsinn",
+     "madness"
+    ],
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Wuth",
+     "rage, fury"
+    ]
+   ],
+   "older": {
+    "corder": "Dismal night — Frenzy — Oh! — Fear!",
+    "forman": "Crushing night — madness!",
+    "glyn": "Gloomy night. Frenzy!"
+   },
+   "notes": [
+    "kundry-speech",
+    "wuth-fear"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ach! Jammer! Schlaf.... Schlaf.... tiefer Schlaf.... Tod..!",
+   "english": "Ah! Misery! Sleep.... Sleep.... deep sleep.... Death..!",
+   "words": [
+    [
+     "Ach",
+     "ah, alas"
+    ],
+    [
+     "Jammer",
+     "misery, wretchedness"
+    ],
+    [
+     "Schlaf",
+     "sleep"
+    ],
+    [
+     "tiefer Schlaf",
+     "deep sleep"
+    ],
+    [
+     "Tod",
+     "death"
+    ]
+   ],
+   "older": {
+    "corder": "Oh anguish! — Sleep, sleep — Deepest sleep! — Death!",
+    "forman": "Stifling sleep! — Death!"
+   },
+   "notes": [
+    "kundry-speech",
+    "jammer",
+    "schlaf-tod"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Da weckte dich ein And'rer? He?",
+   "english": "So someone else woke you? Eh?",
+   "words": [
+    [
+     "Da",
+     "there, so"
+    ],
+    [
+     "weckte dich",
+     "woke you"
+    ],
+    [
+     "ein And'rer",
+     "another (man)"
+    ],
+    [
+     "He",
+     "eh"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ja.. Mein Fluch.",
+   "english": "Yes.. My curse.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "Mein Fluch",
+     "my curse"
+    ]
+   ],
+   "older": {
+    "corder": "Yes! — My curse",
+    "forman": "Yes! — My curse!",
+    "glyn": "Yea... My curse."
+   },
+   "notes": [
+    "fluch"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh....! Sehnen.. Sehnen!",
+   "english": "Oh....! Longing.. Longing!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Sehnen",
+     "longing"
+    ]
+   ],
+   "older": {
+    "corder": "Oh! Yearning — yearning!",
+    "forman": "The yearning — the yearning!",
+    "glyn": "Longing!"
+   },
+   "notes": [
+    "sehnen"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Haha! dort nach den keuschen Rittern?",
+   "english": "Haha! For the chaste knights over there?",
+   "words": [
+    [
+     "Haha",
+     "haha"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "nach",
+     "for, after (longing for)"
+    ],
+    [
+     "den keuschen Rittern",
+     "the chaste knights"
+    ]
+   ],
+   "older": {
+    "corder": "there with the knights unsullied?",
+    "forman": "hence to the lustless heroes?",
+    "glyn": "'tis for the saintly Knighthood?"
+   },
+   "notes": [
+    "keusch"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Da.. da.. dient' ich.",
+   "english": "There.. there.. I served.",
+   "words": [
+    [
+     "Da",
+     "there"
+    ],
+    [
+     "dient' ich",
+     "I served"
+    ]
+   ],
+   "older": {
+    "corder": "I — I — served them.",
+    "forman": "There — there — served I.",
+    "glyn": "There.. there..."
+   },
+   "notes": [
+    "dienen"
+   ]
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ja ja, den Schaden zu vergüten, den du ihnen böslich gebracht?",
+   "english": "Yes, yes, to make good the harm that you had wickedly brought on them?",
+   "words": [
+    [
+     "Ja ja",
+     "yes, yes"
+    ],
+    [
+     "den Schaden",
+     "the harm"
+    ],
+    [
+     "zu vergüten",
+     "to make good, to repay"
+    ],
+    [
+     "den du",
+     "that you"
+    ],
+    [
+     "ihnen",
+     "to them"
+    ],
+    [
+     "böslich",
+     "wickedly, with ill will"
+    ],
+    [
+     "gebracht",
+     "(had) brought"
+    ]
+   ],
+   "older": {
+    "corder": "To make some reparation. For the arrant wrong thou hast wrought.",
+    "forman": "the evil that thy spite had brought on their heads?",
+    "glyn": "amending so the evil that thou in thy malice hadst wrought?"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry wakes",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Sie helfen dir nicht; feil sind sie Alle, biet' ich den rechten Preis: der festeste fällt, sinkt er dir in die Arme, und so verfällt er dem Speer, den ihrem Meister selbst ich entwandt.",
+   "english": "They do not help you; they are all for sale, if I offer the right price: the firmest falls, if he sinks into your arms, and so he falls to the spear, which I myself wrested from their master.",
+   "words": [
+    [
+     "Sie helfen dir nicht",
+     "they do not help you"
+    ],
+    [
+     "feil",
+     "for sale"
+    ],
+    [
+     "sind sie Alle",
+     "are they all"
+    ],
+    [
+     "biet' ich",
+     "if I offer"
+    ],
+    [
+     "den rechten Preis",
+     "the right price"
+    ],
+    [
+     "der festeste",
+     "the firmest, the most steadfast"
+    ],
+    [
+     "fällt",
+     "falls"
+    ],
+    [
+     "sinkt er",
+     "if he sinks"
+    ],
+    [
+     "dir in die Arme",
+     "into your arms"
+    ],
+    [
+     "und so",
+     "and so"
+    ],
+    [
+     "verfällt er",
+     "he falls prey, is forfeit"
+    ],
+    [
+     "dem Speer",
+     "to the spear"
+    ],
+    [
+     "den … ich",
+     "which I"
+    ],
+    [
+     "ihrem Meister",
+     "from their master"
+    ],
+    [
+     "selbst",
+     "myself (or: from the master himself)"
+    ],
+    [
+     "entwandt",
+     "(have) wrested, taken away"
+    ]
+   ],
+   "older": {
+    "corder": "The firmest one fails, When thy arms are around him: And so he falls by the spear, Which from their chief himself I purloined.",
+    "forman": "all can be bought, bid I the fitting price; the best of them fails, sinks he once on thy bosom",
+    "glyn": "that from their lord himself did I seize."
+   },
+   "notes": [
+    "speer",
+    "verfallen",
+    "selbst"
+   ]
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Den gefährlichsten gilt's nun heut' zu besteh'n: ihn schirmt der Thorheit Schild.",
+   "english": "The most dangerous one must now be faced today: the shield of foolishness protects him.",
+   "words": [
+    [
+     "Den gefährlichsten",
+     "the most dangerous (man)"
+    ],
+    [
+     "gilt's",
+     "it is a matter of, the task is"
+    ],
+    [
+     "nun heut'",
+     "now, today"
+    ],
+    [
+     "zu besteh'n",
+     "to face, to withstand"
+    ],
+    [
+     "ihn schirmt",
+     "him … protects"
+    ],
+    [
+     "der Thorheit Schild",
+     "the shield of foolishness (the shield is what protects)"
+    ]
+   ],
+   "older": {
+    "corder": "The most dangerous must to-day be withstood: Whom sheerest Folly shields.",
+    "forman": "With the dreadest of all to-day we must strive: him shelters foolhood's shield.",
+    "glyn": "his shield is foolishness."
+   },
+   "notes": [
+    "thorheit"
+   ]
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich will nicht. Oh.. Oh!.",
+   "english": "I will not. Oh.. Oh!.",
+   "words": [
+    [
+     "Ich will nicht",
+     "I do not want to, I will not"
+    ],
+    [
+     "Oh",
+     "oh"
+    ]
+   ],
+   "notes": [
+    "will"
+   ]
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Wohl willst du, denn du musst.",
+   "english": "You do want to, for you must.",
+   "words": [
+    [
+     "Wohl",
+     "surely, indeed"
+    ],
+    [
+     "willst du",
+     "you want to"
+    ],
+    [
+     "denn",
+     "for, because"
+    ],
+    [
+     "du musst",
+     "you must"
+    ]
+   ],
+   "older": {
+    "corder": "Well wilt thou, for thou must.",
+    "forman": "Yet wilt thou, for thou must.",
+    "glyn": "Aye wilt thou, for thou must."
+   },
+   "notes": [
+    "will"
+   ]
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Du.. kannst mich.. nicht.. halten.",
+   "english": "You.. cannot.. hold.. me.",
+   "words": [
+    [
+     "Du",
+     "you"
+    ],
+    [
+     "kannst … nicht",
+     "cannot"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "halten",
+     "hold"
+    ]
+   ],
+   "older": {
+    "corder": "Thou — never — canst — hold me.",
+    "glyn": "canst not force me."
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Aber dich fassen.",
+   "english": "But seize you.",
+   "words": [
+    [
+     "Aber",
+     "but"
+    ],
+    [
+     "dich fassen",
+     "seize you, take hold of you"
+    ]
+   ],
+   "older": {
+    "corder": "But I can force thee.",
+    "forman": "But I can seize thee."
+   },
+   "notes": [
+    "fassen"
+   ]
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Du?..",
+   "english": "You?..",
+   "words": [
+    [
+     "Du",
+     "you"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Dein Meister.",
+   "english": "Your master.",
+   "words": [
+    [
+     "Dein Meister",
+     "your master"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Aus welcher Macht?",
+   "english": "By what power?",
+   "words": [
+    [
+     "Aus",
+     "out of, by"
+    ],
+    [
+     "welcher Macht",
+     "what power"
+    ]
+   ],
+   "older": {
+    "corder": "And by what pow'r?",
+    "forman": "By might of what?",
+    "glyn": "And whence thy power?"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ha! weil einzig an mir deine Macht nichts vermag.",
+   "english": "Ha! Because against me alone your power can do nothing.",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "weil",
+     "because"
+    ],
+    [
+     "einzig an mir",
+     "on me alone"
+    ],
+    [
+     "deine Macht",
+     "your power"
+    ],
+    [
+     "nichts vermag",
+     "can do nothing"
+    ]
+   ],
+   "older": {
+    "corder": "Because against me Thine own pow'r — cannot move.",
+    "forman": "For only on me is thy might of no weight."
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry refuses",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Haha! Bist du keusch?",
+   "english": "Haha! Are you chaste?",
+   "words": [
+    [
+     "Haha",
+     "haha"
+    ],
+    [
+     "Bist du",
+     "are you"
+    ],
+    [
+     "keusch",
+     "chaste"
+    ]
+   ],
+   "older": {
+    "corder": "Art thou chaste?",
+    "forman": "Art thou chaste?"
+   },
+   "notes": [
+    "keusch",
+    "klingsor-wunde"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Was fräg'st du das, verfluchtes Weib!",
+   "english": "Why do you ask that, accursed woman!",
+   "words": [
+    [
+     "Was",
+     "why (here)"
+    ],
+    [
+     "fräg'st du das",
+     "do you ask that"
+    ],
+    [
+     "verfluchtes",
+     "accursed"
+    ],
+    [
+     "Weib",
+     "woman"
+    ]
+   ],
+   "older": {
+    "corder": "Why askest that, thou outcast wretch?",
+    "forman": "Why asks me that thy cursed mouth?",
+    "glyn": "Why ask me this, accursed witch?"
+   },
+   "notes": [
+    "weib"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Furchtbare Noth!",
+   "english": "Terrible distress!",
+   "words": [
+    [
+     "Furchtbare",
+     "terrible"
+    ],
+    [
+     "Noth",
+     "need, distress, affliction"
+    ]
+   ],
+   "notes": [
+    "noth"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "So lacht nun der Teufel mein, dass einst ich nach dem Heiligen rang?",
+   "english": "So the devil now laughs at me, because I once strove after what is holy?",
+   "words": [
+    [
+     "So",
+     "so, in this way"
+    ],
+    [
+     "lacht … mein",
+     "laughs at me (mein is an old \"of me\")"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "der Teufel",
+     "the devil"
+    ],
+    [
+     "dass",
+     "because, that"
+    ],
+    [
+     "einst ich",
+     "I once"
+    ],
+    [
+     "nach dem Heiligen",
+     "after the holy"
+    ],
+    [
+     "rang",
+     "strove, wrestled"
+    ]
+   ],
+   "older": {
+    "corder": "So laughs now the Fiend below, That once I sought the holier life!",
+    "forman": "So mocks me the fiend to-day, that for saint-hood I once should have striven!",
+    "glyn": "that for holiness once I strove?"
+   },
+   "notes": [
+    "lacht-mein",
+    "dem-heiligen"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Furchtbare Noth!",
+   "english": "Terrible distress!",
+   "words": [
+    [
+     "Furchtbare",
+     "terrible"
+    ],
+    [
+     "Noth",
+     "need, distress, affliction"
+    ]
+   ],
+   "notes": [
+    "noth"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ungebändigten Sehnen's Pein, schrecklichster Triebe Höllendrang, den ich zum Todesschweigen mir zwang, lacht und höhnt er nun laut durch dich, des Teufel's Braut?",
+   "english": "Torment of untamed longing, hellish urge of the most dreadful drives, which I forced within me into a silence of death: does it now laugh and jeer aloud through you, the devil's bride?",
+   "words": [
+    [
+     "Ungebändigten Sehnen's",
+     "of untamed longing"
+    ],
+    [
+     "Pein",
+     "torment"
+    ],
+    [
+     "schrecklichster Triebe",
+     "of the most dreadful drives, instincts"
+    ],
+    [
+     "Höllendrang",
+     "urge of hell"
+    ],
+    [
+     "den ich",
+     "which I"
+    ],
+    [
+     "zum Todesschweigen",
+     "to the silence of death"
+    ],
+    [
+     "mir zwang",
+     "forced in myself"
+    ],
+    [
+     "lacht und höhnt er",
+     "does it (or he) laugh and jeer"
+    ],
+    [
+     "nun laut",
+     "now aloud"
+    ],
+    [
+     "durch dich",
+     "through you"
+    ],
+    [
+     "des Teufel's Braut",
+     "the devil's bride"
+    ]
+   ],
+   "older": {
+    "corder": "Terrible lust in me once rife, Which I had quenched with devilish strife; Mocks and laughs it at me",
+    "forman": "Fleshly fever's all-torturing sway! The hell, that to rise in my body was given, that at last to the dumbness of death I had driven",
+    "glyn": "Now the pain of untamed desire, horrible impulse hell-inspired"
+   },
+   "notes": [
+    "sehnen",
+    "triebe",
+    "er-drang",
+    "klingsor-wunde",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Hüte dich!",
+   "english": "Take care!",
+   "words": [
+    [
+     "Hüte dich",
+     "guard yourself, beware"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Hohn und Verachtung büsste schon Einer, der Stolze, stark in Heiligkeit, der einst mich von sich stiess: sein Stamm verfiel mir, unerlös't soll der Heiligen Hüter mir schmachten, und bald so wähn' ich hüt' ich mir selbst den Gral.",
+   "english": "For scorn and contempt one man has already paid, the proud one, strong in holiness, who once thrust me from him: his line fell to me, unredeemed the keeper of the holy ones shall languish for me, and soon, so I fancy, I shall keep the Grail for myself.",
+   "words": [
+    [
+     "Hohn und Verachtung",
+     "scorn and contempt"
+    ],
+    [
+     "büsste schon Einer",
+     "one man has already paid, atoned for"
+    ],
+    [
+     "der Stolze",
+     "the proud one (Titurel)"
+    ],
+    [
+     "stark in Heiligkeit",
+     "strong in holiness"
+    ],
+    [
+     "der einst",
+     "who once"
+    ],
+    [
+     "mich von sich stiess",
+     "thrust me from him"
+    ],
+    [
+     "sein Stamm",
+     "his line, his house"
+    ],
+    [
+     "verfiel mir",
+     "fell to me, became my prey"
+    ],
+    [
+     "unerlös't",
+     "unredeemed"
+    ],
+    [
+     "soll … schmachten",
+     "shall languish"
+    ],
+    [
+     "der Heiligen Hüter",
+     "the keeper of the holy ones (or holy things)"
+    ],
+    [
+     "mir",
+     "for me, to my satisfaction"
+    ],
+    [
+     "und bald",
+     "and soon"
+    ],
+    [
+     "so wähn' ich",
+     "so I fancy"
+    ],
+    [
+     "hüt' ich",
+     "I keep, guard"
+    ],
+    [
+     "mir selbst",
+     "for myself"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ]
+   ],
+   "older": {
+    "corder": "Unredeemed Shall the Relics' curator soon languish",
+    "forman": "by his cureless wound is the saint-chattels' Holder up-eaten; and soon — so seems it — guard I myself the Grail.",
+    "glyn": "One his contempt and scorn has repented"
+   },
+   "notes": [
+    "der-stolze",
+    "verfallen",
+    "heiligen-hueter",
+    "waehnen",
+    "gral-hueten"
+   ]
+  },
+  {
+   "passage": "Klingsor's anguish",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Haha! Gefiel er dir wohl, Amfortas der Held den ich zur Wonne dir gesellt?",
+   "english": "Haha! Did he please you, then, Amfortas the hero, whom I gave you as company for your delight?",
+   "words": [
+    [
+     "Haha",
+     "haha"
+    ],
+    [
+     "Gefiel er dir",
+     "did he please you"
+    ],
+    [
+     "wohl",
+     "I suppose, then"
+    ],
+    [
+     "Amfortas der Held",
+     "Amfortas the hero"
+    ],
+    [
+     "den ich",
+     "whom I"
+    ],
+    [
+     "zur Wonne",
+     "for bliss, delight"
+    ],
+    [
+     "dir gesellt",
+     "joined to you, gave you as companion"
+    ]
+   ],
+   "older": {
+    "corder": "How suited thy taste Amfortas the brave, Whom to thee in rapture I gave?",
+    "forman": "Was sweet to thee once Amfortas, the knight, whom I lent thee to mix with in fellow-delight?",
+    "glyn": "pleased he thy taste, Amfortas the brave"
+   },
+   "notes": [
+    "wonne",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Kundry's despair",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh! Jammer! Jammer! Schwach auch Er, Schwach Alle,.. meinem Fluche mit mir alle verfallen!",
+   "english": "Oh! Misery! Misery! He too weak, all weak,.. all, with me, fallen prey to my curse!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Jammer",
+     "misery, wretchedness"
+    ],
+    [
+     "Schwach auch Er",
+     "weak, he too"
+    ],
+    [
+     "Schwach Alle",
+     "weak, all of them"
+    ],
+    [
+     "meinem Fluche",
+     "to my curse"
+    ],
+    [
+     "mit mir",
+     "with me"
+    ],
+    [
+     "alle verfallen",
+     "all fallen prey, forfeit"
+    ]
+   ],
+   "older": {
+    "corder": "By my curse and with me All of them perish!",
+    "forman": "Faint even he! Faint they all are!",
+    "glyn": "with me all lost and ruined!"
+   },
+   "notes": [
+    "jammer",
+    "fluch",
+    "verfallen"
+   ]
+  },
+  {
+   "passage": "Kundry's despair",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh, ewiger Schlaf, einziges Heil, wie wie, dich gewinnen?",
+   "english": "Oh, eternal sleep, only salvation, how, how to win you?",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "ewiger Schlaf",
+     "eternal sleep"
+    ],
+    [
+     "einziges Heil",
+     "only salvation, only healing"
+    ],
+    [
+     "wie",
+     "how"
+    ],
+    [
+     "dich gewinnen",
+     "(to) win you"
+    ]
+   ],
+   "older": {
+    "corder": "Oh, unending sleep, Only release, When — when shall I win thee?",
+    "forman": "my only weal, how, — how shall I win thee?",
+    "glyn": "Oh, sleep of death, only release, how, how may I win thee?"
+   },
+   "notes": [
+    "heil",
+    "schlaf-tod"
+   ]
+  },
+  {
+   "passage": "Kundry's despair",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ha! Wer dir trotzte, lös'te dich frei: versuch's mit dem Knaben, der nah't!",
+   "english": "Ha! Whoever defied you would set you free: try it with the boy who is coming!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Wer dir trotzte",
+     "whoever defied, withstood you"
+    ],
+    [
+     "lös'te dich frei",
+     "would set you free"
+    ],
+    [
+     "versuch's",
+     "try it"
+    ],
+    [
+     "mit dem Knaben",
+     "with the boy"
+    ],
+    [
+     "der nah't",
+     "who draws near"
+    ]
+   ],
+   "older": {
+    "corder": "He who spurns thee setteth thee free",
+    "forman": "He, who withstands thee, frees thee as well",
+    "glyn": "Ha! Who defies thee, setteth thee free"
+   },
+   "notes": [
+    "trotzte"
+   ]
+  },
+  {
+   "passage": "Kundry's despair",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich will nicht!",
+   "english": "I will not!",
+   "words": [
+    [
+     "Ich will nicht",
+     "I do not want to, I will not"
+    ]
+   ],
+   "notes": [
+    "will"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Jetzt schon erklimmt er die Burg.",
+   "english": "Already now he is climbing the castle.",
+   "words": [
+    [
+     "Jetzt schon",
+     "already now"
+    ],
+    [
+     "erklimmt er",
+     "he climbs"
+    ],
+    [
+     "die Burg",
+     "the castle, the stronghold"
+    ]
+   ],
+   "older": {
+    "corder": "Lo, where he climbs to the tow'r!",
+    "forman": "He climbs already the wall."
+   },
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh! Wehe! Wehe! Erwachte ich darum? Muss ich? Muss?",
+   "english": "Oh! Woe! Woe! Did I wake for this? Must I? Must?",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Wehe",
+     "woe"
+    ],
+    [
+     "Erwachte ich",
+     "did I wake"
+    ],
+    [
+     "darum",
+     "for this, because of this"
+    ],
+    [
+     "Muss ich",
+     "must I"
+    ],
+    [
+     "Muss",
+     "must"
+    ]
+   ],
+   "older": {
+    "corder": "Awakened I for this?",
+    "forman": "Awakened I for this?"
+   },
+   "notes": [
+    "wehe"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ha! Er ist schön, der Knabe!",
+   "english": "Ha! He is beautiful, the boy!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Er ist schön",
+     "he is beautiful, handsome"
+    ],
+    [
+     "der Knabe",
+     "the boy"
+    ]
+   ],
+   "older": {
+    "corder": "He is fair, the stripling.",
+    "forman": "He is fair, the youngster!",
+    "glyn": "fair, yon stripling!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh! Oh! Wehe mir!",
+   "english": "Oh! Oh! Woe to me!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Wehe mir",
+     "woe to me"
+    ]
+   ],
+   "notes": [
+    "wehe"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ho! Ihr Wächter! Ho! Ritter! Helden! Auf! Feinde nah'!",
+   "english": "Ho! You watchmen! Ho! Knights! Heroes! Up! Enemies near!",
+   "words": [
+    [
+     "Ho",
+     "ho"
+    ],
+    [
+     "Ihr Wächter",
+     "you watchmen"
+    ],
+    [
+     "Ritter",
+     "knights"
+    ],
+    [
+     "Helden",
+     "heroes"
+    ],
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "Feinde nah'",
+     "enemies (are) near"
+    ]
+   ],
+   "older": {
+    "corder": "My watchmen! Soldiers! Heroes!",
+    "glyn": "Knights! Heroes!"
+   },
+   "notes": [
+    "klingsors-ritter"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ha! Wie zur Mauer sie stürmen, die bethörten Eigenholde zum Schutz ihres schönen Geteufel's!",
+   "english": "Ha! How they storm to the wall, the besotted vassals, to protect their lovely devil-pack!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "zur Mauer",
+     "to the wall"
+    ],
+    [
+     "sie stürmen",
+     "they storm, rush"
+    ],
+    [
+     "die bethörten",
+     "the besotted, made foolish"
+    ],
+    [
+     "Eigenholde",
+     "vassals, devoted bondmen"
+    ],
+    [
+     "zum Schutz",
+     "for the protection"
+    ],
+    [
+     "ihres schönen",
+     "of their lovely, beautiful"
+    ],
+    [
+     "Geteufel's",
+     "pack of devils"
+    ]
+   ],
+   "older": {
+    "corder": "The deluded garrisoners, To guard their engaging she-devils!",
+    "forman": "the befooled and witch-worked poppets, for fence of their fair sweethearting devils!",
+    "glyn": "my deluded vassals"
+   },
+   "notes": [
+    "bethoert",
+    "eigenholde",
+    "geteufel",
+    "klingsors-ritter"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "So! Muthig! Muthig! Haha!",
+   "english": "That's it! Brave! Brave! Haha!",
+   "words": [
+    [
+     "So",
+     "so, that's it"
+    ],
+    [
+     "Muthig",
+     "bravely, courageous"
+    ],
+    [
+     "Haha",
+     "haha"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Der fürchtet sich nicht: dem Helden Ferris entwand er die Waffe, die führt er nun freislich wider den Schwarm.",
+   "english": "That one is not afraid: from the hero Ferris he wrested the weapon, and now he wields it fearsomely against the swarm.",
+   "words": [
+    [
+     "Der",
+     "that one, he (Parsifal)"
+    ],
+    [
+     "fürchtet sich nicht",
+     "is not afraid"
+    ],
+    [
+     "dem Helden Ferris",
+     "from the hero Ferris"
+    ],
+    [
+     "entwand er",
+     "he wrested"
+    ],
+    [
+     "die Waffe",
+     "the weapon"
+    ],
+    [
+     "die führt er",
+     "that he wields"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "freislich",
+     "fearsomely, dreadfully"
+    ],
+    [
+     "wider den Schwarm",
+     "against the swarm"
+    ]
+   ],
+   "older": {
+    "corder": "From bold Sir Ferris he's wrested his weapons",
+    "forman": "the hero Ferris he sleights of his weapon"
+   },
+   "notes": [
+    "freislich",
+    "ferris"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Wie übel den Tölpeln der Eifer gedeih't!",
+   "english": "How badly their zeal turns out for the oafs!",
+   "words": [
+    [
+     "Wie übel",
+     "how badly"
+    ],
+    [
+     "den Tölpeln",
+     "for the oafs, louts"
+    ],
+    [
+     "der Eifer",
+     "the zeal"
+    ],
+    [
+     "gedeih't",
+     "thrives, turns out"
+    ]
+   ],
+   "older": {
+    "corder": "How ill doth his zeal agree with those sots!",
+    "forman": "How ill to the blockheads has thriven their zeal!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Dem schlug er den Arm, jenem den Schenkel!",
+   "english": "This one he struck in the arm, that one in the thigh!",
+   "words": [
+    [
+     "Dem",
+     "to this one"
+    ],
+    [
+     "schlug er",
+     "he struck"
+    ],
+    [
+     "den Arm",
+     "the arm"
+    ],
+    [
+     "jenem",
+     "to that one"
+    ],
+    [
+     "den Schenkel",
+     "the thigh"
+    ]
+   ],
+   "older": {
+    "corder": "That one's lost an arm — that one his ancle.",
+    "forman": "One bleeds at the arm, another the leg.",
+    "glyn": "others, the shoulder!"
+   },
+   "notes": [
+    "schlug"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Haha! Sie weichen! Sie fliehen.",
+   "english": "Haha! They are giving way! They are fleeing.",
+   "words": [
+    [
+     "Haha",
+     "haha"
+    ],
+    [
+     "Sie weichen",
+     "they give way"
+    ],
+    [
+     "Sie fliehen",
+     "they flee"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Seine Wunde trägt jeder nach heim!",
+   "english": "Each carries his wound home!",
+   "words": [
+    [
+     "Seine Wunde",
+     "his wound"
+    ],
+    [
+     "trägt jeder",
+     "each one carries"
+    ],
+    [
+     "nach heim",
+     "home"
+    ]
+   ],
+   "older": {
+    "corder": "With their wounds they are all running home!",
+    "glyn": "carries a wound"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Wie das ich euch gönne!",
+   "english": "How gladly I grant you that!",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "das",
+     "that"
+    ],
+    [
+     "ich euch gönne",
+     "I grant you, do not begrudge you"
+    ]
+   ],
+   "older": {
+    "corder": "What welcome I'll give them!",
+    "forman": "How little I grudge it them!"
+   },
+   "notes": [
+    "goenne"
+   ]
+  },
+  {
+   "passage": "Klingsor on the wall",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Möge denn so das ganze Rittergezücht unter sich selber sich würgen!",
+   "english": "So may the whole brood of knights throttle one another!",
+   "words": [
+    [
+     "Möge denn so",
+     "so may then"
+    ],
+    [
+     "das ganze",
+     "the whole"
+    ],
+    [
+     "Rittergezücht",
+     "brood, vermin-breed of knights"
+    ],
+    [
+     "unter sich selber",
+     "among themselves"
+    ],
+    [
+     "sich würgen",
+     "throttle, slaughter each other"
+    ]
+   ],
+   "older": {
+    "corder": "all the rabble of knights So might destroy one another!",
+    "forman": "the whole of the knighthood were slaughtered",
+    "glyn": "so destroy one another!"
+   },
+   "notes": [
+    "gezuecht",
+    "poem-geschlecht"
+   ]
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Ha! Wie stolz er nun steht auf der Zinne!",
+   "english": "Ha! How proudly he now stands on the battlement!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Wie stolz",
+     "how proudly"
+    ],
+    [
+     "er nun steht",
+     "he now stands"
+    ],
+    [
+     "auf der Zinne",
+     "on the battlement"
+    ]
+   ],
+   "older": {
+    "corder": "How proudly he stands on the rampart!",
+    "glyn": "How proudly he stands on the rampart!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Wie lachen ihm die Rosen der Wangen, da kindisch erstaunt in den einsamen Garten er blickt!",
+   "english": "How the roses of his cheeks laugh, as he looks, amazed like a child, into the lonely garden!",
+   "words": [
+    [
+     "Wie lachen",
+     "how (they) laugh"
+    ],
+    [
+     "ihm die Rosen",
+     "his roses"
+    ],
+    [
+     "der Wangen",
+     "of the cheeks"
+    ],
+    [
+     "da",
+     "as, when"
+    ],
+    [
+     "kindisch erstaunt",
+     "amazed like a child"
+    ],
+    [
+     "in den einsamen Garten",
+     "into the lonely, deserted garden"
+    ],
+    [
+     "er blickt",
+     "he looks"
+    ]
+   ],
+   "older": {
+    "corder": "His countenance how smiling and rosy, As childlike, surprised",
+    "forman": "How gleam his cheeks with the roses of laughter, while, wonder-struck like a child, the forsaken garden he scans!"
+   },
+   "notes": [
+    "kindisch"
+   ]
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "He! Kundry!..",
+   "english": "Hey! Kundry!..",
+   "words": [
+    [
+     "He",
+     "hey"
+    ],
+    [
+     "Kundry",
+     "Kundry"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Wie? schon am Werk?",
+   "english": "What? Already at work?",
+   "words": [
+    [
+     "Wie",
+     "what, how"
+    ],
+    [
+     "schon",
+     "already"
+    ],
+    [
+     "am Werk",
+     "at work"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Haha! Den Zauber wusst' ich wohl; der immer dich wieder zum Dienst mir gesellt!",
+   "english": "Haha! I knew the magic well that always brings you back into my service!",
+   "words": [
+    [
+     "Haha",
+     "haha"
+    ],
+    [
+     "Den Zauber",
+     "the magic, the spell"
+    ],
+    [
+     "wusst' ich wohl",
+     "I knew well"
+    ],
+    [
+     "der immer",
+     "which always"
+    ],
+    [
+     "dich wieder",
+     "you again"
+    ],
+    [
+     "zum Dienst",
+     "for service"
+    ],
+    [
+     "mir gesellt",
+     "joins to me"
+    ]
+   ],
+   "older": {
+    "corder": "the charm I know full well, Which ever compels thee to do my behest.",
+    "forman": "The spell I know of old, that always to serve me fetches thee back.",
+    "glyn": "The spell right well I knew"
+   },
+   "notes": [
+    "dienen",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Parsifal on the battlement",
+   "lines": [
+    "kli"
+   ],
+   "singers": "Klingsor (bass)",
+   "german": "Du da, kindischer Spross, was auch Weissagung dich wies, zu jung und dumm fiel'st du in meine Gewalt: die Reinheit dir entrissen, bleibst mir du zugewiesen!",
+   "english": "You there, childish sprout, whatever prophecy pointed you to, too young and foolish you fell into my power: once your purity is torn from you, you remain assigned to me!",
+   "words": [
+    [
+     "Du da",
+     "you there"
+    ],
+    [
+     "kindischer Spross",
+     "childish sprout, offspring"
+    ],
+    [
+     "was auch",
+     "whatever"
+    ],
+    [
+     "Weissagung",
+     "prophecy"
+    ],
+    [
+     "dich wies",
+     "pointed you to, showed you"
+    ],
+    [
+     "zu jung und dumm",
+     "too young and foolish"
+    ],
+    [
+     "fiel'st du",
+     "you fell"
+    ],
+    [
+     "in meine Gewalt",
+     "into my power"
+    ],
+    [
+     "die Reinheit",
+     "the purity"
+    ],
+    [
+     "dir entrissen",
+     "torn from you"
+    ],
+    [
+     "bleibst mir du",
+     "you remain to me"
+    ],
+    [
+     "zugewiesen",
+     "assigned, allotted"
+    ]
+   ],
+   "older": {
+    "corder": "When pureness has departed, To me thou'lt be devoted.",
+    "forman": "thy spotlessness once from thee driven, to me thou for ever art given!",
+    "glyn": "of pureness once deprived"
+   },
+   "notes": [
+    "kindisch",
+    "weissagung",
+    "rein",
+    "zugewiesen",
+    "poem-small"
+   ]
+  }
+ ],
+ "notes": {
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. It is the word of the prophecy, der reine Thor, \"the pure fool\". Klingsor uses it with contempt."
+  },
+  "kindisch": {
+   "flag": "loaded word",
+   "text": "kindisch is childish in German today, a reproach, but it could also mean simply childlike. When Klingsor describes what he sees we write \"like a child\"; when he speaks to the boy as kindischer Spross the scorn is plain, and we write \"childish\"."
+  },
+  "sie-kundry": {
+   "flag": "easy to get wrong",
+   "text": "sie is Kundry. Klingsor speaks of her for several lines before he says a name."
+  },
+  "krampf": {
+   "flag": "hard to parse",
+   "text": "der ich is not \"I who\" but \"for whom I\": word for word, \"the curse holds her fast, for whom I know how to loosen the cramp\". Krampf is a spasm that locks the body."
+  },
+  "namenlose": {
+   "flag": "a choice",
+   "text": "dich Namenlose can be \"you, the nameless one\" or \"you as the nameless one\". She has had so many names that none is hers."
+  },
+  "urteufelin": {
+   "flag": "Wagner's own word",
+   "text": "Ur- means original, from the very beginning, and Teufelin is a she-devil. \"first she-devil\" keeps the prefix. The vocal score prints no comma after \"dich\"."
+  },
+  "herodias": {
+   "flag": "name",
+   "text": "Herodias was the wife of Herod in the Bible, who had John the Baptist put to death. Klingsor says that Kundry has lived before, as her and as others. In Kundry's own story later in this act she says why she is cursed."
+  },
+  "gundryggia": {
+   "flag": "name",
+   "text": "A name in the style of the old Norse stories, close in sound to Kundry. It is usually explained as Wagner's own form of the name of a valkyrie; we have not checked that. dort, \"there\", and hier, \"here\", are other lives and this one, or other places and this one."
+  },
+  "bann": {
+   "flag": "loaded word",
+   "text": "Bann is a spell and also the power to command. The verb bannen can mean to drive out by a spell or to hold fast by one."
+  },
+  "verfallen": {
+   "flag": "loaded word",
+   "text": "verfallen is to fall to someone as prey or as forfeit. The word runs through the scene: Kundry falls to Klingsor's spell, the knights fall to the spear, Titurel's line falls to Klingsor, and all fall to Kundry's curse. It has fallen, fällt, inside it, and Klingsor plays on that in \"der festeste fällt\"."
+  },
+  "gesipp": {
+   "flag": "loaded word",
+   "text": "Rittergesipp is Ritter, knights, with Gesipp, a clan or kindred, from Sippe. The collective form sounds contemptuous."
+  },
+  "halten": {
+   "flag": "easy to get wrong",
+   "text": "sich halten lassen is to let oneself be kept, as one keeps an animal. In Act I a squire calls Kundry a wild animal. Corder and Glyn turn it into what the knights think of her."
+  },
+  "rein": {
+   "flag": "loaded word",
+   "text": "rein is clean, pure, and here includes chastity. Klingsor calls Amfortas \"the pure keeper\" in mockery, and at the end speaks of taking the Reinheit, the purity, of Parsifal."
+  },
+  "als-gefangen": {
+   "flag": "hard to parse",
+   "text": "Als is \"when\", not \"as\": \"when you (had) caught their master for me\". The helping verb is left out. This is the seduction of Amfortas, by which Klingsor won the spear."
+  },
+  "kundry-speech": {
+   "flag": "how it is said",
+   "text": "Kundry speaks in broken pieces. The dots are in the vocal score, which says she sings \"hoarsely and brokenly, as if trying to find speech again\"."
+  },
+  "jammer": {
+   "flag": "loaded word",
+   "text": "Jammer is misery and also the crying out over it."
+  },
+  "schlaf-tod": {
+   "flag": "loaded word",
+   "text": "Kundry goes in one breath from sleep to deep sleep to death. What she longs for is an end that she cannot reach. Later she calls eternal sleep her \"only salvation\"."
+  },
+  "fluch": {
+   "flag": "a choice",
+   "text": "Mein Fluch, \"my curse\", is the curse that lies on her. The words could also mean a curse that she brings on others, and in \"meinem Fluche … alle verfallen\" both senses are close together."
+  },
+  "sehnen": {
+   "flag": "loaded word",
+   "text": "Sehnen is longing. For Kundry it is a word on its own, without saying what for; Klingsor supplies a mocking answer. He then uses the same word for the desire that he could not tame in himself."
+  },
+  "keusch": {
+   "flag": "loaded word",
+   "text": "keusch is chaste. The Grail knights must be. Klingsor says the word in mockery, and Kundry turns it against him."
+  },
+  "dienen": {
+   "flag": "loaded word",
+   "text": "dienen, to serve, is Kundry's word: in Act III it is almost the only thing she says. Here Klingsor uses Dienst, service, for what he forces her to do."
+  },
+  "speer": {
+   "flag": "loaded word",
+   "text": "The spear is the lance that, in the legend, pierced Christ's side on the cross. It was kept together with the Grail until Klingsor took it from Amfortas."
+  },
+  "selbst": {
+   "flag": "a choice",
+   "text": "selbst can belong to ich, \"I myself\", or to ihrem Meister, \"from their master himself\". We take the first; Corder and Glyn take the second. A German scholar should decide."
+  },
+  "thorheit": {
+   "flag": "loaded word",
+   "text": "Thorheit is the state of being a Thor, a fool. The boy's not knowing is what protects him, and so makes him the most dangerous. The order is turned round: ihn, \"him\", is the one protected, and the shield is the subject."
+  },
+  "will": {
+   "flag": "loaded word",
+   "text": "Ich will nicht is stronger than a refusal: \"I do not want to\". Klingsor answers with the same verb, willst, and sets müssen, must, against it. English \"will\" and \"want to\" share this one word."
+  },
+  "fassen": {
+   "flag": "hard to parse",
+   "text": "The sentence hangs on her last one: \"You cannot hold me.\" \"But (I can) seize you.\""
+  },
+  "klingsor-wunde": {
+   "flag": "loaded word",
+   "text": "In Act I Gurnemanz tells how Klingsor, unable to kill the desire in himself, laid a wicked hand on himself, that is, castrated himself. That is what Kundry's question strikes at, and what \"forced into a silence of death\" means."
+  },
+  "weib": {
+   "flag": "loaded word",
+   "text": "Weib was an ordinary word for a woman. Here verfluchtes, \"accursed\", makes it an insult; it is also literally true of Kundry."
+  },
+  "noth": {
+   "flag": "loaded word",
+   "text": "Noth (now Not) is need, distress, a state one cannot get out of."
+  },
+  "lacht-mein": {
+   "flag": "easy to get wrong",
+   "text": "mein is not \"my\" but an old form of \"of me\", which lachen, to laugh, can take: \"laughs at me\". It is the same mein' as in \"mein' gedenkt\" in the Grail scene."
+  },
+  "dem-heiligen": {
+   "flag": "a choice",
+   "text": "dem Heiligen can be \"the holy\", what is holy, or \"the Holy One\". We take the first, because Klingsor wanted to join the knights of the Grail."
+  },
+  "triebe": {
+   "flag": "loaded word",
+   "text": "Triebe are drives or instincts. The word is stronger and more bodily than \"desires\"."
+  },
+  "er-drang": {
+   "flag": "a choice",
+   "text": "er is \"he\" or \"it\". It can point to Höllendrang, the hellish urge, which is masculine in German, or back to the devil. We take the urge, because the sentence is built on it. A German scholar should decide. Corder and Glyn have \"it\"; Forman has the hell in Klingsor's body grin at him."
+  },
+  "der-stolze": {
+   "flag": "name",
+   "text": "The proud one is Titurel, the first keeper of the Grail and father of Amfortas, who refused to take Klingsor in."
+  },
+  "heiligen-hueter": {
+   "flag": "a choice",
+   "text": "der Heiligen is an \"of\" form of the plural: of the holy ones, the knights, or of the holy things, the Grail and the spear. Corder (\"the Relics' curator\") and Forman (\"the saint-chattels' Holder\") take it as things; Glyn has \"Guardian of Sanctuary\". Our line says \"holy ones\". The keeper is Amfortas. A German scholar should decide."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen means to suppose, often wrongly: to fancy. Here too the speaker turns out to be wrong."
+  },
+  "gral-hueten": {
+   "flag": "wordplay",
+   "text": "Hüter, keeper, comes back as a verb: the keeper shall languish, and \"I shall keep the Grail\". The words also echo Hüte dich, \"guard yourself\", a moment before."
+  },
+  "wonne": {
+   "flag": "loaded word",
+   "text": "Wonne is bliss, and here plainly sexual pleasure."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "Heil is wholeness, health and salvation. For Kundry the only Heil is sleep without end."
+  },
+  "trotzte": {
+   "flag": "easy to get wrong",
+   "text": "trotzte and löste look like the plain past, but they mean \"whoever were to defy you would set you free\". This is the rule of Kundry's curse, and the only hope in the scene."
+  },
+  "wehe": {
+   "flag": "loaded word",
+   "text": "Wehe is a cry, \"woe!\", and also a noun, woe or pain."
+  },
+  "klingsors-ritter": {
+   "flag": "stage",
+   "text": "These are knights whom Klingsor's castle and its women have won over, and they defend it. Gurnemanz says in Act I that many of the Grail's knights have been lost this way."
+  },
+  "bethoert": {
+   "flag": "wordplay",
+   "text": "bethört, besotted, has Thor, fool, in it: made into fools. The real Thor is the one beating them."
+  },
+  "eigenholde": {
+   "flag": "old word",
+   "text": "Eigenholde is an old word for bondmen, people who belong to a lord: eigen, own, and hold, devoted. They are bound to the women of the magic garden more than to Klingsor."
+  },
+  "geteufel": {
+   "flag": "Wagner's own word",
+   "text": "Geteufel is a collective made from Teufel, devil, as Gebirge, mountains, is from Berg. Ihr schönes Geteufel are the Flowermaidens."
+  },
+  "freislich": {
+   "flag": "old word",
+   "text": "freislich is an old word for terrible, dreadful, fearsome. It has nothing to do with frei, \"free\"."
+  },
+  "ferris": {
+   "flag": "name",
+   "text": "Ferris is one of Klingsor's knights. He is named only here."
+  },
+  "schlug": {
+   "flag": "a choice",
+   "text": "Dem schlug er den Arm is short for a blow to the arm. It could also be heard as striking the arm off; the German does not say so. Corder has the arm lost; Forman has it bleeding."
+  },
+  "goenne": {
+   "flag": "how it is said",
+   "text": "gönnen is to be glad that someone has something. Klingsor is glad of the wounds of his own men. Corder's \"What welcome I'll give them!\" misses this; Forman's \"How little I grudge it them!\" has it."
+  },
+  "gezuecht": {
+   "flag": "loaded word",
+   "text": "Gezücht is a brood, used of vermin and snakes, \"generation of vipers\" in the Bible. Klingsor means both sides, his own knights and the Grail's."
+  },
+  "weissagung": {
+   "flag": "hard to parse",
+   "text": "was auch Weissagung dich wies is \"whatever prophecy pointed out to you\" or \"to whatever prophecy pointed you\". Klingsor knows of the prophecy of the pure fool, but not what it will lead to. The printed poem has dir, \"to you\", which gives the first reading; the score has dich, \"you\"."
+  },
+  "zugewiesen": {
+   "flag": "loaded word",
+   "text": "zugewiesen is assigned, allotted, like a thing or a post. It picks up wies from the line before: the prophecy pointed him one way, and Klingsor assigns him to himself."
+  },
+  "poem-calls": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Herauf! Hieher! zu mir! and, a little later, Zu deinem Meister, herauf!, \"to your master, up here!\". The sense is the same."
+  },
+  "poem-verfallen": {
+   "flag": "sung text differs",
+   "text": "The printed poem has a full sentence, wieder verfiel'st du, \"you fell again\". The score leaves only the bare participle, \"fallen again\"."
+  },
+  "poem-wiederfort": {
+   "flag": "sung text differs",
+   "text": "The vocal score prints wieder-fort under the notes as one word; the printed poem has two, wieder fort. The meaning is the same."
+  },
+  "poem-geschlecht": {
+   "flag": "sung text differs",
+   "text": "The printed poem has the neutral Rittergeschlecht, the race or line of knights. The score has the contemptuous Rittergezücht, brood. The older versions do not show the insult, except Corder's \"rabble\"."
+  },
+  "poem-small": {
+   "flag": "sung text differs",
+   "text": "Small difference from the printed poem, same sense. The poem has: Gefällt's dir (score: Gefällt dir's); zu Todesschweigen (score: zum Todesschweigen); den ich dir zur Wonne (score: den ich zur Wonne dir); kannt' ich (score: wusst' ich); Du dort (score: Du da)."
+  },
+  "wuth-fear": {
+   "flag": "older versions change",
+   "text": "Wuth is rage. Corder has \"Fear!\", which the German does not say; Forman has \"Rage!\"."
+  },
+  "no-curse": {
+   "flag": "older versions change",
+   "text": "Corder leaves out the curse, the word on which Kundry's whole story hangs. Forman and Glyn keep it."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "ZWEITER AUFZUG. (KLINGSOR'S ZAUBERSCHLOSS.)",
+   "english": "Second act. (Klingsor's magic castle.)"
+  },
+  {
+   "bar": 61,
+   "beat": 0,
+   "german": "Der Vorhang auf. Im inneren Verliesse eines nach oben offenen Thurmes. Seitenstufen führen nach dem Zinnenrande der Thurmmauer; Finsterniss in der Tiefe, nach welcher es von dem Mauervorsprunge, den der Boden darstellt, hinabführt. Zauberwerkzeuge und nekromantische Vorrichtungen.",
+   "english": "The curtain up. In the inner dungeon of a tower open at the top. Steps at the side lead to the battlements at the edge of the tower wall; darkness in the depths, to which the way leads down from the ledge of wall that the stage floor represents. Magic instruments and devices for calling up the dead."
+  },
+  {
+   "bar": 67,
+   "beat": 0,
+   "german": "KLINGSOR (auf dem Mauervorsprunge zur Seite, vor einem Metallspiegel sitzend).",
+   "english": "Klingsor (on the ledge of the wall to one side, sitting before a metal mirror)."
+  },
+  {
+   "bar": 83,
+   "beat": 0,
+   "german": "(Er steigt, der Mitte zu, etwas tiefer hinab, und entzündet dort Räucherwerk, welches alsbald den Hintergrund mit einem bläulichen Dampfe erfüllt.)",
+   "english": "(He climbs down a little lower, towards the middle, and there lights incense, which at once fills the background with a bluish vapour.)"
+  },
+  {
+   "bar": 97,
+   "beat": 0,
+   "german": "(KLINGSOR setzt sich wieder vor die Zauberwerkzeuge, und ruft, mit geheimnissvollen Gebärden, nach dem Abgrunde.)",
+   "english": "(Klingsor sits down again before the magic instruments and calls, with mysterious gestures, down to the abyss.)"
+  },
+  {
+   "bar": 129,
+   "beat": 0,
+   "german": "(In dem bläulichen Lichte steigt KUNDRY'S Gestalt herauf. Sie scheint schlafend.)",
+   "english": "(In the bluish light Kundry's figure rises up. She seems to be asleep.)"
+  },
+  {
+   "bar": 141,
+   "beat": 0,
+   "german": "(KUNDRY'S Gestalt macht die Bewegung einer Erwachenden.)",
+   "english": "(Kundry's figure makes the movement of a woman waking.)"
+  },
+  {
+   "bar": 143,
+   "beat": 0,
+   "german": "(Sie stösst hier einen grässlichen Schrei aus.)",
+   "english": "(Here she utters a horrible scream.)"
+  },
+  {
+   "bar": 149,
+   "beat": 0,
+   "german": "(KUNDRY lässt ein Klagegeheul, von grösster Heftigkeit bis zu bangem Wimmern sich abstufend, vernehmen.)",
+   "english": "(Kundry is heard to give a howl of lament, sinking by degrees from the greatest violence to anxious whimpering.)"
+  },
+  {
+   "bar": 162,
+   "beat": 0,
+   "german": "KUNDRY (rauh und abgebrochen, wie im Versuche, wieder Sprache zu gewinnen)",
+   "english": "Kundry (hoarsely and brokenly, as if trying to find speech again)"
+  },
+  {
+   "bar": 163,
+   "beat": 0,
+   "german": "(lebhaft)",
+   "english": "(lively)"
+  },
+  {
+   "bar": 182,
+   "beat": 0,
+   "german": "(wie zuvor)",
+   "english": "(as before)"
+  },
+  {
+   "bar": 186,
+   "beat": 0,
+   "german": "(Dehnend)",
+   "english": "(drawing it out)"
+  },
+  {
+   "bar": 223,
+   "beat": 0,
+   "german": "(grell lachend)",
+   "english": "(laughing shrilly)"
+  },
+  {
+   "bar": 225,
+   "beat": 0,
+   "german": "(Wüthend.)",
+   "english": "(Furious.)"
+  },
+  {
+   "bar": 299,
+   "beat": 0,
+   "german": "(KLINGSOR steigt hastig auf die Thurmmauer.)",
+   "english": "(Klingsor climbs hastily onto the tower wall.)"
+  },
+  {
+   "bar": 311,
+   "beat": 0,
+   "german": "(hinabblickend.)",
+   "english": "(looking down.)"
+  },
+  {
+   "bar": 321,
+   "beat": 0,
+   "german": "(KLINGSOR stösst, nach aussen gewandt, in ein Horn.)",
+   "english": "(Klingsor, turned to the outside, blows a horn.)"
+  },
+  {
+   "bar": 344,
+   "beat": 0,
+   "german": "KUNDRY (geräth in unheimliches ekstatisches Lachen bis zu krankhaftem Wehegeschrei).",
+   "english": "Kundry (falls into uncanny, ecstatic laughter, rising to a sick cry of woe)."
+  },
+  {
+   "bar": 348,
+   "beat": 0,
+   "german": "(Schrei)",
+   "english": "(scream)"
+  },
+  {
+   "bar": 349,
+   "beat": 0,
+   "german": "(Sie verschwindet)",
+   "english": "(She disappears)"
+  },
+  {
+   "bar": 352,
+   "beat": 0,
+   "german": "(Das bläuliche Licht ist erloschen, volle Finsterniss in der Tiefe, wogegen glänzende Himmelsbläue über der Mauer)",
+   "english": "(The bluish light has gone out; complete darkness in the depths, but shining blue sky above the wall)"
+  },
+  {
+   "bar": 386,
+   "beat": 0,
+   "german": "(Er wendet sich nach der Tiefe des Hintergrundes um)",
+   "english": "(He turns round towards the depths of the background)"
+  },
+  {
+   "bar": 389,
+   "beat": 0,
+   "german": "KLINGSOR (da er sie nicht erblickt).",
+   "english": "Klingsor (as he does not see her)."
+  },
+  {
+   "bar": 402,
+   "beat": 0,
+   "german": "(Sich wieder nach aussen wendend.)",
+   "english": "(Turning to the outside again.)"
+  },
+  {
+   "bar": 418,
+   "beat": 0,
+   "german": "(Er versinkt schnell mit dem ganzen Thurme; zugleich steigt der Zaubergarten auf.)",
+   "english": "(He sinks quickly with the whole tower; at the same time the magic garden rises.)"
+  }
+ ]
+}
