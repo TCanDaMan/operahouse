@@ -69,7 +69,7 @@ bn1@282 | r4 d=4/4 bb3 e3/8 r8
 bn2@282 | r4 bb3/4 g3 c3/8 r8
 bn3@281 | !mf f2/2~ f2/8 r8 r4 | !p g2/2 a2/4~ a2/8 r8
 vn2@281 | !sf <e5,a4,c=4>/8 r8 r4 r2
-va@281 | r4 !sf e4/2 !p d#4/4~ | d#4/4 e4/8t f4 g4 g4/16t f4 c4 bb3 g3 e3 c3/8 r8
+va@281 | r4 !sf e4/2 !p d#4/4~ | d#4/4 e4/8t f4 g4 g4/16t e4 c4 bb3 g3 e3 c3/8 r8
 vc@281 | !sf f2/8 r8 r4 r2 | g2/8 r8 r4 a2/8 r8 r4
 cb@281 | !sf f3/8 r8 r4 r2
 # image 60

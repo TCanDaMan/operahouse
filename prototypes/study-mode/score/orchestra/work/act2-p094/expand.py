@@ -24,6 +24,6 @@ for f in glob.glob('notes*.src'):
         b=re.sub(r'(<[^>]+>|[a-g][b#=]*\d) D(?![a-z])',lambda m:f'{m[1]}/8. {m[1]}/16',b)
         b=re.sub(r'\[([^\]]+)\]',sixt,b); b=re.sub(r'\{([^}]+)\}',trem,b)
         for p in hs.split(','):
-            p=p.strip(); m=re.match(r'(\S+?)([+-]\d)?( in \w+)?$',p)
+            p=p.strip(); m=re.match(r'((?:vn1 vn2)|\S+?)([+-]\d)?( in \w+)?$',p)
             L.append(f"{m[1]}{m[3] or ''}@{st.strip()} |{octv(b,int(m[2])) if m[2] else b}")
     open(f[:-3]+'txt','w').write('\n'.join(L)+'\n')
