@@ -117,3 +117,37 @@
 < bn3 | 360:2 362:1 364:2
 < vc | 360:1 362:1 364:2
 < cb | 364:2
+< hn1 hn2 hn3 hn4 bn3 va | 376:1
+< vn1 vc | 376:3
+< vn2 | 376:3.5
+> hn1 hn2 hn3 hn4 bn1 bn2 bn3 ob1 cl1 | 377:3
+< ob1 cl1 bn1 bn2 bn3 | 381:1
+< vn1 | 381:3
+< vn2 | 381:2.5
+< va | 381:3.5
+< vc | 381:1.5 384:2
+> cl1 hn1 bn1 bn2 bn3 vn1 vn2 va vc | 382:3
+< cl1 hn1 bn1 bn2 bn3 vn2 va | 384:1
+< cl1 hn1 hn2 hn3 hn4 bn3 | 385:1
+< fl2 fl3 ob2 ob3 cl2 cl3 bn1 bn2 | 387:1.67 389:3.67
+< vn1 | 387:2
+< vn2 | 390:1
+> cl2 cl3 vn1 vn2 va cb | 393:1
+< vn1 va vc | 394:1
+> vn1 va vc | 395:1
+< cl1 bcl bn1 bn3 | 396:1
+> cl1 bcl bn1 bn3 | 397:1
+< cl1 bcl bn1 bn3 tb1 tb2 tb3 tu | 398:1
+> cl1 cl2 bcl bn1 bn3 tb1 tb2 tb3 tu vn2 | 399:1
+< vn2 | 398:1.5
+< vn1 | 404:1
+> eh cl3 bcl bn1 bn2 bn3 | 405:3
+< eh bcl | 408:1
+> bn1 bn2 bn3 vn1 vc | 409:2
+< vc | 409:1 411:1
+> cl2 cl3 | 411:2
+< cl2 cl3 | 412:3
+< eh | 412:1
+< vn1 | 411:1.5
+< va | 411:1
+# not typed: swells that rise and fall inside one held note (bars 344-345 violin 1, 409 eh cl3 hn24 bcl, 411 eh bn12 bcl)
