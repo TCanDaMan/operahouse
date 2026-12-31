@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opera Buddy: Parsifal</title>
+<style>
+:root{--paper:#fbf8f0;--ink:#182e2b;--dim:#53615a;--red:#be3b21;--hair:#d7d7c9;--wash:#efeee4;--serif:Baskerville,"Times New Roman",serif;--edge:clamp(16px,5vw,80px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.45 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,a{font:inherit;color:inherit;accent-color:var(--red);touch-action:manipulation}
+button,select,a{min-height:44px;min-width:44px;cursor:pointer}
+button,a{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;background:none;padding:0;font-weight:500;text-decoration:none}
+button:disabled{opacity:.38;cursor:default}
+button, a{transition:background .16s,color .16s,transform .16s}
+button:not(:disabled):active,a:active{transform:scale(.98)}
+:focus-visible{outline:3px solid #195ea3;outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand{font-family:var(--serif);font-weight:400;letter-spacing:-.04em;line-height:1.06}
+h2{font-size:clamp(30px,3vw,39px)}
+h3{font-size:28px}
+svg{display:block;flex:none}
+.i{width:21px;height:21px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+.row,header,nav,.tools,.between,.pill,.tabs{display:flex;align-items:center;gap:12px}
+.between,header{justify-content:space-between}
+.wrap{width:min(1200px,100% - 2 * var(--edge));margin:auto}
+header{height:88px;position:relative}
+.brand{font-size:38px;gap:8px;letter-spacing:-.055em}
+.brand svg{width:35px;height:35px;color:var(--red)}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:34px}
+nav button{gap:8px;font-size:15px;position:relative;white-space:nowrap}
+nav [aria-current]{color:var(--red)}
+nav [aria-current]:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor}
+.tools{gap:4px}
+.circle,.ghost{border-radius:100%;width:44px;height:44px;flex:none}
+.circle{border:1px solid #182e2b55}
+.ghost .i,.circle .i{width:23px;height:23px}
+.pill{display:inline-flex;justify-content:center;gap:10px;min-height:48px;padding:0 22px;font-size:15px;border-radius:60px;background:var(--ink);color:white;font-weight:600}
+.hot{background:var(--red)}
+.pill .i{width:18px}
+.line{background:transparent;border:1px solid var(--hair);color:var(--ink)}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+main{padding-bottom:80px}
+main:focus{outline:none}
+.split{display:inline-flex;border-radius:40px;align-items:center;color:white;background:var(--red)}
+.split .pill{border-radius:40px 0 0 40px}
+.split button:last-child{border-radius:0 40px 40px 0;width:49px;height:54px;position:relative}
+.split button:last-child:before{content:"";position:absolute;left:0;height:22px;width:1px;background:#ffffff66}
+.split button:last-child:hover{background:#9d2613}
+.split button:focus-visible{outline-offset:3px}
+.field{min-height:44px}
+html{scroll-padding-bottom:86px}
+button[aria-pressed=true].item{color:var(--red)}
+.grid button[aria-current=true],.scoreBars button[aria-current=true]{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.split button:last-child{height:46px;width:44px}}
+.poster,.path,.banner{position:relative;isolation:isolate;overflow:hidden;border-radius:17px}
+canvas.art{position:absolute;inset:0;height:100%;width:100%;z-index:-1;pointer-events:none}
+.poster{height:clamp(350px,32vw,426px);display:flex;align-items:center;padding:0 5.6%;background:#f2e7ca}
+.poster h1{font-size:clamp(94px,10vw,144px);letter-spacing:-.065em;line-height:1.03;margin:7px 0 27px -.045em}
+.poster .pill{height:54px;padding:0 20px 0 25px;font-size:16px}
+
+.section{margin-top:clamp(32px,3vw,48px)}
+.section>.between{margin-bottom:17px}
+.pathArrows{display:none}
+.paths{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,21px)}
+.path{display:flex;align-items:end;justify-content:space-between;border-radius:13px;aspect-ratio:1.16;width:100%;padding:0 8% 8%;font:clamp(19px,1.95vw,27px)/1 var(--serif);letter-spacing:-.035em;text-align:left;gap:3px}
+.path .i{width:19px;height:19px;margin-bottom:2px}
+.link{color:var(--red);font-size:15px;font-weight:600}
+.list{border-top:1px solid var(--hair)}
+.item{width:100%;display:flex;justify-content:flex-start;gap:16px;text-align:left;padding:16px 2px;border-bottom:1px solid var(--hair);font-size:17px}
+.item .i:last-child{margin-left:auto}
+.item .round{background:var(--wash);width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.item .round .i{margin:auto;width:17px}
+.item .range{margin-left:auto;font-size:15px;color:var(--dim);font-weight:400}
+.item .range+.i{margin-left:0}
+.small,small{font-size:14px;color:var(--dim)}
+[aria-pressed=true].circle,[aria-pressed=true].ghost{color:var(--red);background:#be3b2114}
+[aria-pressed=true] .icon-save{fill:currentColor}
+[hidden]{display:none!important}
+@media(hover:hover){
+.ghost:hover,.circle:hover,.line:hover{background:#13241d0c}
+nav button:hover,.link:hover,.item:hover{color:var(--red)}
+.pill:hover:not(.line){background:#324d44}
+.hot:hover:not(.line){background:#9d2613}
+.path:hover{transform:translateY(-4px)}
+}
+@media(max-width:980px){
+.pathArrows{display:flex;gap:5px}.pathArrows button{border:1px solid var(--hair)}
+.paths{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1 * var(--edge));padding:6px var(--edge);scroll-padding-left:var(--edge)}
+.path{flex:0 0 192px;scroll-snap-align:start;padding:0 15px 15px;font-size:24px}
+nav{gap:20px}
+}
+@media(max-width:760px){
+:root{--edge:18px}
+header{height:68px}
+.brand{font-size:27px}.brand svg{width:29px;height:29px}
+.tools{margin-right:-9px}
+nav{z-index:3;position:fixed;left:0;transform:none;right:0;bottom:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));justify-content:space-evenly;gap:0;background:var(--paper);border-top:1px solid var(--hair)}
+nav button{flex:1;flex-direction:column;gap:3px;font-size:12px;min-height:50px}
+nav [aria-current]:after{display:none}
+main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.poster{height:clamp(360px,104vw,450px);padding:30px 7%;align-items:start}
+.poster h1{font-size:clamp(72px,19vw,105px);margin:4px 0 16px}
+.poster .kicker{font-size:10px}
+.poster .pill{height:46px;padding:0 17px;font-size:14px;gap:7px}
+
+.section{margin-top:24px}.section>.between{margin-bottom:8px}
+.path{flex-basis:164px;aspect-ratio:1;padding:0 12px 14px;font-size:21px}
+.path .i{width:16px}
+.path{letter-spacing:-.045em}
+.item{gap:10px;font-size:16px}.item .range{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.banner{height:clamp(180px,16vw,225px);padding:0 4%;display:flex;flex-direction:column;align-items:start;justify-content:center;background:#f9ecd0;gap:6px}
+.banner h1{font-size:clamp(52px,5.6vw,84px);letter-spacing:-.055em}
+.crumb{display:flex;align-items:center;gap:10px;font-size:15px}
+.crumb .i{width:17px}
+.studio{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(26px,4vw,64px);margin-top:30px}
+.panel,.controls{display:flex;flex-direction:column;gap:16px}
+.controls{border-left:1px solid var(--hair);padding-left:clamp(26px,4vw,64px)}
+.tabs{background:var(--wash);padding:4px;border-radius:14px;gap:0}
+.tabs button{flex:1;padding:0 8px;white-space:nowrap;font-size:15px;border-radius:11px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.read h2{margin:12px 0}
+.read p,.prose{font:21px/1.42 var(--serif);letter-spacing:-.01em;text-wrap:pretty}
+.read .kicker{color:var(--red)}
+.under{border-bottom:1px solid var(--hair);padding-bottom:6px}
+#graphic{position:relative}
+#graphic svg{width:100%;height:175px;overflow:visible}
+#graphic .grid{display:flex;position:absolute;inset:0}
+.grid button{flex:1;align-items:end;padding:0 0 6px;font-variant-numeric:tabular-nums;font-size:14px;color:var(--dim);border-left:1px solid var(--hair)}
+.grid button:last-child{border-right:1px solid var(--hair)}
+.grid button[aria-current]{background:#c33c2010;color:var(--red);font-weight:700}
+.grid button:hover{background:#c33c2016}
+#cursor{position:absolute;height:calc(100% - 30px);top:0;width:2px;background:var(--red);pointer-events:none}
+.sounding{fill:var(--red);stroke:var(--red)}
+.barlabel{font-size:15px;font-weight:600}
+.zoom{gap:0;border-radius:30px;background:var(--wash)}
+.zoom button:nth-child(2){font-size:15px;min-width:74px;gap:5px}
+.zoom .i,.small .i,.barlabel .i{width:17px}
+#transport{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1.5vw,22px)}
+#toggle{height:62px;width:62px;color:white}
+#toggle .i{width:26px;height:26px}
+#transport .ghost{width:auto;padding:0 8px}
+#transport .ghost .i{width:20px}
+#transport .side{flex:1;display:flex}
+#transport .side:last-child{justify-content:end}
+#transport .side button{font-size:14px;font-weight:500}
+#time{font-size:14px;font-variant-numeric:tabular-nums;color:var(--dim)}
+#place{font-weight:600;font-size:16px;color:var(--red)}
+.field{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px}
+select,input[type=search]{min-height:46px;background:transparent;border:1px solid #889287;border-radius:10px;padding:0 12px}
+select{max-width:68%;text-overflow:ellipsis}
+input[type=range]{min-height:44px;flex:1;width:100%}
+input[type=checkbox]{width:22px;height:22px}
+#score{width:100%;display:block;height:auto}
+.scoreBars{display:flex}.scoreBars button{flex:1}.scoreBars [aria-current]{color:var(--red);background:#be3b2112;border-radius:10px}
+dialog{color:inherit;background:var(--paper);border:0;border-radius:20px;width:min(510px,92%);max-height:85dvh;padding:0}
+dialog::backdrop{background:#0a202475;backdrop-filter:blur(4px)}
+.dialoghead{padding:18px 24px 10px;position:sticky;top:0;background:var(--paper);z-index:1}
+.dialoghead h2{font-size:32px}
+.dialogbody{display:grid;gap:18px;padding:6px 24px 28px}
+.dialogbody h3{margin-bottom:6px}
+.dialogbody .kicker{color:var(--red);margin-bottom:6px}
+.dialogbody .pill{justify-self:start}
+.dialogbody .item{padding:13px 0;gap:10px}
+.dialogbody audio{width:100%}
+.dialogbody input[type=file]{width:100%;min-height:44px}
+.dialogbody input::file-selector-button{height:44px;border-radius:22px;padding:0 18px;border:none;background:var(--ink);color:white;cursor:pointer}
+.dialogbody a:not(.pill){justify-self:start;text-decoration:underline;font-size:15px}
+#results{display:grid}
+section.house{max-width:960px;margin:32px auto}
+.house .section{margin:22px 0}
+.house h1{font-size:clamp(43px,7vw,80px)}
+.house .kicker{color:var(--red);margin-bottom:12px}
+.seat{display:flex;flex-direction:column;align-items:start;padding:14px;border:1px solid var(--hair);border-radius:14px;text-align:left;gap:5px}
+.seat[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.seat span{font-size:14px;font-weight:400}
+.stack{display:grid;gap:10px}
+@media(max-width:980px){
+.studio{grid-template-columns:1.25fr 1fr}
+}
+@media(max-width:760px){
+.studio{display:flex;flex-direction:column;gap:18px;margin-top:12px}
+.controls,.panel{gap:10px}
+.controls{border:none;padding:0}
+.banner{height:108px;padding:0 16px;gap:0;border-radius:13px}
+.crumb{font-size:13px;gap:5px}
+.banner .crumb{min-height:44px}
+.banner h1{font-size:clamp(35px,9.4vw,52px)}
+#graphic svg{height:119px}
+#toggle{width:52px;height:52px}
+#transport{gap:4px}
+#transport .ghost{padding:0 4px}
+#transport .side button{font-size:13px;gap:3px}
+#transport .side .i{width:15px}
+.zoom button:nth-child(2){font-size:14px;min-width:68px}
+.barlabel{font-size:14px;gap:5px}
+.tabs button{font-size:14px;padding:0 4px}
+.read h2{margin:5px 0 7px}
+.read p,.prose{font-size:19px}
+dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;max-height:88dvh}
+.dialogbody{padding:8px 18px calc(28px + env(safe-area-inset-bottom))}
+.dialoghead{padding:14px 16px 8px}
+}
+@media(max-width:370px){
+:root{--edge:12px}
+#transport .side button{font-size:12px}
+.crumb{font-size:12px}
+.banner{padding:0 10px}
+.section h2{font-size:27px}
+.zoom button:nth-child(2){min-width:60px}.zoom .ghost{width:44px}
+}
+
+.panwrap{overflow-x:auto;border-radius:17px;scrollbar-width:none;overscroll-behavior-x:contain}
+.pan{position:relative;isolation:isolate;height:400px;min-width:1040px;overflow:hidden;border-radius:17px;background:#f2d9ac}
+.pan .cols{position:absolute;inset:0;display:flex}
+.pan .cols button{flex-basis:0;align-items:end;justify-content:flex-start;padding:0 0 15px 12px;font:20px/1 var(--serif);letter-spacing:-.03em;color:#fff3d6;border-radius:0;text-align:left}
+.pan .cols button:hover{background:linear-gradient(#fff0,#fff3)}
+.pan .cols button:active{transform:none}
+.pan svg.threads{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.threads g{pointer-events:auto;cursor:pointer;transition:opacity .2s}
+.threads path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pan[data-only=tune] g:not(.tune),.pan[data-only=grail] g:not(.grail),.pan[data-only=faith] g:not(.faith){opacity:.12}
+.keys{display:flex;gap:6px}
+.keys button{padding:0 12px;border-radius:30px;font-size:15px}
+.keys button:before{content:"";flex:none;width:18px;height:6px;border-radius:4px;background:var(--c)}
+.keys [aria-pressed=true]{background:var(--wash)}
+#graphic svg.rib{height:var(--rh);touch-action:pan-y;cursor:pointer;display:block}
+#graphic svg.rib.bend{touch-action:none;cursor:ns-resize}
+#graphic.touch{--rh:250px}
+#graphic.touch .grid{position:static}
+#graphic.touch .grid button{align-items:center;padding:0;border:0}
+.rib text{font:600 14px "Helvetica Neue",Arial,sans-serif}
+#apartRow{display:flex;align-items:center;gap:12px;font-size:15px}
+.voices{display:flex;gap:6px}.voices button{flex:1;border-radius:30px;border:2px solid var(--c);font-size:14px;padding:0 6px}
+.voices [aria-pressed=false]{opacity:.4;text-decoration:line-through}
+.hands{display:flex;flex-wrap:wrap;gap:8px}
+.hint{font-size:16px;color:var(--dim)}
+.mode{align-self:start}.mode .tabs button{padding:0 18px}
+.follow{background:var(--wash);border-radius:14px;padding:12px 16px;font-size:16px}
+.follow a{display:inline;color:var(--red);text-decoration:underline;font-weight:600}
+.two{display:block;width:100%;height:230px}.two text{font:600 15px "Helvetica Neue",Arial,sans-serif}
+@media(max-width:760px){.whole{flex-wrap:wrap;gap:0}.banner.play{height:88px}.placeRow{display:none}.pan{min-width:1240px;height:350px}#graphic.touch{--rh:200px}.keys{margin-left:-10px}.keys button{padding:0 9px}.panel{order:0}}
+
+.banner .shade,.banner .glow{position:absolute;inset:0;z-index:-1;pointer-events:none;transition:background-color 1.6s,opacity .5s}
+.banner .shade{mix-blend-mode:multiply}
+.banner .glow{opacity:0;background:radial-gradient(circle at 61.5% 42%,#fff6cf 0,#ffd98299 14%,#ffd98200 46%);mix-blend-mode:screen}
+.banner .dove{position:absolute;left:66%;top:6%;width:64px;opacity:0;transition:transform 1s ease-in-out,opacity .6s;pointer-events:none}
+.banner h1,.banner .crumb{transition:color 1.6s}.banner.dark h1,.banner.dark .crumb{color:#fff3d6}
+</style>
+</head>
+<body>
+<header class="wrap"></header>
+<main id="app" class="wrap" tabindex="-1"></main>
+<dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const icons={
+ listen:'<path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="12" width="4.8" height="9" rx="2"/><rect x="16.2" y="12" width="4.8" height="9" rx="2"/>',
+ music:'<path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="5.6" cy="18" rx="3.4" ry="2.8"/><ellipse cx="17.6" cy="16" rx="3.4" ry="2.8"/>',
+ house:'<path d="M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20"/>',
+ search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
+ save:'<path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.5Z"/>',
+ play:'<path fill="currentColor" d="M6 4q0-2 2-1l13 8q1 1 0 2L8 21q-2 1-2-1Z" stroke="none"/>',
+ pause:'<path stroke-width="5" stroke-linecap="butt" d="M7.5 3v18m9-18v18"/>',
+ arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',
+ up:'<path d="M5 19 19 5H6m13 0v13"/>',
+ back:'<path d="M20 12H4l7-7m-7 7 7 7"/>',
+ next:'<path d="m9 5 7 7-7 7"/>',prev:'<path d="m15 5-7 7 7 7"/>',
+ down:'<path d="m6 9 6 6 6-6"/>',close:'<path d="m5 5 14 14M19 5 5 19"/>',
+ loop:'<path d="m15 2 3 3-3 3M3 13v-3q0-5 5-5h10M9 22l-3-3 3-3m12-5v3q0 5-5 5H6"/>',
+ minus:'<path d="M5 12h14"/>',plus:'<path d="M5 12h14M12 5v14"/>',
+ map:'<path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/>',
+ wave:'<path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/>',
+ check:'<path d="m4 12 5 5L20 6"/>',
+ rewind:'<path fill="currentColor" d="M19 5 8 12l11 7zM5 5v14"/>',
+ forward:'<path fill="currentColor" d="m5 5 11 7-11 7zM19 5v14"/>'
+}
+const icon=k=>'<svg aria-hidden="true" class="i icon-'+k+'" viewBox="0 0 24 24">'+icons[k]+'</svg>'
+const ib=(key,action,label,cls='ghost',attrs='')=>'<button class="'+cls+'" data-do="'+action+'" aria-label="'+label+'" title="'+label+'" '+attrs+'>'+icon(key)+'</button>'
+const art=name=>'<canvas class="art" aria-hidden="true" data-art="'+name+'"></canvas>'
+// Print the landscape at the size of its frame. All layers use the same seeded ink grain.
+function illustrate(canvas){
+ const w=canvas.clientWidth,h=canvas.clientHeight
+ if(!w||!h||canvas.size===w+','+h)return
+ canvas.size=w+','+h
+ const scale=Math.min(2,Math.max(1.5,devicePixelRatio))
+ canvas.width=Math.ceil(w*scale);canvas.height=Math.ceil(h*scale)
+ const c=canvas.getContext('2d',{willReadFrequently:true})
+ c.scale(canvas.width/w,canvas.height/h)
+ let seed=1923
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)
+ const box=(x,y,b,d,col)=>{c.fillStyle=col;c.fillRect(x,y,b,d)}
+ const oval=(x,y,r,s,col)=>{c.beginPath();c.ellipse(x,y,r,s,0,0,7);c.fillStyle=col;c.fill()}
+ function draw(p,col,l=0){
+   if(typeof p==='string')p=new Path2D(p)
+   else if(Array.isArray(p)){let q=new Path2D();for(let i=0;i<p.length;i+=2)q.lineTo(p[i],p[i+1]);p=q}
+   if(l){c.lineWidth=l;c.strokeStyle=col;c.stroke(p)}else{c.fillStyle=col;c.fill(p)}
+ }
+ const gradient=(x,y,u,v,...colors)=>{const g=c.createLinearGradient(x,y,u,v);colors.forEach((col,i)=>g.addColorStop(i/(colors.length-1),col));return g}
+ function pine(x,y,a,col){
+   const tip=y-a,b=a*(.09+.08*rand()),p=[x,tip]
+   for(let j=1;j<=28;j++){let t=j/28;p.push(x+b*(.4+.6*rand())*t**.7,tip+t*a,x+b*t*.25,tip+t*a-a*.04*rand())}
+   for(let j=28;j>=1;j--){let t=j/28;p.push(x-b*(.4+.6*rand())*t**.7,tip+t*a,x-b*t*.25,tip+t*a-a*.04*rand())}
+   draw(p,col)
+ }
+ function landscape(){
+  const tall=w<h*1.7, compact=h<230&&!tall
+  const lake=h*(tall?.86:.79),sunX=w*(tall?.42:.615),sunY=h*(tall?.64:.395),r=Math.min(h*.208,w*.167)
+  box(0,0,w,h,gradient(0,0,0,lake,'#d7d8bd','#fae4bb','#f8c790'))
+  for(let j=0;j<360;j++) {
+    let x=w*rand(),y=rand()*lake
+    oval(x,y,rand()*w*.15,rand()**4*5+.2,'#ffefd522')
+  }
+  for(let j=1;j<4;j++){c.beginPath();c.arc(sunX,sunY,r*(1+j*.135),0,7);c.strokeStyle='#fdf1c69e';c.lineWidth=.85;c.stroke()}
+  oval(sunX,sunY,r,r,gradient(0,sunY-r,0,sunY+r,'#e4512f','#ff9151'))
+  for(let j=0;j<80;j++)oval(sunX+(rand()-.5)*r*3,sunY+r*rand(),rand()*r,.75*rand(),'#ffedc84d')
+  const ridge=(pts,x)=>{
+    let f=x*(pts.length-1),i=Math.min(Math.floor(f),pts.length-2)
+    return pts[i]+(pts[i+1]-pts[i])*(f-i)
+  }
+  function hills(heights,col,trees,rough=1){
+   const pts=[0,lake],gap=2
+   let jitter=0
+   for(let i=0;i<=w+gap;i+=gap){
+    let x=Math.min(1,i/w),v=ridge(heights,x)
+    jitter=.85*jitter+(rand()-.5)*rough*3
+    const y=lake-v*h*(tall?.64:1)+Math.min(1,v*12)*(jitter+rough*(Math.sin(i/7)*1.6+Math.cos(i/14)*2.1))
+    pts.push(i,y)
+    if(trees&&v>.015)pine(i,y+3,trees*(.18+rand()**2)*Math.min(1,v*7)+4,col)
+   }
+   pts.push(w+gap,lake)
+   draw(pts,col)
+  }
+  hills([0,0,0,.03,.17,.23,.3,.39,.32,.46,.35,.27,.19,.27,.35,.48,.53,.6,.66,.54,.49],gradient(0,0,0,lake,'#778b88','#d9b790'),0,2)
+  hills([.2,.13,.08,.18,.12,.19,.3,.25,.36,.31,.2,.17,.1,.08,.14,.21,.32,.36,.41,.54,.63],gradient(0,h*.25,0,lake,'#658287','#dfc398'),0,1.8)
+  hills([0,.05,.14,.18,.22,.28,.33,.22,.19,.13,.09,.06,.04,.1,.14,.24,.21,.35,.49,.43,.53],gradient(0,h*.42,0,lake,'#41666c','#9da797'),h*.035,1.4)
+  hills([.25,.24,.19,.13,.14,.12,.16,.19,.12,.1,.055,.035,.015,0,.04,.07,.18,.16,.24,.28,.4],gradient(0,h*.61,0,lake,'#325860','#809588'),h*.046)
+  const cx=w*(tall?.735:.8),base=lake-h*(tall?.18:.34),unit=h*(tall?.00175:.0029)
+  c.save();c.translate(cx,base);c.scale(unit,unit)
+  // The citadel
+  const wall='#204249',lit='#dba76b',roof='#12353e'
+  function tower(x,y,b,a,spire){
+    const top=y-a
+    box(x,top,b,a,wall);box(x,top,b*.32,a,'#977e5f')
+    box(x-1,top-2,b+2,4,roof)
+    if(spire){
+      draw([x-2,top-2,x+b*.5,top-spire,x+b+2,top-2],roof)
+      draw([x-1,top-2,x+b*.5,top-spire,x+b*.27,top-2],'#96684f')
+      box(x+b/2-.35,top-spire-6,.7,7,roof)
+    }else for(let i=0;i<b;i+=4)box(x+i,top-4,2,3,wall)
+    for(let yy=top+5;yy<y-5;yy+=10)for(let xx=x+3;xx<x+b-2;xx+=4)box(xx,yy,1.3,rand()*3+2,rand()>.74?lit:roof)
+  }
+  tower(-49,4,16,33,19);tower(-33,3,46,47,0);tower(10,4,24,61,26)
+  tower(-9,-18,16,63,41);tower(-21,-15,9,46,31);tower(4,-29,8,42,23)
+  tower(-3,7,29,48,0);tower(-36,7,12,54,28);tower(30,6,9,47,22)
+  tower(-53,10,9,30,15);tower(-26,6,20,29,0);tower(-14,5,10,38,20);tower(22,4,12,31,14)
+  draw([-70,24,-53,-2,-25,-6,0,-4,31,-10,48,2,67,29],roof)
+  c.restore()
+  const land=gradient(0,base,0,lake,'#173742','#254852','#3e6464')
+  const hill=[cx-122*unit,lake,cx-80*unit,base+39*unit,cx-57*unit,base+4*unit,cx-26*unit,base-3*unit,cx+44*unit,base-2*unit,cx+113*unit,lake]
+  draw(hill,land)
+  for(let i=0;i<300;i++){
+    let x=rand()*168-86,y=Math.max(0,Math.abs(x)-39)*1.26+rand()*42
+    const X=cx+x*unit,Y=base+y*unit
+    if(Y<lake)draw([X,Y,X+rand()*unit*4,Y+unit*6,X-unit*6,Math.min(lake,Y+rand()*48*unit)],x<0&&rand()<.54?'#f8b97e4d':'#112f3a66')
+  }
+  hills(tall?[0,0,0,0,0,0,.04,.09,.16,.18,.27,.19,.31,.4,.49]:[0,0,0,0,0,0,0,0,0,0,0,0,0,.03,.1,.16,.22,.26,.34,.46,.55],land,h*.09)
+  for(let i=0;i<8;i++){
+    const x=sunX-r*(.74+rand()*1.24),y=sunY-r*(.38+rand()*.82),b=r*(.045+rand()*.06)
+    draw('M'+x+' '+y+'q'+b+' 0 '+b*1.3+' '+b*.54+'q'+b*.15+' '+-b*.68+' '+b+' '+-b*.89,'#183b3d',1.3)
+  }
+  // Ripples break the reflection into narrow, uneven bands.
+  box(0,lake,w,h-lake,gradient(0,lake,0,h,'#fbd79f','#7b9a92'))
+  const copy=document.createElement('canvas');copy.width=canvas.width;copy.height=canvas.height;copy.getContext('2d').drawImage(canvas,0,0)
+  c.save();c.translate(0,2*lake);c.scale(1,-1);c.globalAlpha=.66
+  for(let y=0;y<h-lake;y+=1.5)c.drawImage(copy,0,(lake-y-2)*scale,canvas.width,2*scale,(rand()-.5)*y*.42,lake-y-2,w,2)
+  c.restore()
+  for(let i=0;i<w*2;i++){
+   let x=rand()*w,y=lake+rand()*(h-lake),b=rand()**2*w*.065
+   box(x-b/2,y,b,rand()*1.35,Math.abs(x-sunX)<r*(.1+rand()*.6)?rand()>.5?'#ffe3a1':'#ff9254':'#fff0c762')
+  }
+  const dark='#102f37'
+  for(const side of [1,-1]){
+   c.save();if(side===-1){c.translate(w,0);c.scale(-1,1)}
+   const len=side===1?w*(tall?.31:.48):w*(tall?.37:.29)
+   for(let i=0;i<180;i++){
+    let d=rand(),x=len*d,y=h*(.66+.33*d)+rand()*h*.095
+    box(x,y,8,h,dark);pine(x,y+5,h*(.01+(.1+rand()**3*.44)*(1-d)**1.8),dark)
+   }
+   draw([0,h*.65,len,h,0,h],dark);c.restore()
+  }
+  if(tall)box(0,0,w,h,gradient(0,h*.37,0,h*.58,'#f9ecd0','#faeacc96','#ffedcf00'))
+  else box(0,0,w,h,gradient(w*.06,0,w*(compact?.67:.55),0,'#f8ebcf','#f8ebcfef','#faeaccac','#ffedcf00'))
+ }
+ function linocut(n){
+  const bases=['#f5bb95','#b5d4cd','#f4d48d','#cbc5dd','#f3b9af'],inks=['#a92e1e','#144d53','#854325','#443e66','#8d2431']
+  const bg=bases[n],ink=inks[n],cream='#fff1cb'
+  box(0,0,w,h,bg)
+  c.save();c.scale(w/220,h/190)
+  c.beginPath();c.rect(0,0,220,140);c.clip()
+  c.translate(110,72)
+  if(n===0){
+   c.rotate(-.32)
+   function ticket(color,detail){
+    const path='M-69 -34H69V-8a8 8 0 0 0 0 16V34H-69V8a8 8 0 0 0 0-16Z'
+    draw(path,color)
+    draw('M-60 -15V-26H60V-15M-60 15V26H60V15',detail,1)
+    for(let x of [-47,47]) for(let y=-34;y<34;y+=6)box(x,y,1,3,detail)
+    for(let j=0;j<20;j++){c.rotate(Math.PI/10);draw([0,-4,-2,-12,0,-22,2,-12],detail)}
+    for(let x of [-32,32])draw([x,-6,x+1.5,-1.5,x+6,0,x+1.5,1.5,x,6,x-1.5,1.5,x-6,0,x-1.5,-1.5],detail)
+   }
+   c.save();c.rotate(.44);c.translate(6,1);ticket('#cd5230',ink);c.restore()
+   c.translate(-5,-5);ticket(ink,cream)
+  }
+  if(n===1){
+   oval(-25,-16,39,39,'#ffdfaa')
+   for(let j=0;j<20;j++)box(-92+rand()*148,25+rand()*30,rand()*42,1,ink)
+   draw('M-79 0Q-58 12 -53 10Q-94 -29 -88 -49Q-48 -39 -19 -17Q10 4 29 10Q41 14 40 -1C39 -16 24 -29 34 -43Q45 -59 61 -39L71 -27L53 -31Q30 -45 49 -13Q77 28 23 32Q-39 35 -79 0',cream)
+   draw('M-79 0 Q-35 29 12 25Q-45 28 -79 0M-88 -49Q-54 -25 -32 -3Q-64 -28 -88 -49M-79 -29Q-42 -3 -20 4Q-42 0 -79 -29M-64 -9Q-39 6 -4 12Q-35 11 -64 -9M32 -38Q29 -25 40 -12Q24 -29 32 -38M-67 24Q20 41 77 21Q30 45 -67 24',ink)
+   oval(52,-41,2,2,ink);draw([57,-42,73,-26,57,-31],ink)
+   for(let i=0;i<10;i++)box(-50+rand()*70,37+rand()*14,rand()*55,1.6,cream)
+  }
+  if(n===2){
+   c.rotate(-.48);c.translate(0,6);c.scale(.93,.91)
+   c.lineCap='round'
+   for(let [width,col] of [[7,ink],[3,'#e79139'],[1,cream]]){
+    draw('M65 12H-51a13 13 0 0 1 0 -26H74M2 -14v26M-29 12H-50C-101 12 -101 -34 -54 -34H-38',col,width)
+   }
+   draw('M-45 -37Q20 -36 50 -55V-7Q19 -29 -45 -30Z',ink)
+   draw('M-39 -35Q29 -35 47 -48V-17Q15 -31 -39 -31Z','#c97732')
+   draw('M-21 -34Q22 -34 50 -42L50 -35Z',cream)
+   oval(52,-31,8,26,ink);oval(53,-31,5,22,'#542f24')
+   box(73,-20,5,12,ink);box(-28,-14,4,26,ink)
+  }
+  if(n===3){
+   c.translate(0,-3)
+   for(let j=0;j<64;j++){
+    c.rotate(Math.PI/32)
+    let s=1+.32*Math.sin(Math.PI*j/32)**2
+    draw([0,30*s,0,(j%2?55:63)*s],ink,j%4?.8:2)
+   }
+   draw('M-75 0Q0 -72 75 0Q0 72 -75 0',ink)
+   draw('M-66 0Q0 -58 66 0Q0 58 -66 0',cream)
+   oval(0,0,29,29,ink);oval(0,0,21,21,'#77739e');oval(0,0,15,15,ink)
+   draw([7,-20,10,-10,19,-8,10,-6,7,4,4,-6,-5,-8,4,-10],cream)
+  }
+  if(n===4){
+   draw('M-83 54V-8A83 54 0 0 1 83 -8V54Z',ink)
+   oval(0,10,31,31,'#e66a4b')
+   for(let s of [-1,1]){
+    c.save();c.scale(s,1)
+    draw('M0 -64Q4 -10 54 19Q37 31 31 56H90V-64Z',bg)
+    for(let j=0;j<6;j++){
+     const x=j*15
+     draw('M'+x+' -55Q'+ (x+6)+' 0 59 18Q'+(x+26)+' 49 '+(43+j*8)+' 54L'+(32+j*8)+' 54Q'+(x+18)+' 49 56 18Q'+x+' 0 '+(x-5)+' -55','#bb3840')
+    }
+    draw([44,19,80,13,80,17,44,22],cream);c.restore()
+   }
+   for(let j=0;j<4;j++)box(-73,41+j*6,146,2,bg)
+  }
+  c.restore()
+ }
+
+ // The whole opera as one country. Left to right is the order of the evening.
+ function panorama(){
+  const total=SCENES.reduce((a,s)=>a+s.w,0),X=[0];SCENES.forEach(s=>X.push(X.at(-1)+s.w/total*w))
+  const mid=i=>(X[i]+X[i+1])/2,span=i=>X[i+1]-X[i],floor=h*.8
+  const across=cols=>{const g=c.createLinearGradient(0,0,w,0);cols.forEach((col,i)=>{g.addColorStop((X[i]+span(i)*.35)/w,col);g.addColorStop((X[i]+span(i)*.65)/w,col)});return g}
+  box(0,0,w,h,across(['#e9b27c','#f7dcae','#f3c78f','#3d4164','#e79c8b','#f5e6b7','#f9d58c']))
+  box(0,0,w,floor,gradient(0,0,0,floor,'#fff3d600','#fff3d622','#fff0c98c'))
+  for(let i=0;i<240;i++)oval(w*rand(),floor*rand(),rand()*90,rand()**3*4+.3,'#fff2d41c')
+  const sun=(x,y,q,a,b)=>{for(let j=1;j<4;j++){c.beginPath();c.arc(x,y,q*(1+j*.16),0,7);c.strokeStyle='#fff3cf80';c.lineWidth=1;c.stroke()}oval(x,y,q,q,gradient(0,y-q,0,y+q,a,b))}
+  sun(X[1]+span(1)*.3,floor-h*.17,h*.1,'#e4512f','#ff9d5c')
+  sun(X[5]+span(5)*.6,floor-h*.25,h*.13,'#fff6d8','#ffd077')
+  oval(X[3]+span(3)*.8,h*.42,h*.05,h*.05,'#f6e7bd');oval(X[3]+span(3)*.8-h*.022,h*.41,h*.046,h*.046,'#41456a')
+  for(let i=0;i<34;i++)oval(X[3]+span(3)*rand(),h*.5*rand(),1,1,'#fff0c9')
+  function ridge(base,amp,step,cols,rough,trees=()=>0){
+   const p=[0,h];let a=rand()*9,b=rand()*9,j=0
+   for(let x=0;x<=w+3;x+=3){
+    j=.86*j+(rand()-.5)*rough
+    const y=base-amp*(.5+.32*Math.sin(x/step+a)+.24*Math.sin(x/step*2.3+b))+j;p.push(x,y)
+    const t=trees(x);if(t&&rand()<.55)pine(x,y+4,t*(.35+rand()),cols[1])
+   }
+   p.push(w+3,h);draw(p,across(cols))
+  }
+  const inScene=(x,i,e=0)=>x>X[i]-e&&x<X[i+1]+e
+  ridge(floor-h*.02,h*.27,95,['#c88d6a','#a9b09a','#c99a72','#565679','#c97f7c','#b9c39a','#dcae6c'],3.4)
+  ridge(floor+h*.01,h*.17,70,['#9b5a48','#7d968c','#a87a5c','#3f4166','#a65d6c','#93ad84','#b98a55'],2.6,x=>inScene(x,1)?h*.05:0)
+  // Forest and its lake
+  const fx=mid(1),lakeY=floor+h*.03
+  ridge(floor+h*.05,h*.07,48,['#5a2b2d','#2d5a58','#6b4a40','#25284b','#79374f','#5f8f63','#7d5a38'],2,x=>inScene(x,1,-6)&&Math.abs(x-fx)>span(1)*.24?h*.2:0)
+  c.save();c.beginPath();c.ellipse(fx,lakeY+h*.055,span(1)*.3,h*.05,0,0,7);c.clip()
+  box(X[1],lakeY,span(1),h*.12,gradient(0,lakeY,0,lakeY+h*.11,'#fbdca6','#7ba39a'))
+  for(let i=0;i<70;i++)box(fx+(rand()-.5)*span(1)*.6,lakeY+rand()*h*.11,rand()*34,1,rand()>.5?'#fff3cf':'#4d7f7c');c.restore()
+  c.save();c.translate(fx+4,lakeY+h*.035);c.scale(h/900,h/900)
+  draw('M-79 0Q-58 12 -53 10Q-94 -29 -88 -49Q-48 -39 -19 -17Q10 4 29 10Q41 14 40 -1C39 -16 24 -29 34 -43Q45 -59 61 -39L71 -27L53 -31Q30 -45 49 -13Q77 28 23 32Q-39 35 -79 0','#fff6de')
+  draw('M-79 0 Q-35 29 12 25Q-45 28 -79 0M-88 -49Q-54 -25 -32 -3Q-64 -28 -88 -49M-64 -9Q-39 6 -4 12Q-35 11 -64 -9','#2b5553');draw([57,-42,73,-26,57,-31],'#c5502f');c.restore()
+  // The temple, twice: shut in on itself, then open
+  function temple(x,open){
+   const u=h/400,y=floor+h*.06,wall=open?'#fff0cd':'#8a5a46',dark=open?'#d59b52':'#5d342f',lit='#ffe7a8'
+   c.save();c.translate(x,y);c.scale(u,u)
+   if(open)for(let i=0;i<26;i++){c.save();c.translate(0,-88);c.rotate((i-12.5)*.12);draw([-1.2,-46,0,-120-34*(i%2),1.2,-46],'#fff6d8c0');c.restore()}
+   draw([-104,14,-84,-6,84,-6,104,14],dark)
+   box(-74,-66,148,62,wall);box(-74,-66,148,5,dark)
+   for(const s of [-1,1]){box(s*66-9,-92,18,90,wall);box(s*66-9,-92,5,90,dark);draw([s*66-12,-92,s*66,-116,s*66+12,-92],dark);box(s*66-2,-82,4,10,lit)}
+   box(-40,-84,80,20,wall);for(let i=0;i<9;i++)box(-37+i*8.6,-81,3.4,12,i%2&&!open?dark:lit)
+   draw('M-44 -84C-44 -128 -14 -136 0 -140C14 -136 44 -128 44 -84Z',open?'#e9b25d':'#6d3f36')
+   for(let i=-3;i<4;i++)draw('M'+i*13+' -84Q'+i*11+' -122 0 -139',open?'#fff0cd':'#a9745a',1.2)
+   box(-1,-156,2,18,dark)
+   for(const s of [-1,1])for(let i=0;i<2;i++)draw('M'+(s*(36+i*17)-5)+' -4V-34a5 6 0 0 1 10 0V-4Z',dark)
+   draw('M-23 -4V-36C-23 -62 23 -62 23 -36V-4Z',lit);draw('M-23 -4V-36C-23 -62 23 -62 23 -36V-4',dark,3)
+   draw('M-9 -38H9Q9 -24 2 -22V-13H7V-9H-7V-13H-2V-22Q-9 -24 -9 -38Z','#b5381f')
+   if(open){c.translate(48,-150);c.scale(.75,.75);draw('M-30 -8Q-12 -16 -2 -2Q8 -22 28 -22Q18 -6 10 2Q6 12 -8 11L-20 17L-14 7Q-20 0 -30 -8Z','#fffaf0');draw('M-30 -8Q-12 -16 -2 -2Q8 -22 28 -22',dark,1.2)}
+   c.restore()
+  }
+  temple(mid(2),false)
+  // Klingsor's tower leans, because nothing here is quite straight
+  const kx=mid(3),ku=h/400
+  c.save();c.translate(kx,floor+h*.05);c.scale(ku,ku)
+  const crag=[-74,30];for(let i=0;i<=20;i++)crag.push(-62+i*6.2,-58*Math.sin(Math.PI*(i+1)/22)-rand()*16);crag.push(76,30);draw(crag,'#191b37')
+  for(const [x,b,a,l] of [[-34,15,58,-.07],[-16,20,96,.05],[6,16,74,.1],[24,12,50,-.05]]){
+   c.save();c.translate(x,-44);c.rotate(l);box(0,-a,b,a+14,'#14162f');box(0,-a,b*.28,a+14,'#4c4b77')
+   draw([-3,-a,b/2,-a-b*1.7,b+3,-a],'#14162f');for(let y=-a+8;y<-6;y+=15)if(rand()>.25)box(b*.45,y,3,6,'#ffbf5e');c.restore()
+  }
+  c.restore()
+  // Flowers that are too big to be trusted
+  for(let i=0;i<30;i++){
+   const x=X[4]+span(4)*(.04+.92*((i*.618)%1)),y=floor+h*(.1+.02*(i%4)),a=h*(.09+.17*rand()),q=h*(.022+.028*rand()),col=['#c23a35','#fbe1c4','#8d2a50','#f0a24a'][i%4]
+   draw('M'+x+' '+y+'q'+(rand()-.5)*22+' '+-a/2+' 0 '+-a,'#34504a',2.2)
+   for(const s of [-1,1])draw('M'+x+' '+(y-a*.35)+'q'+s*14+' '+-12+' '+s*22+' 2q'+-s*14+' 8 '+-s*22+' -2','#4a6b58')
+   c.save();c.translate(x,y-a);c.rotate(rand()*3);for(let k=0;k<7;k++){c.rotate(Math.PI*2/7);c.beginPath();c.ellipse(0,-q*.95,q*.46,q,0,0,7);c.fillStyle=col;c.fill();draw([0,-q*.3,0,-q*1.5],'#5a1e3a55',1)}
+   oval(0,0,q*.42,q*.42,'#5a1e3a');oval(0,0,q*.2,q*.2,'#ffd77f');c.restore()
+  }
+  // Good Friday meadow and the spear, planted
+  for(let i=0;i<420;i++){const x=X[5]+span(5)*rand(),y=floor+h*(.02+.18*rand());oval(x,y,1.2+rand()*1.6,1.2+rand()*1.6,['#fff8e2','#f3b54a','#d2553a','#d9e6b4'][i%4])}
+  const sx=X[5]+span(5)*.36,sy=floor+h*.08
+  draw([sx-1.6,sy,sx-1.6,sy-h*.3,sx+1.6,sy-h*.3,sx+1.6,sy],'#5b3524');draw([sx,sy-h*.385,sx+7,sy-h*.33,sx+2,sy-h*.3,sx-2,sy-h*.3,sx-7,sy-h*.33],'#fff8e2');draw([sx,sy-h*.385,sx+7,sy-h*.33,sx+2,sy-h*.3],'#a8b3a4')
+  c.save();c.translate(sx+h*.075,sy+2);c.scale(h/400,h/400);draw('M-15 0Q-14 -26 -4 -31Q6 -32 10 -14L17 0Z','#233c46');oval(-3,-37,6,7,'#233c46');draw('M-5 -24L-22 -20','#233c46',4);c.restore()
+  const tx=X[5]+span(5)*.84;draw([tx-4,sy+4,tx-2,sy-h*.14,tx+2,sy-h*.14,tx+4,sy+4],'#5b3524');for(let i=0;i<170;i++){const a=rand()*7,d=rand()**.5*h*.09;oval(tx+Math.cos(a)*d*1.2,sy-h*.19+Math.sin(a)*d,3+rand()*4,2+rand()*3,['#6d9560','#93b277','#fff2dc','#4c7a56'][i%4])}
+  temple(mid(6),true)
+  // Ground, dark enough to carry the names
+  ridge(h*.94,h*.05,60,['#4b1719','#12383a','#3b211f','#12142c','#4c1735','#23523f','#5b3a1c'],1.6)
+  // House curtain, drawn back
+  const cw=span(0)
+  for(let i=0;i<9;i++){const a=i/9*cw,b=(i+1.25)/9*cw,y=h,sw=Math.sin(i)*3
+   draw('M'+a+' 0H'+b+'Q'+(b*.9+sw)+' '+h*.55+' '+b*.86+' '+y+'H'+a*.86+'Q'+(a*.9+sw)+' '+h*.55+' '+a+' 0Z',gradient(a,0,b,0,'#6f141d','#c23a35','#8a1c25'))}
+  draw('M0 0H'+cw*1.12+'V16'+Array.from({length:5},()=>'q'+-cw*.112+' 22 '+-cw*.224+' 0').join('')+'Z','#8a1c25')
+  box(0,0,cw*1.12,5,'#e0a14b')
+ }
+ if(canvas.dataset.art==='hero')landscape();else if(canvas.dataset.art==='pan')panorama();else linocut(+canvas.dataset.art)
+ const pixels=c.getImageData(0,0,canvas.width,canvas.height),a=pixels.data
+ for(let i=0;i<a.length;i+=4){
+   let v=(rand()-.5)*34+(rand()-.5)*12
+   a[i]+=v;a[i+1]+=v;a[i+2]+=v
+ }
+ c.putImageData(pixels,0,0)
+}
+const observe=new ResizeObserver(entries=>entries.forEach(({target})=>illustrate(target)))
+const MC={tune:'#be3b21',grail:'#17728a',faith:'#b5760f'},MN={tune:'Tune',grail:'Grail',faith:'Faith'}
+const SCENES=[
+ {k:'Prelude',w:21,m:['tune','grail','faith']},
+ {k:'The forest',w:50,m:['tune','grail','faith'],t:'A boy shoots a swan',s:'He does not know his own name. The old knight makes him look at what he has done.'},
+ {k:'The Grail hall',w:45,m:['tune','grail','faith'],t:'The king who cannot heal',s:'The knights live by the Grail. Each time the king uncovers it, his wound opens. The boy watches and says nothing.'},
+ {k:'Klingsor',w:25,m:['grail'],t:'The same music, bent',s:'He was turned away from the Grail, so he stole the spear. Even its music sounds wrong here.'},
+ {k:'The garden',w:44,m:['tune'],t:'One kiss',s:'He pulls away and cries out the king’s name. For the first time he feels someone else’s pain.'},
+ {k:'Good Friday',w:45,m:['tune','grail','faith'],t:'He comes back tired',s:'Years have gone by. He brings the spear, and the meadow seems to shine.'},
+ {k:'Healing',w:31,m:['tune','grail','faith'],t:'The tune learns to stay up',s:''}]
+const CONT={tune:[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60],last:[56,56,58,58,60,61,63,63,63],grail:[63,65,68,68,70,72,73,75,75],bent:[63,65,68,67,71,69,74,72,70],faith:[63,68,67,65,63,65,67]}
+const steps=(p,x,y,W,H)=>{const lo=Math.min(...p),hi=Math.max(...p),g=W/p.length,Y=m=>y+H*(1-(m-lo)/(hi-lo||1)),k=Math.min(7,g*.45);return p.map((m,i)=>(i?'':'M'+x+' '+Y(m))+'H'+(x+g*(i+1)-k)+(i<p.length-1?'C'+(x+g*(i+1))+' '+Y(m)+' '+(x+g*(i+1))+' '+Y(p[i+1])+' '+(x+g*(i+1)+k)+' '+Y(p[i+1]):'')).join('')}
+let only=''
+function pan(){
+ return '<div class="panwrap" tabindex="0" role="group" aria-label="The whole opera, left to right"><div class="pan" data-only="'+only+'">'+art('pan')+'<div class="cols">'+SCENES.map((s,i)=>'<button style="flex-grow:'+s.w+'" data-do="scene:'+i+'">'+s.k+'</button>').join('')+'</div><svg class="threads" aria-hidden="true"></svg></div></div>'
+}
+const keys=()=>'<div class="keys" role="group" aria-label="Follow a tune">'+Object.keys(MC).map(k=>'<button style="--c:'+MC[k]+'" data-do="only:'+k+'" aria-pressed="'+(only===k)+'">'+MN[k]+'</button>').join('')+'</div>'
+function threads(){
+ const el=document.querySelector('.threads');if(!el)return
+ const W=el.clientWidth,H=el.clientHeight,T=SCENES.reduce((a,s)=>a+s.w,0);let x=0,o=''
+ el.setAttribute('viewBox','0 0 '+W+' '+H)
+ SCENES.forEach((s,i)=>{const sw=s.w/T*W;s.m.forEach(m=>{
+  const c=m==='tune'&&i===6?'last':m==='grail'&&i===3?'bent':m,cw=Math.min(sw*.74,m==='tune'?170:110),off={tune:.06,grail:.2,faith:.33}[m]*H
+  const d=steps(CONT[c],x+(sw-cw)*(m==='grail'?.72:m==='faith'?.3:.5),off,cw,H*.085)
+  o+='<g class="'+m+'" data-do="motif:'+c+'"><path d="'+d+'" stroke="#0000" stroke-width="34"/><path d="'+d+'" stroke="#fff6df" stroke-width="10"/><path d="'+d+'" stroke="'+MC[m]+'" stroke-width="5"/></g>'})
+  x+=sw})
+ el.innerHTML=o
+}
+const paths=['Going tonight','Motifs','In the pit','Ideas','Stagings']
+const titles=['The opening','The Grail','Faith'],ranges=['1–6','39–41','44–46']
+let view='home',piece=0,depth=-1,topic=0,zoom=3,beat=0,score=false,source=0,loop=false,part=0,mix=1,count=true,speed=100
+let saved=[]
+try{
+ const keys=JSON.parse(localStorage.astraSaved||'[]')
+ if(Array.isArray(keys))saved=keys.filter(k=>typeof k==='string'&&/^(0-[0-5]|[12]-[0-2])$/.test(k))
+}catch{}
+function header(){
+ const mark='<svg viewBox="-20 -20 40 40" aria-hidden="true">'+Array.from({length:16},(_,i)=>'<path fill="currentColor" transform="rotate('+22.5*i+')" d="M-2 0 -1.55 -19 1.55 -19 2 0Z"/>').join('')+'</svg>'
+ document.querySelector('header').innerHTML='<button data-do="home" class="brand">'+mark+'Opera Buddy</button><nav>'+['Listen','Play along','Houses'].map((name,i)=>'<button data-do="'+['home','practice','houses'][i]+'" '+(i===(view==='practice'?1:view==='houses'?2:0)?'aria-current="page"':'')+'>'+icon(['listen','music','house'][i])+name+'</button>').join('')+'</nav><div class="tools">'+ib('search','search','Find a passage')+ib('save','saved','Saved passages')+'</div>'
+}
+const bookmark=key=>ib('save','save:'+key,'Save passage','circle','aria-pressed="'+saved.includes(key)+'"')
+function passage(i){
+ return '<button class="item" data-do="open:'+i+'"><span class="round">'+icon(source?'arrow':'play')+'</span>'+titles[i]+'<span class="range">Bars '+ranges[i]+'</span>'+icon('next')+'</button>'
+}
+function home(){
+ return '<div class="poster">'+art('hero')+'<div><div class="kicker">Richard Wagner</div><h1>Parsifal</h1><div class="split"><button data-do="open:0" class="pill hot">'+icon(source?'arrow':'play')+['Start with the tune','Follow my recording','Follow silently'][source]+'</button><button aria-label="Listening mode" title="Listening mode" data-do="source">'+icon('down')+'</button></div></div></div>'+
+ '<section class="section"><div class="between whole"><h2>The whole opera</h2>'+keys()+'</div>'+pan()+'</section>'+
+ '<section class="section"><div class="between"><h2>Listening paths</h2><div class="pathArrows">'+ib('prev','scroll:-1','Previous paths')+ib('next','scroll:1','Next paths')+'</div></div><div class="paths">'+paths.map((p,i)=>'<button class="path" data-do="path:'+i+'">'+art(i)+p+icon('up')+'</button>').join('')+'</div></section>'+
+ '<section class="section"><div class="between"><h2>Prelude</h2><button class="link" data-do="map">'+icon('map')+'Opera map</button></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
+}
+function render(){
+ observe.disconnect();header()
+ $('app').innerHTML=view==='home'?home():view==='houses'?houses():player()
+ document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads()
+ if(view==='listen'||view==='practice')update(true)
+}
+
+/* Seat-specific impulse response synthesis. No browser dependencies: tested in Node.
+ * Four broad frequency bands, approximate spherical-head ITD/ILD (not measured HRTFs).
+ * All gains share one reference across seats; summed L/R late energy is conserved.
+ */
+(function(root){
+  'use strict';
+  const AMP = 22, TAPS = 129;
+  function random(seed){
+    let s = seed >>> 0;
+    return () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; return (s >>> 0)/4294967296*2-1; };
+  }
+  function lowpass(sr, hz){
+    const h = new Float64Array(TAPS), m = (TAPS-1)/2, f = hz/sr;
+    let total=0;
+    for(let i=0;i<TAPS;i++){
+      const x=i-m;
+      h[i]=(x===0 ? 2*f : Math.sin(2*Math.PI*f*x)/(Math.PI*x)) * (0.42-0.5*Math.cos(2*Math.PI*i/(TAPS-1))+0.08*Math.cos(4*Math.PI*i/(TAPS-1)));
+      total+=h[i];
+    }
+    return h.map(v=>v/total);
+  }
+  const filterCache = new Map();
+  function filters(sr){
+    if(filterCache.has(sr)) return filterCache.get(sr);
+    const lo=[250,1000,3200].map(f=>lowpass(sr,Math.min(f,sr*.45)));
+    const bands=Array.from({length:4},()=>new Float64Array(TAPS));
+    for(let i=0;i<TAPS;i++){
+      bands[0][i]=lo[0][i]; bands[1][i]=lo[1][i]-lo[0][i];
+      bands[2][i]=lo[2][i]-lo[1][i]; bands[3][i]=(i===(TAPS-1)/2?1:0)-lo[2][i];
+    }
+    filterCache.set(sr,bands); return bands;
+  }
+  function ears(az, el, band){
+    const lateral=Math.sin(az*Math.PI/180)*Math.cos(el*Math.PI/180);
+    const theta=Math.asin(Math.min(1,Math.abs(lateral)));
+    const itd=0.0875/343*(theta+Math.sin(theta))*Math.sign(lateral);
+    // Head shadow increases with frequency. Near ear is never arbitrarily muted.
+    const shadow=Math.pow(10,-[0.5,2,6,10][band]*Math.abs(lateral)/20);
+    let l=lateral>0?shadow:1, r=lateral<0?shadow:1;
+    const scale=1/Math.hypot(l,r); l*=scale; r*=scale;
+    return {l,r,itd};
+  }
+  function addKernel(out,h,sample,gain){
+    const n=Math.floor(sample), f=sample-n;
+    for(let i=0;i<h.length;i++){
+      if(n+i>=0 && n+i<out.length) out[n+i]+=gain*h[i]*(1-f);
+      if(n+i+1>=0 && n+i+1<out.length) out[n+i+1]+=gain*h[i]*f;
+    }
+  }
+  // Fast RBJ band noise, energy normalized AFTER filtering and decay shaping.
+  function bandNoise(n,sr,b,seed){
+    const rnd=random(seed), f=[180,600,2000,4500][b], w=2*Math.PI*Math.min(f,sr*.45)/sr;
+    const c=Math.cos(w), alpha=Math.sin(w)/(2*.707), a0=1+alpha;
+    let b0,b1,b2;
+    if(b===0){ b0=(1-c)/2; b1=1-c; b2=b0; }
+    else if(b===3){ b0=(1+c)/2; b1=-(1+c); b2=b0; }
+    else { b0=alpha; b1=0; b2=-alpha; }
+    const a1=-2*c/a0,a2=(1-alpha)/a0; b0/=a0;b1/=a0;b2/=a0;
+    const out=new Float32Array(n);let x1=0,x2=0,y1=0,y2=0;
+    for(let i=0;i<n;i++){const x=rnd(),y=b0*x+b1*x1+b2*x2-a1*y1-a2*y2;out[i]=y;x2=x1;x1=x;y2=y1;y1=y;}
+    return out;
+  }
+  function build(seat,key,sr,options={}){
+    const a=seat.aur,src=a[key];
+    if(a.version!==2) throw new Error('Rebuild seat data for audio engine v2.');
+    const rt=a.rt, base=8+src.t0-Math.min(a.singer.t0,a.pit.t0);
+    const latest=Math.max(src.tail_start_ms,...src.r.map(t=>t[0]));
+    const len=Math.ceil(sr*((base+latest)/1000+Math.max(...rt)*1.25))+TAPS;
+    const L=new Float32Array(len), R=new Float32Array(len), hs=filters(sr);
+    const taps=[{t:0,bands:src.bands,az:src.d[2],el:src.d[3]}];
+    if(!options.directOnly) for(const t of src.r) taps.push({t:t[0],bands:t[7],az:t[3],el:t[4]});
+    for(const t of taps) for(let b=0;b<4;b++){
+      const e=ears(t.az,t.el,b),n=(base+t.t)/1000*sr,g=t.bands[b]*AMP;
+      addKernel(L,hs[b],n+Math.max(0,e.itd)*sr,g*e.l);
+      addKernel(R,hs[b],n+Math.max(0,-e.itd)*sr,g*e.r);
+    }
+    const audit=[];
+    if(!options.directOnly){
+      const start=Math.round((base+src.tail_start_ms)/1000*sr)+(TAPS-1)/2;
+      // Broad-band audition weights; these do not redefine octave-band metrics.
+      const weights=[.16,.36,.33,.15];
+      for(let b=0;b<4;b++){
+        const channels=[]; let total=0;
+        for(let ch=0;ch<2;ch++){
+          // Same diffuse field for every seat: geometry/gain changes, not random timbre.
+          const noise=bandNoise(len-start,sr,b,0x51f15e+7919*b+104729*ch+(key==='pit'?65537:0));
+          for(let i=0;i<noise.length;i++){
+            const t=i/sr; noise[i]*=Math.exp(-3*Math.log(10)*t/rt[b])*(1-Math.exp(-t/src.tail_rise_s));
+            total+=noise[i]*noise[i];
+          }
+          channels.push(noise);
+        }
+        const target=src.tail_energy[b]*AMP*AMP*weights[b];
+        const gain=Math.sqrt(target/Math.max(total,1e-30));
+        channels.forEach((noise,ch)=>{const out=ch?R:L;for(let i=0;i<noise.length;i++)out[start+i]+=noise[i]*gain;});
+        audit.push({band:b,target,rendered:total*gain*gain});
+      }
+    }
+    return {left:L,right:R,sampleRate:sr,tailAudit:audit};
+  }
+  const api={build,ears,filters};
+  if(typeof module!=='undefined') module.exports=api;
+  else root.RoomAudio=api;
+})(globalThis);
+
+const SEATS=[{"name": "Orchestra, row M", "note": "45 feet from the pit. Close and clear.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 59.2}, "pit": {"t0": 40.0, "d": [0.00643, 0.00864, 1, -8], "r": [[46.5, 0.00659, 0.00749, -79, -4, "W", [], [0.00730824, 0.00668326, 0.0065036, 0.00748502]], [47.3, 0.00653, 0.00741, 50, -4, "W", [], [0.00724366, 0.00662414, 0.0064442, 0.00741295]], [47.4, 0.00652, 0.0074, 43, -4, "W", [], [0.00723121, 0.00661274, 0.00643274, 0.00739905]], [47.7, 0.0065, 0.00737, 31, -4, "W", [], [0.00720491, 0.00658866, 0.00640855, 0.00736971]], [94.8, 0.00431, 0.00363, 1, 73, "C", [], [0.00571163, 0.00465539, 0.00395836, 0.00362751]], [113.8, 0.00473, 0.00399, 35, 57, "WC", [], [0.00508308, 0.00493172, 0.00452477, 0.00398852]], [115.6, 0.00353, 0.00377, 62, -2, "WW", [], [0.00385294, 0.00361675, 0.0034473, 0.00377396]], [118.1, 0.0046, 0.00386, -79, 55, "CW", [], [0.00494717, 0.00479959, 0.00439656, 0.00386491]]], "bands": [0.0078249, 0.00648325, 0.00638664, 0.0086415], "tail_energy": [0.0012541992020192057, 0.0012251337478497398, 0.0010658537943696836, 0.0008526959685028508], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Dress Circle, row L", "note": "125 feet away, tucked under the balcony. The room goes quiet on you.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 126.2}, "pit": {"t0": 110.8, "d": [0.00785, 0.00715, 0, -24], "r": [[1.3, 0.00379, 0.00344, 0, -6, "S", [], [0.00376355, 0.00386107, 0.0037214, 0.00344289]], [95.4, 0.00395, 0.00331, -53, -13, "WW", [], [0.0038788, 0.00408336, 0.00381875, 0.00330648]], [96.1, 0.00394, 0.00329, -56, -13, "WW", [], [0.00386617, 0.00407004, 0.00380533, 0.00329342]]], "bands": [0.00802384, 0.00801233, 0.00768578, 0.0071537], "tail_energy": [0.00033745132776292184, 0.00030555387719230883, 0.0002478370247261566, 0.0002018136628080641], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Balcony, row A", "note": "128 feet away with open air above. Nearly the same distance, about 3 decibels louder.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 127.3}, "pit": {"t0": 113.4, "d": [0.00767, 0.00697, 0, -30], "r": [[11.5, 0.00678, 0.00609, 179, -27, "R", [], [0.00674975, 0.0069235, 0.00664079, 0.00609267]], [14.8, 0.00661, 0.00592, 0, 18, "C", [], [0.00658017, 0.00674927, 0.00646585, 0.00591982]], [94.7, 0.00391, 0.00327, -57, -16, "WW", [], [0.00384332, 0.00404592, 0.00378103, 0.00326979]], [98.6, 0.00339, 0.00272, 28, -15, "WW", [], [0.00368796, 0.00357544, 0.00320948, 0.00272446]]], "bands": [0.00783975, 0.00782825, 0.00750186, 0.00697076], "tail_energy": [0.0007119701836356378, 0.0006452435713757167, 0.000519231356384896, 0.0004183273944833528], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}];
+const P=[[1,1,-4,0,1],[2,.5,-4,0],[2.5,1,-2,1],[3.5,.5,0,2,1],[4,.75,0,2],[4.75,.25,1,3],[5,1,1,4,1],[6,.5,1,4],[6.5,1,2,5],[7.5,.5,3,6],[8,1,2,7],[9,.75,-2,8],[9.75,.25,-1,9],[10,2,0,10,1],[12,.5,0,10],[12.5,.5,-4,11],[13,.5,-3,12],[13.5,.5,-2,13],[14,2,-1,14,1],[16,.5,-1,14],[16.5,1,-2,15],[17.5,.5,-3,16,1],[18,1.5,-3,16],[19.5,.5,-2,17],[20,2,-2,18]];
+const BEAMS=[[4,5],[11,12],[14,15,16,17]];
+const M=[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60];
+const EV=M.map((m,i)=>{const q=P.filter(p=>p[3]===i);return{m,t:q[0][0],d:q.reduce((a,p)=>a+p[1],0)}});
+const hz=m=>440*2**((m-69)/12);
+const V={vn:{w:'sawtooth',lp:1500,g:.16,det:[-7,0,6],a:.22},vc:{w:'sawtooth',lp:900,g:.18,det:[-4,5],a:.25},cl:{h:[0,1,.04,.45,.03,.2,.02,.08],lp:2400,g:.2,det:[0],a:.1},bn:{h:[0,.55,1,.7,.35,.2,.1,.06],lp:1700,g:.16,det:[2],a:.1},br:{h:[0,.8,1,.8,.55,.35,.2,.1],lp:1500,g:.13,det:[-3,3],a:.12}};
+function note(v,m,t,d,dest,vol){const s=V[v],g=ctx.createGain(),f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=s.lp;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(s.g*vol/s.det.length**.5,t+Math.min(s.a,d*.4));g.gain.exponentialRampToValueAtTime(s.g*vol/s.det.length**.5*(v==='piano'?.04:1),t+d*.88);g.gain.linearRampToValueAtTime(0,t+d+.12);f.connect(g).connect(dest);
+ for(const c of s.det){const o=ctx.createOscillator();if(s.h)o.setPeriodicWave(ctx.createPeriodicWave(new Float32Array(s.h.length),new Float32Array(s.h)));else o.type=s.w;o.frequency.value=hz(m);o.detune.value=c;o.connect(f);o.start(t);o.stop(t+d+.2);live.push(o)}}
+const EX={grail:[[0,2,[63,60,56]],[2,1.5,[65,60,56,53]],[3.5,.5,[68,61,53,49]],[4,2,[68,61,53,49]],[6,.5,[70,61,49,46]],[6.5,.5,[72,63,49,46]],[7,.5,[73,65,49,46]],[7.5,.5,[75,67,49,46]],[8,4,[75,68,51,48,44]]],faith:[[0,1,[63]],[1,1,[68]],[2,1,[67]],[3,1,[65]],[4,2,[63]],[6,1,[65]],[7,3,[67]]]};
+
+// Times are in quarter notes from each excerpt’s first barline.
+const music=[EV.map(e=>[e.t,e.d,[e.m]]),EX.grail,EX.faith]
+const first=[1,39,44],end=[22,12,10],tempo=[42,50,62]
+const parts=['Violin','Cello','Clarinet','Bassoon','Bass trombone']
+const instruments=['vn','vc','cl','bn']
+const depths=['New here','Curious','Deep end']
+const topics=['Music','Story','Words','Players','Staging','History']
+const modes=['Study','Listen','Silent']
+const levels=['Opera','Act','Scene','Phrase','Bar']
+const bar=()=>first[piece]+Math.floor(beat/4)
+const currentKey=()=>piece+'-'+Math.floor(beat/4)
+const seconds=()=>60/tempo[piece]*(view==='practice'?100/speed:1)
+const time=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+const isPractice=()=>view==='practice'
+const manual=()=>view==='listen'&&source===1
+let seat=0,ctx,out,live=[],irs=[],playing=false,raf,session,leadin=0,muted=new Set()
+V.piano={h:[0,1,.55,.23,.15,.09,.04,.02],g:.28,lp:3300,a:.012,det:[0,2]}
+function room(seat){
+ const c=ctx.createConvolver()
+ c.normalize=false
+ if(!irs[seat]){
+  const r=RoomAudio.build(SEATS[seat],'pit',ctx.sampleRate)
+  const b=ctx.createBuffer(2,r.left.length,ctx.sampleRate)
+  b.copyToChannel(r.left,0);b.copyToChannel(r.right,1);irs[seat]=b
+ }
+ c.buffer=irs[seat];c.connect(session)
+ return c
+}
+function halt(){
+ cancelAnimationFrame(raf)
+ if(session){
+  session.gain.setTargetAtTime(0,ctx.currentTime,.01)
+  for(const o of live)o.stop(ctx.currentTime+.06)
+  const old=session
+  setTimeout(()=>old.disconnect(),120)
+ }
+ session=null;live=[];playing=false;leadin=0
+}
+function schedule(from,delay,spb,stopAt){
+ if(!ctx){
+  ctx=new (window.AudioContext||window.webkitAudioContext)()
+  out=ctx.createGain();out.gain.value=.8
+  out.connect(ctx.createDynamicsCompressor()).connect(ctx.destination)
+ }
+ ctx.resume()
+ session=ctx.createGain();session.connect(out)
+ const dest=room(view==='houses'?seat:0),start=ctx.currentTime+.055
+ for(let j=0;j<delay;j++)note('piano',j?76:81,start+j*spb,.06,session,.56)
+ for(const [t,d,pitches] of music[piece]){
+  if(t+d<=from||t>=stopAt)continue
+  const at=start+(delay+Math.max(0,t-from))*spb,len=(Math.min(stopAt,t+d)-Math.max(t,from))*spb
+  for(const m of pitches){
+   if(isPractice()&&mix===2)note('piano',m,at,len,dest,.94)
+   else if(piece)note('br',m,at,len,dest,pitches.length>1?.75:1.3)
+   else instruments.forEach((v,i)=>{
+    if(isPractice()?mix===1&&part===i:view==='listen'&&muted.has(i))return
+    note(v,m,at,len,dest,.55+.45*Math.sin(Math.PI*Math.min(1,(t+1)/17)))
+   })
+  }
+ }
+ return start
+}
+function play(withCount=false){
+ halt()
+ if(manual()){step(1);return}
+ const silent=view==='listen'&&source===2
+ const singleBar=isPractice()&&loop&&zoom===4
+ const origin=singleBar?Math.floor(beat/4)*4:0
+ const stopAt=singleBar?Math.min(origin+4,end[piece]):end[piece]
+ const from=beat,spb=seconds(),delay=isPractice()&&count&&withCount?4:0
+ const clock=()=>silent?performance.now()/1000:ctx.currentTime
+ let start
+ try{start=silent?clock():schedule(from,delay,spb,stopAt)}
+ catch(e){halt();show('Audio unavailable','<button class="pill" data-do="mode:2">Follow silently</button>');return}
+ playing=true
+ const tick=()=>{
+  const elapsed=Math.max(0,(clock()-start)/spb)
+  leadin=Math.max(0,Math.ceil(delay-elapsed))
+  beat=from+Math.max(0,elapsed-delay)
+  if(beat>=stopAt){
+   halt();beat=origin
+   if(loop&&view!=='houses')return play()
+  }else raf=requestAnimationFrame(tick)
+  update()
+ }
+ tick()
+}
+function seek(value){
+ const resume=playing
+ halt();beat=Math.max(0,Math.min(end[piece]-.01,value))
+ if(resume)play()
+ update(true)
+}
+function step(by){
+ let to=4*(Math.floor(beat/4)+by)
+ if(to>=end[piece])to=0
+ seek(Math.max(0,to))
+}
+function tabs(options,active,action,label){
+ return `<div class="tabs" role="group" aria-label="${label}">${options.map((name,i)=>`<button data-do="${action}:${i}" aria-pressed="${i===active}">${name}</button>`).join('')}</div>`
+}
+function field(label,id,options,value){
+ return `<label class="field">${label}<select id="${id}">${options.map((o,i)=>`<option value="${i}" ${i===value?'selected':''}>${o}</option>`).join('')}</select></label>`
+}
+function banner(){
+ return `<div class="banner play">${art('hero')}<div class="shade"></div><div class="glow"></div>${piece===2?'<svg class="dove" viewBox="-34 -26 66 46" aria-hidden="true"><path fill="#fffaf0" stroke="#182e2b" d="M-30 -8Q-12 -16 -2 -2Q8 -22 28 -22Q18 -6 10 2Q6 12 -8 11L-20 17L-14 7Q-20 0 -30 -8Z"/></svg>':''}<button class="crumb" data-do="${returnPath===null?'home':'returnPath'}">${icon('back')} ${returnPath===null?'Parsifal · Act I · Prelude':paths[returnPath]+' · Prelude'}</button><h1>${titles[piece]}</h1></div>`
+}
+function player(){
+ const p=isPractice()
+ return banner()+`<div class="studio"><section class="panel">
+ ${p?'':`<div class="between"><div class="mode">${tabs(['Study','Listen'],source,'mode','Mode')}</div><span id="bookmark">${bookmark(currentKey())}</span></div>`}
+ ${!p&&source===1?'<p class="follow"><a href="https://music.apple.com/us/search?term=Parsifal%20Vorspiel" target="_blank" rel="noopener">Open in Apple Music</a> and press play. Back here, tap the big arrow at each new bar. Lost? Tap any bar number to catch up.</p>':''}
+ <div class="between">
+ <div class="zoom row">${ib('minus','out','Zoom out','ghost',zoom===0?'disabled':'')}<button data-do="zoom">${levels[zoom]}${icon('down')}</button>${ib('plus','in','Zoom in','ghost',zoom===4?'disabled':'')}</div>
+ ${piece===0&&zoom>=3?`<button class="barlabel" data-do="score">${icon(score?'wave':'music')}${score?'Ribbons':'Score'}</button>`:''}
+ ${p?`<span id="bookmark">${bookmark(currentKey())}</span>`:''}</div>
+ <div id="visual"></div>
+ <div class="between placeRow"><button id="place" data-do="find"></button><span id="time"></span></div>
+ <div id="transport">
+ <div class="side">${p?`<button data-do="tempo">${speed}% ${icon('down')}</button>`:''}</div>
+ ${ib('rewind','previous','Previous bar')}
+ <button id="toggle" data-do="toggle" class="circle hot"></button>
+ ${ib('forward','next','Next bar')}
+ <div class="side">${manual()?ib('back','restart','Return to start'):ib('loop','loop',p&&zoom===4?'Repeat bar':'Repeat passage','ghost','aria-pressed="'+loop+'"')}</div></div>
+ <div id="hands" class="stack"></div>
+ </section>
+ <section class="controls">${p?practice():listen()}</section></div>`
+}
+function listen(){
+ return `<div class="read" id="reading" aria-live="polite"></div>`+tabs(depths,depth,'depth','Tell me more')+`<div class="between under"><button data-do="topic">${topics[topic]}${icon('down')}</button><button class="link" data-do="practice">${icon('music')}Play along</button></div><div id="extras"></div>`
+}
+function practice(){
+ const backing=piece?field('Synth backing','brassMix',['Brass guide','Piano'],mix===2?1:0):field('Synth backing','mix',['Full orchestra','Minus my part','Piano'],mix)
+ return `<div class="between under"><h2>Play along</h2><button class="link" data-do="listen">${icon('listen')}Listen</button></div>
+ ${field('Part','part',parts,part)}
+ ${field('Passage','passage',titles.map((n,i)=>n+' · '+ranges[i]),piece)}
+ ${backing}
+ <label class="field">Four-beat count-in<input type="checkbox" id="count" ${count?'checked':''}></label>
+ <div id="chair" class="prose"></div>
+ <button class="pill line" data-do="recordings">${icon('wave')}Compare recordings</button>`
+}
+function chair(){
+ if(piece)return 'Follow the guide with your own part or compare recordings.'
+ if(part===4)return 'Count six bars of rest. When the tune returns, the low brass will put a floor under it.'
+ return ['Keep the bow moving across the barlines.','Blend the start of each note with the violins.','Match the strings’ soft attack.','Listen for the cello inside your sound.'][part]+' '+(score?'Concert pitch.':'')
+}
+const RC=['#cf8512','#be3b21','#17728a','#6b559c'],RN=['Violins','Cellos','Clarinet','Bassoon']
+let apart=0,bend=false,pick=0,lit=-1
+const O0=EV.map((e,i)=>({m:e.m,s:P.find(p=>p[3]===i)[2]})),AB=s=>56+12*Math.floor((s+4)/7)+[0,2,4,5,7,9,11][((s+4)%7+7)%7]
+const stepOf=i=>P.find(p=>p[3]===i)[2],bent=()=>EV.some((e,i)=>e.m!==O0[i].m)
+function setNote(i,s){
+ const same=s===O0[i].s
+ EV[i].m=same?O0[i].m:AB(s);music[0][i][2][0]=EV[i].m
+ P.forEach(p=>{if(p[3]===i)p[2]=s})
+}
+const wave=(ev,X,Y,dy)=>ev.map((e,i)=>{const x=X(e.t),x2=X(e.t+e.d),y=Y(e.m)+dy,n=ev[i+1],k=Math.min(9,(x2-x)*.45,n?(X(n.t+n.d)-X(n.t))*.45:9);return(i?'':'M'+x+' '+y)+'H'+(x2-k)+(n?'C'+x2+' '+y+' '+x2+' '+(Y(n.m)+dy)+' '+(x2+k)+' '+(Y(n.m)+dy):'')}).join('')
+function drawRib(){
+ const el=document.querySelector('.rib');if(!el)return
+ const W=el.clientWidth||600,H=el.clientHeight||240,four=!piece
+ const focus=zoom===4?Math.floor(beat/4)*4:0,len=zoom===4?4:4*Math.ceil(end[piece]/4)
+ const ev=music[piece].map(([t,d,p],i)=>({t,d,m:p[0],i})).filter(e=>e.t+e.d>focus&&e.t<focus+len).map(e=>({...e,t:Math.max(e.t,focus),d:Math.min(e.t+e.d,focus+len)-Math.max(e.t,focus)}))
+ const b=bend&&four,ms=ev.map(e=>e.m),lo=b?53:Math.min(...ms),hi=b?75:Math.max(...ms),ap=four&&!b?apart:0,sq=(1-ap*.62)*(ap>.02?.8:1)
+ const X=t=>(t-focus)/len*W,scale=(H-56)/Math.max(8,hi-lo)*sq,Y=m=>H/2+((lo+hi)/2-m)*scale,gap=5+ap*(H/4-10)
+ const lines=four?RC.map((col,i)=>[col,wave(ev,X,Y,(i-1.5)*gap),muted.has(i)]):[[piece===1?MC.grail:MC.faith,wave(ev,X,Y,0),false]]
+ let o='<defs><clipPath id="cp"><rect id="cpr" x="0" y="-9" width="0" height="'+(H+20)+'"/></clipPath></defs>'
+ for(let i=0;i<=len/4;i++)o+='<path d="M'+X(focus+i*4)+' 0V'+H+'" stroke="#d7d7c9"/>'
+ const st=' fill="none" stroke-linecap="round" stroke="'
+ o+=lines.map(([c,d,m])=>'<path d="'+d+'"'+st+c+'" stroke-width="'+(four?5:8)+'" opacity="'+(m?.12:.5)+'"/>').join('')
+ o+='<g clip-path="url(#cp)">'+lines.map(([c,d,m])=>m?'':'<path d="'+d+'"'+st+c+'" stroke-width="'+(four?18:24)+'" opacity=".18"/><path d="'+d+'"'+st+c+'" stroke-width="'+(four?6:9)+'"/>').join('')+'</g>'
+ if(b)o+='<path d="'+wave(ev.map(e=>({...e,m:O0[e.i].m})),X,Y,0)+'"'+st+'#182e2b" stroke-width="2" stroke-dasharray="2 6"/>'+ev.map(e=>'<circle cx="'+X(e.t+e.d/2)+'" cy="'+Y(e.m)+'" r="'+(e.i===pick?9:6)+'" fill="#fffdf6" stroke="#182e2b" stroke-width="2"/>').join('')
+ if(ap>.6)o+=lines.map(([c],i)=>'<text x="'+(W-4)+'" y="'+(H/2+(i-1.5)*gap-10)+'" text-anchor="end" fill="'+c+'">'+RN[i]+'</text>').join('')
+ el.setAttribute('viewBox','0 0 '+W+' '+H);el.innerHTML=o
+ Object.assign(el,{ev,at:x=>focus+x/W*len,X,pitch:y=>(lo+hi)/2-(y-H/2)/scale,foc:focus})
+ sweep()
+}
+function sweep(){const el=document.querySelector('.rib');if(el?.X)el.querySelector('#cpr')?.setAttribute('width',Math.max(0,el.X(lit>=0?EV_(lit):playing||beat>el.foc?beat:el.foc)))}
+const EV_=i=>music[piece][i][0]+music[piece][i][1]
+function wake(){
+ if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();out.gain.value=.8;out.connect(ctx.createDynamicsCompressor()).connect(ctx.destination)}
+ ctx.resume();if(!session){session=ctx.createGain();session.connect(out);session.room=room(0)}
+ if(!session.room)session.room=room(0)
+ return session.room
+}
+function pluck(i,len=.5){const dest=wake(),[, ,ps]=music[piece][i],t=ctx.currentTime+.02;for(const m of ps)piece?note('br',m,t,len,dest,.8):instruments.forEach((v,j)=>{if(!muted.has(j))note(v,m,t,len,dest,.9)})}
+function touchRib(){
+ const el=document.querySelector('.rib');if(!el)return
+ let down=false
+ const x=e=>e.clientX-el.getBoundingClientRect().left
+ const hit=e=>{const t=el.at(x(e)),f=el.ev.find(v=>t>=v.t&&t<v.t+v.d);if(!f||f.i===lit)return;lit=f.i;pluck(f.i);sweep()}
+ const shift=s=>{if(s<-6||s>7||s===stepOf(pick))return;setNote(pick,s);pluck(pick,.4);drawRib();const b=document.querySelector('[data-do="putback"]');if(b)b.disabled=!bent()}
+ el.onpointerdown=e=>{if(source&&!isPractice()){seek(4*Math.floor(el.at(x(e))/4));return}if(playing){halt();update()}down=true;lit=-1;if(bend&&!piece){try{el.setPointerCapture(e.pointerId)}catch{}const t=el.at(x(e));pick=(el.ev.find(v=>t<v.t+v.d)||el.ev.at(-1)).i;drawRib()}else hit(e)}
+ el.onpointermove=e=>{if(!down)return;if(!bend||piece)return hit(e);const p=el.pitch(e.clientY-el.getBoundingClientRect().top);let s=-6;for(let k=-6;k<8;k++)if(Math.abs(AB(k)-p)<Math.abs(AB(s)-p))s=k;shift(s)}
+ el.onpointerup=el.onpointerleave=el.onpointercancel=()=>{down=false;if(lit>=0){lit=-1;sweep()}}
+ el.onkeydown=e=>{
+  if(!bend||piece)return
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const k=el.ev.findIndex(v=>v.i===pick)+(e.key==='ArrowRight'?1:-1);pick=el.ev[Math.max(0,Math.min(el.ev.length-1,k))].i;drawRib()}
+  else if(e.key==='ArrowUp'||e.key==='ArrowDown')shift(stepOf(pick)+(e.key==='ArrowUp'?1:-1))
+  else return
+  e.preventDefault();e.stopPropagation()
+ }
+}
+function ribbon(){
+ const focus=zoom===4?Math.floor(beat/4)*4:0,bars=zoom===4?1:Math.ceil(end[piece]/4),b=bend&&!piece
+ return `<div id="graphic" class="touch"><svg class="rib${b?' bend':''}" ${b?'tabindex="0" role="application" aria-label="Bend the tune. Left and right choose a note, up and down move it."':'role="img" aria-label="The tune as ribbons. Run a finger along it to hear it."'}></svg><div class="grid">${barButtons(focus,bars)}</div></div>`
+}
+function hands(){
+ if(isPractice()||source||zoom<3)return ''
+ if(piece)return '<p class="hint">Run a finger along it.</p>'
+ if(score)return bent()?'<p class="hint">Your version, written down. Same rhythm as Wagner, your notes.</p>':''
+ if(bend)return `<p class="hint">Drag any note up or down. The dotted line is Wagner’s.</p><div class="hands"><button class="pill line" data-do="score">See it written</button><button class="pill line" data-do="putback" ${bent()?'':'disabled'}>Put it back</button><button class="pill line" data-do="bend">Done</button></div>`
+ return `<label id="apartRow">Together<input id="apart" type="range" min="0" max="1" step=".02" value="${apart}" aria-label="Pull the instruments apart">Apart</label>
+ <div class="voices">${RN.map((n,i)=>`<button style="--c:${RC[i]}" data-do="voice:${i}" aria-pressed="${!muted.has(i)}">${n}</button>`).join('')}</div>
+ <div class="hands"><button class="pill" data-do="bend">Bend it</button><button class="pill line" data-do="return">Hear it come back</button></div>`
+}
+// The first climb and the last one, in semitones above the first note
+const CL={first:[[0,1.25,0],[1.25,.25,2],[1.5,1.5,2],[3,1,4],[4,.5,5],[4.5,1,4],[5.5,.75,-3]],last:[[0,.5,0],[.5,.75,0],[1.25,.25,2],[1.5,1.5,2],[3,1,4],[4,.5,5],[4.5,3,7]]}
+function two(on){
+ const el=document.querySelector('.two');if(!el)return
+ const W=el.clientWidth||450,X=t=>6+t/7.6*(W-12),Y=m=>148-m*15
+ el.setAttribute('viewBox','0 0 '+W+' 230')
+ el.innerHTML=[['first',MC.tune,'First'],['last',MC.grail,'Last']].map(([k,c,l])=>{const e=CL[k].at(-1);return '<path d="'+wave(CL[k].map(([t,d,m])=>({t,d,m})),X,Y,k==='last'?-3:3)+'" fill="none" stroke-linecap="round" stroke="'+c+'" stroke-width="'+(on===k?13:7)+'" opacity="'+(on&&on!==k?.25:1)+'"/><text x="'+X(e[0]+e[1])+'" y="'+(Y(e[2])+(k==='last'?-16:28))+'" text-anchor="end" fill="'+c+'">'+l+'</text>'}).join('')
+}
+function sheetReturn(){
+ halt();update()
+ show('The tune learns to stay up',`<svg class="two" role="img" aria-label="Two rising lines. The first falls back. The last keeps climbing."></svg><div class="hands"><button class="pill line" data-do="climb:first">Hear the first time</button><button class="pill hot" data-do="climb:last">Hear the last time</button></div><p class="hint">Bars 1 to 3, then the last words of the opera, hours later. In the theatre a chorus sings it.</p>`)
+ two()
+}
+function playClimb(k){halt();const dest=wake(),b=60/46,t0=ctx.currentTime+.08;for(const [t,d,m] of CL[k])for(const v of k==='last'?['br','cl']:instruments)note(v,(k==='last'?69:63)+m,t0+t*b,d*b,dest,1);two(k)}
+function playMotif(c){halt();const dest=wake(),t0=ctx.currentTime+.05;let t=0;const d=c==='tune'?EV.map(e=>e.d):null;CONT[c].forEach((m,i)=>{const len=(d?d[i]:c==='last'?.8:i===CONT[c].length-1?1.6:.7)*.62;note('br',m,t0+t,len,dest,.9);note('cl',m,t0+t,len,dest,.7);t+=len})}
+function melody(){
+ const focus=zoom===4?Math.floor(beat/4)*4:0
+ const bars=zoom===4?1:Math.ceil(end[piece]/4)
+ const pos=b=>(b-focus)*600/(bars*4)
+ const ys=m=>108-(m-(piece===1?56:piece===2?63:56))*(piece===1?4.4:piece===2?14:6.6)
+ let marks='',points=[]
+ music[piece].forEach(([t,d,chord],i)=>{
+  if(t+d<=focus||t>=focus+4*bars)return
+  const x=pos(Math.max(t,focus)),last=pos(Math.min(t+d,focus+4*bars)),y=ys(chord[0])
+  points.push((x+last)/2+','+y)
+  marks+=`<rect data-note="${i}" x="${x+1}" y="${y-5}" width="${Math.max(3,last-x-2)}" height="10" rx="5" fill="currentColor"/>`
+ })
+ return `<div id="graphic"><svg viewBox="0 0 600 166" role="img" aria-label="Melody by pitch and duration" preserveAspectRatio="none"><polyline points="${points.join(' ')}" stroke="#728f86" stroke-width="2" fill="none"/>${marks}</svg><div class="grid">${barButtons(focus,bars)}</div><div id="cursor"></div></div>`
+}
+const barButtons=(focus,bars)=>Array.from({length:bars},(_,i)=>`<button aria-label="Bar ${first[piece]+focus/4+i}" data-do="seek:${focus+i*4}">${first[piece]+focus/4+i}</button>`).join('')
+// Concert-pitch study line. Ties that cross a system or a zoom boundary stay visible.
+function notation(){
+ const focus=zoom===4?Math.floor(beat/4)*4:0, bars=zoom===4?1:6
+ const per=bars===1?1:3,W=bars===1?320:570
+ let out=''
+ const line=(x,y,u,v,weight=1)=>`<path d="M${x} ${y} L${u} ${v}" stroke-width="${weight}"/>`
+ for(let s=0;s<bars/per;s++){
+  const y=78+s*144,span=(W-76)/per,b=focus+s*per*4
+  const at=t=>78+span*Math.floor((t-b)/4)+((t-b)%4)*(span-26)/4
+  out+='<g stroke="#63746c" fill="none">'
+  for(let i=0;i<5;i++)out+=line(0,y-i*12,W,y-i*12)
+  for(let i=1;i<=per;i++)out+=line(62+i*span,y,62+i*span,y-48)
+  out+='</g>'
+  out+=`<path d="M23 ${y+8}c-15 10 -23 -11 -11 -12c9 0 7 11 1 10M23 ${y+8}C32 ${y} 8 ${y-54} 20 ${y-64}C38 ${y-41} -4 ${y-30} 6 ${y-12}C13 ${y+2} 36 ${y-9} 26 ${y-22}C18 ${y-31} 6 ${y-19} 17 ${y-13}" fill="none" stroke="currentColor" stroke-width="2.6"/>`
+  ;[4,7,3,6].forEach((k,i)=>out+=`<text x="${32+i*8}" y="${y-k*6+5}" font-size="21">♭</text>`)
+  if(!b)out+=`<path d="M78 41l6 9q-7 6 1 13q-9-2-3 7" fill="none" stroke="currentColor" stroke-width="2.5"/>`
+  P.forEach(([t,d,h,n,tie],i)=>{
+   if(t<b||t>=b+per*4)return
+   const x=at(t),v=y-h*6,beam=BEAMS.find(g=>g.includes(i))
+   const top=beam?Math.min(...beam.map(j=>y-P[j][2]*6))-31:v-36
+   out+=`<g fill="currentColor" stroke="currentColor" data-note="${n}">`
+   for(let k=-2;k>=h;k-=2)out+=line(x-10,y-k*6,x+10,y-k*6)
+   out+=`<ellipse cx="${x}" cy="${v}" rx="6.5" ry="4.5" transform="rotate(-20 ${x} ${v})" ${d>=2?'fill="none" stroke-width="2"':''}/>`+line(x+6,v-2,x+6,top,1.5)
+   if(beam&&i!==beam.at(-1))out+=line(x+5,top,at(P[i+1][0])+7,top,4)
+   if(d===.25)out+=line(x-3,top+7,x+6,top+7,4)
+   if(!beam&&d===.5)out+=`<path d="M${x+6} ${top}q2 8 8 13q4 5 0 11q1-7-8-12z"/>`
+   if(d===.75||d===1.5)out+=`<circle cx="${x+11}" cy="${v-3}" r="1.8"/>`
+   if(n===9&&h===O0[9].s)out+=`<text x="${x-16}" y="${v+6}" stroke="none" font-size="19">♮</text>`
+   if(tie||t===b&&P[i-1]?.[4]){
+    const l=tie?x:60,r=tie?(t+d>=b+per*4?W:at(t+d)):x
+    out+=`<path d="M${l} ${v+9}Q${(l+r)/2} ${v+19} ${r} ${v+9}" fill="none" stroke-width="1.5"/>`
+   }
+   out+='</g>'
+  })
+ }
+ return `<svg id="score" role="img" aria-label="Opening melody, concert pitch, four flats" viewBox="0 0 ${W} ${bars/per*144}">${out}</svg><div class="scoreBars">${barButtons(focus,bars)}</div>`
+}
+
+const cueTitles=['A breath before the tune','The climb','The ache','The spear','A small fall','Still waiting','The Grail','Faith']
+const cues=[
+ ['Wait through the silence. Now listen for one warm sound. Four different instruments have to agree on exactly when it starts.',
+ 'Wagner lets the orchestra sing the tune first. Much later, when voices give it words, you’ll already know how to sing along.',
+ 'A quarter rest. A-flat, C, E-flat outline the home chord with no bass underneath. The E-flat ties across the barline.'],
+ ['Follow the tune up to its highest point. Blink and you’ll miss it.',
+ 'Keep this rise in your ear for the very end of the opera. The people singing the last words will borrow it.',
+ 'F, G, then a fleeting high A-flat. The octave takes an eighth note at the end of bar 2. The G on the far side carries the weight.'],
+ ['Hear that drop? For a second the whole tune goes dark.',
+ 'The king, Amfortas, has a wound that will never close. Wagner told his wife Cosima that the king’s suffering was already here in the tune.',
+ 'G falls a fifth to C. D-natural pulls toward E-flat and hints at C minor. At bar 20 the melody will start again in that very key.'],
+ ['Four small steps up. Try singing them back before the last one fades.',
+ 'The spear that wounded Amfortas can also heal him. These four steps will come back with the spear.',
+ 'After the tied E-flat, four eighths climb through A-flat, B-flat, C and D-flat. The D-flat holds across the barline.'],
+ ['That long note slips down just a little. Can you feel the tension ease?',
+ 'The spear and the king’s pain are hard to separate. A tiny step down links the sound of one to the other.',
+ 'The D-flat resolves down a semitone to C. Derrick Everett hears the beginnings of the suffering motif in this fall.'],
+ ['The tune comes to a stop. Try humming the note that would make it feel finished.',
+ 'When this comes round again, the trumpet will have company above and a whole floor of low instruments below.',
+ 'The last C is the third of A-flat major. With no root sounding below it, the line leaves the cadence open.'],
+ ['Follow the highest sound. It climbs in steps until the whole chord shines.',
+ 'Wagner borrowed a sound he knew from church in Dresden. The knights will gather around the Grail like a congregation.',
+ 'The Dresden Amen supplies the rising figure. Follow the upper part through the quick ascent to a sustained E-flat above A-flat.'],
+ ['Here the brass step down from a high note. Hear how different that feels from the Grail’s climb.',
+ 'Wagner imagined a white dove coming down. Try tracing the descent with your hand.',
+ 'After the leap to A-flat, the brass descend through G and F to E-flat. This excerpt isolates the melodic line.']
+]
+const NEON={"climb": {"new": "Listen for a slow, steady climb. It reaches up, barely grazes a high point for a split second, and falls right back. Just a quick touch at the top, then down.", "curious": "Keep this rising shape in mind. The very last words sung in the opera use it: “Erlösung dem Erlöser”, redemption to the redeemer. Commentators have called it Fellowship or Redemption. That is a lot to hang on three bars, especially when the top note barely stays an instant.", "deep": "Bars 1 to 3 climb A-flat, C, E-flat, F, G, touch a high A-flat for one eighth note, and fall back to G. Commentators have named this shape Fellowship or Redemption. The last words sung in the opera, “Erlösung dem Erlöser” (redemption to the redeemer), use this shape."}, "ache": {"new": "Right after the climb, the sound drops hard. Then an outsider slips in and pulls everything off course. Listen for that sudden fall and sideways tug.", "curious": "This drop belongs to Amfortas, king of the Grail knights, whose wound will not heal. Wagner told Cosima that Amfortas’s sufferings are contained in the melody. Here it only pulls toward C minor. By bar 20, the pull wins, and the tune repeats in C minor.", "deep": "Bars 2 to 4 drop a fifth from G to C, then move D-natural (foreign to A-flat major) to E-flat, pulling toward C minor. Linked with Amfortas, whose wound will not heal, this is where Wagner told Cosima his sufferings are contained in the melody. At bar 20, the tune repeats in C minor."}, "spear": {"new": "Listen for four even, steady moves climbing in a neat row. At the top, it slips down by the tiniest margin, dips once more, and comes back up to stop.", "curious": "These closing bars become the music of the spear that wounded Amfortas and finally heals him. One spear, both problem and cure. And that tiny downward slip after the climb? Derrick Everett treats it as the seed of the motif of suffering.", "deep": "Bars 4 to 6 climb A-flat, B-flat, C, D-flat in even eighths. Then D-flat drops a semitone to C, dips to B-flat, and lands on C. This becomes the music of the spear that wounded Amfortas and finally heals him. Derrick Everett treats that falling semitone as the seed of the motif of suffering."}, "whole": {"new": "First comes a tiny silence. Then one very slow thread begins all by itself. Try nodding along and you will give up. It drifts, turns aside in the middle, and comes back.", "curious": "Cosima Wagner’s diary for 11 August 1877 catches Wagner writing this melody in his hat and coat, about to go out to meet her. The tune came first. He altered the words afterward to fit. In Act 1, unseen voices sing it as “Nehmet hin meinen Leib” (take my body).", "deep": "Bars 1 to 6 give Parsifal one very slow, unaccompanied line: muted violins, muted cellos, one clarinet, one bassoon, cor anglais joining. It starts after a quarter rest. Notes tie across three of five barlines, keeping the beat hard to feel. A-flat major turns to C minor and back, ending on C, the third of the home chord."}}
+// A-flat major is the drawn dawn. The turn to C minor in bars 3 and 4 takes the light away, then it comes partly back.
+const LIGHT=[['#fff0',0,.15],['#fff0',0,.35],['#5b6d9c',1,0],['#46598c',1,0],['#c9b7bd',0,0],['#f0e0cf',0,.1]]
+function paintLight(){
+ const s=document.querySelector('.shade');if(!s)return
+ const on=playing||beat>0,i=music[piece].findIndex(([t,d])=>beat>=t&&beat<t+d),g=document.querySelector('.glow')
+ const [c,dark,glow]=!on?['#fff0',0,0]:piece?['#fff0',0,piece===1?Math.max(0,i)/8*.95:.2]:LIGHT[Math.min(5,Math.floor(beat/4))]
+ if(s.style.backgroundColor!==c)s.style.backgroundColor=c
+ g.style.opacity=glow;s.parentElement.classList.toggle('dark',!!dark)
+ const d=document.querySelector('.dove');if(d){d.style.opacity=on?1:0;if(i>=0)d.style.transform='translate('+(-i*16)+'px,'+(68-music[2][i][2][0])*11+'px)'}
+}
+function reading(){
+ const i=piece?5+piece:bar()-1
+ const nk=piece?null:i<2?'climb':i===2?'ache':'spear'
+ let title=piece?cueTitles[i]:{climb:'The climb',ache:'The ache',spear:'The spear'}[nk],text=depth<0?'':nk?NEON[nk][['new','curious','deep'][depth]]:cues[i][depth]
+ if(topic===1){
+  title=piece===1?'A cup and a king':piece===2?'Who can help?':i<2?'The knights are waiting':i===2?'The wounded king':'The missing spear'
+  text=piece===1?'The Grail sustains a brotherhood of knights. Each time their king uncovers it, his wound opens again.':piece===2?'The knights have been promised someone who will learn through compassion. The first time Parsifal sees the king in pain, he says nothing.':i<2?'A community depends on a king who can barely stand. Before you see either of them, listen to how carefully four instruments hold one another up.':i===2?'Klingsor struck Amfortas with a sacred spear. The king can neither heal nor die. That sudden drop is a first glimpse of his pain.':'Parsifal must bring back the very weapon that hurt the king. Listen for the little upward steps that will travel with it.'
+ }else if(topic===2){
+  title='No voices yet'
+  text=piece?'The prelude is entirely instrumental. The knights and their unseen choir come later, in Act I.':i<2?'“Erlösung dem Erlöser” — “Redemption to the redeemer.” The last words of Act III will follow the rise you hear here.':'“Nehmet hin meinen Leib” — “Take my body.” Unseen voices will sing the opening tune during the Grail ceremony in Act I.'
+ }else if(topic===3){
+  title=piece?'The brass':'Four players, one line'
+  text=piece?(piece===1?'Track the highest voice as the harmonies change beneath it.':'Horns and trumpets carry the descent. The guide plays the tune alone.'):'Violins and cellos play with mutes on their bridges. Clarinet and bassoon soften the seam between bow and breath.'
+ }else if(topic===4){
+  title='Before the curtain rises'
+  text=piece===1?'Imagine a temple taking shape with each step up. The Grail ceremony will turn this sound into a place.':piece===2?'Wagner pictured a dove. Would you show it on stage or let the brass draw it?':'There’s no action to follow yet. Imagine how late you could let the first light fall on the forest.'
+ }else if(topic===5){
+  title=piece?'Love, faith, hope?':'August 1877'
+  text=piece?'Writing to King Ludwig, Wagner divided the prelude into three ideas. This is the second, Faith. He put a question mark after the third, Hope.':'Cosima’s diary catches Wagner in his hat and coat, stopping to write the tune down before going out. He later changed the words of the ceremony to fit it.'
+ }
+ return `<h2>${title}</h2><p>${text}</p>`
+}
+function extras(){
+ if(false)return '<div class="stack">'+parts.slice(0,4).map((p,i)=>`<button class="pill line" data-do="mute:${i}" aria-pressed="${!muted.has(i)}">${p} · ${muted.has(i)?'Off':'On'}</button>`).join('')+'</div>'
+ if(topic===4)return '<button class="link" data-do="path:4">Stagings '+icon('arrow')+'</button>'
+ return ''
+}
+const item=(name,action,meta='')=>`<button class="item" data-do="${action}">${name}${meta?`<span class="range">${meta}</span>`:''}${icon('next')}</button>`
+function overview(level){
+ if(level===0)return item('Act I','level:1','The Grail')+item('Act II','act:1','Klingsor’s castle')+item('Act III','act:2','The return')
+ if(level===1)return item('Prelude','level:2')+item('The forest','act:0')+item('The ceremony','act:3')
+ return titles.map((title,i)=>item(title,'jump:'+i,'Bars '+ranges[i])).join('')+item('Love, faith, hope?','structure')
+}
+function update(force=false){
+ const toggle=$('toggle')
+ if(!toggle)return
+ const action=playing?'Pause':manual()?'Advance one bar':'Play'
+ if(toggle.getAttribute('aria-label')!==action){
+  toggle.setAttribute('aria-label',action);toggle.title=action
+  toggle.innerHTML=icon(playing?'pause':manual()?'arrow':'play')
+ }
+ if(view==='houses')return
+ const v=$('visual')
+ const key=currentKey()
+ if(force||v.dataset.key!==key){
+  if(force||zoom===4)v.innerHTML=zoom<3?'<div class="list">'+(zoom===0?pan()+keys():overview(zoom))+'</div>':score&&!piece?notation():ribbon()
+  if(force)v.querySelectorAll('canvas.art').forEach(el=>observe.observe(el))
+  if(force||zoom===4){drawRib();touchRib()}
+  if(force){if($('hands'))$('hands').innerHTML=hands();threads()}
+  v.dataset.key=key
+  v.querySelectorAll('[data-do^="seek:"]').forEach(b=>{
+   if(+b.dataset.do.split(':')[1]===Math.floor(beat/4)*4)b.setAttribute('aria-current','true')
+   else b.removeAttribute('aria-current')
+  })
+  const save=$('bookmark').querySelector('button')
+  save.setAttribute('data-do','save:'+key)
+  save.setAttribute('aria-pressed',saved.includes(key))
+  save.setAttribute('aria-label','Save bar '+bar())
+  if(isPractice())$('chair').textContent=chair()
+  else{
+   const html=reading()
+   if($('reading').innerHTML!==html)$('reading').innerHTML=html
+   if(force)$('extras').innerHTML=extras()
+  }
+ }
+ const label=leadin?'Count in · '+leadin:'Bar '+bar()
+ if($('place').dataset.label!==label){$('place').dataset.label=label;$('place').innerHTML=label+icon('down')}
+ const t=manual()?'Bars '+ranges[piece]:time(beat*seconds())+' / '+time(end[piece]*seconds())
+ if($('time').textContent!==t)$('time').textContent=t
+ sweep();paintLight()
+ if($('cursor'))$('cursor').style.left=(zoom===4?beat%4/4:beat/(4*Math.ceil(end[piece]/4)))*100+'%'
+ const index=music[piece].findIndex(([t,d])=>beat>=t&&beat<t+d)
+ v.querySelectorAll('[data-note]').forEach(el=>el.classList.toggle('sounding',!leadin&&+el.dataset.note===index))
+}
+const sheet=$('sheet')
+function show(title,body){
+ sheet.innerHTML=`<div class="between dialoghead"><h2 id="sheetTitle">${title}</h2>${ib('close','close','Close')}</div><div class="dialogbody">${body}</div>`
+ if(!sheet.open)sheet.showModal()
+ sheet.scrollTop=0
+ ;(sheet.querySelector('input[type=search]')||sheet.querySelector('button')).focus()
+}
+function choices(labels,selected,action){
+ return '<div>'+labels.map((n,i)=>`<button class="item" data-do="${action}:${i}" aria-pressed="${selected===i}">${n}${selected===i?icon('check'):''}</button>`).join('')+'</div>'
+}
+const entry=(label,title,text)=>`<section><div class="kicker">${label}</div><h3>${title}</h3><p class="prose">${text}</p></section>`
+const acts=[
+ ['Act I · The forest','A swan falls','A stranger has shot a swan. Gurnemanz shows him what he’s done. Watch for the moment the young man breaks his bow. This is Parsifal’s first lesson in feeling another creature’s pain.'],
+ ['Act II · Klingsor’s castle','A familiar sound, twisted','Just twenty bars into the act, the Grail music comes back distorted. The castle belongs to Klingsor, who wounded the king. Listen for how quickly a place can sound wrong.'],
+ ['Act III · The return','The last words','Parsifal touches the wound with the spear and heals Amfortas. “Erlösung dem Erlöser” means “Redemption to the redeemer.” The voices reach back to the very beginning for their tune.'],
+ ['Act I · The ceremony','The tune finds words','“Nehmet hin meinen Leib” means “Take my body.” The singers are hidden. You heard their tune in the orchestra before you knew who it belonged to.']
+]
+function path(n,short=false){
+ returnPath=n;quickPrep=short
+ const back=`<button class="pill hot" data-do="open:0">${icon('play')}Hear the opening</button>`
+ const content=[
+ tabs(['20 minutes','5 minutes'],+short,'prep','Time available')+
+ (short?entry('1 minute','Meet Amfortas','The knights need their king to uncover the Grail. Each time he does, his wound opens. Parsifal must learn what the king feels.')+
+ entry('4 minutes · Bars 1–6','Carry one tune inside','Play the opening twice. Hum the rise, then the drop. Listen for invisible voices singing that tune later tonight. Now turn your phone off.')+back:
+ entry('4 minutes','Meet the king','Amfortas must uncover the Grail to keep the knights alive. It costs him terrible pain. Whose side are you on when he refuses?')+
+ entry('6 minutes','Learn the tune','Play the opening, sing back its rise, then try each pair of bars on its own. The first act gives this tune words.')+passage(0)+
+ entry('5 minutes','Tell two sounds apart','Play these in turn, then close your eyes. Can you tell the Grail’s climb from Faith’s descent?')+passage(1)+passage(2)+
+ entry('5 minutes','Picture the ending','Read the three acts. Then turn your phone off. Save one question for the journey home. Who needed rescuing?')+overview(0)),
+ entry('Act I · Prelude','Follow a sound','A motif is a musical idea you can recognise when it comes back.')+titles.map((_,i)=>passage(i)).join('')+item('The tune finds words','act:3','Act I')+item('The Grail changes shape','act:1','Act II')+item('The last words','return','Act III'),
+ entry('Bars 1–6','Bass trombone','Your part is six bars of listening. Find the four instruments holding the line together.')+item('Hear the players','players')+
+ entry('The next statement','Under the trumpet','When the tune comes back, you join the horns and bassoons on soft chords. Listen up through the flutes and clarinets for the trumpet, oboes and violins.')+item('Take the bass trombone part','chair'),
+ entry('Bars 3–5','Can pain teach compassion?','The tune falls, then reaches up again. The spear that made the wound will have to heal it. Does the music let you separate hurt from healing?')+item('Hear the fall','hear:2','Bar 3')+
+ entry('Act I → Act III','What changes?','Parsifal sees the king in agony long before he knows how to help. Listen for the same music when looking finally becomes acting.')+item('The last words','return'),
+ entry('Bayreuth · 1882','Make a place','Imagine building the Grail’s temple as the top voice climbs. The premiere put the knights in a richly detailed hall.')+passage(1)+
+ entry('Bayreuth · 1951','Take the walls away','Wieland Wagner stripped back the scenery. Klingsor appeared caught in lines of light. What would the same rising chords build in an empty space?')+
+ '<a href="https://www.wagnersociety.ie/Bayreuth%20Tim%20King.pdf#page=12" target="_blank" rel="noopener">Read about New Bayreuth ↗</a>'
+ ]
+ show(paths[n],content[n])
+}
+function find(q=''){
+ let term=q.toLowerCase().trim().replace(/^bar\s*/,'')
+ let results=''
+ for(const [i,name] of titles.entries()){
+  if(!term||('parsifal prelude '+name+' '+['climb ache spear','dresden amen','dove'][i]).toLowerCase().includes(term))results+=passage(i)
+  else if(+term>=first[i]&&+term<first[i]+Math.ceil(end[i]/4)&&Number.isInteger(+term))results+=item(name,'locate:'+i+'-'+(+term-first[i]),'Bar '+term)
+ }
+ $('results').innerHTML=results||'<p>Available bars are 1–6, 39–41 and 44–46.</p>'
+}
+function houses(){
+ return `<section class="house"><div class="kicker">San Francisco</div><h1>War Memorial Opera House</h1><div class="section between"><h2>Das Rheingold</h2><a class="link" href="https://www.sfopera.com/operas/das-rheingold/" target="_blank" rel="noopener">Tickets ${icon('up')}</a></div>
+ ${field('Performance','date',['May 29, 2027','June 3, 2027','June 6, 2027','June 11, 2027','June 16, 2027','June 19, 2027','June 22, 2027'],date)}
+ <div class="studio"><div class="stack">${SEATS.map((s,i)=>`<button data-do="seat:${i}" class="seat" aria-pressed="${seat===i}">${s.name} · 101<span>${s.note}</span></button>`).join('')}</div>
+ <div class="controls"><h3>From the pit</h3><p class="prose">Parsifal · Bars 1–6</p><p class="small">Simulated seat acoustics with a synthesized orchestra. Seat availability is set by the box office.</p><button class="circle hot" id="toggle" data-do="toggle" aria-label="Play">${icon('play')}</button></div></div></section>`
+}
+
+let date=0,lastPlace=null,returnPath=null,quickPrep=false
+const takes=[[],[],[]]
+function recordings(){
+ halt();update()
+ show('Compare recordings',`<h3>${titles[piece]} · ${ranges[piece]}</h3>
+ <input id="files" multiple type="file" accept="audio/*" aria-label="Choose local recordings">
+ <div id="takes" class="stack"></div>`)
+ takes[piece].forEach(({name,url,start},i)=>{
+  const card=document.createElement('section')
+  card.innerHTML=`<p style="overflow-wrap:anywhere"></p><audio controls preload="metadata"></audio>
+   <div class="between"><button data-do="mark:${i}">Set start</button><button class="link" data-do="take:${i}">Play from ${time(start)}</button></div>`
+  card.querySelector('p').textContent=name
+  const audio=card.querySelector('audio')
+  audio.src=url
+  audio.onplay=()=>sheet.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()})
+  $('takes').append(card)
+ })
+}
+function go(to){
+ if(view===to)return
+ halt()
+ if(to==='houses'){returnPath=null;lastPlace={piece,beat};piece=0;beat=0}
+ if(view==='houses'&&lastPlace){piece=lastPlace.piece;beat=lastPlace.beat}
+ if(to==='practice')beat=4*Math.floor(beat/4)
+ view=to;render();window.scrollTo(0,0);$('app').focus({preventScroll:true})
+}
+function openPiece(i,position=0,autoplay=false,lens=0){
+ halt();view='listen';piece=i;beat=position;zoom=3;topic=lens
+ render();window.scrollTo(0,0);$('app').focus({preventScroll:true})
+ if(autoplay&&!manual())play()
+}
+function setZoom(i){
+ const before=zoom
+ zoom=Math.min(4,Math.max(0,i))
+ if(view==='home'){view='listen';piece=0;beat=0;topic=0;window.scrollTo(0,0)}
+ render()
+ if(loop&&isPractice()&&playing&&(before===4||zoom===4))play()
+ document.querySelector('[data-do="zoom"]').focus({preventScroll:true})
+}
+function act(action,button){
+ const [cmd,arg]=action.split(':'),i=Number(arg)
+ if(!['mark','take','prep','act','path','structure','tempo','recordings','motif','climb','only'].includes(cmd)){
+  if(sheet.open)sheet.querySelectorAll('audio').forEach(a=>a.pause())
+  sheet.close()
+ }
+ switch(cmd){
+  case 'only':only=only===arg?'':arg;document.querySelectorAll('.pan').forEach(p=>p.dataset.only=only);button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='only:'+only));if(only)playMotif(only);break
+  case 'motif':playMotif(arg);break
+  case 'scene':{const s=SCENES[i];if(!i)openPiece(0);else if(i===6)sheetReturn();else show(s.t,'<p class="prose">'+s.s+'</p><div class="hands">'+s.m.map(m=>'<button class="pill line" data-do="motif:'+(i===3?'bent':m)+'">'+(i===3?'Hear it bent':'Hear '+(m==='tune'?'the tune':m==='grail'?'the Grail':'Faith'))+'</button>').join('')+(i===3?'<button class="pill line" data-do="motif:grail">Hear it straight</button>':'')+'</div>');break}
+  case 'voice':if(muted.has(i))muted.delete(i);else muted.add(i);if(playing)play();update(true);document.querySelector('[data-do="'+action+'"]').focus({preventScroll:true});break
+  case 'bend':halt();bend=!bend;score=false;if(bend){zoom=3;pick=0}render();break
+  case 'putback':halt();O0.forEach((o,j)=>setNote(j,o.s));update(true);break
+  case 'return':sheetReturn();break
+  case 'climb':playClimb(arg);break
+  case 'close':if(view==='home')returnPath=null;break
+  case 'returnPath':halt();update();path(returnPath,quickPrep);break
+  case 'home':if(view==='practice'&&button.closest('nav'))go('listen');else{returnPath=null;go('home')}break
+  case 'listen':case 'practice':case 'houses':go(cmd);break
+  case 'open':openPiece(i,0,true);break
+  case 'hear':openPiece(0,i*4,true);break
+  case 'jump':
+   if(isPractice()){halt();piece=i;beat=0;setZoom(3)}
+   else openPiece(i)
+   break
+  case 'toggle':if(playing){halt();update()}else play(true);break
+  case 'previous':step(-1);break
+  case 'next':step(1);break
+  case 'restart':seek(0);break
+  case 'seek':seek(i);document.querySelector('[data-do="'+action+'"]')?.focus({preventScroll:true});break
+  case 'loop':loop=!loop;button.setAttribute('aria-pressed',loop);if(playing&&zoom===4&&isPractice())play();break
+  case 'mode':halt();source=i;if(view==='houses'||isPractice())view='listen';render();document.querySelector('[data-do="mode:'+i+'"],[data-do="source"]')?.focus({preventScroll:true});break
+  case 'source':show('Follow with',choices(['Study with our orchestra','Listen to a full recording','Silent playback'],source,'mode'));break
+  case 'depth':
+   depth=depth===i?-1:i;button.parentElement.querySelectorAll('button').forEach((el,j)=>el.setAttribute('aria-pressed',j===depth))
+   topic=0
+   document.querySelector('[data-do="topic"]').innerHTML=topics[topic]+icon('down')
+   update(true);break
+  case 'topic':show('Follow',choices(topics,topic,'lens'));break
+  case 'lens':topic=i;document.querySelector('[data-do="topic"]').innerHTML=topics[i]+icon('down');update(true);break
+  case 'mute':
+   if(muted.has(i))muted.delete(i);else muted.add(i)
+   if(playing)play()
+   update(true);document.querySelector('[data-do="'+action+'"]').focus({preventScroll:true});break
+  case 'score':score=!score;render();break
+  case 'zoom':show('Zoom',choices(levels,zoom,'level'));break
+  case 'out':setZoom(zoom-1);break
+  case 'in':setZoom(zoom+1);break
+  case 'level':setZoom(i);break
+  case 'find':show(titles[piece],'<div class="scoreBars">'+barButtons(0,Math.ceil(end[piece]/4))+'</div>'+titles.map((t,j)=>item(t,'jump:'+j,ranges[j])).join(''));break
+  case 'save':
+   if(saved.includes(arg))saved=saved.filter(k=>k!==arg);else saved.push(arg)
+   try{localStorage.astraSaved=JSON.stringify(saved)}catch{}
+   button.setAttribute('aria-pressed',saved.includes(arg));break
+  case 'saved':
+   show('Saved passages',saved.length?saved.map(k=>{
+    const [p,b]=k.split('-').map(Number)
+    return item(titles[p],'locate:'+k,'Bar '+(first[p]+b))
+   }).join(''):'<p>No saved passages yet.</p>'+item('Explore the prelude','open:0'));break
+  case 'search':show('Find a passage','<input type="search" id="query" aria-label="Title or bar number" placeholder="Title or bar number"><div id="results"></div>');find();break
+  case 'locate':{
+    const [p,b]=arg.split('-').map(Number)
+    openPiece(p,b*4);break
+   }
+  case 'map':returnPath=null;show('Parsifal',overview(0));break
+  case 'scroll':{
+   const strip=document.querySelector('.paths'),max=strip.scrollWidth-strip.clientWidth
+   const jump=strip.querySelector('button').offsetWidth+12
+   const limit=i===1?strip.scrollLeft>=max-1:strip.scrollLeft<=1
+   strip.scrollTo({left:limit?(i===1?0:max):strip.scrollLeft+i*jump,
+    behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+   break
+  }
+  case 'path':path(i);break
+  case 'prep':path(0,!!i);break
+  case 'act':show('Parsifal',entry(...acts[i])+passage(i===1?1:0)+item('All three acts','map'));break
+  case 'structure':show('Prelude',entry('Bars 1–38','Love','The opening tune in A-flat comes back in C minor.')+passage(0)+entry('Bars 39–77','Faith','The Grail rises. Faith descends.')+passage(1)+passage(2)+entry('Bar 78 onwards','Hope?','The opening tune returns above trembling strings.'));break
+  case 'players':openPiece(0,0,true,3);break
+  case 'chair':halt();piece=0;beat=0;part=4;zoom=3;if(isPractice())render();else go('practice');break
+  case 'seat':seat=i;button.parentElement.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===seat));if(playing)play();else beat=0;break
+  case 'tempo':show('Tempo',`<label class="field"><output id="rate">${speed}%</output><input id="speed" aria-label="Tempo percentage" type="range" min="50" max="125" step="5" value="${speed}"></label><button class="pill" data-do="apply">Apply tempo</button>`);break
+  case 'apply':speed=+$('speed').value;document.querySelector('[data-do="tempo"]').innerHTML=speed+'% '+icon('down');if(playing)play();update();break
+  case 'recordings':recordings();break
+  case 'take':case 'mark':{
+    const a=sheet.querySelectorAll('audio')[i],file=takes[piece][i]
+    if(cmd==='mark'){
+     file.start=a.currentTime
+     button.nextElementSibling.textContent='Play from '+time(file.start)
+    }else{a.currentTime=file.start;a.play().catch(()=>button.textContent='Cannot play file')}
+    break
+   }
+ }
+}
+document.addEventListener('click',event=>{
+ const button=event.target.closest('[data-do]')
+ if(button)act(button.dataset.do,button)
+ else if(event.target===sheet)sheet.close()
+})
+sheet.addEventListener('close',()=>{
+ if(sheet.open)return
+ if(!playing)halt()
+ if(view==='home')returnPath=null
+ sheet.querySelectorAll('audio').forEach(a=>a.pause())
+})
+document.addEventListener('input',({target})=>{
+ if(target.id==='apart'){apart=+target.value;drawRib()}
+ if(target.id==='query')find(target.value)
+ if(target.id==='speed')$('rate').textContent=target.value+'%'
+})
+document.addEventListener('change',({target})=>{
+ const n=+target.value
+ switch(target.id){
+  case 'part':part=n;break
+  case 'mix':mix=n;break
+  case 'brassMix':mix=n?2:0;break
+  case 'passage':halt();piece=n;beat=0;zoom=3;render();$('passage').focus({preventScroll:true});return
+  case 'count':count=target.checked;return
+  case 'date':date=n;return
+  case 'files':
+   for(const file of target.files)takes[piece].push({url:URL.createObjectURL(file),name:file.name,start:0})
+   recordings();return
+  default:return
+ }
+ if(playing)play()
+ update(true)
+})
+document.addEventListener('keydown',e=>{
+ if(sheet.open||!$('toggle')||e.ctrlKey||e.altKey||e.metaKey||e.target.closest('input,select,textarea,a'))return
+ if(e.key===' '&&!e.target.closest('button')){e.preventDefault();$('toggle').click()}
+ if(view==='houses')return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+})
+new ResizeObserver(()=>{drawRib();threads();two()}).observe($('app'))
+render()
+</script>
+</body>
+</html>

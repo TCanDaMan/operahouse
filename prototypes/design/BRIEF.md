@@ -62,3 +62,5 @@ widgets, not yet a product. Use its musical facts; do not copy its layout.
 - **Two modes on the same bar numbers.** *Study* comes first: our own rendered orchestra with every line separate, plus a good grand piano; loop, slow, solo, mute. *Listen*: a full recording plays in the listener's own app while our page follows. Switching keeps your bar.
 - **Listen is one tap.** A plain link opens the recording in Apple Music. The listener presses play there, comes back, and taps once at a moment we show ("tap at the top of the climb"). The page then runs from our own bar timings, with small earlier and later nudges. "Tap again to catch up" is always in reach, because pausing or skipping breaks the match. Never one button that starts both, and no microphone.
 - **Play along is low tech.** The passage on the page and a choice of recordings to play against. No scoring or live listening.
+- **Drawn, never generated.** All art is drawn in code. No AI-generated images, no image files. Art may answer the music, such as the light changing as the harmony turns.
+- `prototypes/design/merged/index.html` is the combined version and is edited directly from here on.
