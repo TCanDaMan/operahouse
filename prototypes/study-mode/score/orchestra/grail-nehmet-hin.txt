@@ -1,0 +1,28 @@
+# Act I, Grail scene: full orchestra, bars 116-121 of grail-nehmet-hin (act bars 1555-1560), one opening timed as a test.
+# Written pitch as printed, format as in parse.py. Read with: python3 orchestra.py grail-nehmet-hin
+# Source: Schott study score, plate 27200a, pages 308-309 (printed sideways), archive.org/details/parsifaleinbhnen01wagn, images 315 and 316.
+# Horns in F, trumpets in E flat ("Es"), clarinets in B flat. "zu 2", "zu 3": all named players in unison.
+@bars 116-121 4/4 key=-3
+fl123@120 | r4 f5/8. f5/16 b4/4 c5/4 | r4 f5/8. f5/16 b4/4 c5/4
+ob1@120 | r4 f5/8. f5/16 b4/4 c5/4 | r4 f5/8. f5/16 b4/4 c5/4
+ob23@120 | r4 <c5,a4>/8. <c5,a4>/16 <b4,a4>/4 <c5,a4>/4 | r4 <c5,a4>/8. <c5,a4>/16 <b4,a4>/4 <c5,a4>/4
+cl1@120 | r4 g5/8. g5/16 c5/4 d5/4 | r4 g5/8. g5/16 c5/4 d5/4
+cl23@120 | r4 <d5,b4>/8. <d5,b4>/16 <c5,b4>/4 <d5,b4>/4 | r4 <d5,b4>/8. <d5,b4>/16 <c5,b4>/4 <d5,b4>/4
+eh@120 | r4 b4/8. b4/16 a4/4 b4/4 | r4 b4/8. b4/16 a4/4 b4/4
+hn12@116 | a4/2. f4/4 | bb4/4 a4/4 g4/4 f4/4 | bb4/4 g4/2 eb4/4~ | eb4/4 d4/2 c4/4 | r4 <bb4,g4>/8. <b4,g4>/16 <a4,f4>/4 <b4,g4>/4 | r4 <g4,eb4>/8. <g4,e4>/16 <a4,f4>/4 <c5,g4>/4
+hn34@116 | a4/2. f4/4 | bb4/4 a4/4 g4/4 f4/4 | bb4/4 g4/2 eb4/4~ | eb4/4 d4/2 c4/4 | f4/1~ | f4/4 <bb4,g4>/8. <b4,g4>/16 <c5,a4>/4 bb4/4
+bn123@116 | b2/8. f2/16 g2/8. a2/16 b2/8. c3/16 d3/8. b2/16 | c3/8. d3/16 e3/8. d3/16 e3/8. f3/16 g3/8. g2/16 | f2/8. g2/16 a2/8. b2/16 c3/8. d3/16 e3/8. e=3/16 | f3/8. g3/16 a3/8. b3/16 c4/8. d4/16 e4/8. f4/16 | b2/4 r4 r4 f4/8. f4/16 | b3/4 c4/4 r4 e4/8. e4/16
+cbn@116 | b1/8. f1/16 g1/8. a1/16 b1/8. c2/16 d2/8. b1/16 | c2/8. d2/16 e2/8. d2/16 e2/8. f2/16 g2/8. g1/16 | f1/8. g1/16 a1/8. b1/16 c2/8. d2/16 e2/8. e=2/16 | f2/8. g2/16 a2/8. b2/16 c3/8. d3/16 e3/8. f3/16 | b1/4 r4 r4 f3/8. f3/16 | b2/4 c3/4 r4 e3/8. e3/16
+tp1 in Es@116 | f4/2.~ f4/8 r8 | r2 r4 c4/8. c4/16 | c5/1~ | c5/2 r2
+tp2 in Es@116 | f4/2. g3/8. g3/16 | g4/2. c4/8. c4/16 | a4/1~ | a4/2 r2 | r4 c4/8. c4/16 d4/4 f4/4 | r4 c4/8. c4/16 d4/4 f4/4
+tp3 in Es@116 | r2 r4 !p g3/8. g3/16 | g4/2. c4/8. c4/16 | f4/1~ | f4/2 r2 | r4 a3/8. a3/16 b3/4 c4/4 | r4 a3/8. a3/16 b3/4 c4/4
+tb1@116 | a3/2.~ a3/8 r8 | r2 r4 e3/8. e3/16 | e4/1~ | e4/2 r4 f4/8. f4/16 | b3/4 c4/4 r4 f4/8. f4/16 | b3/4 c4/4 r4 e4/8. e4/16
+tb2@116 | a3/2. b2/8. b2/16 | b3/2. e3/8. e3/16 | c4/1~ | c4/2 r4 f4/8. f4/16 | b3/4 c4/4 r4 f4/8. f4/16 | b3/4 c4/4 r4 e4/8. e4/16
+tb3@116 | r2 r4 !p b2/8. b2/16 | b3/2. e3/8. e3/16 | a3/1~ | a3/2 r4 f3/8. f3/16 | b2/4 c3/4 r4 f3/8. f3/16 | b2/4 c3/4 r4 e3/8. e3/16
+tu@118 | f3/1~ | f3/2 r4 f3/8. f3/16 | b2/4 c3/4 r4 f3/8. f3/16 | b2/4 c3/4 r4 e3/8. e3/16
+timp@120 | bb2:tr/1 | bb2:tr/1
+vn1@120 | r4 f5/8. f5/16 b4/4 c5/4 | r4 f5/8. f5/16 b4/4 c5/4
+vn2@120 | r4 a4/8. a4/16 a4/4 a4/4 | r4 <c4,e4>/8. c5/16 a4/4 f4/4
+va@120 | r4 <c4,e4>/8. <c4,e4>/16 d4/4 e4/4 | r4 a4/8. a3/16 d4/4 <f4,a4>/4
+vc@116 | b2/8. f2/16 g2/8. a2/16 b2/8. c3/16 d3/8. b2/16 | c3/8. d3/16 e3/8. d3/16 e3/8. f3/16 g3/8. g2/16 | f2/8. g2/16 a2/8. b2/16 c3/8. d3/16 e3/8. e=3/16 | f3/8. g3/16 a3/8. b3/16 c4/8. d4/16 e4/8. f4/16 | b2/4 r4 r2 | r2 r4 e4/8. e4/16
+cb@116 | b2/8. f2/16 g2/8. a2/16 b2/8. c3/16 d3/8. b2/16 | c3/8. d3/16 e3/8. d3/16 e3/8. f3/16 g3/8. g2/16 | f2/8. g2/16 a2/8. b2/16 c3/8. d3/16 e3/8. e=3/16 | f3/8. g3/16 a3/8. b3/16 c4/8. d4/16 e4/8. f4/16 | b2/4 r4 r2 | r2 r4 e4/8. e4/16

@@ -1,0 +1,34 @@
+# Slurs and words of score/orchestra/grail-nehmet-hin.txt, format as in score/marks.txt.
+words hn12 | 117 cresc.
+words hn34 | 117 cresc.
+words bn123 | 117 cresc.
+words cbn | 117 cresc.
+words tp1 | 117:4 poco cresc.
+words tp2 | 117:4 poco cresc.
+words tp3 | 117:4 poco cresc.
+words tb1 | 117:4 poco cresc.
+words tb2 | 117:4 poco cresc.
+words tb3 | 117:4 poco cresc.
+words tu | 118 poco cresc.
+words tb1 | 119:4 più f
+words tb2 | 119:4 più f
+words tb3 | 119:4 più f
+words tu | 119:4 più f
+words fl123 | 120:2 cresc.
+words ob1 | 120:2 cresc.
+words ob23 | 120:2 cresc.
+words cl1 | 120:2 cresc.
+words cl23 | 120:2 cresc.
+words eh | 120:2 cresc.
+words hn12 | 120:2 più cresc.
+words hn34 | 120 più cresc.
+words bn123 | 120:4 più cresc.
+words cbn | 120:4 più cresc.
+words tp2 | 120:2 cresc.
+words tp3 | 120:2 cresc.
+words timp | 120 cresc.
+words vn1 | 120:2 cresc.
+words vn2 | 120:2 cresc.
+words va | 120:2 cresc.
+words vc | 121:4 più f
+words cb | 121:4 più f

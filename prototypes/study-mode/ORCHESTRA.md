@@ -1,0 +1,82 @@
+# Entering the full orchestra of a stretch
+
+For the voices and piano see METHOD.md. This is the step after it: every player's line, from the printed full score.
+First scene done this way: act3-p229 (Good Friday), 270 bars.
+
+One thread takes one stretch and delivers `score/orchestra/<stretch>.txt`, `<stretch>-marks.txt`, the pieces they were built from in
+`score/orchestra/work/<stretch>/`, and `data/orchestra-<stretch>.json`. Bar numbers are those of `score/voices/<stretch>.txt`.
+
+## Source
+Schott study score, 1906, plate 27200, archive.org, one volume per act: `parsifaleinbhnen01wagn`, `02`, `03`. Image = printed page + 7
+(checked in vols. 1 and 3 only). It has about 909 pages of music. Rehearsal numbers are the same as in the first scan, `wagner23571parsifal`,
+whose page table is `score/voices/fullscore-pages.json`: use it to find a place, then look for the rehearsal number.
+Do a first pass over the page images of your stretch and write a table "image = bars", with the rehearsal numbers, before you type.
+
+The cloud container cannot open archive.org. Read in the browser pane of the Claude desktop app, if your thread has it. Only look at the pages:
+if one is blocked, do not look for another way in; tell the coordinator. Other work may be running on that Mac, so stay inside the pane, and
+close your tab and reset its size at the end. All threads that read share that one computer.
+
+## Looking at pages
+Open https://archive.org/robots.txt in a tab, set the size to 1024 x 768, and run this once in the page:
+
+```js
+var CUR='parsifaleinbhnen03wagn', _c={};
+var gi=(n,id)=>{id=id||CUR;const k=id+n;return _c[k]||(_c[k]=new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>{delete _c[k];j('fail '+n)};i.src=`https://archive.org/download/${id}/page/n${n}_w2000.jpg`}))};
+var mk=()=>{const c=document.createElement('canvas');c.width=1211;c.height=908;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,1211,908);document.body.innerHTML='';document.body.style.cssText='margin:0;overflow:hidden';c.style.width='1024px';document.body.append(c);return g};
+// one crop: x, y, w as fractions of the page (after turning, if rot=1)
+var q=async(n,x,y,w,rot)=>{const i=await gi(n);const a=i.naturalWidth,b=i.naturalHeight,RW=rot?b:a,RH=rot?a:b,k=1211/(w*RW);const g=mk();g.scale(k,k);g.translate(-x*RW,-y*RH);if(rot){g.translate(b,0);g.rotate(Math.PI/2)}g.imageSmoothingQuality='high';g.drawImage(i,0,0);return [a,b,k,908/k/RH]};
+var pg=(n,half)=>q(n,n%2?.065:.03,half?.475:.01,.93,0);                       // upright page, half 0 or 1
+var sw=(n,i)=>q(n,[.03,.44][i%2],i<2?(n%2?.03:0):.42,.56,1);                  // page printed sideways, quarter 0 to 3
+// several zooms on one picture: [image,x,y,w,h, dx,dy, zoom]
+var comp=async(l,rot)=>{const im=await Promise.all(l.map(e=>gi(e[0])));const g=mk();g.imageSmoothingQuality='high';l.forEach(([n,x,y,w,h,dx,dy,k],j)=>{const i=im[j],a=i.naturalWidth,b=i.naturalHeight,RW=rot?b:a,RH=rot?a:b;g.save();g.beginPath();g.rect(dx,dy,w*RW*k,h*RH*k);g.clip();g.translate(dx,dy);g.scale(k,k);g.translate(-x*RW,-y*RH);if(rot){g.translate(b,0);g.rotate(Math.PI/2)}g.drawImage(i,0,0);g.restore()})};
+```
+
+Then send batches that alternate `await pg(139,0)` and a screenshot. At most 8 screenshots in a batch.
+- Two views read an upright page; a page printed sideways needs four. One system often runs over two facing pages: read the same line on both.
+- For a doubtful note use `q(n,x,y,.42,0)`. **Zoom in on every two-note staff ("Cl. 1 u. 2") with notes above the staff, on ledger lines, and on
+  close chords.** At page size a5 over f5 looked like c6 over a5 (bar 183), and stayed wrong through one "check" at too small a size.
+
+## Typing
+Format: see the top of `parse.py`, and act3-p229.txt as an example. In short:
+
+    cl1 in A@165 | !pp a5/2 bb5/4 | a5/4~ a5/8 r8 r4 | - | <c5,a4>/8t ...
+
+- One line per player, starting at the bar after `@`; bars split by `|`; `-` is a whole bar's rest.
+- Written pitch, exactly as printed for that player. `/4` quarter, `.` dotted, `t` triplet, `~` tie, `#` `b` `=` signs, `##` double sharp, `!p` loudness, `:trem/2.` and `:tr/2` tremolo and trill.
+- The key signature applies, so type a sign only where one is printed. A tie into a section with a new key needs its sign again.
+- Names: fl ob eh cl bcl hn bn cbn tp tb tu timp bell hp vn1 vn2 va vc cb, with numbers for the players. Divided strings: `vc.a`, `vc.b`.
+- **Transposition**: write "in A", "in E", "in F" as printed at that place; it changes within a scene. Known ones are in `TR` and `CROOK` in parse.py. Add a missing one there and test it on one bar.
+- **Old bass-clef horns**: notes for horn in the bass clef are printed an octave too low. Enter them an octave higher, and list the bars at the top of the file.
+- A harp, or any player the viewer has not had yet: tell the thread that makes the viewer early.
+
+Put the pieces in `score/orchestra/work/<stretch>/` (sections.txt, head.txt, notes1.txt, notes2.txt, marks1.txt; explained in `orchestra_build.py`). About 40 bars per piece works well.
+Read a page, type it, go on. Type slurs and words in a pass of their own afterwards; that is also a second look at the notes.
+Marks look like `slur cl1 | 165:1-166:2 176:3-177:3.75` (bar:beat to bar:beat, both on the start of a note), `words cl1 | 186:1 zart`, `fermata all | 268`, `tempo 116 Langsam`.
+
+## Checks
+    python3 orchestra_build.py act3-p229 score/orchestra/work/act3-p229
+    python3 orchestra.py act3-p229 --diff > /tmp/o.txt       faults, then every difference from the voices and piano
+    python3 orchestra.py act3-p229 --json                    at the end
+
+1. Faults must be 0: full bars, ties that arrive, slurs that begin and end on notes, no player typed twice.
+2. Read the differences bar by bar. Most are harmless (passing notes, figures the piano simplifies). Look at the print for each one that is not.
+   A whole missing chord shows up here. If the vocal score's data looks wrong, tell the thread that owns it; don't change it.
+3. The comparison **cannot** see a wrong octave, two players' notes exchanged, or a wrong note that belongs to the chord. Only the print shows those.
+4. Bars and metres must match the vocal score. Write a difference in the head of the file.
+5. If the print itself looks wrong, enter what is likely and say so with `# ? bar N`.
+6. **Second reading by a different thread**: one bar in ten, drawn at random, every player, with zooms of the kind above. Give wrong bars out of bars read.
+   If more than one in ten is wrong, read the whole stretch again.
+
+## What is known about accuracy and pace
+- act3-p229: 7,460 notes, 998 slurs. Its own reader looked again at 11 bars drawn at random: 2 were wrong (183, clarinets; 218, violas) and are corrected.
+  The rest has **not** been read a second time, so expect more mistakes of that kind.
+- That reader first passed bar 183 as correct. A check by the same reader is worth little.
+- Pace: about 45 to 50 minutes for 51 pages and 270 bars, with slurs, words and checks. One heavy page of Act I (6 bars, 31 players, 512 notes; sideways) took about 2 minutes for the notes alone.
+- The heaviest pages, the harp and long divided string passages are not timed properly yet.
+
+## Pages of act3-p229 (vol. 3, image = bars)
+99-118 = 1-112; 119 = 113-115; 120 = 116-125; 121 = 126-134; 122 = 135-138; 123 = 139-142; 124 = 143-148; 125 = 149-157; 126 = 158-161; 127 = 162-165;
+128 = 166-169; 129 = 170-175; 130 = 176-178; 131 = 179-182; 132 = 183-186; 133 and 134, sideways = 187-193; 135 and 136, sideways = 194-202; 137 = 203-208;
+138 = 209-222; 139 = 223-233; 140 = 234-240; 141 = 241-244; 142 = 245-247; 143 = 248-253; 144 = 254-257; 145 = 258-261; 146 = 262-265; 147 = 266-268;
+148 = 269-270, then act3-p240. Rehearsal numbers: 259 at bar 116, 260 at 133, 261 at 147, 262 at 158, 263 at 180, 264 at 194, 265 at 212, 266 at 230, 267 at 242, 268 at 254.
+Vol. 1, images 315-316 = Grail scene, bars 116-121 (`grail-nehmet-hin.txt`, the timed page).

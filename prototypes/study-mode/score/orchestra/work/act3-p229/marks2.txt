@@ -1,0 +1,27 @@
+slur fl12 | 36:3-40
+slur ob1 | 33:2-33:3.5 36:3-40 49-51
+slur cl1 | 33:2-33:3.5 36:3-38:1 38:3-40 49-51
+slur cl2 | 46-47 50-51
+slur hn1 | 33:2-33:3.5 44-45
+slur hn2 hn3 hn4 | 44-45
+slur bn1 | 33:2-34
+slur bn3 | 43-45
+slur bn2 | 44-45 49-50
+slur vn2 va | 33 34
+slur vn1 | 45-47 56:3-64
+slur vn2 | 46-47:2 47:3-49 57-64
+slur va | 45:3-47:2 57-63
+slur va.a va.b | 48-49
+slur vc | 45:2-46
+slur vc.a vc.b | 48-49
+slur fl1 | 50:3-57
+slur fl2 fl3 | 51-57
+slur eh | 50 51-57
+fermata all | 40
+fermata all | 41
+fermata all | 42
+fermata all | 43
+words fl2 | 51 ruhig
+words fl3 | 51 ruhig
+words cl1 | 51 zart
+words vc | 45:2 geth.
