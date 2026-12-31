@@ -12,3 +12,5 @@
 # ? 105 the four horns stand on one staff: numbered here from the top note down, which is a guess.
 # ? 187 flutes: the two last notes are both printed B flat; the oboes have B natural, B flat, so the first is typed as B natural.
 # ? 190 first half: the piano has F with A and C, the orchestra has E, A, C (English horn E, basses A).
+# ? 67 and 68: the orchestra has F, G flat, A natural, C, E flat (seen in horns, bassoons and strings); the piano has G and A flat.
+# ? 139 second half: violas C sharp, printed; the piano has C natural.
