@@ -21,6 +21,10 @@ def whole():
         if x['bar'] in b and b[x['bar']] != q: print(f"{NAME} bar {x['bar']}: the orchestra has {b[x['bar']]}, the voices {q}"); assert b[x['bar']]['beats'] == q['beats']; full[x['bar']] = b[x['bar']]
     for k in c:  # a drum has no pitch: its notes stand on the middle line
         if k[0] in ('drum', 'thunder'): c[k] = ([e if e[0] != 'n' else (*e[:4], [('d', 0, 3, '')], *e[5:]) for e in c[k][0]], *c[k][1:])
+    # players who count four where the others count six: written out in sixes, with dotted notes
+    for k, v in c.items():
+        if v[1] == F(3, 2) and all(e[0] not in ('n', 'r') or e[3] in ('1', '2', '4', '8') for e in v[0]):
+            c[k] = ([(e[0], e[1] * v[1], e[2] * v[1], e[3] + '.', *e[4:]) if e[0] in ('n', 'r') else (e[0], e[1] * v[1], *e[2:]) for e in v[0]], F(1), v[2], v[3], v[4] * v[1], *v[5:])
     # a double sharp is x in everything that follows
     return full, {k: ([e if e[0] != 'n' else (*e[:4], [(*h[:3], 'x' if h[3] == '##' else h[3]) for h in e[4]], *e[5:]) for e in v[0]], *v[1:]) for k, v in c.items()}
 parse.load = whole
@@ -79,7 +83,7 @@ def five(m):
         if i == 4: run = []
     assert not run, 'five notes that do not make a group'
 # players the prelude does not have: name, and the line they stand after in the score
-for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('timp2', 'Timpani 2', 'timp'), ('stp', 'Stage trumpets', 'tu'), ('stb1', 'Stage trombones 1', 'stp'), ('stb2', 'Stage trombones 2', 'stb1'), ('drum', 'Side drum', 'timp2'), ('thunder', 'Thunder machine', 'drum'), ('hp', 'Harp', 'thunder'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
+for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('timp2', 'Timpani 2', 'timp'), ('stp', 'Stage trumpets', 'tu'), ('stb1', 'Stage trombones 1', 'stp'), ('stb2', 'Stage trombones 2', 'stb1'), ('drum', 'Side drum', 'timp2'), ('thunder', 'Thunder machine', 'drum'), ('hp', 'Harp', 'thunder'), ('hp2', 'Harp 2', 'hp'), ('bell1', 'Stage bells 1', 'hp2'), ('bell2', 'Stage bells 2', 'bell1')]:
     build.NAMES.insert([n[0] for n in build.NAMES].index(after) + 1, (p, name, 0))
 if any(n['part'] == 'bcl' for n in build.ns) and 'bcl' not in parse.TR: sys.exit(f'{NAME}: parse.py does not say how far the bass clarinet sounds from its written note (TR, CROOK, CROOKKEY)')
 build.CLEF.update(stp='treble')

@@ -72,7 +72,7 @@ const engine=(clock,files,bar)=>m=>{
   async play(a,z,o={}){
    this.halt();if(o.speed)this.speed=o.speed;const b=this.bars[a-1],p=this.sec(b.start+(o.from?.beat||0));this.from=p
    if(this.taped()){const c=this.cut(Math.floor(p/20));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
-   await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end;this.ctx.resume();this.playing=true;this.replan(p);this.frame();this.ahead()
+   await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end+1.5;this.ctx.resume();this.playing=true;this.replan(p);this.frame();this.ahead()
   }
   all(){return this.orch.load([...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir'))]).catch(()=>{})}
   lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}

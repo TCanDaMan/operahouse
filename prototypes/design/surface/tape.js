@@ -20,7 +20,7 @@ return class extends m.StudySound{
   if(this.taped()){const c=this.cut(Math.floor(p/LEN));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
   if(!this.taped())await super.load(o.onProgress);else super.load().catch(()=>{})
   if(o.stale?.())return
-  if(o.lines)this.setLines(o.lines);this.loop=false;this.A=a.sec;this.Z=this.endSec;this.ctx.resume();this.playing=true;this.replan(p);this.frame()
+  if(o.lines)this.setLines(o.lines);this.loop=false;this.A=a.sec;this.Z=this.endSec+1.5;this.whole=true;this.ctx.resume();this.playing=true;this.replan(p);this.frame()
  }
  still(){for(const r of this.rolling){r.g.gain.cancelScheduledValues(0);r.g.gain.setTargetAtTime(0,this.ctx.currentTime,.02);try{r.s.stop(this.ctx.currentTime+.12)}catch{}}this.rolling=[]}
  halt(){super.halt();if(this.rolling)this.still()}
@@ -28,7 +28,9 @@ return class extends m.StudySound{
  // only the sampled players change; the recording runs on underneath, softer
  lean(){const near=this.lit?.length&&this.orch.has('violins');this.main.gain.setTargetAtTime(near?.3:1,this.ctx.currentTime,.07);if(this.playing&&this.taped()){const p=this.pos();clearTimeout(this.timer);this.hush();this.struck=new Map();this.i=this.notes.findIndex(n=>n.a>=p);if(this.i<0)this.i=this.notes.length
    for(const n of this.notes){if(n.a>=p)break;if(n.z>p+.05)this.sing(n,p,0)}this.tick()}}
+ // the last chord rings out: to the end of the recording, or a moment longer than the samples are held
  tick(){
+  if(this.whole&&this.taped()){const c=this.cuts.get(this.sound+Math.floor((this.endSec-.001)/LEN));if(c?.buf)this.Z=Math.max(this.endSec,c.at+c.buf.duration-.05)}
   super.tick();if(!this.playing||!this.taped())return
   const now=this.ctx.currentTime,p=this.pos()
   for(let i=Math.floor(p/LEN);i*LEN<p+4;i++){const c=this.cut(i);if(!c)break;if(!c.buf||this.rolling.some(r=>r.c===c))continue

@@ -87,11 +87,13 @@ function recorded(){
   // singers go to the stand-in choir; the piano has one set of keys, so softer players simply strike more gently
   const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)*held_(n.line)):1;if(!w)return;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES;showBends()
   rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));sweepF()}
-  rec.onEnd=()=>{stop();pos=0;bits();stage.reveal(0,900)}
+  rec.onEnd=ended
   return rec
  }).catch(e=>{getting=null;throw e})
 }
 let floor=0
+// the player stays at the last bar, where it offers what comes next; the older page goes back to the first
+function ended(){stop();if(globalThis.SURFACE){pos=T-.001;sweepF();bits()}else{pos=0;bits();stage.reveal(0,900)}}
 function start(){
  halt();const my=++tok;stage.free();on=true;floor=pos;loading='Loading';bits()
  recorded().then(async r=>{
@@ -127,7 +129,7 @@ function pluck(id,m,n){
 }
 const VO={fl:{h:[0,1,.28,.08,.03],lp:4200,g:.17,det:[0],a:.09},ob:{h:[0,.5,.75,1,.6,.4,.2,.1],lp:3300,g:.11,det:[0],a:.07},eh:{h:[0,.7,1,.8,.4,.25,.1],lp:2300,g:.12,det:[0],a:.08},hn:{h:[0,1,.7,.4,.2,.1,.05],lp:1100,g:.17,det:[-2,2],a:.11},tp:{h:[0,.7,1,.9,.7,.5,.35,.2,.1],lp:2600,g:.11,det:[-2,2],a:.07},tb:{h:[0,.8,1,.8,.6,.35,.2,.1],lp:1300,g:.15,det:[-3,3],a:.1},tu:{h:[0,1,.6,.3,.12],lp:700,g:.24,det:[0],a:.12},timp:{h:[0,1,.35,.2,.08],lp:420,g:.3,det:[-4,4],a:.03}}
 function voice(id,m,t,d,dest,v){
- if(piano||id==='hp'||id.startsWith('piano'))return note('piano',m,t,Math.max(.25,d),dest,v*.9)
+ if(piano||id.startsWith('hp')||id.startsWith('piano'))return note('piano',m,t,Math.max(.25,d),dest,v*.9)
  const k=id.replace(/\d/,'');if(!V[k])V[k]=VO[k]||(k==='drum'||k==='thunder'?VO.timp:k==='cbn'?V.bn:k==='bcl'?V.cl:k==='cb'?V.vc:k==='va'?V.vn:V.br);note(k,m,t,d,dest,v)
 }
 function synth(){
@@ -140,7 +142,7 @@ function synth(){
   const now=p0+(ctx.currentTime-t0)*rate,until=toBeat(Math.min(total-.001,now+.9*rate))
   while(qi<queue.length&&queue[qi][0]<=until){const [t,l,n]=queue[qi++],a=t0+(toSec(t)-p0)/rate,b=t0+(toSec(Math.min(T-.001,n.at+n[8]))-p0)/rate;voice(l.id,n[3],Math.max(ctx.currentTime+.005,a),Math.max(.06,b-a),dest,(.28+n[9]*.75)*(mix===1?.6:.4))}
   if(live.length>900)live.splice(0,live.length-600)
-  if(now>=total){stop();pos=0;bits();stage.reveal(0,900);return}
+  if(now>=total)return ended()
   pos=Math.max(0,toBeat(now))
   sweepF();raf=requestAnimationFrame(tick)
  }

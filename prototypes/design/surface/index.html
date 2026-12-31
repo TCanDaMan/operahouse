@@ -17,6 +17,8 @@ h1,h2,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-
 #gcv{display:none;width:100%;height:41%;flex:none;touch-action:none}#music.scene #gcv{display:block}
 #hold{position:relative;flex:1;overflow:hidden}
 #cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline-offset:-4px}
+body:has(#next:not([hidden])) #hint{margin-bottom:64px}
+#next{position:absolute;left:50%;bottom:calc(var(--foot) + 66px);transform:translateX(-50%);z-index:3;min-height:52px;padding:0 14px 0 22px;border-radius:26px;background:var(--ink);color:#fffaf0;font-size:18px;white-space:nowrap}#next[hidden]{display:none}
 #knob{position:absolute;left:0;bottom:calc(var(--foot) - 15px);z-index:2;width:60px;height:60px;margin-left:-30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 3px 14px #5a1a0a44;will-change:transform}
 #knob svg{width:26px;height:26px;fill:currentColor}#knob::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--red);opacity:.22;transform:scale(calc(1 + var(--loud,0)*.6));z-index:-1}
 #knob.wait svg{animation:wait 1s infinite alternate}@keyframes wait{to{opacity:.25}}
@@ -95,6 +97,7 @@ h1,h2,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-
 <body>
 <main id="music"><canvas id="gcv" role="img" aria-label="Klingsor’s garden, drawn. The Flower Maidens dance around Parsifal."></canvas>
 <div id="hold"><canvas id="cv" tabindex="0" role="application"></canvas><div id="map" aria-hidden="true"><canvas></canvas><i id="mapNow"></i></div><div id="hint" role="status"></div></div>
+<button id="next" class="pillb" hidden></button>
 <button id="knob" aria-label="Play"></button>
 <div id="who" aria-hidden="true"></div>
 <div id="top"><button id="back" class="pillb"></button><button id="where" aria-expanded="false" aria-controls="extra" hidden></button><div id="tools"></div></div><button id="above" class="away" tabindex="-1"></button><button id="below" class="away" tabindex="-1"></button>
