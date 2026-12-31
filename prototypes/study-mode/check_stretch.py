@@ -2,6 +2,7 @@
 python3 check_stretch.py score/voices/<stretch>.txt            format and rules: METHOD.md
     --loose          older files that have no written rests and no text file of the same name
     --draw           draws one bar in ten for the second reading, and says where each is printed
+    --fill           writes the missing rests into the file: piano bars or staves with nothing in them. Lists each one; look at the scan that they really are empty
     --against FILE   compares with a second reader's file (only the bars that file holds)
 Faults (exit 1): a note outside its bar, overlapping notes, a bar not filled, a bad tie, sung words that differ from the text file.
 Looks (listed, not faults): sung notes outside the piano's chord or the line's range, ties with nothing to tie to, bars where a singer has no line."""
@@ -61,7 +62,7 @@ def main(path,loose):
             if not s: bad.append(f'{ln} bar {b}: {p} has no syllable (use _ or ~)')
             last=p; m=midi(p)
             if ln in N and not N[ln][0]<=m<=N[ln][1]: look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} is outside the range given')
-            if snd.get(b) and not any(x<q+d and y>q and c==m%12 for x,y,c in snd[b]): look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} ({s}) is not in the piano chord')
+            if any(x<q+d and y>q for x,y,c in snd.get(b,[])) and not any(x<q+d and y>q and c==m%12 for x,y,c in snd[b]): look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} ({s}) is not in the piano chord')
             if s not in'_~': w+=s[:-1] if s.endswith('-') else s+' '
         words[ln]=w.strip()
     tx=path[:-4]+'.json'
@@ -93,6 +94,17 @@ def heard(o,b):
             for t,l,c in p.notes(): pi|={(t,l,midi(n),p.mode[:1] if p.mode[:1] in '~@' else '') for n,_ in c}
     out['piano']=sorted(pi); out['small notes']=sorted((q,*map(midi,ns)) for bb,q,_,ns in o['grace'] if bb==b)
     return {k:v for k,v in out.items() if v}
+def fill(path):
+    o=load(path); L=open(path).read().split('\n'); last=max([z for *_,z in o['S']]+[p.b for p in o['P']]); at={}; done=[]
+    for i,l in enumerate(L):
+        h=l.partition('|')[0].split()
+        if '|' in l and h and h[0]!='N' and not l.startswith('#'): at[int(h[-1])]=i
+        elif h and h[0]=='S': at.setdefault(int(h[3])-1,i)
+    for b in range(last,0,-1):
+        here=[p for p in o['P'] if p.b==b]; z=o['size'](b)
+        new=[f'{k} {b} | 0+{z}:r' for k,ks in(('R1',UPPER),('L1',LOWER)) if not any(p.k[0] in ks or p.cross for p in here)]
+        if new: i=at.get(b,at.get(max([x for x in at if x<b],default=0),len(L)-1)); L[i+1:i+1]=new; done+=new
+    open(path,'w').write('\n'.join(L)); print('\n'.join(done[::-1]) or 'nothing to fill'); print(f'{len(done)} rests written. Check each on the scan.')
 def against(a,b):
     A,B=load(a),load(b); bars=sorted({p.b for p in B['P']}|{n[0] for v in B['V'].values() for n in v}); differ=0
     for x in B['bad']: print('  FAULT in the second file:',x)
@@ -105,5 +117,6 @@ def against(a,b):
 if __name__=='__main__':
     a=sys.argv
     if '--draw' in a: draw(a[1])
+    elif '--fill' in a: fill(a[1])
     elif '--against' in a: against(a[1],a[a.index('--against')+1])
     else: sys.exit(main(a[1],'--loose' in a))
