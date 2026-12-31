@@ -82,7 +82,7 @@ import SwiftUI
         var next = [Float](repeating: 0, count: score.lines.count), most: Float = 0
         if playing || stage.dragging {
             for (i, l) in score.lines.enumerated() {
-                let z = seek(l.notes, pos + 0.0101) { $0.at } - 1
+                let z = OrchestraBuddy.seek(l.notes, pos + 0.0101) { $0.at } - 1
                 if z >= 0, l.notes[z].stop > pos { next[i] = ((0.45 + Float(l.notes[z].loud) * 0.7) * 12).rounded() / 12; most = max(most, Float(l.notes[z].loud)) }
             }
         }
