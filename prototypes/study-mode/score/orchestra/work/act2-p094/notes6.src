@@ -14,7 +14,7 @@ vn1@121 | r8 [c4 d4 e#4 f4 b4 d5 a5]
 vn2@121 | [b3 c#4 d4 e#4 f4 b4 d5 a5]
 vc@121 | b2/8 c#3 d3 e#3 f3 b3 d4 a4
 cb@121 | !p b2/8 c#3 d3 e#3 f3 b3 d4 a4
-vn12@122 | [g5 d5 bb4 g4 d4 bb3] g3/8 r8 | r8 [bb3 c4 d4 g4 bb4 f=5 e5] | !f <e5,e4>:trem/1 | <e5,e4>:trem/1 | <e5,e4>:trem/1 | <e5,e4>:trem/1
+vn1 vn2@122 | [g5 d5 bb4 g4 d4 bb3] g3/8 r8 | r8 [bb3 c4 d4 g4 bb4 f=5 e5] | !f <e5,e4>:trem/1 | <e5,e4>:trem/1 | <e5,e4>:trem/1 | <e5,e4>:trem/1
 vc, cb@122 | g4/4. d4/8 bb3/4. f3/8 | g3/2~ g3/8 bb3 f=4 e4 | !f e4/4. gb4/8 a=3/4. b3/8 | - | e4/4. gb4/8 a=3/4. b3/8 | - | cb4/4. e4/8 f3/4. gb3/8 | - | !p cb3/4. e3/8 f2/4. gb2/8
 vn2@128 | <gb5,e5>:trem/1 | <gb5,e5>:trem/1 | <gb5,e5>:trem/1 | <gb5,e5>:trem/1 | !p <b4,gb4>:trem/1 | <b4,gb4>:trem/1
 va@128 | <gb4,e4>:trem/1 | <gb4,e4>:trem/1 | <gb4,e4>:trem/1 | <gb4,e4>:trem/1 | !p <b3,gb3>:trem/1 | <b3,gb3>:trem/1

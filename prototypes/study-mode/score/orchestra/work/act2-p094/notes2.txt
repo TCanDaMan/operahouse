@@ -31,7 +31,7 @@ tb3@28 | !f eb3/2~ eb3/8 r8 r4 | - | !f g3/4~ g3/8 r8 r2 | !f eb3/2.~ eb3/8 r8 |
 tu@28 | !f eb2/4~ eb2/8 r8 r2 | - | !f g2/4~ g2/8 r8 r2 | !f eb3/2.~ eb3/8 r8 | - | !f eb3/2.~ eb3/8 r8 | - | !f gb3/2.~ gb3/8 r8
 vn1@28 | eb4/8. gb4/16 bb4 eb5 gb5 bb5 bb5/8 r8 a5/4~ | a5/8 r8 g#5/4~ g#5/8 g=5/4 f#5/8
 vn2@28 | eb4/8. gb4/16 bb4 eb5 gb5 gb5 gb5/8 r8 f=5/4~ | f5/8 r8 e=5/4~ e5/8 eb5/4 d5/8
-vn12@30 | !ff f=5/2~ f5/8. e5/16 c#5 bb4 g4 e4 | eb4/4. d4/8 c#4/4 r4 | f=5/2~ f5/8. e5/16 c#5 bb4 g4 e4 | eb4/4. d4/8 c#4/4 r4 | ab5/2~ ab5/8. g5/16 e5 c#5 bb4 g4 | gb4/4. f=4/8 e4/4 r4 | !f ab5/2~ ab5/8. g5/16 e5 c#5 bb4 g4 | b=5/2~ b5/8. bb5/16 a5 g#5 g=5/16t e5 c#5
+vn1 vn2@30 | !ff f=5/2~ f5/8. e5/16 c#5 bb4 g4 e4 | eb4/4. d4/8 c#4/4 r4 | f=5/2~ f5/8. e5/16 c#5 bb4 g4 e4 | eb4/4. d4/8 c#4/4 r4 | ab5/2~ ab5/8. g5/16 e5 c#5 bb4 g4 | gb4/4. f=4/8 e4/4 r4 | !f ab5/2~ ab5/8. g5/16 e5 c#5 bb4 g4 | b=5/2~ b5/8. bb5/16 a5 g#5 g=5/16t e5 c#5
 va@36 | !f e3/4. g3/8 bb3 c#4 e4 f#4 | g4/4. bb4/8 c#5 e5 g5 r8
 vc.a@36 | !f e3/4. g3/8 bb3 c#4 e4 f#3 | g3/4. bb3/8 c#4 e4 g4 r8
 vc.b@36 | !f e2/4. g2/8 bb2 c#3 e3 f#3 | g3/4. bb3/8 c#4 e4 g4 r8
