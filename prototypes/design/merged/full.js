@@ -150,14 +150,15 @@ function stop(){const was=on;on=false;tok++;loading='';rec?.halt();cancelAnimati
 function seek(t,ms=350){const w=on;if(w)stop();pos=Math.max(0,Math.min(T-.01,t));stage.free();stage.reveal(pos,ms);sweepF();bits();if(w)start()}
 
 /* ---------- the view */
-const BOT={treble8:23,treble:30,alto:24,tenor:22,bass:18},clefAt=(l,bar,beat)=>l.cl.findLast(c=>c[0]<bar||c[0]===bar&&c[1]<=beat+.002)?.[2]||l.clef,keyOf=(l,i)=>l.shift===null?0:B[i][2]+l.shift
+const BOT={treble8:23,treble:30,alto:24,tenor:22,bass:18},clefAt=(l,bar,beat)=>l.cl.findLast(c=>c[0]<bar||c[0]===bar&&c[1]<=beat+.002)?.[2]||l.clef,hand=(l,bar)=>l.hands&&(l.hands.findLast(h=>h[0]<=bar)||l.hands[0]),shiftAt=(l,bar)=>l.hands?hand(l,bar)[2]:l.shift,keyOf=(l,i)=>shiftAt(l,i+1)===null?0:B[i][2]+shiftAt(l,i+1)
 if(!act_)LN.forEach(l=>l.n.forEach(n=>n.h=n[4]-BOT[clefAt(l,n[0],n[1])]))
 const SAYS={'Sehr langsam':'very slow','Wie vorher':'as before','Etwas zurückhaltend':'holding back a little','Sehr gehalten':'very sustained','Etwas gedehnt':'stretched a little','ten.':'held for its full length','ausdrucksvoll':'with expression','sehr gehalten':'very sustained','sehr ausdrucksvoll':'with great expression','sehr getragen':'solemn and very sustained','get.':'the section divides','Dämpfer weg':'mutes off','mit Dämpfer':'with mutes','sehr zart':'very tender','weich':'soft and gentle'}
 const NAMES=i=>B[i][2]<0?['C','D♭','D','E♭','E','F','G♭','G','A♭','A','B♭','B']:['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B']
 /* ---------- bending: your notes in Wagner's rhythm, one step of the key at a time */
 let bending=false,pick=null,asW=false,ver=0;const bends=new Map()
 const nat=d=>12*(Math.floor(d/7)+1)+[0,2,4,5,7,9,11][d%7],keyAlt=(d,f)=>{const i=[3,0,4,1,5,2,6].indexOf(d%7);return f>0?(f>i)+(f>i+7):-(-f>6-i)-(-f>13-i)}
-const crook=(l,n)=>l.tr.findLast(v=>v[0]<=n.i)[1]
+// how far the sound lies from the written note: by bar in a long piece, where the notes come and go, by note otherwise
+const crook=(l,n)=>l.hands?hand(l,n[0])[1]:l.tr.findLast(v=>v[0]<=n.i)[1]
 // the key as this player reads it, whatever crook the horn or trumpet has in
 const readKey=(l,n)=>{const k=B[n[0]-1][2],f=((-crook(l,n)*7)%12+12)%12;return[f,f-12].map(v=>k+v).sort((a,b)=>Math.abs(a)-Math.abs(b))[0]}
 const held=(l,n)=>{if(n.held)return n.held;const o=[n];let e=n.at+n[2];for(let j=n.i+1;j<l.n.length&&l.n[j].at<e+.02;j++){const m=l.n[j];if(m[7]&2&&m.m0===n.m0&&Math.abs(m.at-e)<.02){o.push(m);e=m.at+m[2]}}return n.held=o}
@@ -173,7 +174,7 @@ function setBend(l,n,s){
 function spell(l){
  const alt=x=>x[3]-nat(x[4]+x.b)-crook(l,x)
  for(const b of bends.values())if(b.l===l){const n=b.n;n.acc=null;if(!n.b)continue
-  const d=n[4]+n.b,e=l.by[n[0]].findLast(x=>x.at<n.at-.001&&x[4]+x.b===d),want=alt(n),is=e?alt(e):l.shift===null?0:keyAlt(d,keyOf(l,n[0]-1))
+  const d=n[4]+n.b,e=l.by[n[0]].findLast(x=>x.at<n.at-.001&&x[4]+x.b===d),want=alt(n),is=e?alt(e):shiftAt(l,n[0])===null?0:keyAlt(d,keyOf(l,n[0]-1))
   if(want!==is)n.acc={'-2':'E264','-1':'E260',0:'E261',1:'E262'}[want]}
 }
 function showBends(){for(const b of bends.values())setBend(b.l,b.n,asW?0:b.s);new Set([...bends.values()].map(b=>b.l)).forEach(spell);ver++}
@@ -319,7 +320,7 @@ function act(cmd,arg){
   default:return false}
  return true
 }
-const core={SCORE,B,LN,T,byId,col,barAt,first,voices,paint,pluck,credit,start,stop,seek,title,meaning,NAMES,get pos(){return pos},set pos(t){pos=Math.max(0,Math.min(T-.01,t));sweepF()},get loading(){return loading},get rec(){return rec},get noRec(){return noRec},warm:recorded,get front(){return front},set front(ids){front=ids;balance();stage.need()},get piano(){return piano},set piano(v){piano=v},get slow(){return slow},set slow(v){slow=v}}
+const core={SCORE,B,LN,T,byId,col,barAt,first,voices,paint,pluck,credit,start,stop,seek,title,meaning,NAMES,get pos(){return pos},set pos(t){pos=Math.max(0,Math.min(T-.01,t));sweepF()},get loading(){return loading},get rec(){return rec},get noRec(){return noRec},warm:recorded,get front(){return front},set front(ids){front=ids;balance();stage.need()},get piano(){return piano},set piano(v){piano=v;act_?.near(pos)},get slow(){return slow},set slow(v){slow=v}}
 const self={feed,core,html,after,act,open,stop,bendNote,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
 act_?.join(self);return self
 }

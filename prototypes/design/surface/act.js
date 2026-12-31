@@ -3,6 +3,7 @@
 const Act=(A,dir)=>{
 const B=A.bars,T=B.at(-1)[4]+B.at(-1)[0]*4/B.at(-1)[1],SP=40,size=i=>B[i][0]*4/B[i][1],sings=new Set(A.groups.filter(g=>!['piano','bells'].includes(g[0])).flatMap(g=>g[3].split(' ')))
 const score={bars:B,lines:A.lines.map(l=>({...l,n:[],r:[],d:[],sl:[],fm:[],sings:sings.has(l.id)})),tempo:A.tempo,first:1,text:{},stage:A.stage}
+const plays=id=>!sings.has(id)&&id!=='bells'&&!id.startsWith('piano'),orchAt=t=>{const b=barAt(t)+1;return(A.orch||[]).some(([a,z])=>a<=b&&b<=z)}
 const from=i=>B[A.pieces[i][0]-1][4],to=i=>{const z=A.pieces[i][1]-1;return B[z][4]+size(z)},scenes=A.scenes.map(s=>({...s,t0:B[s.a-1][4],t1:B[s.z-1][4]+size(s.z-1)}))
 const sceneAt=t=>{let i=scenes.length-1;while(i&&scenes[i].t0>t+1e-6)i--;return i}
 const index=Object.fromEntries(A.lines.map((l,i)=>[l.id,i])),got=new Map();let host=null,shown='',want=''
@@ -26,9 +27,10 @@ const barAt=t=>{let a=0,b=B.length-1;while(a<b){const m=a+b+1>>1;B[m][4]<=t+1e-6
 function near(t){const need=around(t),k=need.join();if(k!==want){want=k;need.forEach(i=>{const g=get(i);if(!g.P)g.wait.then(()=>want===k&&join_()).catch(()=>setTimeout(()=>{if(want===k&&host){want='';near(host.core.pos)}},3000))});const n=need.at(-1)+1;if(n<A.pieces.length)get(n)}
  join_()}
 function join_(){
- const on=want.split(',').filter(Boolean).map(i=>got.get(+i)).filter(g=>g?.P).map(g=>g.P),k=on.map(P=>P.a).join();if(k===shown||!host)return;shown=k
+ const on=want.split(',').filter(Boolean).map(i=>got.get(+i)).filter(g=>g?.P).map(g=>g.P),solo=!!host?.core.piano,k=on.map(P=>P.a).join()+solo;if(k===shown||!host)return;shown=k
  const E0=()=>({h:[],g:[],l:[],b:[],s:[],p:[],d:[],t:[],up:4,dn:6,ly:0}),lines=A.lines.map(()=>({n:[],sy:null,me:[],E:null})),text={}
- for(const P of on){Object.assign(text,P.text);for(const id in P.lines){const l=P.lines[id],o=lines[index[id]],n0=o.n.length,E=o.E??=E0();o.n=o.n.concat(l.n)
+ for(const P of on){Object.assign(text,P.text);for(const id in P.lines){if(P.orch&&(solo?plays(id):id.startsWith('piano')))continue // orchestra or piano, never both
+  const l=P.lines[id],o=lines[index[id]],n0=o.n.length,E=o.E??=E0();o.n=o.n.concat(l.n)
   if(l.sy){o.sy??={};for(const i in l.sy)o.sy[+i+n0]=l.sy[i];for(const i of l.me||[])o.me.push(i+n0);E.ly=Math.max(E.ly,l.ly)}
   for(const k of 'hglbspdt')E[k]=E[k].concat(l[k]);E.up=Math.max(E.up,l.up);E.dn=Math.max(E.dn,l.dn)}}
  lines.forEach(o=>o.sy??=undefined);const here=on.find(P=>P.a<=barAt(host.core.pos)+1&&P.z>barAt(host.core.pos))
@@ -45,6 +47,7 @@ function picture(cv,list,colour,pad=0){
 const TINT=[['#f9e8c4','#e7d3c4'],['#e3ead2','#f6e7bd'],['#f3e3bd','#ead0b4'],['#d8e6e6','#e9e4cf'],['#ddd9d0','#e6d2b4'],['#ecc9ba','#dccdd8'],['#e8e2ee','#f3d3ae'],['#e4dcea','#d5dbe0']],tint=s=>TINT[scenes.indexOf(s)%TINT.length]
 const wash=scenes.flatMap(s=>[[s.t0/T,tint(s)[0]],[Math.min(1,s.t1/T-1e-6),tint(s)[1]]])
 /* ---------- sound: a recording where there is one (the prelude), the sampled players from there on */
+const SPECIAL={tr:{timpani:'timpaniRoll'},pizz:{celli:'celliPizz',basses:'celliPizz',violins:'violinsPizz'}} // as in sound.js
 const engine=(clock,files,bar)=>m=>{
  const cut=B[bar-1][4],tape=q=>{let a=1,b=clock.length-1;while(a<b){const k=a+b>>1;clock[k][0]<q?a=k+1:b=k}const p=clock[a-1],n=clock[a];return p[1]+(n[1]-p[1])*(q-p[0])/(n[0]-p[0])},cutS=tape(cut),sec=[];let s=cutS
  B.forEach((b,i)=>{if(b[4]<cut)sec.push(tape(b[4]));else{sec.push(s);s+=size(i)*60/b[3]}});const end=s,Base=Tape(clock,files)(m),Plain=m.StudySound.prototype
@@ -56,16 +59,20 @@ const engine=(clock,files,bar)=>m=>{
   at(v){const q=beat(v),b=this.bars[barAt(q)];return{bar:b.n,beat:q-b.start}}
   aim(q){this.from=this.sec(q)}
   usable(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
-  taped(id){return this.usable()&&(id?!sings.has(id)&&id!=='bells'&&!id.startsWith('piano'):(this.playing?this.pos():this.from)<cutS)}
+  taped(id){return this.usable()&&(id?plays(id):(this.playing?this.pos():this.from)<cutS)}
   cut(i){return i*20>=cutS?null:super.cut(i)}
-  needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano']}
-  load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();return n.join()==='piano'?this.pianoIn(f):this.orch.load(n,{onProgress:f})}
+  needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
+  // the instruments that play between two moments, where the orchestra is in the notes
+  players(a,z){const o=new Set;if(A.orch)for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&plays(n.line)){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;o.add(i)}return[...o]}
+  // what comes later is fetched while the music plays
+  ahead(){if(this.sound==='piano')return;const o=this.players(0,1/0);if(o.length)this.orch.load(o).catch(()=>{})}
+  load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();if(n[0]!=='piano')return this.orch.load(n,{onProgress:f});return n.length<2?this.pianoIn(f):this.orch.load(n.slice(1),{onProgress:f}).then(()=>this.pianoIn())}
   // ten short piano notes are here in a moment; the whole piano takes their place as soon as it has come
   async pianoIn(f){const o=this.orch;if(!o.has('piano')){await o.load(['pianoFirst'],{onProgress:f});if(!o.has('piano')&&o.has('pianoFirst'))o.ready.set('piano',o.ready.get('pianoFirst'))}const all=o.load(['piano']);if(!o.has('piano'))await all}
   async play(a,z,o={}){
    this.halt();if(o.speed)this.speed=o.speed;const b=this.bars[a-1],p=this.sec(b.start+(o.from?.beat||0));this.from=p
    if(this.taped()){const c=this.cut(Math.floor(p/20));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
-   await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end;this.ctx.resume();this.playing=true;this.replan(p);this.frame()
+   await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end;this.ctx.resume();this.playing=true;this.replan(p);this.frame();this.ahead()
   }
   all(){return this.orch.load([...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir'))]).catch(()=>{})}
   lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}
@@ -73,13 +80,13 @@ const engine=(clock,files,bar)=>m=>{
   sing(n,...a){if(this.taped(n.line)&&!this.level(n.line))return;return Plain.sing.call(this,n,...a)}
   // the notes in use have changed: go on from the next one that has not been struck yet
   feed(d){const o=this.notes,next=o[this.i]?.a??(o.length?o.at(-1).a+1e-4:0)
-   this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);if(!this.playing)return
-   this.i=this.notes.findIndex(n=>n.a>=next-1e-5);if(this.i<0)this.i=this.notes.length;clearTimeout(this.timer);this.tick()}
+   this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);if(!this.playing)return this.ahead()
+   this.i=this.notes.findIndex(n=>n.a>=next-1e-5);if(this.i<0)this.i=this.notes.length;clearTimeout(this.timer);this.tick();this.ahead()}
  }
 }
 // seconds of a scene at our speeds, for its length on the page
 const secs=()=>scenes.map(s=>{if(!s.ok)return s.about_bars*3.5;let v=0;for(let i=s.a-1;i<s.z;i++)v+=size(i)*60/B[i][3];return v})
-const api={A,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,sings,T,barAt,join(h){host=h;near(h.core.pos)},
+const api={A,orchAt,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,sings,T,barAt,join(h){host=h;near(h.core.pos)},
  ready:t=>Promise.all([get(at(t)).wait]).then(()=>near(t)),
  // bar numbers run through the act as far as it is typed without a break, then start at 1 in every scene
  num:i=>{const s=scenes.findLast(s=>s.a-1<=i);return s.ok?i-s.a+1+s.first:null},

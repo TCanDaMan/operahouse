@@ -27,3 +27,13 @@ Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of 
 
 ## Where am I
 `where.js` holds who is on stage, what happens and which tune sounds. Make it with `python3 prototypes/writing/where.py`: Neon's texts, our corrections (`where-fixes.json`) and the list of tune places, which has only sure ones. Bars count from 1 in each scene.
+
+## A scene with its full orchestra
+
+When the singers' branch has `prototypes/study-mode/score/orchestra/<stretch>.txt` (and `-marks.txt`), `acts/refresh.sh` picks it up by itself. `acts/orchestra.py` joins it to the voices and the piano in one MusicXML, so every bar has one width for everyone, and `build_act.py` keeps those bars in pieces of their own. It may cover the whole stretch or a run of bars.
+
+- In those bars the orchestra is seen and heard, and the piano arrangement only after "On piano" is chosen; never both. The switch is in `act.js` (`join_`).
+- Singers stand above the orchestra on the page, and in the seats.
+- The instruments needed for the first 20 seconds load before the sound starts, the others while it plays.
+- What a player reads (a clarinet in A, a horn in E) is kept bar by bar in `hands`.
+- An instrument that is new to us (harp, bass clarinet) stops the build with a message: it needs a name and clef in `build.py`, a seat in `PIT_SEATS` and `HOUSE`, and a sound in `sound.js`.

@@ -25,7 +25,10 @@ def vowel(s, first, last):
     return {'a': 'a', 'ä': 'E', 'ö': 'e', 'ü': 'y', 'y': 'y'}.get(v[0]) or {'i': 'Ii', 'o': 'Oo', 'u': 'Uu'}[v[0]][long]
 # ---------- the three kinds of source, all turned into: bars, lines (as in ../../merged/score-data.js), engraving, text, stage directions, tempo words
 def finished(js, eng, last=None):
-    d = json.loads((merged / js).read_text().split('=', 1)[1].rstrip().rstrip(';')); e = json.load(open(merged / eng)); return d, e
+    d = json.loads((merged / js).read_text().split('=', 1)[1].rstrip().rstrip(';')); e = json.load(open(merged / eng))
+    for l in d['lines']:
+        if any(v[1] for v in l.get('tr', [])) or l.get('shift') is None: l['hands'] = [[l['n'][i][0], k, l.get('shift', 0)] for i, k in l['tr']]  # which crook or instrument, by bar
+    return d, e
 def stretch(name):
     d = json.load(open(ST / f'data/parsifal-{name}.json')); tidy = lambda w: re.sub(r'(?<=[^\s_])_+(?=\s|$)', '', w)  # a typing sign for a held syllable, not a word
     for l in d['lines']:
@@ -97,6 +100,8 @@ def stretch(name):
     seen = None
     for b in d['bars']:
         if b['passage'] != seen: seen = b['passage']; s['moments'] += [[b['bar'], seen[0].upper() + seen[1:].replace("'", '’')]] if seen != 'opening' else []
+    # the full orchestra, where it has been entered (orchestra.py)
+    if (EN / name / 'orch.json').exists(): o = json.load(open(EN / name / 'orch.json')); s['lines'] += o['lines']; s['orch'] = [o['a'], o['z']]
     j = EN / name / 'score.js'; j.write_text('const SCORE=' + json.dumps(s, ensure_ascii=False))
     # Verovio's clock runs over in a bar with nested tuplets: start every bar again on time
     tj = EN / name / 'time.json'; raw = EN / name / 'time-raw.json'
@@ -120,7 +125,7 @@ def load(n):
     if n == 'grail': d, e = finished('grail-data.js', 'engraving-grail.json'); d.update(moments=[], read=bool(json.load(open(ST / 'score/voices/grail-text.json')).get('second_reading', {}).get('independent'))); return d, e
     return stretch(n) if (ST / f'data/parsifal-{n}.json').exists() and (EN / n / 'full.svg').exists() else None
 # ---------- joined: one row of bars, one row of x
-BARS = []; X0 = []; XN = []; scenes = []; pieces = []; glyph = {}; glyphs = []; lines = {}; order = []; texts = 0; stage = []; tempo = []; beat = 0; x = 965; known = True; key = None; clefs = {}; prev = {}
+ORCH = []; BARS = []; X0 = []; XN = []; scenes = []; pieces = []; glyph = {}; glyphs = []; lines = {}; order = []; texts = 0; stage = []; tempo = []; beat = 0; x = 965; known = True; key = None; clefs = {}; prev = {}
 size = lambda b: b[0] * 4 / b[1]
 for sc in C['scenes']:
     parts = [load(n) for n in sc['from']]; a = len(BARS) + 1; ok = all(parts); mom = [[a + b - 1, t] for b, t in sc.get('moments', [])] if ok else []; over = {}; b0 = beat; who = []
@@ -138,12 +143,16 @@ for sc in C['scenes']:
         for i, b in enumerate(B): X0.append(r((U if i == 0 else bx[i]) + shift)); XN.append(r(onset.get(round(b[4], 3), (left + 84 if i == 0 else bx[i] + 60)) + shift)); BARS.append([*b[:4], r(b[4] + off)])
         beat = BARS[-1][4] + size(BARS[-1]); x = bx[n] + shift; key = B[-1][:3]
         for i, l in enumerate(d['lines']):
-            if l['id'] not in lines: lines[l['id']] = dict(id=l['id'], name=l['name'], clef=l['clef'], shift=l.get('shift', 0), tr=l.get('tr', [[0, 0]]), cl=[], w=l.get('w', [])); order.append(l['id'])
+            if l['id'] not in lines: lines[l['id']] = dict(id=l['id'], name=l['name'], clef=l['clef'], shift=l.get('shift', 0), tr=l.get('tr', [[0, 0]]), cl=[], w=[], hands=[]); order.append(l['id'])
             L = lines[l['id']]; now = L['cl'][-1][2] if L['cl'] else L['clef']
             if now != l['clef']: L['cl'].append([first, 0, l['clef']])
-            L['cl'] += [[first + b - 1, q, k] for b, q, k in l['cl'] if b <= n]
+            L['cl'] += [[first + b - 1, q, k] for b, q, k in l['cl'] if b <= n]; L['w'] += [[first + w[0] - 1, *w[1:]] for w in l.get('w', []) if w[0] <= n]; L['hands'] += [[first + h[0] - 1, *h[1:]] for h in l.get('hands', []) if h[0] <= n]
         step = LONG if len(d['lines']) < 26 else LONG // 2; cuts = list(range(0, max(1, n - step // 2), step)) + [n]
         if n < LONG // 2 and pieces: cuts = [0, n]
+        full = d.get('orch')  # the bars with the full orchestra are pieces of their own, so that the page can leave out the piano there
+        if full:
+            ORCH.append([first + full[0] - 1, first + full[1] - 1]); ends = sorted({0, full[0] - 1, full[1], n}); cuts = [0]
+            for u, v in zip(ends, ends[1:]): k = max(1, round((v - u) / (LONG // 2 if full[0] - 1 <= u < full[1] else LONG))); cuts += [u + (v - u) * i // k for i in range(1, k + 1)]
         for u, v in zip(cuts, cuts[1:]):
             lo = -1e9 if u == 0 else bx[u]; hi = 1e9 if v == n and n == len(e['bars']) - 1 else bx[v]; low = U - 1 if u == 0 else -1e9; o = X0[first - 1 + u]; dx = shift - o; P = dict(a=first + u, z=first + v - 1, lines={}, text={}, at=[[r(t + off), r(q + dx)] for t, q in at if B[u][4] <= t < B[v - 1][4] + size(B[v - 1])], x=o)
             for i, l in enumerate(d['lines']):
@@ -161,6 +170,7 @@ for sc in C['scenes']:
             for t in P['text']: q = d['text'][t - texts]; P['text'][t] = dict(german=q['german'], english=q['english'], words=q['words'], ids=[w + texts * 100 for w in q['ids']])
             ks = {i: t for i, t in enumerate(e['tops'])}; ids = [l['id'] for l in d['lines']]
             if 'pianoL' in ids: P['gap'] = r((ks[ids.index('pianoL')] - ks[ids.index('pianoR')]) / 40)
+            if full and full[0] - 1 <= u < full[1]: P['orch'] = 1
             pieces.append(P)
         # the coarse picture: half beats, each line on its own
         for l in d['lines']:
@@ -180,8 +190,11 @@ for sc in C['scenes']:
         over[id_] = flat
     scenes.append(dict(name=sc['name'], a=a, z=len(BARS), first=a if known else 1, **({} if ok else {'about_bars': sc['bars']}), sub=sc.get('sub', ''), about=sc.get('about'), ok=ok, read=ok and not sc.get('draft') and bool(sc.get('checked') or all(p[0]['read'] for p in parts)), moments=sorted(mom), who=who, over=over)); print(sc['name'], a, len(BARS), 'typed' if ok else 'GAP', 'read twice' if scenes[-1]['read'] else 'draft')
 X0.append(r(x))
-rank = {l: i for i, l in enumerate(x for g in C['groups'] for x in g[3].split())}; orch = [i for i in order if i not in rank]; order = orch + sorted((i for i in order if i in rank), key=lambda i: rank[i]); print('lines', len(order), 'without a group:', orch)
+rank = {l: i for i, l in enumerate(x for g in C['groups'] for x in g[3].split())}; orch = [i for i in order if i not in rank]; PIT = [l['id'] for l in finished('score-data.js', 'engraving.json')[0]['lines']]; orch.sort(key=PIT.index); sung = sorted((i for i in order if i in rank), key=lambda i: rank[i]); keys = [i for i in sung if i.startswith('piano') or i == 'bells']; order = [i for i in sung if i not in keys] + orch + keys  # singers, orchestra, piano
+for l in lines.values():
+    if not l['hands']: del l['hands']
+print('lines', len(order), 'without a group:', orch)
 for i, P in enumerate(pieces): (OUT / f'{ID}-{i}.json').write_text(json.dumps({k: v for k, v in P.items()}, separators=(',', ':'), ensure_ascii=False))
-A = dict(id=C['id'], name=C['name'], sub=C['sub'], bars=BARS, x=X0, xn=XN, scenes=scenes, pieces=[[P['a'], P['z']] for P in pieces], glyphs=glyphs, lines=[lines[i] for i in order], groups=[[*g[:3], ' '.join(i for i in g[3].split() if i in lines)] for g in C['groups'] if any(i in lines for i in g[3].split())], tempo=tempo, stage=stage)
+A = dict(id=C['id'], name=C['name'], sub=C['sub'], bars=BARS, x=X0, xn=XN, scenes=scenes, pieces=[[P['a'], P['z']] for P in pieces], **({'orch': ORCH} if ORCH else {}), glyphs=glyphs, lines=[lines[i] for i in order], groups=[[*g[:3], ' '.join(i for i in g[3].split() if i in lines)] for g in C['groups'] if any(i in lines for i in g[3].split())], tempo=tempo, stage=stage)
 (OUT / f'{ID}.js').write_text(f'const {ID.upper()}=' + json.dumps(A, separators=(',', ':'), ensure_ascii=False))
 print('bars', len(BARS), 'pieces', len(pieces), ID, os.path.getsize(OUT / f'{ID}.js') // 1024, 'KB; pieces', sum(os.path.getsize(OUT / f'{ID}-{i}.json') for i in range(len(pieces))) // 1024, 'KB, largest', max(os.path.getsize(OUT / f'{ID}-{i}.json') for i in range(len(pieces))) // 1024)

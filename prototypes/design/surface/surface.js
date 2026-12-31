@@ -37,14 +37,17 @@ const SOLO=/^(gur|kun|amf|pars|tit|kli|alt|rit\d|kn\d)$/
 const actKind=l=>/^(gur|amf|tit|pars|kli|rit\d|kn[34])$/.test(l)?'solo':/^(kun|kn[12]|knSA|alt)$/.test(l)?'women':/^(boy|ks|kalt|kS|kA)/.test(l)?'boys':/B\d?$|^rit\dB|^b\d/.test(l)?'bass':/ten|T\d?$|^kna|^t\d/.test(l)?'men':'women'
 const HAND='The singers are a computer stand-in that sings vowels, not words. The bells are played on the piano. All notes and words were entered by hand from the 1882 vocal score, and the speeds are ours. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. '
 function actPiece(D,tape){
- const A=Act(D,`${D.id}/${D.id}`),seats=[...(tape?PIT_SEATS:[]),...D.groups],col=id=>COL[seats.find(g=>g[3].split(' ').includes(id))[2]],missing=A.scenes.some(s=>!s.ok)
- const about=A.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
+ const A=Act(D,`${D.id}/${D.id}`),seats=[...PIT_SEATS.filter(g=>D.lines.some(l=>g[3].split(' ').includes(l.id))),...D.groups],col=id=>COL[seats.find(g=>g[3].split(' ').includes(id))[2]],missing=A.scenes.some(s=>!s.ok)
+ const about=A.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).map(p=>s.about==='prelude'?p.map(runsOn):p).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
  const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?2.4:/^kna/.test(l.id)?1:1.5]]))
+ const full=()=>D.orch.map(([a,z])=>{const s=A.scenes[A.sceneAt(D.bars[a-1][4])];return s.a===a&&s.z===z?s.name:`${s.name}, bars ${A.num(a-1)} to ${A.num(z-1)}`}).join(', and in ')
  const cfg=()=>own({score:A.score,act:A,sections:seats,rows:[],kind:Object.fromEntries(D.lines.map(l=>[l.id,actKind(l.id)])),sound:{...sound,pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2],bells:['piano',.3,.5]},wash:A.wash,all:'Everyone',paint:cv=>A.picture(cv,A.scenes,col),stage:{left:965,wide:D.x.at(-1),wash:A.wash}},{engine:tape?A.engine(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'},111):A.engine([[0,0],[1,1]],{},1),places:A.scenes.map(s=>[s.a,s.name]),
-  stage:{fams:[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn1 vn2 va vc cb'],['Single voices',[...A.sings].filter(l=>SOLO.test(l)).join(' ')],['Choirs',[...A.sings].filter(l=>!SOLO.test(l)).join(' ')],['Piano','pianoR pianoL bells']].filter(f=>f[1])},
-  credit:(tape?'In the prelude you hear our recording, made in Logic Pro with its own instruments. Bars 111 to 113 and everything after them are played from the 1882 piano arrangement by Joseph Rubinstein, because the orchestra after the prelude is not in the app yet. ':'You hear the 1882 piano arrangement by Joseph Rubinstein, because the orchestra for this act is not in the app yet. ')+HAND+(tape?'Orchestra samples: Versilian Studios Chamber Orchestra 2. ':'')+'Notes engraved with Verovio.'+(missing?' Parts of this act are still being typed, so after the first missing part the bars are counted from 1 in each scene.':'')})
+  stage:{fams:[['Single voices',[...A.sings].filter(l=>SOLO.test(l)).join(' ')],['Choirs',[...A.sings].filter(l=>!SOLO.test(l)).join(' ')],['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn1 vn2 va vc cb'],['Piano','pianoR pianoL bells']].filter(f=>f[1])},
+  credit:(tape?'In the prelude you hear our recording, made in Logic Pro with its own instruments. From bar 111 on you':'You')+' hear the 1882 piano arrangement by Joseph Rubinstein, '+(D.orch?`except in ${full()}. There the full orchestra plays, from notes entered by hand from the full score, on free sampled instruments. `:`because the orchestra ${tape?'after the prelude':'for this act'} is not in the app yet. `)+HAND+(tape||D.orch?'Orchestra samples: Versilian Studios Chamber Orchestra 2. ':'')+'Notes engraved with Verovio.'+(missing?' Parts of this act are still being typed, so after the first missing part the bars are counted from 1 in each scene.':'')})
  return{id:D.id,name:D.name,sub:'Parsifal. '+(missing?`${A.scenes.filter(s=>s.ok).length} of ${A.scenes.length} parts ready`:'The whole act, scene by scene'),act:A,secs:A.secs(),col,about,all:{sections:seats},seats:{sections:seats,rows:[]},cfg}
 }
+// the prelude's own texts tell of its concert ending; in the act the music goes on instead
+const runsOn=t=>typeof t!=='string'?t:t.replace(', and the violins finish the earlier climbing shape high up.','.').replace(/This version ends with a concert ending, whereas in the theatre the music runs on into Act I\./,'The music runs on into Act I.').replace(/ In 111 and 112 .*closes it\.$/,' The music runs on into Act I.')
 let PIT_FULL // filled once full.js is here
 const PIECES=()=>(PIT_FULL={sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]]},[
  actPiece(ACT1,true),actPiece(ACT2),actPiece(ACT3),
@@ -181,7 +184,14 @@ function stopGap(g){P.s.stop();hint(`${g.s.name} is not ready yet. `+(g.next?`Ta
 function strip(){const c=$('map').querySelector('canvas');P.act?P.act.picture(c,[P.act.scenes[sceneNow]],P.col):P.s.core.paint(c)}
 const span=()=>{const s=P.act&&P.act.scenes[sceneNow];return s?[s.t0,s.t1]:[0,P.s.core.T]}
 function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sceneNow=i;const s=P.act.scenes[i];whereNow='';pill();strip()
- const g=P.all.sections.filter(g=>g[3].split(' ').some(l=>s.who.includes(l))).map(g=>[g[0],g[1],g[2],g[3].split(' ').filter(l=>s.who.includes(l)).join(' ')]),n=g.length,k=n>9?4:n>4?Math.ceil(n/2):4;P.seats=s.who.includes('vn1')?PIT_FULL:{sections:g,rows:Array.from({length:Math.ceil(n/k)},(_,r)=>[r*k,Math.min(n,r*k+k)])};pit()}
+ // a scene with the orchestra: its instruments are made ready as soon as you are there
+ if((P.act.A.orch||[]).some(([a,z])=>a<=s.z&&z>=s.a))P.s.core.warm().then(r=>r.ahead?.()).catch(()=>{})
+ const g=P.all.sections.filter(g=>g[3].split(' ').some(l=>s.who.includes(l))).map(g=>[g[0],g[1],g[2],g[3].split(' ').filter(l=>s.who.includes(l)).join(' ')]),n=g.length,k=n>9?4:n>4?Math.ceil(n/2):4;P.seats=s.who.includes('vn1')?house(g):{sections:g,rows:Array.from({length:Math.ceil(n/k)},(_,r)=>[r*k,Math.min(n,r*k+k)])};pit()}
+// a scene with the full orchestra: singers in front of you on stage, the orchestra below them, each row as in the pit
+const HOUSE=['tp tb tu hn timp','fl ob eh cl bn cbn','vn1 vn2 va vc cb']
+function house(g){
+ const pit=HOUSE.join(' ').split(' '),up=g.filter(s=>!pit.includes(s[0])),k=up.length>5?Math.ceil(up.length/2):5,sections=[],rows=[],row=r=>{if(r.length)rows.push([sections.length,sections.length+r.length]);sections.push(...r)}
+ for(let i=0;i<up.length;i+=k)row(up.slice(i,i+k));for(const h of HOUSE)row(h.split(' ').flatMap(id=>g.filter(s=>s[0]===id)));return{sections,rows}}
 
 let whereNow=''
 function pill(){const h=here(),k=h.s.a+h.tune;if(k===whereNow)return;whereNow=k;$('where').innerHTML=`<span>${h.s.name}</span>`+(h.s.ok?h.s.read?'':' <b>Unchecked</b>':' <b>Not ready yet</b>')+(h.tune?`<em>${shape(h.tune,18)}${TUNES[h.tune][0]}</em>`:'')}
@@ -194,7 +204,7 @@ function frame_(v){
 }
 /* ---------- the pit: every seat, lit while it sounds. Hold one with a thumb, or tap it to keep it in front */
 function pit(){
- const c=P.seats;$('pit').innerHTML=c.rows.map(([a,b])=>`<div>${c.sections.slice(a,b).map(([id,name,f,l])=>`<button data-seat="${l}" style="--c:${COL[f]}" aria-pressed="false"><i>${dots(l.split(' ')).map(x=>`<b data-l="${x}"></b>`).join('')}</i>${name}</button>`).join('')}</div>`).join('');bulbs=[...$('pit').querySelectorAll('b')];pitNow()
+ const c=P.seats;$('pit').classList.toggle('tight',c.rows.length>4);$('pit').innerHTML=c.rows.map(([a,b])=>`<div>${c.sections.slice(a,b).map(([id,name,f,l])=>`<button data-seat="${l}" style="--c:${COL[f]}" aria-pressed="false"><i>${dots(l.split(' ')).map(x=>`<b data-l="${x}"></b>`).join('')}</i>${name}</button>`).join('')}</div>`).join('');bulbs=[...$('pit').querySelectorAll('b')];pitNow()
 }
 // a light for each player; big groups share four
 const dots=l=>l.length<5?l:[0,1,2,3].map(i=>l.filter((_,j)=>j%4===i).join(' '))
@@ -249,7 +259,7 @@ function extra(){
  const h=P.act&&here(),row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'',uses=h?[...new Set(h.tunes.map(t=>t[2]))]:[]
  const place=h&&h.s.ok?`<section id="place"><h3>${h.s.name}</h3>${h.scene?`<p>${h.scene}</p>`:''}<dl>${row('On stage',h.who)}${row('Now',T&&!landing()?h.now||h.title:'')}${row('Tune now',h.tune&&`${shape(h.tune)} <b>${TUNES[h.tune][0]}</b> ${TUNES[h.tune][1]}`)}</dl>${uses.length?`<p class="cap">Tunes in this scene. Tap a bar to go there.</p><div class="tunes">${uses.map(k=>`<div${k===h.tune?' class="on"':''}>${shape(k)}<b>${TUNES[k][0]}</b><span>${h.tunes.filter(t=>t[2]===k).map(t=>`<button data-go="${h.s.a+t[0]-1}" aria-label="${TUNES[k][0]}, bar ${P.act.num(h.s.a+t[0]-2)}">${P.act.num(h.s.a+t[0]-2)}</button>`).join('')}</span></div>`).join('')}</div>`:''}</section>`:''
  $('extra').innerHTML=(opened==='where'?place:'')+(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p&&p[2]?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')+(opened==='where'?'':place)
- +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&K.byId.vn1?.n.length?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
+ +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&(K.byId.vn1?.n.length||P.act.orchAt(K.pos))?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
  <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
  ${T?'<p class="fine">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>':''}${P.act&&P.act.scenes[sceneNow].ok&&!P.act.scenes[sceneNow].read?'<p class="fine">Unchecked: the notes and words of this scene were typed from the printed score but not yet read a second time.</p>':''}<p class="fine">${K.credit()}</p>`
 }

@@ -1,0 +1,53 @@
+"""The full orchestra of one stretch, joined to its voices and piano: python3 orchestra.py STUDY_DIR NAME OUT_DIR
+Reads score/orchestra/NAME.txt (and NAME-marks.txt) of the singers' branch, in the prelude's format. It may cover the whole stretch or a run of bars in it.
+Writes OUT_DIR/orch.json (the lines as in ../../merged/score-data.js, with the first and last bar that have them) and OUT_DIR/joined.musicxml,
+the voices, the piano and the orchestra in one score, so that Verovio gives every bar one width for all of them."""
+import copy, json, pathlib, subprocess, sys
+from fractions import Fraction as F
+from lxml import etree as E
+ST, NAME, OUT = pathlib.Path(sys.argv[1]).resolve(), sys.argv[2], pathlib.Path(sys.argv[3]).resolve(); here = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ST)); import parse
+D = json.load(open(ST / f'data/parsifal-{NAME}.json')); marks = ST / f'score/orchestra/{NAME}-marks.txt'
+parse.FILES = [str(ST / f'score/orchestra/{NAME}.txt')]; (OUT / 'none.txt').write_text(''); parse.MARKFILE = str(marks if marks.exists() else OUT / 'none.txt')
+# the orchestra file knows only its own bars. The rest of the stretch is rests, with the metre and key of the voices
+load = parse.load; own = {}
+def whole():
+    b, c = load(); own.update(b); full = {}
+    for x in D['bars']:
+        q = dict(beats=x['time'][0] * 4 // x['time'][1], fifths=x['keyFifths']); full[x['bar']] = q
+        if x['bar'] in b and b[x['bar']] != q: print(f"{NAME} bar {x['bar']}: the orchestra has {b[x['bar']]}, the voices {q}"); assert b[x['bar']]['beats'] == q['beats']; full[x['bar']] = b[x['bar']]
+    # a double sharp is x in everything that follows
+    return full, {k: ([e if e[0] != 'n' else (*e[:4], [(*h[:3], 'x' if h[3] == '##' else h[3]) for h in e[4]], *e[5:]) for e in v[0]], *v[1:]) for k, v in c.items()}
+parse.load = whole
+import build, musicxml
+known = [n[0] for n in build.NAMES]; parts = {n['part'] for n in build.ns}; new = sorted(parts - set(known))
+if new: sys.exit(f'{NAME}: lines the page does not know yet: {new}. Give them a name and clef in build.py, and a seat and a sound in ../surface.js and sound.js')
+build.NAMES[:] = [n for n in build.NAMES if n[0] in parts]; speed = {b['bar']: b['quarterBpm'] for b in D['bars']}
+for b in build.bars: build.bars[b]['tempo'] = speed[b]
+build.HERE = str(OUT); build.midi = lambda: None; build.main()
+j = json.loads(subprocess.run([sys.executable, str(here / '../../merged/build_score.py'), str(OUT / 'data/parsifal-prelude.json')], capture_output=True, text=True, check=True).stdout.split('=', 1)[1])
+# which key a player reads, and how far the sound lies from it, bar by bar: a clarinet in A or a horn in E changes both
+def hands(p):
+    o = []
+    for b in sorted(build.bars):
+        c = next((build.cells[p, h, b] for h in ('', 'a', 'b') if (p, h, b) in build.cells and musicxml.has(build.cells[p, h, b][0])), None)
+        if c: w = [b, c[2], None if c[5] is None else c[5] - build.bars[b]['fifths']]; o += [w] if not o or o[-1][1:] != w[1:] else []
+    return o
+for l in j['lines']: l['hands'] = hands(l['id']); l['tr'] = [[0, l['hands'][0][1]]]; l['shift'] = l['hands'][0][2]
+(OUT / 'orch.json').write_text(json.dumps(dict(a=min(own), z=max(own), lines=j['lines']), ensure_ascii=False))
+X = E.parse(str(ST / f'musicxml/parsifal-{NAME}.musicxml')); root = X.getroot(); pl = root.find('part-list'); voices = root.findall('part'); time = [m.find('attributes/time') for m in voices[0].findall('measure')]
+for p, name, _ in build.NAMES:
+    s = E.SubElement(pl, 'score-part', id=p); E.SubElement(s, 'part-name').text = name
+    musicxml.part(root, p, False); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
+    for i, m in enumerate(ms):
+        for a in m.findall('attributes'):
+            for k in a.findall('key'): a.remove(k)
+            t = a.find('time')
+            if t is not None and time[i] is not None: a.replace(t, copy.deepcopy(time[i]))
+        s = next((w[2] for w in reversed(way) if w[0] <= i + 1), way[0][2]); key = 0 if s is None else build.bars[i + 1]['fifths'] + s
+        if key != last:
+            a = m.find('attributes'); a = a if a is not None else m.makeelement('attributes', {}); m.insert(0, a) if a.getparent() is None else None
+            k = E.Element('key'); E.SubElement(k, 'fifths').text = str(key); a.insert(1 if a.find('divisions') is not None else 0, k); last = key
+        for q in m.findall('sound'): m.remove(q)
+X.write(str(OUT / 'joined.musicxml'), xml_declaration=True, encoding='UTF-8')
+print(NAME, 'orchestra', len(j['lines']), 'lines, bars', min(own), 'to', max(own), 'of', len(D['bars']), '; problems', parse.problems)

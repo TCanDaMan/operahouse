@@ -6,6 +6,8 @@ git -C "$(git rev-parse --show-toplevel)" archive FETCH_HEAD prototypes/study-mo
 for s in $(python3 -c "import json;print(*[f for a in (1,2,3) for s in json.load(open(f'act{a}.json'))['scenes'] for f in s['from'] if f.startswith('act')])"); do
  [ -f "$W/sm/score/voices/$s.txt" ] && [ -f "$W/sm/data/parsifal-$s.json" ] || { echo "not typed yet: $s"; continue; }
  mkdir -p "$W/sm/musicxml" "$W/sm/midi/stretches"; (cd "$W/sm" && python3 build_stretch.py "$s"); x=$W/sm/musicxml/parsifal-$s.musicxml
+ o=; if [ -f "$W/sm/score/orchestra/$s.txt" ]; then o=$W/o/$s; rm -rf "$o"; mkdir -p "$o"; python3 orchestra.py "$W/sm" "$s" "$o"; x=$o/joined.musicxml; fi  # the full orchestra, where it has been entered
  sum=$(md5sum < "$x"); if [ "$(cat "$W/e/$s/sum" 2>/dev/null)" != "$sum" ]; then rm -rf "$W/e/$s"; mkdir -p "$W/e/$s"; (cd "$V" && node engrave.cjs "$x" "$W/e/$s" 2> "$W/e/$s/log"); echo "$sum" > "$W/e/$s/sum"; fi
+ rm -f "$W/e/$s/orch.json"; [ -z "$o" ] || cp "$o/orch.json" "$W/e/$s/"
 done
 rm -rf "$W/out"; for a in act1 act2 act3; do echo "== $a"; python3 build_act.py $a "$W/sm" "$W/e" "$W/out/$a"; done
