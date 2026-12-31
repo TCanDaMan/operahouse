@@ -1,0 +1,67 @@
+fl1, ob1@14 | bb5/4~ bb5/8 r8 r4
+fl2, ob2@14 | eb5/4~ eb5/8 r8 r4
+fl3@14 | c5/4~ c5/8 r8 r4
+ob3@14 | gb5/4~ gb5/8 r8 r4
+eh@14 | g5/4~ g5/8 r8 r4
+cl1 in B@14 | !p ab5/4~ ab5/8 r8 r4 | !p f5/8. f5/16 c6/4 T(e=5 f5 g5) | ab5/4~ ab5/8 r8 r4 | !p f5/8. f5/16 c6/4 T(e=5 f5 g5) | ab5/8. c6/16 c6/4 cb6/4 | !pp bb5/4~ bb5/8 r8 r4 | !p P(bb4 bb4 bb4)~ bb4/8 bb4/4 bb4/8 | P(c5 c5 c5)~ c5/8 c5/4 c5/8 | d5/2 db5/4 | c5/2 d=5/4 | eb5/2.
+cl2 in B@15 | d5/8. d5/16 ab5/4 T(c#5 d5 e=5) | f5/4~ f5/8 r8 r4 | !p d5/8. d5/16 ab5/4 T(c#5 d5 e=5) | f5/8. ab5/16 ab5/4 gb5/4 | f5/4~ f5/8 r8 r4 | !p P(ab4 ab4 ab4)~ ab4/8 ab4/4 g4/8 | P(ab4 ab4 ab4)~ ab4/8 ab4/4 ab4/8~ | ab4/2 g4/8. bb4/16 | ab4/2 ab4/4 | a=4/2.
+cl3 in B@14 | c5/4~ c5/8 r8 r4 | - | - | r4 !p c5/4 bb4/4 | ab4/4 d5/4 eb5/4 | !pp d5/4~ d5/8 r8 r4 | P(d4 d4 d4)~ d4/8 d4/4 eb4/8~ | P(eb4 eb4 eb4)~ eb4/8 eb4/4 f4/8~ | f4/2 g4/8. bb4/16 | ab4/2 f4/4 | f4/2.
+hn1 in F@14 | !p bb4/8. bb4/16 f5/4 T(a=4 bb4 c5) | db5/4~ db5/8 r8 r4 | !p bb4/8. bb4/16 f5/4 T(a=4 bb4 c5) | db5/2 c5/4 | bb4/4 bb4/4 d=5/4 | !pp db5/4~ db5/8 r8 r4
+hn2 in F@14 | !p g4/8. g4/16 db5/4 T(f#4 g4 a=4) | bb4/4~ bb4/8 r8 r4 | !p g4/8. g4/16 db5/4 T(f#4 g4 a=4) | bb4/4~ bb4/8 r8 r4 | - | - | !p P(bb4 bb4 bb4)~ bb4/8 bb4/4 ab4/8 | eb4/2.~ | eb4/8 r8 r4 r4 | - | f4/2.
+hn4 in F@14 | !p eb3/2.~ | eb3/2.~ | eb3/2.~ | eb3/2.~ | eb3/2.
+bn1@14 | eb4/4~ eb4/8 r8 r4 | - | !p ab3/4 c4/4 ab3/4~ | ab3/4 c4/8. eb4/16 d=4/4 | eb4/2 fb4/4 | !pp eb4/4~ eb4/8 r8 r4
+bn2@14 | c4/4~ c4/8 r8 r4 | - | !p eb3/2 f3/4 | eb3/2 ab3/8. b=3/16 | c4/2 db4/4 | !pp c4/4~ c4/8 r8 r4
+bn3@14 | !p ab2/2.~ | ab2/2.~ | ab2/2.~ | ab2/2.~ | ab2/2. | !p ab3/2.~ | ab3/8 r8 r4 r4 | - | - | !p eb3/2 a=3/4 | bb3/4~ bb3/8 r8 r4
+hp@14 | !p Y(ab2 c3 eb3) Y(gb3 c4 eb4) W(gb4 bb4 eb5 gb5) bb5/8 r4
+vn1@14 | !pp bb5/8 r8 r4 r4
+vn2@14 | !pp bb4/8 r8 r4 r4
+va@14 | <eb4,c4>/2 ab3/4~ | ab3/4 c4/4 ab3/4~ | ab3/4 gb3/4 f3/4 | eb3/4~ eb3/8 r8 r4
+vc@14 | !p ab2/4 gb3/4 f3/4 | eb3/2 f3/4 | eb3/4~ eb3/8 r8 r4
+cb@14 | !pp ab3/2.~ | ab3/2.~ | ab3/2~ ab3/8 r8
+vn1, ob1@19 | !p P(ab5 bb5 ab5) T(gb5 eb5 ab5) T(f5 db5 eb5)
+ob1@20 | ab4/4 r4 r4
+vn2@19 | !p ab3/8 r8 r4 r4 | r8. W(eb4 gb4) eb4/8 r8 r4 | r8. W(gb4 bb4) gb4/8 r8 r4 | !p ab3/8 r8 W(c5 db5 c5 db5) r8 W(cb5 bb4 cb5 bb4) r8 | r4 W(gb4 f4 gb4 f4 gb4 f4 gb4 f4) W(gb4 f4 gb4 f4 gb4 f4) gb4/32t f4/32t gb4/32t | g=4/8 r8 r4 r4
+va@19 | !p ab3/4 bb3/8. c4/16 T(db4 f4 gb4) | ab3/8 r16 W(eb4 c4) eb4/8 r8 r4 | r8. W(db4 bb3) db4/8 r8 r4 | ab3/4 bb3/8. c4/16 db4/8. d=4/16 | eb4/4 db4/4 T(c4 db4 eb4) | <db4,bb3>/2.:tr
+vc@19 | !p ab3/2.~ | ab3/2.~ | ab3/2~ ab3/8 r8 | ab3/2. | eb3/2 a=3/8.:tr W(g3 a3) | bb3/2~ bb3/8 r8
+vn1@20 | ab4/4 r8 Y(ab4 bb4 c5) T(db5 eb5 f5) | bb4/4 r8 Y(bb4 c5 db5) T(eb5 f5 gb5)
+ob1, vn1@22 | !p P(ab5 bb5 ab5) T(gb5 eb5 ab5) T(f5 db5 gb5)
+ob1@23 | bb4/4~ bb4/8 r8 r4 | - | !p d=5/2. | eb5/2.
+vn1@23 | bb4/8.:tr a=4/32t bb4/32t c5/32t bb4/8.:tr W(a4 bb4) c5/8.:tr W(bb4 c5) | db5/8.:tr W(c5 db5) eb5/8.:tr W(d=5 eb5) f5/8.:tr eb5/32t f5/32t g5/32t | !p P(ab5 bb5 ab5) P(ab5 bb5 ab5) P(ab5 bb5 ab5) | P(ab5 bb5 ab5) P(ab5 bb5 ab5) P(ab5 bb5 ab5) | r4 !fp P(ab5 bb5 ab5) T(gb5 eb5 ab5) | T(f5 db5 gb5) T(eb5 c=5 f5) T(db5 bb4 eb5) | ab4/4 r4 !sf <ab5,c5,eb4>/8 r8 | !mf P(db6 eb6 db6) P(db6 eb6 db6) P(db6 eb6 db6) | P(db6 eb6 db6) T(db6 c6 bb5) T(ab5 g5 f5) | P(eb5 g5 f5) P(eb5 g5 f5) P(eb5 g5 f5) | T(eb5 bb4 c5) T(db5 eb5 f5) !mf T(g5 ab5 bb5) | !f P(bb5 f6 db6) P(bb5 f6 db6) P(bb5 f6 db6) | P(bb5 f6 db6) P(bb5 f6 db6) P(bb5 f6 db6) | !ff P(bb5 f6 db6) r4 r4 | P(g5 db6 bb5) r4 r4 | P(f5 c6 ab5) r4 r4
+ob2@26 | c5/2.
+hn1 in F@25 | !p eb5/2. | db5/2.
+hn2 in F@25 | eb4/2.~ | eb4/2.
+hn4 in F@25 | !p c4/2. | bb3/2.
+bn1@25 | !p d=4/2. | eb4/2.
+bn2@25 | !p cb4/2. | c=4/2.
+bn3@25 | !p f3/2. | eb3/2.
+vn2@25 | !p ab4/8 r8 r4 r4 | gb4/8 r8 r4 r4 | r4 !fp db5/4 c5/4 | cb5/4 bb4/4 g4/8. gb4/16 | f4/4 r4 !sf <eb5,gb4>/8 r8 | !mf P(ab5 f5 g5) P(ab5 f5 g5) P(ab5 f5 g5) | P(ab5 f5 g5) T(ab5 g5 f5) T(eb5 db5 c5) | P(db5 bb4 db5) P(db5 bb4 db5) P(db5 bb4 db5) | T(db5 f4 g4) T(ab4 bb4 c5) T(db5 eb5 f5) | !f P(f5 bb5 f5) P(f5 bb5 f5) P(f5 bb5 f5) | P(f5 bb5 f5) P(f5 bb5 f5) P(f5 bb5 f5) | !ff P(f5 bb5 f5) r4 r4 | P(db5 f5 db5) r4 r4 | P(c5 f5 d=5) r4 r4
+va@25 | !p <d=4,cb4>/8 r8 r4 r4 | <eb4,c=4>/8 r8 r4 r4 | r4 !fp f4/4 gb4/4 | ab4/4 gb4/8. g=4/16 e=4/8. bb4/16 | ab4/4 r4 !sf <c5,eb4,ab3>/8 r8 | !mf P(f5 db5 eb5) P(f5 db5 eb5) P(f5 db5 eb5) | P(f5 db5 eb5) T(f5 eb5 db5) T(c5 bb4 ab4) | P(g4 eb4 g4) P(g4 eb4 g4) P(g4 eb4 g4) | T(g4 db4 eb4) T(f4 g4 ab4) T(bb4 c5 db5) | !f P(db5 g4 bb4) P(db5 g4 bb4) P(db5 g4 bb4) | P(db5 g4 bb4) P(db5 g4 bb4) P(db5 g4 bb4) | !ff P(db5 g4 bb4) r4 r4 | P(bb4 g4 f5) r4 r4 | P(ab4 d=4 f4) r4 r4
+vc@25 | f3/8 r8 r4 r4 | eb3/8 r8 r4 r4 | r4 !fp ab3/4 bb3/8. c4/16 | db4/8. d=4/16 eb4/8. db4/16 bb3/8. c4/16 | db4/4 r4 !sf ab3/8 r8 | !mf bb3/4 r4 r4 | - | P(bb3 db4 bb3) P(bb3 db4 bb3) P(bb3 db4 bb3) | bb3/8 r8 r4 r4 | !mf eb3/2~ eb3/8 r8 | - | !f eb3/8 r8 r4 r4 | !sf eb3/8 r8 r4 r4 | eb3/8 r8 r4 r4 | - | !p eb3/8 r8 r4 r4
+cb@27 | !fp ab3/4 r4 r4 | - | - | !mf bb3/4 r4 r4 | - | !sf bb3/4 r4 r4 | - | !sf eb3/4 r4 r4
+hn34 in F@28 | !p eb4/2.~ | eb4/4 r4 r4
+ob1@30 | !mf db5/2.~ | db5/4 r4 r4
+ob2@30 | !mf ab4/2.~ | ab4/4 r4 r4
+ob3@30 | !mf f4/2.~ | f4/4 r4 r4
+cl1 in B@30 | !mf bb5/2.~ | bb5/4 r4 r4
+cl2 in B@30 | !mf g5/2.~ | g5/4 r4 r4
+cl3 in B@30 | !mf bb4/2.~ | bb4/4 r4 r4
+hn1 in F@30 | !mf eb5/2.~ | eb5/4 r4 r4
+hn2 in F@30 | !mf c5/2.~ | c5/4 r4 r4
+bn1@30 | !mf db4/2.~ | db4/4 r4 r4 | !mf db4/2.~ | db4/4 r4 r4 | !f db4/2.~ | db4/2.~ | db4/8 r8 r4 r4 | !sf db4/8 r8 r4 r4
+bn2@30 | !mf bb3/2.~ | bb3/4 r4 r4 | !mf bb3/2.~ | bb3/4 r4 r4 | !f g3/2.~ | g3/2.~ | g3/8 r8 r4 r4 | !sf g3/8 r8 r4 r4
+bn3@30 | !mf bb2/2.~ | bb2/4 r4 r4 | - | - | !f eb3/2.~ | eb3/2.~ | eb3/8 r8 r4 r4 | !sf eb3/8 r8 r4 r4 | eb3/2.~ | eb3/2. | eb3/2. | eb2/2.~ | eb2/2.~ | eb2/2.~ | eb2/2.~ | eb2/2.
+hn3 in F@32 | !mf ab4/2.~ | ab4/4 r4 r4 | !f ab4/2.~ | ab4/2.~ | ab4/8 r8 r4 r4 | !sf ab4/8 r8 r4 r4 | bb3/2.~ | bb3/2. | bb3/2.~ | bb3/2.~ | bb3/2.~ | bb3/2.~ | bb3/4 r4 r4
+hn4 in F@32 | !mf f4/2.~ | f4/4 r4 r4 | !f bb3/2.~ | bb3/2.~ | bb3/8 r8 r4 r4 | !sf bb3/8 r8 r4 r4
+hn1 in F@34 | !f d5/2.~ | d5/2.~ | d5/8 r8 r4 r4 | !sf d5/8 r8 r4 r4 | - | bb4/2 c5/4 | - | ab4/2 bb4/4
+hn2 in F@34 | !f f4/2.~ | f4/2.~ | f4/8 r8 r4 r4 | !sf f4/8 r8 r4 r4 | - | g4/2 a=4/4 | - | f4/2 g4/4
+cl3 in B@34 | !f c5/2.~ | c5/2.~ | c5/8 r8 E(eb5 f5 d5 eb5) | r4 E(c5 d5 bb4 c5) | r4 Q(bb4 c5) | d5/2 c5/4 | r4 Q(a4 bb4) | c5/2 ab4/4 | r4 Q(a=4 ab4) | r4 Q(g4 eb4) | r4 Q(e=4 c4) | r4 Q(bb3 a3)
+fl12, ob1@36 | r4 !ff E(bb5 c6 ab5 bb5) | r4 E(g5 ab5 f5 g5)
+ob2@36 | r4 !ff E(f5 g5 eb5 f5) | r4 E(db5 eb5 c5 db5) | r4 Q(c5 d=5) | eb5/2 d=5/4
+ob3@36 | r4 !ff E(db5 eb5 c5 db5) | r4 E(bb4 c5 ab4 bb4) | r4 Q(ab4 bb4) | c5/2 bb4/4
+cl2 in B@36 | r4 !ff E(g5 a5 f5 g5) | r4 E(eb5 f5 d5 eb5) | r4 Q(d5 e=5) | f5/2 e=5/4 | r4 Q(c5 d5) | eb5/2 d5/4 | r4 Q(eb5 d5) | r4 Q(bb4 a=4) | r4 Q(g4 gb4) | r4 Q(gb4 eb4)
+ob1@38 | r4 f5/4 g5/4:tr | Q(bb5 ab5 f5)
+cl1 in B@38 | r4 g5/4 a5/4:tr | Q(c6 bb5 g5) | r4 f5/4 g5/4:tr | Q(bb5 a5 g5) | r4 Q(f5 g5) | r4 Q(eb5 f5) | r4 Q(d5 eb5) | r4 Q(c5 d5)
+bn12@38 | r4 d=4/4 bb3/4 | f3/2 bb3/4 | r4 Q(db4 bb3) | g3/2 a=3/4 | bb3/2 a=3/4 | bb3/2 bbb3/4
+bn1@44 | ab3/2 g3/4 | db4/2 eb3/4
+vn2@40 | P(db4 bb4 g4) r4 r4
+cb@42 | !p eb3/8 r8 r4 r4

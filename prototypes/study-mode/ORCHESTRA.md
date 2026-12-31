@@ -164,3 +164,11 @@ Rehearsal numbers: 153 at bar 1; 154 at 21; 155 at 35; 156 at 59; 157 at 73; 158
 Rehearsal numbers: 200 at bar 41; 201 at 61; 202 at 94; 203 at 106; 204 at 115; 205 at 122; 206 at 138; 207 at 159; 208 at 179; 209 at 195; 210 at 213; 211 at 226; 212 at 240.
 
 New here: the player `thunder` (thunder machine on the stage) and trumpets `in D`.
+
+## Pages of act2-p133 (vol. 2, image = bars)
+
+Sideways pairs (odd image = winds, even image = singers, cellos and basses; the upper strings stand on either): 119/120 (last three bars) = 1-3; 121/122 = 4-10; 123/124 = 11-16; upright: 125 = 17-20; 126 = 21-23; 127 = 24-27; 128 = 28-31; sideways: 129/130 = 32-36; 131/132 = 37-43; upright: 133 = 44-50; 134 = 51-56; sideways to the end: 135/136 = 57-65; 137/138 = 66-73; 139/140 = 74-81; 141/142 = 82-89; 143/144 = 90-97; 145/146 = 98-105; 147/148 = 106-113; 149/150 = 114-121; 151/152 = 122-129; 153/154 = 130-136; 155/156 (first three bars) = 137-139, then act2-p147 with a new key.
+
+Rehearsal numbers: 158 at bar 2; 159 at 14; 160 at 30; 161 at 46; 162 at 62; 163 between 66 and 91, not noted; 164 at 92; 165 at 116; 166 at 136.
+
+The work folder's expand.py adds to that of act2-p117: `Q( )` quarters, `E( )` eighths, `S( )` sixteenths, `W( )` 32nds, `T( )` eighth triplets, `Y( )` sixteenth triplets, `x%y*n` = the two notes in turn as 32nds, n times.
