@@ -86,7 +86,7 @@ let floor=0
 function start(){
  halt();const my=++tok;stage.free();on=true;floor=pos;loading='Loading';bits()
  recorded().then(async r=>{
-  r.sound=piano?'piano':'orchestra'
+  r.sound=piano?'piano':'orchestra';r.part=mix!==0;if(r.taped)r.speed=slow?.65:1
   await r.load((a,b)=>{if(my===tok){loading=`Loading ${Math.round(a/b*100)}%`;bits()}})
   if(my!==tok)return
   if(!r.taped?.()&&!r.orch.has(piano||voices.size?'piano':'violins'))throw Error('no samples')
@@ -95,7 +95,7 @@ function start(){
   loading='';noRec=false;said();bits()
  }).catch(e=>{if(my!==tok)return;console.warn('recorded instruments unavailable',e);loading='';on=false;noRec=true;said();synth()})
 }
-const credit=()=>noRec?'The recorded instruments did not load, so these are simple stand-in sounds. Press play to try again.':cfg.credit||'Orchestra: Versilian Studios Chamber Orchestra 2. The oboe stands in for the English horn, the bassoon for the contrabassoon. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'
+const credit=()=>noRec?'The recorded instruments did not load, so these are simple stand-in sounds. Press play to try again.':cfg.credit||'Orchestra: Versilian Studios Chamber Orchestra 2. The oboe stands in for the English horn, the bassoon for the contrabassoon. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'+(cfg.engine?' “On piano” is the prelude as arranged by Joseph Rubinstein, 1882. Its last bars, 111 to 116, are our own arrangement, because his goes on into the opera there.':'')
 const said=()=>{const c=$('fcred');if(c)c.innerHTML=credit()}
 /** Sound a touched note with the recorded instrument once it is here; the synth answers until then. */
 function pluck(id,m,n){
@@ -295,7 +295,7 @@ function act(cmd,arg){
   case 'fwhole':stage.whole(1400);break
   case 'fpage':{const [a,b]=stage.window,n=Math.max(1,Math.floor((barAt(b)-barAt(a))*.7));seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+i*(n>40?8:n)))][4]);break}
   case 'fslow':live(()=>slow=!slow);break
-  case 'fmix':live(()=>mix=i);break
+  case 'fmix':(piano?again:live)(()=>mix=i);break
   case 'fpiano':again(()=>piano=!piano);break
   case 'fone':live(()=>one=i);regroup();break
   case 'fsec':live(()=>{one=0;auto=false;if(arg==='all')sel=new Set();else if(sel.has(arg))sel.delete(arg);else sel.add(arg);if(!sel.size)mix=0;front=[];told=''});regroup();break
@@ -311,7 +311,7 @@ const PIT_SEATS=[['timp','Timpani','t','timp'],['tp','Trumpets','b','tp1 tp2 tp3
  ['hn','Horns','b','hn1 hn2 hn3 hn4'],['cl','Clarinets','w','cl1 cl2 cl3'],['bn','Bassoons','w','bn1 bn2 bn3'],['cbn','Contra','w','cbn'],
  ['fl','Flutes','w','fl1 fl2 fl3'],['ob','Oboes','w','ob1 ob2 ob3'],['eh','Eng. horn','w','eh'],
  ['vn1','Violins 1','s','vn1'],['vn2','Violins 2','s','vn2'],['va','Violas','s','va'],['vc','Cellos','s','vc'],['cb','Basses','s','cb']]
-const PRELUDE_CFG={score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Opening tune'],[20,'In C minor'],[39,'Grail'],[44,'Faith'],[78,'Tune in pieces']],start:['vn1','vc']},PRELUDE=globalThis.SURFACE?null:makeScore(PRELUDE_CFG)
+const PRELUDE_CFG={score:SCORE,engine:globalThis.SURFACE?null:Tape(PRELUDE_CLOCK,{piano:'tape/piano-'}),sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Opening tune'],[20,'In C minor'],[39,'Grail'],[44,'Faith'],[78,'Tune in pieces']],start:['vn1','vc']},PRELUDE=globalThis.SURFACE?null:makeScore(PRELUDE_CFG)
 let FULL=PRELUDE
 /** The uncovering of the Grail, Act I, bars 1 to 70. Made when first opened. The page shows whoever is singing. */
 const GLOW=[[0.0,'#efe6ee'],[0.178,'#e8e2ee'],[0.211,'#f0dfe0'],[0.219,'#f9d9b4'],[0.249,'#efb9a6'],[0.267,'#e6dbe8'],[0.296,'#dfd9ea'],[0.333,'#f3ead2'],[0.519,'#f6ecd4'],[0.652,'#f3dcc6'],[0.77,'#f1cfae'],[0.905,'#efc9ac'],[0.925,'#e4dcea'],[1,'#dcd6ea']]

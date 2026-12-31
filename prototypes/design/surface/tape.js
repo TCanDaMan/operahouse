@@ -7,7 +7,8 @@ return class extends m.StudySound{
  constructor(...a){super(...a);for(const b of this.bars){b.sec=this.sec(b.start);b.spb=(this.sec(b.start+b.time[0])-b.sec)/b.time[0]}this.endSec=clock.at(-1)[1];this.cuts=new Map();this.rolling=[];this.main=this.ctx.createGain();this.main.connect(this.ctx.destination)}
  sec(q){return line(q,0,1)}
  at(s){const q=line(Math.min(s,clock.at(-1)[1]-.001),1,0),b=this.bar(q);return{bar:b.n,beat:q-b.start}}
- taped(){return this.speed===1&&!this.broken}
+ // a recording has everyone in it: slower, or with players left out, it hands over to the samples
+ taped(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
  cut(i){
   const k=this.sound+i;if(i<0||i*LEN>=this.endSec)return null;let c=this.cuts.get(k);if(c)return c
   c={i,at:Math.max(0,i*LEN-LAP),buf:null};c.ready=fetch(files[this.sound]+i+'.mp3').then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(b=>this.ctx.decodeAudioData(b)).then(b=>c.buf=b).catch(e=>{this.cuts.delete(k);throw e})
