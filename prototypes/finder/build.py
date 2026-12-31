@@ -48,7 +48,11 @@ if mf.exists():
         p['aka'] = list(dict.fromkeys(p['aka'] + m.get('aka', [])))
         flat = lambda t: re.sub(r'[^a-z0-9]', '', t.lower()); src = [flat(s['title']) for s in m.get('seen', [])] + t.get('covers', [])
         p['seen'] = m.get('seen', []) + [s for s in p['seen'] if not any(flat(s['title']) in x or x in flat(s['title']) for x in src)]
-        if m.get('tune', {}).get('notes'): p['tune'] = m['tune']
+        if m.get('tune', {}).get('notes'): n = m['tune']['notes'][:]
+        if m.get('tune', {}).get('notes'):
+            while n[0][0] is None: n.pop(0)  # only the tune is played here, so no waiting for the accompaniment
+            while n[-1][0] is None: n.pop()
+            p['tune'] = dict(bpm=m['tune']['bpm'], notes=n, checked=m['tune'].get('checked', ''))
         p['checked'] = True
     if left: print('no traits yet:', *left)
 (here / 'pieces.json').write_text('[\n' + ',\n'.join(json.dumps(p, ensure_ascii=False, separators=(',', ':')) for p in P) + '\n]\n')
