@@ -214,3 +214,5 @@ Second reading of act3-p240, all 191 bars, by another thread (2026-12-31, about 
 Rehearsal numbers: 284 at bar 6; 285 at 16; 286 at 31; 287 at 38; 288 at 45; 289 at 62; 290 at 69; 291 at 79; 292 at 87; 293 at 100; 294 at 108; 295 at 116.
 
 act3-p251: 8,691 notes, 736 slurs, 330 written words, printed wedges (hairpins.txt); one reader for the marks. Second reading of the notes, all 122 bars, by another thread (2026-12-31): 3 bars wrong, corrected: 72 (harp 2, upper notes of the four lower chords left out), 79 (harp 2, first three notes) and 107 (horn 2, C not B flat; bassoon 1, B flat not A flat). The marks pass found seven players left out of bar 79 (flutes 1 and 3, oboes 1 and 3, the clarinets): slurs that find no note are a good check for players left out.
+
+Tie across a join: the bass clarinet's G sharp (written B) in act1-p040 bar 330 is tied into bar 1 of act1-p056. The two files show separate notes; whoever plays the act without a break should hold it.
