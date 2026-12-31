@@ -1617,7 +1617,7 @@
    ],
    "singers": "Gurnemanz (bass)",
    "german": "Denn ihm, da wilder Feinde List und Macht des reinen Glaubens Reich bedrohten, ihm neigten sich in heilig ernster Nacht dereinst des Heiland's selige Boten:",
-   "english": "For to him, when the cunning and might of savage enemies threatened the realm of the pure faith, to him, in a holy, solemn night, there once bent down the Saviour's blessed messengers:",
+   "english": "For to him, when the cunning and might of savage enemies threatened the realm of the pure faith, to him, in a holy, solemn night, there once bowed down the Saviour's blessed messengers:",
    "words": [
     [
      "Denn",
@@ -1682,7 +1682,7 @@
    ],
    "singers": "Gurnemanz (bass)",
    "german": "daraus der trank bei'm letzten Liebesmahle, das Weihgefäss, die heilig edle Schale, darein am Kreuz sein göttlich Blut auch floss, dazu den Lanzenspeer, der diess vergoss, der Zeugengüter höchstes Wundergut, das gaben sie in uns'res König's Hut.",
-   "english": "that from which he drank at the last supper of love, the consecrated vessel, the holy, noble cup, into which on the cross his divine blood also flowed, and with it the lance that shed it, the highest wonder among the treasures of witness: this they gave into our King's keeping.",
+   "english": "that from which he drank at the last love-feast, the hallowed vessel, the holy, noble cup, into which on the cross his divine blood also flowed, and with it the lance that shed it, the highest wonder among the treasures of witness: this they gave into our King's keeping.",
    "words": [
     [
      "daraus",
@@ -1698,7 +1698,7 @@
     ],
     [
      "das Weihgefäss",
-     "the consecrated vessel"
+     "the hallowed, consecrated vessel"
     ],
     [
      "die heilig edle Schale",
@@ -1769,7 +1769,7 @@
    ],
    "singers": "Gurnemanz (bass)",
    "german": "Dem Heilthum baute er das Heiligthum.",
-   "english": "For the holy treasure he built the sanctuary.",
+   "english": "For the holy relic he built the sanctuary.",
    "words": [
     [
      "Dem Heilthum",
@@ -2045,7 +2045,7 @@
     ],
     [
      "die Frevlerhand",
-     "the hand of an offender against holy things"
+     "the hand of an evildoer, an offender against holy things"
     ],
     [
      "die",
@@ -2170,7 +2170,7 @@
    ],
    "singers": "Gurnemanz (bass)",
    "german": "Die Wüste schuf er sich zum Wonnegarten, d'rin wachsen teuflisch holde Frauen;",
-   "english": "He made himself the desert into a garden of delight, in which grow women of devilish loveliness;",
+   "english": "He made himself the desert into a garden of bliss, in which grow women of devilish loveliness;",
    "words": [
     [
      "Die Wüste",
@@ -2996,7 +2996,7 @@
   },
   "wonne": {
    "flag": "loaded word",
-   "text": "Wonne is bliss, delight. Wonnegarten is a garden of delight, with the pleasures of the senses in mind."
+   "text": "Wonne is bliss, delight. Wonnegarten is a garden of bliss, with the pleasures of the senses in mind."
   },
   "wachsen": {
    "flag": "easy to get wrong",

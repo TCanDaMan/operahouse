@@ -122,6 +122,7 @@ One statement per sentence or verse, in the order sung. For each line, its state
 1. The German as sung is the main text. Take it from the score, never from the 1877 poem. Where the poem differs, say so in a note (if you can open it).
 2. Meanings, word by word or phrase by phrase, plain, with a hint where grammar misleads (`mein'` in "mein' gedenkt" is "of me").
 3. One plain English line. It is a guide, not a singing version. No rhyme, no added ideas, no softening, no invented old English. If Wagner is odd or unclear, stay odd and explain in a note.
+   Use the wording list in `score/voices/ENGLISH.md`, so that a German phrase that returns gets the same English.
 4. A note for every loaded, disputed or old word. Reuse the ids and wording already in `grail-text.json` (`mitleid`, `wandeln`, `leib`, ...).
 5. Where you can open them, compare with Corder, Forman and Glyn AFTER writing your own line. If one of them understood the sentence differently, write a note.
    Their texts come from machine reading: quote only words you can read clearly, and mark gaps.
