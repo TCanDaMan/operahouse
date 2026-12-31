@@ -2,7 +2,7 @@
 Reads score/orchestra/NAME.txt (and NAME-marks.txt) of the singers' branch, in the prelude's format. It may cover the whole stretch or a run of bars in it.
 Writes OUT_DIR/orch.json (the lines as in ../../merged/score-data.js, with the first and last bar that have them) and OUT_DIR/joined.musicxml,
 the voices, the piano and the orchestra in one score, so that Verovio gives every bar one width for all of them."""
-import copy, json, pathlib, subprocess, sys
+import copy, json, pathlib, re, subprocess, sys
 from fractions import Fraction as F
 from lxml import etree as E
 ST, NAME, OUT = pathlib.Path(sys.argv[1]).resolve(), sys.argv[2], pathlib.Path(sys.argv[3]).resolve(); here = pathlib.Path(__file__).resolve().parent
@@ -10,11 +10,12 @@ sys.path.insert(0, str(ST)); import parse
 GRAIL = NAME == 'grail-nehmet-hin'  # typed first, so its files have names of their own
 VOICES, SCORE = (ST / 'data/parsifal-grail-voices.json', OUT / 'score.musicxml') if GRAIL else (ST / f'data/parsifal-{NAME}.json', ST / f'musicxml/parsifal-{NAME}.musicxml')
 D = json.load(open(VOICES)); D['bars'].sort(key=lambda b: b['bar']); marks = ST / f'score/orchestra/{NAME}-marks.txt'
-parse.FILES = [str(ST / f'score/orchestra/{NAME}.txt')]; (OUT / 'none.txt').write_text(''); parse.MARKFILE = str(marks if marks.exists() else OUT / 'none.txt')
+parse.FILES = [str(ST / f'score/orchestra/{NAME}.txt')]; (OUT / 'marks.txt').write_text(re.sub(r'\btimp1\b', 'timp', marks.read_text()) if marks.exists() else ''); parse.MARKFILE = str(OUT / 'marks.txt')
 # the orchestra file knows only its own bars. The rest of the stretch is rests, with the metre and key of the voices
 load = parse.load; own = {}
 def whole():
     b, c = load(); own.update(b); full = {}
+    if any(k[0] == 'timp1' for k in c): assert not any(k[0] == 'timp1' and ('timp', *k[1:]) in c for k in c); c = {('timp' if k[0] == 'timp1' else k[0], *k[1:]): v for k, v in c.items()}  # the first of two players has one name in all scenes
     for x in D['bars']:
         q = dict(beats=x['time'][0] * 4 // x['time'][1], fifths=x['keyFifths']); full[x['bar']] = q
         if x['bar'] in b and b[x['bar']] != q: print(f"{NAME} bar {x['bar']}: the orchestra has {b[x['bar']]}, the voices {q}"); assert b[x['bar']]['beats'] == q['beats']; full[x['bar']] = b[x['bar']]
