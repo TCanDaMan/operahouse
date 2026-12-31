@@ -86,8 +86,15 @@ const PIECES=()=>(PIT_FULL={sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]]
  {id:'garden',name:'Klingsor’s garden',sub:'Parsifal, Act II. Voices, piano and a drawn scene',scene:true,seats:WALTZ_CFG,cfg:()=>own({...WALTZ_CFG,sound:Object.fromEntries(Object.entries(WALTZ_CFG.sound).map(([k,v])=>[k,v[0]==='choir'?['clarinet',v[1],v[2]*.8]:v]))},{credit:WALTZ_CFG.credit.replace('The singers are a computer stand-in that sings vowels, not words.','A clarinet plays each sung line, from free samples: Versilian Studios Chamber Orchestra 2.')})}])
 
 /* ---------- hands on the music */
+// which way a drag goes: up and down is easy, sideways has to be meant, more so while the music plays (the native app uses the same numbers).
+// Movement since the start, in points; '' is not decided yet. In the picture of the whole piece there is nothing to scroll.
+const SURE={still:[14,2],playing:[28,3]}
+function wayOf(dx,dy,playing,up=9,whole=false){
+ const x=Math.abs(dx),y=Math.abs(dy);if(whole)return Math.hypot(x,y)<9?'':x>=y?'x':'y'
+ const [far,times]=SURE[playing?'playing':'still'];return x>=far&&x>=times*y?'x':y>=up?'y':''
+}
 function hands(g,cv){
- inner=g;const F=new Map();let mode='',start=null,t0=0,timer=0,vel=0,lastX=0,lastT=0,was=false,spin=0,grab=null,way=null,far=false,struck=''
+ inner=g;const F=new Map();let mode='',start=null,t0=0,timer=0,vel=0,lastX=0,lastT=0,was=false,spin=0,grab=null,way=null,far=false,struck='',on=false,moved=false
  const k=()=>P.s.core,xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
  const over=(x,y)=>{g.view();if(g.v.a>.85&&g.v.apart>.5){const l=g.rowAt(y);if(l&&Math.abs(g.noteY({3:60,y:80},g.rows()[k().LN.indexOf(l)])-y)<g.v.sp*9)return{l,n:g.near(x,y,60)}}const h=g.near(x,y,70);return h&&{l:h.l,n:h}}
  const release=()=>{cancelAnimationFrame(spin);spin=0}
@@ -102,7 +109,7 @@ function hands(g,cv){
  // moving through the music by hand sounds the notes that pass under the line
  let lastBrush=0;function brush(a,b){const now=performance.now();if(!k().rec||now-lastBrush<55||a===b)return;const lo=Math.min(a,b),hi=Math.max(a,b),got=[];for(const id of k().front.length?k().front:near_)for(const n of k().byId[id].s){if(n.at>hi)break;if(n.at>=lo&&got.length<3&&!got.some(x=>x[1][3]===n[3])){got.push([id,n]);break}}if(got.length){lastBrush=now;got.forEach(([id,n])=>k().pluck(id,n[3],n));g.glow(200)}}
  cv.onpointerdown=e=>{
-  e.preventDefault();cv.focus({preventScroll:true});try{cv.setPointerCapture(e.pointerId)}catch{}release();g.land();const p=xy(e);F.set(e.pointerId,{p,line:null});shut();quiet()
+  e.preventDefault();cv.focus({preventScroll:true});try{cv.setPointerCapture(e.pointerId)}catch{}if(!F.size){on=P.s.on||k().loading||!!spin&&was;was=moved=false}release();g.land();const p=xy(e);F.set(e.pointerId,{p,line:null});shut();quiet()
   if(e.pointerType==='pen'&&g.v.a>.7){const h=g.grabAt(...p);if(h){grab={...h,b:h.n.b||0,y:p[1]};mode='bend';P.s.bendNote(h.l,h.n,grab.b,true);learned('pen');return}}
   if(F.size===1){mode='wait';start=p;t0=performance.now();vel=0;lastX=p[0];lastT=t0;g.view();far=g.v.a<.35&&!P.act;clearTimeout(timer);timer=setTimeout(()=>{if(mode==='wait'){mode='hold';hold(e.pointerId,F.get(e.pointerId).p,e)}},230)}
   else if(mode==='hold')hold(e.pointerId,p,e)
@@ -117,8 +124,8 @@ function hands(g,cv){
    if(g.cam.sp<=g.least()*1.01&&f<1){way.out=(way.out||1)*f;if(way.out<.72){F.clear();mode='';return leave()}}else way.out=1
    zoomAt(f,(p[1]+q[1])/2);if(!wide)g.cam.sy+=(p[1]-o[1])/2;return}
   if(mode==='scroll'){const now=performance.now();up(p[1]-o[1]);vel=.75*vel+.25*(p[1]-o[1])/Math.max(1,now-lastT);lastT=now;return}
-  if(mode==='wait'){if(Math.hypot(p[0]-start[0],p[1]-start[1])<9)return;clearTimeout(timer);// from here on the finger moves one thing only: the score up and down, or the music back and forth
-   if(Math.abs(p[1]-start[1])>Math.abs(p[0]-start[0])){mode='scroll';up(p[1]-start[1]);learned('scroll');return}mode='drag';drag=true;was=P.s.on||k().loading;if(was)P.s.stop();k().warm().catch(()=>{});lastX=o[0]}
+  if(mode==='wait'){const dx=p[0]-start[0],dy=p[1]-start[1];if(!moved&&Math.hypot(dx,dy)>=9){moved=true;clearTimeout(timer)}const w=wayOf(dx,dy,on,9,wide||far);if(!w)return;clearTimeout(timer)// from here on the finger moves one thing only: the score up and down, or the music back and forth
+   if(w==='y'){mode='scroll';up(dy);lastT=performance.now();learned('scroll');if(on&&!P.s.on&&!k().loading)k().start();return}mode='drag';drag=true;was=on;if(P.s.on||k().loading)P.s.stop();k().warm().catch(()=>{});lastX=p[0]}
   if(mode==='drag'){const now=performance.now(),dx=p[0]-lastX;g.view();if(far)to(g.timeAt(p[0]));else{to(g.timeAt(g.xAt(k().pos)-dx));}
    vel=.75*vel+.25*dx/Math.max(1,now-lastT);lastX=p[0];lastT=now;learned('drag')}
  }
@@ -134,7 +141,7 @@ function hands(g,cv){
   if(mode==='pinch'){if(!F.size)mode='';return}
   if(mode==='drag'){mode='';return endDrag(ok)}
   if(mode==='scroll'){mode='';if(performance.now()-lastT>70)vel=0;if(ok&&!still.matches&&Math.abs(vel)>.12){let last=performance.now();const roll=now=>{const dt=Math.min(40,now-last);last=now;vel*=Math.exp(-dt/320);up(vel*dt);spin=Math.abs(vel)>.03?requestAnimationFrame(roll):0};spin=requestAnimationFrame(roll)}return}
-  if(mode!=='wait')return;mode='';if(!ok)return
+  if(mode!=='wait')return;mode='';if(!ok||moved){if(on&&!P.s.on&&!k().loading)k().start();return}
   const p=f.p;g.view()
   if(g.v.a>.8&&p[0]<g.v.PL&&p[1]>26){const l=g.rowAt(p[1]);if(l){pin(l.id);return}}
   const w=g.v.sp>4?g.wordAt(...p):null;if(w!==null&&w!==undefined){word(w);return}
@@ -146,13 +153,13 @@ function hands(g,cv){
  const up=d=>{if(wide||!P.s.stage.tall)return;g.land();g.view();g.cam.sy+=d;g.need()}
  const zoomAt=(f,y)=>{if(g.cam.sp<=g.least()*1.01&&f<1)return;auto=false;g.size(f,y);pinched();regroup();learned('pinch')}
  // a trackpad moves the page, up and down or back and forth, one of the two at a time; the wheel of a mouse changes the size. A pinch on a trackpad arrives as a wheel with ctrl held
- const W={t:0,kind:'',axis:'',x:0,y:0}
+ const W={t:0,kind:'',axis:'',x:0,y:0,on:false}
  cv.onwheel=e=>{
   e.preventDefault();const d=e.deltaMode?16:1,now=performance.now(),y=xy(e)[1];if(e.ctrlKey||e.metaKey){W.t=now;return zoomAt(Math.exp(-Math.max(-60,Math.min(60,e.deltaY*d))*.008),y)}
-  if(now-W.t>220){W.kind=W.axis='';W.x=W.y=0}W.t=now
+  if(now-W.t>220){W.kind=W.axis='';W.x=W.y=0;W.on=P.s.on||k().loading||!!cv.again}W.t=now
   W.kind||=wheel?['','wheel','pad'][wheel]:e.deltaX||!e.deltaMode&&(e.wheelDeltaY===undefined||Math.abs(e.wheelDeltaY+3*e.deltaY)<1.5)?'pad':'wheel'
   if(W.kind==='wheel'&&!e.shiftKey&&!e.deltaX)return zoomAt(1.13**Math.max(-3,Math.min(3,e.wheelDeltaY?e.wheelDeltaY/120:-Math.sign(e.deltaY))),y)
-  const dx=(e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX)*d,dy=e.shiftKey?0:e.deltaY*d;W.x+=dx;W.y+=dy;if(!W.axis){if(Math.hypot(W.x,W.y)<5)return;W.axis=Math.abs(W.y)>=Math.abs(W.x)?'y':'x'}
+  const dx=(e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX)*d,dy=e.shiftKey?0:e.deltaY*d;W.x+=dx;W.y+=dy;if(!W.axis){W.axis=e.shiftKey?'x':wayOf(W.x,W.y,W.on,5,wide);if(!W.axis)return}
   if(W.axis==='y'){up(-dy);learned('scroll');return}
   g.land();g.view();const on=P.s.on;if(on)P.s.stop();to(g.timeAt(g.xAt(k().pos)+dx));learned('drag');clearTimeout(cv.t);if(on||cv.again){cv.again=true;cv.t=setTimeout(()=>{cv.again=false;k().start()},260)}
  }
