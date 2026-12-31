@@ -103,6 +103,7 @@ M 9 0 L (Fag.)
 M 11 5 U f (Tromp. auf der Bühne)
 M 12 3 L f (Pos.)
 V gur 9 | 0+.75:Ab3=dan- .75+.25:Ab3=ket 1+1:C4=Gott, 2+.5:r 2.5+.5:F3=dass 3+.5:F3=ihr 3.5+.5:F3=be-
+# ? bar 9 R1, last D: natural printed; the full score has D flat (clarinet 2). For another look at the full score.
 R1 9 | 0+2:Ab4,Eb5 2+.5:Ab4,F5 2.5+.5:Bb4,G5 3+.5:C5,Ab5 3.5+.5:D5,Bb5
 L1 9 | 0+2:Ab3,C4 2+2:F3,Ab3
 M 9 0 R1 slur 10 0
@@ -1288,6 +1289,7 @@ V gur 224 | 0+1:A3=die- 1+1:B2=sem! 2+2:r
 R1 224 | 0+4:Eb4,A4
 L1 224 | 0+4:Cb3,Gb3
 V amf 225 | 0+2:r 2+1:r 3+1:Eb3=Wo-
+# ? bar 225 R1, beat 3: E flat printed; the full score was typed as F flat for clarinet 2, sounding D. For another look at the full score.
 R1 225 | 0+2:Gb4,Bb4 2+1.5:Eb4,Gb4 3.5+.5:Cb4,Eb4
 L1 225 | 0+4:r
 V amf 226 | 0+1.5:Ab3=her 1.5+.5:Eb3=diess 2+.75:Eb3=heim- 2.75+.25:Eb3=li- 3+.5:Eb3=che 3.5+.5:Eb3=Ge-

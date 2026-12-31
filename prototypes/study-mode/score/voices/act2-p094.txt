@@ -93,7 +93,8 @@ L1 10 | 0+1*4:E1,E2 1+1:E1 2+1*4:Eb1,Eb2 3+.5:Eb1 3.5+.5:r
 # bars 11-15: the half notes and longer notes of the upper staff are printed one sixteenth after the beat, with the upper note of the broken octave
 # (bar 11 has a sixteenth rest at the end, bar 15 one at the start); they are entered so. The curve from C3 to C3 (and D3 to D3) is read as a tie.
 R1 11 | .25+2:C3 2.25+1.5:^C3,C4 3.75+.25:r
-A1 11 | 0+4%:C2/C3\Eb2/Eb3\F#2/F#3\G2/G3\Ab2/Ab3\G2/G3\Gb2/Gb3\E2/E3
+# bar 11 A1: the last E has no sign of its own, so the flat of the second pair holds: E flat (first typed as E natural). FULL SCORE: E flat.
+A1 11 | 0+4%:C2/C3\Eb2/Eb3\F#2/F#3\G2/G3\Ab2/Ab3\G2/G3\Gb2/Gb3\Eb2/Eb3
 S1 11 | 0+2:A1 2+1.5:Ab1 3.5+.5:r
 R1 12 | .25+2:D3 2.25+1.5:^D3,D4 3.75+.25:r
 A1 12 | 0+4%:D2/D3\F2/F3\G#2/G#3\A2/A3\Bb2/Bb3\A2/A3\Ab2/Ab3\F2/F3
@@ -108,11 +109,13 @@ M 15 0 U p
 M 15 0 L p
 M 15 2 U f
 M 15 2 L f
-R1 13 | 1.25+1:E4 2.25+1.5:F4 3.75+.25:C#4,F#4
+R1 13 | 1.25+1:E4 2.25+1.5:F4 3.75+.25:C4,F#4
 D1 13 | .25+2:E3 3.25+.5:B3
-A1 13 | 0+4%:E2/E3\G2/G3\A#2/A#3\B2/B3\F2/F3\G#2/G#3\B2/B3\C#3/A#3
+# bar 13 A1: last pair and chord: C and A with no sign in print. FULL SCORE: C natural, sign printed (trombone 2, violas, cellos, basses), and A natural (trombone 3).
+A1 13 | 0+4%:E2/E3\G2/G3\A#2/A#3\B2/B3\F2/F3\G#2/G#3\B2/B3\C3/A3
 S1 13 | 0+2:C#2 2+1.5:D2 3.5+.5:D#2
 R1 14 | 0+.25:r .25+.75:G3,G4 1+3:~G3,G4
+# ? bar 14 A1, second note: D4, no sign; trombone 2 was typed as C sharp. For another look at the full score.
 A1 14 | 0+4%:G2/D4\Bb2/Bb3\C#3/C#4\D3/D4\Eb3/Eb4\D3/D4\Db3/Db4\Bb2/Bb3
 S1 14 | 0+2:E2 2+2:Eb2
 R1 15 | 0+.25:r .25+.75:G4 1+3:~G4
@@ -332,7 +335,8 @@ S1 71 | 0+2:A2 2+2:G#2
 V kli 72 | 0+.5:r .5+.5:E3=Schon 1+.5:E3=lockt 1.5+.5:E3=mein 2+.75:E3=Zau- 2.75+.25:G3=ber- 3+.5:G3=schloss 3.5+.5:C4=den
 R1 72 | 0+3:G4 3+1:C4
 D1 72 | .5+1.5:G3 2+2:~G3
-L1 72 | 0+.375:G2,C#3,E3 .375+.125:C#3,E3 .5+1.5:^C#3,E3 2+2:~C#3,E3
+# bar 72 L1: C with no sign in print. FULL SCORE: C natural, sign printed (second violins), and in the horns.
+L1 72 | 0+.375:G2,C3,E3 .375+.125:C3,E3 .5+1.5:^C3,E3 2+2:~C3,E3
 S1 72 | 0+4:E2
 
 S 97 3 73 78
@@ -797,7 +801,8 @@ R1 186 | 0+1:r 1+2:Ab4,C5 3+1:G4,B4
 D1 186 | 0+1:C4 1+1%:~C4\Ab3,F3 2+1:/F4 3+1%:~F4,Eb4,D4
 L1 186 | 0+1:D3 1+.5:~D3 1.5+.5:r 2+1:G2,G3 3+.5:~G2,G3 3.5+.5:r
 V kun 187 | 0+1:r 1+2:Eb5=Seh- 3+.5:Eb5=~ 3.5+.5:F4=nen!
-R1 187 | 0+.5:~G4,B4 .5+.5:r 1+2:Ab4,Bb4 3+1:Ab4
+# bar 187 R1: A on beat 4 with no new sign in print after the A flat of beat 2. FULL SCORE: A natural (first violins, no flat in their bar).
+R1 187 | 0+.5:~G4,B4 .5+.5:r 1+2:Ab4,Bb4 3+1:A4
 D1 187 | 0+.5:D4 .5+.5:Eb4 1+2:~Eb4 3+.5:F4 3.5+.5:Eb4
 I1 187 | 0+3:r 3+1:C4
 L1 187 | 0+1:C3 1+.5:~C3 1.5+.5:r 2+1:F2,F3 3+.5:~F2,F3 3.5+.5:r
@@ -914,7 +919,8 @@ L1 211 | 0+4:Ab2,Eb3
 V kun 212 | 0+1:F#4=Oh.. 1+3:r
 R1 212 | 0+.5:r .5+.5:B3 1+2:~B3 3+.5:C4 3.5+.5:r
 D1 212 | 0+4:F#3
-L1 212 | 0+4:A2,D3
+# bar 212 L1: the low A is tied over from the A flat of bar 211 (first typed as A natural). FULL SCORE: A flat (bass clarinet).
+L1 212 | 0+4:^Ab2,D3
 V kun 213 | 0+1:C#5=Oh!. 1+3:r
 V kli 213 | 0+3:r 3+1:C#4=Wohl
 R1 213 | 0+.5:r .5+.5:B3 1+2:~B3 3+.5:~B3 3.5+.5:A#3
@@ -1082,7 +1088,8 @@ L1 247 | 0+.5:B#2 .5+.5:r 1+1@3:G#3,B3,D#4,E#4 2+1@3:G#3,B3,D#4,E#4 3+.5:G#3,B3,
 V kli 248 | 0+2:D#4=höhnt 2+1:F3=er 3+.5:r 3.5+.5:G3=nun
 R1 248 | 0+.5:r .5+.5%:B3,C4,C#4,D4 1+2:Eb4 3+.5:F3,B3 3.5+.5:r
 L1 248 | 0+1:r 1+1@3:F3,B3 2+1@3:F3,B3 3+.5:r 3.5+.5%:F3,F#3,G#3
-S1 248 | 0+3:G#2 3+.5:~G#2 3.5+.5:r
+# bar 248 S1: G with no sign in print. FULL SCORE: G natural, sign printed (bassoon 3, cellos, basses).
+S1 248 | 0+3:G2 3+.5:~G2 3.5+.5:r
 
 S 107 3 249 251
 V kli 249 | 0+1:G#3=laut 1+.5:r 1.5+.5:B3=durch 2+1:D#4=dich, 3+.5:r 3.5+.5:E#3=des
@@ -1095,7 +1102,8 @@ L1 250 | 0+1:r 1+1*4:F3,B3 2+2:r
 # bar 250 S1: the first G2 has no sign, the second a sharp; both entered as G sharp (key signature). FULL SCORE p. 158: basses and bassoons have G natural in the first half, G sharp in the second. Corrected
 S1 250 | 0+2:G2 2+2:G#2
 V kli 251 | 0+2:E3=Braut? 2+.5:E3=~ 2.5+1.5:r
-R1 251 | 0+1:~D4 1+1:D4 2+.75:~D4 2.75+.25:C#4 3+1%:Bb3,\G#3,E3,Eb3
+# bar 251 R1: G of the last triplet with no sign in print. FULL SCORE: G natural, sign printed (bassoons, clarinets, cellos).
+R1 251 | 0+1:~D4 1+1:D4 2+.75:~D4 2.75+.25:C#4 3+1%:Bb3,\G3,E3,Eb3
 L1 251 | 0+2*8:E3,Bb3 2+.5:E3,^Bb3 2.5+1.5:r
 S1 251 | 0+2:A2 2+.5:~A2 2.5+1.5:r
 
@@ -1172,6 +1180,7 @@ D1 267 | 0+3:~E4 3+1%:~E4,Eb4,D4
 L1 267 | 0+2:~F#1,F#2 2+.5:~F#1,F#2 2.5+1.5:r
 R1 268 | 0+2*12:A4,F4 2+2*12:A4,F4
 D1 268 | 0+1:r 1+3:C#4
+# ? bar 268 L1, last triplet: G sharp, G, F sharp printed; the cellos were typed as G, G natural, F sharp, so a sharp may be missing there. For another look at the full score.
 L1 268 | 0+1:C#4 1+2:A3 3+1%:G#3,G3,F#3
 V kli 269 | 0+1.5:r 1.5+.5:F3=Ha- 2+.5:A3=ha! 2.5+1:r 3.5+.5:F3=Ge-
 R1 269 | 0+2*12:A4,C#4 2+2*12:A4,C#4
@@ -1561,7 +1570,8 @@ R1 360 | 0+1:Db5 1+1:G4 2+1:r
 D1 360 | 0+1:r 1+1%:G4,G3 2+1%:G5,G4
 L1 360 | 0+3:C#4
 S1 360 | 0+2:Bb3 2+1%:A3,G3
-T1 360 | 0+1:~F3 1+1:E3 2+1:E3
+# bar 360 T1: E on beat 3 with no new sign in print after the E natural of beat 2. FULL SCORE: E flat, sign printed (bassoon 3, cellos).
+T1 360 | 0+1:~F3 1+1:E3 2+1:Eb3
 V kli 361 | 0+1:D4=heim! 1+2:r
 R1 361 | 0+.5:r .5+.5%:A4,Bb4,C5,D5 1+1.5:Eb5 2.5+.5:A4
 D1 361 | 0+1:r 1+1:G4 2+1:F#4

@@ -1773,6 +1773,7 @@ V c2c 75 | 0+3:r
 V par 75 | 0+3:r
 R1 75 | 0+1/3:C6 1/3+1/3:Db6 2/3+1/3:C6 1+1/3:Bb5 4/3+1/3:G5 5/3+1/3:C6 2+1/3:Ab5 7/3+1/3:F5 8/3+1/3:G5
 I1 75 | 0+3:C5
+# ? bar 75 L1, last note: E natural printed; the violas were typed as E flat. For another look at the full score.
 L1 75 | 0+1:Eb3 1+1:E3 2+.75:F3,D4 2.75+.25:G3,E4
 L2 75 | 0+3:C3
 M 76 2 L2 tr
@@ -1890,7 +1891,8 @@ V c2b 80 | 0+3:r
 V c2c 80 | 0+3:r
 V par 80 | 0+1:C4=schlecht: 1+1:r 2+1:r
 R1 80 | 0+1:r 1+1/3:Ab5 4/3+1/3:Bb5 5/3+1/3:Ab5 2+1/3:G5 7/3+1/3:Eb6 8/3+1/3:G5
-I1 80 | 0+2:Ab4,C5 2+1:D5
+# bar 80 I1: D on beat 3 with no sign in print. FULL SCORE: D flat, sign printed (clarinet 1).
+I1 80 | 0+2:Ab4,C5 2+1:Db5
 L1 80 | 0+1:Eb4 1+.75:Gb3 1.75+.25:Ab3 2+1:Bb3
 L2 80 | 0+3:Eb3
 M 81 0 I1 slur 81 8/3
@@ -1984,6 +1986,7 @@ V c2ab 84 | 0+3:r
 V c2b 84 | 0+3:r
 V c2c 84 | 0+3:r
 V par 84 | 0+3:r
+# ? bar 84 R1, F natural printed (and in bar 86, no sign); the first violins were typed as F flat in both bars. For another look at the full score.
 R1 84 | 0+1/3:Eb5 1/3+1/3:F5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:Db5 7/3+1/3:C5 8/3+1/3:Db5
 L1 84 | 0+1:Db4 1+1:D4 2+.75:Eb4 2.75+.25:E4
 L2 84 | 0+3:Bb3,G4

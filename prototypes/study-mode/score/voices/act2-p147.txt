@@ -499,7 +499,8 @@ V c1c 33 | 0+1:Eb5=Ich! 1+.5:Eb5=~ 1.5+1:r 2.5+.5:Bb4=Ja,
 V c2a 33 | 0+1:Eb5=~ 1+.5:Eb5=~ 1.5+1:r 2.5+.5:G5=Ja,
 V c2b 33 | 0+1:Eb5=Ich! 1+.5:Eb5=~ 1.5+1:r 2.5+.5:Db5=Ja,
 V c2c 33 | 0+1:Eb5=Ich! 1+.5:Eb5=~ 1.5+1:r 2.5+.5:Bb4=Ja,
-R1 33 | 0+.5:~G4,Bb4,Fb5 .5+1:Ab4,Cb5,F5 1.5+1:A4,Cb5,Gb5 2.5+.5:Bb4,Db5,G5
+# bar 33 R1: C of the third chord with no new sign in print. FULL SCORE: C natural, sign printed (second violins).
+R1 33 | 0+.5:~G4,Bb4,Fb5 .5+1:Ab4,Cb5,F5 1.5+1:A4,C5,Gb5 2.5+.5:Bb4,Db5,G5
 S1 33 | 0+1:D4 1+1:Eb4 2+1:E2,E3
 T1 33 | 0+2:~Eb3 2+1:x
 M 33 .5 R1 tenuto
@@ -572,6 +573,7 @@ M 38 0 S1 slur 38 2.75
 
 # bar 39
 V par 39 | 0+1:E4=spie- 1+.5:A3=len, 1.5+1:r 2.5+.5:E4=ent-
+# ? bar 39 R1, last triplet: A4; the bassoons and horn 4 were typed as B flat. For another look at the full score.
 R1 39 | 0+.75:A4,C#5,E5 .75+.25:A4,E5 1+1:C#5,G5 2+1%:G#4&E5,G4&C#5,A4&E5
 L1 39 | 0+1%:E4,G4,A3 1+1:r 2+1:r
 M 39 0 U >

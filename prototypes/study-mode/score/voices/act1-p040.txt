@@ -1816,6 +1816,7 @@ M 177 2 U !
 M 177 3.5 L !
 V gur 177 | 0+1:Db4=geht! 1+1:r 2+.25:r 2.25+.25:A3=Ver- 2.5+1:A3=säumt 3.5+.5:A3=den
 V par 177 | 0+4:r
+# ? bar 177 R1, last triplet: G sharp, G, F sharp printed; the oboes were typed as G, F sharp, F. For another look at the full score.
 R1 177 | 0+1:A3,C#4 1+2:A3 3+1/3:G#3 10/3+1/3:G3 11/3+1/3:F#3
 L1 177 | 0+.5:C#3,E3 .5+1:C#3,E3 1.5+1:C#3,E3 2.5+1:C#3,E3 3.5+.5:C#3,E3
 S1 177 | 0+4:G2
@@ -2071,6 +2072,7 @@ M 204 3.75 L !
 V gur 204 | 0+1:r 1+.5:r 1.5+.25:r 1.75+.25:G#3=Wer 2+1:G#3=gab 3+.75:A3=dir 3.75+.25:A#3=den
 V par 204 | 0+1:C#4=heim. 1+1:r 2+2:r
 R1 204 | 0+1:F#3,A#3,C#4 1+.75:~F#3,A#3,C#4 1.75+.25:G#3,D#4 2+.75:D#4 2.75+.25:E4 3+1:E4
+# ? bar 204 D1, beat 4: A natural printed; the second violins were typed as A sharp. For another look at the full score.
 D1 204 | 0+2:r 2+1:G#3 3+.75:A3 3.75+.25:A#3
 L1 204 | 0+1:r 1+.75:r 1.75+.25:E#3 2+.75:E#3 2.75+.25:E3 3+1:E3
 S1 204 | 0+1:F#2 1+.75:~F#2 1.75+.25:B2 2+.75:B2 2.75+.25:B#2 3+.75:B#2 3.75+.25:C#3
@@ -2577,6 +2579,7 @@ M 242 3.75 L !
 V gur 242 | 0+4:r
 V par 242 | 0+.75:F4=Wild .75+.25:Bb3=und 1+.75:Bb3=gros- 1.75+.25:B3=se 2+.75:B3=Män- 2.75+.25:C4=ner... 3+1:r
 V kun 242 | 0+2:r 2+1:r 3+.5:F5=Ja! 3.5+.5:r
+# ? bar 242 R1, second chord pair: F sharp printed; the violas were typed as F. For another look at the full score.
 R1 242 | 0+.75:A3,Eb4,F4 .75+.25:D4,F4,Bb4 1+.75:D4,F4,Bb4 1.75+.25:D#4,F#4,B4 2+.75:E4,G4,B4 2.75+.25:E4,Bb4,C5 3+.75:Eb4,A4,C5 3.75+.25:A3,Eb4,F4
 L1 242 | 0+.75:Cb2,Cb3 .75+.25:Bb2 1+.75:A2 1.75+.25:Ab2 2+.75:G2 2.75+.25:Gb2 3+.75:F1,F2 3.75+.25:Cb2,Cb3
 # ---- page 52, system 1
@@ -2610,7 +2613,8 @@ M 245 3.5 L1 wedge
 V gur 245 | 0+4:r
 V par 245 | 0+4:r
 V kun 245 | 0+2:Gb5=Al- 2+.5:Gb4=le. 2.5+.5:r 3+1:r
-R1 245 | 0+.75:Eb4,Cb5,Eb5 .75+.25:Gb4,Eb5 1+1:Cb5,Gb5 2+1/3:Gb4,Eb5 7/3+1/3:Eb4,Cb5 8/3+1/3:Gb4,Eb5 3+.5:Cb5,Fb5,A5 3.5+.5:C5,Eb5,Gb5
+# bar 245 R1: the chord on beat 4 has no flat before A in print. FULL SCORE: A flat, sign printed (oboe 1, clarinet 1, first violins).
+R1 245 | 0+.75:Eb4,Cb5,Eb5 .75+.25:Gb4,Eb5 1+1:Cb5,Gb5 2+1/3:Gb4,Eb5 7/3+1/3:Eb4,Cb5 8/3+1/3:Gb4,Eb5 3+.5:Cb5,Fb5,Ab5 3.5+.5:C5,Eb5,Gb5
 L1 245 | 0+1:Gb2,Gb3 1+1:Eb2,Eb3 2+1:Cb2,Cb3 3+.5:Gb1,Gb2 3.5+.5:Ab1,Ab2
 M 246 0 R1 wedge-3.5
 M 246 0 L1 wedge-3.5
@@ -3373,7 +3377,8 @@ L1 319 | 0+2~2:F#2&A2,C3 2+2~2:F#2&A2,C3
 M 320 2 U !
 M 320 2 L !
 V kun 320 | 0+4:r
-R1 320 | 0+2:Eb3 2+2:E#3
+# bar 320 R1: first E with no sign in print. FULL SCORE: E natural, sign printed (violas).
+R1 320 | 0+2:E3 2+2:E#3
 L1 320 | 0+2~2:F#2&A2,C3 2+2~2:F2&A2,C3
 # bar 321: the second pair of repeated notes in the left hand is printed with dotted half notes although it starts on the third beat; entered as half notes. The same in bars 323 (first pair) and 325
 M 321 0 U p
@@ -3410,7 +3415,8 @@ W 325 0 Wieder zurückhaltend.
 M 325 0 U (B-Cl.)
 M 325 0 R1 slur 325 3.5
 V kun 325 | 0+2:r 2+1:r 3+.5:C4=Macht- 3.5+.25:B3=lo- 3.75+.25:B3=se
-R1 325 | 0+.5:D3 .5+.5:Eb3 1+.5:F3 1.5+.5:G#3 2+.5:~G#3 2.5+.5:A3 3+.5:C4 3.5+.5:B3
+# bar 325 R1: E with no sign in print. FULL SCORE: E natural, sign printed (bass clarinet).
+R1 325 | 0+.5:D3 .5+.5:E3 1+.5:F3 1.5+.5:G#3 2+.5:~G#3 2.5+.5:A3 3+.5:C4 3.5+.5:B3
 D1 325 | 0+2:D3 2+2:F3
 L1 325 | 0+.25:~F2,A2 .25+.25:A2 .5+.25:F2 .75+.25:A2 1+.25:F2 1.25+.25:A2 1.5+.25:F2 1.75+.25:A2 2+2~2:D2,D3
 # ---- page 55, system 5
