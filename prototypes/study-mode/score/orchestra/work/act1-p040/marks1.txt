@@ -1,0 +1,69 @@
+tempo 1 Lebhaft und schnell.
+tempo 23 Ein wenig mässiger im Zeitmaass.
+tempo 32 Wieder schneller.
+tempo 58 Etwas langsamer.
+tempo 63 Mässig, (nicht schleppen!)
+tempo 107 acceler.
+tempo 108 Wieder schneller.
+tempo 112 Zurückhaltend.
+tempo 114 Wieder mässig.
+tempo 133 Beschleunigend.
+tempo 134 Schnell.
+tempo 136 (Zurückhaltend.)
+tempo 139 Mässig.
+tempo 151 Ruhig.
+tempo 175 Mässig.
+tempo 179 Allmählich etwas zurückhaltend.
+tempo 184 Ziemlich langsam.
+tempo 192 Sehr langsam.
+tempo 201 Etwas belebter.
+tempo 211 poco rallent.
+tempo 212 Mässig.
+tempo 217 Lebhaft.
+tempo 225 Heftig.
+tempo 226 (Zurückhaltend.)
+tempo 227 Mässig belebt.
+tempo 251 Etwas gedehnt.
+tempo 258 (Heftig.)
+tempo 261 Schnell.
+tempo 266 Sehr schnell.
+tempo 275 Immer langsamer.
+tempo 278 Sehr langsam.
+tempo 290 Bewegt.
+tempo 295 rallent.
+tempo 296 Mässig langsam.
+tempo 303 rallent.
+tempo 304 Noch etwas langsamer.
+tempo 316 accel.
+tempo 317 Lebhaft.
+tempo 321 Zurückhaltend.
+tempo 323 Etwas beschleunigend.
+tempo 325 Wieder zurückhaltend u. immer langsamer.
+words vn1 vn2 va | 135 pizz.
+words eh hn3 | 137 ausdrucksvoll
+words ob1 cl1 hn1 vn1 | 139 ausdrucksvoll
+words vn1 | 144 ausdrucksvoll
+words hn1 hn2 hn3 hn4 | 187 gedämpft
+words vn2 | 187 sehr zart
+words cb | 188 pizz.
+words va | 219 pizz.
+words va | 220 Bogen
+words cb | 237 pizz.
+words vn2 | 248 pizz.
+words vn2 va vc cb | 260 pizz.
+words vn2 va vc cb | 261 Bogen
+words vn1 vn2 va vc cb | 265 pizz.
+words cb | 273 Bogen
+words bcl | 277 ausdrucksvoll
+words hn1 | 284 zart
+words ob1 | 298 zart
+words cl1 cl2 | 298 weich
+words vn1 vn2 | 300 weich
+words hn1 hn2 | 302 sehr zart
+words vn1 | 304 pizz.
+words va | 308 mit Dämpfer
+words vc | 312 mit Dämpfer
+words va | 317 ohne Dämpfer
+words vc cb | 317 ohne Dämpfer
+words vc.a vc.b | 321 pizz.
+words vc.a vc.b | 323 Bogen
