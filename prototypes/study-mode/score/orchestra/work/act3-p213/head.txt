@@ -1,0 +1,12 @@
+# Parsifal, Act III, act3-p213: Parsifal's return, Gurnemanz's story, the anointing, 321 bars, the orchestra
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen03wagn, images 40 (from its fourth bar) ff. (page table in ORCHESTRA.md).
+# One reader, 2026-12-31, not second-read yet. No slurs, no grace notes.
+# Bar 223 exists only in the vocal score; it is empty here.
+# ? bar 30, violin 2 (upper staff): G sharp is printed at the last sixteenths, everyone else and the piano have G natural; entered as G natural.
+# Bar 49, violin 2: the second D has no natural after D sharp; entered as D natural (as the vocal score's data).
+# Bar 89, clarinet 1: G has no natural (the key has G sharp); entered as G natural, like the flute's F.
+# Bars 115-117: the two lines are printed one staff too low (violin 2 and violas); ties into bar 118 and the clef show they belong to violins 1 and 2.
+# Bar 132, violin 1, third beat: entered as a double-dotted eighth and a 32nd, as in the vocal score.
+# Bars 209-216 and 219-220, clarinets: labelled "(A)", but the key signature and the harmony are those of the B flat clarinet; entered so.
+# ? bar 219, clarinet 2, first note: E printed, by the pattern of the bar before perhaps F. Clarinet 1, last beat: E flat printed (sounds D flat), the vocal score's data has D.
+# ? bar 318, clarinet 1: A with a natural sign (sounds F sharp); the vocal score prints F natural.
