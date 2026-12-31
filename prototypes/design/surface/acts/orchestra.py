@@ -48,6 +48,14 @@ def wide(m):  # a player in 3/4 while the bar is in 9/8: two in the time of thre
         t.find('actual-notes').text = '2'; t.find('normal-notes').text = '3'
         for q in n.iter('tuplet-actual'): q.find('tuplet-number').text = '2'
         for q in n.iter('tuplet-normal'): q.find('tuplet-number').text = '3'
+def once(m):  # a tremolo written out in 32nds carries its sign on every note in the source; in print the first one holds for the bar
+    seen = {}
+    for n in m.findall('note'):
+        if n.find('pitch') is None: continue
+        at = (n.findtext('voice'), n.findtext('pitch/step'), n.findtext('pitch/octave')); a = n.find('accidental'); alter = n.findtext('pitch/alter') or '0'
+        if a is None: continue
+        if n.findtext('type') == '32nd' and seen.get(at) == alter: n.remove(a)
+        seen[at] = alter
 def tails(m):  # the quick notes that end a trill (64ths): the exporter leaves them unbeamed
     run = []
     for n in m.findall('note') + [None]:
@@ -102,7 +110,7 @@ for p, name, _ in build.NAMES:
     s = E.SubElement(pl, 'score-part', id=p); E.SubElement(s, 'part-name').text = name
     musicxml.part(root, p, True); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
     for i, m in enumerate(ms):
-        five(m); tails(m); wide(m)
+        five(m); tails(m); wide(m); once(m)
         for x in m.iter('mfp'): x.tag = 'other-dynamics'; x.text = 'mfp'
         for a in m.findall('attributes'):
             for k in a.findall('key'): a.remove(k)
