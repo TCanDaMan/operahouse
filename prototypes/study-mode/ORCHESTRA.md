@@ -122,3 +122,11 @@ Stage players there: stp (6 trumpets in F), stb1 and stb2 (6 trombones), drum (s
 ## Pages of act1-p068 (vol. 1, image = bars)
 
 249 (last two bars) = 1-2; 250 = 3-5; 251 = 6-8; 252 = 9-17; 253 = 18-27; 254 = 28-35; 255 = 36-42; 256 = 43-49; 257 = 50-57; 258 = 58-61; 259 = 62-64; 260 = 65-69; 261 = 70-77; 262 = 78-83; 263 = 84-87; 264 = 88-92; 265 = 93-95; 266 = 96-101; 267 = 102-104; 268 = 105-107; 269 = 108-110; 270 = 111-113; 271 = 114-115; 272 = 116-117; 273 = 118-119; 274 = 120-122; 275 = 123-125; 276 = 126-128; 277 = 129-135; 278 = 136-139; 279 = 140-143; 280 = 144-154; 281 = 155-159; 282 = 160-164; 283 = 165-180; 284 (first four bars) = 181-184, then the Grail scene.
+
+## Pages of act2-p163 (vol. 2, image = bars)
+
+191 (last bar) = 1; 192 = 2-10; 193 = 11-19; 194 = 20-22; 195 = 23-27; 196 = 28-36; 197 = 37-46; 198 = 47-55; 199 = 56-65; 200 = 66-75; 201 = 76-84; 202 = 85-90; 203 = 91-98; 204 = 99-103; 205 = 104-105; 206 = 106-108; 207 = 109-112; 208 = 113-115; 209 = 116-121; 210 = 122-129; 211 = 130-133; 212 = 134-138; 213 = 139-145; 214 = 146-149; 215 = 150-158; 216 = 159-166; 217 = 167-170; 218 = 171-178; 219 = 179-182; 220 = 183-185; 221 = 186-192; 222 = 193-198; sideways pairs: 223/224 = 199-205; 225/226 = 206-211; 227/228 = 212-217; upright again: 229 = 218-220; 230 = 221-223; 231 = 224-226; 232 = 227-229; 233 (first bar) = 230, then act2-p175.
+
+Rehearsal numbers: 175 at bar 22; 176 at 39; 177 at 85; 178 at 109; 179 at 130; 180 at 151; 181 at 162; 182 at 172; 183 at 198; 184 at 218; 185 at bar 1 of act2-p175.
+
+This stretch brought two additions to the format. A bar of 9/8 is written `4.5` in sections.txt. A player who is printed in 3/4 inside a 9/8 bar gets `[3/4]` in the line's head (`vc [3/4]@179 | ...`): the bar then adds up to 3 quarters and is stretched to the full 9/8. The work folder's expand.py adds shorthand for typing: `n D` = dotted eighth and sixteenth, `n*9` = nine eighths, `n*4/16`, and `a4%c5*6` = the two notes in turn as 32nds, six times (a printed two-note tremolo).

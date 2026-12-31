@@ -1,0 +1,16 @@
+# Parsifal, Act II, act2-p163 (Kundry's story, the kiss, "Amfortas! Die Wunde!"), 230 bars: the orchestra.
+# Source: 1906 Schott study score, plate 27200b, archive.org parsifaleinbhnen02wagn, images 191 (last bar) to 233 (first bar; rehearsal 185 there begins act2-p175).
+# Typed 2026-12-31 by one reader; not second-read yet. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Horn 4 in the old bass clef (bars 172-175, 198-200) is entered an octave higher than printed, to sound right.
+# In the 9/8 bars some players are printed in 3/4: their lines carry [3/4].
+# Two-note tremolos (bars 179-186, 189-190) are written out as alternating 32nds.
+# Not in the data (no way to write them): grace notes, in bars 105 (violins 2, violas), 183-186 (violins 2, violas), 207 (violins 1).
+# ? 59 cellos: D2 as printed; the vocal score's piano has E.
+# ? 62 cellos: B flat, tied over from bar 61; the vocal score's piano has B natural.
+# ? 89 basses: the loudness sign is cut off at the edge of the page.
+# ? 150 english horn: printed with one sharp where the key wants one flat; the last small note entered as B natural.
+# ? 209 violas: faint print.
+# ? 212 trumpets 1, 2: the page says "in Es", but the notes tied over from bar 211 (in F) only fit the chord in F; entered in F.
+# ? 222 english horn: C sharp; the sign is printed faintly and could be read as a natural.
+# ? 226 flute 2: f where every other player has fp.
+# The full score cancels the two flats at bar 158, the vocal score later.
