@@ -1,0 +1,2897 @@
+{
+ "status": "draft, not reviewed",
+ "older_checked": false,
+ "poem_checked": false,
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 22-39 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "statements": [
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hm! Schuf sie euch Schaden je?",
+   "english": "Hm! Did she ever do you harm?",
+   "words": [
+    [
+     "Schuf",
+     "created, caused"
+    ],
+    [
+     "sie",
+     "she (Kundry)"
+    ],
+    [
+     "euch",
+     "(to) you, several people"
+    ],
+    [
+     "Schaden",
+     "harm, damage"
+    ],
+    [
+     "je",
+     "ever"
+    ]
+   ],
+   "notes": [
+    "schaden"
+   ]
+  },
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wann alles rathlos steht, wie kämpfenden Brüdern in fernste Länder Kunde sei zu entsenden, und kaum ihr nur wisst, wohin?",
+   "english": "When all stand at a loss how word is to be sent to brothers fighting in the farthest lands, and you hardly even know where to?",
+   "words": [
+    [
+     "Wann",
+     "when"
+    ],
+    [
+     "alles rathlos steht",
+     "everyone stands at a loss, without counsel"
+    ],
+    [
+     "wie",
+     "how"
+    ],
+    [
+     "kämpfenden Brüdern",
+     "to fighting brothers"
+    ],
+    [
+     "in fernste Länder",
+     "into the farthest lands"
+    ],
+    [
+     "Kunde",
+     "word, news"
+    ],
+    [
+     "sei zu entsenden",
+     "is to be sent out"
+    ],
+    [
+     "kaum … nur",
+     "hardly even"
+    ],
+    [
+     "ihr … wisst",
+     "you know"
+    ],
+    [
+     "wohin",
+     "where to"
+    ]
+   ],
+   "notes": [
+    "kunde",
+    "rathlos"
+   ]
+  },
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "wer, ehe ihr euch nur besinnt, stürmt und fliegt dahin und zurück, der Botschaft pflegend mit Treu' und Glück?",
+   "english": "who, before you have even collected your thoughts, storms and flies there and back, tending the message with loyalty and good fortune?",
+   "words": [
+    [
+     "wer",
+     "who"
+    ],
+    [
+     "ehe",
+     "before"
+    ],
+    [
+     "ihr euch nur besinnt",
+     "you even collect your thoughts"
+    ],
+    [
+     "stürmt",
+     "storms, rushes"
+    ],
+    [
+     "fliegt",
+     "flies"
+    ],
+    [
+     "dahin und zurück",
+     "there and back"
+    ],
+    [
+     "der Botschaft pflegend",
+     "taking care of the message (pflegen takes the \"of\" form)"
+    ],
+    [
+     "mit Treu'",
+     "with loyalty"
+    ],
+    [
+     "Glück",
+     "good fortune, success"
+    ]
+   ],
+   "notes": [
+    "treue"
+   ]
+  },
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ihr nährt sie nicht, sie naht euch nie, nichts hat sie mit euch gemein;",
+   "english": "You do not feed her, she never comes near you, she has nothing in common with you;",
+   "words": [
+    [
+     "Ihr nährt sie nicht",
+     "you do not feed her"
+    ],
+    [
+     "sie naht euch nie",
+     "she never comes near you"
+    ],
+    [
+     "nichts hat sie … gemein",
+     "she has nothing in common"
+    ],
+    [
+     "mit euch",
+     "with you"
+    ]
+   ],
+   "notes": [
+    "naehrt-naht"
+   ]
+  },
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "doch, wann's in Gefahr der Hilfe gilt, der Eifer führt sie schier durch die Luft, die nie euch dann zum Danke ruft.",
+   "english": "yet when in danger it is a matter of help, zeal all but carries her through the air, she who then never calls on you for thanks.",
+   "words": [
+    [
+     "doch",
+     "yet"
+    ],
+    [
+     "wann's … der Hilfe gilt",
+     "when it is a matter of help"
+    ],
+    [
+     "in Gefahr",
+     "in danger"
+    ],
+    [
+     "der Eifer",
+     "zeal, eagerness"
+    ],
+    [
+     "führt sie",
+     "carries, leads her"
+    ],
+    [
+     "schier",
+     "almost, all but"
+    ],
+    [
+     "durch die Luft",
+     "through the air"
+    ],
+    [
+     "die",
+     "(she) who"
+    ],
+    [
+     "nie … dann",
+     "then never"
+    ],
+    [
+     "euch … zum Danke ruft",
+     "calls you to thanks"
+    ]
+   ],
+   "notes": [
+    "schier",
+    "kundry-dank"
+   ]
+  },
+  {
+   "passage": "Has she ever harmed you?",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ich wähne, ist diess Schaden, so thät' er euch gut gerathen.",
+   "english": "I fancy, if this is harm, then it turned out well for you.",
+   "words": [
+    [
+     "Ich wähne",
+     "I fancy, suppose"
+    ],
+    [
+     "ist diess Schaden",
+     "if this is harm"
+    ],
+    [
+     "so",
+     "then"
+    ],
+    [
+     "thät' … gerathen",
+     "did turn out, or would turn out"
+    ],
+    [
+     "er",
+     "it (der Schaden, the harm)"
+    ],
+    [
+     "euch gut",
+     "well for you"
+    ]
+   ],
+   "notes": [
+    "waehnen",
+    "schaden",
+    "thaet"
+   ]
+  },
+  {
+   "passage": "The squires' suspicion",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "Doch hasst sie uns;",
+   "english": "But she hates us;",
+   "words": [
+    [
+     "Doch",
+     "but, all the same"
+    ],
+    [
+     "hasst sie uns",
+     "she hates us"
+    ]
+   ]
+  },
+  {
+   "passage": "The squires' suspicion",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "sieh' nur, wie hämisch dort nach uns sie blickt!",
+   "english": "just see how spitefully she looks over at us there!",
+   "words": [
+    [
+     "sieh' nur",
+     "just look"
+    ],
+    [
+     "wie hämisch",
+     "how spitefully, with malicious pleasure"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "nach uns … blickt",
+     "looks towards us"
+    ],
+    [
+     "sie",
+     "she"
+    ]
+   ],
+   "notes": [
+    "haemisch"
+   ]
+  },
+  {
+   "passage": "The squires' suspicion",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "4th squire (tenor)",
+   "german": "Eine Heidin ist's, ein Zauberweib.",
+   "english": "She is a heathen, a sorceress.",
+   "words": [
+    [
+     "Eine Heidin",
+     "a heathen woman"
+    ],
+    [
+     "ist's",
+     "it is, she is"
+    ],
+    [
+     "ein Zauberweib",
+     "a magic-woman, sorceress"
+    ]
+   ],
+   "notes": [
+    "heidin",
+    "weib"
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ja, eine Verwünschte mag sie sein.",
+   "english": "Yes, she may be one under a curse.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "eine Verwünschte",
+     "a woman cursed, under a spell"
+    ],
+    [
+     "mag sie sein",
+     "she may be"
+    ]
+   ],
+   "notes": [
+    "verwuenscht"
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hier lebt sie heut', vielleicht erneut, zu büssen Schuld aus früh'rem Leben, die dorten ihr noch nicht vergeben.",
+   "english": "Here she lives today, perhaps renewed, to atone for guilt from an earlier life that has not yet been forgiven her there.",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "lebt sie",
+     "she lives"
+    ],
+    [
+     "heut'",
+     "today, now"
+    ],
+    [
+     "vielleicht erneut",
+     "perhaps renewed, perhaps once more"
+    ],
+    [
+     "zu büssen",
+     "to atone for"
+    ],
+    [
+     "Schuld",
+     "guilt, debt"
+    ],
+    [
+     "aus früh'rem Leben",
+     "from earlier life"
+    ],
+    [
+     "die",
+     "which"
+    ],
+    [
+     "dorten",
+     "there, yonder"
+    ],
+    [
+     "ihr noch nicht vergeben",
+     "not yet forgiven her (\"is\" is left out)"
+    ]
+   ],
+   "notes": [
+    "frueheres-leben",
+    "buessen",
+    "dorten"
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Uebt sie nun Buss' in solchen Thaten, die uns Ritterschaft zum Heil gerathen, gut thut sie dann und recht sicherlich, dienet uns und hilft auch sich.",
+   "english": "If she now does penance in such deeds as turn out for the good of us, the knighthood, then she does well, and surely right; she serves us and helps herself too.",
+   "words": [
+    [
+     "Uebt sie nun Buss'",
+     "if she now practises penance"
+    ],
+    [
+     "in solchen Thaten",
+     "in such deeds"
+    ],
+    [
+     "die … zum Heil gerathen",
+     "which turn out for the well-being, the salvation"
+    ],
+    [
+     "uns Ritterschaft",
+     "of us, the knighthood"
+    ],
+    [
+     "gut thut sie dann",
+     "then she does well"
+    ],
+    [
+     "recht sicherlich",
+     "rightly, surely; or quite surely"
+    ],
+    [
+     "dienet uns",
+     "(she) serves us"
+    ],
+    [
+     "hilft auch sich",
+     "helps herself too"
+    ]
+   ],
+   "notes": [
+    "buessen",
+    "heil",
+    "recht-sicherlich"
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "So ist's wohl auch jen' ihre Schuld, die uns so manche Noth gebracht?",
+   "english": "Then is it perhaps also that guilt of hers that has brought us so much distress?",
+   "words": [
+    [
+     "So",
+     "so, then"
+    ],
+    [
+     "ist's wohl auch",
+     "is it perhaps also"
+    ],
+    [
+     "jen' ihre Schuld",
+     "that guilt, that fault of hers"
+    ],
+    [
+     "die uns … gebracht",
+     "which has brought us"
+    ],
+    [
+     "so manche Noth",
+     "so many a distress, need"
+    ]
+   ],
+   "notes": [
+    "schuld"
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ja, wann oft lange sie uns ferne blieb, dann brach ein Unglück wohl herein.",
+   "english": "Yes, whenever she stayed far from us for long, as she often did, then some misfortune would break in on us.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "wann oft lange",
+     "when, often, for a long time"
+    ],
+    [
+     "sie uns ferne blieb",
+     "she stayed far from us"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "brach … herein",
+     "broke in"
+    ],
+    [
+     "ein Unglück",
+     "a misfortune"
+    ],
+    [
+     "wohl",
+     "indeed, as a rule"
+    ]
+   ]
+  },
+  {
+   "passage": "Kundry and her penance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Und lang' schon kenn' ich sie; doch Titurel kennt sie noch länger.",
+   "english": "And I have known her long already; but Titurel has known her longer still.",
+   "words": [
+    [
+     "Und",
+     "and"
+    ],
+    [
+     "lang' schon",
+     "for a long time already"
+    ],
+    [
+     "kenn' ich sie",
+     "I (have) know(n) her"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "Titurel",
+     "Amfortas's father, the first Grail king"
+    ],
+    [
+     "kennt sie noch länger",
+     "has known her longer still"
+    ]
+   ],
+   "notes": [
+    "titurel"
+   ]
+  },
+  {
+   "passage": "How Kundry was found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Der fand, als er die Burg dort baute, sie schlafend hier im Waldgestrüpp', erstarrt, leblos, wie todt.",
+   "english": "He, when he was building the castle there, found her asleep here in the forest undergrowth, rigid, lifeless, as if dead.",
+   "words": [
+    [
+     "Der",
+     "he (Titurel), stressed"
+    ],
+    [
+     "fand … sie",
+     "found her"
+    ],
+    [
+     "als er die Burg dort baute",
+     "when he built the castle there"
+    ],
+    [
+     "schlafend",
+     "sleeping"
+    ],
+    [
+     "hier im Waldgestrüpp'",
+     "here in the forest undergrowth"
+    ],
+    [
+     "erstarrt",
+     "gone stiff, rigid"
+    ],
+    [
+     "leblos",
+     "lifeless"
+    ],
+    [
+     "wie todt",
+     "as if dead"
+    ]
+   ],
+   "notes": [
+    "kundry-schlaf"
+   ]
+  },
+  {
+   "passage": "How Kundry was found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So fand ich selbst sie letztlich wieder, als uns das Unheil kaum gescheh'n, das jener Böse über den Bergen so schmählich über uns gebracht.",
+   "english": "So I myself found her again of late, when the disaster had hardly befallen us which that evil one beyond the mountains so shamefully brought upon us.",
+   "words": [
+    [
+     "So",
+     "so, in this state"
+    ],
+    [
+     "fand ich selbst sie … wieder",
+     "I myself found her again"
+    ],
+    [
+     "letztlich",
+     "lately, the last time"
+    ],
+    [
+     "als uns das Unheil kaum gescheh'n",
+     "when the disaster had hardly happened to us"
+    ],
+    [
+     "das",
+     "which"
+    ],
+    [
+     "jener Böse",
+     "that evil man"
+    ],
+    [
+     "über den Bergen",
+     "beyond the mountains"
+    ],
+    [
+     "so schmählich",
+     "so shamefully"
+    ],
+    [
+     "über uns gebracht",
+     "brought over us"
+    ]
+   ],
+   "notes": [
+    "unheil",
+    "letztlich",
+    "klingsor"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "He! Du!",
+   "english": "Hey! You!",
+   "words": [
+    [
+     "He",
+     "hey"
+    ],
+    [
+     "Du",
+     "you, to one person, and here rough"
+    ]
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hör' mich und sag': wo schweiftest damals du umher, als unser Herr den Speer verlor?",
+   "english": "Hear me and say: where were you roaming about at the time when our lord lost the spear?",
+   "words": [
+    [
+     "Hör' mich",
+     "hear me"
+    ],
+    [
+     "sag'",
+     "say"
+    ],
+    [
+     "wo",
+     "where"
+    ],
+    [
+     "schweiftest … umher",
+     "(you) roamed about"
+    ],
+    [
+     "damals",
+     "then, at that time"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "unser Herr",
+     "our lord (Amfortas)"
+    ],
+    [
+     "den Speer",
+     "the spear"
+    ],
+    [
+     "verlor",
+     "lost"
+    ]
+   ],
+   "notes": [
+    "speer"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Warum halfest du damals nicht?",
+   "english": "Why did you not help then?",
+   "words": [
+    [
+     "Warum",
+     "why"
+    ],
+    [
+     "halfest du … nicht",
+     "did you not help"
+    ],
+    [
+     "damals",
+     "then, at that time"
+    ]
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich helfe nie.",
+   "english": "I never help.",
+   "words": [
+    [
+     "Ich helfe",
+     "I help"
+    ],
+    [
+     "nie",
+     "never"
+    ]
+   ],
+   "notes": [
+    "kundry-hilft-nie"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "4th squire (tenor)",
+   "german": "Sie sagt's da selbst.",
+   "english": "There, she says it herself.",
+   "words": [
+    [
+     "Sie sagt's",
+     "she says it"
+    ],
+    [
+     "da",
+     "there"
+    ],
+    [
+     "selbst",
+     "herself"
+    ]
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "Ist sie so treu, so kühn in Wehr, so sende sie nach dem verlor'nen Speer!",
+   "english": "If she is so loyal, so bold in arms, then send her after the lost spear!",
+   "words": [
+    [
+     "Ist sie",
+     "is she, if she is"
+    ],
+    [
+     "so treu",
+     "so loyal"
+    ],
+    [
+     "so kühn",
+     "so bold"
+    ],
+    [
+     "in Wehr",
+     "in defence, in arms"
+    ],
+    [
+     "so sende sie",
+     "then send her"
+    ],
+    [
+     "nach dem verlor'nen Speer",
+     "after the lost spear"
+    ]
+   ],
+   "notes": [
+    "treue",
+    "wehr"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das ist ein And'res, Jedem ist's verwehrt.",
+   "english": "That is another matter; it is forbidden to everyone.",
+   "words": [
+    [
+     "Das ist ein And'res",
+     "that is something else"
+    ],
+    [
+     "Jedem",
+     "to each, to everyone"
+    ],
+    [
+     "ist's verwehrt",
+     "it is denied, barred"
+    ]
+   ],
+   "notes": [
+    "wehr"
+   ]
+  },
+  {
+   "passage": "The holy spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Oh, wundenwundervoller heiliger Speer!",
+   "english": "O holy spear, wondrous in wounds!",
+   "words": [
+    [
+     "Oh",
+     "O"
+    ],
+    [
+     "wundenwundervoller",
+     "wound-wonderful, full of the wonder of wounds"
+    ],
+    [
+     "heiliger Speer",
+     "holy spear"
+    ]
+   ],
+   "notes": [
+    "wunden",
+    "speer"
+   ]
+  },
+  {
+   "passage": "The holy spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dich sah ich schwingen von unheiligster Hand!",
+   "english": "I saw you wielded by the unholiest hand!",
+   "words": [
+    [
+     "Dich",
+     "you (the spear)"
+    ],
+    [
+     "sah ich",
+     "I saw"
+    ],
+    [
+     "schwingen",
+     "swing, wield, brandish"
+    ],
+    [
+     "von unheiligster Hand",
+     "by the most unholy hand"
+    ]
+   ],
+   "notes": [
+    "schwingen"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Mit ihm bewehrt, Amfortas, Allzukühner, wer mochte dir es wehren, den Zaub'rer zu beheeren?",
+   "english": "Armed with it, Amfortas, all too bold, who could have kept you from falling upon the sorcerer?",
+   "words": [
+    [
+     "Mit ihm bewehrt",
+     "armed with it"
+    ],
+    [
+     "Allzukühner",
+     "(you) all too bold one"
+    ],
+    [
+     "wer mochte",
+     "who could, who would have wished to"
+    ],
+    [
+     "dir es wehren",
+     "forbid it to you, hinder you"
+    ],
+    [
+     "den Zaub'rer",
+     "the sorcerer"
+    ],
+    [
+     "zu beheeren",
+     "to ravage, overrun with force"
+    ]
+   ],
+   "notes": [
+    "wehr",
+    "beheeren",
+    "klingsor"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Schon nah' dem Schloss wird uns der Held entrückt:",
+   "english": "Already near the castle the hero is carried off from us:",
+   "words": [
+    [
+     "Schon",
+     "already"
+    ],
+    [
+     "nah' dem Schloss",
+     "near the castle (Klingsor's)"
+    ],
+    [
+     "wird uns … entrückt",
+     "is carried off from us"
+    ],
+    [
+     "der Held",
+     "the hero (Amfortas)"
+    ]
+   ],
+   "notes": [
+    "entrueckt"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "ein furchtbar schönes Weib hat ihn entzückt;",
+   "english": "a fearfully beautiful woman has enraptured him;",
+   "words": [
+    [
+     "ein … Weib",
+     "a woman"
+    ],
+    [
+     "furchtbar schönes",
+     "fearfully, terribly beautiful"
+    ],
+    [
+     "hat ihn entzückt",
+     "has enraptured him"
+    ]
+   ],
+   "notes": [
+    "entrueckt",
+    "furchtbar",
+    "weib"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "in seinen Armen liegt er trunken, der Speer ist ihm entsunken;",
+   "english": "in her arms he lies drunken, the spear has sunk from his grasp;",
+   "words": [
+    [
+     "in seinen Armen",
+     "in its arms: das Weib is neuter, so her arms"
+    ],
+    [
+     "liegt er",
+     "he lies"
+    ],
+    [
+     "trunken",
+     "drunken, intoxicated"
+    ],
+    [
+     "der Speer",
+     "the spear"
+    ],
+    [
+     "ist ihm entsunken",
+     "has sunk away from him"
+    ]
+   ],
+   "notes": [
+    "seinen-armen"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "ein Todesschrei! ich stürm' herbei:",
+   "english": "a cry of death! I rush up:",
+   "words": [
+    [
+     "ein Todesschrei",
+     "a death-cry"
+    ],
+    [
+     "ich stürm' herbei",
+     "I storm up, rush to the spot"
+    ]
+   ],
+   "notes": [
+    "gegenwart"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "von dannen Klingsor lachend schwand, den heil'gen Speer hatt' er entwandt.",
+   "english": "away Klingsor vanished laughing; he had stolen the holy spear.",
+   "words": [
+    [
+     "von dannen",
+     "away from there"
+    ],
+    [
+     "lachend",
+     "laughing"
+    ],
+    [
+     "schwand",
+     "vanished"
+    ],
+    [
+     "den heil'gen Speer",
+     "the holy spear"
+    ],
+    [
+     "hatt' er entwandt",
+     "he had stolen, wrested away"
+    ]
+   ],
+   "notes": [
+    "klingsor",
+    "entwandt"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Des König's Flucht gab kämpfend ich Geleite;",
+   "english": "Fighting, I covered the King's flight;",
+   "words": [
+    [
+     "Des König's Flucht",
+     "(to) the King's flight"
+    ],
+    [
+     "gab … ich Geleite",
+     "I gave escort"
+    ],
+    [
+     "kämpfend",
+     "fighting"
+    ]
+   ],
+   "notes": [
+    "geleite"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "doch eine Wunde brannt' ihm in der Seite:",
+   "english": "but a wound burned in his side:",
+   "words": [
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "eine Wunde",
+     "a wound"
+    ],
+    [
+     "brannt' ihm",
+     "burned (in) him"
+    ],
+    [
+     "in der Seite",
+     "in the side"
+    ]
+   ],
+   "notes": [
+    "seite"
+   ]
+  },
+  {
+   "passage": "How the spear was lost",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "die Wunde ist's, die nie sich schliessen will.",
+   "english": "that is the wound that will never close.",
+   "words": [
+    [
+     "die Wunde ist's",
+     "it is the wound"
+    ],
+    [
+     "die nie",
+     "that never"
+    ],
+    [
+     "sich schliessen will",
+     "will close, wants to close"
+    ]
+   ],
+   "notes": [
+    "wunde-will"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "So kanntest du Klingsor?",
+   "english": "So you knew Klingsor?",
+   "words": [
+    [
+     "So",
+     "so, then"
+    ],
+    [
+     "kanntest du",
+     "did you know"
+    ]
+   ],
+   "notes": [
+    "klingsor"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wie geht's dem König?",
+   "english": "How is the King?",
+   "words": [
+    [
+     "Wie geht's",
+     "how goes it"
+    ],
+    [
+     "dem König",
+     "with the King"
+    ]
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "kn1"
+   ],
+   "singers": "1st squire (soprano)",
+   "german": "Ihn frischt das Bad.",
+   "english": "The bath refreshes him.",
+   "words": [
+    [
+     "Ihn",
+     "him"
+    ],
+    [
+     "frischt",
+     "freshens, refreshes"
+    ],
+    [
+     "das Bad",
+     "the bath"
+    ]
+   ],
+   "notes": [
+    "bad"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "kn2"
+   ],
+   "singers": "2nd squire (alto)",
+   "german": "Dem Balsam wich das Weh'.",
+   "english": "The pain gave way to the balsam.",
+   "words": [
+    [
+     "Dem Balsam",
+     "to the balsam (Kundry's)"
+    ],
+    [
+     "wich",
+     "yielded, gave way"
+    ],
+    [
+     "das Weh'",
+     "the pain, the woe"
+    ]
+   ],
+   "notes": [
+    "wich"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Die Wunde ist's, die nie sich schliessen will!",
+   "english": "That is the wound that will never close!",
+   "words": [
+    [
+     "Die Wunde ist's",
+     "it is the wound"
+    ],
+    [
+     "die nie",
+     "that never"
+    ],
+    [
+     "sich schliessen will",
+     "will close, wants to close"
+    ]
+   ],
+   "notes": [
+    "wunde-will"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "Doch Väterchen, sag' und lehr' uns fein:",
+   "english": "But, little father, tell us and teach us nicely:",
+   "words": [
+    [
+     "Doch",
+     "but"
+    ],
+    [
+     "Väterchen",
+     "little father, an affectionate name for an old man"
+    ],
+    [
+     "sag'",
+     "say"
+    ],
+    [
+     "lehr' uns",
+     "teach us"
+    ],
+    [
+     "fein",
+     "nicely, finely"
+    ]
+   ],
+   "notes": [
+    "vaeterchen"
+   ]
+  },
+  {
+   "passage": "The squires return",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "du kanntest Klingsor, wie mag das sein?",
+   "english": "you knew Klingsor; how can that be?",
+   "words": [
+    [
+     "du kanntest",
+     "you knew"
+    ],
+    [
+     "wie",
+     "how"
+    ],
+    [
+     "mag das sein",
+     "may that be, can that be"
+    ]
+   ],
+   "notes": [
+    "klingsor"
+   ]
+  },
+  {
+   "passage": "Titurel receives the Grail and the spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Titurel, der fromme Held, der kannt' ihn wohl.",
+   "english": "Titurel, the devout hero, he knew him well.",
+   "words": [
+    [
+     "der fromme Held",
+     "the pious, devout hero"
+    ],
+    [
+     "der",
+     "he, stressed"
+    ],
+    [
+     "kannt' ihn wohl",
+     "knew him well"
+    ]
+   ],
+   "notes": [
+    "titurel"
+   ]
+  },
+  {
+   "passage": "Titurel receives the Grail and the spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Denn ihm, da wilder Feinde List und Macht des reinen Glaubens Reich bedrohten, ihm neigten sich in heilig ernster Nacht dereinst des Heiland's selige Boten:",
+   "english": "For to him, when the cunning and might of savage enemies threatened the realm of the pure faith, to him, in a holy, solemn night, there once bent down the Saviour's blessed messengers:",
+   "words": [
+    [
+     "Denn",
+     "for"
+    ],
+    [
+     "ihm",
+     "to him (Titurel)"
+    ],
+    [
+     "da",
+     "when"
+    ],
+    [
+     "wilder Feinde List und Macht",
+     "the cunning and might of wild enemies"
+    ],
+    [
+     "des reinen Glaubens Reich",
+     "the realm of the pure faith"
+    ],
+    [
+     "bedrohten",
+     "threatened"
+    ],
+    [
+     "neigten sich",
+     "bowed, bent down"
+    ],
+    [
+     "in heilig ernster Nacht",
+     "in a holy, solemn night"
+    ],
+    [
+     "dereinst",
+     "once, long ago"
+    ],
+    [
+     "des Heiland's",
+     "the Saviour's"
+    ],
+    [
+     "selige Boten",
+     "blessed messengers, angels"
+    ]
+   ],
+   "notes": [
+    "glaube",
+    "neigten",
+    "heiland",
+    "selig"
+   ]
+  },
+  {
+   "passage": "Titurel receives the Grail and the spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "daraus der trank bei'm letzten Liebesmahle, das Weihgefäss, die heilig edle Schale, darein am Kreuz sein göttlich Blut auch floss, dazu den Lanzenspeer, der diess vergoss, der Zeugengüter höchstes Wundergut, das gaben sie in uns'res König's Hut.",
+   "english": "that from which he drank at the last supper of love, the consecrated vessel, the holy, noble cup, into which on the cross his divine blood also flowed, and with it the lance that shed it, the highest wonder among the treasures of witness: this they gave into our King's keeping.",
+   "words": [
+    [
+     "daraus",
+     "out of which"
+    ],
+    [
+     "der trank",
+     "he (the Saviour) drank"
+    ],
+    [
+     "bei'm letzten Liebesmahle",
+     "at the last love-meal, the Last Supper"
+    ],
+    [
+     "das Weihgefäss",
+     "the consecrated vessel"
+    ],
+    [
+     "die heilig edle Schale",
+     "the holy, noble cup or bowl"
+    ],
+    [
+     "darein",
+     "into which"
+    ],
+    [
+     "am Kreuz",
+     "on the cross"
+    ],
+    [
+     "sein göttlich Blut",
+     "his divine blood"
+    ],
+    [
+     "auch floss",
+     "also flowed"
+    ],
+    [
+     "dazu",
+     "with it, besides"
+    ],
+    [
+     "den Lanzenspeer",
+     "the lance-spear"
+    ],
+    [
+     "der diess vergoss",
+     "that shed this (blood)"
+    ],
+    [
+     "der Zeugengüter",
+     "of the witness-goods"
+    ],
+    [
+     "höchstes Wundergut",
+     "highest treasure of wonder"
+    ],
+    [
+     "das gaben sie",
+     "this they gave"
+    ],
+    [
+     "in uns'res König's Hut",
+     "into our King's keeping"
+    ]
+   ],
+   "notes": [
+    "liebesmahl",
+    "gral",
+    "speer",
+    "zeugengueter",
+    "satz-gral"
+   ]
+  },
+  {
+   "passage": "Titurel receives the Grail and the spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dem Heilthum baute er das Heiligthum.",
+   "english": "For the holy treasure he built the sanctuary.",
+   "words": [
+    [
+     "Dem Heilthum",
+     "for the relic, the thing that holds holiness"
+    ],
+    [
+     "baute er",
+     "he built"
+    ],
+    [
+     "das Heiligthum",
+     "the sanctuary, the holy place"
+    ]
+   ],
+   "notes": [
+    "heilthum"
+   ]
+  },
+  {
+   "passage": "Titurel receives the Grail and the spear",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Die seinem Dienst ihr zugesindet auf Pfaden, die kein Sünder findet, ihr wisst, dass nur dem Reinen vergönnt ist, sich zu einen den Brüdern, die zu höchsten Rettungswerken des Grales Wunderkräfte stärken.",
+   "english": "You who joined its service as its household on paths that no sinner finds, you know that only to the pure one is it granted to unite with the brothers whom the Grail's wondrous powers strengthen for the highest works of rescue.",
+   "words": [
+    [
+     "Die … ihr",
+     "you who"
+    ],
+    [
+     "seinem Dienst … zugesindet",
+     "joined its service as members of its household"
+    ],
+    [
+     "auf Pfaden",
+     "on paths"
+    ],
+    [
+     "die kein Sünder findet",
+     "which no sinner finds"
+    ],
+    [
+     "ihr wisst",
+     "you know"
+    ],
+    [
+     "dass nur dem Reinen",
+     "that only to the pure one"
+    ],
+    [
+     "vergönnt ist",
+     "it is granted"
+    ],
+    [
+     "sich zu einen",
+     "to unite himself"
+    ],
+    [
+     "den Brüdern",
+     "with the brothers"
+    ],
+    [
+     "die … des Grales Wunderkräfte stärken",
+     "whom the Grail's wondrous powers strengthen"
+    ],
+    [
+     "zu höchsten Rettungswerken",
+     "for the highest works of rescue, of saving"
+    ]
+   ],
+   "notes": [
+    "zugesindet",
+    "rein",
+    "rettung"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Drum blieb es dem, nach dem ihr fragt, verwehrt, Klingsor'n, wie hart ihn Müh' auch d'rob beschwert.",
+   "english": "That is why it stayed forbidden to the man you ask about, to Klingsor, however hard the toil he laboured under for it.",
+   "words": [
+    [
+     "Drum",
+     "therefore"
+    ],
+    [
+     "blieb es … verwehrt",
+     "it stayed denied"
+    ],
+    [
+     "dem",
+     "to him"
+    ],
+    [
+     "nach dem ihr fragt",
+     "about whom you ask"
+    ],
+    [
+     "Klingsor'n",
+     "to Klingsor"
+    ],
+    [
+     "wie hart … auch",
+     "however hard"
+    ],
+    [
+     "ihn Müh' … beschwert",
+     "toil weighs on him, weighed on him"
+    ],
+    [
+     "d'rob",
+     "over it, on account of it"
+    ]
+   ],
+   "notes": [
+    "klingsor",
+    "wehr",
+    "muehe"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Jenseits im Thale war er eingesiedelt;",
+   "english": "On the far side, in the valley, he had settled;",
+   "words": [
+    [
+     "Jenseits",
+     "on the other side (of the mountains)"
+    ],
+    [
+     "im Thale",
+     "in the valley"
+    ],
+    [
+     "war er eingesiedelt",
+     "he was settled, lived as a hermit"
+    ]
+   ],
+   "notes": [
+    "eingesiedelt"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "darüber hin liegt üpp'ges Heidenland:",
+   "english": "out beyond it lies rank heathen country:",
+   "words": [
+    [
+     "darüber hin",
+     "out beyond that"
+    ],
+    [
+     "liegt",
+     "lies"
+    ],
+    [
+     "üpp'ges",
+     "lush, luxuriant, with a hint of loose living"
+    ],
+    [
+     "Heidenland",
+     "heathen land"
+    ]
+   ],
+   "notes": [
+    "heidenland"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "unkund blieb mir, was dorten er gesündigt, doch wollt' er büssen nun, ja heilig werden;",
+   "english": "what sin he had done there stayed unknown to me, but now he wanted to atone, indeed to become holy;",
+   "words": [
+    [
+     "unkund blieb mir",
+     "(it) stayed unknown to me"
+    ],
+    [
+     "was dorten er gesündigt",
+     "what sins he committed there (\"has\" is left out)"
+    ],
+    [
+     "doch wollt' er … nun",
+     "but now he wanted"
+    ],
+    [
+     "büssen",
+     "to atone, do penance"
+    ],
+    [
+     "ja",
+     "indeed, even"
+    ],
+    [
+     "heilig werden",
+     "to become holy"
+    ]
+   ],
+   "notes": [
+    "buessen",
+    "dorten"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "ohnmächtig, in sich selbst die Sünde zu ertödten, an sich legt' er die Frevlerhand, die nun dem Grale zugewandt, verachtungsvoll dess' Hüter von sich stiess.",
+   "english": "powerless to kill the sin within himself, he laid the impious hand upon himself; now that it turned to the Grail, the Grail's keeper, full of contempt, thrust it away from him.",
+   "words": [
+    [
+     "ohnmächtig",
+     "powerless"
+    ],
+    [
+     "in sich selbst",
+     "in himself"
+    ],
+    [
+     "die Sünde zu ertödten",
+     "to deaden, to kill the sin"
+    ],
+    [
+     "an sich legt' er",
+     "he laid on himself"
+    ],
+    [
+     "die Frevlerhand",
+     "the hand of an offender against holy things"
+    ],
+    [
+     "die",
+     "which (the hand)"
+    ],
+    [
+     "nun dem Grale zugewandt",
+     "now turned to the Grail"
+    ],
+    [
+     "verachtungsvoll",
+     "full of contempt"
+    ],
+    [
+     "dess' Hüter",
+     "its (the Grail's) keeper, Titurel"
+    ],
+    [
+     "von sich stiess",
+     "thrust away from himself"
+    ]
+   ],
+   "notes": [
+    "frevlerhand",
+    "hueter"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Darob die Wuth nun Klingsor'n unterwies, wie seines schmähl'chen Opfer's That ihm gäbe zu bösem Zauber Rath;",
+   "english": "Fury at this now taught Klingsor how the deed of his shameful sacrifice might give him counsel for evil magic;",
+   "words": [
+    [
+     "Darob",
+     "over this"
+    ],
+    [
+     "die Wuth",
+     "fury, rage"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "Klingsor'n unterwies",
+     "taught, instructed Klingsor"
+    ],
+    [
+     "wie",
+     "how"
+    ],
+    [
+     "seines schmähl'chen Opfer's That",
+     "the deed of his shameful sacrifice"
+    ],
+    [
+     "ihm gäbe",
+     "would give him"
+    ],
+    [
+     "zu bösem Zauber",
+     "for evil magic"
+    ],
+    [
+     "Rath",
+     "counsel, also means and resources"
+    ]
+   ],
+   "notes": [
+    "frevlerhand",
+    "rath"
+   ]
+  },
+  {
+   "passage": "Klingsor is turned away",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "den fand er nun.",
+   "english": "that he now found.",
+   "words": [
+    [
+     "den",
+     "that (the counsel, der Rath)"
+    ],
+    [
+     "fand er",
+     "he found"
+    ],
+    [
+     "nun",
+     "now"
+    ]
+   ],
+   "notes": [
+    "rath"
+   ]
+  },
+  {
+   "passage": "Klingsor's garden",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Die Wüste schuf er sich zum Wonnegarten, d'rin wachsen teuflisch holde Frauen;",
+   "english": "He made himself the desert into a garden of delight, in which grow women of devilish loveliness;",
+   "words": [
+    [
+     "Die Wüste",
+     "the desert, the wilderness"
+    ],
+    [
+     "schuf er sich",
+     "he made for himself"
+    ],
+    [
+     "zum Wonnegarten",
+     "into a garden of delight"
+    ],
+    [
+     "d'rin wachsen",
+     "in it grow"
+    ],
+    [
+     "teuflisch holde",
+     "devilishly lovely"
+    ],
+    [
+     "Frauen",
+     "women"
+    ]
+   ],
+   "notes": [
+    "wonne",
+    "wachsen"
+   ]
+  },
+  {
+   "passage": "Klingsor's garden",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "dort will des Grales Ritter er erwarten zu böser Lust und Höllengrauen:",
+   "english": "there he means to await the Grail's knights, for evil pleasure and the horror of hell:",
+   "words": [
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "will … er erwarten",
+     "he means to await"
+    ],
+    [
+     "des Grales Ritter",
+     "the Grail's knights"
+    ],
+    [
+     "zu böser Lust",
+     "for evil pleasure, desire"
+    ],
+    [
+     "Höllengrauen",
+     "hell-horror"
+    ]
+   ],
+   "notes": [
+    "lust"
+   ]
+  },
+  {
+   "passage": "Klingsor's garden",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "wen er verlockt, hat er erworben:",
+   "english": "whomever he lures, he has won:",
+   "words": [
+    [
+     "wen",
+     "whom, whomever"
+    ],
+    [
+     "er verlockt",
+     "he lures, entices"
+    ],
+    [
+     "hat er erworben",
+     "he has acquired, won"
+    ]
+   ]
+  },
+  {
+   "passage": "Klingsor's garden",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "schon Viele hat er uns verdorben.",
+   "english": "many of us he has ruined already.",
+   "words": [
+    [
+     "schon",
+     "already"
+    ],
+    [
+     "Viele",
+     "many"
+    ],
+    [
+     "hat er uns verdorben",
+     "he has ruined for us, corrupted"
+    ]
+   ],
+   "notes": [
+    "verdorben"
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Da Titurel in hohen Alter's Mühen, dem Sohn die Herrschaft hier verliehen, Amfortas liess es da nicht ruh'n der Zauberplag' Einhalt zu thun.",
+   "english": "When Titurel, in the hardships of great age, had conferred the rule here on his son, it gave Amfortas no rest until he should put a stop to the plague of magic.",
+   "words": [
+    [
+     "Da",
+     "when, since"
+    ],
+    [
+     "in hohen Alter's Mühen",
+     "in the toils of great age"
+    ],
+    [
+     "dem Sohn",
+     "on the son"
+    ],
+    [
+     "die Herrschaft hier",
+     "the rule here"
+    ],
+    [
+     "verliehen",
+     "(had) conferred"
+    ],
+    [
+     "Amfortas liess es da nicht ruh'n",
+     "it then did not let Amfortas rest"
+    ],
+    [
+     "der Zauberplag'",
+     "to the plague of magic"
+    ],
+    [
+     "Einhalt zu thun",
+     "to put a stop"
+    ]
+   ],
+   "notes": [
+    "titurel",
+    "ruhn"
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das wisst ihr, wie es dort sich fand:",
+   "english": "You know how it turned out there:",
+   "words": [
+    [
+     "Das wisst ihr",
+     "that you know"
+    ],
+    [
+     "wie es dort sich fand",
+     "how it was found to be there, how things went"
+    ]
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "der Speer ist nun in Klingsor's Hand;",
+   "english": "the spear is now in Klingsor's hand;",
+   "words": [
+    [
+     "der Speer",
+     "the spear"
+    ],
+    [
+     "ist nun",
+     "is now"
+    ],
+    [
+     "in Klingsor's Hand",
+     "in Klingsor's hand"
+    ]
+   ],
+   "notes": [
+    "speer"
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "kann er selbst Heilige mit dem verwunden, den Gral auch wähnt er fest schon uns entwunden!",
+   "english": "if he can wound even holy men with it, he fancies the Grail too is already firmly wrested from us!",
+   "words": [
+    [
+     "kann er",
+     "if he can"
+    ],
+    [
+     "selbst Heilige",
+     "even holy men, even saints"
+    ],
+    [
+     "mit dem verwunden",
+     "wound with it"
+    ],
+    [
+     "den Gral auch",
+     "the Grail too"
+    ],
+    [
+     "wähnt er",
+     "he fancies"
+    ],
+    [
+     "fest schon",
+     "firmly already"
+    ],
+    [
+     "uns entwunden",
+     "wrested from us"
+    ]
+   ],
+   "notes": [
+    "waehnen",
+    "entwunden"
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "4th squire (tenor)",
+   "german": "Vor Allem nun: der Speer kehr' uns zurück!",
+   "english": "Before all else now: let the spear come back to us!",
+   "words": [
+    [
+     "Vor Allem",
+     "before all, above all"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "der Speer",
+     "the spear"
+    ],
+    [
+     "kehr' uns zurück",
+     "may it return to us"
+    ]
+   ],
+   "notes": [
+    "speer"
+   ]
+  },
+  {
+   "passage": "Amfortas goes against Klingsor",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "3rd squire (tenor)",
+   "german": "Ha! Wer ihn brächt', ihm wär's zu Ruhm und Glück!",
+   "english": "Ha! Whoever brought it, to him it would be fame and fortune!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Wer ihn brächt'",
+     "whoever would bring it"
+    ],
+    [
+     "ihm wär's",
+     "to him it would be"
+    ],
+    [
+     "zu Ruhm und Glück",
+     "for fame and good fortune, happiness"
+    ]
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Vor dem verwais'ten Heiligthum in brünst'gem Beten lag Amfortas, ein Rettungszeichen bang erflehend:",
+   "english": "Before the orphaned sanctuary Amfortas lay in burning prayer, anxiously imploring a sign of rescue:",
+   "words": [
+    [
+     "Vor",
+     "before"
+    ],
+    [
+     "dem verwais'ten Heiligthum",
+     "the orphaned sanctuary"
+    ],
+    [
+     "in brünst'gem Beten",
+     "in burning, fervent praying"
+    ],
+    [
+     "lag",
+     "lay"
+    ],
+    [
+     "ein Rettungszeichen",
+     "a sign of rescue"
+    ],
+    [
+     "bang",
+     "anxiously, fearfully"
+    ],
+    [
+     "erflehend",
+     "imploring"
+    ]
+   ],
+   "notes": [
+    "verwaist",
+    "rettung"
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "ein sel'ger Schimmer da entfloss dem Grale;",
+   "english": "then a blessed shimmer flowed out from the Grail;",
+   "words": [
+    [
+     "ein sel'ger Schimmer",
+     "a blessed shimmer, glimmer"
+    ],
+    [
+     "da",
+     "then, there"
+    ],
+    [
+     "entfloss",
+     "flowed out from"
+    ],
+    [
+     "dem Grale",
+     "the Grail"
+    ]
+   ],
+   "notes": [
+    "selig"
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "ein heilig Traumgesicht nun deutlich zu ihm spricht durch hell erschauter Wortezeichen Mahle:",
+   "english": "a holy dream-vision now speaks to him clearly, through the marks of word-signs brightly seen:",
+   "words": [
+    [
+     "ein heilig Traumgesicht",
+     "a holy vision in a dream"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "deutlich",
+     "clearly, distinctly"
+    ],
+    [
+     "zu ihm spricht",
+     "speaks to him"
+    ],
+    [
+     "durch … Mahle",
+     "through marks"
+    ],
+    [
+     "hell erschauter",
+     "brightly beheld"
+    ],
+    [
+     "Wortezeichen",
+     "of word-signs, written words"
+    ]
+   ],
+   "notes": [
+    "mahle"
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "„durch Mitleid wissend, der reine Thor, harre sein', den ich erkor.“",
+   "english": "\"knowing through compassion, the pure fool, wait for him whom I chose.\"",
+   "words": [
+    [
+     "durch Mitleid",
+     "through compassion, suffering-with"
+    ],
+    [
+     "wissend",
+     "knowing"
+    ],
+    [
+     "der reine Thor",
+     "the pure fool"
+    ],
+    [
+     "harre sein'",
+     "wait for him (harren takes the \"of\" form)"
+    ],
+    [
+     "den",
+     "whom"
+    ],
+    [
+     "ich erkor",
+     "I chose"
+    ]
+   ],
+   "notes": [
+    "mitleid",
+    "wissend",
+    "thor",
+    "rein",
+    "harren",
+    "erkor"
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "kn1",
+    "kn2",
+    "kn3"
+   ],
+   "singers": "1st, 2nd and 3rd squires",
+   "german": "„Durch Mitleid wissend, der reine Thor—“",
+   "english": "\"Knowing through compassion, the pure fool\"",
+   "words": [
+    [
+     "Durch Mitleid",
+     "through compassion"
+    ],
+    [
+     "wissend",
+     "knowing"
+    ],
+    [
+     "der reine Thor",
+     "the pure fool"
+    ]
+   ],
+   "notes": [
+    "mitleid",
+    "wissend",
+    "thor",
+    "abbruch"
+   ]
+  },
+  {
+   "passage": "The promise",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "4th squire (tenor)",
+   "german": "„Der mitleidvoll reine Thor—“",
+   "english": "\"The compassionately pure fool\"",
+   "words": [
+    [
+     "Der",
+     "the"
+    ],
+    [
+     "mitleidvoll",
+     "full of compassion, compassionately"
+    ],
+    [
+     "reine Thor",
+     "pure fool"
+    ]
+   ],
+   "notes": [
+    "mitleid",
+    "thor",
+    "abbruch"
+   ]
+  }
+ ],
+ "notes": {
+  "schaden": {
+   "flag": "easy to get wrong",
+   "text": "Schaden is harm or damage. Gurnemanz turns the squires' word round: if all this service is harm, it has done you good."
+  },
+  "kunde": {
+   "flag": "old word",
+   "text": "Kunde here is news, tidings. It is not der Kunde, a customer."
+  },
+  "rathlos": {
+   "flag": "old word",
+   "text": "rathlos (now ratlos) is without counsel, at a loss. alles is \"everything\" and here means everyone."
+  },
+  "treue": {
+   "flag": "loaded word",
+   "text": "Treue is loyalty, keeping faith. We avoid \"faith\" alone, because the Grail scene uses Glaube for that."
+  },
+  "naehrt-naht": {
+   "flag": "wordplay",
+   "text": "nährt (feeds) and naht (comes near) differ by one vowel sound and are set side by side. English cannot show it."
+  },
+  "schier": {
+   "flag": "easy to get wrong",
+   "text": "schier here is \"almost\", \"all but\". It has nothing to do with English \"sheer\" in the sense of steep."
+  },
+  "kundry-dank": {
+   "flag": "how it is said",
+   "text": "Kundry refuses to be thanked, as she did when she brought the balsam earlier in the act."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen means to suppose, often wrongly: to fancy. Gurnemanz uses it here with irony of himself, and near the end of the story of Klingsor, who fancies the Grail is already his."
+  },
+  "thaet": {
+   "flag": "hard to parse",
+   "text": "thät' (from thun, to do) is used as a helping verb, as in old and dialect German: \"it did turn out well for you\". It can also be heard as \"it would\". er is der Schaden, the harm, not a man."
+  },
+  "haemisch": {
+   "flag": "loaded word",
+   "text": "hämisch is spiteful with pleasure in another's trouble."
+  },
+  "heidin": {
+   "flag": "loaded word",
+   "text": "Heidin is a heathen woman, someone outside the Christian faith. It is the squire's word and meant as an accusation."
+  },
+  "weib": {
+   "flag": "loaded word",
+   "text": "Weib was an ordinary word for a woman and is neuter in German. Today it sounds rude. Zauberweib, \"magic-woman\", is meant as an insult; ein furchtbar schönes Weib later in the story is not."
+  },
+  "verwuenscht": {
+   "flag": "loaded word",
+   "text": "verwünscht is cursed, and also bewitched, put under a spell, as in fairy tales. Both fit Kundry."
+  },
+  "frueheres-leben": {
+   "flag": "loaded word",
+   "text": "Gurnemanz guesses that Kundry has lived before and is atoning for guilt from an earlier life. erneut can be \"renewed\" (born again) or simply \"once more\". The guess prepares what is learned of her in Act II."
+  },
+  "buessen": {
+   "flag": "loaded word",
+   "text": "büssen is to atone, to do penance, and Busse is the penance. The words are used of Kundry and of Klingsor in the same story."
+  },
+  "dorten": {
+   "flag": "a choice",
+   "text": "dorten is an old form of dort, \"there\". Of Kundry's guilt it can mean in that earlier life or in the world beyond, so we keep the plain \"there\". Of Klingsor it is the heathen country."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "Heil is well-being, wholeness and also salvation. zum Heil gerathen is to turn out for the good of someone; the religious sense can be heard with it."
+  },
+  "recht-sicherlich": {
+   "flag": "a choice",
+   "text": "recht can be \"rightly\", beside gut, or \"quite\", strengthening sicherlich. Our line keeps the first."
+  },
+  "schuld": {
+   "flag": "loaded word",
+   "text": "Schuld is guilt, fault and debt. The squire turns Gurnemanz's word, guilt from an earlier life, towards \"it is her fault\". jen' ihre is \"that … of hers\"."
+  },
+  "titurel": {
+   "flag": "name",
+   "text": "Titurel is the father of Amfortas and founder of the Grail castle. He is still alive, very old, and is heard later in this act."
+  },
+  "kundry-schlaf": {
+   "flag": "loaded word",
+   "text": "Kundry's sleep like death is not ordinary sleep. She fears it, and she will sink into it again later in this act."
+  },
+  "unheil": {
+   "flag": "loaded word",
+   "text": "Unheil is disaster, literally the opposite of Heil: un-wholeness, un-salvation."
+  },
+  "letztlich": {
+   "flag": "easy to get wrong",
+   "text": "letztlich today is \"in the end\". Here it has its older sense, lately, the last time."
+  },
+  "klingsor": {
+   "flag": "name",
+   "text": "Klingsor is the sorcerer who is the enemy of the Grail knights. This stretch tells his story."
+  },
+  "speer": {
+   "flag": "loaded word",
+   "text": "The spear is the lance that, in the legend, pierced Christ's side on the cross. It was kept together with the Grail until Klingsor took it."
+  },
+  "kundry-hilft-nie": {
+   "flag": "how it is said",
+   "text": "Kundry's short answer contradicts everything Gurnemanz has just said for her. The German is as bare as the English."
+  },
+  "wehr": {
+   "flag": "wordplay",
+   "text": "Wehr (defence, arms), bewehrt (armed), wehren (hinder, forbid) and verwehrt (forbidden) are one family of words. They run through the whole story: Amfortas is armed, nobody could hinder him, and to everyone else it is forbidden."
+  },
+  "wunden": {
+   "flag": "no English word",
+   "text": "wundenwundervoll is made up by Wagner from Wunde, wound, and wundervoll, wonderful, which begin alike. The spear makes wounds and works wonders. No English word does both."
+  },
+  "schwingen": {
+   "flag": "hard to parse",
+   "text": "sah ich schwingen von … Hand has a passive sense: \"I saw you being swung by\" that hand."
+  },
+  "beheeren": {
+   "flag": "old word",
+   "text": "beheeren is a rare old word from Heer, an army: to overrun, to lay waste."
+  },
+  "entrueckt": {
+   "flag": "wordplay",
+   "text": "entrückt (carried off, also carried away in spirit) and entzückt (enraptured) rhyme and nearly mean the same. The first takes him from his men, the second from himself."
+  },
+  "furchtbar": {
+   "flag": "loaded word",
+   "text": "furchtbar in everyday German can be just \"terribly\", \"very\". Here the literal sense counts too: a beauty to be feared. Gurnemanz does not say who she was."
+  },
+  "seinen-armen": {
+   "flag": "easy to get wrong",
+   "text": "seinen looks like \"his\", but it goes with das Weib, which is neuter. He lies in her arms."
+  },
+  "gegenwart": {
+   "flag": "how it is said",
+   "text": "From \"is carried off\" to \"I rush up\" Gurnemanz tells the past in the present tense, as if he saw it again. We keep the present."
+  },
+  "entwandt": {
+   "flag": "old word",
+   "text": "entwenden is to take away wrongly, to steal. It also has wenden, to turn, in it."
+  },
+  "geleite": {
+   "flag": "easy to get wrong",
+   "text": "Literally \"to the King's flight I gave escort, fighting\". Flucht is flight in the sense of fleeing."
+  },
+  "seite": {
+   "flag": "loaded word",
+   "text": "The wound in the side is in the same place as the wound of Christ in the Gospel of John, made by the same spear in the legend."
+  },
+  "wunde-will": {
+   "flag": "loaded word",
+   "text": "will is both \"will\" and \"wants to\". The wound that does not want to close is spoken of almost as if it had a will of its own."
+  },
+  "bad": {
+   "flag": "loaded word",
+   "text": "Das Bad is Amfortas's morning bath in the holy lake, which eases his wound for a while."
+  },
+  "wich": {
+   "flag": "easy to get wrong",
+   "text": "Dem Balsam is the \"to\" form and das Weh' the subject: it is the pain that gives way, not the balsam."
+  },
+  "vaeterchen": {
+   "flag": "how it is said",
+   "text": "Väterchen is an affectionate name for an old man. Gurnemanz is not the squire's father. fein is \"nicely\", \"properly\", coaxing."
+  },
+  "glaube": {
+   "flag": "loaded word",
+   "text": "Glaube is faith, belief. des reinen Glaubens Reich is Christendom as the knights see it. rein, pure, is used again of the knights and of the fool."
+  },
+  "neigten": {
+   "flag": "loaded word",
+   "text": "sich neigen is to bow, to bend towards someone. The angels come down to him; both can be heard."
+  },
+  "heiland": {
+   "flag": "loaded word",
+   "text": "Heiland, the Saviour, is literally the one who heals; it is the same root as Heil."
+  },
+  "selig": {
+   "flag": "loaded word",
+   "text": "selig is blessed, in bliss, belonging to heaven."
+  },
+  "liebesmahl": {
+   "flag": "loaded word",
+   "text": "Liebesmahl, \"meal of love\", is an old name for the shared meal of the first Christians. Here it is the Last Supper, and the same word is sung in the Grail scene."
+  },
+  "gral": {
+   "flag": "loaded word",
+   "text": "The Grail is not named here but described: the cup of the Last Supper, which also caught Christ's blood at the cross. The word Schale is a cup or a shallow bowl."
+  },
+  "zeugengueter": {
+   "flag": "no English word",
+   "text": "Zeugengüter is made up by Wagner: goods that bear witness, the objects that testify to Christ's suffering. Wundergut, a treasure of wonder, answers it."
+  },
+  "satz-gral": {
+   "flag": "hard to parse",
+   "text": "The order is turned round: cup, blood, lance and \"highest wonder\" are all listed first, and only das gaben sie, \"this they gave\", says what happened to them. We keep the order. sein is the Saviour's."
+  },
+  "heilthum": {
+   "flag": "wordplay",
+   "text": "Heilthum and Heiligthum differ by one syllable. Heilthum is an old word for a relic or holy object, here the Grail and the spear; Heiligthum is the holy place built for it."
+  },
+  "zugesindet": {
+   "flag": "old word",
+   "text": "zugesindet is from Gesinde, the servants and people of a household. The squires and knights belong to the Grail as a household. seinem can be its (the sanctuary's or the Grail's)."
+  },
+  "rein": {
+   "flag": "loaded word",
+   "text": "rein is clean, pure, and here includes chastity. dem Reinen is \"the pure one\". The same word comes back in der reine Thor, the pure fool."
+  },
+  "rettung": {
+   "flag": "loaded word",
+   "text": "Rettung is rescue, saving. The knights go out to do Rettungswerke; Amfortas begs for a Rettungszeichen for himself. We keep \"rescue\" for both."
+  },
+  "muehe": {
+   "flag": "a choice",
+   "text": "beschwert can be the present tense or a shortened past. The sense is: however hard he laboured for it."
+  },
+  "eingesiedelt": {
+   "flag": "a choice",
+   "text": "eingesiedelt is settled in a place, and calls up Einsiedler, a hermit, which fits what Klingsor was trying to be."
+  },
+  "heidenland": {
+   "flag": "loaded word",
+   "text": "üppig is lush and also self-indulgent. The heathen land is usually taken to be the Muslim part of medieval Spain; that is not said in the sung words, and we have not checked it here."
+  },
+  "frevlerhand": {
+   "flag": "loaded word",
+   "text": "Klingsor castrated himself because he could not overcome his desire. Gurnemanz says it by a hint only: he laid the Frevlerhand on himself. Frevel is a crime against what is holy. Later in the sentence seines schmähl'chen Opfer's That is the same act."
+  },
+  "hueter": {
+   "flag": "hard to parse",
+   "text": "die is the hand, and dess' Hüter, the keeper of the Grail (Titurel), is the subject: he thrusts the hand away from himself."
+  },
+  "rath": {
+   "flag": "loaded word",
+   "text": "Rath is advice and also the means to do something. den fand er nun goes back to it."
+  },
+  "wonne": {
+   "flag": "loaded word",
+   "text": "Wonne is bliss, delight. Wonnegarten is a garden of delight, with the pleasures of the senses in mind."
+  },
+  "wachsen": {
+   "flag": "easy to get wrong",
+   "text": "wachsen is literally \"grow\": the women grow in the garden like its flowers. This prepares the Flowermaidens of Act II. hold is lovely, gracious."
+  },
+  "lust": {
+   "flag": "loaded word",
+   "text": "Lust is pleasure and desire, wider than English \"lust\". Grauen is horror, dread."
+  },
+  "verdorben": {
+   "flag": "easy to get wrong",
+   "text": "uns is \"to us\", \"for us\": he has spoiled many for us, that is, ruined many of our knights."
+  },
+  "ruhn": {
+   "flag": "hard to parse",
+   "text": "es is the subject and Amfortas the object: \"it did not let Amfortas rest\". hohen Alter's Mühen are the burdens of great age."
+  },
+  "entwunden": {
+   "flag": "wordplay",
+   "text": "verwunden, to wound, rhymes with entwunden, wrested away, and both have Wunde, wound, in their sound."
+  },
+  "verwaist": {
+   "flag": "loaded word",
+   "text": "verwaist is orphaned. The sanctuary has lost the spear that belonged with the Grail."
+  },
+  "mahle": {
+   "flag": "hard to parse",
+   "text": "Mahle here is the old spelling of Male, marks or signs, not Mahl, a meal, though both sound the same. The phrase is unusual even in German: written words, brightly seen, whose marks speak to him."
+  },
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work. \"Pity\" can sound like looking down on someone, so we write \"compassion\"."
+  },
+  "wissend": {
+   "flag": "loaded word",
+   "text": "wissend is \"knowing\", not yet \"wise\". The prophecy says that he comes to know through compassion."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. This is the first time the whole prophecy is heard. It has nothing to do with Tor, a gate."
+  },
+  "harren": {
+   "flag": "loaded word",
+   "text": "harren is an old, solemn word for waiting, and takes the \"of\" form: sein' is short for seiner, \"of him\", not \"his\"."
+  },
+  "erkor": {
+   "flag": "old word",
+   "text": "erkor is the past of erkiesen, an old solemn word: to choose, to elect. The one who speaks is not named; the words appear on the Grail."
+  },
+  "abbruch": {
+   "flag": "stage",
+   "text": "The squires repeat the prophecy very softly and break off at Thor, because of the noise from the lake that opens the next scene. The fourth squire has different words, mitleidvoll for durch Mitleid wissend, perhaps only to fit his notes."
+  }
+ },
+ "stage": [
+  {
+   "bar": 64,
+   "beat": 1,
+   "german": "(sich besinnend).",
+   "english": "(recollecting)."
+  },
+  {
+   "bar": 87,
+   "beat": 2,
+   "german": "(zu KUNDRY.)",
+   "english": "(to Kundry.)"
+  },
+  {
+   "bar": 94,
+   "beat": 0,
+   "german": "(KUNDRY schweigt düster.)",
+   "english": "(Kundry is gloomily silent.)"
+  },
+  {
+   "bar": 108,
+   "beat": 0,
+   "german": "(düster).",
+   "english": "(gloomily)."
+  },
+  {
+   "bar": 113,
+   "beat": 0,
+   "german": "(mit grosser Ergriffenheit).",
+   "english": "(deeply moved)."
+  },
+  {
+   "bar": 119,
+   "beat": 0,
+   "german": "(in Erinnerung sich verlierend.)",
+   "english": "(losing himself in memory.)"
+  },
+  {
+   "bar": 153,
+   "beat": 0,
+   "german": "(Der erste und zweite Knappe kommen vom See her zurück.)",
+   "english": "(The first and second squires come back from the lake.)"
+  },
+  {
+   "bar": 155,
+   "beat": 0,
+   "german": "(zu Gurnemanz).",
+   "english": "(to Gurnemanz)."
+  },
+  {
+   "bar": 156,
+   "beat": 2,
+   "german": "(zu den zurückkommenden beiden Knappen).",
+   "english": "(to the two squires coming back)."
+  },
+  {
+   "bar": 163,
+   "beat": 0,
+   "german": "(für sich).",
+   "english": "(to himself)."
+  },
+  {
+   "bar": 167,
+   "beat": 0,
+   "german": "(Der 3e und 4e Knappe hatten sich zuletzt schon zu GURNEMANZ'S Füssen niedergesetzt; die beiden anderen gesellen sich jetzt in gleicher Weise zu ihnen unter dem grossen Baum.)",
+   "english": "(The 3rd and 4th squires had already sat down at Gurnemanz's feet; the other two now join them in the same way under the great tree.)"
+  },
+  {
+   "bar": 328,
+   "beat": 0,
+   "german": "(leise)",
+   "english": "(softly)"
+  },
+  {
+   "bar": 330,
+   "beat": 0,
+   "german": "(immer leiser)",
+   "english": "(softer and softer)"
+  },
+  {
+   "bar": 344,
+   "beat": 0,
+   "german": "(sehr leise)",
+   "english": "(very softly)"
+  }
+ ],
+ "second_reading": {
+  "by": "Transcribe Amfortas's lament, Act I",
+  "bars": [
+   4,
+   5,
+   8,
+   16,
+   27,
+   38,
+   47,
+   55,
+   93,
+   105,
+   110,
+   114,
+   118,
+   135,
+   137,
+   145,
+   173,
+   176,
+   179,
+   181,
+   197,
+   207,
+   238,
+   243,
+   253,
+   262,
+   266,
+   274,
+   289,
+   314,
+   324,
+   326,
+   331,
+   337,
+   346
+  ],
+  "differences": [
+   {
+    "bar": 176,
+    "what": "lower staff: the third small note A1, before the last A2, was missing",
+    "right": "second"
+   },
+   {
+    "bar": 314,
+    "what": "upper staff: sixteenths in turn (two beams), not a tremolo",
+    "right": "first"
+   }
+  ],
+  "page_count": "systems and bars counted on all 18 pages (22-39): 80 systems, 348 bars, none missing",
+  "not_checked": "marks (loudness, slurs, accents) were not compared"
+ }
+}
