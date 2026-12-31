@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Six bars of Parsifal</title>
+<meta name="claude:search" content="An interactive listening page for the opening six bars of Wagner's Parsifal. You play the tune, watch the notes light up on the staff, switch the explanation between three depths, mute instruments, zoom out to the whole prelude, and hear it from seats in the War Memorial Opera House in San Francisco. Dark red with white notation. An opera study guide, a leitmotif explorer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500&family=Noto+Music&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#470b1d;--deep:#2c0511;--rose:#f3c9cd;--ink:#fff4f2;--hot:#ff7a5c;--line:#8d4456}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:17px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+.wine{background:var(--wine)}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(29px,3.6vw,38px)}
+p{max-width:66ch;margin:.6em 0}a{color:var(--rose)}
+button{font:500 16px/1.2 "Alegreya Sans",system-ui,sans-serif;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:999px;min-height:44px;padding:8px 18px;cursor:pointer}
+button:hover{border-color:var(--rose)}
+button[aria-pressed=true]{background:var(--rose);color:var(--deep);border-color:var(--rose)}
+button.go{background:var(--hot);border-color:var(--hot);color:var(--deep);font-weight:700}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#staff{display:block;width:100%;margin:14px 0 4px;touch-action:manipulation}
+#staff text{fill:var(--ink)}
+.n{fill:var(--ink);stroke:var(--ink)}.n.dim{opacity:.42}.n.on{fill:var(--hot);stroke:var(--hot);opacity:1}
+.read{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 40px;align-items:start;margin-top:14px}
+#say{min-height:9.5em}#say h2{margin-bottom:.2em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-top:18px}
+.bar{display:flex;gap:3px;margin:20px 0 0}
+.bar div{padding:12px 12px 14px;background:var(--wine)}
+.bar div:first-child{background:var(--rose);color:var(--deep)}
+.bar b{display:block;font-size:19px}.bar span{font-size:15px}
+dl{margin:10px 0 0}dt{font-weight:700;margin-top:14px}dd{margin:0}
+.small{font-size:15px;color:var(--rose)}
+#seats button{border-radius:14px;text-align:left;padding:14px 18px;flex:1 1 230px}
+#seats b,#seats span{display:block}#seats span{font-weight:400;margin-top:4px}
+@media(max-width:760px){.read,.cols{grid-template-columns:minmax(0,1fr)}.bar{flex-direction:column}.bar div{width:auto!important}#say{min-height:0}}
+</style></head><body>
+<div class="band wine"><div class="in">
+<h1>Six bars that hold the whole opera</h1>
+<p>This is how <i>Parsifal</i> begins: one long tune, no chords underneath, nobody on stage. Wagner builds much of the next four hours out of it.</p>
+<svg id="staff" role="img" aria-label="The opening melody of Parsifal, bars 1 to 6, in treble clef with four flats"></svg>
+<div class="row" id="frag"></div>
+<div class="read"><div id="say" aria-live="polite"></div><div class="row" id="depth" role="group" aria-label="How deep"></div></div>
+</div></div>
+
+<div class="band"><div class="in"><div class="cols">
+<div><h2>Who is playing</h2><p>Four instruments share the same notes, so you hear one colour that belongs to none of them. Take them away one at a time while it plays.</p><div class="row" id="mix"></div></div>
+<div><h2>From the bass trombone chair</h2><p>You are counting. The tune is not yours. When it comes round again, the trombones, horns and bassoons lay down soft low chords, flutes and clarinets pulse above, and a solo trumpet with oboes and violins carries the melody over the top. Your job is the floor it stands on.</p><p class="small">Any instrument could have its own path like this through the whole opera.</p></div>
+</div></div></div>
+
+<div class="band wine"><div class="in">
+<h2>Zoom out: the prelude</h2>
+<p>Wagner explained it to King Ludwig with three words: love, faith, and hope with a question mark.</p>
+<div class="bar"><div style="width:33.6%"><b>Love</b><span>Bars 1 to 38. Our tune, in A-flat, then again in C minor.</span></div><div style="width:34.5%;background:#7a2338"><b>Faith</b><span>Bars 39 to 77. Two new ideas arrive, one rising, one falling.</span></div><div style="width:31.9%;background:#631429"><b>Hope?</b><span>Bar 78 on. The tune returns over trembling strings and starts to hurt.</span></div></div>
+<div class="cols">
+<div><dl><dt>The Grail, bars 39 to 41</dt><dd>It climbs. Wagner borrowed it from the “Dresden Amen”, which he knew from his years working in that city. Mendelssohn used it too, in his <i>Reformation</i> symphony.</dd></dl><p><button class="go" data-ex="grail">Play the Grail</button></p></div>
+<div><dl><dt>Faith, bars 44 to 46</dt><dd>It comes down. Horns and trumpets step from the top of the scale, and Wagner’s own note pictures a white dove descending. This plays the tune only.</dd></dl><p><button class="go" data-ex="faith">Play Faith</button></p></div>
+</div></div></div>
+
+<div class="band"><div class="in">
+<h2>Zoom out again: where it comes back</h2>
+<div class="cols"><dl>
+<dt>Act 1, the Grail ceremony</dt><dd>Now it has words. Unseen voices sing “Nehmet hin meinen Leib”: take my body. You have already known this tune for over an hour.</dd>
+<dt>Act 2, Klingsor’s castle</dt><dd>The Grail music returns bent out of shape, only twenty bars into the act. You can hear that this place is a corruption of the other one.</dd></dl><dl>
+<dt>Act 3, the last words of the opera</dt><dd>“Erlösung dem Erlöser”, redemption to the redeemer, is sung to the first piece of the tune. The opera ends on the thought it started with.</dd>
+</dl></div></div></div>
+
+<div class="band wine"><div class="in">
+<h2>Now take your seat</h2>
+<p>The same six bars, played from the pit of the War Memorial Opera House in San Francisco. Pick a seat, then listen. This uses the seat model we already built.</p>
+<div class="row" id="seats"></div>
+<p><button class="go" id="play2">Play from this seat</button></p>
+<p class="small">The room is a calculated estimate, not a recording made in the hall. Headphones help.</p>
+</div></div>
+
+<div class="band"><div class="in"><h2>What is solid here and what is not</h2>
+<p>The notes, bar numbers and the shape of the prelude follow Derrick Everett’s <a href="https://www.monsalvat.no/prelact1.htm">Parsifal study at monsalvat.no</a>. The scoring follows that site and conductor <a href="https://gianmariagriglio.com/wagner-parsifal-prelude-act-1-analysis/">Gianmaria Griglio’s analysis</a>. Neither has been checked against the full score yet. The sound is a simple synthesiser, a stand-in for a real orchestra. The words are a first draft.</p></div></div>
+
+<script>/*ROOM*/</script>
+<script>{
+const SEATS=/*SEATS*/;
+const $=i=>document.getElementById(i);
+// pieces: [beat, length, staff step from bottom line, sounding note, tied to next]
+const P=[[1,1,-4,0,1],[2,.5,-4,0],[2.5,1,-2,1],[3.5,.5,0,2,1],[4,.75,0,2],[4.75,.25,1,3],[5,1,1,4,1],[6,.5,1,4],[6.5,1,2,5],[7.5,.5,3,6],[8,1,2,7],[9,.75,-2,8],[9.75,.25,-1,9],[10,2,0,10,1],[12,.5,0,10],[12.5,.5,-4,11],[13,.5,-3,12],[13.5,.5,-2,13],[14,2,-1,14,1],[16,.5,-1,14],[16.5,1,-2,15],[17.5,.5,-3,16,1],[18,1.5,-3,16],[19.5,.5,-2,17],[20,2,-2,18]];
+const BEAMS=[[4,5],[11,12],[14,15,16,17]];
+const M=[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60];
+const EV=M.map((m,i)=>{const q=P.filter(p=>p[3]===i);return{m,t:q[0][0],d:q.reduce((a,p)=>a+p[1],0)}});
+const F={all:[0,18],a:[0,7],b:[5,10],c:[11,18]};
+const NAMES={all:'The whole tune',a:'The climb',b:'The ache',c:'The spear'};
+const TEXT={
+all:[`Hum along and you will notice it never quite lands on a beat you can tap. That is on purpose. It should feel like it was already going before you walked in.`,
+`Wagner wrote this tune down in August 1877 with his hat and coat still on, about to go out and meet his wife Cosima. She put it in her diary. The melody came first, and he changed the words of the ceremony to fit it.`,
+`A quarter rest opens the opera, so the first sound is already late. Ties carry notes over three of the five barlines. The line leaves A-flat major for C minor and slips back, but it stops on C, the third of the home chord, so it closes without closing.`],
+a:[`It rises like someone looking up. Three notes of a plain, warm chord, then it keeps going.`,
+`The very last words sung in the opera use this shape. Listeners have called it fellowship and also redemption. Wagner was wary of fixed labels, so treat the name as a handle and trust your ear.`,
+`A-flat, C, E-flat: a tonic arpeggio, carried on by F and G to a brief high A-flat. The peak is a passing eighth note at the end of bar 2, and the weight falls on the G after it.`],
+b:[`Something goes wrong here. The tune drops, and the light changes for a moment.`,
+`This is linked to Amfortas, the king of the Grail knights, who has a wound that will not heal. Wagner told Cosima his sufferings were already contained in this melody.`,
+`G falls a fifth to C, then a D-natural that does not belong to A-flat major pulls the ear into C minor. When the prelude repeats the tune at bar 20, it starts in that key: a detour here becomes the road.`],
+c:[`Four notes step upward, then it sinks and settles. It sounds like a question asked quietly.`,
+`This becomes the music of the spear that wounded Amfortas. It is also the only thing that can heal him. The wound and the cure come from the same breath of melody.`,
+`A-flat, B-flat, C, D-flat in even eighths, then a falling semitone, D-flat to C. Everett treats that falling semitone as the seed of the motif of suffering.`]};
+const DEPTH=['New here','Curious','Deep end'],INST={vn:'Violins, muted',vc:'Cellos, muted',cl:'Clarinet',bn:'Bassoon'};
+let frag='all',depth=0,seat=0,on={vn:1,vc:1,cl:1,bn:1};
+
+function draw(){
+ const W=$('staff').clientWidth||700,sys=W<760?2:1,H=sys===2?330:210,g=7,out=[];
+ $('staff').setAttribute('viewBox',`0 0 ${W} ${H}`);$('staff').style.height=H+'px';
+ const per=sys===2?12:24,left=76,span=W-left-8,bot=s=>104+s*165;
+ const at={},barX={};
+ for(let s=0;s<sys;s++){const it=[];let x=s?.1:1;P.forEach((p,i)=>{const b=p[0];if(Math.min(sys-1,Math.floor(b/per))!==s)return;if(b%4===0&&b>s*per){barX[b]=[x,s];x+=.62}if(p[3]===9)x+=.45;it.push([b,x]);x+=.5+Math.sqrt(p[1])*.62+(p[1]===.75||p[1]===1.5?.15:0)});
+  const k=(span-16)/x,f=v=>left+14+v*k;it.forEach(([b,v])=>at[b]=[f(v),s]);for(const b in barX)if(barX[b][1]===s)barX[b]=[f(barX[b][0]),s,1]}
+ const pos=b=>at[b];
+ for(let s=0;s<sys;s++){const y=bot(s);
+  for(let l=0;l<5;l++)out.push(`<line x1="0" x2="${W}" y1="${y-l*2*g}" y2="${y-l*2*g}" stroke="#b8717f" stroke-width="1"/>`);
+  out.push(`<text x="4" y="${y-2*g+6}" font-size="50" font-family="Noto Music">𝄞</text>`);
+  [4,7,3,6].forEach((k,i)=>out.push(`<text x="${38+i*9}" y="${y-k*g+6}" font-size="21" font-family="Noto Music,serif">♭</text>`));
+  for(let b=4;b<=per;b+=4){const q=s*per+b;if(q>20)continue;const x=q===(s+1)*per||!barX[q]?W-1:barX[q][0];out.push(`<line x1="${x}" x2="${x}" y1="${y}" y2="${y-8*g}" stroke="#b8717f"/>`)}
+ }
+ const rx=left+20;out.push(`<path d="M${rx} ${bot(0)-6*g}l6 9q-7 6 1 13q-9-2-3 7" fill="none" stroke="#fff4f2" stroke-width="2.4"/>`);
+ const xy=P.map(p=>{const[x,s]=pos(p[0]);return[x,bot(s)-p[2]*g,s]});
+ const [lo,hi]=F[frag];
+ P.forEach((p,i)=>{const[x,y,s]=xy[i],dim=p[3]<lo||p[3]>hi,o=[],beam=BEAMS.find(b=>b.includes(i));
+  for(let k=-2;k>=p[2];k-=2)out.push(`<line x1="${x-12}" x2="${x+12}" y1="${bot(s)-k*g}" y2="${bot(s)-k*g}" stroke="#b8717f"/>`);
+  o.push(`<ellipse cx="${x}" cy="${y}" rx="8" ry="5.6" transform="rotate(-20 ${x} ${y})" ${p[1]>=2?'fill="none" stroke-width="2.6"':'stroke-width="0"'}/>`);
+  let top=y-42;if(beam)top=Math.min(...beam.map(j=>xy[j][1]))-36;
+  o.push(`<line x1="${x+7}" x2="${x+7}" y1="${y-2}" y2="${top}" stroke-width="1.8"/>`);
+  if(!beam&&p[1]===.5)o.push(`<path d="M${x+7} ${top}q2 10 9 15q5 6 1 13q0-9-10-14z" stroke-width="0"/>`);
+  if(beam&&i!==beam.at(-1))o.push(`<rect x="${x+6}" y="${top}" width="${xy[i+1][0]-x+2}" height="5" stroke-width="0"/>`);
+  if(p[1]===.25)o.push(`<rect x="${x-3}" y="${top+9}" width="11" height="4.5" stroke-width="0"/>`);
+  if(p[1]===.75||p[1]===1.5)o.push(`<circle cx="${x+14}" cy="${y-3}" r="2.4" stroke-width="0"/>`);
+  if(p[3]===9)o.push(`<text x="${x-17}" y="${y+6}" font-size="21" font-family="Noto Music,serif">♮</text>`);
+  if(p[4]){const same=xy[i+1][2]===s,x2=same?xy[i+1][0]:W-4;o.push(`<path d="M${x+2} ${y+11}Q${(x+x2)/2} ${y+22} ${x2-2} ${y+11}" fill="none" stroke-width="1.7"/>`)}
+  out.push(`<g class="n${dim?' dim':''}" data-e="${p[3]}">${o.join('')}</g>`)});
+ $('staff').innerHTML=out.join('');
+}
+function say(){$('say').innerHTML=`<h2>${NAMES[frag]}</h2><p>${TEXT[frag][depth]}</p>`}
+function group(id,items,get,set){$(id).innerHTML+=Object.entries(items).map(([k,v])=>`<button data-k="${k}">${v}</button>`).join('');const r=()=>$(id).querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',!!get(b.dataset.k)));$(id).addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){set(b.dataset.k);r()}});r()}
+
+// sound
+let ctx,out,mixG={},live=[],raf,irs={},playing=null;
+const hz=m=>440*2**((m-69)/12);
+function init(){if(ctx)return ctx.resume();ctx=new(window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();out.gain.value=.8;const c=ctx.createDynamicsCompressor();out.connect(c).connect(ctx.destination)}
+function room(){const c=ctx.createConvolver();c.normalize=false;if(!irs[seat]){const r=RoomAudio.build(SEATS[seat],'pit',ctx.sampleRate),b=ctx.createBuffer(2,r.left.length,ctx.sampleRate);b.copyToChannel(r.left,0);b.copyToChannel(r.right,1);irs[seat]=b}c.buffer=irs[seat];c.connect(out);return c}
+const V={vn:{w:'sawtooth',lp:1500,g:.16,det:[-7,0,6],a:.22},vc:{w:'sawtooth',lp:900,g:.18,det:[-4,5],a:.25},cl:{h:[0,1,.04,.45,.03,.2,.02,.08],lp:2400,g:.2,det:[0],a:.1},bn:{h:[0,.55,1,.7,.35,.2,.1,.06],lp:1700,g:.16,det:[2],a:.1},br:{h:[0,.8,1,.8,.55,.35,.2,.1],lp:1500,g:.13,det:[-3,3],a:.12}};
+function note(v,m,t,d,dest,vol){const s=V[v],g=ctx.createGain(),f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=s.lp;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(s.g*vol/s.det.length**.5,t+Math.min(s.a,d*.4));g.gain.setValueAtTime(s.g*vol/s.det.length**.5,t+d*.88);g.gain.linearRampToValueAtTime(0,t+d+.12);f.connect(g).connect(dest);
+ for(const c of s.det){const o=ctx.createOscillator();if(s.h)o.setPeriodicWave(ctx.createPeriodicWave(new Float32Array(s.h.length),new Float32Array(s.h)));else o.type=s.w;o.frequency.value=hz(m);o.detune.value=c;o.connect(f);o.start(t);o.stop(t+d+.2);live.push(o)}}
+function stop(){cancelAnimationFrame(raf);live.forEach(o=>{try{o.stop()}catch{}});live=[];document.querySelectorAll('.n.on').forEach(n=>n.classList.remove('on'));playing=null;label()}
+function label(){$('play').textContent=playing==='tune'?'Stop':'Play';$('play2').textContent=playing==='tune'?'Stop':'Play from this seat'}
+function tune(){if(playing==='tune')return stop();stop();init();const beat=60/42,[lo,hi]=F[frag],t0=ctx.currentTime+.15,b0=EV[lo].t,r=room();
+ for(const v in INST){mixG[v]=ctx.createGain();mixG[v].gain.value=on[v];mixG[v].connect(r);for(let i=lo;i<=hi;i++){const e=EV[i],sw=.55+.45*Math.sin(Math.PI*Math.min(1,(e.t+1)/17));note(v,e.m,t0+(e.t-b0)*beat,e.d*beat,mixG[v],sw)}}
+ playing='tune';label();const end=(EV[hi].t+EV[hi].d-b0)*beat;
+ const tick=()=>{const b=(ctx.currentTime-t0)/beat+b0;document.querySelectorAll('.n').forEach(n=>{const e=EV[n.dataset.e];n.classList.toggle('on',b>=e.t&&b<e.t+e.d&&+n.dataset.e>=lo&&+n.dataset.e<=hi)});if(ctx.currentTime-t0>end+.3)stop();else raf=requestAnimationFrame(tick)};tick()}
+const EX={grail:[[0,2,[63,60,56]],[2,1.5,[65,60,56,53]],[3.5,.5,[68,61,53,49]],[4,2,[68,61,53,49]],[6,.5,[70,61,49,46]],[6.5,.5,[72,63,49,46]],[7,.5,[73,65,49,46]],[7.5,.5,[75,67,49,46]],[8,4,[75,68,51,48,44]]],faith:[[0,1,[63]],[1,1,[68]],[2,1,[67]],[3,1,[65]],[4,2,[63]],[6,1,[65]],[7,3,[67]]]};
+function ex(k){if(playing===k)return stop();stop();init();const r=room(),t0=ctx.currentTime+.15,beat=k==='grail'?60/50:60/62;for(const[b,d,c]of EX[k])for(const m of c)note('br',m,t0+b*beat,d*beat,r,c.length>1?.75:1.3);playing=k}
+
+$('frag').innerHTML='<button class="go" id="play">Play</button>';
+group('frag',NAMES,k=>k===frag,k=>{if(playing)stop();frag=k;draw();say()});
+group('depth',DEPTH,k=>+k===depth,k=>{depth=+k;say()});
+group('mix',INST,k=>on[k],k=>{on[k]=on[k]?0:1;if(mixG[k]&&ctx)mixG[k].gain.setTargetAtTime(on[k],ctx.currentTime,.06)});
+group('seats',SEATS.map(s=>`<b>${s.name}</b><span>${s.note}</span>`),k=>+k===seat,k=>{if(playing)stop();seat=+k});
+$('play').addEventListener('click',tune);$('play2').addEventListener('click',tune);
+document.querySelectorAll('[data-ex]').forEach(b=>b.addEventListener('click',()=>ex(b.dataset.ex)));
+say();const ro=new ResizeObserver(draw);ro.observe($('staff'));
+}</script></body></html>
