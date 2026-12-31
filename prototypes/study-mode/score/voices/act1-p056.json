@@ -6,9 +6,50 @@
  "older_checked": false,
  "poem_checked": false,
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "Transcribe Gurnemanz's story, pages 22 to 39",
+  "bars": [
+   27,
+   29,
+   31,
+   49,
+   50,
+   55,
+   62,
+   68,
+   75,
+   85,
+   92,
+   110,
+   121,
+   125,
+   127,
+   128,
+   152,
+   176
+  ],
+  "differences": [
+   {
+    "bar": 55,
+    "what": "upper staff, half note on beat 1: first D4, second E4",
+    "right": "second"
+   },
+   {
+    "bar": 29,
+    "what": "Parsifal entered as printed, not an octave lower as a tenor sounds (all his bars in this stretch, now lowered)",
+    "right": "second"
+   },
+   {
+    "bar": 31,
+    "what": "same octave slip",
+    "right": "second"
+   },
+   {
+    "bar": 62,
+    "what": "C sharp or C natural at the end of beat 2: the sharp earlier in the bar still holds",
+    "right": "first"
+   }
+  ],
+  "outside_the_sample": "Page 58, system 6 (4 bars, now 56-59) was missing altogether. Typed by the second reader, so not yet read twice. Every bar from the old 56 on moved up by 4."
  },
  "statements": [
   {
@@ -935,73 +976,73 @@
    "english": "Gradually, while Gurnemanz and Parsifal seem to walk, the scene has been changing more and more noticeably; the forest disappears, and in walls of rock a gateway opens, which now closes the two of them in."
   },
   {
-   "bar": 78,
+   "bar": 82,
    "beat": 0,
    "german": "Dieser Takt wird, als anwachsendes und dann abnehmendes Glockengeläute, nach der Notenvorschrift viermal - wenn nöthig auch öfter - wiederholt.",
    "english": "(Footnote.) This bar is repeated four times as written, or more often if needed, as a pealing of bells that grows and then dies away."
   },
   {
-   "bar": 79,
+   "bar": 83,
    "beat": 0,
    "german": "Durch aufsteigende gemauerte Gänge führend, hat die Scene sich vollständig verwandelt: GURNEMANZ und PARSIFAL treten jetzt in den mächtigen Saal der Gralsburg ein.",
    "english": "Leading through rising passages of masonry, the scene has changed completely: Gurnemanz and Parsifal now enter the mighty hall of the Grail castle."
   },
   {
-   "bar": 87,
+   "bar": 91,
    "beat": 0,
    "german": "SCENE: Säulenhalle mit Kuppelgewölbe den Speiseraum überdeckend. Auf beiden Seiten des Hintergrundes werden die Thüren geöffnet: von rechts schreiten die Ritter des Grales herein und reihen sich um die Speisetafeln.",
    "english": "Scene: a pillared hall with a vaulted dome over the dining space. On both sides of the background the doors are opened: from the right the knights of the Grail walk in and take their places in rows around the dining tables."
   },
   {
-   "bar": 98,
+   "bar": 102,
    "beat": 0,
    "german": "Ein Zug von Knappen durchschreitet schnelleren Schrittes die Scene nach hinten zu.",
    "english": "A procession of squires crosses the stage towards the back at a quicker step."
   },
   {
-   "bar": 106,
+   "bar": 110,
    "beat": 0,
    "german": "Ein zweiter Zug von Knappen durchschreitet den Saal.",
    "english": "A second procession of squires crosses the hall."
   },
   {
-   "bar": 124,
+   "bar": 128,
    "beat": 0,
    "german": "Die versammelten Ritter stellen sich an den Speisetafeln auf.",
    "english": "The assembled knights take up their places at the dining tables."
   },
   {
-   "bar": 128,
+   "bar": 132,
    "beat": 2,
    "german": "Hier wird von Knappen und dienenden Brüdern durch die entgegengesetzte Thüre AMFORTAS auf einer Sänfte hereingetragen: vor ihm schreiten die vier Knappen, welche den verhängten Schrein des Grales tragen. Dieser Zug begiebt sich nach der Mitte des Hintergrundes, wo ein erhöhetes Ruhebett aufgerichtet steht, auf welches AMFORTAS von der Sänfte herab niedergelassen wird; hiervor steht ein länglicher Steintisch, auf welchen die Knaben den verhängten Grals-Schrein hinstellen.",
    "english": "Here Amfortas is carried in on a litter by squires and serving brothers through the opposite door: before him walk the four squires who carry the covered shrine of the Grail. This procession goes to the middle of the background, where a raised couch stands ready, onto which Amfortas is let down from the litter; in front of it stands a long stone table, on which the boys set down the covered Grail shrine."
   },
   {
-   "bar": 129,
+   "bar": 133,
    "beat": 0,
    "german": "JÜNGLINGE (Aus der mittleren Höhe vernehmbar.)",
    "english": "Youths (heard from half way up)."
   },
   {
-   "bar": 151,
+   "bar": 155,
    "beat": 0,
    "german": "KNABEN (aus der äussersten Höhe der Kuppel).",
    "english": "Boys (from the very top of the dome)."
   },
   {
-   "bar": 170,
+   "bar": 174,
    "beat": 0,
    "german": "Nachdem Alle ihre Stelle eingenommen und ein allgemeiner Stillstand eingetreten war vernimmt man vom tiefsten Hintergrunde her, aus der gewölbten Nische hinter dem Ruhebette des AMFORTAS, die Stimme des alten TITUREL, wie aus einem Grabe heraufdringend.",
    "english": "After all have taken their places and everything has come to a standstill, the voice of the aged Titurel is heard from the farthest background, from the vaulted niche behind Amfortas's couch, as if rising from a grave."
   },
   {
-   "bar": 173,
+   "bar": 177,
    "beat": 2,
    "german": "Langes Schweigen.",
    "english": "Long silence."
   },
   {
-   "bar": 178,
+   "bar": 182,
    "beat": 0,
    "german": "Langes Schweigen.",
    "english": "Long silence."
