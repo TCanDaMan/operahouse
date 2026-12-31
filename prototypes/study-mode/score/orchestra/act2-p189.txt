@@ -1,17 +1,11 @@
 # Parsifal, Act II, act2-p189 (Parsifal refuses Kundry, her curse, the spear, to the end of the act), 259 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200b, archive.org parsifaleinbhnen02wagn, images 290 (from its fifth bar) to 343.
-# Typed 2026-12-31 by one reader; NOT yet second-read. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Typed 2026-12-31 by one reader; second-read by another thread on 2026-12-31, all 259 bars: 2 wrong (126-127, the four horns left out), corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # The violas of bars 221-227 are printed on two staves: va.a and va.b. "thunder" is the thunder machine on the stage (bars 224-227).
 # The harp's glissando of bar 213 has 21 notes in two beats: entered as 6 thirty-seconds and 15 triplet thirty-seconds; the right hand is hp, the left hand hp.b.
 # Not in the data (no way to write them): grace notes before bar 61 beat 2 (violins 1, D natural B flat) and before bars 159 and 206 beat 2 (violins, D D); the endings of trills in bars 69-76 (strings), 77 (winds), 79-83 (cellos, violins 1), 142-143 (violins 2).
 # ? 7 horn 3: the A flat after the barline carries no sign.
 # ? 45-46 trombone 2: tie or slur.
-# ? 63 bassoon 2: G, then B flat.
-# ? 70 violas: dotted quarters with strokes, entered as quarters.
-# ? 129-130 clarinet 2, horn 3: ties.
-# ? 136 cellos: C sharp in octaves, though the staff is marked "Vc." only.
-# ? 185 violas: the middle note of the last triplet, read as C.
-# ? 249 violins: the last E sharp and the E before it as printed; the vocal score's piano has a different run.
 @bars 1-40 4/4 key=-3
 fl1@40 | r2 r4 !pp b=4/4
 ob1@27 | !fp db5/2. c5/4 | b=4/2.~ b4/8 d=5/8 | !fp d5/2. db5/4 | c5/4 r4 r2 | r1 | r1 | !p ab4/2 a=4/4~ a4/8 r8 | !p ab4/2 a=4/2 | cb5/4 bb4/4 !p cb5/2 | bb4/2 b=4/2 | !f d5/4~ d5/16 r16 r8 r2
@@ -279,12 +273,12 @@ cl3@126 | r4 !f c#5/4 d#5/4 e5/4 | !fp e5/1 | !f c=5/2~ c5/8 r8 r4 | r4 !f b4/2 
 hn1 in F@142 | r4 !f g#4/2. | d5/8 r8 r4 r2 | r4 a4/2. | !p g#4/2~ g4/8 r8 r4 | r1 | r1 | r4 !p a4/4 bb4/4 b=4/8 c5/8 | a4/4:^ r4 r2
 hn1 in F@155 | !p b4/1 | a#4/1
 hn12 in F@115 | r4 !f <eb5~,a4~>/2 <eb5,a4>/8 r8 | r4 !f <eb5~,a4~>/2 <eb5,a4>/8 r8 | r4 !f <d#5~,f#4~>/2 <d5,f4>/8 r8 | r4 !f <d#5~,f#4~>/2 <d5,f4>/8 r8
-hn12 in F@128 | !f <d5~,f4~>/2 <d5,f4>/8 r8 r4 | r4 !f <c5,a4>/2 <e5,a4>/4 | <d#5~,f#4~>/2 <d5,f4>/8 r8 r4
+hn12 in F@127 | r4 !p a4/4 b4/4 c5/4 | !f <d5~,f4~>/2 <d5,f4>/8 r8 r4 | r4 !f <c5,a4>/2 <e5,a4>/4 | <d#5~,f#4~>/2 <d5,f4>/8 r8 r4
 hn2 in F@142 | r4 !f g#4/2. | b4/8 r8 r4 r2
 hn2 in F@150 | r4 !p f#4/2. | f=4/4~ f4/8 r8 r2
 hn3 in F@143 | r4 !fp g#4/2. | b4/8:^ r8 r4 r2 | !pp b4/2~ b4/8 r8 r4 | r1 | r1 | r4 !p f#4/2. | f=4/4:^ r4 r2 | r1 | r1 | r1 | r1 | r1 | r1 | r2 r8 f#4/4. | !sf f=4/4 r4 r2
 hn34 in F@115 | r4 !f <c5~,f#4~>/2 <c5,f4>/8 r8 | r4 !f <c5~,f#4~>/2 <c5,f4>/8 r8 | r4 !f <c5~,a3~>/2 <c5,a3>/8 r8 | r4 !f <a4~,c4~>/2 <a4,c4>/8 r8
-hn34 in F@128 | !f <a4~,d4~>/2 <a4,d4>/8 r8 r4 | r4 !f <e4,c4>/2 <c5~,e4>/4 | <c5~,f#4~>/2 <c5,f4>/8 r8 r4
+hn34 in F@126 | r4 !f f#4/4 g#4/4 a4/4 | !fp a4/4~ a4/8 r8 r2 | !f <a4~,d4~>/2 <a4,d4>/8 r8 r4 | r4 !f <e4,c4>/2 <c5~,e4>/4 | <c5~,f#4~>/2 <c5,f4>/8 r8 r4
 bn1@123 | !fp f#3/1
 bn1@142 | r4 !f g3/4 g#3/4 a3/8 bb3/8 | g=3/8 r8 r4 r2
 bn1@144 | r4 ab3/4 a=3/4 bb3/8 b=3/8 | !pp a#3/2~ a3/8 r8 r4
