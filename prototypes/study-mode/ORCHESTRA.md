@@ -110,6 +110,8 @@ Second reading of act2-p094, all 426 bars, by another thread (2026-12-31): 11 wr
 
 Second reading of act2-p117, all 95 bars, by another thread (2026-12-31): 1 wrong. Bar 81 (clarinet 1: D is one beat, not two). Corrected. The D flats of bars 81 (oboe 1, violins 1), 82 (oboe 1) and 83 (violas) are printed. Slurs not typed yet.
 
+Second reading of act2-p133, all 139 bars, by another thread (2026-12-31): 2 wrong. Bar 5 (flutes 2 and 3, oboe 3, English horn, clarinet 3: dotted rhythm) and 73 (basses, length). Corrected. Slurs not typed yet.
+
 ## Pages of act1-p022 (vol. 1, image = bars)
 82 = act1-p008's last 2, then 1-2; 83 = 3-6; 84 = 7-11; 85 = 12-18; 86 = 19-21; 87 = 22-28; 88 = 29-31; 89 = 32-34; 90 = 35-43; 91 = 44-52; 92 = 53-58; 93 = 59-67; 94 = 68-75; 95 = 76-81; 96 = 82-87; 97 = 88-90; 98 = 91-100; 99 = 101-107;
 100 = 108-113; 101 = 114-116; 102 = 117-120; 103 = 121-123; 104 = 124-126; 105 = 127-130; 106 = 131-134; 107 = 135-137; 108 = 138-141; 109 = 142-147; 110 = 148-150; 111 = 151-157; 112 = 158-166; 113 = 167-174; 114 = 175-181; 115 = 182-186; 116 = 187-190; 117 = 191-197; 118 = 198-201; 119 = 202-205;
