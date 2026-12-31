@@ -160,7 +160,7 @@ function page(show){
   b.onpointerdown=e=>{on=true;x0=e.clientX;y0=e.clientY;b.setPointerCapture(e.pointerId);see(e)};b.onpointermove=e=>{if(on)see(e)}
   b.onpointercancel=()=>{on=false;$('who').classList.remove('on')}
   b.onpointerup=e=>{if(!on)return;on=false;$('who').classList.remove('on');go(tm(e))};b.onclick=e=>{if(!e.detail)go(s.t0)}
-  const go=t=>{K.warm().then(()=>K.rec.orch.load(['piano'])).catch(()=>{});const from=b;enter(P,from,true);K.pos=t;P.act.ready(t).then(()=>{regroup();P.s.stage.need()}).catch(lost);dive(0);go_()}
+  const go=t=>{K.warm().then(()=>K.rec.pianoIn()).catch(()=>{});const from=b;enter(P,from,true);K.pos=t;P.act.ready(t).then(()=>{regroup();P.s.stage.need()}).catch(lost);dive(0);go_()}
  })
 }
 const lost=()=>hint('This part of the score did not load. Check the connection, then try again.',6000)
@@ -263,4 +263,7 @@ function boot(){
  enter(pieces[0]);const d=$('door');d.hidden=false;quiet();d.innerHTML=`<canvas data-art="hero" aria-hidden="true"></canvas><div><h1>Do you read music?</h1><p>It only changes how you see it first. You can switch at any time.</p><div class="ways">${[['Yes','Start with the score'],['A little','The score, with its shapes lit up'],['Not yet','Start with ribbons of sound']].map(([a,b],i)=>`<button data-i="${i}">${mini(i)}<span><b>${a}</b>${b}</span></button>`).join('')}</div></div>`
  illustrate(d.firstChild);d.querySelectorAll('button').forEach(b=>b.onclick=()=>{look=+b.dataset.i;depth=[2,1,0][look];mem.set('look',look);mem.set('depth',depth);d.hidden=true;P.s.core.warm().then(r=>r.cut?.(0)).catch(()=>{});lastSaid='';say();P.s.stage.need();$('cv').focus({preventScroll:true});nudge()})
 }
+// the first piano notes are fetched while the page is being looked at, so the first tap sounds at once
+const EARLY=new Map();globalThis.EARLY=EARLY
+addEventListener('load',()=>setTimeout(()=>{const u=new URL('sound/samples/pianoFirst.json',document.baseURI).href;EARLY.set(u,fetch(u));import('./sound/sound.js').catch(()=>{})},300))
 document.write('<script src="full.js"><\/script><script src="tape.js"><\/script><script>boot()<\/script>')

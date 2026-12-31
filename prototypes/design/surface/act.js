@@ -59,7 +59,9 @@ const engine=(clock,files,bar)=>m=>{
   taped(id){return this.usable()&&(id?!sings.has(id)&&id!=='bells'&&!id.startsWith('piano'):(this.playing?this.pos():this.from)<cutS)}
   cut(i){return i*20>=cutS?null:super.cut(i)}
   needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano']}
-  load(f){if(this.taped()){this.orch.load(['piano']).catch(()=>{});return Promise.resolve()}return this.orch.load(this.needs(),{onProgress:f})}
+  load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();return n.join()==='piano'?this.pianoIn(f):this.orch.load(n,{onProgress:f})}
+  // ten short piano notes are here in a moment; the whole piano takes their place as soon as it has come
+  async pianoIn(f){const o=this.orch;if(!o.has('piano')){await o.load(['pianoFirst'],{onProgress:f});if(!o.has('piano')&&o.has('pianoFirst'))o.ready.set('piano',o.ready.get('pianoFirst'))}const all=o.load(['piano']);if(!o.has('piano'))await all}
   async play(a,z,o={}){
    this.halt();if(o.speed)this.speed=o.speed;const b=this.bars[a-1],p=this.sec(b.start+(o.from?.beat||0));this.from=p
    if(this.taped()){const c=this.cut(Math.floor(p/20));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}

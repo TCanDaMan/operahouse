@@ -4,7 +4,7 @@
 const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null,act=null,fams=null})=>{
 const INK='#182e2b',PAPER='#fbf8f0',RED='#be3b21',SP=40,still=matchMedia('(prefers-reduced-motion:reduce)')
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,step=(v,a,b)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)}
-let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,gen=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
+let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',seen_='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,gen=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
 const U0=left
 
 /* ---------- where things are: time to engraved x, one entry per moment that has a note */
@@ -128,6 +128,12 @@ function visit(t,ms=1500,sp){
 }
 
 /* ---------- drawing */
+// a slower device draws a little less finely while the music moves, and in full again once it rests
+let moved_=false,run_=[],coarse=0,easy=0,lastF=0,rest=0;const FINE=[1,.75,.6],dots=()=>Math.max(1,Math.min(2,devicePixelRatio||1)*FINE[easy])
+function pace(now,moving){
+ clearTimeout(rest);if(moving){const d=now-lastF;if(lastF&&d<250)run_.push(d);if(run_.length>=24){const m=run_.sort((a,b)=>a-b)[12];run_=[];if(m>27&&coarse<2&&dots()>1)coarse++}}else run_=[];lastF=now
+ const e=moving?coarse:easy;if(e!==easy){easy=e;measure()}if(easy)rest=setTimeout(()=>{run_=[];lastF=0;easy=0;measure();need()},220)
+}
 const need=()=>{if(!raf&&cv)raf=requestAnimationFrame(frame)}
 function frame(now){
  raf=0;if(!cv?.isConnected||!W)return
@@ -136,15 +142,19 @@ function frame(now){
  else if(anchor&&fit()){more=true}
  else if(!anchor&&state.on()&&now>held){const p=state.pos();view();const x=xAt(p),aim=Math.max(W*.33,v.PL+30);cam={...cam,t:p,sx:x+(aim-x)*.09,sy:cam.sy};more=true}
  if(anchor){cam.t=state.pos();cam.sx=anchor(W)} // the music moves under a line that stays put
- draw();state.drawn?.(v);if(more||state.on())need()
+ pace(now,moved_);const was=seen_;draw();moved_=was!==seen_;state.drawn?.(v);if(more||state.on())need()
 }
 // left alone, the picture opens and closes so that everyone who is playing fits
 function fit(){if(!state.auto?.())return false;const L=H-inset(),top=val(head),t=clamp((L-top-4)/rowsH,innerWidth<=760?1.45:1.7,readable()*1.12),d=Math.log(t/cam.sp);cam.ry=rowsH/2;cam.sy=top+(L-top)/2;if(Math.abs(d)<.004)return false;cam.sp*=Math.exp(still.matches?d:d*.045);return true}
 function wash(){
  const g=c.createLinearGradient(xAt(0),0,xAt(T),0);(tint||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b))
  c.globalAlpha=1-v.a*(1-light);c.fillStyle=g;c.fillRect(0,0,W,H)
- if(!noise){noise=document.createElement('canvas');noise.width=noise.height=160;const k=noise.getContext('2d'),im=k.createImageData(160,160);let s=7;for(let i=0;i<im.data.length;i+=4){s=Math.imul(s,1664525)+1013904223>>>0;im.data[i]=im.data[i+1]=im.data[i+2]=s>>>31?255:0;im.data[i+3]=(s>>>8)%34}k.putImageData(im,0,0)}
- c.fillStyle=c.createPattern(noise,'repeat');c.globalAlpha=.5-v.a*.3;c.fillRect(0,0,W,H);c.globalAlpha=1
+ c.globalAlpha=1
+}
+// the grain of the paper lies behind the canvas, so it costs nothing while the music moves
+function paper(){
+ noise??=[.5,.2].map(f=>{const o=document.createElement('canvas');o.width=o.height=160;const k=o.getContext('2d'),im=k.createImageData(160,160);let s=7;for(let i=0;i<im.data.length;i+=4){s=Math.imul(s,1664525)+1013904223>>>0;im.data[i]=im.data[i+1]=im.data[i+2]=s>>>31?255:0;im.data[i+3]=(s>>>8)%34*f}k.putImageData(im,0,0);return`${PAPER} url(${o.toDataURL()})`})
+ const f=noise[+(v.a>.5)];if(cv.paper!==f){cv.paper=f;cv.style.background=f}
 }
 function ribbon(l,r,t0,t1,upto){
  const s=l.s;c.beginPath();for(let i=seek(s,t0-l.long,n=>n.at);i<s.length&&s[i].at<t1;i++){const n=s[i];if(n.at+n[8]<t0)continue
@@ -154,14 +164,15 @@ function ribbon(l,r,t0,t1,upto){
  c.stroke()
 }
 function draw(){
- view();const {sp,k,a,n,PL,ox,oy}=v,q=Math.min(2,devicePixelRatio||1),key=[sp,ox,oy,W,H,q,!!eng,gen,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join(''),state.ver()].join()
- // the still part is painted once and kept while the camera rests
- c=back;const fresh=key!==kept;kept=key;if(fresh&&(base.width!==cv.width||base.height!==cv.height)){base.width=cv.width;base.height=cv.height}
- if(fresh)paintScore(q)
- c=front;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.drawImage(base,0,0);c.setTransform(q,0,0,q,0,0);paintNow()
+ view();const {sp,k,a,n,PL,ox,oy}=v,q=dots(),key=[sp,ox,oy,W,H,q,!!eng,gen,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join(''),state.ver()].join()
+ // while the camera moves the page is painted straight away; once it rests, the still part is kept and only what sounds is painted again
+ paper();const moved=key!==seen_;seen_=key;c=front
+ if(moved)paintScore(q)
+ else{if(key!==kept){kept=key;c=back;if(base.width!==cv.width||base.height!==cv.height){base.width=cv.width;base.height=cv.height}paintScore(q);c=front}c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,cv.width,cv.height);c.drawImage(base,0,0);c.setTransform(q,0,0,q,0,0)}
+ paintNow()
 }
 function paintScore(q){
- const {sp,k,a,n,PL,ox,oy}=v;c.setTransform(q,0,0,q,0,0);c.globalAlpha=1;c.fillStyle=PAPER;c.fillRect(0,0,W,H);wash()
+ const {sp,k,a,n,PL,ox,oy}=v;c.setTransform(q,0,0,q,0,0);c.globalAlpha=1;c.clearRect(0,0,W,H);wash()
  const t0=timeAt(-20),t1=timeAt(W+20),u0=(-30-ox)/k,u1=(W+30-ox)/k,b0=state.bar(t0),b1=state.bar(t1),look=state.look(),mine=new Set(state.shown()),every=mine.size===LN.length
  c.lineCap='round';c.lineJoin='round'
  const barX=i=>i<B.length?lerp(xAt(B[i][4]),ox+(eng?eng.bars[i]:X(B[i][4]))*k,a):ox+XT*k
@@ -306,7 +317,7 @@ function attach(el){
 }
 const inner={get v(){return v},get cam(){return cam},get W(){return W},get H(){return H},view,need,near,grabAt,rowAt,wordAt,xAt,timeAt,least,most,setPull,readable,noteX,noteY,rows:()=>rows,land(){fly=null},glow(ms){glow=performance.now()+ms;setTimeout(need,ms+20)},size(f,y=H/2){view();fly=null;const ry=(y-v.oy)/v.sp;cam={...cam,ry,sy:y,sp:clamp(cam.sp*f,least(),most())};need()}}
 function setPull(p,now){pullT=clamp(p,0,1);if(now)pull=pullT;held=performance.now()+800;state.pulled(pullT);need()}
-function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(w<120)return/* a passing 16 px layout would divide by zero */;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
+function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=dots();if(w<120)return/* a passing 16 px layout would divide by zero */;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
 /** Bring the moment into view without changing the size. */
 function reveal(t,ms=350){if(!cam||!W)return;view();const x=xAt(t);if(x<v.PL||x>W-30)go({...cam,t,sx:Math.max(W*.3,v.PL+20)},ms);need()}
 return{inner,go,attach,load,feed,gauge,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},

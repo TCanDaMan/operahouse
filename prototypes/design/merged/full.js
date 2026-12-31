@@ -58,14 +58,16 @@ function studyData(){
 // the piano part: tremolos struck note by note, everything else held by the pedal until the bass moves
 function struck(l){
  if(!l.n.length)return[]
- const keys=[...byId.pianoL.n,...byId.pianoR.n],bass=[...new Set([...B.map(b=>b[4]),...byId.pianoL.n.filter(n=>n[7]&256&&n[2]>=.25).map(n=>n.at)])].sort((a,b)=>a-b),out=[]
+ const keys=new Map(),at=n=>keys.get(n.at)||[];for(const h of [byId.pianoL,byId.pianoR])for(const n of h.n)(keys.get(n.at)||keys.set(n.at,[]).get(n.at)).push(n)
+ const L=new Set(byId.pianoL.n),next=t=>{let a=0,b=bass.length;while(a<b){const m=a+b>>1;bass[m]>t?b=m:a=m+1}return bass[a]}
+ const bass=[...new Set([...B.map(b=>b[4]),...byId.pianoL.n.filter(n=>n[7]&256&&n[2]>=.25).map(n=>n.at)])].sort((a,b)=>a-b),out=[]
  for(const n of l.n){
   // one key, one hammer: a note both hands share is struck once
-  if(l.id==='pianoR'&&n[8]&&byId.pianoL.n.some(m=>m[8]&&m.at===n.at&&m.m0===n.m0))continue
+  if(l.id==='pianoR'&&n[8]&&at(n).some(m=>L.has(m)&&m[8]&&m.m0===n.m0))continue
   // a tremolo between two chords, or one chord struck again and again, as the score says which
-  if(n[7]&3072||n[7]&8&&keys.some(m=>m.at===n.at&&m[7]&1024)){const u=B[n[0]-1][3]>90?.25:.125,two=!(n[7]&2048);for(let t=n[7]&1024?u:0;t<n[2]-.01;t+=two?2*u:u){const m=[...n];m[1]=n[1]+t;m[8]=two?u*2:u;m[7]=0;m.m0=n.m0;out.push(m)}continue}
-  if(n[7]&8){const pair=keys.filter(m=>m.at===n.at&&m[7]&8),k=pair.indexOf(n),u=.125*pair.length;for(let t=k*.125;t<n[2]-.01;t+=u){const m=[...n];m[1]=n[1]+t;m[8]=.25;m[7]=0;m.m0=n.m0;out.push(m)}continue}
-  const m=[...n];m.m0=n.m0;if(n[8])m[8]=Math.max(n[8],(bass.find(t=>t>n.at+.01)??T)-n.at);out.push(m)}
+  if(n[7]&3072||n[7]&8&&at(n).some(m=>m[7]&1024)){const u=B[n[0]-1][3]>90?.25:.125,two=!(n[7]&2048);for(let t=n[7]&1024?u:0;t<n[2]-.01;t+=two?2*u:u){const m=[...n];m[1]=n[1]+t;m[8]=two?u*2:u;m[7]=0;m.m0=n.m0;out.push(m)}continue}
+  if(n[7]&8){const pair=at(n).filter(m=>m[7]&8),k=pair.indexOf(n),u=.125*pair.length;for(let t=k*.125;t<n[2]-.01;t+=u){const m=[...n];m[1]=n[1]+t;m[8]=.25;m[7]=0;m.m0=n.m0;out.push(m)}continue}
+  const m=[...n];m.m0=n.m0;if(n[8])m[8]=Math.max(n[8],(next(n.at+.01)??T)-n.at);out.push(m)}
  return out.sort((a,b)=>a[0]-b[0]||a[1]-b[1])
 }
 const vowel=(l,n)=>{let i=n.i;while(i>0&&!l.sy[i])i--;return l.sy[i]?.[3]||'a'}
