@@ -1,0 +1,1251 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 202-212 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "second_reading": {
+  "by": "not done yet: needs another thread",
+  "bars": [],
+  "differences": []
+ },
+ "statements": [
+  {
+   "passage": "Gurnemanz hears a groan",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Von dorther kam das Stöhnen.",
+   "english": "The groaning came from over there.",
+   "words": [
+    [
+     "Von dorther",
+     "from over there"
+    ],
+    [
+     "kam",
+     "came"
+    ],
+    [
+     "das Stöhnen",
+     "the groaning, moaning"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "stoehnen"
+   ]
+  },
+  {
+   "passage": "Gurnemanz hears a groan",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So jammervoll klagt kein Wild, und gewiss gar nicht am heiligsten Morgen heut'.",
+   "english": "No beast of the forest laments so pitifully, and surely not at all today, on the holiest morning.",
+   "words": [
+    [
+     "So jammervoll",
+     "so pitifully, full of misery"
+    ],
+    [
+     "klagt",
+     "laments"
+    ],
+    [
+     "kein Wild",
+     "no game, no beast of the forest"
+    ],
+    [
+     "und gewiss",
+     "and certainly"
+    ],
+    [
+     "gar nicht",
+     "not at all"
+    ],
+    [
+     "am heiligsten Morgen",
+     "on the holiest morning"
+    ],
+    [
+     "heut'",
+     "today"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wild",
+    "heiligster"
+   ]
+  },
+  {
+   "passage": "Gurnemanz hears a groan",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Mich dünkt, ich kenne diesen Klageruf.",
+   "english": "It seems to me I know this cry of lament.",
+   "words": [
+    [
+     "Mich dünkt",
+     "it seems to me, methinks"
+    ],
+    [
+     "ich kenne",
+     "I know"
+    ],
+    [
+     "diesen Klageruf",
+     "this cry of lament"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "duenkt"
+   ]
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ha! Sie wieder da?",
+   "english": "Ha! She, here again?",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ],
+    [
+     "Sie",
+     "she"
+    ],
+    [
+     "wieder da",
+     "here again, back"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das winterlich rauhe Gedörn' hielt sie verdeckt: wie lang' schon?",
+   "english": "The thorns, rough with winter, kept her hidden: for how long already?",
+   "words": [
+    [
+     "Das winterlich rauhe Gedörn'",
+     "the wintry rough thorn-bushes"
+    ],
+    [
+     "hielt sie verdeckt",
+     "kept her covered"
+    ],
+    [
+     "wie lang' schon",
+     "how long already"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Auf! Kundry! Auf! Der Winter floh, und Lenz ist da!",
+   "english": "Up! Kundry! Up! Winter has fled, and spring is here!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "Der Winter",
+     "the winter"
+    ],
+    [
+     "floh",
+     "fled"
+    ],
+    [
+     "und Lenz",
+     "and spring (poetic)"
+    ],
+    [
+     "ist da",
+     "is here"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Erwache! Erwache dem Lenz!",
+   "english": "Awake! Awake to the spring!",
+   "words": [
+    [
+     "Erwache",
+     "awake"
+    ],
+    [
+     "dem Lenz",
+     "to the spring"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erwache-dem"
+   ]
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Kalt und starr!",
+   "english": "Cold and stiff!",
+   "words": [
+    [
+     "Kalt",
+     "cold"
+    ],
+    [
+     "starr",
+     "stiff, rigid"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Diessmal hielt' ich sie wohl für todt: doch war's ihr Stöhnen, was ich vernahm?",
+   "english": "This time I would indeed take her for dead: yet was it her groaning that I heard?",
+   "words": [
+    [
+     "Diessmal",
+     "this time"
+    ],
+    [
+     "hielt' ich sie",
+     "I would take her, I took her"
+    ],
+    [
+     "wohl",
+     "indeed, probably"
+    ],
+    [
+     "für todt",
+     "for dead"
+    ],
+    [
+     "doch",
+     "yet"
+    ],
+    [
+     "war's",
+     "was it"
+    ],
+    [
+     "ihr Stöhnen",
+     "her groaning"
+    ],
+    [
+     "was ich vernahm",
+     "that I heard"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "hielt-fuer",
+    "stoehnen"
+   ]
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du tolles Weib! Hast du kein Wort für mich?",
+   "english": "You mad woman! Have you no word for me?",
+   "words": [
+    [
+     "Du",
+     "you"
+    ],
+    [
+     "tolles Weib",
+     "mad, frenzied woman"
+    ],
+    [
+     "Hast du",
+     "have you"
+    ],
+    [
+     "kein Wort",
+     "no word"
+    ],
+    [
+     "für mich",
+     "for me"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "toll"
+   ]
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ist diess der Dank, dass dem Todesschlafe noch einmal ich dich entweckt'?",
+   "english": "Is this the thanks for my waking you once more from the sleep of death?",
+   "words": [
+    [
+     "Ist diess",
+     "is this"
+    ],
+    [
+     "der Dank",
+     "the thanks"
+    ],
+    [
+     "dass",
+     "that"
+    ],
+    [
+     "dem Todesschlafe",
+     "from the sleep of death"
+    ],
+    [
+     "noch einmal",
+     "once more"
+    ],
+    [
+     "ich dich",
+     "I ... you"
+    ],
+    [
+     "entweckt'",
+     "woke out of"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "entweckt"
+   ]
+  },
+  {
+   "passage": "Kundry is found",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano or mezzo-soprano)",
+   "german": "Dienen, dienen.",
+   "english": "To serve, to serve.",
+   "words": [
+    [
+     "Dienen",
+     "to serve"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "dienen"
+   ]
+  },
+  {
+   "passage": "Kundry has changed",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das wird dich wenig müh'n: Auf Botschaft sendet sich's nicht mehr; Kräuter und Wurzeln findet ein Jeder sich selbst, wir lernten's im Walde vom Thier.",
+   "english": "That will give you little trouble: there is no more sending out with messages; herbs and roots each one finds for himself, we learned it in the forest from the animals.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "wird dich wenig müh'n",
+     "will trouble you little"
+    ],
+    [
+     "Auf Botschaft",
+     "on an errand, with a message"
+    ],
+    [
+     "sendet sich's nicht mehr",
+     "there is no more sending"
+    ],
+    [
+     "Kräuter und Wurzeln",
+     "herbs and roots"
+    ],
+    [
+     "findet ein Jeder",
+     "each one finds"
+    ],
+    [
+     "sich selbst",
+     "for himself"
+    ],
+    [
+     "wir lernten's",
+     "we learned it"
+    ],
+    [
+     "im Walde",
+     "in the forest"
+    ],
+    [
+     "vom Thier",
+     "from the animal"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "sendet-sich"
+   ]
+  },
+  {
+   "passage": "Kundry has changed",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wie anders schreitet sie als sonst!",
+   "english": "How differently she walks than she used to!",
+   "words": [
+    [
+     "Wie anders",
+     "how differently"
+    ],
+    [
+     "schreitet sie",
+     "she walks, steps"
+    ],
+    [
+     "als sonst",
+     "than at other times"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "anders"
+   ]
+  },
+  {
+   "passage": "Kundry has changed",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wirkte diess der heilige Tag?",
+   "english": "Did the holy day bring this about?",
+   "words": [
+    [
+     "Wirkte",
+     "worked, brought about"
+    ],
+    [
+     "diess",
+     "this"
+    ],
+    [
+     "der heilige Tag",
+     "the holy day (the day is the one that acts)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry has changed",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Oh! Tag der Gnade ohne Gleichen!",
+   "english": "Oh! Day of grace without equal!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Tag der Gnade",
+     "day of grace"
+    ],
+    [
+     "ohne Gleichen",
+     "without equal"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gnade"
+   ]
+  },
+  {
+   "passage": "Kundry has changed",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Gewiss, zu ihrem Heile durft' ich der Armen heut' den Todesschlaf verscheuchen.",
+   "english": "Surely it was for her salvation that I was allowed today to drive the sleep of death from this poor woman.",
+   "words": [
+    [
+     "Gewiss",
+     "certainly"
+    ],
+    [
+     "zu ihrem Heile",
+     "for her good, for her salvation"
+    ],
+    [
+     "durft' ich",
+     "I was allowed to"
+    ],
+    [
+     "der Armen",
+     "from the poor woman"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "den Todesschlaf",
+     "the sleep of death"
+    ],
+    [
+     "verscheuchen",
+     "chase away"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "heile",
+    "durft",
+    "der-armen"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wer nahet dort dem heil'gen Quell?",
+   "english": "Who is drawing near the holy spring there?",
+   "words": [
+    [
+     "Wer",
+     "who"
+    ],
+    [
+     "nahet",
+     "draws near"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "dem heil'gen Quell",
+     "to the holy spring (of water)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "In düst'rem Waffenschmucke?",
+   "english": "In dark array of arms?",
+   "words": [
+    [
+     "In düst'rem",
+     "in dark, gloomy"
+    ],
+    [
+     "Waffenschmucke",
+     "adornment of weapons, armour"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das ist der Brüder keiner!",
+   "english": "That is none of the brothers!",
+   "words": [
+    [
+     "Das ist",
+     "that is"
+    ],
+    [
+     "der Brüder keiner",
+     "none of the brothers"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "brueder-keiner"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Heil dir, mein Gast!",
+   "english": "Hail to you, my guest!",
+   "words": [
+    [
+     "Heil dir",
+     "hail to you"
+    ],
+    [
+     "mein Gast",
+     "my guest"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "heil-dir"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Bist du verirrt, und soll ich dich weisen?",
+   "english": "Have you lost your way, and shall I direct you?",
+   "words": [
+    [
+     "Bist du verirrt",
+     "are you lost, have you strayed"
+    ],
+    [
+     "und soll ich",
+     "and shall I"
+    ],
+    [
+     "dich weisen",
+     "direct you, show you the way"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weisen"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Entbietest du mir keinen Gruss?",
+   "english": "Do you offer me no greeting?",
+   "words": [
+    [
+     "Entbietest du",
+     "do you offer (solemn)"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "keinen Gruss",
+     "no greeting"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hei! Was?",
+   "english": "Hey! What?",
+   "words": [
+    [
+     "Hei",
+     "hey"
+    ],
+    [
+     "Was",
+     "what"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wenn dein Gelübde dich bindet mir zu schweigen; so mahnt das meine mich, dass ich dir sage, was sich ziemt.",
+   "english": "If your vow binds you to be silent to me, then mine urges me to tell you what is fitting.",
+   "words": [
+    [
+     "Wenn",
+     "if"
+    ],
+    [
+     "dein Gelübde",
+     "your vow"
+    ],
+    [
+     "dich bindet",
+     "binds you"
+    ],
+    [
+     "mir zu schweigen",
+     "to be silent to me"
+    ],
+    [
+     "so mahnt",
+     "then reminds, urges"
+    ],
+    [
+     "das meine",
+     "mine (my vow)"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "dass ich dir sage",
+     "that I tell you"
+    ],
+    [
+     "was sich ziemt",
+     "what is fitting"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "das-meine"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hier bist du an geweih'tem Ort: da zieht man nicht mit Waffen her, geschloss'nen Helmes, Schild und Speer; und heute gar!",
+   "english": "Here you are in a hallowed place: one does not come here with weapons, with closed helmet, shield and spear; and today of all days!",
+   "words": [
+    [
+     "Hier bist du",
+     "here you are"
+    ],
+    [
+     "an geweih'tem Ort",
+     "in a consecrated place"
+    ],
+    [
+     "da zieht man nicht her",
+     "one does not come here"
+    ],
+    [
+     "mit Waffen",
+     "with weapons"
+    ],
+    [
+     "geschloss'nen Helmes",
+     "with closed helmet"
+    ],
+    [
+     "Schild und Speer",
+     "shield and spear"
+    ],
+    [
+     "und heute gar",
+     "and today of all days"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "geschlossnen-helmes"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Weisst du denn nicht, welch' heil'ger Tag heut' ist?",
+   "english": "Do you not know, then, what holy day today is?",
+   "words": [
+    [
+     "Weisst du denn nicht",
+     "do you not know then"
+    ],
+    [
+     "welch' heil'ger Tag",
+     "what holy day"
+    ],
+    [
+     "heut' ist",
+     "is today"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ja! Woher komm'st du denn?",
+   "english": "Well! Where do you come from, then?",
+   "words": [
+    [
+     "Ja",
+     "yes, well"
+    ],
+    [
+     "Woher",
+     "from where"
+    ],
+    [
+     "komm'st du",
+     "do you come"
+    ],
+    [
+     "denn",
+     "then"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "ja-sung"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Bei welchen Heiden weiltest du, zu wissen nicht, dass heute der allerheiligste Charfreitag ist?",
+   "english": "Among what heathens did you stay, not to know that today is the most holy Good Friday?",
+   "words": [
+    [
+     "Bei welchen Heiden",
+     "among what heathens"
+    ],
+    [
+     "weiltest du",
+     "did you stay"
+    ],
+    [
+     "zu wissen nicht",
+     "not to know"
+    ],
+    [
+     "dass heute",
+     "that today"
+    ],
+    [
+     "der allerheiligste",
+     "the holiest of all"
+    ],
+    [
+     "Charfreitag",
+     "Good Friday"
+    ],
+    [
+     "ist",
+     "is"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "heiden",
+    "charfreitag-day"
+   ]
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Schnell ab die Waffen!",
+   "english": "Off with the weapons, quickly!",
+   "words": [
+    [
+     "Schnell",
+     "quickly"
+    ],
+    [
+     "ab",
+     "off"
+    ],
+    [
+     "die Waffen",
+     "the weapons"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The stranger in armour",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Kränke nicht den Herrn, der heute baar jeder Gefahr sein heilig Blut der sündigen Welt zur Sühne bot!",
+   "english": "Do not wrong the Lord, who today, bare of every danger, offered his holy blood to the sinful world as atonement!",
+   "words": [
+    [
+     "Kränke nicht",
+     "do not hurt, do not offend"
+    ],
+    [
+     "den Herrn",
+     "the Lord"
+    ],
+    [
+     "der heute",
+     "who today"
+    ],
+    [
+     "baar",
+     "bare of, without"
+    ],
+    [
+     "jeder Gefahr",
+     "any danger"
+    ],
+    [
+     "sein heilig Blut",
+     "his holy blood"
+    ],
+    [
+     "der sündigen Welt",
+     "to the sinful world"
+    ],
+    [
+     "zur Sühne",
+     "as atonement"
+    ],
+    [
+     "bot",
+     "offered"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "kraenke",
+    "baar-wehr",
+    "suehne-bot"
+   ]
+  }
+ ],
+ "notes": {
+  "stoehnen": {
+   "flag": "loaded word",
+   "text": "Stöhnen is a moan or groan. Kundry groaned in her sleep in the first act too, so Gurnemanz half knows the sound before he knows who it is."
+  },
+  "wild": {
+   "flag": "easy to get wrong",
+   "text": "Wild is game, the animals of the forest. It is a noun here, not the adjective \"wild\"."
+  },
+  "heiligster": {
+   "flag": "loaded word",
+   "text": "am heiligsten Morgen, \"on the holiest morning\". It is Good Friday, but Gurnemanz does not say so yet. He names the day only at the end of this passage."
+  },
+  "duenkt": {
+   "flag": "old word",
+   "text": "mich dünkt is an old, impersonal way of saying \"it seems to me\", like the English \"methinks\"."
+  },
+  "erwache-dem": {
+   "flag": "grammar",
+   "text": "Erwache dem Lenz uses the \"to\" form: awake to the spring, or for the spring. Lenz is a poetic word for spring; Gurnemanz does not use the everyday Frühling."
+  },
+  "hielt-fuer": {
+   "flag": "a choice",
+   "text": "hielt' can be \"took\", a plain past, or \"would take\", a supposition: this time I would take her for dead. Diessmal, \"this time\", recalls that she has been found stiff in the thicket before."
+  },
+  "toll": {
+   "flag": "loaded word",
+   "text": "toll today means \"great\". Here it has its older sense: mad, frenzied. Weib was an ordinary word for a woman and today sounds rude."
+  },
+  "entweckt": {
+   "flag": "odd word",
+   "text": "entwecken is not an everyday verb. Wagner builds it from wecken, to wake, and ent-, away from: to wake someone out of the sleep of death. Hence the \"to\" form dem Todesschlafe."
+  },
+  "dienen": {
+   "flag": "loaded word",
+   "text": "These are the only words Kundry sings in the whole third act, \"to serve, to serve\". She says no \"I\" and no \"let me\". It is a bare verb. In the first act she denied that she ever helps."
+  },
+  "sendet-sich": {
+   "flag": "grammar",
+   "text": "sendet sich's nicht mehr is impersonal: there is no more sending on errands. The knights no longer ride out, so there are no messages for her to carry."
+  },
+  "anders": {
+   "flag": "how it is said",
+   "text": "Gurnemanz speaks to himself here while Kundry goes into the hut."
+  },
+  "gnade": {
+   "flag": "loaded word",
+   "text": "Gnade is grace, in the religious sense, and also mercy. Tag der Gnade ohne Gleichen can be \"day of grace without equal\" or \"day of a grace without equal\"."
+  },
+  "heile": {
+   "flag": "loaded word",
+   "text": "zu ihrem Heile is \"for her good\" and also \"for her salvation\". Heil covers wholeness, health and salvation, and all of them can be meant for Kundry."
+  },
+  "durft": {
+   "flag": "grammar",
+   "text": "durft' is \"was allowed to\". Gurnemanz sees it as a favour granted to him, not as something he managed by himself."
+  },
+  "der-armen": {
+   "flag": "easy to get wrong",
+   "text": "der Armen is \"from the poor woman\", one person. It is not the plural \"of the poor\"."
+  },
+  "brueder-keiner": {
+   "flag": "grammar",
+   "text": "der Brüder keiner is \"none of the brothers\", with the \"of\" part first. The brothers are the knights of the Grail."
+  },
+  "heil-dir": {
+   "flag": "loaded word",
+   "text": "Heil dir is a greeting, \"hail to you\". The same word meant \"good\" or \"salvation\" a moment ago, when he spoke of Kundry."
+  },
+  "weisen": {
+   "flag": "a choice",
+   "text": "dich weisen is to direct you, to show you the way. We add \"the way\", which the German leaves out."
+  },
+  "das-meine": {
+   "flag": "easy to get wrong",
+   "text": "das meine, \"mine\", goes back to Gelübde, the vow: your vow tells you to be silent, and mine tells me to speak."
+  },
+  "geschlossnen-helmes": {
+   "flag": "grammar",
+   "text": "geschloss'nen Helmes is an old \"of\" form that describes how someone comes: with a closed helmet. Schild und Speer follow it loosely, without a grammatical ending."
+  },
+  "ja-sung": {
+   "flag": "how it is said",
+   "text": "Ja! answers the shake of Parsifal's head. It is closer to \"Well then!\" than to \"yes\"."
+  },
+  "heiden": {
+   "flag": "loaded word",
+   "text": "Heiden are heathens, people who are not Christian. bei welchen Heiden is \"among what heathens\". It is a rebuke, and it reflects the view of the knight, not ours."
+  },
+  "charfreitag-day": {
+   "flag": "loaded word",
+   "text": "Charfreitag (now Karfreitag) is Good Friday. The Char- is an old word for grief or lament, so the German name is a day of mourning, not a \"good\" one."
+  },
+  "kraenke": {
+   "flag": "loaded word",
+   "text": "kränken is to hurt or offend someone. It shares its root with krank, ill. Amfortas used the same word in the first act of the one he had wronged."
+  },
+  "baar-wehr": {
+   "flag": "check the print",
+   "text": "baar jeder Gefahr is \"bare of every danger\", which is hard to make sense of here. Wehr, \"defence\", would fit better: the Lord who gave his blood unarmed. The vocal score clearly prints Gefahr. Not yet compared with the full score or the printed poem."
+  },
+  "suehne-bot": {
+   "flag": "grammar",
+   "text": "zur Sühne bot is \"offered as atonement\". Welt has the \"to\" form, der sündigen Welt: the blood is offered to the sinful world, or for it."
+  }
+ },
+ "stage": [
+  {
+   "bar": 41,
+   "beat": 2,
+   "german": "Die Bühne öffnet sich.— Freie anmuthige Frühlingsgegend auf dem Gebiete des Grales. Nach dem Hintergrunde zu sanft ansteigende Blumenaue. Den Vordergrund nimmt der Saum des Waldes ein, der sich nach rechts zu, auf steigendem Felsengrund, ausdehnt. Im Vordergrunde, an der Waldseite, ein Quell; ihm gegenüber, etwas tiefer, eine schlichte Einsiedlerhütte, an einen Felsblock gelehnt. Frühester Morgen.)",
+   "english": "The stage opens. Open, pleasant spring country in the domain of the Grail. Towards the back a gently rising meadow of flowers. The foreground is taken up by the edge of the forest, which stretches away to the right on rising rocky ground. In the foreground, on the forest side, a spring; opposite it, a little lower, a plain hermit's hut leaning against a block of rock. Earliest morning."
+  },
+  {
+   "bar": 42,
+   "beat": 0,
+   "german": "(GURNEMANZ, zum hohen Greise gealtert, als Einsiedler nur in das Hemd des Gralsritters gekleidet, tritt aus der Hütte und lauscht.)",
+   "english": "(Gurnemanz, now a very old man, dressed as a hermit only in the shirt of a Grail knight, steps out of the hut and listens.)"
+  },
+  {
+   "bar": 62,
+   "beat": 0,
+   "german": "(Er schreitet entschlossen einer Dornenhecke auf der Seite zu: diese ist gänzlich überwachsen: er reisst mit Gewalt das Gestrüpp auseinander: dann hält er plötzlich an.)",
+   "english": "(He walks with determination towards a thorn hedge at the side: it is completely overgrown. He tears the undergrowth apart by force, then suddenly stops.)"
+  },
+  {
+   "bar": 75,
+   "beat": 0,
+   "german": "(Er zieht KUNDRY, ganz erstarrt und leblos, aus dem Gebüsch hervor und trägt sie auf einen nahen Rasenhügel.)",
+   "english": "(He pulls Kundry, quite stiff and lifeless, out of the bushes and carries her to a grassy mound nearby.)"
+  },
+  {
+   "bar": 89,
+   "beat": 0,
+   "german": "(GURNEMANZ reibt der erstarrt vor ihm ausgestreckten KUNDRY stark die Hände und Schläfe, und bemüht sich in Allem, die Erstarrung von ihr weichen zu machen.)",
+   "english": "(Gurnemanz rubs hard the hands and temples of Kundry, who lies stretched out stiff before him, and tries everything to make the stiffness leave her.)"
+  },
+  {
+   "bar": 97,
+   "beat": 2,
+   "german": "(Endlich scheint das Leben in ihr zu erwachen.)",
+   "english": "(At last life seems to awaken in her.)"
+  },
+  {
+   "bar": 105,
+   "beat": 0,
+   "german": "(Sie erwacht völlig.)",
+   "english": "(She wakes fully.)"
+  },
+  {
+   "bar": 107,
+   "beat": 0,
+   "german": "(Als sie die Augen öffnet, stösst sie einen Schrei aus.)",
+   "english": "(As she opens her eyes, she utters a cry.)"
+  },
+  {
+   "bar": 109,
+   "beat": 0,
+   "german": "(KUNDRY ist in rauhem Büssergewande, ähnlich wie im ersten Aufzuge; nur ist ihre Gesichtsfarbe bleicher; aus Miene und Haltung ist die Wildheit verschwunden.— Sie starrt lange GURNEMANZ an. Dann erhebt sie sich, ordnet sich Kleidung und Haar, und lässt sich sofort wie eine Magd zur Bedienung an.)",
+   "english": "(Kundry is in the rough clothing of a penitent, much as in the first act; only her face is paler, and the wildness has gone from her look and bearing. She stares at Gurnemanz for a long time. Then she gets up, puts her clothes and hair in order, and at once sets about serving like a maid.)"
+  },
+  {
+   "bar": 130,
+   "beat": 0,
+   "german": "(KUNDRY neigt langsam das Haupt:— dann bringt sie, rauh und abgebrochen hervor:)",
+   "english": "(Kundry slowly bows her head; then she brings out, hoarsely and brokenly:)"
+  },
+  {
+   "bar": 138,
+   "beat": 1,
+   "german": "(GURNEMANZ schüttelt den Kopf.)",
+   "english": "(Gurnemanz shakes his head.)"
+  },
+  {
+   "bar": 147,
+   "beat": 0,
+   "german": "(KUNDRY hat sich während dem umgesehen, gewahrt die Hütte und geht hinein.—)",
+   "english": "(Kundry has meanwhile looked around, notices the hut and goes in.)"
+  },
+  {
+   "bar": 147,
+   "beat": 1,
+   "german": "(GURNEMANZ blickt ihr verwundert nach.)",
+   "english": "(Gurnemanz looks after her in surprise.)"
+  },
+  {
+   "bar": 161,
+   "beat": 0,
+   "german": "(KUNDRY kommt wieder aus der Hütte; sie trägt einen Wasserkrug und geht damit zum Quelle. Sie gewahrt hier, nach dem Walde blickend, in der Ferne einen Kommenden und wendet sich zu GURNEMANZ, um ihn darauf hinzudeuten.)",
+   "english": "(Kundry comes out of the hut again; she carries a water jug and goes with it to the spring. Looking towards the forest from here, she notices someone coming in the distance and turns to Gurnemanz to point this out to him.)"
+  },
+  {
+   "bar": 172,
+   "beat": 0,
+   "german": "(Während des folgenden Auftrittes des PARSIFAL entfernt sich KUNDRY mit dem gefüllten Kruge langsam in die Hütte, wo sie sich zu schaffen macht.)",
+   "english": "(During the following entrance of Parsifal, Kundry goes slowly away with the filled jug into the hut, where she busies herself.)"
+  },
+  {
+   "bar": 176,
+   "beat": 0,
+   "german": "(PARSIFAL tritt aus dem Walde auf; er ist ganz in schwarzer Waffenrüstung: mit geschlossenem Helme und gesenktem Speere schreitet er, gebeugten Hauptes, träumerisch zögernd, langsam daher und setzt sich auf dem kleinen Rasenhügel nieder.)",
+   "english": "(Parsifal enters from the forest; he is all in black armour. With closed helmet and lowered spear he walks slowly along, his head bowed, hesitating as if in a dream, and sits down on the little grassy mound.)"
+  },
+  {
+   "bar": 188,
+   "beat": 0,
+   "german": "(nachdem er PARSIFAL staunend lange betrachtet hat, tritt nun näher zu ihm).",
+   "english": "(Gurnemanz, after looking at Parsifal for a long time in wonder, now steps closer to him.)"
+  },
+  {
+   "bar": 195,
+   "beat": 0,
+   "german": "(PARSIFAL schüttelt sanft das Haupt.)",
+   "english": "(Parsifal gently shakes his head.)"
+  },
+  {
+   "bar": 200,
+   "beat": 0,
+   "german": "(PARSIFAL neigt das Haupt.)",
+   "english": "(Parsifal bows his head.)"
+  },
+  {
+   "bar": 202,
+   "beat": 0,
+   "german": "(unmuthig).",
+   "english": "(Gurnemanz, annoyed.)"
+  },
+  {
+   "bar": 217,
+   "beat": 1,
+   "german": "(PARSIFAL schüttelt mit dem Kopfe.)",
+   "english": "(Parsifal shakes his head.)"
+  },
+  {
+   "bar": 225,
+   "beat": 1,
+   "german": "(PARSIFAL senkt das Haupt noch tiefer.)",
+   "english": "(Parsifal lowers his head still further.)"
+  },
+  {
+   "bar": 232,
+   "beat": 0,
+   "german": "(PARSIFAL erhebt sich nach einem abermaligen Schweigen, stösst den Speer vor sich in den Boden, legt Schild und Speer davor nieder, öffnet den Helm, nimmt ihn vom Haupte und legt ihn zu den anderen Waffen, worauf er dann zu stummem Gebete vor ...",
+   "english": "(After another silence Parsifal gets up, thrusts the spear into the ground before him, lays shield and spear down in front of it, opens the helmet, takes it from his head and lays it with the other weapons, and then, in silent prayer, ... (the direction goes on on page 213)"
+  }
+ ]
+}
