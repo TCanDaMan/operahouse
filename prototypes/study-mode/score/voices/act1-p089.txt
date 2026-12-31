@@ -298,3 +298,233 @@ M 60 1 L (Pk.) pp
 U1 60 | 0+1:G3,E3,C3 1+1:A3,E3 2+2:r
 T1 60 | 0+1:E2 1+3/4:C3 7/4+1/4:C3 2+1:G2 3+1:A2
 G1 60 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+# p. 92. Gurnemanz. Trills end in two small notes in the print (68: F##3 G#3, 71: G#3 A3 [sign blurred], 73: B3 C4 and E3 F3, 77: E#3 F#3). They are named here only, not entered as notes.
+S 92 1 61 65
+S 92 2 66 70
+S 92 3 71 73
+S 92 4 74 76
+N gur bass F2 F4 | Gurnemanz
+N alt treble A3 E5 | Eine Altstimme (aus der Höhe)
+N sH1 treble C4 A5 | Soprane 1 (von der höchsten Höhe)
+N sH2 treble C4 A5 | Soprane 2 (von der höchsten Höhe)
+N sH3 treble C4 A5 | Soprane 3 (von der höchsten Höhe)
+N mS1 treble A3 G5 | Tiefe Soprane 1 (aus der mittleren Höhe)
+N mS2 treble A3 G5 | Tiefe Soprane 2 (aus der mittleren Höhe)
+N mA1 treble F3 D5 | Altstimmen mit einigen Tenören 1 (aus der mittleren Höhe)
+N mA2 treble F3 D5 | Altstimmen mit einigen Tenören 2 (aus der mittleren Höhe)
+M 61 0 L (Celli.) p
+M 61 3 U (Hr.) p
+U1 61 | 0+2:r 2+1:r 3+1:E4
+T1 61 | 0+1/2:E2 1/2+1:E2 3/2+1:E2 5/2+1/2:E2 3+1/3:~E2 10/3+1/3:E2 11/3+1/3:E2
+G1 61 | 0+1:E1 1+1:r 2+1:E1 3+1:r
+V gur 62 | 0+2:r 2+1/2:r 5/2+1/2:B2=Was 3+1/3:B2=stehst 10/3+1/3:B2=du 11/3+1/3:B2=noch
+U1 62 | 0+2:F4,B3 2+2:B3
+D1 62 | 0+3:A3 3+1:G#3
+S1 62 | 0+4:E3
+T1 62 | 0+1/2:~E2 1/2+1:E2 3/2+1:E2 5/2+1:E2 7/2+1/2:E2
+G1 62 | 0+1:E1 1+1:r 2+2:r
+V gur 63 | 0+1:G3=da? 1+1:r 2+2:r
+U1 63 | 0+3:G4,C4 3+1:C4
+D1 63 | 0+4:G3
+S1 63 | 0+4:E3
+T1 63 | 0+1/2:~E2 1/2+1/2:E2 1+1/3:~E2 4/3+1/3:E2 5/3+1/3:E2 2+1/2:~E2 5/2+1/2:E2 3+1/2:E2 7/2+1/2:E2
+V gur 64 | 0+1/2:r 1/2+1:A3=Weisst 3/2+1/2:B2=du, 2+1:r 3+1/2:D3=was 7/2+1/2:D3=du
+U1 64 | 0+2:A4 2+2:D4
+D1 64 | 0+3:~C4 3+1:B3
+S1 64 | 0+4:F3
+T1 64 | 0+1/2:D2 1/2+1:D2 3/2+1:D2 5/2+1:D2 7/2+1/2:D2
+V gur 65 | 0+1:F3=sah'st? 1+1:r 2+2:r
+M 65 3 U (Vl.)
+U1 65 | 0+3:F4 3+1:F4
+S1 65 | 0+3:Bb3,F3 3+1:Bb3,F3
+B1 65 | 0+4:D3
+T1 65 | 0+4:~D2
+V gur 66 | 0+4:r
+M 66 0 L p molto crescendo
+M 66 0 U (sehr ausdrucksvoll.)
+U1 66 | 0+2:~F4 2+2:E4
+S1 66 | 0+2:~Bb3,F3 2+2:A3,F#3
+T1 66 | 0+1%:D2,D3,D2,D3 1+1%:D2,D3,D2,D3 2+1%:D2,D3,D2,D3,D2,D3 3+1%:D2,D3,D2,D3,D2,D3,D2,D3
+V gur 67 | 0+4:r
+M 67 1 U sf
+M 67 3 U dim.
+M 67 0 L sf dimin.
+U1 67 | 0+1:E4 1+2:Eb4 3+1/2:~Eb4 7/2+1/2:D4
+D1 67 | 0+2:B3
+S1 67 | 0+1:G3 1+1:F#3 2+2:B3,F3
+T1 67 | 0+4:G2,G1
+V gur 68 | 0+4:r
+M 68 1 U p
+M 68 3 U (Bratsch.) tr p
+M 68 0 L p
+U1 68 | 0+1:B3 1+3:C4
+D1 68 | 0+2:r 2+1:r 3+1:G#3
+I1 68 | 0+4:Eb3
+S1 68 | 0+4:Ab2
+T1 68 | 0+2:Ab1 2+1/2:~Ab1 5/2+1/2:r 3+1:r
+V gur 69 | 0+2:r 2+1:r 3+1/2:r 7/2+1/2:E3=Du
+M 69 0 U sf
+M 69 3 U sf
+U1 69 | 0+2:~C4 2+1:r 3+1:r
+D1 69 | 0+1/2:A3 1/2+1/2:D#3 1+1:r 2+1:r 3+1/2:B3 7/2+1/2:r
+S1 69 | 2+2:E3
+T1 69 | 0+2:~Ab2 2+2:B2,G#2
+V gur 70 | 0+1/2:E3=bist 1/2+1/2:r 1+1/2:r 3/2+1/2:E3=doch 2+1/2:C#4=e- 5/2+1/2:F#3=ben 3+1/3:r 10/3+1/3:F#3=nur 11/3+1/3:F#3=ein
+M 70 1 U sf
+M 70 0 L p
+U1 70 | 0+1:r 1+1/2:C#4 3/2+1/2:F#3 2+2:r
+S1 70 | 0+3:E3 3+1:D#3
+T1 70 | 0+4:A2,F#2
+V gur 71 | 0+1:A3=Thor! 1+1:r 2+2:r
+M 71 2 U tr (Bb) sf
+M 71 2 L sf
+U1 71 | 0+1:r 1+1/2:A3 3/2+1/4:r 7/4+1/4:A3 2+1:A3 3+1/2:C4 7/2+1/2:r
+T1 71 | 0+2:D3,A2,F#2 2+1:Eb3,C3,F2 3+1/2:~Eb3,C3,F2 7/2+1/2:r
+V gur 72 | 0+3/8:Bb3=Dort 3/8+1/8:F3=hin- 1/2+1/2:F3=aus, 1+1/2:r 3/2+1/4:F3=dei- 7/4+1/4:F3=nem 2+1/4:D4=We- 9/4+1/4:Bb3=ge 5/2+1/2:F3=zu! 3+1:r
+M 72 1 U (3 Hörner gedämpft) sf
+M 72 1 L sf
+M 72 3 L (Celli.) mf
+U1 72 | 0+1:r 1+3/8:D4,Bb3,F3 11/8+1/8:r 3/2+1:F4,D4,Bb3 5/2+1/6:D4,Bb3,F3 8/3+1/6:r 17/6+1/6:D4,Bb3,F3 3+1:G4,D4,Bb3
+S1 72 | 0+1:r 1+3/8:r 11/8+1/8:D4,Bb3,F3 3/2+1:r 5/2+1/6:r 8/3+1/6:Bb3,F3,D3 17/6+1/6:r 3+1/2:r 7/2+1/2%:D3,C3,Bb2,A2,G2
+T1 72 | 0+1:r 1+1/2:F2 3/2+1/2:r 2+1/2:r
+V gur 73 | 0+1/2:r 1/2+1/2:F3=Doch 1+1/4:G3=räth 5/4+1/4:A3=_ 3/2+1/2:Bb3=dir 2+3/4:Bb3=Gur- 11/4+1/4:E3=ne- 3+1/2:F3=manz: 7/2+1/2:r
+M 73 3 L tr (Br.) sf
+M 73 3 U (Vl.) tr sf
+# bar 73, beat 4, lower staff: the print has a dot after the F, which would make the beat too long by a sixteenth. Read as eighth, sixteenth, sixteenth rest, because the chord stands under the violin's trill.
+U1 73 | 0+1/4:~G4,D4,Bb3 1/4+1/4:F4,Bb3 1/2+1/4:Eb4,A3 3/4+1/4:D4,Bb3 1+3/8:Eb4,Bb3 11/8+1/8:C4,A3 3/2+1/2:F4,Bb3 2+1/4:~F4,Bb3 9/4+1/4:D4,F3 5/2+1/4:Bb3 11/4+1/4:D4,Bb3 3+1/2:C4,A3 7/2+1/2:C4
+S1 73 | 0+1/4:r 1/4+1/4:D3 1/2+1/4:F3 3/4+1/4:F3 1+3/8:G3 11/8+1/8:F3 3/2+1/2:D3 2+1/4:~D3 9/4+1/4:Bb2 5/2+1/4:D3 11/4+1/4:E3 3+1/2:F3 7/2+1/4:A3,F3 15/4+1/4:r
+T1 73 | 0+1/2:F2 1/2+1/2:r
+# bars 74-75: A1 is an extra small staff for the violas (Bratschen).
+V gur 74 | 0+1:r 1+1/3:A3=lass' 4/3+1/3:A3=du 5/3+1/3:A3=hier 2+1/2:A3=künf- 5/2+1/4:A3=tig 11/4+1/4:A3=die 3+1/2:C4=Schwä- 7/2+1/6:C3=ne 11/3+1/3:C3=in
+M 74 0 A (Bratsch.) p
+M 74 0 U (Clar.) p >
+M 74 0 L (Bassel.) p
+A1 74 | 0+1/4:r 1/4+1/8:F3 3/8+1/8:G3 1/2+1/2:A3 1+1:r 2+1/4:r 9/4+1/8:F3 19/8+1/8:G3 5/2+1/2:A3 3+1:r
+U1 74 | 0+1:D4,A3,F3 1+1:C4,A3 2+1:D4,A3,F3 3+1:C4,A3
+T1 74 | 0+1:D3 1+1:F3 2+1:D3 3+1:F3
+V gur 75 | 0+1:D3=Ruh' 1+1/2:r 3/2+1/4:r 7/4+1/4:F3=und 2+1/2:A3=su- 5/2+1/4:G3=che 11/4+1/4:F3=dir 3+1/3:C4=Gän- 10/3+1/3:A3=ser 11/3+1/6:r 23/6+1/6:F3=die
+M 75 3 A sf
+M 75 3 L sf
+A1 75 | 0+1/4:r 1/4+1/8:F3 3/8+1/8:G3 1/2+1/4:A3 3/4+1/8:D4 7/8+1/8:E4 1+1/2:F4 3/2+1/2:r 2+1:r 3+1/2:C4,Eb3 7/2+1/2:r
+U1 75 | 0+1:D4,A3,F3 1+2/3:F4,Bb3 5/3+1/3:C4,A3 2+1:C4,A3 3+1/2:~C4,A3 7/2+1/2:r
+T1 75 | 0+1:D3 1+2/3:D3,Bb2 5/3+1/3:F3 2+1:F3 3+1/2:Eb3,C3,F2 7/2+1/2:r
+V gur 76 | 0+1:Bb3=Gans! 1+1:r 2+2:r
+M 76 0 U (Bratsch. u. Celli.) ff
+M 76 0 L (C.-Bässe) ff
+M 76 2 U dim.
+M 76 3 L dim.
+U1 76 | 0+1/2:r 1/2+1/2%:Bb3,Ab3,Gb3,F3,E3,Eb3 1+3:D3
+T1 76 | 0+2:F#2,F#1 2+1/2:~F#2,F#1 5/2+1:F#2,F#1 7/2+1/2:F#2,F#1
+# p. 93
+S 93 1 77 80
+S 93 2 81 92
+M 77 0 U dim.
+M 77 3 U (Bratsch.) tr p <
+M 77 2 L più p
+U1 77 | 0+3/4:~D3 3/4+1/4:C#3 1+1:C3 2+1:r 3+1:F#3
+S1 77 | 2+2:C3
+T1 77 | 0+2:~F#2,F#1 2+2:~F#2
+M 78 0 U sf
+M 78 3 U sf
+M 78 0 L più p
+U1 78 | 0+1/2:G3 1/2+1/2:C#3 1+1:r 2+1:r 3+1/2:B3 7/2+1/2:E3
+S1 78 | 0+4:B2
+T1 78 | 0+3/2:~F#2 3/2+1/2:F#2 2+1/2:~F#2 5/2+3/2:F#2
+M 79 1 U sf dim. >
+U1 79 | 0+1:r 1+3:G3
+S1 79 | 0+1:~B2 1+1:r 2+2:r
+T1 79 | 0+1:~F#2
+V alt 80 | 0+2:r 2+1:r 3+1:F#4=Durch
+M 80 0 L (Bratsch.) p
+M 80 3 L più p
+U1 80 | 0+4:r
+T1 80 | 0+1%:F#3,F#3,F#3 1+1%:F#3,F#3,F#3 2+1%:F#3,F#3,F#3 3+1%:F#3,F#3,F#3
+V alt 81 | 0+2:G4=Mit- 2+2:C#4=leid
+M 81 0 U (Fagotte.) pp
+M 81 0 L pp
+U1 81 | 0+4:C#4
+D1 81 | 0+3:B3 3+1:A#3
+T1 81 | 0+4:F#3
+V alt 82 | 0+1:A4=wis- 1+1:D4=send, 2+1:r 3+1:D4=der
+U1 82 | 0+4:D4
+D1 82 | 0+4:A3
+T1 82 | 0+4:~F#3
+V alt 83 | 0+2:B4=rei- 2+2:E4=ne
+U1 83 | 0+3:D4 3+1:C#4
+D1 83 | 0+4:G3
+T1 83 | 0+4:E3
+V alt 84 | 0+4:G4=Thor.
+V mS1 84 | 0+4:G4=Se-
+V mS2 84 | 0+4:E4=Se-
+V mA1 84 | 0+4:E4=Se-
+V mA2 84 | 0+4:C4=Se-
+M 84 0 mS1 p
+M 84 0 mS2 p
+M 84 0 mA1 p
+M 84 0 mA2 p
+U1 84 | 0+2:C4 2+1/2:~C4 5/2+1/2:r 3+1:r
+D1 84 | 0+2:G3 2+1/2:~G3
+T1 84 | 0+2:E3 2+1/2:~E3 5/2+1/2:r 3+1:r
+V mS1 85 | 0+3:A4=lig 3+1:C5=im
+V mS2 85 | 0+3:E4=lig 3+1:F4=im
+V mA1 85 | 0+3:C4=lig 3+1:A3=im
+V mA2 85 | 0+3:A3=lig 3+1:F3=im
+U1 85 | 0+4:r
+T1 85 | 0+4:r
+V sH1 86 | 0+4:C5=Se-
+V sH2 86 | 0+4:C5=Se-
+V sH3 86 | 0+4:A4=Se-
+V mS1 86 | 0+2:C5=Glau- 2+2:A4=_
+V mS2 86 | 0+4:F4=Glau-
+V mA1 86 | 0+4:A3=Glau-
+V mA2 86 | 0+4:F3=Glau-
+M 86 0 sH1 p
+M 86 0 sH2 p
+M 86 0 sH3 p
+U1 86 | 0+4:r
+T1 86 | 0+4:r
+V sH1 87 | 0+1:D5=_ 1+1:E5=_ 2+1:F5=lig 3+1:G5=im
+V sH2 87 | 0+4:D5=_
+V sH3 87 | 0+1:F4=_ 1+1:G4=_ 2+1:A4=lig 3+1:B4=im
+V mS1 87 | 0+4:F4=_
+V mS2 87 | 0+4:D4=_
+V mA1 87 | 0+1:F4=ben! 1+1:r 2+2:r
+V mA2 87 | 0+1:D4=ben! 1+1:r 2+2:r
+M 87 0 mA1 pp
+M 87 0 mA2 pp
+U1 87 | 0+4:r
+T1 87 | 0+4:r
+V sH1 88 | 0+4:G5=Glau-
+V sH2 88 | 0+4:E5=_
+V sH3 88 | 0+4:C5=Glau-
+V mS1 88 | 0+1:E4=ben! 1+1:r 2+2:r
+V mS2 88 | 0+1:C4=ben! 1+1:r 2+2:r
+U1 88 | 0+4:r
+T1 88 | 0+4:r
+G1 88 | 0+1:r 1+1:C2 2+1:G1 3+1:A1
+M 88 0 G Glocken a. d. Bühne
+V sH1 89 | 0+4:G5=~
+V sH2 89 | 0+4:E5=~
+V sH3 89 | 0+4:C5=~
+M 89 0 sH1 (verhallend)
+M 89 0 sH2 (verhallend)
+M 89 0 sH3 (verhallend)
+U1 89 | 0+4:r
+T1 89 | 0+4:r
+G1 89 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+V sH1 90 | 0+1:G5=ben! 1+1:r 2+2:r
+V sH2 90 | 0+1:E5=lig! 1+1:r 2+2:r
+V sH3 90 | 0+1:C5=ben! 1+1:r 2+2:r
+M 90 0 U (Bläser.) pp
+U1 90 | 0+4:G5,E5,C5,G4
+T1 90 | 0+4:C4,G3,E3,C3
+G1 90 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+M 91 0 U pp
+U1 91 | 0+4:G6,E6,C6,G5
+T1 91 | 0+4:C5,G4,E4,C4
+G1 91 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+M 92 0 U (8va) pp fermata
+M 92 0 L fermata
+U1 92 | 0+4:G7,E7,C7,G6
+T1 92 | 0+4:C5,G4,E4,C4
+G1 92 | 0+1:E1 1+1:r 2+1:C2 3+1:r
