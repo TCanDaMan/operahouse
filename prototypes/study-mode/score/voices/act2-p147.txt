@@ -573,7 +573,7 @@ M 38 0 S1 slur 38 2.75
 
 # bar 39
 V par 39 | 0+1:E4=spie- 1+.5:A3=len, 1.5+1:r 2.5+.5:E4=ent-
-# ? bar 39 R1, last triplet: A4; the bassoons and horn 4 were typed as B flat. For another look at the full score.
+# FULL SCORE: bar 39 R1, last triplet: bassoons 1 and 2 (B flat, A natural, B flat) and horn 4 (written F, E, F) end on B flat, looked at enlarged; the vocal score has A.
 R1 39 | 0+.75:A4,C#5,E5 .75+.25:A4,E5 1+1:C#5,G5 2+1%:G#4&E5,G4&C#5,A4&E5
 L1 39 | 0+1%:E4,G4,A3 1+1:r 2+1:r
 M 39 0 U >

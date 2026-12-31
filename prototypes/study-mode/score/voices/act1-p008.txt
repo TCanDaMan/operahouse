@@ -103,7 +103,7 @@ M 9 0 L (Fag.)
 M 11 5 U f (Tromp. auf der Bühne)
 M 12 3 L f (Pos.)
 V gur 9 | 0+.75:Ab3=dan- .75+.25:Ab3=ket 1+1:C4=Gott, 2+.5:r 2.5+.5:F3=dass 3+.5:F3=ihr 3.5+.5:F3=be-
-# ? bar 9 R1, last D: natural printed; the full score has D flat (clarinet 2). For another look at the full score.
+# FULL SCORE: bar 9 R1, last D: clarinet 2 has written E flat with no natural, so D flat; the vocal score prints a natural.
 R1 9 | 0+2:Ab4,Eb5 2+.5:Ab4,F5 2.5+.5:Bb4,G5 3+.5:C5,Ab5 3.5+.5:D5,Bb5
 L1 9 | 0+2:Ab3,C4 2+2:F3,Ab3
 M 9 0 R1 slur 10 0

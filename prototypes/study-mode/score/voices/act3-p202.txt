@@ -1204,7 +1204,7 @@ M 93 2 U dim.
 M 93 2 U >
 M 93 3.5 U !
 U1 94 | 0+2:r 2+1.5:A#3 3.5+.5:G#4
-# ? bar 94 D1, G natural printed; the cellos were typed as G sharp. For another look at the full score.
+# FULL SCORE: bar 94 D1, G natural is right: the cellos have a natural printed at the start of the bar; their typed notes are corrected.
 D1 94 | 0+.5:/^G3 .5+.5:A#3 1+1%:\C#3,E3,G3,A#3 2+1:D4 3+1:/C#4
 L1 94 | 0+2:x 2+2:r
 M 94 0 D1 slur 94 .5
