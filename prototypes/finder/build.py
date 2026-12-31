@@ -1,5 +1,5 @@
 """python3 prototypes/finder/build.py [OUT_DIR]
-Reads pieces.txt (and ../moments/moments.json when it is there; its checked facts win), writes pieces.json, and with OUT_DIR the folder to publish."""
+Reads pieces.txt and moments.json, a copy of prototypes/moments/moments.json from the famous moments branch, whose checked facts win, writes pieces.json, and with OUT_DIR the folder to publish."""
 import json, pathlib, re, shutil, subprocess, sys
 here = pathlib.Path(__file__).resolve().parent
 STEP = dict(c=0, d=2, e=4, f=5, g=7, a=9, b=11)
@@ -33,7 +33,7 @@ for line in (here / 'pieces.txt').read_text().splitlines():
 ids = [p['id'] for p in P]; assert len(ids) == len(set(ids)), 'double id'
 for p in P: assert p['about'] and p.get('mood') and p.get('pic'), p['id']
 # the checked collection: same passage, its facts win; a new passage joins once it has traits in moments-traits.json (id -> speed, loud, beat, era, mood, lead, pic, same)
-mf = here.parent / 'moments/moments.json'; tf = here / 'moments-traits.json'
+mf = here / 'moments.json'; tf = here / 'moments-traits.json'
 if mf.exists():
     T = json.loads(tf.read_text()) if tf.exists() else {}; by = {p['id']: p for p in P}; left = []
     for m in json.loads(mf.read_text()):
@@ -41,13 +41,13 @@ if mf.exists():
         if not p:
             if 'mood' not in t: left.append(m['id']); continue
             p = dict(id=m['id'], aka=[], sung=[], lang=[], words='', seen=[], about='', pic=[], lead=[]); P.append(p); by[p['id']] = p
-        p.update({k: v for k, v in t.items() if k != 'same'})
+        p.update({k: v for k, v in t.items() if k not in ('same', 'covers')})
         for a, b in (('name', 'name'), ('composer', 'composer'), ('work', 'work'), ('year', 'year'), ('where', 'where'), ('about', 'about'), ('words', 'words'), ('open', 'open')):
             if m.get(a): p[b] = m[a]
         if m.get('workEn') and m['workEn'] != m.get('work'): p['workEn'] = m['workEn']
         p['aka'] = list(dict.fromkeys(p['aka'] + m.get('aka', [])))
-        src = {s['title'].lower(): s for s in m.get('seen', [])}
-        p['seen'] = m.get('seen', []) + [s for s in p['seen'] if s['title'].lower() not in src]
+        flat = lambda t: re.sub(r'[^a-z0-9]', '', t.lower()); src = [flat(s['title']) for s in m.get('seen', [])] + t.get('covers', [])
+        p['seen'] = m.get('seen', []) + [s for s in p['seen'] if not any(flat(s['title']) in x or x in flat(s['title']) for x in src)]
         if m.get('tune', {}).get('notes'): p['tune'] = m['tune']
         p['checked'] = True
     if left: print('no traits yet:', *left)

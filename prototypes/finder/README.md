@@ -3,7 +3,7 @@
 Twenty questions for tunes, with no AI chat. Plain arithmetic in the browser: each answer moves every piece up or down a little, and nothing is ever ruled out by one wrong answer.
 
 - `pieces.txt`: the list, one block per passage (format at its top). Written from general knowledge. Films and tunes in it are NOT source-checked and the page says so.
-- `../moments/moments.json` (thread "Collect famous opera and symphony moments"): source-checked entries; they win. `moments-traits.json` joins them: `{"their-id": {"same": "our-id"}}`, or full traits (speed, loud, beat, era, mood, lead, pic, sung, lang) for a new passage. Map their `sung`, `lang` and `medium` words to the ones in `engine.js`.
+- `moments.json`, copied from `prototypes/moments/moments.json` on branch claude/project-thread-07p8bz (thread "Collect famous opera and symphony moments"): source-checked entries; they win. `moments-traits.json` joins them: `{"their-id": {"same": "our-id"}}`, or full traits (speed, loud, beat, era, mood, lead, pic, sung, lang) for a new passage. Map their `sung`, `lang` and `medium` words to the ones in `engine.js`.
 - `engine.js`: questions, ranking, matching of misheard words, tapped rhythm, drawn shape, notes on keys. `nextQuestion` picks the question that should tell most.
 - `finder.js`, `icons.js`, `index.html`: the page. Look follows `../design/surface`.
 - `build.py OUT_DIR` makes the folder to publish. `node test.cjs` plays simulated people with patchy memories.

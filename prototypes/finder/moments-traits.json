@@ -1,0 +1,10 @@
+{
+"verdi-traviata-sempre":{"sung": ["woman"], "lang": ["it"], "speed": "fast", "loud": "loud", "beat": "waltz", "era": "romantic", "mood": ["happy", "restless"], "lead": ["voice"], "pic": ["party", "freedom", "love"]},
+"flotow-martha-mappari":{"sung": ["man"], "lang": ["it", "de"], "speed": "slow", "loud": "grows", "beat": "float", "era": "romantic", "mood": ["longing", "tender"], "lead": ["voice", "strings"], "pic": ["love", "countryside"]},
+"beethoven-sym9-scherzo":{"speed": "fast", "loud": "grows", "beat": "gallop", "era": "old", "mood": ["restless", "playful"], "lead": ["strings", "drums"], "pic": ["chase", "storm", "city"]},
+"mozart-sym25-1":{"speed": "fast", "loud": "loud", "beat": "-", "era": "old", "mood": ["angry", "restless"], "lead": ["strings", "oboe"], "pic": ["storm", "chase", "snow", "city"]},
+"schubert-sym8-1":{"speed": "walking", "loud": "quiet", "beat": "waltz", "era": "romantic", "mood": ["tender", "longing", "sad"], "lead": ["cello", "strings"], "pic": ["night", "love", "forest"]},
+"berlioz-fantastique-5":{"speed": "walking", "loud": "loud", "beat": "march", "era": "romantic", "mood": ["scary", "grand"], "lead": ["brass", "bells"], "pic": ["death", "church", "night", "magic", "villain"]},
+"brahms-sym3-3":{"speed": "walking", "loud": "quiet", "beat": "waltz", "era": "romantic", "mood": ["longing", "sad"], "lead": ["cello", "horn", "strings"], "pic": ["love", "goodbye", "rain"]},
+"puccini-turandot-nessun-dorma":{"covers": ["1990fifaworldcup"]}
+}

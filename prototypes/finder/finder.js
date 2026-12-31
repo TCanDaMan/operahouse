@@ -100,6 +100,6 @@ $('say').onsubmit=e=>{e.preventDefault();const t=$('said').value.trim();if(!t)re
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({said,way,typed:$('said').value}))
 async function start(d){try{const r=await fetch('pieces.json');if(!r.ok)throw 0;P=await r.json()}catch{$('panel').innerHTML='<h2>The list did not load</h2><p>Check the connection, then reload the page.</p>';return}
  if(Array.isArray(d?.said))said=d.said.filter(e=>e.k!=='q'||QUESTIONS[e.q]);if(PANELS[d?.way])way=d.way;if(d?.typed)$('said').value=d.typed
- $('fine').textContent=`A first version with ${P.length} pieces. What each one sounds like and most of the film titles were written from general knowledge and still need checking. Piano: Salamander Grand by Alexander Holm, CC BY 3.0.`;draw()}
+ $('fine').textContent=`A first version with ${P.length} pieces. What each one sounds like was written from general knowledge. Film titles with a link have been checked against a source; the others, and tunes marked so, have not. Piano: Salamander Grand by Alexander Holm, CC BY 3.0.`;draw()}
 if(hot?.ready)hot.ready(start);else start(hot?.data)
 }
