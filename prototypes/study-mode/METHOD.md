@@ -87,10 +87,10 @@ One statement per sentence or verse, in the order sung. For each line, its state
 
 ## The split
 Vocal score, 260 pages. Each stretch runs from the first bar of its first page to the last bar of its last page, except where noted.
-Bar counts are from a program that counts bar lines on the scan: treat them as a MINIMUM. On 7 pages counted by eye it was exact on 4 and
-low on the others (worst: 19 found, 27 there). The whole opera is probably 4,000 to 4,500 bars.
+Bar counts are ROUGH, from a program that counts bar lines on the scan. On 5 pages also counted by eye it was exact on 3, low on one
+(19 found, 27 there) and high on one (19 found, 15 there). It finds about 3,800 in all; dense pages tend to come out low, so expect 4,000 or more.
 
-| stretch | pages | bars, at least | what |
+| stretch | pages | bars, roughly | what |
 |---|---|---|---|
 | (prelude) | 2-7 | 116 | orchestra done; Rubinstein's piano: 10 bars done |
 | act1-p008 | 8-21 | 245 | Gurnemanz wakes the squires; Kundry; Amfortas is carried in |
