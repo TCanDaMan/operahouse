@@ -66,6 +66,10 @@ def main(path,loose):
             if any(x<q+d and y>q for x,y,c in snd.get(b,[])) and not any(x<q+d and y>q and c==m%12 for x,y,c in snd[b]): look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} ({s}) is not in the piano chord')
             if s not in'_~': w+=s[:-1] if s.endswith('-') else s+' '
         words[ln]=w.strip()
+        ps=sorted(midi(n[3]) for n in ns if n[3]!='r'); kind=' '.join(map(str,N[ln][2:])).lower() if ln in N else ''; mid=ps[len(ps)//2] if ps else 0
+        kind=next((k for w,k in(('tenor','tenor'),('treble8','tenor'),('barit','bass'),('bass','bass'),('mezzo','mezzo'),('alt','alto'),('sopr','soprano')) if w in kind),'')
+        lo,hi=dict(bass=(45,60),tenor=(50,65),alto=(55,72),mezzo=(57,76),soprano=(60,79)).get(kind,(0,127))
+        if ps and not lo<=mid<=hi: bad.append(f'{ln}: middle note {mid} (MIDI) is unusual for a {kind}; is the line typed an octave off?')
     ev=[(start[p.b]+t,start[p.b]+t+l,n.strip("^'()"),p.k) for p in P for t,l,c in p.notes() for n,_ in c]+[(start[b]+q,start[b]+q+d,p,ln) for ln in V for b,q,d,p,_ in V[ln] if p!='r' and b in start]; seen=set()
     if '--same-letter' in sys.argv:      # G and G flat at once: sometimes meant, often a missed or a wrong accidental
         ev.sort(key=lambda e:e[0])
@@ -96,6 +100,12 @@ def main(path,loose):
                 if words[ln]!=said.get(ln): bad.append(f'{ln}: words differ\n   score: {words[ln]}\n   text:  {said.get(ln)}')
     if S:
         if S[0][2]!=bars[0] or S[-1][3]!=bars[-1] or any(y[2]!=x[3]+1 for x,y in zip(S,S[1:])): bad.append('the S lines do not cover the bars without a break')
+        count={int(a):int(b) for a,b in (l.split()[:2] for l in open(os.path.join(os.path.dirname(path) or '.','lines-per-page.txt')) if l.strip() and l[0]!='#')}
+        for pg in sorted({x[0] for x in S}):          # a whole line of music is easily skipped: compare with the count made on the scan
+            sy=sorted(x[1] for x in S if x[0]==pg)
+            if sy!=list(range(sy[0],sy[-1]+1)): bad.append(f'page {pg}: lines of music {sy}, one is missing')
+            if pg not in count: look.append(f'page {pg}: count its lines of music on the scan and add it to lines-per-page.txt')
+            elif sy[-1]!=count[pg] and pg!=S[-1][0] or sy[0]!=1 and pg!=S[0][0] or sy[-1]>count[pg]: bad.append(f'page {pg}: typed lines {sy[0]}-{sy[-1]}, the page has {count[pg]}')
     elif not loose: bad.append('no S lines (page, system, first bar, last bar)')
     print(f'{os.path.basename(path)}: bars {bars[0]}-{bars[-1]}, {len(P)} piano entries, '+', '.join(f'{k} {sum(n[3]!="r" for n in v)} notes' for k,v in V.items()))
     for x in look: print('  look:',x)
