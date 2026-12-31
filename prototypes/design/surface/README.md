@@ -11,7 +11,7 @@ It shares the viewer, notes and art in `../merged` and adds only what is here.
 - `build.py OUT_DIR TAPE_DIR ACT_DIR`: puts the folder to publish together. `ACT_DIR` is the output of `acts/refresh.sh`. `TAPE_DIR` is not in git (22 MB).
 
 ## Cutting the recordings
-From the project files `study-mode/Parsifal Prelude Orchestra v3.mp3` and `Piano v2.mp3`, for N = 0 to 34:
+From the project files `study-mode/Parsifal Prelude Orchestra v4.mp3` and `Piano v3.mp3`, for N = 0 to 34:
 start at N x 20 - 0.05 s (0 for the first), length 20.1 s, 128 kbit/s mp3, named `orch-N.mp3` and `piano-N.mp3`.
 
 ## Keep on the page
@@ -36,4 +36,4 @@ When the singers' branch has `prototypes/study-mode/score/orchestra/<stretch>.tx
 - Singers stand above the orchestra on the page, and in the seats.
 - The instruments needed for the first 20 seconds load before the sound starts, the others while it plays.
 - What a player reads (a clarinet in A, a horn in E) is kept bar by bar in `hands`.
-- An instrument that is new to us (a harp) stops the build with a message: it needs a name in `acts/orchestra.py`, a seat and a sound in `surface.js` (`actPiece`, `HOUSE`). The bass clarinet (`bcl`) and the stage bells (`bell1`, `bell2`) are known; where the full score's bells play, those of the vocal score are left out.
+- An instrument that is new to us stops the build with a message: it needs a name in `acts/orchestra.py`, a seat and a sound in `surface.js` (`actPiece`, `HOUSE`). The bass clarinet (`bcl`), a fourth trombone (`tb4`), the harp (`hp`, its samples in `samples/`) and the stage bells (`bell1`, `bell2`) are known; where the full score's bells play, those of the vocal score are left out.

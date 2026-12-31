@@ -59,7 +59,7 @@ const engine=(clock,files,bar)=>m=>{
   at(v){const q=beat(v),b=this.bars[barAt(q)];return{bar:b.n,beat:q-b.start}}
   aim(q){this.from=this.sec(q)}
   usable(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
-  taped(id){return this.usable()&&(id?plays(id):(this.playing?this.pos():this.from)<cutS)}
+  taped(id){const t=this.playing?this.pos():this.from;return this.usable()&&(id?plays(id)&&t<cutS-2:t<cutS)} // for one player: a little earlier, as notes are made ahead of time
   cut(i){return i*20>=cutS?null:super.cut(i)}
   needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
   // the instruments that play between two moments, where the orchestra is in the notes
@@ -76,8 +76,14 @@ const engine=(clock,files,bar)=>m=>{
   }
   all(){return this.orch.load([...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir'))]).catch(()=>{})}
   lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}
-  tick(){super.tick();if(!this.playing)return;const w=this.when(cutS,0);for(const r of this.rolling)if(!r.end&&(r.c.i+1)*20>=cutS){r.end=1;const g=r.g.gain,t=Math.max(w,this.ctx.currentTime+.05);g.cancelScheduledValues(t);g.setTargetAtTime(0,t,.5);r.s.stop(t+3)}}
-  sing(n,...a){if(this.taped(n.line)&&!this.level(n.line))return;return Plain.sing.call(this,n,...a)}
+  // where the recording ends, the sampled players of the same names come up
+  tick(){const on=this.taped('vn1');if(on!==this.under){this.under=on;for(const x of Object.values(this.buses||{}))x.b.fade(1.6*m.VOICES[x.line][2]*this.level(x.line),.06)}
+   super.tick();if(!this.playing)return;const w=this.when(cutS,0);for(const r of this.rolling)if(!r.end&&(r.c.i+1)*20>=cutS){r.end=1;const g=r.g.gain,t=Math.max(w,this.ctx.currentTime+.05);g.cancelScheduledValues(t);g.setTargetAtTime(0,t,.5);r.s.stop(t+3)}}
+  sing(n,...a){if(this.usable()&&plays(n.line)&&n.a<cutS-1e-6&&!this.lit?.includes(n.line))return
+   if(this.sound==='piano'||!n.marks.includes('fp')||a[0]!==n.a)return Plain.sing.call(this,n,...a)
+   // fp: struck hard, soft at once
+   const g=this.ctx.createGain(),at=Math.max(this.when(...a),this.ctx.currentTime)+.12;g.gain.setValueAtTime(1,at);g.gain.setTargetAtTime(.5,at,.12)
+   Plain.sing.call(Object.create(this,{bus:{value:(...b)=>(g.connect(this.bus(...b).input),{input:g})}}),{...n,v:.74,w:.74},...a)}
   // the notes in use have changed: go on from the next one that has not been struck yet
   feed(d){const o=this.notes,next=o[this.i]?.a??(o.length?o.at(-1).a+1e-4:0)
    this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);if(!this.playing)return this.ahead()

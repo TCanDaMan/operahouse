@@ -51,7 +51,7 @@ function wire(){
 let rec=null,getting=null,noRec=false,loading='',tok=0
 const hear=()=>{const m=lines();return mix===0?LN.map(l=>l.id):mix===1?m:LN.map(l=>l.id).filter(id=>!m.includes(id))}
 function studyData(){
- const MK=[[4,'^'],[8,'trem'],[16,'tr'],[32,'pizz']]
+ const MK=[[4,'^'],[8,'trem'],[16,'tr'],[32,'pizz'],[4096,'fp']]
  return{bars:B.map((b,i)=>({bar:i+1,time:[barLen(i),4],start:b[4],quarterBpm:b[3]})),
   lines:LN.map(l=>({id:l.id,notes:(voices.size&&l.id.startsWith('piano')?struck(l):l.n).map(n=>({bar:n[0],beat:n[1],midi:n.m0,sounds:n[8],dyn:n[9],dynEnd:n[10]??n[9],tied:!!(n[7]&2),marks:MK.filter(m=>n[7]&m[0]).map(m=>m[1])}))}))}
 }
@@ -127,7 +127,7 @@ function pluck(id,m,n){
 }
 const VO={fl:{h:[0,1,.28,.08,.03],lp:4200,g:.17,det:[0],a:.09},ob:{h:[0,.5,.75,1,.6,.4,.2,.1],lp:3300,g:.11,det:[0],a:.07},eh:{h:[0,.7,1,.8,.4,.25,.1],lp:2300,g:.12,det:[0],a:.08},hn:{h:[0,1,.7,.4,.2,.1,.05],lp:1100,g:.17,det:[-2,2],a:.11},tp:{h:[0,.7,1,.9,.7,.5,.35,.2,.1],lp:2600,g:.11,det:[-2,2],a:.07},tb:{h:[0,.8,1,.8,.6,.35,.2,.1],lp:1300,g:.15,det:[-3,3],a:.1},tu:{h:[0,1,.6,.3,.12],lp:700,g:.24,det:[0],a:.12},timp:{h:[0,1,.35,.2,.08],lp:420,g:.3,det:[-4,4],a:.03}}
 function voice(id,m,t,d,dest,v){
- if(piano||id.startsWith('piano'))return note('piano',m,t,Math.max(.25,d),dest,v*.9)
+ if(piano||id==='hp'||id.startsWith('piano'))return note('piano',m,t,Math.max(.25,d),dest,v*.9)
  const k=id.replace(/\d/,'');if(!V[k])V[k]=VO[k]||(k==='cbn'?V.bn:k==='bcl'?V.cl:k==='cb'?V.vc:k==='va'?V.vn:V.br);note(k,m,t,d,dest,v)
 }
 function synth(){

@@ -19,9 +19,26 @@ def whole():
     # a double sharp is x in everything that follows
     return full, {k: ([e if e[0] != 'n' else (*e[:4], [(*h[:3], 'x' if h[3] == '##' else h[3]) for h in e[4]], *e[5:]) for e in v[0]], *v[1:]) for k, v in c.items()}
 parse.load = whole
+# a strong start and soft at once: the loudness that goes on is p; the start is marked on the notes below
+ATONCE = ('fp', 'sfp', 'mfp'); parse.DYN.update({m: parse.DYN['p'] for m in ATONCE})
 import build, musicxml
+# five notes in the time of four ("32q"), which the exporter does not know: it writes them as plain notes, and five() puts the rest right
+musicxml.DIV = 1440; musicxml.TYPE.update({v + 'q': v + 'q' for v in ('8', '16', '32')})
+def five(m):
+    run = []
+    for n in m.findall('note'):
+        t = n.find('type')
+        if t is None or not t.text.endswith('q') or n.find('chord') is not None: assert t is None or not t.text.endswith('q'), 'a chord among five notes'; continue
+        v = t.text[:-1]; t.text = musicxml.TYPE[v]; run.append(n); i = len(run) - 1; new = E.Element('time-modification'); E.SubElement(new, 'actual-notes').text = '5'; E.SubElement(new, 'normal-notes').text = '4'
+        k = n.find('accidental'); (t if k is None else k).addnext(new); s = n.find('stem'); at = new if s is None else s
+        if n.find('pitch') is not None:
+            for q in range(dict([('8', 1), ('16', 2), ('32', 3)])[v], 0, -1): x = E.Element('beam', number=str(q)); x.text = 'begin' if i == 0 else 'end' if i == 4 else 'continue'; at.addnext(x)
+        if i in (0, 4):
+            y = n.find('notations'); y = E.SubElement(n, 'notations') if y is None else y; E.SubElement(y, 'tuplet', type='stop' if i else 'start', number='1', bracket='no')
+        if i == 4: run = []
+    assert not run, 'five notes that do not make a group'
 # players the prelude does not have: name, and the line they stand after in the score
-for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('bell1', 'Stage bells 1', 'timp'), ('bell2', 'Stage bells 2', 'bell1')]:
+for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('hp', 'Harp', 'timp'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
     build.NAMES.insert([n[0] for n in build.NAMES].index(after) + 1, (p, name, 0))
 if any(n['part'] == 'bcl' for n in build.ns) and 'bcl' not in parse.TR: sys.exit(f'{NAME}: parse.py does not say how far the bass clarinet sounds from its written note (TR, CROOK, CROOKKEY)')
 gap = [b for b in range(min(own), max(own)) if b not in own]
@@ -41,12 +58,17 @@ def hands(p):
         if now: w = [b, now[0], None if now[1] is None else now[1] + build.bars[b]['fifths'] - key[b]]; o += [w] if not o or o[-1][1:] != w[1:] else []
     return o
 for l in j['lines']: l['hands'] = hands(l['id']); l['tr'] = [[0, l['hands'][0][1]]]; l['shift'] = l['hands'][0][2]
+for l in j['lines']:
+    hit = {(d[0], d[1]) for d in l['d'] if d[2] in ATONCE}
+    for n in l['n']: n[7] |= 4096 if (n[0], n[1]) in hit else 0
 (OUT / 'orch.json').write_text(json.dumps(dict(a=min(own), z=max(own), lines=j['lines']), ensure_ascii=False))
 X = E.parse(str(ST / f'musicxml/parsifal-{NAME}.musicxml')); root = X.getroot(); pl = root.find('part-list'); voices = root.findall('part'); time = [m.find('attributes/time') for m in voices[0].findall('measure')]
 for p, name, _ in build.NAMES:
     s = E.SubElement(pl, 'score-part', id=p); E.SubElement(s, 'part-name').text = name
     musicxml.part(root, p, False); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
     for i, m in enumerate(ms):
+        five(m)
+        for x in m.iter('mfp'): x.tag = 'other-dynamics'; x.text = 'mfp'
         for a in m.findall('attributes'):
             for k in a.findall('key'): a.remove(k)
             t = a.find('time')
