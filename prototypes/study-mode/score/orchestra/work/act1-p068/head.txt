@@ -1,6 +1,6 @@
 # Parsifal, Act I, act1-p068 (Titurel's demand, Amfortas's lament), 184 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, images 249 (last two bars) to 284 (first line, 4 bars; "Sehr langsam" there begins the Grail scene).
-# Typed 2026-12-31 by one reader; not second-read yet. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Typed 2026-12-31 by one reader; second-read by another thread the same day, all 184 bars: 2 wrong (116 violas, 117 bassoon 2), corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # Horns 3 and 4 in the old bass clef (bar 59) are entered an octave higher than printed, to sound right.
 # Not in the data (no way to write them): grace notes, in bars 63, 139, 142 (violins 1).
 # ? 26 horn 3: G4 as printed, sounds B3.

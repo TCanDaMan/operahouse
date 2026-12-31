@@ -1,6 +1,6 @@
 # Parsifal, Act I, act1-p068 (Titurel's demand, Amfortas's lament), 184 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, images 249 (last two bars) to 284 (first line, 4 bars; "Sehr langsam" there begins the Grail scene).
-# Typed 2026-12-31 by one reader; not second-read yet. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Typed 2026-12-31 by one reader; second-read by another thread the same day, all 184 bars: 2 wrong (116 violas, 117 bassoon 2), corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # Horns 3 and 4 in the old bass clef (bar 59) are entered an octave higher than printed, to sound right.
 # Not in the data (no way to write them): grace notes, in bars 63, 139, 142 (violins 1).
 # ? 26 horn 3: G4 as printed, sounds B3.
@@ -184,7 +184,7 @@ bn1@117 | !f g4/4. !p e=4/8~ e4/16 d4/8 d4/16~ d4/8t c4/8t b=3/8t | c4/4 eb4/8 d
 bn12@95 | r2 !pp <bb3,bb2>/2
 bn12@105 | !p <f3~,c3>/2 !p <f3,db3>/8 r8 r4 | <g3~,d=3>/2 !p <g3,eb3>/8 r8 r4 | <a=3,e=3>/2 !p <c4,a3>/2 | <c4,g3>/2 !p <eb4,c4>/2~ | <eb4,c4>/2.~ <eb4,c4>/8 r8
 bn2@114 | !f bb3/4. !p c4/8~ c4/16 db4/8 bb3/16~ bb3/8t cb4/8t db4/8t | cb4/2~ cb4/8 bbb3/8 r4
-bn2@117 | !f b=3/4. !p c#4/8~ c#4/16 d4/8 b3/16~ b3/8t c=4/8t d4/8t | c4/4~ c4/8 bb3/16 a=3/16 bb3/4~ bb3/8 ab3/16 g3/16 | bb3/8 ab3/4.~ ab3/8 r8 r4
+bn2@117 | !f b=3/4. !p c#4/8~ c#4/16 d4/8 d4/16 b3/8t c=4/8t d4/8t | c4/4~ c4/8 bb3/16 a=3/16 bb3/4~ bb3/8 ab3/16 g3/16 | bb3/8 ab3/4.~ ab3/8 r8 r4
 bn3@104 | !p f#2/2. f=2/8t e=2/8t eb2/8t | !p d2/2 !p db2/8 r8 r4 | bb2/2~ !p bb2/8 r8 r4 | c3/2 !p eb3/2 | eb3/2 !p gb3/2 | a=3/2~ a3/8 a3/4 !sf bb3/8 | a=3/4 eb3/8. f3/16 !p gb3/4~ gb3/8 r8
 bn3@114 | !f gb3/4. !p a=3/8~ a3/16 bb3/8 bb3/16~ bb3/8t cb4/8t db4/8t | ab3/2~ ab3/8 gb3/8 r4 | !p b=2/2.~ b2/8 r8
 bn3@117 | !f g3/4. !p a#3/8~ a#3/16 b=3/8 b3/16~ b3/8t c=4/8t d4/8t | a=3/4 d3/4 g3/4~ g3/8 r8 | c3/4 eb3/8t e=3/8t f3/8t bb2/2
@@ -211,7 +211,7 @@ vn2.b@92 | ab4/2:trem b=4/4.:trem c5/8:trem | b=4/2:trem b4/2:trem | b=4/4.:trem
 vn2.b@96 | !pp bb4/1:trem | db5/2:trem d=5/4.:trem eb5/8:trem | !p d5/2.:trem db5/4:trem | !p c5/2:trem ab4/2:trem | ab4/8:trem g4/4:trem f4/8:trem f4/4:trem f4/8 r8 | !p eb4/1:trem | !p eb4/1:trem | bb3/1:trem | c#4/1:trem | !pp c=4/4:trem c4/8 r8 r2 | r1 | !p a=3/2:trem c4/2:trem | c4/2:trem eb4/2:trem | eb4/2:trem eb4/8:trem gb4/4:trem c5/8:trem | !mf eb5/2:trem !p eb5/2:trem | !f eb5/2:trem !p eb5/4:trem gb5/4:trem | gb5/2:trem !p gb5/2:trem | !sfp gb5/2:trem gb5/2:trem
 vn2.b@114 | !f gb5/8 !p gb4/4:trem f4/8:trem f4/8:trem fb4/8:trem db4/8:trem db4/8:trem
 va@98 | r2 r4 !pp g3/4 | c4/2. f3/4 | bb3/1 | !p b=3/1:trem
-va@115 | !p ab3/4:trem cb4/4:trem db3/4:trem e=3/8t:trem f3/8t:trem f#3/8t:trem | !pp f#3/8 r8 r4 r4 r16 b=3/8 b3/16
+va@115 | !p ab3/4:trem cb4/4:trem db3/4:trem e=3/8t:trem f3/8t:trem f#3/8t:trem | !pp f#3/8 r8 r4 r4 r16 b=3/8 b=4/16
 va@117 | !f <b=4,g4>/8 !p c#4/4:trem e=4/8:trem e4/16:trem d4/16:trem b=3/4:trem e=3/8:trem | !p a=3/4:trem c4/4:trem bb3/4:trem g3/4:trem | f3/8 r8 r4 r2
 va.a@102 | !p bb3/1:trem | d4/1:trem | a=3/1:trem | !pp ab3/4:trem ab3/8 r8 f3/2:trem | g3/8 r8 r4 g3/2:trem | !p e=3/2:trem eb3/2:trem | g3/2:trem gb3/2:trem | c4/2:trem c4/8:trem eb4/4:trem gb4/8:trem | !mf c5/2:trem !p c5/2:trem | !f c5/2:trem !p c5/4:trem eb5/4:trem | eb5/2:trem !p eb5/2:trem | !sfp eb5/2:trem eb5/2:trem
 va.a@114 | !f eb5/8 !p c4/4:trem eb4/8:trem eb4/16:trem db4/16:trem bb3/4:trem bb3/8:trem

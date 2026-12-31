@@ -102,6 +102,7 @@ Second reading of act1-p022, all 348 bars, by another thread (2026-12-31, about 
 Second reading of grail-nehmet-hin (135 bars) and act1-p089 (92 bars), every bar, by another thread (2026-12-31, read at 2f99599): 0 wrong bars. Slurs, tempo and written words not second-read.
 Second reading of act1-p040, all 330 bars, by another thread (2026-12-31): 12 wrong. Wrong notes: 52 (horn 1), 61 (violas), 95 and 97 (bassoon 3), 165-166 (cellos), 293 (bassoon 1 and cellos, A as in the vocal score, no longer doubtful). Left out: 177 (horns 3 and 4), 205-206 (contrabass). Lengths and ties: 176 (cellos), 255 (violins 2). Corrected. Slurs not typed yet.
 Second reading of act1-p056, all 184 bars, by another thread (2026-12-31, 48 pages): 4 wrong. Bars 45 and 67 (cellos), 69-70 (bass clarinet, one held note). Corrected. Slurs not typed yet.
+Second reading of act1-p068, all 184 bars, by another thread (2026-12-31, 36 pages): 2 wrong. Bar 116 (violas, last note an octave higher) and 117 (bassoon 2, one sixteenth note). Corrected. Slurs not typed yet.
 
 ## Pages of act1-p022 (vol. 1, image = bars)
 82 = act1-p008's last 2, then 1-2; 83 = 3-6; 84 = 7-11; 85 = 12-18; 86 = 19-21; 87 = 22-28; 88 = 29-31; 89 = 32-34; 90 = 35-43; 91 = 44-52; 92 = 53-58; 93 = 59-67; 94 = 68-75; 95 = 76-81; 96 = 82-87; 97 = 88-90; 98 = 91-100; 99 = 101-107;
