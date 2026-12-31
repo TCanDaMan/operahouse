@@ -1,10 +1,15 @@
 {
  "status": "draft, not reviewed",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 163-174 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 163-174 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
  },
- "poem_checked": false,
- "older_checked": false,
+ "poem_checked": true,
+ "older_checked": true,
  "second_reading": {},
  "statements": [
   {
@@ -29,7 +34,11 @@
      "the nameless one"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Calledst thou me, who am nameless?",
+    "forman": "Me did'st thou call to, me the nameless?",
+    "glyn": "Calledst thou to me, the nameless?"
+   },
    "notes": [
     "namenlos"
    ]
@@ -80,7 +89,11 @@
      "pure fool; the name Parsifal"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I named thee, foolish pure one, \"Fal parsi\", Thou, guileless Fool, art \"Parsifal\".",
+    "forman": "I named thee, thee the fool-like Pure, \"Fal parsi,\" the spotless Fool-like, \"Parsifal.\"",
+    "glyn": "Thee named I, foolish pure one, \"Fal parsi,\" thee pure in folly Parsifal!"
+   },
    "notes": [
     "thor",
     "falparsi"
@@ -148,7 +161,11 @@
      "greeted"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "'Twas by this name he, dying, called thee.",
+    "forman": "whom, in his mother's womb yet hidden, with name of Parsifal he greeted",
+    "glyn": "e'en so his unborn child he greeted, and as he named thee, died thy father"
+   },
    "notes": [
     "gamuret",
     "greets",
@@ -189,7 +206,11 @@
      "here"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here have I tarried this but to disclose",
+    "forman": "To thee to tell it here in wait I stayed",
+    "glyn": "and this to tell thee waiting thee I stayed"
+   },
    "notes": [
     "harren",
     "kunde"
@@ -225,7 +246,11 @@
      "wish, desire"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What drew thee here, if not desire to know?",
+    "forman": "what brought thee, were it not the tidings' need?",
+    "glyn": "what drew thee here, if not the wish to know?"
+   },
    "notes": [
     "kunde"
    ]
@@ -280,7 +305,11 @@
      "fills me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I saw ne'er, I pictured ne'er what here I see, and which impresses me with awe.",
+    "forman": "I never yet beheld or dreamed what now I see, and what o'er-burdens me with dread.",
+    "glyn": "Ne'er saw I, ne'er dreamed yet, what now I view, and e'en with dread it filleth me."
+   },
    "notes": [
     "bangen"
    ]
@@ -311,7 +340,11 @@
      "grove of flowers"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And bloomest thou too in this flower-garden?",
+    "forman": "Hast thou too blossomed from the flower-thicket?",
+    "glyn": "And flow'rest thou too in this grove of flowers?"
+   },
    "notes": [
     "entbluehen"
    ]
@@ -346,7 +379,11 @@
      "pure one"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Nay, Parsifal, thou foolish pure one!",
+    "forman": "No, Parsifal, thou fool-like Pure!",
+    "glyn": "thou foolish pure one!"
+   },
    "notes": [
     "thor"
    ]
@@ -381,7 +418,11 @@
      "home, homeland"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Far, far from hence my home is",
+    "forman": "Wide, wide, from hence my home is",
+    "glyn": "Far, far away my"
+   },
    "notes": []
   },
   {
@@ -422,7 +463,11 @@
      "here"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For thee to find me, I but tarried here.",
+    "forman": "for thee to find me only am I here.",
+    "glyn": "That thou might'st find me I tarried here awhile"
+   },
    "notes": []
   },
   {
@@ -459,7 +504,11 @@
      "saw, came to see"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I come from far lands, where I've noted much.",
+    "forman": "From farthest came I where I much beheld.",
+    "glyn": "from far hence came I, many a sight have seen."
+   },
    "notes": []
   },
   {
@@ -504,7 +553,11 @@
      "still"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Its infant lisping laughs yet in my ear",
+    "forman": "his lisping still is laughter on my ear",
+    "glyn": "its early lisp yet laugheth in mine ear"
+   },
    "notes": [
     "lachen"
    ]
@@ -563,7 +616,11 @@
      "the pasture, the delight, of her eyes (her child)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "How laughed then even Heart's Affliction, When, shouting gladness, It gave her sorrows contradiction!",
+    "forman": "how laughed she too, at joy's behest, when ceased her smart and with the babe her eyes were blest!",
+    "glyn": "how laughed even then Heartsorrow, that 'mid her mourning new-wakened love her eyes did gladden!"
+   },
    "notes": [
     "herzeleide",
     "augenweide",
@@ -608,7 +665,11 @@
      "with caresses, fond words"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "In beds of moss 'twas softly nested, She kissed it till in sleep it rested",
+    "forman": "On bedding mosses soft and deep, whom she had fondled into sleep",
+    "glyn": "In mossy hollow softly cradled, the babe she lulled asleep caressing"
+   },
    "notes": [
     "den-dem",
     "hold"
@@ -668,7 +729,11 @@
      "of the mother's tears"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "It waked the morrow Beneath the dew of mother's weeping.",
+    "forman": "he woke the morrow with mother's-tears upon him burning",
+    "glyn": "at morn 'twas wakened by mother's tears like dew-drops falling"
+   },
    "notes": [
     "den-dem",
     "sehnen"
@@ -720,7 +785,11 @@
      "death"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "All tears was she, encased in anguish, Caused by thy father's death and love",
+    "forman": "She nothing was but woe and weeping about thy father's love and death",
+    "glyn": "So weeping ever, child of sorrow, she wailed thy father's love and death"
+   },
    "notes": [
     "gebahren"
    ]
@@ -767,7 +836,11 @@
      "command"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "That through like hap thou shouldst not languish, Became her care all else above.",
+    "forman": "to hold thee scathless in her keeping was all for which she fed on breath",
+    "glyn": "to guard thee ever from like danger, she deemed the highest duty's"
+   },
    "notes": [
     "noth"
    ]
@@ -822,7 +895,11 @@
      "and protect"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Sought she to hide away with thee in quiet.",
+    "forman": "hidden and safe to see thee was her gladness",
+    "glyn": "would she in safety shelter and conceal thee"
+   },
    "notes": [
     "birgt"
    ]
@@ -877,7 +954,11 @@
      "reach, get here"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Never should aught of knowledge reach thy hearing.",
+    "forman": "of news to fence from thee the lightest bubble",
+    "glyn": "lest ever knowledge to thee should be given"
+   },
    "notes": [
     "kunde",
     "bangen"
@@ -929,7 +1010,11 @@
      "you had stayed"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Hear'st thou not still her lamenting voice, When far and late thou didst roam?",
+    "forman": "Hear'st thou not still her wailing cry, if late and far thou wert away?",
+    "glyn": "Hear'st thou not still her distressful cry, when late and far thou hadst roamed?"
+   },
    "notes": [
     "klage"
    ]
@@ -988,7 +1073,11 @@
      "(had) caught up with you"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah! how she did laughingly rejoice To welcome thee hastening home!",
+    "forman": "How laughter flew to her mouth and her eye, when lo she found thee in thy play!",
+    "glyn": "What was her joy and laughing mirth, when she seeking found thee at last"
+   },
    "notes": [
     "lachen"
    ]
@@ -1035,7 +1124,11 @@
      "at the kissing"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Wert thou of kisses so much afraid?",
+    "forman": "did'st thou shrink at her kisses as on thee they rained?",
+    "glyn": "didst thou then perchance her kisses fear?"
+   },
    "notes": [
     "kuessen-bang"
    ]
@@ -1094,10 +1187,15 @@
      "(was) scattered like dust"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But thou didst not behold her pain",
+    "forman": "Yet never reached thy ear her pain, her frantic toil to find thee",
+    "glyn": "But her wailing thou heardest not"
+   },
    "notes": [
     "wehe",
-    "verstoben"
+    "verstoben",
+    "poem-story"
    ]
   },
   {
@@ -1150,7 +1248,11 @@
      "quiet death"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For days and nights she waited, And then her cries abated; Her pain was dulled of its smart, And gently ebbed life's tide",
+    "forman": "through nights and days she waited, till words and wail abated, in grief was drowned her smart, for healing death she cried",
+    "glyn": "Through days and nights she waited, till quiet sank her moaning, as grief consumed her pain, on silent death she cried"
+   },
    "notes": [
     "harren",
     "klage",
@@ -1197,7 +1299,11 @@
      "died"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The anguish broke her heart, And Heart's Affliction died.",
+    "forman": "her sorrow broke her heart, and Herzeleide died.",
+    "glyn": "her sorrow brake her heart, and Heartsorrow died"
+   },
    "notes": [
     "herzeleide"
    ]
@@ -1220,7 +1326,11 @@
      "woe!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Woe's me! Woe's me!",
+    "forman": "Sorrow! Sorrow!",
+    "glyn": "Woe me! Woe me!"
+   },
    "notes": [
     "wehe"
    ]
@@ -1251,7 +1361,11 @@
      "was I"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What did I? Where was I?",
+    "forman": "What did I? Where was I?",
+    "glyn": "What did I? Where was I?"
+   },
    "notes": []
   },
   {
@@ -1280,7 +1394,11 @@
      "mother!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Mother! Sweetest, dearest mother!",
+    "forman": "Mother! Sweet, consoling mother!",
+    "glyn": "Mother! Gentle, loving mother!"
+   },
    "notes": [
     "hold"
    ]
@@ -1315,7 +1433,11 @@
      "murder"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thy son, thy son must be thy murderer?",
+    "forman": "Thy son, thy son was it who slew thee?",
+    "glyn": "Thy son, thy son was thy murd'rer?"
+   },
    "notes": []
   },
   {
@@ -1344,7 +1466,11 @@
      "fool!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh Fool! Thoughtless, shallow-brained Fool!",
+    "forman": "O fool! Blinded, staggering fool!",
+    "glyn": "Blind and blundering fool!"
+   },
    "notes": [
     "thor",
     "bloede"
@@ -1388,7 +1514,11 @@
      "forgetting"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where couldst thou have roved, thus to forget her? Thus, oh thus to forget thee",
+    "forman": "What led thee away lost and forgetful? Of thee, of thee forgetful",
+    "glyn": "Where wanderedst thou, her so forgetting"
+   },
    "notes": [
     "deiner"
    ]
@@ -1415,8 +1545,13 @@
      "mother!"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Faithful, fondest of mothers!",
+    "forman": "fondest, faithfullest mother?"
+   },
+   "notes": [
+    "poem-traute"
+   ]
   },
   {
    "passage": "Parsifal's grief",
@@ -1472,7 +1607,11 @@
      "your heart"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Hadst thou ne'er been distrest, Then consolation Could not have cheered thy breast.",
+    "forman": "Wert thou still free from smart, the bliss of healing could not befall thy heart",
+    "glyn": "stranger to grief, then comfort's blessing gave thee ne'er its relief"
+   },
    "notes": [
     "trost",
     "laben"
@@ -1532,11 +1671,16 @@
      "offers (old form of bietet)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Let now thy bitter woe Find mitigation In joys that Love can shew!",
+    "forman": "the rue, that makes it sore, shall fade from thy feeling 'neath solace love can pour!",
+    "glyn": "let fall from thee thy want, thy woe distressing in comfort that Love now will grant."
+   },
    "notes": [
     "buessen",
     "trost",
-    "noth"
+    "noth",
+    "poem-beut"
    ]
   },
   {
@@ -1565,7 +1709,11 @@
      "forget"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My mother, my mother! Could I forget her?",
+    "forman": "My mother, how had I heart to forget her?",
+    "glyn": "My mother, my mother, could I forget her?"
+   },
    "notes": [
     "print-konnt"
    ]
@@ -1600,7 +1748,11 @@
      "besides, else"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah! must all be forgotten by me?",
+    "forman": "Is there aught I forgot not as well?",
+    "glyn": "Ha! What else may I now have forgot?"
+   },
    "notes": []
   },
   {
@@ -1633,7 +1785,11 @@
      "mindful"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What have I e'er remembered yet?",
+    "forman": "What was I ever mindful of?",
+    "glyn": "What did I e'er remember yet?"
+   },
    "notes": [
     "eingedenk"
    ]
@@ -1668,9 +1824,14 @@
      "in me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But senseless Folly dwells in me!",
+    "forman": "Of reckless foolhood I am full!",
+    "glyn": "'Tis only folly dwells in me."
+   },
    "notes": [
-    "thor"
+    "thor",
+    "poem-lebt"
    ]
   },
   {
@@ -1719,9 +1880,14 @@
      "turn"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Transgression When owned is quickly ended! Confession Hath Folly often mended.",
+    "forman": "To once have told it, from sin its burden takes; to plain behold it, of foolhood wisdom makes",
+    "glyn": "Acknowledge thy guilt"
+   },
    "notes": [
-    "bekenntniss"
+    "bekenntniss",
+    "poem-reue"
    ]
   },
   {
@@ -1778,7 +1944,11 @@
      "flowed over"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Of Love oh learn the fashion Which Gamuret once knew, When Heart's Affliction's passion Had fired his bosom through.",
+    "forman": "from love be not a flyer, which folded Gamuret, when Herzeleid' like fire her arms about him set",
+    "glyn": "to Gamuret that came from Heartsorrow burning, to fold him in the flame"
+   },
    "notes": [
     "gamuret"
    ]
@@ -1857,7 +2027,11 @@
      "first kiss"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "To thee Now she Sends benediction from above In this first kiss of Love.",
+    "forman": "through me it brings to thee, as latest mother's-blessing, this, its first and freshest kiss.",
+    "glyn": "she sends thee here, as mother's blessing last and dear, thy lover's first embrace!"
+   },
    "notes": [
     "die-leib",
     "leib"
@@ -1877,7 +2051,11 @@
      "Amfortas! (the Grail king)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Amfortas!",
+    "forman": "Amfortas!",
+    "glyn": "Amfortas!"
+   },
    "notes": []
   },
   {
@@ -1898,7 +2076,11 @@
      "the wound!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The spearwound! The spearwound!",
+    "forman": "The wound! The wound!",
+    "glyn": "The spear-wound! The spear-wound!"
+   },
    "notes": [
     "wunde"
    ]
@@ -1925,7 +2107,11 @@
      "in my heart"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "In me I feel it burning.",
+    "forman": "Amid my heart it blazes.",
+    "glyn": "In my heart is it burning"
+   },
    "notes": [
     "wunde"
    ]
@@ -1976,9 +2162,13 @@
      "in me, from me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh; horror! horror! Direfullest horror! It shrieks from out the depth of my soul.",
+    "forman": "The woe-cry! The woe-cry! The shattering woe-cry! From deep within me leaps it aloft."
+   },
    "notes": [
-    "klage"
+    "klage",
+    "poem-herzen"
    ]
   },
   {
@@ -2007,7 +2197,10 @@
      "most pitiable, most full of misery"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Misery! Lamentation!",
+    "forman": "Thou wretchedest! Thou woefullest!"
+   },
    "notes": [
     "elender"
    ]
@@ -2036,7 +2229,7 @@
   },
   "diesen": {
    "flag": "odd in the print",
-   "text": "The score has mit diesen Namen, which would be \"with these names\". Ordinary grammar wants mit diesem Namen, \"with this name\", and only one name is meant. We keep what is printed; check it against the full score."
+   "text": "The score has mit diesen Namen, which would be \"with these names\". Ordinary grammar wants mit diesem Namen, \"with this name\", and the printed poem of 1877 has diesem. Only one name is meant. We keep what the score prints and translate the sense."
   },
   "harren": {
    "flag": "loaded word",
@@ -2064,7 +2257,7 @@
   },
   "augenweide": {
    "flag": "loaded word",
-   "text": "Augenweide is an old word for a delight to look at, literally a pasture for the eyes. Here it is split, ihrer Augen Weide, and means her child, who shouts with joy while she is in pain."
+   "text": "Augenweide is an old word for a delight to look at, literally a pasture for the eyes. Here it is split, ihrer Augen Weide, and means her child, who shouts with joy while she is in pain. All three older versions lose it."
   },
   "den-dem": {
    "flag": "hard to parse",
@@ -2112,7 +2305,7 @@
   },
   "werben": {
    "flag": "loaded word",
-   "text": "um etwas werben is to woo or court, as one asks for a bride. She courts death."
+   "text": "um etwas werben is to woo or court, as one asks for a bride. She courts death. Corder's \"gently ebbed life's tide\" and Forman's \"healing death\" lose the image."
   },
   "print-stop": {
    "flag": "print",
@@ -2148,7 +2341,7 @@
   },
   "bekenntniss": {
    "flag": "wordplay",
-   "text": "Bekenntniss and Erkenntniss, confession and knowledge, differ by one sound. Kundry makes them two steps of one road. Erkenntniss also has the biblical sense of knowing someone in love."
+   "text": "Bekenntniss and Erkenntniss, confession and knowledge, differ by one sound. Kundry makes them two steps of one road. Erkenntniss also has the biblical sense of knowing someone in love. None of the three older versions keeps the pair."
   },
   "die-leib": {
    "flag": "a choice",
@@ -2160,11 +2353,35 @@
   },
   "wunde": {
    "flag": "loaded word",
-   "text": "Amfortas was wounded in the arms of Kundry. The kiss makes Parsifal feel that wound in himself, in the heart: this is the Mitleid, the suffering with another, by which the fool comes to know."
+   "text": "Amfortas was wounded in the arms of Kundry. The kiss makes Parsifal feel that wound in himself, in the heart: this is the Mitleid, the suffering with another, by which the fool comes to know. Corder and Glyn write \"spear-wound\"; the German says only \"wound\"."
   },
   "elender": {
    "flag": "a choice",
-   "text": "Elender! and Jammervollster! have no name with them. They can be meant for Amfortas, whom Parsifal has just called on, or for himself. We leave it open."
+   "text": "Elender! and Jammervollster! have no name with them. They can be meant for Amfortas, whom Parsifal has just called on, or for himself. We leave it open. Forman takes them as spoken to someone, \"Thou wretchedest!\"; Corder turns them into cries of misery."
+  },
+  "poem-reue": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wird Schuld und Reue enden, \"will end guilt and repentance\". The vocal score has in Reue, \"in repentance\". Our line follows the score. The change alters the sense, so it should be checked against the full score."
+  },
+  "poem-herzen": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Aus tiefstem Inner'n, \"from my innermost being\"; the score has aus tiefstem Herzen, \"from the deepest heart\"."
+  },
+  "poem-story": {
+   "flag": "sung text differs",
+   "text": "Small differences from the printed poem in Kundry's story, same sense. The poem has: da in arab'schem Land (score: als); Dir ihn (ihn dir); weilte (verweilte); bang' in Sorgen den Schlaf (den Schlummer); ihn weckt' (den weckt'); ihrer Klagen Ruf (ihrer Klage Ruf); wann fern und spät (wann spät und fern); wann suchend sie (wann sie suchend); Ihr Wehe doch (Doch, ihr Wehe)."
+  },
+  "poem-traute": {
+   "flag": "sung text differs",
+   "text": "In the printed poem \"Traute, theuerste Mutter\" belongs to the question before it. In the score the question ends first, and the words stand alone as a call."
+  },
+  "poem-beut": {
+   "flag": "sung text differs",
+   "text": "The printed poem has den Liebe beut, \"that love offers\"; the score adds dir, \"to you\"."
+  },
+  "poem-lebt": {
+   "flag": "sung text differs",
+   "text": "The printed poem has lebt' in mir, with an apostrophe, which would be the past, \"lived in me\". The score has lebt, \"lives\"."
   }
  },
  "stage": [
