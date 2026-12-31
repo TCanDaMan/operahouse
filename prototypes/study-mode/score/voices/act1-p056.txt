@@ -344,7 +344,7 @@ M 5 1 U1 tenuto
 M 5 2 U1 stacc-3.5
 M 5 2 U1 slur 5 3.5
 M 5 0 T1 slur 5 3.5
-U1 5 | 0+1:D4,F#4,B4,D5 1+.75:E4,A4,C#5,E5 1.75+.25:E4,A4,C#5,E5 2+2%:F#5&C#5&A4&F#4,G#5&B4&G#4,A5&C#5&A4,^A5&B5&D#5&B4
+U1 5 | 0+1:D4,F#4,B4,D5 1+.75:E4,A4,C#5,E5 1.75+.25:E4,A4,C#5,E5 2+2%:F#5&C#5&A4&F#4,G#5&B4&G#4,A5&C#5&A4,A5&B5&D#5&B4
 T1 5 | 0+4%:B2&B1,B2&B1,A2&A1,A2&A1,F#2&F#1,F#2&F#1,F#3&F#2,F#3&F#2
 M 6 2 U pp (Hob.)
 M 6 2 L immer pp
@@ -457,6 +457,8 @@ M 19 2 D1 slur 19 3
 M 19 2 U1 slur 19 3.5
 M 19 2 S1 slur 20 0
 M 19 0 T1 slur 20 0
+M 19 0 S1 slur 19 2
+# ? bar 19, beat 4: a short curve starts at the C#4 of the middle voice and stops at the D#4 of the upper line; it may be a tie to the C#4 of bar 20. Compare with the full score
 U1 19 | 0+1:F#5 1+1:E#5 2+1.5:E#4 3.5+.5:D#4
 D1 19 | 0+2%:D#5,C#5,G#4,E#4 2+1%:A#3,B#3 3+1:C#4
 S1 19 | 0+2:G#3 2+2%:C#3,D#3,E#3,F##3
@@ -468,6 +470,7 @@ M 20 0 D1 slur 20 1
 M 20 0 U1 slur 20 2
 M 20 2 U1 tenuto
 M 20 3.5 U1 tenuto
+M 20 1 D1 slur 20 2
 U1 20 | 0+2:D#4 2+1.5:G#3,B3,E4 3.5+.5:G#3,B3,E4
 D1 20 | 0+1:C#4 1+1:B#3
 T1 20 | 0+2:G#2,G#3 2+2~3:E2,E3
@@ -801,7 +804,7 @@ M 52 0 T1 ^
 M 52 2 T1 ^
 U1 52 | 0+3:Fb5,Ab5 3+1:Eb5,G5
 D1 52 | 0+.5:r .5+.5:Ab4 1+2:Db5 3+1%:^Db5,Cb5,Bb4
-S1 52 | 0+.5:r .5+.5:Ab3 1+2:Db4 3+1%:^Db4&Eb4,Cb4,Bb3
+S1 52 | 0+.5:r .5+.5:Ab3 1+2:Db4 3+1%:Db4&Eb4,Cb4,Bb3
 T1 52 | 0+2:Db3,Fb3 2+2:Eb2,Eb3
 M 53 3 U dim.
 M 53 1 U1 ^
@@ -811,7 +814,7 @@ M 53 1 S1 ^
 M 53 0 T1 ^
 M 53 2 T1 ^
 U1 53 | 0+1:~Eb5,G5 1+2:Ebb5,Gb5 3+1:F4,F5
-D1 53 | 0+1%:^Bb4,Cb5 1+2:~Cb5 3+1%:^Ebb5&^Cb5,Db5&Bbb4,Cb5&Ab4
+D1 53 | 0+1%:^Bb4,Cb5 1+2:~Cb5 3+1%:Ebb5&Cb5,Db5&Bbb4,Cb5&Ab4
 S1 53 | 0+.5:r .5+.5:Cb4 1+2:^Cb4,Ebb4,Gb4
 T1 53 | 0+2:Ab2,Ab3 2+2:Db2,Db3
 M 54 2.5 U (zart)
@@ -841,17 +844,18 @@ M 56 0 L (Streichquintett.)
 M 56 0 U1 slur 57 23/6
 M 56 0 L1 stacc
 M 56 1.75 L1 wedge
-# one line of the middle voices is slurred across the staves: G3 (end of bar 56), E3, F3, and down to the F3 of the lower staff
+# one line of the middle voices is slurred across the staves: G3 (end of bar 56), E3 of the lower staff, F3 of the upper; that F3 is tied to the F3 of the lower staff (bar 57, beat 3)
 M 56 0 D1 slur 56 3
 M 56 0 D1 slur 56 11/3
 U1 56 | 0+3:D4 3+1:A3,C#4
 D1 56 | 0+2:F3,A3 2+1:E3,Bb3 3+1%:^E3,F3,G3
 L1 56 | 0+.5:D3 .5+.5:r 1+.75:Bb1,Bb2 1.75+.25:Bb2 2+.5:G1,G2 2.5+.5:r 3+.5:A1,A2 3.5+.5:r
-M 57 .5 D1 slur 57 3
+M 56 11/3 D1 slur 57 0
 U1 57 | 0+1:~A3,C#4 1+2:Ab3,C4 3+1/3:B3 10/3+1/3%:C4,B3 11/3+1/3%:A#3,B3
 D1 57 | 0+.5:r .5+1.5:F3 2+1:r 3+1%:^Ab3,G3,F3
 M 57 2 L1 slur 57 11/3
-L1 57 | 0+.5:E3 .5+1.5:r 2+1:F3 3+1%:^F3,E3,D3
+M 57 0 L1 slur 57 0.5
+L1 57 | 0+.5:E3 .5+1.5:r 2+1:^F3 3+1%:^F3,E3,D3
 T1 57 | 0+2:D2 2+2:G2
 M 58 0 U1 slur 58 11/3
 M 58 0 D1 slur 58 3
@@ -953,6 +957,7 @@ M 65 0 S1 slur 65 5/3
 M 65 0 T1 ^
 M 65 1 T1 ^
 M 65 4 U !
+M 65 4 U1 slur 66 0
 U1 65 | 4+g:E5,F5,G5,Ab5,Bb5
 U1 65 | 0+.5:A4,A5 .5+.5:G4,G5 1+1%:^G4&^G5,Gb4&Gb5,F4&F5 2+.5:F4,F5 2.5+.5:E4,E5 3+.5:Db4 3.5+.5:C4
 D1 65 | 0+1:D5 1+1:Db5 2+1:Bb4,Db5 3+1:E3,G3,Bb3
@@ -1546,6 +1551,7 @@ T1 144 | 0+2:Bb2 2+2:Gb2
 M 145 10/3 jalt slur 146 0
 M 145 0 U1 slur 146 0
 M 145 0 T1 slur 145 3
+M 145 1 D1 slur 145 3.5
 U1 145 | 0+2%:Ab4,Gb4,Fb4,Eb4 2+1%:^Eb4,Fb4 3+1%:^Fb4,Eb4,Db4
 D1 145 | 0+1:Cb4,Eb4 1+2:Ab3,Cb4 3+1:~Cb4
 S1 145 | 3+1%:G3,Ab3
@@ -1557,7 +1563,7 @@ M 146 0 D1 slur 146 .5
 M 146 0 T1 slur 146 2
 M 146 2 jten1 slur 146 3.5
 M 146 0 jten2 slur 146 .5
-U1 146 | 0+1:Gb3,Db4 1+.5:^Gb3,Cb4 1.5+2.5:r
+U1 146 | 0+1:Gb3,^Db4 1+.5:^Gb3,Cb4 1.5+2.5:r
 D1 146 | 0+.5:D3 .5+1:Eb3
 T1 146 | 0+2~3:Gb1,Gb2 2+2~3:Gb1,Gb2
 M 147 0.5 U p (Vl.)
@@ -1586,6 +1592,8 @@ M 149 0 T1 accent
 M 149 1 T1 accent
 M 149 2.5 U1 slur 149 3
 M 149 3.25 U1 slur 150 0
+M 149 1.5 U1 slur 149 2
+M 149 3.25 T1 slur 150 0
 U1 149 | 0+.5:~Bb4,Fb5,Gb5 .5+1:Cb5,Eb5,Ab5 1.5+.5:D5,F5,Bb5 2+1%:Eb5&Gb5&^Bb5,Gb5&Bb4 3+.25:Gb4,Eb5 3.25+.5:Eb4,Bb4 3.75+.25:Bb3,Gb4
 T1 149 | 0+1:Cb3,Cb4 1+1:Bb2,Ab3,Bb3 2+1:Eb3,Gb3,Bb3 3+.5:~Eb3,Gb3,Bb3 3.5+.5:r
 M 150 0 U p
@@ -1601,11 +1609,13 @@ M 151 3 U (Vl.)
 # the B3 of the upper staff (end of beat 2) is slurred down to the E3 of the lower staff
 M 151 1.75 T1 slur 151 2
 M 151 2 T1 slur 153 0
+M 151 1.75 D1 slur 151 2
+M 151 3.75 U1 slur 152 0
 U1 151 | 0+3:r 3+.75:G#3,B3,E4 3.75+.25:G#3,E4
 D1 151 | 0+1:r 1+.75:B3 1.75+.25:B3
 T1 151 | 0+1:r 1+.75:B2 1.75+.25:B2 2+2:E2,E3
 M 152 3.5 U cresc.
-M 152 1 U1 slur 152 3.5
+M 152 1 U1 slur 152 3
 M 152 1 S1 slur 152 3
 M 152 3.5 U1 slur 153 0
 U1 152 | 0+1:^G#3,B3 1+1:G#3,C#4 2+1%:^G#3&^C#4,A3&D#4 3+1%:G#3&E4,A#3&F#4
@@ -1619,6 +1629,7 @@ M 153 0 T1 slur 153 2
 M 153 2.5 U1 tenuto
 M 153 10/3 U1 wedge-11/3
 M 153 3.9 L !
+M 153 1.5 U1 slur 153 2
 U1 153 | 0+2%:A3&^F#4,B3&G#4,C#4&A4,D#4&A4&B4 2+1%:E4&G#4&^B4,G#4&B4&E5 3+1%:^G#4&^B4&^E5,B4&E5&G#5,E5&G#5&B5
 S1 153 | 0+1.5:D#3 1.5+.5:r
 T1 153 | 0+1:B2 1+1:F#2 2+1:E2 3+1:E3,G#3,B3,E4
@@ -1672,6 +1683,7 @@ M 158 0 S1 slur 158 5.5
 M 158 0 T1 slur 158 3
 M 158 4.8 U !
 M 158 4.8 L !
+M 158 2 U1 slur 158 3
 U1 158 | 0+1:~C5,Ab5 1+1:D5,Bb5 2+1:Eb5,C6 3+1:E5,^C6 4+1:F5,Db6 5+1:G5,Eb6
 D1 158 | 3+2:G5 5+1:Bb5
 S1 158 | 0+2:F4 2+1%:Eb4,D4 3+2:Db4 5+1%:C4,Bb3
