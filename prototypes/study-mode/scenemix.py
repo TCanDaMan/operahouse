@@ -5,10 +5,11 @@ import sys, os, re, json, glob, subprocess
 only=sys.argv.pop(sys.argv.index('--only')+1).split(',') if '--only' in sys.argv else None
 if only: sys.argv.remove('--only')
 import scene as S
-import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K
+import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G
 O=f'{S.HERE}/midi/scenes/{S.NAME}'; J=json.load(open(O+'.json')); FULL=P.order(); STR={r['part']+('b' if '(divided)' in r['name'] else ''):r['track'] for r in J['strings']}
 if [r['part'] for r in J['orchestra']]!=[x[0] for x in FULL]: sys.exit('the notes have changed since the MIDI was made: record the MIDI that belongs to them, or run scene.py again')
 Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; X.PIECE=json.load(open(own)) if os.path.exists(own) else {'ride':{}}
+P.TEMPLATE['master']['gain']+=X.PIECE.get('level',0)                      # a scene with a bigger orchestra is taken down a little as a whole
 if J.get('phrased'): X.H.shape=lambda y,p,keep=():y                     # the players already breathe with the phrase
 def file(d,i):
     f=glob.glob(f'{d}/{i:02d}[!0-9]*'); assert len(f)==1,f'{d}: {len(f)} files for track {i}'; return X.seg(f[0],0,X.END).astype(np.float32)
@@ -27,6 +28,7 @@ def lines(ld,sd,_,want=None):
         if want and p!=want: continue
         f=X.T[M.fam(p)]; y=file(ld,i+1)
         if f['sound']=='blend' and not how: y=(y+alone(file(sd,STR[p+div])*X.dB(f.get('match',0)),p,f))*X.dB(-3)
+        if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1))
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
 if __name__=='__main__':

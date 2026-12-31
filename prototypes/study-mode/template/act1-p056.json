@@ -1,5 +1,6 @@
 {
- "about": "What belongs to this scene only. grace: small notes in written pitch, from the comment lines of the score file. wedges: [player, bar, beats after the bar line, < or >]. ride: balance moves [bar, dB]; the basses came out 4 dB heavier against the cellos than in the prelude, so they are taken down by that.",
+ "about": "What belongs to this scene only. grace: small notes in written pitch, from the comment lines of the score file. wedges: [player, bar, beats after the bar line, < or >]. level: dB for the whole scene (its loudest moments went over the top). ride: balance moves [bar, dB]; the basses came out 4 dB heavier against the cellos than in the prelude, so they are taken down by that.",
+ "level": -2,
  "ride": {"cb": [[1, -4], [184, -4]]},
  "wedges": [["timp", 158, 3, ">"]],
  "grace": [
