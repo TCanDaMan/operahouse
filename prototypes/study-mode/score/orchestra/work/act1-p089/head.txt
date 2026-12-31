@@ -1,0 +1,7 @@
+# Act I, end of the Grail scene: full orchestra, bars 1-92 of act1-p089 (act bars 1575-1666).
+# Written pitch as printed, in the prelude's format (see parse.py). Read with: python3 orchestra.py act1-p089
+# Source: Schott study score, plate 27200a, archive.org/details/parsifaleinbhnen01wagn, images 320-337.
+# "bell1" and "bell2": the two staves of the stage bells (Glocken auf dem Theater), as printed.
+# Bass clarinet: bass clef, sounding a whole tone below the print. Trumpets of the last three bars in C.
+# Bars 90-92: which horn plays which note of the chord is our reading of the print (1 and 2 left, 3 and 4 right).
+# Grace notes, not entered: bar 68, violas, after the trill f##3 g#3; 71, violins 2, g#3 a3; 72, violas, before the note f3 g3 a3; 73, violas e3 f3; 77, violas e#3 f#3.

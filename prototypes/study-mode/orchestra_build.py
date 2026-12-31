@@ -11,7 +11,7 @@ name, W = sys.argv[1], sys.argv[2]
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = f'{HERE}/score/orchestra/{name}.txt'
 rd = lambda f: open(f'{W}/{f}').read()
 SEC = [tuple(map(int, l.split())) for l in rd('sections.txt').split('\n') if l.strip()]
-REST = {2:'r2', 3:'r2.', 4:'r1', 6:'r1.'}
+REST = {9:'r2. r2. r2.', 2:'r2', 3:'r2.', 4:'r1', 6:'r1.',}
 ORD = 'fl ob eh cl bcl hn bn cbn tp tb tu timp bell hp vn va vc cb'.split()
 out = {s: [] for s in SEC}; seen = {}
 for f in sorted(glob.glob(f'{W}/notes*.txt')):
