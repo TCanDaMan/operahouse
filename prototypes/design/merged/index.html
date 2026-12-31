@@ -276,7 +276,7 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .fstage{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px var(--hair)}
 #fcv{display:block;width:100%;height:clamp(300px,calc(100dvh - 416px),760px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#fcv:active{cursor:grabbing}#fcv:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
 .fgrip{--p:1;position:absolute;right:8px;top:50%;width:40px;height:156px;margin-top:-65px;border-radius:20px;background:#fffdf6e8;box-shadow:0 1px 5px #182e2b40;touch-action:none;cursor:ns-resize;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:9px 0}.fgrip[hidden]{display:none}@media(max-width:600px){.fgrip{right:4px;width:32px;background:#fffdf6b8}.fgrip i{height:26px;top:calc(7px + var(--p)*116px)}.fgrip svg{width:18px}}.fgrip svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.8;position:relative;z-index:1;pointer-events:none}.fgrip i{position:absolute;left:3px;right:3px;height:34px;top:calc(3px + var(--p)*116px);border-radius:17px;box-shadow:inset 0 0 0 2.5px var(--red);pointer-events:none}.fgrip:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-#fbend{margin:2px 0 12px}.fcaprow{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:46px}.fzoom{display:flex;gap:6px;flex:none}.fzoom .circle{width:44px;height:44px;background:#fffdf6;color:var(--ink);box-shadow:0 1px 5px #182e2b40;font-size:14px;font-weight:700}
+.fsong{margin:0 0 14px}.fsong h1{margin:0;font-size:clamp(34px,6vw,52px)}.fsong p{margin:4px 0 12px;max-width:52ch}.fsong .tabs{max-width:440px}.fsung{margin:4px 0 20px;max-width:62ch}.fde{margin:0;font:clamp(21px,3.2vw,28px)/1.5 Baskerville,"Times New Roman",serif}.fde button{all:unset;cursor:pointer;padding:6px 1px;border-bottom:2px solid #6b559c55}.fde button[aria-pressed=true]{color:#6b559c;border-color:#6b559c}.fde button:focus-visible{outline:3px solid var(--red);outline-offset:2px}.fmean{margin:6px 0;min-height:26px;color:#6b559c;font-weight:600}.fen{margin:6px 0;font-size:18px}.fsung summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.fsung details p{margin:0 0 10px}#fbend{margin:2px 0 12px}.fcaprow{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:46px}.fzoom{display:flex;gap:6px;flex:none}.fzoom .circle{width:44px;height:44px;background:#fffdf6;color:var(--ink);box-shadow:0 1px 5px #182e2b40;font-size:14px;font-weight:700}
 .pill.all{white-space:nowrap;flex:none}.fcap{margin:0;max-height:60px;overflow:hidden;font-size:15px;line-height:20px;color:var(--dim)}.fcap i{color:var(--ink)}
 .fmap.strip{height:48px;border-radius:10px;touch-action:none}.strip b{position:absolute;top:0;bottom:0;border-radius:7px;box-shadow:0 0 0 2px var(--ink),0 0 0 999px #fbf8f088;min-width:6px;pointer-events:none}
 .ftrans{display:flex;align-items:center;justify-content:center;gap:14px}.ftrans #fbar{flex:1;font-weight:600;color:var(--red)}.ftrans .fslow{flex:1;justify-content:flex-end}.fslow[aria-pressed=true]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
@@ -296,6 +296,8 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 <main id="app" class="wrap" tabindex="-1"></main>
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <script src="score-data.js"></script>
+<script src="grail-data.js"></script>
+<script src="choir.js"></script>
 <script src="stage.js"></script>
 <script src="full.js"></script>
 <script>
@@ -678,13 +680,13 @@ function home(){
  return '<div class="poster">'+art('hero')+'<div><div class="kicker">Richard Wagner</div><h1>Parsifal</h1><div class="split"><button data-do="open:0" class="pill hot">'+icon(source?'arrow':'play')+['Start with the tune','Follow my recording','Follow silently'][source]+'</button><button aria-label="Listening mode" title="Listening mode" data-do="source">'+icon('down')+'</button></div></div></div>'+
  '<section class="section"><div class="between whole"><h2>The whole opera</h2>'+keys()+'</div>'+pan()+'</section>'+
  '<section class="section"><div class="between"><h2>Listening paths</h2><div class="pathArrows">'+ib('prev','scroll:-1','Previous paths')+ib('next','scroll:1','Next paths')+'</div></div><div class="paths">'+paths.map((p,i)=>'<button class="path" data-do="path:'+i+'">'+art(i)+p+icon('up')+'</button>').join('')+'</div></section>'+
- '<section class="section"><div class="between"><h2>The prelude, every instrument</h2></div>'+FULL.map()+'<div class="hands" style="margin-top:14px"><button class="pill" data-do="full:1">Open the score</button><button class="pill line" data-do="fsit:tb">Sit with the trombones</button></div></section><section class="section"><div class="between"><h2>Short passages</h2></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
+ '<section class="section"><div class="between"><h2>The prelude, every instrument</h2></div>'+PRELUDE.map()+'<div class="hands" style="margin-top:14px"><button class="pill" data-do="full:1">Open the score</button><button class="pill line" data-do="fsit:tb">Sit with the trombones</button></div></section><section class="section"><div class="between"><h2>The same tune, sung</h2></div>'+['Altos and tenors, unseen','The boys answer, higher'].map((t,i)=>'<button class="item" data-do="vox:'+i+'"><span class="round">'+icon('play')+'</span>'+t+'<span class="range">Act I</span>'+icon('next')+'</button>').join('')+'</section><section class="section"><div class="between"><h2>Short passages</h2></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
 }
 function render(){
  observe.disconnect();header()
  document.body.classList.toggle('atdoor',view==='door')
  $('app').innerHTML=view==='door'?door():view==='home'?home():view==='houses'?houses():view==='full'?FULL.html():player()
- document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads();FULL.after()
+ document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads();if(view!=='full')FULL=PRELUDE;FULL.after()
  if(view==='listen'||view==='practice')update(true)
 }
 

@@ -30,8 +30,11 @@ ms = [g for g in svg.iter(S + 'g') if cls(g) == 'measure']
 for g in ms[0]:
     if cls(g) == 'staff': top[staff[g.get('id')]] = min(nums(p.get('d'))[1] for p in g.findall(S + 'path'))
 bars.append(r(min(nums(p.get('d'))[0] for g in ms[0] if cls(g) == 'staff' for p in g.findall(S + 'path'))))
+cross = {n.get(ID): int(n.get('staff')) - 1 for n in mei.iter(M + 'note', M + 'chord') if n.get('staff')}  # beamed with one staff, printed on another
 def draw(e, i, note=None, kind=''):
+    i = cross.get(e.get('id'), i)
     c = cls(e); o = L[i]; y0 = top[i]
+    if c == 'verse': return  # sung words: the viewer draws those itself
     if c in ('clef', 'keySig', 'meterSig') : kind = c
     if c == 'note': note = e.get('id')
     if e.tag == S + 'use':
@@ -71,6 +74,9 @@ for i, l in enumerate(SC['lines']):
     for k, nid, v in heads:
         if k != i: continue
         t = round(at.get(nid, -9) * 24); js = next((pool[t + d, pitch[nid]] for d in (0, 1, -1) if pool.get((t + d, pitch[nid]))), None)
+        if not js:  # a tremolo between two notes: the second is printed halfway along
+            js = next((a for (q, st), a in pool.items() if a and st == pitch[nid] and l['n'][a[0]][7] & 8 and q <= t < q + l['n'][a[0]][2] * 24), None)
+            if js: h[js.pop(0)] = v; continue
         if not js: miss += 1; L[i]['g'].append(v); continue
         j = js.pop(0); h[j] = v; q = start[l['n'][j][0] - 1] + l['n'][j][1]; X[round(q, 3)] = min(X.get(round(q, 3), 1e9), v[1])
     L[i]['h'] = h; miss += sum(v is None for v in h)
