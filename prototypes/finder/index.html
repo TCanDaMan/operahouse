@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music finder</title>
+<meta name="claude:search" content="A finder for classical music and opera you half remember. Answer picture questions, tap a rhythm, draw the shape of a tune, pick it out on a small piano or type a misheard word or a film, and a wall of titles narrows down to the likely piece. Twenty questions for tunes; warm paper look with drawn icons.">
+<style>
+:root{color-scheme:light;--paper:#fbf8f0;--ink:#182e2b;--dim:#4c5a54;--red:#be3b21;--serif:Baskerville,"Libre Baskerville","Times New Roman",serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:16px}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.45 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;min-width:44px;min-height:44px;cursor:pointer;touch-action:manipulation}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.03em;line-height:1.08}
+:focus-visible{outline:3px solid #195ea3;outline-offset:2px}[hidden]{display:none!important}
+.wrap{width:min(1200px,100% - 2*clamp(16px,4vw,56px));margin:auto;padding:20px 0 120px}
+.brand{font:400 24px/1 var(--serif);letter-spacing:-.04em;color:var(--dim)}h1{font-size:clamp(36px,5.4vw,64px);margin:20px 0 20px}
+#say{display:flex;gap:10px;margin-bottom:16px}#say input{flex:1;font:400 20px/1.2 var(--serif);color:inherit;background:#fffdf6;border:2px solid #182e2b;border-radius:28px;height:56px;padding:0 24px}#say input::placeholder{color:#5d6a64;opacity:1}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;border-radius:30px;background:var(--ink);color:#fffaf0;font-weight:600;font-size:16px;text-decoration:none}.pill.hot{background:var(--red)}.pill.soft{background:#182e2b12;color:var(--ink)}.pill svg{width:20px;height:20px;fill:currentColor}
+.seg{display:inline-flex;background:#182e2b0f;border-radius:14px;padding:4px;max-width:100%}.seg button{padding:0 18px;border-radius:11px;font-size:16px}.seg button[aria-pressed=true]{background:var(--ink);color:#fffaf0}
+#panel{background:#f2e7ca;border-radius:18px;padding:clamp(18px,2.6vw,32px);margin-top:12px}#panel h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:18px}
+.opts{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:12px}.opts button{background:#fffdf6;border-radius:14px;min-height:116px;padding:14px 8px 12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;line-height:1.2;text-align:center;transition:transform .12s,box-shadow .12s;box-shadow:0 2px 0 #182e2b1c}
+.opts button:active{transform:scale(.96)}@media(hover:hover){.opts button:hover{box-shadow:0 0 0 3px var(--ink)}}.opts svg{width:76px;height:57px}.said{font:italic 400 30px/57px var(--serif)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}.row p{color:var(--dim);font-size:15px;flex:1 1 260px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips button{display:inline-flex;align-items:center;gap:9px;background:#fffdf6;box-shadow:0 0 0 1.5px #182e2b33;border-radius:22px;padding:0 14px 0 16px;font-size:15px}.chips svg{width:13px;height:13px;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+#board{touch-action:none;display:block;width:100%;height:240px;background:#fffdf6;border-radius:14px;cursor:crosshair}
+#pad{width:100%;height:190px;border-radius:14px;background:var(--red);color:#fffaf0;font:400 34px/1 var(--serif);touch-action:none;user-select:none;-webkit-user-select:none}#pad:active,#pad.down{background:#9c2c15}#taps{height:44px;position:relative;margin-top:10px;overflow:hidden}#taps i{position:absolute;bottom:0;width:10px;height:34px;border-radius:5px;background:var(--red)}
+#keys{position:relative;height:210px;display:flex;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:0 0 14px 14px;overflow:hidden;background:var(--ink);padding:6px 4px 4px}#keys button{min-width:0;touch-action:none}#keys .w{flex:1;background:#fffdf6;border-radius:0 0 7px 7px;margin:0 1px}#keys .b{position:absolute;top:6px;height:60%;background:var(--ink);border-radius:0 0 6px 6px;z-index:1}#keys .on{background:var(--red)}
+#got{height:64px;margin-top:10px}#got svg{height:100%;width:100%}
+.near{margin-top:34px}.between{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px;margin-bottom:12px}.between h2{font-size:clamp(26px,3vw,36px)}.between p{color:var(--dim)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.three button{text-align:left;background:#fffdf6;border-radius:16px;box-shadow:0 0 0 1.5px #182e2b22;padding:18px 20px;display:grid;gap:4px;align-content:start}.three b{font:400 27px/1.1 var(--serif);letter-spacing:-.03em}.three span{color:var(--dim);font-size:15px}.three .bar{height:8px;border-radius:4px;background:#182e2b14;margin:0 0 8px;overflow:hidden}.three .bar i{display:block;height:100%;border-radius:4px;background:var(--red)}
+#wall{display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline}#wall button{font-family:var(--serif);letter-spacing:-.02em;line-height:1.15;min-height:44px;min-width:0;text-align:left;color:var(--ink);will-change:transform}#wall button.low{color:#5d6a64}@media(hover:hover){#wall button:hover{color:var(--red)}}
+dialog{border:0;padding:0;margin:auto;width:min(720px,100% - 20px);max-height:min(92dvh,900px);border-radius:22px;background:var(--paper);color:inherit;overflow:auto;box-shadow:0 20px 80px #182e2b66}dialog::backdrop{background:#182e2b99}
+#card{padding:clamp(20px,4vw,36px)}#card header{display:flex;justify-content:space-between;gap:12px;align-items:start}#card h2{font-size:clamp(32px,5vw,48px)}#card .lead{font-size:19px;margin:12px 0 16px}#card .by{color:var(--dim)}#card h3{font-size:24px;margin:24px 0 8px}
+.x{border-radius:50%;background:#182e2b10;display:grid;place-items:center;flex:none;width:44px}.x svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.tune{background:#f2e7ca;border-radius:14px;padding:16px;margin:4px 0 0}.tune svg{width:100%;height:110px;display:block}.tune rect{fill:#c97a5f;transition:fill .1s}.tune rect.now{fill:var(--red)}
+.list{list-style:none;margin:0;padding:0}.list li{padding:9px 0;border-bottom:1px solid #182e2b22}.list small{color:var(--dim);font-size:14px;display:block}.list a{color:inherit}
+.fit{display:flex;flex-wrap:wrap;gap:8px}.fit span{border-radius:18px;padding:6px 13px;font-size:15px;background:#3c7a3420}.fit span.no{background:#be3b211c}
+.textb{text-align:left;font:400 21px/1.2 var(--serif);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;margin-right:18px}
+#dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:none;background:var(--ink);color:#fffaf0;border-radius:18px;padding:9px 18px;text-align:left;z-index:2;box-shadow:0 6px 24px #182e2b55}#dock b{font:400 21px/1.15 var(--serif);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#dock span{font-size:14px}
+.fine{font-size:14px;color:var(--dim);max-width:80ch;margin-top:36px}
+@media(max-width:760px){h1{margin:10px 0 14px;font-size:clamp(25px,7.6vw,40px)}.wrap{padding-top:14px}.brand{font-size:19px}.opts{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.opts button{font-size:15px;min-height:64px;flex-direction:row;justify-content:flex-start;text-align:left;padding:8px 10px;gap:10px}.opts svg{width:46px;height:36px;flex:none}.said{font-size:20px;line-height:36px;min-width:46px}.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}.three{grid-template-columns:minmax(0,1fr)}.three button{padding:12px 16px}#say input{font-size:17px;padding:0 18px}#dock.on{display:block}#say .pill{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="brand">Orchestra Buddy</div>
+<h1>Find a piece you half remember</h1>
+<form id="say"><input id="said" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="A film, a sung word or a name, spelled how it sounded" placeholder="A film, a sung word, a name"><button class="pill">Add</button></form>
+<div class="seg" id="ways" role="group" aria-label="Ways to search"><button data-way="ask">Questions</button><button data-way="tap">Tap its rhythm</button><button data-way="draw">Draw its tune</button><button data-way="keys">Play it on keys</button></div>
+<section id="panel" aria-live="polite"></section>
+<div class="chips" id="chips"></div>
+<section class="near" id="near" hidden><div class="between"><h2>Closest so far</h2><p id="count"></p></div><div class="three" id="three"></div></section>
+<section class="near"><div class="between"><h2 id="wallName">Everything in the list</h2><button class="pill soft" id="all" hidden></button></div><div id="wall"></div></section>
+<p class="fine" id="fine"></p>
+</main>
+<button id="dock"><span id="dockN"></span><b id="dockB"></b></button>
+<dialog id="dlg" aria-labelledby="cardName"><div id="card"></div></dialog>
+<script src="engine.js"></script><script src="icons.js"></script><script src="finder.js"></script>
+</body>
+</html>

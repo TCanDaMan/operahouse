@@ -1,0 +1,896 @@
+# One passage per block. Written from general knowledge on 2026-12-31. Films and tunes here are NOT source-checked; prototypes/moments/moments.json is, and wins.
+# id ; name ; composer ; work ; year ; where
+# a other names and misheard words | v who sings, language, first words | t speed loud beat era / moods / leads / pictures | s title~year~medium | n bpm notes (length in beats after a slash, kept until changed) | b what happens
+wagner-walkure-ride;Ride of the Valkyries;Richard Wagner;Die Walküre;1870;Act III, opening
+a kill the wabbit, helicopter music, hojotoho, flight of the valkyries
+v women de Hojotoho! Heiaha!
+t fast loud gallop romantic/triumphant,scary,grand/brass/horses,war,storm,flying
+s Apocalypse Now~1979~film;What's Opera, Doc?~1957~cartoon
+n 100 b4/.75 f#4/.25 b4/.5 d5/1.5 b4/1.5 d5/.75 b4/.25 d5/.5 f#5/1.5 d5/1.5 f#5/.75 d5/.25 f#5/.5 a5/1.5 a4/1.5 d5/.75 a4/.25 d5/.5 f#5/3
+b Eight warrior sisters gather on a mountaintop on flying horses, carrying fallen heroes.
+wagner-lohengrin-bridal;Bridal Chorus;Richard Wagner;Lohengrin;1850;Act III
+a here comes the bride, wedding march, treulich gefuhrt
+v choir de Treulich geführt
+t walking quiet march romantic/tender,grand/organ,choir/wedding,church,love
+n 84 c4/1 f4/.75 f4/.25 f4/2 c4/1 g4/.75 e4/.25 f4/2 c4/1 f4/.75 bb4/.25 bb4/1 a4/.75 g4/.25 f4/1 e4/.75 f4/.25 g4/2
+b Guests lead the couple to their room after the wedding. The marriage does not survive the night.
+wagner-lohengrin-prelude;Lohengrin, prelude to Act I;Richard Wagner;Lohengrin;1850;Before the curtain
+t slow grows float romantic/peaceful,dreamy/violin,strings/heaven,light,swan
+s The Great Dictator~1940~film
+b The Grail comes down out of a clear sky, very high in the violins, and goes back up.
+wagner-tristan-prelude;Tristan and Isolde, prelude;Richard Wagner;Tristan und Isolde;1865;Before the curtain
+a tristan chord
+t slow grows float romantic/longing,sad,restless/cello,strings/love,sea,night
+s Melancholia~2011~film
+n 50 a3/1 f4/2.5 e4/.5 d#4/2 g#4/2 a4/.5 a#4/.5 b4/2
+b Longing that never comes to rest. The first chord became the most argued-over chord in music.
+wagner-tristan-liebestod;Liebestod;Richard Wagner;Tristan und Isolde;1865;Act III, the ending
+a love death, mild und leise
+v woman de Mild und leise
+t slow grows float romantic/longing,sad,grand/voice,strings/love,death,sea
+b Isolde sings over the dead Tristan and dies of love herself.
+wagner-rheingold-prelude;Das Rheingold, prelude;Richard Wagner;Das Rheingold;1869;The opening
+a one long chord, the rhine
+t walking grows rocking romantic/dreamy,peaceful/horn/water,morning,nature
+s The New World~2005~film
+n 80 eb3/2 bb3 eb4 g4 bb4 eb5/3 g5 bb4
+b The river Rhine, from its bed upward: one chord that swells for more than four minutes.
+wagner-gotterdammerung-funeral;Siegfried's Funeral March;Richard Wagner;Götterdämmerung;1876;Act III
+t slow loud march romantic/sad,grand,scary/brass,drums/death,war,king
+s Excalibur~1981~film
+b The hero Siegfried has been stabbed in the back, and the orchestra tells his life over again.
+wagner-tannhauser-pilgrims;Pilgrims' Chorus;Richard Wagner;Tannhäuser;1845;Overture and Act III
+v men de Beglückt darf nun dich
+t slow grows march romantic/grand,peaceful/horn,brass,choir/church,journey
+b Pilgrims come home from Rome, forgiven.
+wagner-parsifal-prelude;Parsifal, prelude;Richard Wagner;Parsifal;1882;Before the curtain
+a parsifal opening, the last supper tune
+t slow grows float romantic/peaceful,grand,sad/strings,trumpet/church,light
+n 40 ab3/1 c4 eb4 f4/2 g4/1 ab4 g4/2 c4/1 d4 eb4/3
+b One long tune with nothing under it, then the same tune in light.
+bizet-carmen-habanera;Habanera;Georges Bizet;Carmen;1875;Act I
+a l'amour est un oiseau rebelle, love is a rebellious bird, la moor, prends garde a toi
+v woman fr L'amour est un oiseau rebelle
+t walking quiet dance romantic/playful,seductive/voice,cello/love,spain,villain
+s Up~2009~film
+n 72 d5/.5 c#5 c5 c5/.33 c5 b4 bb4/.5 a4 a4 g#4 g4 f4/.33 g4 f4 e4/.5 f4 e4/1 d5/.5 c#5 c5 c5/.33 c5 b4 bb4/.5 a4 a4 g#4 g4 f4 e4 d4/1
+b Carmen tells the soldiers that love goes where it likes. One of them ignores her, so she picks him.
+bizet-carmen-toreador;Toreador Song;Georges Bizet;Carmen;1875;Act II
+a toreador en garde, don't spit on the floor, bullfighter song
+v man fr Votre toast, je peux vous le rendre
+t walking loud march romantic/triumphant,playful/voice,brass/bulls,spain,sport
+n 108 c5/1 d5/.75 c5/.25 a4/1 a4/1 a4/.75 g4/.25 a4/.75 bb4/.25 a4/2 bb4/1 g4/.75 c5/.25 a4/2 f4/1 d4/.75 g4/.25 c4/2
+b A bullfighter walks into a tavern and describes his job to a roomful of admirers.
+bizet-carmen-prelude;Carmen, prelude;Georges Bizet;Carmen;1875;Before the curtain
+a les toreadors, bullring music, circus parade
+t fast loud march romantic/triumphant,happy/full,drums/bulls,spain,party,sport
+s The Bad News Bears~1976~film
+b The bullring on a feast day: cymbals, crowds, and the bullfighter's tune in the middle.
+bizet-pearlfishers-duet;The Pearl Fishers' Duet;Georges Bizet;Les pêcheurs de perles;1863;Act I
+a au fond du temple saint, two men friends duet
+v two fr Au fond du temple saint
+t slow grows float romantic/tender,longing/voice,harp,flute/friends,sea,church
+s Gallipoli~1981~film
+b Two friends remember the woman they both loved, and swear she will not come between them.
+puccini-turandot-nessun-dorma;Nessun dorma;Giacomo Puccini;Turandot;1926;Act III
+a vincero, pavarotti song, none shall sleep, vinchero, ness and dorma, world cup song
+v man it Nessun dorma! Nessun dorma!
+t slow grows float romantic/triumphant,longing,grand/voice,strings/night,sport,love
+s 1990 FIFA World Cup~1990~sport;Mission: Impossible, Rogue Nation~2015~film
+b Nobody in Peking may sleep until a prince's name is found. He is sure he will win by morning.
+puccini-schicchi-babbino;O mio babbino caro;Giacomo Puccini;Gianni Schicchi;1918;The only act
+a oh my dear papa, o mio bambino caro, oh mio bambino
+v woman it O mio babbino caro
+t slow quiet rocking romantic/tender,longing/voice,strings,harp/love,father,italy
+s A Room with a View~1985~film
+b A daughter tells her father she will throw herself in the river if she cannot marry. She is working on him, and it works.
+puccini-butterfly-unbeldi;Un bel dì vedremo;Giacomo Puccini;Madama Butterfly;1904;Act II
+a one fine day, un bel di
+v woman it Un bel dì, vedremo
+t slow grows float romantic/longing,sad/voice,violin/sea,love,waiting
+b Butterfly describes the ship that will bring her husband back. Everyone but her knows better.
+puccini-butterfly-humming;Humming Chorus;Giacomo Puccini;Madama Butterfly;1904;End of Act II
+a no words just humming
+v choir none
+t slow quiet rocking romantic/peaceful,sad,dreamy/choir,strings/night,waiting
+b Butterfly waits all night at the window. The choir hums out of sight, with no words at all.
+puccini-boheme-gelida;Che gelida manina;Giacomo Puccini;La bohème;1896;Act I
+a your tiny hand is frozen, cold hand song
+v man it Che gelida manina
+t slow grows float romantic/tender,longing/voice,strings/love,snow,candle
+b A poet helps a neighbour look for her key in the dark, and finds her hand instead.
+puccini-boheme-soave;O soave fanciulla;Giacomo Puccini;La bohème;1896;End of Act I
+v two it O soave fanciulla
+t slow grows float romantic/tender,longing/voice,strings/love,moon,snow
+s Moonstruck~1987~film
+b The two of them admit it, and walk off into the night singing.
+puccini-boheme-musetta;Musetta's Waltz;Giacomo Puccini;La bohème;1896;Act II
+a quando m'en vo, don't you know
+v woman it Quando m'en vo
+t walking quiet waltz romantic/playful,seductive/voice,strings/love,cafe,party
+b Musetta sings about how everyone stares at her, loudly, so that her ex will too.
+puccini-tosca-lucevan;E lucevan le stelle;Giacomo Puccini;Tosca;1900;Act III
+a and the stars were shining
+v man it E lucevan le stelle
+t slow grows float romantic/sad,longing/voice,clarinet/death,night,stars,love
+b A painter has an hour to live, and remembers one night.
+puccini-tosca-vissi;Vissi d'arte;Giacomo Puccini;Tosca;1900;Act II
+a i lived for art
+v woman it Vissi d'arte, vissi d'amore
+t slow quiet float romantic/sad,longing/voice,strings/church,villain
+b Tosca asks God what she did to deserve this. The police chief is waiting for her answer.
+puccini-tosca-tedeum;Te Deum;Giacomo Puccini;Tosca;1900;End of Act I
+v man,choir it Va, Tosca!
+t slow grows march romantic/scary,grand/voice,bells,organ,brass/church,villain
+s Quantum of Solace~2008~film
+b The police chief plans to possess Tosca while a church service swells up around him, with cannon and bells.
+verdi-rigoletto-donna;La donna è mobile;Giuseppe Verdi;Rigoletto;1851;Act III
+a woman is fickle, la donna mobile, lager advert song, pizza song
+v man it La donna è mobile
+t fast loud waltz romantic/playful,happy/voice,strings/love,villain,italy,food
+n 132 e5/1 e5 e5 g5/1.5 f5/.5 d5/1 d5 d5 d5 f5/1.5 e5/.5 c5/1
+b A duke sings that women cannot be trusted. He is the one who cannot.
+verdi-traviata-libiamo;Libiamo, the drinking song;Giuseppe Verdi;La traviata;1853;Act I
+a brindisi, drinking song, champagne waltz
+v two,choir it Libiamo ne' lieti calici
+t fast loud waltz romantic/happy,playful/voice/party,drinking,love
+b A toast at a party in Paris, where two people are about to fall in love.
+verdi-traviata-amami;Amami, Alfredo;Giuseppe Verdi;La traviata;1853;Act II
+v woman it Amami, Alfredo
+t slow loud float romantic/sad,longing/voice,strings/love,goodbye
+s Pretty Woman~1990~film
+b Violetta is leaving the man she loves for his own good and cannot tell him.
+verdi-trovatore-anvil;Anvil Chorus;Giuseppe Verdi;Il trovatore;1853;Act II
+a hammer song, blacksmith song, gypsy chorus
+v choir it Vedi! Le fosche notturne
+t walking loud march romantic/happy,triumphant/choir,bells/work,morning,mountain
+b A camp wakes up and gets to work, with real anvils in the orchestra.
+verdi-nabucco-vapensiero;Va, pensiero;Giuseppe Verdi;Nabucco;1842;Act III
+a hebrew slaves chorus, va pensiero, italian second anthem
+v choir it Va, pensiero, sull'ali dorate
+t slow quiet rocking romantic/longing,sad,grand/choir/home,river,freedom
+b Hebrew exiles by the river in Babylon think of home.
+verdi-aida-march;Triumphal March;Giuseppe Verdi;Aida;1871;Act II
+a grand march, egyptian trumpets, football trumpet tune
+v choir it Gloria all'Egitto
+t walking loud march romantic/triumphant,grand/trumpet,brass/egypt,war,king,sport
+b The army comes home with its prisoners. Aida sees her own father among them.
+verdi-requiem-diesirae;Dies irae;Giuseppe Verdi;Requiem;1874;Second part
+a day of wrath, end of the world choir
+v choir la Dies irae, dies illa
+t fast loud - romantic/scary,angry/choir,drums/death,church,storm
+s Mad Max: Fury Road~2015~film
+b The Day of Judgment, with a bass drum like a door being kicked in.
+rossini-tell-finale;William Tell Overture, finale;Gioachino Rossini;Guillaume Tell;1829;End of the overture
+a lone ranger, horse racing music, galloping
+t fast loud gallop old/triumphant,happy/trumpet,strings/horses,chase,sport
+s The Lone Ranger~1949~tv;A Clockwork Orange~1971~film
+n 152 g4/.25 g4 g4/.5 g4/.25 g4 g4/.5 g4/.25 g4 c5/.5 d5 e5 g4/.25 g4 g4/.5 g4/.25 g4 c5/.5 e5/.25 e5 d5/.5 b4 g4
+b Swiss soldiers ride in. It is the last three minutes of a much longer overture.
+rossini-tell-morning;William Tell Overture, the calm;Gioachino Rossini;Guillaume Tell;1829;Middle of the overture
+a cartoon sunrise music, cows, shepherd tune
+t slow quiet rocking old/peaceful/oboe,flute/morning,countryside,birds,cartoon
+b Dawn after the storm, with a shepherd's pipe. Cartoons borrowed it for every sunrise.
+rossini-barbiere-largo;Largo al factotum;Gioachino Rossini;Il barbiere di Siviglia;1816;Act I
+a figaro figaro figaro, figaro song, make way for the barber
+v man it Largo al factotum della città
+t fast loud dance old/funny,happy,playful/voice/barber,comedy,morning
+s Mrs. Doubtfire~1993~film
+b Figaro explains that he is the most wanted man in Seville, and gets faster as he goes.
+rossini-barbiere-overture;The Barber of Seville, overture;Gioachino Rossini;Il barbiere di Siviglia;1816;Before the curtain
+a bugs bunny barber, rabbit of seville
+t fast grows dance old/funny,playful/strings,violin/barber,comedy,cartoon,chase
+s Rabbit of Seville~1950~cartoon
+b Rossini had already used this overture for two other operas.
+rossini-gazza-overture;The Thieving Magpie, overture;Gioachino Rossini;La gazza ladra;1817;Before the curtain
+t fast grows march old/triumphant,playful/drums,strings/war,chase,comedy
+s A Clockwork Orange~1971~film
+b It opens with snare drum rolls. A maid is about to be hanged for something a magpie stole.
+mozart-figaro-sullaria;Sull'aria, the letter duet;Wolfgang Amadeus Mozart;Le nozze di Figaro;1786;Act III
+a shawshank song, prison opera, two italian ladies, che soave zeffiretto
+v two it Sull'aria... che soave zeffiretto
+t slow quiet rocking old/tender,peaceful/voice,oboe/prison,freedom,letter,garden
+s The Shawshank Redemption~1994~film
+b A countess dictates a letter to her maid, to set a trap for the count.
+mozart-figaro-overture;The Marriage of Figaro, overture;Wolfgang Amadeus Mozart;Le nozze di Figaro;1786;Before the curtain
+t fast grows dance old/playful,happy,restless/strings,bassoon/party,comedy,city
+s Trading Places~1983~film
+b Four minutes of whispering and bustle before a very long day.
+mozart-figaro-nonpiu;Non più andrai;Wolfgang Amadeus Mozart;Le nozze di Figaro;1786;End of Act I
+v man it Non più andrai, farfallone amoroso
+t walking loud march old/funny,playful,triumphant/voice,trumpet/war,comedy
+s Amadeus~1984~film
+b Figaro tells a lovesick boy what army life will be like.
+mozart-figaro-voiche;Voi che sapete;Wolfgang Amadeus Mozart;Le nozze di Figaro;1786;Act II
+v woman it Voi che sapete
+t walking quiet dance old/tender,playful/voice,clarinet,oboe/love,garden
+b A teenage boy, sung by a woman, asks if what he has is love.
+mozart-figaro-perdono;Contessa, perdono;Wolfgang Amadeus Mozart;Le nozze di Figaro;1786;The very end
+a the count's apology, forgiveness at the end of figaro
+v man,woman,choir it Contessa, perdono
+t slow quiet float old/tender,peaceful,sad/voice,strings/forgiveness,love,garden,night
+s Amadeus~1984~film
+b The count kneels in front of everyone. The countess forgives him.
+mozart-zauberflote-rache;Queen of the Night's aria;Wolfgang Amadeus Mozart;Die Zauberflöte;1791;Act II
+a very high notes ha ha ha ha, der holle rache, magic flute high notes, opera lady hitting high notes
+v woman de Der Hölle Rache kocht in meinem Herzen
+t fast loud - old/angry,scary/voice,strings/night,magic,villain,mother
+s Amadeus~1984~film;Florence Foster Jenkins~2016~film
+b A mother hands her daughter a knife and tells her whom to kill. The notes go as high as opera usually gets.
+mozart-zauberflote-papapa;Pa-pa-pa, Papageno and Papagena;Wolfgang Amadeus Mozart;Die Zauberflöte;1791;Act II
+a papa papa papagena, stuttering duet, bird man song
+v two de Pa-Pa-Pa-Papagena!
+t fast quiet dance old/funny,happy,playful/voice/birds,love,comedy
+b The birdcatcher finally meets his match, and they plan a large family.
+mozart-zauberflote-isis;O Isis und Osiris;Wolfgang Amadeus Mozart;Die Zauberflöte;1791;Act II
+a very low bass voice, deep voice priest
+v man,choir de O Isis und Osiris
+t slow quiet float old/peaceful,grand/voice,brass/church,egypt,night
+b A high priest prays for the young couple, down where only basses go.
+mozart-giovanni-commendatore;The stone guest scene;Wolfgang Amadeus Mozart;Don Giovanni;1787;Act II, near the end
+a don giovanni a cenar teco, statue comes to dinner, commendatore
+v man it Don Giovanni, a cenar teco
+t slow loud - old/scary,angry/voice,brass,full/death,night,statue,dinner,villain
+s Amadeus~1984~film
+b The statue of a man he killed comes to dinner and drags Don Giovanni to hell.
+mozart-giovanni-laci;Là ci darem la mano;Wolfgang Amadeus Mozart;Don Giovanni;1787;Act I
+v two it Là ci darem la mano
+t walking quiet dance old/seductive,tender/voice/love,wedding,villain
+b Don Giovanni talks a bride out of her own wedding.
+mozart-cosi-soave;Soave sia il vento;Wolfgang Amadeus Mozart;Così fan tutte;1790;Act I
+v women,man,two it Soave sia il vento
+t slow quiet rocking old/peaceful,tender,sad/voice,strings/sea,goodbye
+s Closer~2004~film
+b Three people wish a ship a gentle wind. One of them is lying.
+mozart-requiem-lacrimosa;Lacrimosa;Wolfgang Amadeus Mozart;Requiem;1791;From the Requiem
+a lacrymosa, sad choir, mozart dying
+v choir la Lacrimosa dies illa
+t slow grows rocking old/sad,grand/choir,strings/death,church
+s Amadeus~1984~film
+b Mozart wrote only the first eight bars before he died. A pupil finished it.
+mozart-sym40-1;Symphony No. 40, opening;Wolfgang Amadeus Mozart;Symphony No. 40;1788;First movement
+a mozart 40, old phone ringtone
+t fast quiet - old/restless,sad/violin,strings/hurry,phone
+n 108 eb5/.5 d5 d5/1 eb5/.5 d5 d5/1 eb5/.5 d5 d5/1 bb5/1 r/1 bb5/.5 a5 g5/1 g5/.5 f5 eb5/1 eb5/.5 d5 c5/1 c5/1
+b A worried tune over violas that never stop murmuring.
+mozart-serenade13-1;Eine kleine Nachtmusik;Wolfgang Amadeus Mozart;Serenade No. 13;1787;First movement
+a a little night music, fancy party music, serenade in g
+t fast loud march old/happy,playful/strings,violin/party,king,dinner
+n 132 g4/1 r/.5 d4 g4/1 r/.5 d4 g4 d4 g4 b4 d5/1 r/1 c5/1 r/.5 a4 c5/1 r/.5 a4 c5 a4 f#4 a4 d4/1
+b Party music for a summer evening.
+mozart-sonata11-turca;Rondo alla Turca;Wolfgang Amadeus Mozart;Piano Sonata No. 11;1783;Last movement
+a turkish march, turkish rondo
+t fast quiet march old/playful,happy/piano/toy,chase
+n 126 b4/.25 a4 g#4 a4 c5/1 d5/.25 c5 b4 c5 e5/1 f5/.25 e5 d#5 e5 b5 a5 g#5 a5 b5 a5 g#5 a5 c6/1
+b A piano imitating a Turkish military band, which was the fashion in Vienna.
+mozart-clarinet-adagio;Clarinet Concerto, slow movement;Wolfgang Amadeus Mozart;Clarinet Concerto;1791;Second movement
+t slow quiet waltz old/peaceful,tender,sad/clarinet/africa,countryside,love
+s Out of Africa~1985~film
+b One of the last things Mozart finished.
+mozart-piano21-andante;Piano Concerto No. 21, slow movement;Wolfgang Amadeus Mozart;Piano Concerto No. 21;1785;Second movement
+a elvira madigan
+t slow quiet float old/dreamy,tender,peaceful/piano,strings/love,countryside,summer
+s Elvira Madigan~1967~film
+b A piano floating over plucked strings.
+leoncavallo-pagliacci-vesti;Vesti la giubba;Ruggero Leoncavallo;Pagliacci;1892;End of Act I
+a sad clown song, ridi pagliaccio, crying clown, laugh clown laugh
+v man it Vesti la giubba
+t slow loud float romantic/sad,angry/voice,strings/clown,circus,love,death
+s The Untouchables~1987~film
+b A clown has just learned his wife is cheating. The show starts in minutes, so he puts on his make-up.
+mascagni-cavalleria-intermezzo;Cavalleria rusticana, intermezzo;Pietro Mascagni;Cavalleria rusticana;1890;Between the scenes
+a raging bull music, godfather music
+t slow grows float romantic/peaceful,sad,longing/strings,harp,organ/italy,church,sport,countryside
+s Raging Bull~1980~film;The Godfather Part III~1990~film
+b An empty village square on Easter morning, just before somebody is killed.
+delibes-lakme-flower;Flower Duet;Léo Delibes;Lakmé;1883;Act I
+a airline advert, british airways music, two ladies duet, dome epais
+v two,women fr Dôme épais le jasmin
+t walking quiet rocking romantic/peaceful,dreamy,tender/voice,strings/water,flying,garden,river
+s British Airways~1989~advert
+b Two women go down to the river to gather flowers.
+offenbach-hoffmann-barcarolle;Barcarolle;Jacques Offenbach;Les contes d'Hoffmann;1881;The Venice act
+a gondola song, belle nuit
+v two,women,choir fr Belle nuit, ô nuit d'amour
+t slow quiet rocking romantic/dreamy,tender,seductive/voice,harp,flute/water,night,love,italy
+s Life Is Beautiful~1997~film
+b A night on the canals of Venice. The rocking is the boat.
+offenbach-orphee-cancan;The Can-Can;Jacques Offenbach;Orphée aux enfers;1858;Last scene
+a galop infernal, high kicks, moulin rouge dance
+t fast loud dance romantic/happy,funny,playful/full,trumpet/party,dance,drinking,comedy
+n 152 d5/2 e5/.5 g5 f#5 e5 a5/1 a5 a5/.5 b5 f#5 g5 e5/1 e5 e5/.5 g5 f#5 e5 d5 d6 c#6 b5 a5 g5 f#5 e5 d5/1
+b The gods have come down to hell because the parties are better.
+bellini-norma-casta;Casta diva;Vincenzo Bellini;Norma;1831;Act I
+a maria callas song, chaste goddess
+v woman,choir it Casta diva
+t slow quiet float romantic/peaceful,longing/voice,flute/moon,night,church
+b A priestess prays to the moon for peace, and hides that she loves the enemy.
+donizetti-elisir-furtiva;Una furtiva lagrima;Gaetano Donizetti;L'elisir d'amore;1832;Act II
+a a furtive tear
+v man it Una furtiva lagrima
+t slow quiet rocking romantic/tender,sad,longing/voice,bassoon,harp/love
+b He saw one tear on her cheek, and that is enough: she loves him.
+donizetti-lucia-mad;Lucia's mad scene;Gaetano Donizetti;Lucia di Lammermoor;1835;Act III
+a il dolce suono, the blue alien opera singer, fifth element song, diva dance
+v woman it Il dolce suono
+t slow quiet float romantic/sad,scary,dreamy/voice,flute/wedding,death,space,blood
+s The Fifth Element~1997~film
+b Lucia has killed her husband on their wedding night and thinks she is marrying someone else.
+giordano-chenier-mamma;La mamma morta;Umberto Giordano;Andrea Chénier;1896;Act III
+a tom hanks opera scene, philadelphia song
+v woman it La mamma morta
+t slow grows float romantic/sad,longing/voice,cello/death,love,fire
+s Philadelphia~1993~film
+b In the French Revolution, a woman tells how her mother died and what kept her alive.
+catalani-wally-ebben;Ebben? Ne andrò lontana;Alfredo Catalani;La Wally;1892;Act I
+v woman it Ebben? Ne andrò lontana
+t slow quiet float romantic/sad,longing/voice,strings/goodbye,snow,mountain
+s Diva~1981~film
+b Wally leaves home for the snow, for good.
+dvorak-rusalka-moon;Song to the Moon;Antonín Dvořák;Rusalka;1901;Act I
+v woman cs Měsíčku na nebi hlubokém
+t slow quiet rocking romantic/longing,dreamy/voice,harp/moon,water,night,love
+b A water spirit asks the moon to tell a prince she loves him.
+handel-rinaldo-lascia;Lascia ch'io pianga;George Frideric Handel;Rinaldo;1711;Act II
+a let me weep
+v woman it Lascia ch'io pianga
+t slow quiet waltz old/sad,peaceful/voice,strings/prison,freedom,garden
+s Farinelli~1994~film
+b A prisoner asks only to be left alone to cry.
+handel-serse-ombra;Ombra mai fu, Handel's Largo;George Frideric Handel;Serse;1738;Act I
+v man,woman it Ombra mai fu
+t slow quiet float old/peaceful,grand/voice,strings,organ/tree,garden,king,church
+b The king of Persia sings a love song to a tree.
+handel-messiah-hallelujah;Hallelujah Chorus;George Frideric Handel;Messiah;1742;End of Part II
+a alleluia, halleluja
+v choir en Hallelujah!
+t fast loud - old/triumphant,happy,grand/choir,trumpet,drums/church,christmas,heaven
+n 80 d5/1.5 a4/.5 b4 a4 r/1 d5/1.5 a4/.5 b4 a4 r/.5 d5/.25 d5 d5/.5 a4 r/.5 d5/.25 d5 d5/.5 a4
+b Audiences still stand up for it.
+handel-zadok;Zadok the Priest;George Frideric Handel;Coronation Anthems;1727;The opening
+a champions league song, coronation music, football anthem
+v choir en Zadok the priest
+t slow grows - old/grand,triumphant/choir,strings,trumpet/king,church,sport
+b A long, slow build-up, and then the whole choir at once. Sung at every British coronation since 1727.
+handel-sarabande;Sarabande;George Frideric Handel;Keyboard Suite in D minor;1733;Fourth movement
+a barry lyndon music, duel music
+t slow loud - old/sad,grand,scary/strings,harpsichord,drums/duel,king,death
+s Barry Lyndon~1975~film
+b A stately dance for keyboard that films turned into something grimmer.
+purcell-dido-lament;Dido's Lament;Henry Purcell;Dido and Aeneas;1689;Act III
+a when i am laid in earth, remember me
+v woman en When I am laid in earth
+t slow quiet float old/sad,peaceful/voice,strings/death,goodbye,sea
+n 60 g3/1 f#3/2 f3/1 e3/2 eb3/1 d3/2 bb2/1 c3/2 d3/2 g2/3
+b The bass line sinks step by step, over and over, while Dido says goodbye.
+gluck-orfeo-chefaro;Che farò senza Euridice;Christoph Willibald Gluck;Orfeo ed Euridice;1762;Act III
+v woman,man it Che farò senza Euridice?
+t walking quiet - old/sad,tender/voice,strings/death,love
+b He looked back, and lost her a second time.
+gounod-faust-jewel;Jewel Song;Charles Gounod;Faust;1859;Act III
+a je ris de me voir si belle, bianca castafiore song, tintin opera singer
+v woman fr Ah! Je ris de me voir si belle
+t fast quiet waltz romantic/playful,happy/voice/mirror,love,villain
+s The Adventures of Tintin~1991~cartoon
+b Marguerite finds a box of jewels and does not recognise herself in the mirror.
+gounod-marionette;Funeral March of a Marionette;Charles Gounod;Funeral March of a Marionette;1872;Complete piece
+a hitchcock theme, alfred hitchcock music
+t walking quiet march romantic/funny,scary,playful/bassoon,clarinet,strings/comedy,villain,night,death
+s Alfred Hitchcock Presents~1955~tv
+b A puppet is buried by the other puppets, who stop for a drink on the way.
+borodin-igor-polovtsian;Polovtsian Dances;Alexander Borodin;Prince Igor;1890;Act II
+a stranger in paradise, arabian ice skating music
+v women,choir ru Uletay na krylyakh vetra
+t walking grows dance romantic/longing,seductive,dreamy/oboe,choir/dance,desert,skating,freedom
+s Kismet~1953~event
+b Captive girls sing of home. The tune became the song Stranger in Paradise.
+ponchielli-gioconda-hours;Dance of the Hours;Amilcare Ponchielli;La Gioconda;1876;Act III
+a hello muddah hello fadduh, camp granada, dancing hippos, dancing ostriches
+t walking grows dance romantic/playful,funny,happy/strings,flute,harp/dance,animals,cartoon,party
+s Fantasia~1940~cartoon
+b A ballet inside an opera, danced for guests while a corpse lies behind a curtain.
+saintsaens-samson-bacchanale;Bacchanale;Camille Saint-Saëns;Samson et Dalila;1877;Act III
+a snake charmer opera music, arabian dance
+t fast grows dance romantic/seductive,restless,scary/oboe,drums/desert,dance,party
+b The Philistines celebrate. It will be their last party.
+saintsaens-samson-moncoeur;Mon cœur s'ouvre à ta voix;Camille Saint-Saëns;Samson et Dalila;1877;Act II
+a softly awakes my heart
+v woman fr Mon cœur s'ouvre à ta voix
+t slow quiet rocking romantic/seductive,tender/voice,strings/love,villain,storm
+b Delilah tells Samson her heart is opening to him. She wants the secret of his strength.
+humperdinck-hansel-prayer;Evening Prayer;Engelbert Humperdinck;Hänsel und Gretel;1893;Act II
+a fourteen angels
+v two de Abends, will ich schlafen gehn
+t slow quiet rocking romantic/peaceful,tender/voice,horn,strings/night,forest,church,children,christmas
+b Two lost children say their prayers and fall asleep in the woods.
+massenet-thais-meditation;Méditation;Jules Massenet;Thaïs;1894;Act II
+t slow quiet float romantic/tender,peaceful,longing/violin,harp/love,church,desert
+b A violin solo while a courtesan sits up all night deciding to change her life.
+strauss-salome-veils;Dance of the Seven Veils;Richard Strauss;Salome;1905;Near the end
+t slow grows dance modern/seductive,scary,restless/oboe,drums,full/dance,desert,king,villain
+b Salome dances for her stepfather. Her price is a man's head.
+strauss-rosenkavalier-trio;Der Rosenkavalier, final trio;Richard Strauss;Der Rosenkavalier;1911;Act III
+v women de Hab' mir's gelobt
+t slow grows float romantic/longing,sad,grand/voice,strings/love,goodbye
+b An older woman lets her young lover go, and all three voices climb over each other.
+strauss-zarathustra;Also sprach Zarathustra, the sunrise;Richard Strauss;Also sprach Zarathustra;1896;The opening
+a 2001 a space odyssey, space music, monolith, dun dun dun da dun
+t slow grows float romantic/grand,triumphant/trumpet,brass,drums,organ/space,morning,light
+s 2001: A Space Odyssey~1968~film
+n 66 c4/2 g4/2 c5/3.5 e5/.5 eb5/4
+b A sunrise that lasts under two minutes. The other half hour is much less known.
+jstrauss-danube;The Blue Danube;Johann Strauss II;The Blue Danube;1867;First waltz
+a vienna waltz, spaceship waltz, an der schonen blauen donau
+t walking grows waltz romantic/happy,dreamy/strings,horn/space,dance,water,party
+s 2001: A Space Odyssey~1968~film
+n 160 d4/1 d4 f#4 a4 a4 a5 a5/2 f#5/1 f#5/2 d4/1 d4 f#4 a4 a4 a5 a5/2 g5/1 g5/2
+b The waltz of all waltzes, written for a choir that sang rather silly words.
+jstrauss-fledermaus;Die Fledermaus, overture;Johann Strauss II;Die Fledermaus;1874;Before the curtain
+a the bat, tom and jerry waltz
+t fast grows waltz romantic/happy,playful/strings,violin/party,drinking,cartoon,dance
+b All the best tunes from a night of champagne and disguises.
+jstrauss1-radetzky;Radetzky March;Johann Strauss I;Radetzky March;1848;Complete piece
+a clap along march, new year's concert vienna
+t fast loud march romantic/happy,triumphant/full,drums/party,war,horses,sport
+s Vienna New Year's Concert~1959~event
+b The audience claps along on New Year's Day in Vienna.
+lehar-widow-vilja;Vilja Song;Franz Lehár;Die lustige Witwe;1905;Act II
+v woman de Vilja, o Vilja
+t slow quiet rocking romantic/tender,longing/voice,strings/forest,love,party
+b A rich widow sings an old tale about a hunter and a forest spirit.
+sullivan-pirates-major;The Major-General's Song;Arthur Sullivan;The Pirates of Penzance;1879;Act I
+a i am the very model of a modern major general, fast talking song, elements song
+v man,choir en I am the very model of a modern Major-General
+t fast quiet - romantic/funny,playful/voice/comedy,war,sea
+b A general lists everything he knows, at speed. None of it is about war.
+gershwin-porgy-summertime;Summertime;George Gershwin;Porgy and Bess;1935;Act I
+a and the living is easy, fish are jumping
+v woman en Summertime, and the livin' is easy
+t slow quiet rocking modern/peaceful,sad/voice,strings/summer,children,night,river
+b A lullaby, sung in a poor street in Charleston.
+gershwin-rhapsody;Rhapsody in Blue;George Gershwin;Rhapsody in Blue;1924;Complete piece
+a united airlines music, sliding clarinet, new york music
+t walking loud dance modern/happy,playful,grand/clarinet,piano,trumpet/city,flying,dance
+s Manhattan~1979~film;United Airlines~1987~advert;Fantasia 2000~1999~cartoon
+b It starts with a clarinet sliding all the way up like a siren.
+weill-threepenny-mack;Mack the Knife;Kurt Weill;Die Dreigroschenoper;1928;Prologue
+a moritat, shark has such teeth
+v man de Und der Haifisch, der hat Zähne
+t walking quiet dance modern/funny,scary/voice/villain,city,blood
+b A street singer cheerfully lists a gangster's crimes.
+glass-akhnaten-hymn;Hymn to the Sun;Philip Glass;Akhnaten;1984;Act II
+a repeating opera, high man voice, countertenor
+v man en Thou dost appear beautiful
+t slow quiet rocking modern/peaceful,dreamy/voice,strings/egypt,light,king
+b A pharaoh, sung by a man in a very high voice, praises the only god he allows.
+beethoven-sym5-1;Symphony No. 5, opening;Ludwig van Beethoven;Symphony No. 5;1808;First movement
+a da da da dum, dun dun dun dun, fate knocking, victory v
+t fast loud - old/angry,scary,restless/strings,full/fate,war,storm
+n 108 g4/.5 g4 g4 eb4/2.5 f4/.5 f4 f4 d4/3
+b Four notes, and nearly everything afterwards is built from them.
+beethoven-sym6-1;Symphony No. 6, Pastoral;Ludwig van Beethoven;Symphony No. 6;1808;First movement
+a pastoral symphony, centaurs, countryside symphony
+t walking quiet - old/happy,peaceful/violin,strings/countryside,birds,water,cartoon
+s Fantasia~1940~cartoon
+b Arriving in the country and feeling better at once.
+beethoven-sym7-2;Symphony No. 7, slow movement;Ludwig van Beethoven;Symphony No. 7;1813;Second movement
+a the king's speech music, long short short long long
+t walking grows march old/sad,grand/strings,cello/death,king,war
+s The King's Speech~2010~film
+n 72 e4/1 e4/.5 e4 e4/1 e4 e4 e4/.5 e4 e4/1 e4
+b One rhythm, long short short long long, that never lets go.
+beethoven-sym9-ode;Ode to Joy;Ludwig van Beethoven;Symphony No. 9;1824;Last movement
+a joyful joyful we adore thee, anthem of europe, freude, froydah, die hard song
+v choir,man de Freude, schöner Götterfunken
+t walking grows march old/triumphant,happy,grand/choir,cello,full/friends,freedom,church
+s Die Hard~1988~film
+n 120 f#4/1 f#4 g4 a4 a4 g4 f#4 e4 d4 d4 e4 f#4 f#4/1.5 e4/.5 e4/2
+b After an hour with no singing at all, a choir stands up.
+beethoven-elise;Für Elise;Ludwig van Beethoven;Für Elise;1810;Complete piece
+a fur elise, music box tune, ice cream truck, piano lesson song
+t walking quiet - old/sad,tender,dreamy/piano/toy,children,phone,love
+n 72 e5/.25 d#5 e5 d#5 e5 b4 d5 c5 a4/.75 c4/.25 e4 a4 b4/.75 e4/.25 g#4 b4 c5/.75
+b A short album piece. Nobody is certain who Elise was.
+beethoven-moonlight;Moonlight Sonata;Ludwig van Beethoven;Piano Sonata No. 14;1801;First movement
+a sad piano, vampire piano
+t slow quiet rocking old/sad,peaceful,dreamy/piano/night,moon,death
+n 54 g#3/.33 c#4 e4 g#3 c#4 e4 g#3 c#4 e4 g#3 c#4 e4 a3 c#4 e4 a3 c#4 e4 a3 d4 f#4 a3 d4 f#4
+b The name came later, from a critic. Beethoven called it almost a fantasy.
+beethoven-pathetique-2;Pathétique Sonata, slow movement;Ludwig van Beethoven;Piano Sonata No. 8;1798;Second movement
+t slow quiet float old/tender,peaceful/piano/love,church
+n 54 c4/1 bb3 eb4/1.5 db4/.5 c4/.5 eb4 ab4 bb4 eb4/1
+b A tune so singable that pop songs keep borrowing it.
+bach-toccata;Toccata and Fugue in D minor;Johann Sebastian Bach;Toccata and Fugue in D minor;1708;The opening
+a dracula organ, haunted house music, phantom organ, halloween
+t slow loud float old/scary,grand/organ/villain,church,night,death
+s Fantasia~1940~cartoon;Rollerball~1975~film
+n 60 a4/.25 g4 a4/2 g4/.25 f4 e4 d4 c#4/1 d4/2
+b An organist showing off. Films made it the sound of a haunted castle.
+bach-air;Air on the G String;Johann Sebastian Bach;Orchestral Suite No. 3;1731;Second movement
+t slow quiet float old/peaceful,sad/violin,strings/church,death,wedding,library
+s Se7en~1995~film
+n 66 f#5/4.5 b5/.25 g5 e5 d5 c#5 d5 c#5/1 a4
+b A violin holds one note while the bass walks underneath it.
+bach-cello1;Cello Suite No. 1, prelude;Johann Sebastian Bach;Cello Suite No. 1;1720;First movement
+t walking quiet - old/peaceful,happy/cello/water,sea,wedding
+s Master and Commander~2003~film
+n 72 g2/.25 d3 b3 a3 b3 d3 b3 d3 g2 d3 b3 a3 b3 d3 b3 d3 g2 e3 c4 b3 c4 e3 c4 e3 g2 e3 c4 b3 c4 e3 c4 e3
+b One cello, alone, making its own harmony.
+bach-jesu;Jesu, Joy of Man's Desiring;Johann Sebastian Bach;Cantata BWV 147;1723;Closing chorale
+v choir de Jesus bleibet meine Freude
+t walking quiet rocking old/peaceful,happy,tender/oboe,choir,organ,piano/wedding,church,christmas
+n 84 g4/.33 a4 b4 d5 c5 c5 e5 d5 d5 g5 f#5 g5 d5 b4 g4 a4 b4 c5 d5 e5 d5 c5 b4 a4 b4
+b The running tune everyone knows is only the decoration around a hymn.
+vivaldi-spring-1;Spring, from The Four Seasons;Antonio Vivaldi;The Four Seasons;1725;First movement
+a hotel lobby music, phone hold music, four seasons
+t fast loud dance old/happy,playful/violin,strings,harpsichord/spring,birds,phone,party
+n 100 e5/.5 g#5 g#5 g#5 f#5/.25 e5 b5/1.5 b5/.25 a5 g#5/.5 g#5 g#5 f#5/.25 e5 b5/1.5
+b Birds, a brook, a short thunderstorm, and birds again.
+vivaldi-summer-3;Summer storm, from The Four Seasons;Antonio Vivaldi;The Four Seasons;1725;Third movement
+a fast angry violins
+t fast loud - old/angry,scary,restless/violin,strings/storm,chase,summer
+s Portrait of a Lady on Fire~2019~film
+b Hail flattens the corn.
+vivaldi-winter-1;Winter, from The Four Seasons;Antonio Vivaldi;The Four Seasons;1725;First movement
+t fast grows - old/restless,scary/violin,strings,harpsichord/snow,storm
+b Shivering, stamping feet and chattering teeth.
+vivaldi-gloria;Gloria, opening chorus;Antonio Vivaldi;Gloria in D;1715;First movement
+v choir la Gloria in excelsis Deo
+t fast loud - old/happy,triumphant/choir,trumpet,strings/church,christmas
+b Octave leaps and one word, for the girls of a Venice orphanage.
+pachelbel-canon;Canon in D;Johann Pachelbel;Canon in D;1690;Complete piece
+a pachelbel's canon, taco bell canon, wedding music
+t slow grows float old/peaceful,tender,happy/strings,violin,cello/wedding,church
+s Ordinary People~1980~film
+n 72 f#5/2 e5 d5 c#5 b4 a4 b4 c#5
+b Eight bass notes, repeated 28 times, while three violins chase each other.
+albinoni-adagio;Adagio in G minor;Remo Giazotto;Adagio in G minor (named after Albinoni);1958;Complete piece
+a albinoni's adagio
+t slow grows float old/sad,grand/organ,strings,violin/death,church,war
+s Gallipoli~1981~film
+b Not by Albinoni: a 20th-century scholar wrote it.
+allegri-miserere;Miserere;Gregorio Allegri;Miserere;1638;Complete piece
+a very high choir boy note
+v choir la Miserere mei, Deus
+t slow quiet float old/peaceful,sad/choir/church,night,heaven,children
+b Sung in the Sistine Chapel, and kept secret for over a century.
+monteverdi-orfeo-toccata;L'Orfeo, toccata;Claudio Monteverdi;L'Orfeo;1607;The opening
+t walking loud march old/triumphant,grand/trumpet,brass,drums/king,party
+b A fanfare to tell the court to sit down. One of the first operas starts here.
+purcell-abdelazer;Rondeau from Abdelazer;Henry Purcell;Abdelazer;1695;Second movement
+a young person's guide to the orchestra
+t walking loud dance old/grand,restless,sad/strings,full/king,dance
+s Pride & Prejudice~2005~film
+b Britten built his tour of the orchestra on it.
+clarke-trumpet;Trumpet Voluntary;Jeremiah Clarke;The Prince of Denmark's March;1700;Complete piece
+a royal wedding trumpet
+t walking loud march old/triumphant,grand,happy/trumpet,organ/wedding,king,church
+b Long credited to Purcell. Charles and Diana walked in to it.
+boccherini-minuet;Boccherini's Minuet;Luigi Boccherini;String Quintet in E major;1771;Third movement
+a posh old lady music, fancy tea music
+t walking quiet waltz old/playful,funny/violin,strings/king,dance,comedy,dinner
+s The Ladykillers~1955~film
+b The film shorthand for a very polite room.
+haydn-surprise;Surprise Symphony, slow movement;Joseph Haydn;Symphony No. 94;1791;Second movement
+a loud bang symphony, papa haydn
+t walking quiet - old/funny,playful/strings,drums/comedy,sleep
+n 80 c4/.5 c4 e4 e4 g4 g4 e4/1 f4/.5 f4 d4 d4 b3 b3 g3/1
+b A nursery tune, quieter and quieter, then one enormous chord.
+tchaikovsky-swanlake;Swan Lake, the swan theme;Pyotr Ilyich Tchaikovsky;Swan Lake;1877;Act II, opening
+a black swan music, ballet music, dracula 1931 music
+t walking grows - romantic/sad,longing,scary/oboe,harp,strings/water,birds,dance,night,magic
+s Black Swan~2010~film;Dracula~1931~film
+n 84 f#5/2 b4/.5 c#5 d5 e5 f#5/1.5 d5/.5 f#5/1.5 d5/.5 f#5/1.5 b4/.5 d5 b4 g4 d5 b4/2
+b A princess is a swan by day and herself only at night.
+tchaikovsky-nutcracker-sugarplum;Dance of the Sugar Plum Fairy;Pyotr Ilyich Tchaikovsky;The Nutcracker;1892;Act II
+a christmas tinkling music, nutcracker fairy
+t walking quiet dance romantic/playful,dreamy,scary/celesta,strings,bassoon/christmas,magic,dance,children,toy
+s Fantasia~1940~cartoon
+n 72 g5/.25 e5 g5/.5 f#5 d#5 e5 d5/.25 d5 d5/.5 c#5/.25 c#5 c#5/.5 c5/.25 c5 c5/.5 b4/.25 e5 c5 e5 b4/.5
+b Tchaikovsky smuggled a new instrument, the celesta, in from Paris so no rival would use it first.
+tchaikovsky-nutcracker-flowers;Waltz of the Flowers;Pyotr Ilyich Tchaikovsky;The Nutcracker;1892;Act II
+t walking grows waltz romantic/happy,dreamy/harp,horn,strings/christmas,dance,garden,magic
+s Fantasia~1940~cartoon
+b A harp runs up and down, then the horns ask everyone to dance.
+tchaikovsky-nutcracker-trepak;Trepak, the Russian Dance;Pyotr Ilyich Tchaikovsky;The Nutcracker;1892;Act II
+a russian christmas dance
+t fast loud dance romantic/happy,playful/full,drums,strings/christmas,dance,party
+s Fantasia~1940~cartoon
+b One minute, faster and faster.
+tchaikovsky-sleeping-waltz;Sleeping Beauty Waltz;Pyotr Ilyich Tchaikovsky;The Sleeping Beauty;1890;Act I
+a once upon a dream, i know you i walked with you
+t walking grows waltz romantic/happy,dreamy,tender/strings/dance,love,forest,magic,king
+s Sleeping Beauty~1959~cartoon
+b Disney put words to it: Once Upon a Dream.
+tchaikovsky-romeo-love;Romeo and Juliet, love theme;Pyotr Ilyich Tchaikovsky;Romeo and Juliet, fantasy overture;1870;The love theme
+a falling in love music, eyes meet across the room
+t slow grows float romantic/longing,tender,grand/strings,horn/love,night
+b The tune cartoons play when two people see each other in slow motion.
+tchaikovsky-1812;1812 Overture;Pyotr Ilyich Tchaikovsky;1812 Overture;1882;The ending
+a cannons, fireworks music, fourth of july
+t fast loud march romantic/triumphant,grand/brass,bells,drums/war,cannon,fireworks,freedom
+s V for Vendetta~2005~film
+n 138 bb4/.5 eb5 f5 g5 f5 eb5 f5 g5/1 eb5 eb5
+b Napoleon loses. The score asks for real cannon.
+tchaikovsky-piano1;Piano Concerto No. 1, opening;Pyotr Ilyich Tchaikovsky;Piano Concerto No. 1;1875;First movement
+t walking loud waltz romantic/grand,triumphant/piano,horn,strings/skating,king
+n 100 f4/1 db4 c4 bb3/3 f4/1 db4 c4 bb3/3 f4/1 db4 c4 bb3/3
+b The most famous tune in it is played once, at the start, and never comes back.
+mussorgsky-promenade;Promenade, from Pictures at an Exhibition;Modest Mussorgsky;Pictures at an Exhibition;1874;The opening
+t walking loud march romantic/grand/trumpet,brass,piano/museum,journey
+n 96 g4/1 f4 bb4 c5/.5 f5 d5/1 c5/.5 f5 d5/1 bb4 c5 g4 f4
+b Walking from one picture to the next in a gallery.
+mussorgsky-bald;Night on Bald Mountain;Modest Mussorgsky;Night on Bald Mountain;1867;Complete piece
+a devil on the mountain, chernabog
+t fast loud - romantic/scary,angry,restless/brass,strings/night,villain,storm,magic,mountain
+s Fantasia~1940~cartoon
+b Witches meet on a mountain until the church bell rings at dawn.
+rimsky-bumblebee;Flight of the Bumblebee;Nikolai Rimsky-Korsakov;The Tale of Tsar Saltan;1900;Act III
+a bee music, fastest piece, green hornet theme
+t fast quiet - romantic/restless,playful,funny/violin,flute,piano,trumpet/animals,flying,chase,cartoon
+s The Green Hornet~1966~tv
+n 150 e5/.25 d#5 d5 c#5 d5 c#5 c5 b4 c5 c#5 d5 d#5 e5 d#5 d5 c#5
+b A prince is turned into a bee so he can sting his aunts. It comes from an opera.
+rimsky-scheherazade;Scheherazade;Nikolai Rimsky-Korsakov;Scheherazade;1888;First movement
+a arabian nights, thousand and one nights, sultan
+t slow grows rocking romantic/dreamy,grand,seductive/violin,brass,harp/sea,desert,king,magic,skating
+b The violin is the storyteller, keeping herself alive one tale at a time.
+grieg-morning;Morning Mood;Edvard Grieg;Peer Gynt;1875;Act IV
+a sunrise music, waking up music
+t walking grows rocking romantic/peaceful,happy/flute,oboe/morning,countryside,birds,cartoon,desert
+n 90 b4/.5 g#4 f#4 e4 f#4 g#4 b4 g#4 f#4 e4 f#4/.25 g#4 f#4 e4 b4/.5 g#4 b4 c#5 g#4 c#5 b4 g#4 f#4 e4/1.5
+b It sounds like a fjord, but the scene is a sunrise in the Moroccan desert.
+grieg-mountainking;In the Hall of the Mountain King;Edvard Grieg;Peer Gynt;1875;Act II
+a gets faster and faster, sneaking music, troll music
+t changes grows march romantic/scary,playful,restless/bassoon,cello,full/chase,villain,mountain,magic,comedy
+s M~1931~film;The Social Network~2010~film
+n 120 b2/.5 c#3 d3 e3 f#3 d3 f#3/1 f3/.5 c#3 f3/1 e3/.5 c3 e3/1 b2/.5 c#3 d3 e3 f#3 d3 f#3 b3 a3 f#3 d3 f#3 a3/1
+b Tiptoe, tiptoe, then trolls everywhere.
+holst-mars;Mars, from The Planets;Gustav Holst;The Planets;1916;First movement
+a space war music, star wars sounding
+t walking grows march modern/scary,angry,grand/drums,brass,organ/war,space,villain
+n 132 g3/.33 g3 g3 g3/1 g3 g3/.5 g3 g3/1 g3/.33 g3 g3 g3/1 g3 g3/.5 g3 g3/1
+b Five beats to the bar, hammered. A model for a great deal of film music since.
+holst-jupiter;Jupiter, the big tune;Gustav Holst;The Planets;1916;Middle of Jupiter
+a i vow to thee my country, rugby hymn, bluey sleepytime
+t slow grows waltz romantic/grand,peaceful,triumphant/strings,horn/space,sport,king,church
+s Bluey: Sleepytime~2020~cartoon
+n 76 e4/.5 g4 a4/1 c5/.5 b4/.75 g4/.25 c5/.5 d5 c5/1 b4 a4/.5 b4 a4/1 g4 e4/2
+b The jolly planet stops for a hymn.
+elgar-nimrod;Nimrod, from the Enigma Variations;Edward Elgar;Enigma Variations;1899;Ninth variation
+t slow grows float romantic/grand,sad,peaceful/strings,full/death,war,king,friends
+s Dunkirk~2017~film
+b A portrait of a friend who talked Elgar out of giving up.
+elgar-pomp1;Pomp and Circumstance March No. 1;Edward Elgar;Pomp and Circumstance;1901;The big tune
+a graduation song, land of hope and glory, graduation march
+t slow loud march romantic/grand,triumphant/strings,brass,organ/graduation,king,church
+n 80 d5/2 c#5/.5 d5 e5/1 b4/2 a4/2 g4/2 f#4/.5 g4 a4/1 e4/3
+b Every American graduation. In Britain it has words and flags.
+elgar-cello;Cello Concerto, opening;Edward Elgar;Cello Concerto;1919;First movement
+t slow grows float romantic/sad,longing/cello/death,war,sea
+s Tár~2022~film;Hilary and Jackie~1998~film
+b Written after the First World War, and it sounds like it.
+vaughanwilliams-lark;The Lark Ascending;Ralph Vaughan Williams;The Lark Ascending;1914;Complete piece
+t slow quiet float modern/peaceful,dreamy/violin/birds,countryside,morning,summer
+b A violin goes up until you cannot hear it any more.
+dvorak-sym9-largo;New World Symphony, slow movement;Antonín Dvořák;Symphony No. 9;1893;Second movement
+a going home, goin' home, bread advert music
+t slow quiet float romantic/longing,peaceful,sad/oboe/home,countryside,death,prairie
+s Hovis~1973~advert
+n 60 e4/.75 g4/.25 g4/1 e4/.75 d4/.25 c4/1 d4/.75 e4/.25 g4/.75 e4/.25 d4/2
+b An English horn tune so plain that people took it for a folk song.
+dvorak-sym9-4;New World Symphony, last movement;Antonín Dvořák;Symphony No. 9;1893;Fourth movement
+a sounds like jaws
+t fast loud march romantic/triumphant,grand,restless/brass,horn,strings/journey,war,train
+n 138 e4/1 f#4 g4/1.5 f#4/.5 e4/2 e4/1 d4/.5 e4 e4/2 b3/2
+b Two notes creep closer, and then the brass come in.
+brahms-lullaby;Brahms' Lullaby;Johannes Brahms;Wiegenlied;1868;Complete song
+a rock a bye music box, lullaby and goodnight, guten abend gut nacht
+v woman,man de Guten Abend, gut' Nacht
+t slow quiet waltz romantic/peaceful,tender/voice,piano,celesta/children,sleep,night,toy
+n 84 e4/.5 e4 g4/2 e4/.5 e4 g4/2 e4/.5 g4 c5/1 b4/1.5 a4/.5 a4/1 g4/1
+b Written for a friend's new baby.
+brahms-hungarian5;Hungarian Dance No. 5;Johannes Brahms;Hungarian Dances;1869;Complete piece
+t changes loud dance romantic/restless,playful,happy/violin,strings/dance,barber,party,comedy
+s The Great Dictator~1940~film
+n 112 d4/1.5 g4/.5 bb4/1.5 g4/.5 f#4/1.5 g4/.25 a4 g4/2
+b It stops, teases, and runs off again. Chaplin shaved a man to it.
+schubert-ave;Ave Maria;Franz Schubert;Ellens dritter Gesang;1825;Complete song
+v woman,man de Ave Maria! Jungfrau mild!
+t slow quiet rocking romantic/peaceful,tender/voice,piano,harp/church,wedding,christmas,death
+s Fantasia~1940~cartoon
+n 50 bb4/1.5 a4/.25 bb4 d5/1 c5/.33 bb4/1.5
+b Not written for church: it is a song from a Walter Scott poem.
+mendelssohn-wedding;Wedding March;Felix Mendelssohn;A Midsummer Night's Dream;1842;Between Acts IV and V
+a end of the wedding music, just married
+t fast loud march romantic/triumphant,happy,grand/trumpet,organ,full/wedding,church,love
+n 126 c6/2 b5/.75 f#5/.25 a5/.75 g5/.25 f5/1 d5 c5/2
+b For three couples who have had a confusing night in the woods.
+chopin-nocturne92;Nocturne in E-flat;Frédéric Chopin;Nocturnes, Op. 9;1832;No. 2
+t slow quiet rocking romantic/tender,dreamy,sad/piano/night,love
+n 66 bb4/.5 g5/2 f5/.5 g5 f5/1.5 eb5/1 bb4/.5 g5/1 c5/.5 c6/1 g5/.5 bb5/1.5 ab5/1 g5/.5
+b A song for a singer who happens to be a piano.
+chopin-funeral;Funeral March;Frédéric Chopin;Piano Sonata No. 2;1839;Third movement
+a dum dum da dum, darth vader sounding funeral
+t slow loud march romantic/sad,scary/piano,brass/death,villain,cartoon
+n 54 bb3/1 bb3/.75 bb3/.25 bb3/1 db4/.75 c4/.25 c4/.75 bb3/.25 bb3/.75 a3/.25 bb3/1
+b What cartoons play when somebody is done for.
+liszt-rhapsody2;Hungarian Rhapsody No. 2;Franz Liszt;Hungarian Rhapsodies;1847;Complete piece
+a tom and jerry piano, bugs bunny piano, cartoon piano concert
+t changes grows dance romantic/playful,funny,restless/piano/cartoon,chase,comedy
+s The Cat Concerto~1947~cartoon;Rhapsody Rabbit~1946~cartoon
+b A slow, proud start and then ten fingers everywhere.
+debussy-clair;Clair de lune;Claude Debussy;Suite bergamasque;1905;Third movement
+a moonlight piano, twilight piano
+t slow quiet float romantic/dreamy,tender,peaceful/piano/night,moon,water,love
+s Ocean's Eleven~2001~film;Twilight~2008~film
+b Moonlight, after a poem about sad people in fancy dress.
+debussy-faune;Prelude to the Afternoon of a Faun;Claude Debussy;Prélude à l'après-midi d'un faune;1894;The opening
+t slow quiet float modern/dreamy,seductive/flute,harp/summer,forest,sleep,magic
+n 40 c#5/1.5 b4/.17 a#4 a4 g#4 g4/.75 a4/.17 a#4 b4 c#5/1.5
+b A faun wakes up on a hot afternoon and is not sure whether he dreamt the nymphs.
+ravel-bolero;Boléro;Maurice Ravel;Boléro;1928;Complete piece
+a same tune over and over, torvill and dean, snare drum piece
+t walking grows dance modern/seductive,restless/drums,flute,brass,sax/dance,spain,desert,skating
+s 10~1979~film;1984 Winter Olympics~1984~sport
+n 72 c5/1.5 b4/.25 c5 d5 c5 b4 a4 c5/.5 c5/.25 a4 c5/1.5
+b One tune, one drum pattern, fifteen minutes, louder every time.
+satie-gymnopedie1;Gymnopédie No. 1;Erik Satie;Gymnopédies;1888;Complete piece
+a slow lonely piano, sad cafe piano
+t slow quiet waltz modern/peaceful,sad,dreamy/piano/rain,cafe,night
+s The Royal Tenenbaums~2001~film
+n 70 f#5/1 a5 g5 f#5 c#5 b4 c#5 d5 a4/3
+b Almost nothing happens, very beautifully.
+saintsaens-swan;The Swan;Camille Saint-Saëns;The Carnival of the Animals;1886;Thirteenth movement
+t slow quiet float romantic/peaceful,tender,sad/cello,piano,harp/water,birds,dance,animals
+n 76 g4/1 f#4 b3 e4 d4 g3 a3/1.5 b3/.5 c4/3
+b A cello gliding over two pianos.
+saintsaens-aquarium;Aquarium;Camille Saint-Saëns;The Carnival of the Animals;1886;Seventh movement
+a underwater magic music, harry potter sounding
+t walking quiet - romantic/dreamy,scary/piano,flute,celesta/water,magic,animals,snow
+s Days of Heaven~1978~film
+b Light through deep water.
+saintsaens-danse;Danse macabre;Camille Saint-Saëns;Danse macabre;1874;Complete piece
+a dancing skeletons, halloween waltz, jonathan creek theme
+t fast grows waltz romantic/scary,playful/violin,strings,bells/death,night,dance,magic
+s Jonathan Creek~1997~tv
+b Death tunes his fiddle at midnight and the skeletons get up to dance.
+saintsaens-organ;Organ Symphony, finale;Camille Saint-Saëns;Symphony No. 3;1886;Last part
+a babe the pig song, if i had words
+t walking loud march romantic/triumphant,grand/organ,piano,full/church,animals,countryside
+s Babe~1995~film
+b An organ comes in like a wall. A film gave the tune to a singing pig farmer.
+dukas-apprentice;The Sorcerer's Apprentice;Paul Dukas;The Sorcerer's Apprentice;1897;Complete piece
+a mickey mouse brooms, mickey wizard
+t walking grows march romantic/playful,funny,scary/bassoon,strings/magic,water,cartoon
+s Fantasia~1940~cartoon
+b An apprentice enchants a broom to fetch water, and does not know how to stop it.
+faure-pavane;Pavane;Gabriel Fauré;Pavane;1887;Complete piece
+t walking quiet dance romantic/sad,dreamy,peaceful/flute,strings/dance,garden,sport
+s BBC World Cup coverage~1998~sport
+b A slow, elegant dance over plucked strings.
+smetana-moldau;The Moldau;Bedřich Smetana;Má vlast;1875;Second part
+a vltava, river music, sounds like hatikvah
+t walking grows rocking romantic/longing,grand,peaceful/strings,violin,flute/water,river,countryside,home
+s The Tree of Life~2011~film
+n 80 b3/.5 e4/1 f#4/.5 g4/1 a4/.5 b4/1.5 b4/1.5 c5/1.5 c5 b4/3 a4/1.5 a4/1 a4/.5 g4/1.5 g4
+b Two springs become a river that runs past a wedding and a castle to Prague.
+sibelius-finlandia;Finlandia, the hymn;Jean Sibelius;Finlandia;1900;Near the end
+a be still my soul
+t slow grows - romantic/peaceful,grand/strings,flute,brass/home,freedom,church,snow
+s Die Hard 2~1990~film
+n 72 e4/1 d4 e4 f4/3 e4/1 d4 e4 c4/2 d4/1 d4 e4/3
+b A hymn tune at the heart of a protest piece.
+mahler-sym1-3;Symphony No. 1, funeral march;Gustav Mahler;Symphony No. 1;1889;Third movement
+a sad frere jacques, minor key are you sleeping
+t slow quiet march romantic/sad,funny,scary/bass,bassoon/death,animals,forest
+n 63 d3/1 e3 f3 d3 d3 e3 f3 d3 f3 g3 a3/2 f3/1 g3 a3/2
+b Frère Jacques in a minor key: the animals bury the hunter.
+mahler-sym2-5;Symphony No. 2, ending;Gustav Mahler;Symphony No. 2, Resurrection;1895;Last movement
+a resurrection symphony, maestro film cathedral
+v choir,women de Aufersteh'n
+t slow grows - romantic/grand,triumphant,peaceful/choir,brass,organ,bells/death,heaven,church,light
+s Maestro~2023~film
+b The choir enters so quietly you are not sure it has started.
+mahler-sym5-4;Adagietto;Gustav Mahler;Symphony No. 5;1904;Fourth movement
+a death in venice music
+t slow grows float romantic/longing,tender,sad/strings,harp/love,death,sea,italy
+s Death in Venice~1971~film;Tár~2022~film
+b For strings and harp. By one account it was a love letter to Alma.
+bruckner-sym4-1;Symphony No. 4, opening;Anton Bruckner;Symphony No. 4, Romantic;1881;First movement
+t slow quiet float romantic/peaceful,grand/horn,strings/morning,forest,king
+n 66 bb4/3 eb4/1 bb4/4 cb5/3 eb4/1 bb4/4
+b A horn calls out of the mist.
+stravinsky-rite;The Rite of Spring;Igor Stravinsky;Le sacre du printemps;1913;The opening
+a dinosaurs fantasia, riot at the ballet
+t changes grows - modern/scary,angry,restless/bassoon,drums,full/dance,animals,spring,death,nature
+s Fantasia~1940~cartoon
+n 50 c5/2 b4/.25 c5 b4 g4 e4 b4 a4/1.5
+b A bassoon, higher than it should go, and soon after that a riot in the stalls.
+stravinsky-firebird;The Firebird, finale;Igor Stravinsky;The Firebird;1910;Last scene
+t slow grows - modern/triumphant,grand,peaceful/horn,brass,full/magic,morning,birds,light
+s Fantasia 2000~1999~cartoon
+b One horn tune, handed up through the whole orchestra as a spell breaks.
+rachmaninoff-piano2;Piano Concerto No. 2;Sergei Rachmaninoff;Piano Concerto No. 2;1901;Complete piece
+a all by myself, brief encounter, seven year itch piano
+t slow grows float romantic/longing,sad,grand/piano,strings,clarinet/love,train,goodbye
+s Brief Encounter~1945~film
+b It begins with piano chords like bells getting nearer. A pop hit borrowed the slow movement.
+rachmaninoff-paganini18;Rhapsody on a Theme of Paganini, variation 18;Sergei Rachmaninoff;Rhapsody on a Theme of Paganini;1934;Variation 18
+a groundhog day piano, somewhere in time
+t slow grows float romantic/longing,tender,grand/piano,strings/love
+s Somewhere in Time~1980~film;Groundhog Day~1993~film
+b Paganini's devilish little tune turned upside down.
+orff-carmina;O Fortuna;Carl Orff;Carmina Burana;1937;First and last part
+a omen music, epic choir trailer music, salsa cookies windmill cookies, x factor music, gopher tuna
+v choir la O Fortuna, velut luna
+t walking grows march modern/scary,angry,grand/choir,drums/villain,war,fate,storm,king
+s Excalibur~1981~film;Old Spice~1976~advert
+b Medieval students complain about luck.
+barber-adagio;Adagio for Strings;Samuel Barber;Adagio for Strings;1938;Complete piece
+a platoon music, saddest piece ever
+t slow grows float modern/sad,longing/strings,violin/death,war,church
+s Platoon~1986~film;The Elephant Man~1980~film
+b One slow line climbs until it cannot go higher, and stops.
+copland-fanfare;Fanfare for the Common Man;Aaron Copland;Fanfare for the Common Man;1942;Complete piece
+a olympics fanfare, american president music
+t slow loud march modern/grand,triumphant/trumpet,drums,brass/space,war,sport,freedom
+b Trumpets and drums, with a lot of air in between.
+copland-hoedown;Hoe-Down, from Rodeo;Aaron Copland;Rodeo;1942;Last movement
+a beef it's what's for dinner, cowboy music
+t fast loud dance modern/happy,playful/violin,strings,trumpet/horses,dance,food,countryside
+s Beef. It's What's for Dinner~1992~advert
+b A barn dance on a ranch.
+khachaturian-sabre;Sabre Dance;Aram Khachaturian;Gayane;1942;Last act
+a plate spinning music, circus juggling music
+t fast loud dance modern/restless,playful,funny/drums,brass/dance,circus,chase,war,comedy
+b Plate spinners have never used anything else.
+shostakovich-waltz2;Waltz No. 2;Dmitri Shostakovich;Suite for Variety Orchestra;1956;Seventh movement
+a eyes wide shut waltz, jazz suite
+t walking loud waltz modern/sad,playful,seductive/sax,brass,strings/dance,party,circus,night
+s Eyes Wide Shut~1999~film
+b A saxophone, a snare drum and a slightly sinister ballroom.
+prokofiev-romeo-knights;Dance of the Knights;Sergei Prokofiev;Romeo and Juliet;1938;Act I
+a the apprentice theme, montagues and capulets, chanel advert
+t walking loud march modern/scary,grand,angry/brass,strings,sax/villain,dance,war,king
+s The Apprentice~2005~tv
+b Two families at a ball, showing each other how dangerous they are.
+prokofiev-peter;Peter and the Wolf;Sergei Prokofiev;Peter and the Wolf;1936;Peter's theme
+t walking quiet march modern/happy,playful/strings,horn,clarinet/children,animals,forest,cartoon
+b Every animal is an instrument. The duck is an oboe and the cat a clarinet.
+rodrigo-aranjuez;Concierto de Aranjuez, slow movement;Joaquín Rodrigo;Concierto de Aranjuez;1940;Second movement
+a spanish guitar sad, orange juice song brassed off
+t slow quiet float modern/sad,longing/guitar,oboe/spain,garden,love,night
+s Brassed Off~1996~film
+b A guitar and an English horn mourning in a palace garden.
+gorecki-sym3-2;Symphony of Sorrowful Songs;Henryk Górecki;Symphony No. 3;1977;Second movement
+v woman pl Mamo, nie płacz
+t slow quiet float modern/sad,peaceful/voice,strings/war,death,church,mother,prison
+s Fearless~1993~film
+b The words were scratched on a prison wall by a girl of eighteen.
+part-spiegel;Spiegel im Spiegel;Arvo Pärt;Spiegel im Spiegel;1978;Complete piece
+t slow quiet float modern/peaceful,sad/piano,violin,cello/space,death,rain,sleep
+s Gravity (trailer)~2013~film
+b Three piano notes at a time and one long line.
+ligeti-lux;Lux aeterna;György Ligeti;Lux aeterna;1966;Complete piece
+a creepy space choir, monolith voices
+v choir la Lux aeterna
+t slow quiet float modern/scary,dreamy/choir/space,night,death
+s 2001: A Space Odyssey~1968~film
+b Sixteen voices blurring into one glowing cloud.
+suppe-cavalry;Light Cavalry Overture;Franz von Suppé;Leichte Kavallerie;1866;The gallop
+a horse riding trumpet, cartoon horse music
+t fast loud gallop romantic/triumphant,happy/trumpet,brass,strings/horses,war,cartoon,chase
+b The operetta is forgotten. The horses are not.
+gluck-orfeo-spirits;Dance of the Blessed Spirits;Christoph Willibald Gluck;Orfeo ed Euridice;1774;Act II
+t slow quiet float old/peaceful,sad/flute,strings/heaven,garden,death
+b Orpheus has made it through hell, and finds a quiet field.
+mozart-zauberflote-vogel;Der Vogelfänger bin ich ja;Wolfgang Amadeus Mozart;Die Zauberflöte;1791;Act I
+a bird catcher song, pan pipe song, papageno
+v man de Der Vogelfänger bin ich ja
+t walking quiet dance old/happy,funny,playful/voice,flute/birds,forest,comedy,magic
+b A man covered in feathers introduces himself, with five notes on his pipes.
+haydn-creation-heavens;The Heavens Are Telling;Joseph Haydn;The Creation;1798;End of Part I
+v choir,man en,de The heavens are telling
+t fast loud - old/triumphant,happy/choir,trumpet/church,stars,heaven,light
+b The fourth day, and the stars are up.
