@@ -26,6 +26,7 @@ def gl(u):
 L = [dict(h={}, g=[], l=[], b=[], s=[], p=[], d=[], t=[]) for _ in range(N)]; top = [None] * N; heads = []; bars = []; rest = {}
 tempo = {t[1] for t in SC['tempo'] if t[1]}
 STEP = 'cdefgab'; pitch = {n.get(ID): int(n.get('oct')) * 7 + STEP.index(n.get('pname')) for n in mei.iter(M + 'note')}
+high = {n.get(ID): int(n.get('oct.ges')) * 7 + STEP.index(n.get('pname')) for n in mei.iter(M + 'note') if n.get('oct.ges')}  # under an 8va line: as it sounds
 ms = [g for g in svg.iter(S + 'g') if cls(g) == 'measure']
 for g in ms[0]:
     if cls(g) == 'staff': top[staff[g.get('id')]] = min(nums(p.get('d'))[1] for p in g.findall(S + 'path'))
@@ -74,6 +75,7 @@ for i, l in enumerate(SC['lines']):
     for k, nid, v in heads:
         if k != i: continue
         t = round(at.get(nid, -9) * 24); js = next((pool[t + d, pitch[nid]] for d in (0, 1, -1) if pool.get((t + d, pitch[nid]))), None)
+        if not js and nid in high: js = next((pool[t + d, high[nid]] for d in (0, 1, -1) if pool.get((t + d, high[nid]))), None)
         if not js:  # a tremolo between two notes: the second is printed halfway along
             js = next((a for (q, st), a in pool.items() if a and st == pitch[nid] and l['n'][a[0]][7] & 8 and q <= t < q + l['n'][a[0]][2] * 24), None)
             if js: h[js.pop(0)] = v; continue

@@ -8,10 +8,11 @@ const B=SCORE.bars,LN=SCORE.lines,T=B.at(-1)[4]+B.at(-1)[0]*4/B.at(-1)[1]
 const byId=Object.fromEntries(LN.map(l=>[l.id,l])),secOf=id=>SEC.find(s=>s.lines.includes(id)),col=id=>COL[secOf(id).f]
 LN.forEach(l=>{l.by={};l.n.forEach((n,i)=>{n.i=i;n.m0=n[3];n.b=0;n.at=B[n[0]-1][4]+n[1];(l.by[n[0]]??=[]).push(n)});l.rb={};l.r.forEach(x=>(l.rb[x[0]]??=[]).push(x));l.s=l.n.filter(n=>n[8])})
 const barLen=i=>B[i][0]*4/B[i][1],barAt=t=>{let i=B.findLastIndex(b=>b[4]<=t+1e-6);return Math.max(0,i)}
-let sel=new Set(cfg.start||[]),one=0,mix=0,piano=false,slow=false,pos=0,on=false,raf=0,queue=[],qi=0,t0=0,p0=0
+let auto=!!cfg.parts,seg=0;const segAt=b=>cfg.parts.findLastIndex(p=>p.from<=b)
+let sel=new Set(auto?cfg.parts[0].show:cfg.start||[]),one=0,mix=0,piano=false,slow=false,pos=0,on=false,raf=0,queue=[],qi=0,t0=0,p0=0
 // nobody chosen means everybody
 const lines=()=>sel.size?SEC.filter(s=>sel.has(s.id)).flatMap(s=>sel.size===1&&one?[s.lines[one-1]]:s.lines).filter(Boolean):LN.map(l=>l.id)
-const title=()=>{const s=SEC.filter(s=>sel.has(s.id));return !s.length?cfg.all||'The whole orchestra':s.length>2?s.length+' sections':s.map(s=>s.name).join(' and ')}
+const title=()=>{if(auto)return cfg.parts[seg].title;const s=SEC.filter(s=>sel.has(s.id));return !s.length?cfg.all||'The whole orchestra':s.length>2?s.length+' sections':s.map(s=>s.name).join(' and ')}
 
 /* ---------- time: beats to seconds, following each bar's own tempo */
 const sec=[0];B.forEach((b,i)=>sec.push(sec[i]+barLen(i)*60/b[3]))
@@ -50,9 +51,11 @@ function studyData(){
 }
 // the piano part: tremolos struck note by note, everything else held by the pedal until the bass moves
 function struck(l){
- const bass=[...new Set(byId.pianoL.n.map(n=>n.at))].sort((a,b)=>a-b),out=[]
+ const keys=[...byId.pianoL.n,...byId.pianoR.n],bass=[...new Set([...B.map(b=>b[4]),...byId.pianoL.n.filter(n=>n[7]&256&&n[2]>=.25).map(n=>n.at)])].sort((a,b)=>a-b),out=[]
  for(const n of l.n){
-  if(n[7]&8){const pair=l.n.filter(m=>m.at===n.at&&m[7]&8),k=pair.indexOf(n),u=.125*pair.length;for(let t=k*.125;t<n[2]-.01;t+=u){const m=[...n];m[1]=n[1]+t;m[8]=.25;m[7]=0;m.m0=n.m0;out.push(m)}continue}
+  // one key, one hammer: a note both hands share is struck once
+  if(l.id==='pianoR'&&n[8]&&byId.pianoL.n.some(m=>m[8]&&m.at===n.at&&m.m0===n.m0))continue
+  if(n[7]&8){const pair=keys.filter(m=>m.at===n.at&&m[7]&8),k=pair.indexOf(n),u=.125*pair.length;for(let t=k*.125;t<n[2]-.01;t+=u){const m=[...n];m[1]=n[1]+t;m[8]=.25;m[7]=0;m.m0=n.m0;out.push(m)}continue}
   const m=[...n];m.m0=n.m0;if(n[8])m[8]=Math.max(n[8],(bass.find(t=>t>n.at+.01)??T)-n.at);out.push(m)}
  return out.sort((a,b)=>a[0]-b[0]||a[1]-b[1])
 }
@@ -166,7 +169,7 @@ function bendNote(l,n,s,touch){
  if(had!==count())bendRow();stage.need();sweepF()
 }
 const count=()=>new Set([...bends.values()].map(b=>b.n.at.toFixed(2)+'/'+b.n.m0%12)).size
-const bendHtml=()=>`<button class="pill${bending?'':' line'}" data-do="fbend" aria-pressed="${bending}">${bending?'Done bending':'Bend the notes'}</button>`+(bends.size?`<button class="pill line" data-do="fwag">${asW?'Hear yours':'Hear Wagner’s'}</button><button class="pill line" data-do="fback">Put ${count()>1?`all ${count()}`:'it'} back</button>`:'')+`<button class="pill line" data-do="fflip">${voices.size?'Same bars in the prelude':'Hear this tune sung'}</button>`
+const bendHtml=()=>`<button class="pill${bending?'':' line'}" data-do="fbend" aria-pressed="${bending}">${bending?'Done bending':'Bend the notes'}</button>`+(bends.size?`<button class="pill line" data-do="fwag">${asW?'Hear yours':'Hear Wagner’s'}</button><button class="pill line" data-do="fback">Put ${count()>1?`all ${count()}`:'it'} back</button>`:'')+`<button class="pill line" data-do="fflip">${voices.size?'Same bar in the prelude':'Same bar, with voices'}</button>`
 function bendRow(f){const el=$('fbend');if(!el)return;el.innerHTML=bendHtml();if(f)(el.querySelector(`[data-do="${f}"]`)||el.firstChild).focus({preventScroll:true})}
 function bendKey(k){
  const up={ArrowUp:1,ArrowDown:-1}[k],go={ArrowRight:1,ArrowLeft:-1}[k];if(!up&&!go)return false
@@ -177,11 +180,13 @@ function bendKey(k){
 let word=null
 const SHELF={corder:'H. L. and F. Corder, about 1880',forman:'Alfred Forman, 1899',glyn:'M. H. Glyn, 1904'}
 function sungPanel(){
- const t=SCORE.text;if(!t)return'';const l=LN.find(l=>l.sy),ids=Object.values(l.sy).filter(s=>!s[1]).map(s=>s[2])
+ if(!cfg.parts)return'';const p=cfg.parts[seg],t=SCORE.text[p.text]
+ if(!t)return `<section class="fsung" aria-label="On stage">${p.stage?SCORE.stage.map(d=>`<p class="fdir"><b>Bar ${d.bar}, on stage</b><br>${d.english}</p><details><summary>Wagner’s German</summary><p lang="de">${d.german}</p></details>`).join(''):'<p class="fdir">No one sings here. The orchestra carries the tune on.</p>'}</section>`
+ const ids=t.ids
  return `<section class="fsung" aria-label="The words"><p class="fde" lang="de">${t.german.split(' ').map((w,i)=>`<button data-do="fword:${ids[i]}" aria-pressed="${word===ids[i]}">${w}</button>`).join(' ')}</p><p class="fmean" id="fmean" aria-live="polite">${meaning()}</p><p class="fen">${t.english}</p><p class="hint">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>
- <details><summary>Where translators disagree</summary>${t.notes.map(n=>`<p><b>${n.flag[0].toUpperCase()+n.flag.slice(1)}.</b> ${n.text}</p>`).join('')}<p><b>The last line in older versions.</b> ${Object.entries(t.older).map(([k,v])=>`“${v}” (${SHELF[k]})`).join('. ')}.</p></details></section>`
+ <details><summary>Where translators disagree</summary>${t.notes.map(n=>`<p><b>${n.flag[0].toUpperCase()+n.flag.slice(1)}.</b> ${n.text}</p>`).join('')}<p><b>${p.text===2?'The same words':'The last line'} in older versions.</b> ${Object.entries(t.older).map(([k,v])=>`“${v.replace(/ \(the middle.*/,'')}” (${SHELF[k]}${/\(the middle/.test(v)?', partly unreadable in the scan':''})`).join('. ')}.</p></details></section>`
 }
-const meaning=()=>word===null?'Tap a word to see what it means.':`<i lang="de">${SCORE.text.words[word][0]}</i>: ${SCORE.text.words[word][1]}`
+const meaning=()=>word===null?'Tap a word to see what it means.':(([a,b])=>`<i lang="de">${a}</i>: ${b}`)(SCORE.text[word/100|0].words[word%100])
 function sayWord(w){word=word===w?null:w;ver++;const m=$('fmean');if(m)m.innerHTML=meaning();document.querySelectorAll('[data-do^="fword:"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='fword:'+word));told=word===null?'':meaning();stage.need();cap()}
 let told='',front=[],lastBar=-1,lastWin=''
 const stage=Stage({...cfg.stage,first,B,LN,T,colour:col,clefAt,keyOf,tempo:SCORE.tempo,places:PLACES,state:{
@@ -211,13 +216,22 @@ function wordsHere(a,b){
 function sweepF(){
  stage.need();const m=document.querySelector('.fmap.strip');if(m){m.querySelector('i').style.left=pos/T*100+'%'}
  for(const s of SEC){let loud=0;for(const id of s.lines){const n=byId[id].s.findLast(n=>n.at<=pos+1e-3);if(n&&n.at+n[8]>pos+1e-3)loud=Math.max(loud,.35+n[9]*.75)}const b=document.querySelector(`[data-do="fsec:${s.id}"]`);if(b)b.style.setProperty('--on',Math.min(1,loud))}
- const b=barAt(pos);if(b!==lastBar){lastBar=b;if(!loading){const p=$('fbar');if(p)p.textContent='Bar '+(b+first)}document.querySelector('[data-map]')?.setAttribute('aria-valuenow',b+first)}
+ const b=barAt(pos);if(auto&&here()&&segAt(b+1)!==seg)setTimeout(()=>part(segAt(barAt(pos)+1)))
+ if(b!==lastBar){lastBar=b;if(!loading){const p=$('fbar');if(p)p.textContent='Bar '+(b+first)}document.querySelector('[data-map]')?.setAttribute('aria-valuenow',b+first)}
  cap()
 }
 // the line under the score: the note you touched, or what the German says
 function cap(){
  const el=$('fcap');if(!el||!stage.info.cam)return;const [a,b]=stage.window,close=stage.info.sp>3.4,k=told+'|'+(close?barAt(a+.01)+'-'+barAt(b-.01):'far')
  if(k===lastWin)return;lastWin=k;el.innerHTML=told||(close&&look!==2&&wordsHere(barAt(a+.01)+1,barAt(b-.01)+1))||(close?'Tap a note to hear it. Hold, then slide, to play along the line.':'Pinch, double-tap or press + to go in, all the way to one note.')
+}
+// the scene moves on: bring its singers to the page
+function part(i,quiet){
+ if(!cfg.parts||i===seg&&auto)return;auto=true;seg=i;sel=new Set(cfg.parts[i].show);one=0;front=[];word=null;told='';ver++;stage.arrange()
+ if(!quiet&&here()){const y=scrollY,f=document.activeElement?.dataset?.do,c=document.activeElement?.id;render();scrollTo(0,y);(c?$(c):f&&document.querySelector(`[data-do="${f}"]`))?.focus({preventScroll:true});if(rec?.playing)rec.setLines(hear())}
+}
+function sceneHead(){
+ return cfg.parts?`<div class="fsong"><h1>The Grail is uncovered</h1><p>Act I. Unseen voices sing the tune that opened the evening, and then the cup begins to glow.</p><div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||seg===1&&i===0)}">${p.tab}</button>`:'').join('')}</div></div>`:''
 }
 function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
 function bits(){
@@ -228,13 +242,13 @@ function parts(){const s=SEC.find(s=>sel.has(s.id));return sel.size===1&&s.lines
 function nextIn(){const ls=lines();let t=Infinity;for(const id of ls){const l=byId[id];if(l.s.some(n=>n.at<=pos+.01&&n.at+n[8]>pos+.01))return null;const n=l.s.find(n=>n.at>pos);if(n)t=Math.min(t,n.at)}return t===Infinity?null:t}
 function html(){
  return `<div class="full"><div class="between fhead"><button class="crumb" data-do="home">${icon('back')} Parsifal</button><div class="looks">${tabs(['Notes','Both','Ribbons'],look,'look','How to see the music')}</div></div>
- ${cfg.head||''}
+ ${sceneHead()}
  <div class="fstage"><canvas id="fcv" tabindex="0" role="application" aria-label="The score, ${title()}. Arrow keys move by a bar, plus and minus change the size, space plays."></canvas><div class="fgrip" id="fgrip" role="slider" tabindex="0" aria-label="Pull the lines apart" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5h18M3 13h18"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M3 12h18M3 20h18"/></svg><i></i></div></div>
  <div class="fcaprow"><p class="fcap" id="fcap" aria-live="polite"></p><div class="fzoom">${ib('plus','fzoom:1','Closer','circle')}${ib('minus','fzoom:-1','Wider','circle')}<button class="circle" data-do="fwhole" aria-label="See the whole prelude" title="See the whole prelude">All</button></div></div>
  <div class="hands" id="fbend" role="group" aria-label="Bend the notes">${bendHtml()}</div>
- ${sungPanel()}${map(true)}
+ ${map(true)}
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
- <div class="between fwho"><h2>${title()}</h2>${parts()}${sel.size?'<button class="pill line all" data-do="fsec:all">Show everyone</button>':''}</div>
+ ${sungPanel()}<div class="between fwho"><h2>${title()}</h2>${parts()}${cfg.parts&&!auto?'<button class="pill line all" data-do="fauto">Follow the singers</button>':sel.size?'<button class="pill line all" data-do="fsec:all">Show everyone</button>':''}</div>
  <div class="pit" role="group" aria-label="${cfg.all?'The performers':'The orchestra'}. Choose whose parts to see.">${ROWS.map(([a,b])=>`<div>${SEC.slice(a,b).map(s=>`<button data-do="fsec:${s.id}" aria-pressed="${sel.has(s.id)}" style="--c:${COL[s.f]}"><i>${'<b></b>'.repeat(s.lines.length)}</i>${s.name}</button>`).join('')}</div>`).join('')}</div>
  <div class="fmix">${sel.size?tabs(['Everyone','Just mine','Without mine'],mix,'fmix','Who to hear'):''}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button>${sel.size?'<button class="pill line" data-do="fnext">Next entrance</button>':''}</div>
  <p class="hint">Seats light up as they play. Tap seats to bring those players forward, and again to send them back. In the score, drag a player’s name to lift that line out in front.</p><p class="fcred" id="fcred">${credit()}</p></div>`
@@ -243,7 +257,7 @@ let boxes=0
 function after(){
  if(here()){lastWin='';stage.load();stage.attach($('fcv'));grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(!here())return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
 }
-function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}told='';if(FULL!==self){FULL.stop();FULL=self}view='full';pos=B[bar-1][4];render();scrollTo(0,0);$('app').focus({preventScroll:true});stage.arrange();stage.whole();clearTimeout(open.t);open.t=setTimeout(()=>{if(here())stage.visit(pos,2200)},650)}
+function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}told='';if(FULL!==self){FULL.stop();FULL=self}if(cfg.parts){auto=false;part(segAt(bar),true)}view='full';pos=B[bar-1][4];render();scrollTo(0,0);$('app').focus({preventScroll:true});stage.arrange();stage.whole();clearTimeout(open.t);open.t=setTimeout(()=>{if(here())stage.visit(pos,2200)},650)}
 function act(cmd,arg){
  const i=+arg,redo=()=>{const y=scrollY;render();scrollTo(0,y);document.querySelector(`[data-do="${cmd}${arg===undefined?'':':'+arg}"]`)?.focus({preventScroll:true})},again=f=>{const w=on;if(w)stop();f();redo();if(w)start()},
   // with recorded sound these change while the music keeps going
@@ -253,8 +267,10 @@ function act(cmd,arg){
  switch(cmd){
   case 'full':PRELUDE.open(i||1);break
   case 'fsit':PRELUDE.open(1,arg);break
-  case 'vox':sungScore(i).open(1);break
-  case 'fflip':voices.size?PRELUDE.open(first):sungScore(barAt(pos)<12?0:1).open(1);break
+  case 'vox':sungScore().open(i);break
+  case 'fpart':{const b=cfg.parts[i].to||cfg.parts[i].from;if(on)stop();pos=B[b-1][4];auto=false;part(i);bits();stage.visit(pos,1200);break}
+  case 'fauto':part(segAt(barAt(pos)+1));stage.visit(pos,700);break
+  case 'fflip':{const b=barAt(pos)+1;if(!voices.size)sungScore().open(b<=GRAIL.prelude?b:1);else if(b<=SCORE.prelude)PRELUDE.open(b);else{told=`The scene leaves the prelude in bar ${SCORE.prelude}. Go back to an earlier bar to compare them.`;cap()}break}
   case 'fword':sayWord(i);break
   case 'look':if(!here())return false;look=i;save_();redo();break
   case 'fplay':if(on)stop();else{const [a,b]=stage.window;if(pos<a-.01||pos>b){pos=Math.min(T-1,B[Math.min(B.length-1,barAt(a+.01)+(a>.5?1:0))][4])}if(!front.length)told='';start();stage.need()}break
@@ -268,7 +284,7 @@ function act(cmd,arg){
   case 'fmix':live(()=>mix=i);break
   case 'fpiano':again(()=>piano=!piano);break
   case 'fone':live(()=>one=i);regroup();break
-  case 'fsec':live(()=>{one=0;if(arg==='all')sel=new Set();else if(sel.has(arg))sel.delete(arg);else sel.add(arg);if(!sel.size)mix=0;front=[];told=''});regroup();break
+  case 'fsec':live(()=>{one=0;auto=false;if(arg==='all')sel=new Set();else if(sel.has(arg))sel.delete(arg);else sel.add(arg);if(!sel.size)mix=0;front=[];told=''});regroup();break
   case 'fnext':{const t=nextIn();let q=t;if(q===null){q=Infinity;for(const id of lines()){const l=byId[id];let end=pos;for(const n of l.s)if(n.at>end+1.9){q=Math.min(q,n.at);break}else if(n.at+n[8]>end)end=n.at+n[8]}}if(q<T)seek(B[barAt(q)][4]);break}
   default:return false}
  return true
@@ -282,10 +298,11 @@ const PIT_SEATS=[['timp','Timpani','t','timp'],['tp','Trumpets','b','tp1 tp2 tp3
  ['vn1','Violins 1','s','vn1'],['vn2','Violins 2','s','vn2'],['va','Violas','s','va'],['vc','Cellos','s','vc'],['cb','Basses','s','cb']]
 const PRELUDE=makeScore({score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],places:[[1,'Tune'],[20,'Shadow'],[39,'Grail'],[44,'Faith'],[78,'Hope?']],start:['vn1','vc']})
 let FULL=PRELUDE
-/** "Nehmet hin", Act I: the two times hidden voices sing the prelude's tune. Made when first opened. */
-const sungMade=[],sungScore=i=>sungMade[i]??=makeScore({score:GRAIL[i],
- sections:[...(i?[['boyS','Boy sopranos','v','boyS'],['boyA','Boy altos','v','boyA']]:[['alto','Altos','v','alto'],['ten1','Tenors','v','ten1']]),['piano','Piano','t','pianoR pianoL']],rows:[[0,3]],
- stage:{engraving:['engraving-grail-first.json','engraving-grail-second.json'][i],left:[797,1036][i],wide:[6841,7608][i]},all:'Voices and piano',wash:[[0,'#efe6ee'],[1,'#e2dcec']],
- kind:{alto:'women',ten1:'men',boyS:'boys',boyA:'boys'},sound:{alto:['choir',-.3,2.4],ten1:['choir',.3,2.4],boyS:['choir',-.3,2.4],boyA:['choir',.3,2.4],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
- head:`<div class="fsong"><h1 lang="de">Nehmet hin</h1><p>Act I. Unseen voices from high in the dome sing the tune that opened the evening.</p>${`<div class="tabs" role="group" aria-label="Which time">${['Altos and tenors','Then the boys'].map((t,k)=>`<button data-do="vox:${k}" aria-pressed="${k===i}">${t}</button>`).join('')}</div>`}</div>`,
- credit:'The choir is a computer stand-in that sings vowels, not words. The orchestra is played here from the 1882 piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})
+/** The uncovering of the Grail, Act I, bars 1 to 40. Made when first opened. The page shows whoever is singing. */
+const GLOW=[[0,'#efe6ee'],[.6,'#e8e2ee'],[.71,'#f0dfe0'],[.74,'#f9d9b4'],[.84,'#efb9a6'],[.9,'#e6dbe8'],[1,'#dfd9ea']]
+let SUNG=null;const sungScore=()=>SUNG??=makeScore({score:GRAIL,
+ sections:[['alto','Altos','v','alto'],['ten1','Tenors','v','ten1'],['boyS','Boy sopranos','v','boyS'],['boyA','Boy altos','v','boyA'],['tit','Titurel','v','tit'],['piano','Piano','t','pianoR pianoL']],rows:[[0,2],[2,5],[5,6]],
+ parts:[{from:1,tab:'Altos, tenors',show:['alto','ten1','piano'],title:'Altos, tenors and piano',text:0},{from:7,show:['piano'],title:'The orchestra alone, on piano'},{from:20,tab:'The boys',show:['boyS','boyA','piano'],title:'The boys and piano',text:1},{from:26,to:30,tab:'The light',show:['piano'],title:'The orchestra alone, on piano',stage:true},{from:36,tab:'Titurel',show:['tit','piano'],title:'Titurel and piano',text:2}],
+ stage:{engraving:'engraving-grail.json',left:1036,wide:92110,wash:GLOW},wash:GLOW,all:'Voices and piano',places:[[1,'Altos, tenors'],[20,'Boys'],[30,'Light'],[36,'Titurel']],
+ kind:{alto:'women',ten1:'men',boyS:'boys',boyA:'boys',tit:'solo'},sound:{alto:['choir',-.3,2.4],ten1:['choir',.3,2.4],boyS:['choir',-.3,2.4],boyA:['choir',.3,2.4],tit:['choir',0,2.4],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
+ credit:'The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the 1882 piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})

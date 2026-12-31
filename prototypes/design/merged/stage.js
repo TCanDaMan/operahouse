@@ -1,7 +1,7 @@
 /* The viewer: one canvas and one camera, from the whole prelude down to a single note.
    Far out it is the drawn picture (time across, pitch up). Closer, every line slides to its own row as a ribbon.
    Closer still the engraved notes appear on the ribbons. Engraving: engraving.json, drawn beforehand by Verovio (engrave/). */
-const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',left=965,wide=144000,first=1})=>{
+const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1})=>{
 const INK='#182e2b',PAPER='#fbf8f0',RED='#be3b21',SP=40,still=matchMedia('(prefers-reduced-motion:reduce)')
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,step=(v,a,b)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)}
 let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
@@ -57,6 +57,8 @@ function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=stil
  for(const r of rows){const a=r.ty-r.y,b=r.tv-r.v;if(Math.abs(a)>.02||Math.abs(b)>.01){r.y+=a*.18;r.v+=b*.2;go=true}else{r.y=r.ty;r.v=r.tv}}return go}
 
 /* ---------- the camera: one fixed point (time, row height) held at a place on the glass, and a size */
+// the picture's pitch range: the prelude's, stretched where a score goes higher or lower
+const ALL=LN.flatMap(l=>l.s.map(n=>n[3])),HI=Math.max(94,...ALL),LO=tint?Math.min(28,Math.min(...ALL)-5):28
 const least=()=>(W-16)/(XT-U0)*SP,most=()=>Math.min(46,W/9)
 const spread=()=>{if(T<60)return 1;const a=Math.log(least()*1.35),b=Math.log(clamp((H-40)/rowsH,.8,2.4));return step(Math.log(cam.sp),a,Math.max(a+.7,b))} // 0 picture, 1 rows
 const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows[k].tv)f=Math.max(f,Math.abs(keyOf(l,b)))});return lerp(innerWidth<600?64:78,sp*(4+f*1.05),n)}
@@ -68,9 +70,9 @@ function view(){
  const h=rowsH*sp,top=30;let oy=cam.sy-cam.ry*sp;oy=h<=H-top?top+(H-top-h)/2:clamp(oy,H-h,top);cam.sy=oy+cam.ry*sp
  v={sp,k,a,n,PL,ox,oy,ux,apart};if(pull<1)band();return v
 }
-const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-14-(m-28)/66*(H-46)
+const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-14-(m-LO)/(HI-LO)*(H-46)
 // pulled by hand: 0 everyone on one shared pitch scale, .5 the four families, 1 each player's own row
-const FAM=[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn va vc cb'],['Voices','alto ten boyS boyA'],['Piano','pianoR pianoL']],famOf=LN.map(l=>FAM.findIndex(f=>f[1].split(' ').includes(l.id.replace(/\d/,''))))
+const FAM=[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn va vc cb'],['Voices','alto ten boyS boyA tit'],['Piano','pianoR pianoL']],famOf=LN.map(l=>FAM.findIndex(f=>f[1].split(' ').includes(l.id.replace(/\d/,''))))
 let bands=[]
 function band(){
  const on=FAM.map((_,i)=>i).filter(f=>rows.some((r,i)=>r.tv&&famOf[i]===f)),span=on.map(f=>{let a=99,b=0;LN.forEach((l,i)=>{if(rows[i].tv&&famOf[i]===f)for(const n of l.s){a=Math.min(a,n[3]);b=Math.max(b,n[3])}});return[a,b]}),sum=span.reduce((t,s)=>t+s[1]-s[0]+5,0),free=H-34-on.length*24;let y=30;bands=[]
@@ -108,7 +110,7 @@ function frame(now){
  draw();if(more||state.on())need()
 }
 function wash(){
- const g=c.createLinearGradient(xAt(0),0,xAt(T),0);[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']].forEach(([a,b])=>g.addColorStop(a,b))
+ const g=c.createLinearGradient(xAt(0),0,xAt(T),0);(tint||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b))
  c.globalAlpha=1-v.a*.94;c.fillStyle=g;c.fillRect(0,0,W,H)
  if(!noise){noise=document.createElement('canvas');noise.width=noise.height=160;const k=noise.getContext('2d'),im=k.createImageData(160,160);let s=7;for(let i=0;i<im.data.length;i+=4){s=Math.imul(s,1664525)+1013904223>>>0;im.data[i]=im.data[i+1]=im.data[i+2]=s>>>31?255:0;im.data[i+3]=(s>>>8)%34}k.putImageData(im,0,0)}
  c.fillStyle=c.createPattern(noise,'repeat');c.globalAlpha=1-v.a*.8;c.fillRect(0,0,W,H);c.globalAlpha=1
@@ -269,7 +271,7 @@ function attach(el){
  cv.onkeydown=e=>{if(state.bending()&&state.key(e.key)){e.preventDefault();e.stopPropagation();return}if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();e.stopPropagation();return zoom(e.key==='-'?1/1.6:1.6,W/2,H/2,350)}const s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){e.preventDefault();e.stopPropagation();state.nudge(s)}}
 }
 function setPull(p,now){pullT=clamp(p,0,1);if(now)pull=pullT;held=performance.now()+800;state.pulled(pullT);need()}
-function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(!w)return;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
+function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(w<120)return/* a passing 16 px layout would divide by zero */;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
 /** Bring the moment into view without changing the size. */
 function reveal(t,ms=350){if(!cam||!W)return;view();const x=xAt(t);if(x<v.PL||x>W-30)go({...cam,t,sx:Math.max(W*.3,v.PL+20)},ms);need()}
 return{attach,load,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
