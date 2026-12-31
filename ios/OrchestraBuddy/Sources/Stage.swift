@@ -309,7 +309,8 @@ final class Stage {
             let n = l.notes[z]; z += 1
             if n.stop < t0 { continue }
             let x = noteX(n), y = noteY(n, i)
-            guard n.next >= 0, v.sp > 0.3 else {
+            // in the picture of the whole piece, notes closer than this would run together into a solid block
+            guard n.next >= 0, v.sp > 0.3, v.a > 0.5 || noteX(l.notes[n.next]) - x > 3 else {
                 let xe = endX(n)
                 p.level(x, max(x + 0.6, xe - min(6, (xe - x) * 0.2)), y, width, c, capLeft: !n.joined || v.sp <= 0.3, capRight: true, glow: glow); continue
             }
