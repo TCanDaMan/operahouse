@@ -439,6 +439,8 @@ V rit1 28 | 0+.75:D4=grü- .75+.25:F3=ste 1+.5:F3=ihn 1.5+.5:F3=als 2+.75:Bb3=gu
 R1 28 | 0+3:^Bb3,^D4,F4
 L1 28 | 0+3*18:Bb1,Bb2
 M 29 0 R1 slur 30 2
+M 29 0 R1 slur 30 0
+M 30 0 S1 slur 30 2
 V ritT 29 | 0+3:r
 V ritB 29 | 0+3:r
 V gur 29 | 0+3:r
@@ -855,6 +857,9 @@ R1 72 | 0+2:Eb4 2+1:G4
 D1 72 | 0+3:G3,Bb3
 L1 72 | 0+1:Eb2 1+1:D2 2+1:C2
 M 73 0 R1 slur 77 0
+M 73 0 I1 slur 74 0
+M 73 0 D1 slur 74 0
+M 74 0 I1 slur 74 2
 V gur 73 | 0+3:D3=freund-
 V par 73 | 0+3:r
 R1 73 | 0+3:Bb4
@@ -1042,7 +1047,7 @@ M 93 1 S1 slur 94 0
 V gur 93 | 0+2:F#3=ihm 2+1:E3=zu
 V par 93 | 0+3:r
 R1 93 | 0+3:B5 3+g:A#5,B5
-L1 93 | 0+1:E4,G#4 1+1:G#4,B4 2+1:G#4,C#5
+L1 93 | 0+1:E4,G#4 1+1:G#4,B4 2+1:^G#4,C#5
 S1 93 | 0+1%:x,B4,E5 1+1%:x,E5,G#5 2+1:r
 M 94 0 L1 tr
 M 94 1 U >
@@ -1768,7 +1773,7 @@ M 176 0 R1 slur 176 .5
 M 176 1.5 R1 slur 176 2.5
 M 176 3 R1 stacc
 M 176 3.5 R1 stacc
-M 176 1.5 L1 slur 176 3
+M 176 0 L1 slur 176 3
 V gur 176 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Ab3=Jetzt
 V par 176 | 0+4:r
 R1 176 | 0+.5:Ab4 .5+1:Gb4 1.5+1:Eb4 2.5+.5:C4 3+.5:Bb3 3.5+.5:Ab3
@@ -2098,10 +2103,11 @@ V par 210 | 0+3:r
 R1 210 | 0+.75:F#3,A#3,C#4 .75+.25:F#3,B3,D#4 1+.75:F#3,B3,D#4 1.75+.25:G#3,B3,E4 2+1:G#3,B3,E4
 L1 210 | 0+.75:F#2,C#3 .75+.25:B2 1+.75:B2 1.75+.25:E2 2+1:E2
 W 211 0 poco rall.
-M 211 0 U p
 M 211 1 U dim.
 M 211 0 D1 slur 211 1
-M 211 0 S1 slur 211 1
+M 210 2 L1 slur 211 1
+M 210 2 L1 slur 211 0
+# bars 210-211: two slurs from beat 2 of the lower staff, the inner one G#3 to G3, the outer one the bass E2 to G2
 M 211 0 L1 slur 211 2.5
 V gur 211 | 0+3:r
 V par 211 | 0+3:r
@@ -2264,7 +2270,7 @@ M 226 3.5 R1 slur 227 0
 V gur 226 | 0+4:r
 V par 226 | 0+2:r 2+1:r 3+.5:D4=Ja! 3.5+.5:r
 V kun 226 | 0+4:r
-R1 226 | 0+2:Eb4 2+1.5:D4 3.5+.125:D4 3.625+.125:C4 3.75+.125:Bb3 3.875+.125:Ab3
+R1 226 | 0+2:Eb4 2+1.5:D4 3.5+.125:~D4 3.625+.125:C4 3.75+.125:Bb3 3.875+.125:Ab3
 L1 226 | 0+4:r
 W 227 0 Mässig belebt.
 M 227 0 U p (Saiten.)
