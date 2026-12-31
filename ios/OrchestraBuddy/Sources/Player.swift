@@ -112,7 +112,9 @@ import SwiftUI
                 around = want
             }
         }
-        if want != stage.shown { stage.shown = want; stage.arrange(); surface?.need() }
+        if want != stage.shown {
+            let b = score.bar(pos) & ~3; stage.passage = max(0, b - 4)..<min(score.bars.count, b + 13)
+            stage.shown = want; stage.arrange(); surface?.need() }
     }
     private func playersChanged() {
         stage.every = every; stage.auto = true; around = []

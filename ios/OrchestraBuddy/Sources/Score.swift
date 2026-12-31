@@ -17,7 +17,7 @@ private struct Raw: Decodable {
         let id, name, kind, clef: String
         let clefs: [Clef]
         let shift: Int?
-        let room: [Double]
+        let reach: [[Int]]
         let notes, glyphs, strokes, beams, slurs, hairpins, dots: [[Double]]
         let words: [Word]
     }
@@ -72,7 +72,8 @@ final class Score {
         let id, name, kind, clef: String
         let clefs: [(bar: Int, beat: Double, name: String)]
         let shift: Int?
-        let above, below: Double
+        /// How far the engraving reaches above and below the staff in each bar, in half staff spaces: notes alone, and with words and loudness marks.
+        let notesUp, marksUp, notesDown, marksDown: [Int]
         var heads: [Head] = []
         var notes: [Note] = []
         var longest = 0.0
@@ -81,7 +82,7 @@ final class Score {
         fileprivate init(_ r: Raw.Line) {
             id = r.id; name = r.name; kind = r.kind; clef = r.clef; shift = r.shift
             clefs = r.clefs.map { ($0.bar, $0.beat, $0.name) }
-            above = r.room[0]; below = r.room[1]
+            notesUp = r.reach[0]; marksUp = r.reach[1]; notesDown = r.reach[2]; marksDown = r.reach[3]
             marks = r.glyphs.map { Mark(glyph: Int($0[0]), x: $0[1], y: $0[2]) }
             let all = r.strokes.map { Stroke(x0: $0[0], y0: $0[1], x1: $0[2], y1: $0[3]) }
             stems = all.filter { $0.y0 != $0.y1 }; flats = all.filter { $0.y0 == $0.y1 }
@@ -104,6 +105,8 @@ final class Score {
     let bars: [Bar]
     let lines: [Line]
     let glyphs: [(name: String, path: String)]
+    /// Which glyphs are loudness marks.
+    let loudness: [Bool]
     let tempo: [Tempo]
     let places: [Place]
     let passages: [Passage]
@@ -116,6 +119,7 @@ final class Score {
         title = r.title; work = r.work; composer = r.composer; total = r.total; end = r.end
         bars = r.bars.map { Bar(num: $0.num, den: $0.den, key: $0.key, bpm: $0.bpm, start: $0.start, x: $0.x) }
         glyphs = r.glyphs.map { ($0.name, $0.path) }
+        loudness = r.glyphs.map { $0.name.hasPrefix("E52") }
         glyphIndex = Dictionary(uniqueKeysWithValues: r.glyphs.enumerated().map { ($1.name, $0) })
         map = r.map.map { ($0[0], $0[1]) }; clock = r.clock.map { ($0[0], $0[1]) }
         tempo = r.tempo.map { Tempo(bar: $0.bar, text: $0.text, equal: $0.equal) }

@@ -117,19 +117,14 @@ final class ScoreSurface: UIView {
             let two = Array(fingers.keys.prefix(2))
             let a0 = before[two[0]]!.p, b0 = before[two[1]]!.p, a1 = fingers[two[0]]!.p, b1 = fingers[two[1]]!.p
             let f = hypot(a1.x - b1.x, a1.y - b1.y) / max(24, hypot(a0.x - b0.x, a0.y - b0.y)), y0 = (a0.y + b0.y) / 2, y1 = (a1.y + b1.y) / 2
-            // while the music rests, the place between the fingers stays between them; while it plays, the red line leads
-            stage.settleView(); let x0 = (a0.x + b0.x) / 2, x1 = (a1.x + b1.x) / 2, under = stage.timeAt(x0)
-            stage.auto = false; stage.size(by: f, around: y0); stage.cam.sy += y1 - y0
-            if !player.playing, stage.v.a > 0.35 {
-                stage.settleView(); player.pos = stage.timeAt(stage.xAt(player.pos) + stage.xAt(under) - x1)
-            }
+            stage.settleView(); stage.auto = false; stage.size(by: f, around: y0); if !player.wide { stage.cam.sy += y1 - y0 }
             player.pinched()
         case .wait:
             guard let p = fingers.first?.value.p else { return }
             let dx = p.x - start.x, dy = p.y - start.y
             guard hypot(dx, dy) >= 9 else { return }
             holdTurn += 1
-            if abs(dy) > abs(dx) { mode = stage.tall ? .updown : .spent; if mode == .updown { stage.cam.sy += dy } }
+            if abs(dy) > abs(dx) { mode = stage.tall && !player.wide ? .updown : .spent; if mode == .updown { stage.cam.sy += dy } }
             else {
                 mode = .across; stage.dragging = true; was = player.playing; player.stop(); player.sound.warm()
                 across(from: start.x, to: p.x)
@@ -234,7 +229,7 @@ final class ScoreSurface: UIView {
         stage.settleView()
         if g.state == .changed {
             if mode == .none, d != .zero {
-                if abs(d.y) > abs(d.x) { mode = stage.tall ? .updown : .spent } else { mode = .across; stage.dragging = true; was = player.playing; player.stop() }
+                if abs(d.y) > abs(d.x) { mode = stage.tall && !player.wide ? .updown : .spent } else { mode = .across; stage.dragging = true; was = player.playing; player.stop() }
             }
             if mode == .updown { stage.cam.sy += d.y } else if mode == .across { across(from: 0, to: d.x) }
         } else if g.state == .ended || g.state == .cancelled {

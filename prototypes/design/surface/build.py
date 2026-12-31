@@ -3,9 +3,9 @@ This page plus the viewer, note data and samples of the combined design; TAPE_DI
 import base64, json, pathlib, shutil, subprocess, sys
 here = pathlib.Path(__file__).resolve().parent; out = pathlib.Path(sys.argv[1]).resolve(); tape = pathlib.Path(sys.argv[2])
 subprocess.run([sys.executable, here.parent / 'merged/build_site.py', out, tape], check=True)
-for n in ('index.html', 'surface.js', 'act.js', 'tape.js', 'tape-data.js', 'where.js'): shutil.copy(here / n, out)
+for n in ('index.html', 'surface.js', 'front.js', 'act.js', 'tape.js', 'tape-data.js', 'where.js'): shutil.copy(here / n, out)
 for f in tape.glob('*.mp3'): shutil.copy(f, out / 'tape')
-for a in pathlib.Path(sys.argv[3]).iterdir(): shutil.copytree(a, out / a.name)
+for a in pathlib.Path(sys.argv[3]).iterdir(): shutil.copytree(a, out / a.name); subprocess.run(['node', here / 'acts/reach.cjs', out / a.name], check=True)
 # Ten piano notes, five seconds each, so that the first tap is not kept waiting for the whole piano (7 MB). act.js uses them until it has come.
 S = out / 'sound/samples'; m = json.loads((S / 'manifest.json').read_text()); full = m['instruments']['piano']; notes = json.loads((S / 'piano.json').read_text()); pack = []; keep = []
 for i in (1, 4, 7, 10, 12, 14, 16, 18, 21, 25):

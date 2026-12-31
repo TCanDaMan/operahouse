@@ -72,21 +72,38 @@ function arrange(now){
 }
 // everyone keeps one place for the whole scene, with room for the highest and lowest notes each player has in it
 // as in a printed score, the singers stand just above the strings. The one who sings most in a scene is nearest to them
-const sorted=()=>{const a=LN.map((_,i)=>i),s=a.filter(i=>LN[i].sings||LN[i].sy),o=a.filter(i=>!s.includes(i)),at=o.findIndex(i=>/^(vn1|piano)/.test(LN[i].id)),m=room?new Map(s.map(i=>[i,room(LN[i])[2]])):null;if(m)s.sort((p,q)=>m.get(p)-m.get(q)||p-q);o.splice(at<0?o.length:at,0,...s);return o}
+const sorted=()=>{const a=LN.map((_,i)=>i),s=a.filter(i=>LN[i].sings||LN[i].sy),o=a.filter(i=>!s.includes(i)),at=o.findIndex(i=>/^(vn1|piano)/.test(LN[i].id)),m=room?new Map(s.map(i=>[i,room(LN[i])])):null;if(m)s.sort((p,q)=>m.get(p)-m.get(q)||p-q);o.splice(at<0?o.length:at,0,...s);return o}
 const inOrder=f=>{const out=[];for(const k of sorted())out[k]=f(LN[k],k);return out}
 const fixed=()=>!!(steady&&room&&steady())
+let skies=new Map(),skyGen='',gaps=new Map()
+function sky(k){
+ const l=LN[k],key=act?'':gen+!!eng;if(key!==skyGen){skyGen=key;skies.clear();gaps.clear()}if(skies.has(l.id))return skies.get(l.id)
+ const o=act?act.reach?.[l.id]&&Sky.open(act.reach[l.id],B.length):eng&&Sky.add(Sky.make(B.length),eng.lines[k],eng.bars,eng.glyphs);skies.set(l.id,o||null);return o||null
+}
+// the space two neighbours need between their staves over a passage: enough for what both have there, but for a rare bar, where a mark gives way instead (see fits)
+function apart_(p,k,a,z,words){
+ const key=[p,k,a,z,words].join();if(gaps.has(key))return gaps.get(key);const P=p<0?null:sky(p),K=k<0?null:sky(k),v=[],w=[];for(let b=a;b<z;b++){v.push(((words?P?.d0[b]:P?.d1[b])||0)+(words?0:K?.u1[b]||0));w.push(K?.u1[b]||0)}
+ const q=f=>f.sort((x,y)=>x-y)[Math.floor(.965*(f.length-1))]/2||0,need=words?Math.max(q(v)+2.3,3.6)+Math.max(q(w),1)+1.1:Math.max(q(v)+.8,3.4),r=[need,Math.max(q(v)+2.3,3.6)];gaps.set(key,r);return r
+}
 function still_(now){
- const on=new Set(state.shown());let y=0,prev=-1,low=0
- rows=inOrder((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},show=on.has(l.id);if(show){const[u,d]=room(l,k);y=prev<0?u+1.5:l.id==='pianoL'&&prev===k-1?y+Math.max(act?eng?.gap||12:9,4+low+u):y+Math.max(7.4,4+low+u+.8);prev=k;low=d;r.ty=y}else r.ty=y
+ const on=new Set(state.shown()),[z0,z1]=room();sky(0);let y=0,prev=-1
+ rows=inOrder((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},show=on.has(l.id),s=prev>=0&&(LN[prev].sings||LN[prev].sy);if(show){y=prev<0?Math.max(2,apart_(-1,k,z0,z1)[0]):l.id==='pianoL'&&prev===k-1?y+(act?eng?.gap||12:eng?(eng.tops[k]-eng.tops[k-1])/SP:12):y+4+apart_(prev,k,z0,z1,s)[0]
+   r.up=prev;if(prev>=0)rows[prev]&&(low_[prev]=k);if(l.sings||l.sy)r.wy=4+apart_(k,-1,z0,z1,true)[1];prev=k;r.ty=y}else r.ty=y
   r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
- rowsH=y+4+low+1;squeezed=false
+ low_[prev]=-1;rowsH=prev<0?4:y+4+(LN[prev].sings||LN[prev].sy?rows[prev].wy-3:apart_(prev,-1,z0,z1)[0])+.6;squeezed=false
  const size=(H-inset()-val(head)-4)/small();if(!fixed()&&H>0&&state.auto?.()&&rowsH>size){squeezed=true;const q=size/rowsH;rowsH=size;rows.forEach(r=>{r.ty*=q;if(now||still.matches)r.y=r.ty})}
 }
+let low_=[]
+// is there room for a mark of line k at this height? Words give way first, to a neighbour's notes or marks; loudness only to a neighbour's notes
+function fits(k,x,y,word){
+ if(!close?.())return true;const r=rows[k],b=Math.max(0,seek(eng.bars,x,v=>v)-1),j=y<80?r.up:low_[k];if(j===undefined||j<0||!rows[j]?.tv)return true;const S=sky(j);if(!S)return true
+ return y<80?-y/SP+(word?1.5:.9)+S[word?'d1':'d0'][b]/2<=r.y-rows[j].y-4+.1:(y-160)/SP+.4+S[word?'u1':'u0'][b]/2<=rows[j].y-r.y-4+.1
+}
 // notes: large enough to read, and the page scrolls. Ribbons: everyone at once
-const steadySp=()=>{const f=(H-inset()-val(head)-4)/rowsH;return clamp(state.look()===2?f:Math.max(f,innerWidth<=760?3.9:4.3),state.look()===2?1.35:small(),readable()*1.12)}
+const steadySp=()=>{const f=(H-inset()-val(head)-4)/rowsH;return clamp(state.look()===2?f:Math.max(f,innerWidth<=760?3.9:4.7),state.look()===2?1.35:small(),readable()*1.12)}
 /** With everyone on show: scroll to where most of the music is just now. */
 function focus(t,ms=700){
- if(!cam||!W||!fixed())return;const top=val(head),L=H-inset()-top,sp=steadySp(),on=rows.map((r,i)=>[r,LN[i]]).filter(([r])=>r.tv),busy=on.filter(([,l])=>l.s.some(n=>n.at<t+16&&n.at+n[8]>t)),w=([,l])=>state.front().includes(l.id)?20:l.sings?4:1
+ if(!cam||!W||!fixed())return;const top=val(head),L=H-inset()-top,sp=state.auto?.()?steadySp():cam.sp,on=rows.map((r,i)=>[r,LN[i]]).filter(([r])=>r.tv),busy=on.filter(([,l])=>l.s.some(n=>n.at<t+16&&n.at+n[8]>t)),w=([,l])=>state.front().includes(l.id)?20:l.sings?4:1
  let best=[-1,0];for(const [r] of on){const a=r.ty-3,s=busy.reduce((s,o)=>s+(o[0].ty>=a+2&&o[0].ty+5<=a+L/sp?w(o):0),0);if(s>best[0])best=[s,a]}
  go({t,sx:anchor?anchor(W):cam.sx,sp,...rowsH*sp<=L?{ry:rowsH/2,sy:top+L/2}:{ry:clamp(best[1],0,rowsH-L/sp),sy:top}},ms)
 }
@@ -115,7 +132,7 @@ const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows
 // names have a column of their own beside the staves where there is room for one
 let tagKey='',tagW_=0
 const tagW=()=>{if(!anchor||W<=700)return 0;const on=state.shown(),k=on.length+on[0]+on.at(-1);if(k!==tagKey&&c){tagKey=k;c.font='600 14px "Helvetica Neue",Arial,sans-serif';tagW_=Math.max(...on.map(id=>c.measureText(LN.find(l=>l.id===id).name).width))+20}return tagW_}
-const showNotes=(a,sp)=>state.look()===2||!eng?0:a*step(sp,2.7,3.8)
+const showNotes=(a,sp)=>state.look()===2||!eng?0:a*(anchor?step(sp,2.9,3.4):step(sp,2.2,3.8))
 const val=f=>typeof f==='function'?f():f,inset=()=>val(pad)
 let v={}
 function view(){
@@ -229,16 +246,17 @@ function paintScore(q){
   c.beginPath();for(const w of E.b)if(w.z>u0&&w.a<u1){c.moveTo(Q(w[0]),Y(w[1]));for(let z=2;z<w.length;z+=2)c.lineTo(Q(w[z]),Y(w[z+1]));c.closePath()}
   for(const w of E.s)if(w.z>u0&&w.a<u1){c.moveTo(Q(w[0]),Y(w[1]));for(let z=2;z+5<w.length;z+=6)c.bezierCurveTo(Q(w[z]),Y(w[z+1]),Q(w[z+2]),Y(w[z+3]),Q(w[z+4]),Y(w[z+5]))}
   run(E.d,0,w=>{c.moveTo(Q(w[0])+sp*.22,Y(w[1]));c.arc(Q(w[0]),Y(w[1]),sp*.22,0,7)});c.fill()
-  c.lineWidth=Math.max(.6,sp*.1);c.beginPath();for(const w of E.p)if(w.z>u0&&w.a<u1){c.moveTo(Q(w[0]),Y(w[1]));for(let z=2;z<w.length;z+=2)c.lineTo(Q(w[z]),Y(w[z+1]))}c.stroke()
-  run(E.g,1,w=>{if(w[1]>=U0)put(w[0],Q(w[1]),Y(w[2]),sp)})
+  c.lineWidth=Math.max(.6,sp*.1);c.beginPath();for(const w of E.p)if(w.z>u0&&w.a<u1&&!(w.length===6&&(anchor&&sp<3.1||!fits(i,w.a,(w[1]+w[5])/2)||!fits(i,w.z,(w[1]+w[5])/2)))){c.moveTo(Q(w[0]),Y(w[1]));for(let z=2;z<w.length;z+=2)c.lineTo(Q(w[z]),Y(w[z+1]))}c.stroke()
+  run(E.g,1,w=>{if(w[1]<U0)return;if(Sky.LOUD(eng.glyphs[w[0]][0])&&(anchor&&sp<3.1||!fits(i,w[1],w[2])))return;put(w[0],Q(w[1]),Y(w[2]),sp)})
   for(let z=seek(l.n,t0-1,w=>w.at);z<l.n.length&&l.n[z].at<t1;z++){const m=l.n[z],w=E.h[m.i];if(!w)continue;if(!m.b){put(w[0],Q(w[1]),Y(w[2]),sp);continue}const was=c.globalAlpha;c.globalAlpha=was*.22;put(w[0],Q(w[1]),Y(w[2]),sp);c.globalAlpha=was;mine_(l,m,w,E,Q,Y,sp)}
-  c.font=`italic ${Math.max(11,sp*2)}px Baskerville,"Times New Roman",serif`;c.textAlign='left';c.textBaseline='alphabetic';for(const w of E.t)if(w[0]>u0-900&&w[0]<u1)c.fillText(w[2],Q(w[0]),Y(w[1]))
+  // words keep the size they were engraved at, and are left out once that is too small to read
+  if(sp>=4.4||!anchor){c.font=`italic ${anchor?sp*2:Math.max(11,sp*2)}px Baskerville,"Times New Roman",serif`;c.textAlign='left';c.textBaseline='alphabetic';const ends=new Map();for(const w of E.t)if(w[0]>u0-900&&w[0]<u1&&fits(i,w[0]+40,w[1],1)){const y=Math.round(w[1]/50);if(ends.get(y)>w[0])continue;c.fillText(w[2],Q(w[0]),Y(w[1]));ends.set(y,w[0]+c.measureText(w[2]).width/k+16)}}
   c.lineCap='round'
  }
  sung(seen,t0,t1);names(seen,b0,b1,barX,t0)
 }
 // the sung words: under each singer's staff, or under the ribbon once the lines are gathered
-const wordY=(l,n,r,i)=>lerp(noteY(n,r)+Math.max(18,v.sp*2.4),v.oy+(r.y+r.lift+(fixed()?Math.min(9.4,eng?.lines[i].ly??8):eng?.lines[i].ly??8))*v.sp,v.a*step(pull,.6,1)),wordFont=()=>`${clamp(v.sp*1.95,12,24)}px Baskerville,"Times New Roman",serif`
+const wordY=(l,n,r,i)=>lerp(noteY(n,r)+Math.max(18,v.sp*2.4),v.oy+(r.y+r.lift+(close?.()&&r.wy||(eng?.lines[i].ly??8)))*v.sp,v.a*step(pull,.6,1)),wordFont=()=>`${clamp(v.sp*1.95,12,24)}px Baskerville,"Times New Roman",serif`
 function sung(seen,t0,t1,now){
  const row=step(pull,.6,1)
  for(const [l,r,i] of seen){if(!l.sy||r.v<.5||v.sp<(state.front().includes(l.id)?1.5:3)||row<.5&&seen.some(([m],j)=>m.sy&&seen[j][2]<i))continue
@@ -352,6 +370,6 @@ function setPull(p,now){pullT=clamp(p,0,1);if(now)pull=pullT;held=performance.no
 function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=dots();if(w<120)return/* a passing 16 px layout would divide by zero */;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
 /** Bring the moment into view without changing the size. */
 function reveal(t,ms=350){if(!cam||!W)return;view();const x=xAt(t);if(x<v.PL||x>W-30)go({...cam,t,sx:Math.max(W*.3,v.PL+20)},ms);need()}
-return{inner,go,attach,load,feed,gauge,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,focus,get tall(){return fixed()&&!!cam&&rowsH*cam.sp>H-inset()-val(head)+4},whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
+return{inner,go,attach,load,feed,gauge,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,focus,get tall(){return !!cam&&rowsH*cam.sp>H-inset()-val(head)+4},whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
  get follow(){return held},free(){held=0},get window(){if(!cam||!W)return[0,T];view();return[Math.max(0,timeAt(v.a>.5?v.PL:0)),timeAt(W)]},get close(){return cam?Math.log(cam.sp/least())/Math.log(most()/least()):0},get info(){return{...v,cam,W,H,rowsH,eng:!!eng}}}
 }

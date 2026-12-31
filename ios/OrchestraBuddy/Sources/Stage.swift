@@ -12,7 +12,7 @@ enum Look: Int, CaseIterable { case notes, both, ribbons }
 /// Far out it is a picture (time across, pitch up). Closer, every line slides to its own row as a ribbon. Closer still come the engraved notes.
 /// The red line stays put and the music moves under it.
 final class Stage {
-    struct Row { var y = 0.0, target = 0.0, show = 0.0, wanted = 0.0, opacity = 0.0 }
+    struct Row { var y = 0.0, target = 0.0, show = 0.0, wanted = 0.0, opacity = 0.0, up = -1, down = -1 }
     struct Camera { var t, ry, sx, sy, sp: Double }
     struct View { var sp = 1.0, k = 1.0, a = 0.0, n = 0.0, left = 0.0, ox = 0.0, oy = 0.0 }
     private struct Flight { let from, to: Camera; let began, length: Double }
@@ -66,10 +66,10 @@ final class Stage {
     private var readable: Double { phone ? 7.4 : 9 }
     private var steady: Double {
         let f = (bottom - head - 4) / rowsH, ribbons = look == .ribbons
-        return clamp(ribbons ? f : max(f, phone ? 3.9 : 4.3), ribbons ? 1.35 : small, readable * 1.12)
+        return clamp(ribbons ? f : max(f, phone ? 3.9 : 4.7), ribbons ? 1.35 : small, readable * 1.12)
     }
     /// More players on show than fit between the top and the panel.
-    var tall: Bool { fixed && rowsH * cam.sp > bottom - head + 4 }
+    var tall: Bool { !wide && rowsH * cam.sp > bottom - head + 4 }
 
     func resize(_ w: Double, _ h: Double, now: Double) {
         guard w > 100, h > 100, w != W || h != H else { return }
@@ -81,16 +81,37 @@ final class Stage {
 
     // MARK: rows
 
+    /// The bars the spacing is worked out for: the whole piece when everyone keeps one place, else those around the moment.
+    var passage = 0..<0
+    private var gaps: [[Int]: Double] = [:]
+    /// The space two neighbours need between their staves over a passage: enough for what both have there, but for a rare bar, where a mark gives way instead (see fits).
+    private func apart(_ p: Int, _ k: Int) -> Double {
+        let bars = fixed || passage.isEmpty ? 0..<score.bars.count : passage, key = [p, k, bars.lowerBound, bars.upperBound]
+        if let g = gaps[key] { return g }
+        let v = bars.map { (p < 0 ? 0 : score.lines[p].marksDown[$0]) + (k < 0 ? 0 : score.lines[k].marksUp[$0]) }.sorted()
+        let g = max(Double(v[Int(0.965 * Double(v.count - 1))]) / 2 + 0.8, 3.4)
+        gaps[key] = g; return g
+    }
+    /// Is there room for a mark of line k at this height? Words give way first, to a neighbour's notes or marks; loudness only to a neighbour's notes.
+    private func fits(_ k: Int, _ x: Double, _ y: Double, word: Bool = false) -> Bool {
+        let j = y < 80 ? rows[k].up : rows[k].down
+        guard !wide, j >= 0 else { return true }
+        let l = score.lines[j], b = max(0, seek(score.bars, x) { $0.x } - 1)
+        return y < 80 ? -y / unit + (word ? 1.5 : 0.9) + Double((word ? l.marksDown : l.notesDown)[b]) / 2 <= rows[k].y - rows[j].y - 4 + 0.1
+            : (y - 160) / unit + 0.4 + Double((word ? l.marksUp : l.notesUp)[b]) / 2 <= rows[j].y - rows[k].y - 4 + 0.1
+    }
     func arrange(now: Bool = false) {
-        var y = 0.0, prev = false, under = 0.0
-        for (i, l) in score.lines.enumerated() {
+        var y = 0.0, prev = -1
+        for i in rows.indices {
+            rows[i].up = -1; rows[i].down = -1
             if shown[i] {
-                y = prev ? y + max(7.4, 4 + under + l.above + 0.8) : l.above + 1.5
-                prev = true; under = l.below
+                y = prev < 0 ? max(2, apart(-1, i)) : y + 4 + apart(prev, i)
+                rows[i].up = prev; if prev >= 0 { rows[prev].down = i }
+                prev = i
             }
             rows[i].target = y; rows[i].wanted = shown[i] ? 1 : 0
         }
-        rowsH = y + 4 + under + 1; squeezed = false
+        rowsH = prev < 0 ? 4 : y + 4 + apart(prev, -1) + 0.6; squeezed = false
         let fits = (bottom - head - 4) / small
         if !fixed, H > 0, auto, !wide, !dragging, rowsH > fits {
             squeezed = true; let q = fits / rowsH; rowsH = fits
@@ -129,7 +150,7 @@ final class Stage {
     private func ux(_ t: Double, _ a: Double) -> Double { lerp(left + t / score.total * (score.end - left), score.x(t), a) }
     func settleView() {
         let sp = cam.sp, k = sp / unit, a = spread, room = anchor * a
-        let n = look == .ribbons ? 0 : a * step(sp, 2.7, 3.8), pl = lerp(8, headWidth(n) + 10, a), u = ux(cam.t, a)
+        let n = look == .ribbons ? 0 : a * step(sp, 2.9, 3.4), pl = lerp(8, headWidth(n) + 10, a), u = ux(cam.t, a)
         let ox = clamp2(cam.sx - u * k, W - 8 - score.end * k - room, pl - left * k + room); cam.sx = ox + u * k
         let h = rowsH * sp, L = bottom
         var oy = cam.sy - cam.ry * sp
@@ -166,7 +187,7 @@ final class Stage {
     /// With everyone on show: scroll to where most of the music is just now.
     func focus(_ t: Double, _ length: Double = 0.7, now: Double) {
         guard W > 0, fixed else { return }
-        let top = head, L = bottom - top, sp = steady
+        let top = head, L = bottom - top, sp = auto ? steady : cam.sp
         var best = (-1.0, 0.0)
         let busy = score.lines.indices.filter { i in shown[i] && score.lines[i].notes.contains { $0.at < t + 16 && $0.stop > t } }
         for r in rows where r.wanted > 0 {
@@ -354,12 +375,24 @@ final class Stage {
         }
         run(l.dots, { $0.x0 }) { p.dot(X($0.x0), Y($0.y0), sp * 0.22, .ink) }
         for c in l.hairpins where c.z > u0 && c.a < u1 {
+            let m = (c.p[1] + c.p[c.p.count - 1]) / 2
+            if c.p.count == 6, sp < 3.1 || !fits(s.i, c.a, m) || !fits(s.i, c.z, m) { continue }
             for i in stride(from: 0, to: c.p.count - 3, by: 2) { p.line(X(c.p[i]), Y(c.p[i + 1]), X(c.p[i + 2]), Y(c.p[i + 3]), hair, .ink) }
         }
-        run(l.marks, { $0.x }) { if $0.x >= left { p.glyph($0.glyph, X($0.x), Y($0.y), sp, .ink) } }
+        run(l.marks, { $0.x }) { m in
+            if m.x < left || score.loudness[m.glyph] && (sp < 3.1 || !fits(s.i, m.x, m.y)) { return }
+            p.glyph(m.glyph, X(m.x), Y(m.y), sp, .ink)
+        }
         var z = seek(l.heads, t0 - 1) { $0.at }
         while z < l.heads.count, l.heads[z].at < t1 { let h = l.heads[z]; p.glyph(h.glyph, X(h.x), Y(h.y), sp, .ink); z += 1 }
-        for w in l.words where w.x > u0 - 900 && w.x < u1 { p.text(w.s, .italic, max(11, sp * 2), X(w.x), Y(w.y), .ink) }
+        // words keep the size they were engraved at, and are left out once that is too small to read
+        if sp >= 4.4 {
+            var ends: [Int: Double] = [:]
+            for w in l.words where w.x > u0 - 900 && w.x < u1 && fits(s.i, w.x + 40, w.y, word: true) {
+                let row = Int((w.y / 50).rounded()); if let e = ends[row], e > w.x { continue }
+                p.text(w.s, .italic, sp * 2, X(w.x), Y(w.y), .ink); ends[row] = w.x + p.width(w.s, .italic, 20) * sp / 10 / k + 16
+            }
+        }
     }
 
     /// What is sounding: a light that runs along each ribbon with the red line and fades behind it, under the ink of the notes.
