@@ -12,6 +12,7 @@ HERE=os.path.dirname(os.path.abspath(__file__)); TEMPLATE=json.load(open(HERE+'/
 PASSAGES={'opening':(1,5),'swell':(50,55),'whole':(1,116)}
 PPQ=960; STEP=1/16
 smooth=lambda x:x*x*(3-2*x)
+TOUCH=TEMPLATE['touch']
 def lean(name,b,x):
     """factor on the plain tempo at bar b, x of the way through"""
     if name=='whole':
@@ -40,6 +41,7 @@ class Clock:
         s.tq=[t[0] for t in s.tempo]; s.end=s.pts[-1][0]+.5; s.pts.append((s.end,sec))
     def qpersec(s,q):
         return s.tempo[max(0,bisect.bisect_right(s.tq,q+1e-9)-1)][1]/60
+PULSE={'fl1','fl2','fl3','cl1','cl2','cl3'}
 SECTION={'vn1','vn2','va','vc','cb'}
 # seconds each group speaks early (-) or late (+): basses and low winds speak slowly, so they start a hair sooner
 SPEAK=dict(cb=-.018,vc=-.010,cbn=-.018,tu=-.015,bn1=-.004,bn2=-.004,bn3=-.004,timp=.004)
@@ -122,13 +124,16 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
             q=lo; prev=None
             while q<hi:
                 v=loud(q)
+                if p[:2]=='tp':                                                       # trumpets speak from soft, as they do from the back of a hall
+                    i=bisect.bisect_right(onsets,q+1e-6); d=(q-onsets[i-1])/ck.qpersec(max(0,q-lo)) if i else 9
+                    v*=1-(1-TOUCH['trumpet_start'])*(1 if not(i>1 and linked(onsets[i-2],onsets[i-1])) else .4)*(1-smooth(min(1,d/TOUCH['trumpet_bloom'])))
                 if studio: c1=round(8+119*v); c11=round(74+53*v)
                 else:
                     c11=round(26+101*v**.85); c1=0
                     if p=='timp': c11=110                                                 # a drum's loudness is in the strokes
                 if (c11,c1)!=prev:
                     x=max(0,q-lo); ev+=[(x,mido.Message('control_change',control=11,value=c11,channel=ch)),(x,mido.Message('control_change',control=1,value=c1,channel=ch))]; prev=(c11,c1)
-                q+=STEP
+                q+=STEP/4 if p[:2]=='tp' else STEP
             if p!='timp' and how!='pizzicato':          # each line sits a few cents off its neighbours, and moves
                 base=rnd.uniform(-3,3)
                 for i in range(int(ck.end)+1): ev.append((float(i),mido.Message('pitchwheel',pitch=round((base+2*math.sin(i*.9+ph))/200*8192),channel=ch)))
@@ -137,14 +142,19 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 t=float(n['t']); e=min(t+float(n['sus']),hi); x=max(t,lo)-lo; r=ck.qpersec(x); on=x+late[t]*r
                 k=bisect.bisect_right(onsets,t+1e-6); nxt=onsets[k] if k<len(onsets) else None; follow=nxt is not None and abs(nxt-e)<1e-3
                 again=follow and (nxt,n['midi']) in pitches
+                running=p in SECTION and how=='' and follow and not again and e-t<.3*r      # arpeggios: played on the string, one note melting into the next
                 quick=e-t<.3*r                                                  # a third of a second: too fast for a joined note
-                if again: off=nxt-lo+late[nxt]*r-.035*r                       # same pitch: a short lift so it speaks again
+                if running: off=nxt-lo+late[nxt]*r+TOUCH['run_overlap']*r
+                elif again: off=nxt-lo+late[nxt]*r-.035*r                       # same pitch: a short lift so it speaks again
                 elif follow and linked(t,nxt): off=nxt-lo+late[nxt]*r+(.075*r if not quick else -.004*r)  # under a slur: overlap into the next note
                 elif follow: off=e-lo+late[nxt]*r-min(.09*r,.18*(e-t))        # no slur: new bow or tongue
                 else: off=e-lo+rnd.uniform(-.02,.03)*r                        # before a rest or the end
                 s=inside(t); mid=s is not None and t>s[0]+1e-6
                 v=34+82*loud(t)-(9 if mid else 0)+(12 if '^' in n['marks'] else 0)+rnd.gauss(0,2.5)
                 if p in SECTION and not studio: L=loud(t); v=(92+26*min(1,max(0,(L-.35)/.3)) if e-t>r else 112)+rnd.gauss(0,2)   # orchestral strings: touch picks the tone layer and the bite, CC11 the loudness
+                if p in SECTION and how=='' and e-t<.3*r: v=TOUCH['run_studio' if studio else 'run_section']+14*(loud(t)-.35)+3*math.sin(math.pi*((t%1)))+rnd.gauss(0,3)
+                if p in PULSE and again: v=v*TOUCH['pulse']
+                if p[:2]=='tp': v=12+(v-12)*TOUCH['trumpet']
                 on=max(0,on); off=max(off,on+.04)
                 if p=='timp' and 'tr' in n['marks']:                          # a roll is two sticks, about 13 strokes a second
                     x,i=on,0

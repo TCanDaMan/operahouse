@@ -11,9 +11,10 @@ def note(n,v,sec):
     k=min(S,key=lambda s:abs(s-n))
     if k not in cache: cache[k]=dec(S[k])
     a=cache[k]; r=2**((n-k)/12); N=min(int((len(a)-2)/r),int(sec*SR)); p=np.arange(N)*r; i=p.astype(int); g=(p-i)[:,None]; y=a[i]*(1-g)+a[i+1]*g
-    F=np.fft.rfft(y,axis=0); fr=np.fft.rfftfreq(N,1/SR); fc=500+9000*(v/110)**2.2+2*440*2**((n-69)/12)   # softer touch, darker tone
-    y=np.fft.irfft(F/np.sqrt(1+(fr/fc)**2)[:,None],N,axis=0); R=int(.18*SR); 
-    if N>R: y[-R:]*=np.linspace(1,0,R)[:,None]**1.5
+    R=int(.18*SR)                                                              # the damper: fade BEFORE the tone filter, and give the filter silence to run into,
+    if N>R: y[-R:]*=np.linspace(1,0,R)[:,None]**1.5                              # or the cut-off end of a short loud note wraps round and clicks on its first sample
+    M=N+4096; F=np.fft.rfft(y,M,axis=0); fr=np.fft.rfftfreq(M,1/SR); fc=500+9000*(v/110)**2.2+2*440*2**((n-69)/12)   # softer touch, darker tone
+    y=np.fft.irfft(F/np.sqrt(1+(fr/fc)**2)[:,None],M,axis=0)[:N]; k=44; y[:k]*=np.linspace(0,1,k)[:,None]; y[-k:]*=np.linspace(1,0,k)[:,None]
     return y*10**((v-100)*.36/20)
 def render(fn):
     t=0; on={}; ped=[(0,0)]; ns=[]

@@ -2,6 +2,44 @@
  "about": "Our orchestra: one entry per family. Change 'sound' to now, section or blend to swap players. seat: 0 left, 64 middle, 127 right. hall: dB sent to the hall. gain: dB on the exported line. match: dB that levels the section with the studio players when blended.",
  "tremolo_and_pizzicato": "always Studio Strings",
  "players_sit_apart": 3,
+ "touch": {
+  "about": "for the next Logic recording, not yet tried there",
+  "run_overlap": 0.1,
+  "run_section": 60,
+  "run_studio": 45,
+  "pulse": 0.75,
+  "trumpet": 0.6,
+  "trumpet_start": 0.45,
+  "trumpet_bloom": 0.16
+ },
+ "polish": {
+  "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",
+  "trumpets": {
+   "start": 0.4,
+   "bloom": 0.15,
+   "start_tone": 1400,
+   "tone": 5200,
+   "squeeze": 0.35,
+   "squeeze_above": -31
+  },
+  "soft_winds": {
+   "start": 0.6,
+   "bloom": 0.09,
+   "start_tone": 2200,
+   "tone": 9000,
+   "squeeze": 0,
+   "squeeze_above": 0
+  },
+  "arpeggios": {
+   "melt": 0.38,
+   "melt_share": 0.55,
+   "even": 0.75,
+   "start": 0.62,
+   "bloom": 0.08,
+   "tone": 4200,
+   "level": -3
+  }
+ },
  "families": {
   "fl": {
    "name": "Flutes",
@@ -82,7 +120,7 @@
    "hall": -6.5,
    "gain": 0,
    "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)",
-   "note": "silent under B0 in Logic; low_bassoon() in fullmix.py makes those notes"
+   "note": "sounds as printed (not an octave lower)"
   },
   "hn": {
    "name": "Horns",
@@ -108,7 +146,7 @@
    "players": 3,
    "picked": "Tyler",
    "seat": 82,
-   "hall": -5,
+   "hall": -1.5,
    "gain": -3.5,
    "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
   },
@@ -234,7 +272,7 @@
   }
  },
  "master": {
-  "lufs": -18,
+  "gain": -2.7,
   "peak": 0.89
  }
 }

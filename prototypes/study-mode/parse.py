@@ -9,7 +9,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 STEP='cdefgab'; SEMI=dict(c=0,d=2,e=4,f=5,g=7,a=9,b=11)
 FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
-TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(-12,-7,0))
+TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(0,0,0))
 CROOK={('hn','E'):(-8,-5),('tp','E'):(4,2)}
 DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
