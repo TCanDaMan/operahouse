@@ -1,0 +1,10 @@
+# Parsifal, Act II, act2-p094: Klingsor and Kundry, 426 bars, the orchestra
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 8 to 88 (page table in ORCHESTRA.md).
+# One reader, 2026-12-31. No slurs, no grace notes (only the notes they lead to). Notes with one or two slashes are written out as sixteenths.
+# Contrabassoon at the pitch it is printed.
+# ? 145-146: horn 1 repeats its F without a printed tie
+# ? 165: the winds' last bar is printed with only 3 beats
+# ? 239-240: trombones, half, quarter and eighth taken as one tied note
+# ? 251: clarinets 2 and 3, third note printed without a natural; typed A natural to match the bassoons and bass clarinet
+# ? 371: oboe 1 is printed with F5 as last note, flutes, clarinet 1 and violin 1 have G
+# ? 348: double basses printed p where everyone else has f

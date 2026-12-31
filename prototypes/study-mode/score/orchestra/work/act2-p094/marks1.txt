@@ -1,0 +1,31 @@
+tempo 1 Heftig, doch nie übereilt.
+tempo 61 Langsam.
+tempo 85 Lebhaft.
+tempo 124 Allmählich langsamer werdend.
+tempo 132 Bedeutend langsamer.
+tempo 59 rallent.
+tempo 82 accel.
+tempo 141 accelerando
+tempo 143 Lebhaft.
+tempo 149 Heftig.
+tempo 152 Zurückhaltend.
+tempo 154 a tempo.
+tempo 158 Etwas mässiger.
+tempo 165 Langsamer.
+tempo 174 Immer langsamer.
+tempo 180 Bewegter.
+tempo 182 Langsamer.
+tempo 186 Gedehnt.
+tempo 188 Dehnen.
+tempo 189 Belebend.
+tempo 191 Langsamer.
+tempo 194 Bewegter.
+tempo 205 Mässiger.
+tempo 236 Belebend.
+tempo 239 Lebhaft.
+tempo 265 rallent.
+tempo 267 Etwas mässiger.
+tempo 283 Matt nachlassend.
+tempo 290 Etwas belebend.
+tempo 394 (Bewegt)
+tempo 418 Lebhaft.

@@ -16,6 +16,8 @@ for n in ns:
         b,e=n['bar'],n['beat']+n['len']
         if e>=bars[b]['beats']: b,e=b+1,F(0)
         if b in bars and (n['part'],b,e,n['midi']) not in at: parse.problems.append(f"bar {n['bar']} {n['part']}{n['div']}: tie from {n['written']} goes nowhere")
+for p in sorted({n['part'] for n in ns}):
+    if p[-2:].isdigit(): parse.problems.append(f'{p} is no player: write two players apart, "vn1 vn2", or both lines stay silent')
 print(len(ns),'notes',len(bars),'bars',len({n['part'] for n in ns}),'parts',{k:len(v) for k,v in M.items()})
 print('PROBLEMS',len(parse.problems)); print('\n'.join(parse.problems))
 print('CHOICES',len(parse.choices))

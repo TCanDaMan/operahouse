@@ -1,0 +1,14 @@
+ob1@317 | !fp eb5/2~ eb5/8 r8 | !f ab5/2~ a5/8 r8
+ob23@317 | !fp <cb5,ab4>/2~ <c5,a4>/8 r8 | !f <cb5,ab4>/2~ <c5,a4>/8 r8
+eh@317 | !fp bb4/2~ bb4/8 r8 | !f bb4/2 a=4/8 r8
+cl1 in B@317 | !fp f5/4~ f5/8 r8 r4 | !f f5/8. e5/16 db5 bb5 g5 e5 db5 bb4 g4 gb4 | f4/8 e4~ e4/2~ | e4/8 eb4~ eb4/2
+cl23 in B@317 | !fp <db5,bb4>/4~ <d5,b4>/8 r8 r4 | !f <db5,bb4>/2~ <d5,b4>/8 r8
+hn12 in F@317 | !fp <bb4,eb4>/4~ <b4,e4>/8 r8 r4 | !f <bb4,eb4~>/2 <a4,e4>/8 r8
+hn34 in F@317 | !fp <gb4,cb4>/4~ <g4,c4>/8 r8 r4 | !f <gb4,c=4>/2~ <g4,c4>/8 r8
+bn12@317 | !fp <cb4,ab3>/2~ <c4,a3>/8 r8 | !f <cb4,ab3>/2~ <c4,a3>/8 r8
+bn3@317 | !fp fb3/2~ f3/8 r8 | !f f=3/2~ f3/8 r8
+vn1@318 | !f eb6/8. d6/16 cb6 ab5 f5 d5 cb5 ab4 f4 fb4 | eb4/8 d=4~ d4/2~ | d=4/8 db4~ db4/4~ db4/16 c4 bb3 bbb3
+vn2@317 | !fp ab4/8. bb4/16 cb5 db5 d=5 eb5 fb5 gb5 g=5 ab5 | !f ab5/16 eb5 cb5 ab4 eb4 cb4 ab3/8 r4
+va@317 | !fp ab3/8. bb3/16 cb4 db4 d=4 eb4 fb4 gb4 g=4 ab4 | !f <ab4,cb4>:trem/2 <a4,c4>/8 r8 | <cb4,ab3>:trem/2. | <bb3,fb3>:trem/2 <db4,f3>:trem/4
+vc@317 | !f fb3/8 r8 r4 r4 | !f <ab3,f=3>:trem/2 <a3,f3>/8 r8 | f2/2. | gb2/2 g=2/4
+cb@317 | !f fb3/8 r8 r4 r4 | !f f=3/4~ f3/8 r8 r4
