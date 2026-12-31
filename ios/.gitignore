@@ -1,0 +1,11 @@
+# made by xcodegen, or by the build
+*.xcodeproj
+OrchestraBuddy/Info.plist
+build/
+# this repository is public: the recordings never go in it
+OrchestraBuddy/Audio/*
+!OrchestraBuddy/Audio/README.md
+# nor does any key
+*.p8
+*.mobileprovision
+*.env

@@ -1,0 +1,236 @@
+import SwiftUI
+
+struct ContentView: View {
+    let player: Player
+    @State private var details = false
+
+    var body: some View {
+        GeometryReader { g in
+            let top = g.safeAreaInsets.top, under = g.safeAreaInsets.bottom, w = g.size.width, h = g.size.height + top + under
+            let low = h < 500, phone = min(w, h) <= 500 || w <= 760, foot = (low ? 84 : 202) + under
+            ZStack(alignment: .topLeading) {
+                ScoreView(player: player, top: top, foot: foot)
+                Tools(player: player, phone: phone).padding(.horizontal, 14).padding(.top, top + 34)
+                Away(player: player, lines: player.above, up: true, phone: phone)
+                    .frame(maxWidth: .infinity, alignment: .trailing).padding(.trailing, 14).padding(.top, top + 88)
+                VStack(spacing: 0) {
+                    Spacer(minLength: 0)
+                    Away(player: player, lines: player.below, up: false, phone: phone).frame(maxWidth: .infinity, alignment: .trailing).padding(14)
+                    if !player.wide { Strip(player: player).frame(height: 30).padding(.horizontal, phone ? 14 : 32).transition(.opacity) }
+                    Foot(player: player, details: $details, seats: !phone, low: low).padding(.bottom, under).frame(height: foot).background(Color.paper)
+                }
+                Knob(player: player).position(x: player.knobX, y: h - foot - 15)
+                Hint(player: player).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom).padding(.bottom, foot + 66)
+            }
+            .ignoresSafeArea()
+            .animation(.easeOut(duration: 0.35), value: player.wide)
+        }
+        .background(Color.paper).foregroundStyle(Color.ink)
+        .sheet(isPresented: $details) { Details(player: player) }
+    }
+}
+
+private struct Tools: View {
+    @Bindable var player: Player; let phone: Bool
+    var body: some View {
+        HStack(spacing: 8) {
+            if !player.wide {
+                Button { player.out() } label: { Label("Whole piece", systemImage: "chevron.left").padding(.horizontal, 14).frame(minHeight: 44) }
+                    .background(Color.pill.opacity(0.95), in: .capsule).shadow(color: .ink.opacity(0.17), radius: 3, y: 1)
+            }
+            Spacer(minLength: 0)
+            Choice(names: phone ? ["All", "Now"] : ["All players", "Playing now"], at: player.every ? 0 : 1) { player.every = $0 == 0 }
+                .shadow(color: .ink.opacity(0.17), radius: 3, y: 1)
+        }.font(.system(size: 15, weight: .medium)).buttonStyle(.plain)
+    }
+}
+
+struct Choice: View {
+    let names: [String], at: Int, pick: (Int) -> Void
+    var body: some View {
+        HStack(spacing: 0) {
+            ForEach(names.indices, id: \.self) { i in
+                Button { if i != at { pick(i) } } label: { Text(names[i]).lineLimit(1).padding(.horizontal, 13).frame(minHeight: 38).contentShape(.capsule) }
+                    .foregroundStyle(i == at ? Color.pill : .ink).background(i == at ? Color.ink : .clear, in: .capsule)
+                    .accessibilityAddTraits(i == at ? .isSelected : [])
+            }
+        }.padding(3).background(Color.pill.opacity(0.95), in: .capsule).buttonStyle(.plain).font(.system(size: 15))
+    }
+}
+
+/// Players who sound outside the part of the page on show. A tap goes to the nearest.
+private struct Away: View {
+    let player: Player, lines: [Int], up: Bool, phone: Bool
+    var body: some View {
+        let most = phone ? 1 : 2, names = lines.prefix(most).map { player.score.lines[$0].name }.joined(separator: ", ")
+        Button { if let l = lines.first { player.show(l, up: up) } } label: {
+            Text((up ? "Above: " : "Below: ") + names + (lines.count > most ? " and \(lines.count - most) more" : ""))
+                .font(.system(size: 14)).padding(.horizontal, 14).frame(minHeight: 36)
+        }
+        .buttonStyle(.plain).background(Color.pill.opacity(0.95), in: .capsule).shadow(color: .ink.opacity(0.17), radius: 3, y: 1)
+        .opacity(lines.isEmpty ? 0 : 1).allowsHitTesting(!lines.isEmpty).accessibilityHidden(lines.isEmpty).animation(.easeOut(duration: 0.3), value: lines.isEmpty)
+    }
+}
+
+private struct Knob: View {
+    let player: Player
+    var body: some View {
+        Button { player.toggle() } label: {
+            Image(systemName: player.playing ? "pause.fill" : "play.fill").font(.system(size: 24)).foregroundStyle(.white)
+                .frame(width: 60, height: 60).background(Color.red_, in: .circle)
+                .background(Circle().fill(Color.red_.opacity(0.22)).scaleEffect(1 + player.loud * 0.6))
+                .shadow(color: Color(Ink(0x5a1a0a)).opacity(0.27), radius: 7, y: 3)
+        }.buttonStyle(.plain).accessibilityLabel(player.playing ? "Stop" : "Play")
+    }
+}
+
+private struct Hint: View {
+    let player: Player
+    @State private var shown = ""
+    var body: some View {
+        Text(shown).font(.system(size: 18)).multilineTextAlignment(.center).foregroundStyle(Color.pill)
+            .padding(.horizontal, 18).padding(.vertical, 12).background(Color.ink, in: .rect(cornerRadius: 16)).frame(maxWidth: 460).padding(.horizontal, 24)
+            .opacity(player.hint.isEmpty ? 0 : 1).animation(.easeOut(duration: 0.3), value: player.hint.isEmpty).allowsHitTesting(false)
+            .onChange(of: player.hint) { _, s in if !s.isEmpty { shown = s } }
+    }
+}
+
+/// The whole piece as one thin strip: slide along it to go anywhere.
+private struct Strip: View {
+    let player: Player
+    @State private var was: Bool?
+    var body: some View {
+        GeometryReader { g in
+            ZStack(alignment: .leading) {
+                Picture(score: player.score)
+                Rectangle().fill(Color.red_).frame(width: 3).offset(x: player.progress * g.size.width - 1)
+            }
+            .clipShape(.rect(cornerRadius: 9)).overlay(RoundedRectangle(cornerRadius: 9).stroke(Color.ink.opacity(0.12)))
+            .contentShape(.rect.inset(by: -7))
+            .gesture(DragGesture(minimumDistance: 0).onChanged { d in
+                if was == nil { was = player.playing; player.stop() }
+                player.seek(clamp(d.location.x / g.size.width, 0, 1) * player.score.total, resume: false)
+            }.onEnded { _ in if was == true { player.start() }; was = nil })
+        }
+        .accessibilityElement().accessibilityLabel("Place in the piece").accessibilityValue("Bar \(player.score.bar(player.progress * player.score.total) + 1)")
+    }
+}
+private struct Picture: View, Equatable {
+    let score: Score
+    static func == (a: Picture, b: Picture) -> Bool { a.score === b.score }
+    var body: some View {
+        Canvas { c, s in
+            let stops = [(0, 0xf9e8c4), (0.17, 0xf6dcaf), (0.2, 0xccd2d0), (0.32, 0xc3ccd0), (0.36, 0xf8ebc6), (0.62, 0xfbe6b4), (0.7, 0xe7d3c4), (1, 0xd9d8d2)]
+            c.fill(Path(CGRect(origin: .zero, size: s)), with: .linearGradient(Gradient(stops: stops.map { .init(color: Color(Ink(UInt32($0.1))), location: $0.0) }),
+                                                                               startPoint: .zero, endPoint: CGPoint(x: s.width, y: 0)))
+            for l in score.lines {
+                var p = Path()
+                for n in l.notes {
+                    let x = n.at / score.total * s.width, y = s.height - 5 - (n.midi - 28) / 66 * (s.height - 10)
+                    p.move(to: CGPoint(x: x + 0.6, y: y)); p.addLine(to: CGPoint(x: max(x + 1, n.stop / score.total * s.width - 0.8), y: y))
+                }
+                c.stroke(p, with: .color(Color(Stage.colours[l.kind]!).opacity(0.5)), style: StrokeStyle(lineWidth: 0.9, lineCap: .round))
+            }
+        }.drawingGroup()
+    }
+}
+
+/// What to listen for just now, and the players in their seats.
+private struct Foot: View {
+    let player: Player; @Binding var details: Bool; let seats: Bool, low: Bool
+    var body: some View {
+        let p = player.score.passages[player.passage], next = player.passage + 1 < player.score.passages.count ? player.score.passages[player.passage + 1].bar - 1 : player.score.bars.count
+        HStack(alignment: .top, spacing: 28) {
+            Button { details = true } label: {
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(alignment: .firstTextBaseline, spacing: 12) {
+                        Text(player.wide ? player.score.title : p.name).font(.custom("Baskerville", size: low ? 24 : 30)).lineLimit(1).minimumScaleFactor(0.7)
+                        if !player.wide { Text("Bars \(p.bar) to \(next)").font(.system(size: 15)).foregroundStyle(Color.dim).lineLimit(1).layoutPriority(1) }
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.up").font(.system(size: 16, weight: .semibold)).frame(width: 44, height: 44).background(Color.ink.opacity(0.06), in: .circle)
+                    }
+                    Text(player.wide ? "\(player.score.work). On its own, with its concert ending. Orchestra, 12 minutes" : p.text[player.depth])
+                        .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 4).multilineTextAlignment(.leading)
+                }.contentShape(.rect)
+            }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits")
+            if seats { Spacer(minLength: 0); Seats(player: player).frame(maxWidth: 430) }
+        }.padding(.horizontal, seats ? 32 : 16).padding(.top, low ? 8 : 18).frame(maxHeight: .infinity, alignment: .top)
+    }
+}
+
+/// Every seat, lit while it sounds. Hold one to bring it forward, or tap it to keep it in front.
+struct Seats: View {
+    let player: Player
+    @State private var down: String?
+    var body: some View {
+        VStack(spacing: 4) {
+            ForEach(player.score.seats.indices, id: \.self) { r in
+                HStack(spacing: 4) { ForEach(player.score.seats[r]) { seat($0) } }
+            }
+        }.padding(8).background(Color(Ink(0x211917)), in: .rect(cornerRadius: 18))
+    }
+    private func seat(_ s: Score.Seat) -> some View {
+        let on = !s.lines.isEmpty && s.lines.allSatisfy(player.front.contains), c = Color(Stage.colours[player.score.lines[s.lines[0]].kind]!)
+        return VStack(spacing: 4) {
+            HStack(spacing: 4) { ForEach(s.lines, id: \.self) { Light(player: player, line: $0) } }.frame(height: 7)
+            Text(s.name).font(.system(size: 13)).lineLimit(1).minimumScaleFactor(0.8)
+        }
+        .foregroundStyle(on ? Color(Ink(0x211917)) : Color(Ink(0xefe0cd))).frame(maxWidth: .infinity, minHeight: 36)
+        .background(on ? Color(Ink(0xfff6e4)) : Color(Ink(0x362a26)), in: .rect(cornerRadius: 9))
+        .overlay(RoundedRectangle(cornerRadius: 9).strokeBorder(c, lineWidth: on ? 3 : 0)).contentShape(.rect)
+        .onLongPressGesture(minimumDuration: 0.26, maximumDistance: 60) { down = s.id; player.hold(Set(s.lines)) } onPressingChanged: { if !$0, down == s.id { down = nil; player.hold([]) } }
+        .simultaneousGesture(TapGesture().onEnded { if down == nil { player.pin(s.lines) } })
+        .accessibilityElement(children: .ignore).accessibilityLabel(s.name).accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction { player.pin(s.lines) }
+    }
+}
+private struct Light: View {
+    let player: Player, line: Int
+    var body: some View {
+        let v = Double(player.lights[line])
+        Circle().fill(Color(Ink(0x7a6a60))).frame(width: 7, height: 7)
+            .overlay(Circle().inset(by: -1).fill(Color(Ink(0xffc861))).shadow(color: Color(Ink(0xffb847)).opacity(0.8), radius: 5).opacity(v))
+    }
+}
+
+private struct Details: View {
+    @Bindable var player: Player
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        let p = player.score.passages[player.passage]
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 22) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(p.name).font(.custom("Baskerville", size: 30))
+                        Text(p.text[player.depth]).font(.system(size: 18)).lineSpacing(4)
+                        Choice(names: ["New to it", "More detail", "For musicians"], at: player.depth) { player.depth = $0 }
+                    }
+                    row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
+                    if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
+                    row("Players") { Seats(player: player).frame(maxWidth: 430) }
+                    Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 18, verticalSpacing: 8) {
+                        help("Tap", "Play or stop")
+                        help("Drag left or right", "Move through the music")
+                        help("Drag up or down", "See the other players, when they do not all fit")
+                        help("Pinch", "From the whole piece to one note")
+                        help("Hold a line or a seat", "Bring that player forward. Use more fingers for more players")
+                        help("Tap a name or a seat", "Keep that player in front")
+                    }.font(.system(size: 16))
+                    Text("""
+                    The recordings were made in Logic Pro with its own instruments, from notes entered by hand from the 1923 Philharmonia score. \
+                    The piano version is by Joseph Rubinstein, 1882. Its last bars, 111 to 116, are our own arrangement, because his goes on into the opera there. \
+                    Piano: Salamander Grand by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Notes engraved with Verovio.
+                    """).font(.system(size: 14)).foregroundStyle(Color.dim).tint(.ink)
+                }.padding(24).frame(maxWidth: 720, alignment: .leading).frame(maxWidth: .infinity)
+            }
+            .background(Color.paper).foregroundStyle(Color.ink)
+            .navigationTitle("\(player.score.work): \(player.score.title)").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }.presentationDetents([.medium, .large]).presentationBackgroundInteraction(.enabled(upThrough: .medium)).preferredColorScheme(.light)
+    }
+    private func row(_ title: String, @ViewBuilder _ content: () -> some View) -> some View {
+        VStack(alignment: .leading, spacing: 8) { Text(title).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.dim); ScrollView(.horizontal, showsIndicators: false) { content() } }
+    }
+    private func help(_ a: String, _ b: String) -> some View { GridRow { Text(a).fontWeight(.semibold); Text(b) } }
+}

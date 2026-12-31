@@ -1,0 +1,162 @@
+import Foundation
+
+/// The file made by tools/make_data.py: notes, engraving, clock and texts of one piece.
+private struct Raw: Decodable {
+    struct Bar: Decodable { let num, den, key: Int; let bpm, start, x: Double }
+    struct Tempo: Decodable { let bar: Int; let text: String; let equal: [String]? }
+    struct Glyph: Decodable { let name, path: String }
+    struct Word: Decodable { let x, y: Double; let s: String }
+    struct Clef: Decodable {
+        let bar: Int, beat: Double, name: String
+        init(from d: Decoder) throws {
+            var c = try d.unkeyedContainer()
+            bar = try c.decode(Int.self); beat = try c.decode(Double.self); name = try c.decode(String.self)
+        }
+    }
+    struct Line: Decodable {
+        let id, name, kind, clef: String
+        let clefs: [Clef]
+        let shift: Int?
+        let room: [Double]
+        let notes, glyphs, strokes, beams, slurs, hairpins, dots: [[Double]]
+        let words: [Word]
+    }
+    struct Seat: Decodable { let name: String; let lines: [String] }
+    struct Place: Decodable { let bar: Int; let name: String }
+    struct Passage: Decodable { let bar: Int; let name: String; let text: [String] }
+    let title, work, composer: String
+    let total, end: Double
+    let bars: [Bar]
+    let map, clock: [[Double]]
+    let tempo: [Tempo]
+    let glyphs: [Glyph]
+    let lines: [Line]
+    let places: [Place]
+    let passages: [Passage]
+    let seats: [[Seat]]
+}
+
+/// First index whose key is not below v. The list is sorted by that key.
+@inline(__always)
+func seek<T>(_ a: [T], _ v: Double, _ key: (T) -> Double) -> Int {
+    var l = 0, r = a.count
+    while l < r { let m = (l + r) >> 1; if key(a[m]) < v { l = m + 1 } else { r = m } }
+    return l
+}
+
+/// One piece of music. Times are quarter notes from the start; x and y are engraving units, 40 to a staff space.
+final class Score {
+    struct Bar { let num, den, key: Int; let bpm, start, x: Double }
+    struct Head { let at, x, y: Double; let glyph: Int }
+    struct Note {
+        let at, len: Double
+        let midi: Double
+        let x, end, y: Double
+        let head: Int
+        let loud: Double
+        var next = -1
+        var joined = false
+        var stop: Double { at + len }
+    }
+    struct Curve { let p: [Double]; let a, z: Double }
+    struct Stroke { let x0, y0, x1, y1: Double }
+    struct Mark { let glyph: Int; let x, y: Double }
+    struct Beam { let x0, y0, x1, y1, thick: Double }
+    struct Word { let x, y: Double; let s: String }
+    struct Tempo { let bar: Int; let text: String; let equal: [String]? }
+    struct Place { let bar: Int; let name: String }
+    struct Passage { let bar: Int; let name: String; let text: [String] }
+    struct Seat: Identifiable { let id: String; let name: String; let lines: [Int] }
+
+    final class Line {
+        let id, name, kind, clef: String
+        let clefs: [(bar: Int, beat: Double, name: String)]
+        let shift: Int?
+        let above, below: Double
+        var heads: [Head] = []
+        var notes: [Note] = []
+        var longest = 0.0
+        let marks: [Mark], stems: [Stroke], flats: [Stroke], beams: [Beam], slurs: [Curve], hairpins: [Curve]
+        let dots: [Stroke], words: [Word]
+        fileprivate init(_ r: Raw.Line) {
+            id = r.id; name = r.name; kind = r.kind; clef = r.clef; shift = r.shift
+            clefs = r.clefs.map { ($0.bar, $0.beat, $0.name) }
+            above = r.room[0]; below = r.room[1]
+            marks = r.glyphs.map { Mark(glyph: Int($0[0]), x: $0[1], y: $0[2]) }
+            let all = r.strokes.map { Stroke(x0: $0[0], y0: $0[1], x1: $0[2], y1: $0[3]) }
+            stems = all.filter { $0.y0 != $0.y1 }; flats = all.filter { $0.y0 == $0.y1 }
+            beams = r.beams.map { Beam(x0: $0[0], y0: $0[1], x1: $0[2], y1: $0[3], thick: $0[4]) }
+            let curve: ([Double]) -> Curve = { p in
+                let xs = stride(from: 0, to: p.count, by: 2).map { p[$0] }
+                return Curve(p: p, a: xs.min()!, z: xs.max()!)
+            }
+            slurs = r.slurs.map(curve); hairpins = r.hairpins.map(curve)
+            dots = r.dots.map { Stroke(x0: $0[0], y0: $0[1], x1: 0, y1: 0) }
+            words = r.words.map { Word(x: $0.x, y: $0.y, s: $0.s) }
+        }
+        func clef(bar: Int, beat: Double) -> String {
+            clefs.last { $0.bar < bar || $0.bar == bar && $0.beat <= beat + 0.002 }?.name ?? clef
+        }
+    }
+
+    let title, work, composer: String
+    let total, end: Double
+    let bars: [Bar]
+    let lines: [Line]
+    let glyphs: [(name: String, path: String)]
+    let tempo: [Tempo]
+    let places: [Place]
+    let passages: [Passage]
+    let seats: [[Seat]]
+    private let map, clock: [(Double, Double)]
+    private let glyphIndex: [String: Int]
+
+    init(url: URL) throws {
+        let r = try JSONDecoder().decode(Raw.self, from: Data(contentsOf: url))
+        title = r.title; work = r.work; composer = r.composer; total = r.total; end = r.end
+        bars = r.bars.map { Bar(num: $0.num, den: $0.den, key: $0.key, bpm: $0.bpm, start: $0.start, x: $0.x) }
+        glyphs = r.glyphs.map { ($0.name, $0.path) }
+        glyphIndex = Dictionary(uniqueKeysWithValues: r.glyphs.enumerated().map { ($1.name, $0) })
+        map = r.map.map { ($0[0], $0[1]) }; clock = r.clock.map { ($0[0], $0[1]) }
+        tempo = r.tempo.map { Tempo(bar: $0.bar, text: $0.text, equal: $0.equal) }
+        places = r.places.map { Place(bar: $0.bar, name: $0.name) }
+        passages = r.passages.map { Passage(bar: $0.bar, name: $0.name, text: $0.text) }
+        lines = r.lines.map(Line.init)
+        let index = Dictionary(uniqueKeysWithValues: r.lines.enumerated().map { ($1.id, $0) })
+        seats = r.seats.map { $0.map { s in Seat(id: s.name, name: s.name, lines: s.lines.compactMap { index[$0] }) } }
+        for (line, raw) in zip(lines, r.lines) {
+            // [at, sounding length, pitch, glyph, x, y, index of the note it runs into, loudness]
+            var place = [Int](repeating: -1, count: raw.notes.count)
+            for (i, n) in raw.notes.enumerated() {
+                line.heads.append(Head(at: n[0], x: n[4], y: n[5], glyph: Int(n[3])))
+                guard n[1] > 0 else { continue }
+                place[i] = line.notes.count
+                line.notes.append(Note(at: n[0], len: n[1], midi: n[2], x: n[4] + 24,
+                                       end: Score.along(map, min(total, n[0] + n[1])) + 14, y: n[5], head: i, loud: n[7]))
+            }
+            for (i, n) in raw.notes.enumerated() where place[i] >= 0 && n[6] >= 0 {
+                let to = place[Int(n[6])]
+                line.notes[place[i]].next = to
+                if to >= 0 { line.notes[to].joined = true }
+            }
+            line.longest = line.notes.map(\.len).max() ?? 0
+        }
+    }
+
+    /// Straight lines between the points of a sorted table.
+    private static func along(_ a: [(Double, Double)], _ v: Double) -> Double {
+        let i = max(1, min(a.count - 1, seek(a, v) { $0.0 })), p = a[i - 1], q = a[i]
+        return p.1 + (q.1 - p.1) * (v - p.0) / (q.0 - p.0)
+    }
+    func x(_ t: Double) -> Double { Score.along(map, t) }
+    func seconds(_ t: Double) -> Double { Score.along(clock, t) }
+    func time(seconds s: Double) -> Double {
+        let i = max(1, min(clock.count - 1, seek(clock, s) { $0.1 })), p = clock[i - 1], q = clock[i]
+        return min(total, max(0, p.0 + (q.0 - p.0) * (s - p.1) / (q.1 - p.1)))
+    }
+    var lastSecond: Double { clock.last!.1 }
+    /// The bar at a moment, counted from 0.
+    func bar(_ t: Double) -> Int { max(0, seek(bars, t + 1e-6) { $0.start } - 1) }
+    func key(_ line: Line, bar: Int) -> Int { line.shift.map { bars[bar].key + $0 } ?? 0 }
+    func glyph(_ name: String) -> Int? { glyphIndex[name] }
+}

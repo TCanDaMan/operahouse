@@ -1,0 +1,38 @@
+name: OrchestraBuddy
+options: { bundleIdPrefix: app.orchestrabuddy, deploymentTarget: { iOS: "18.0" }, createIntermediateGroups: true }
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  OrchestraBuddy:
+    type: application
+    platform: iOS
+    sources:
+      - OrchestraBuddy/Sources
+      - OrchestraBuddy/Assets.xcassets
+      - OrchestraBuddy/Resources/prelude.json
+      - OrchestraBuddy/PrivacyInfo.xcprivacy
+      - { path: OrchestraBuddy/Audio, type: folder, buildPhase: resources }
+    settings:
+      base:
+        # The permanent ID. The shown name can change at any time, this cannot.
+        PRODUCT_BUNDLE_IDENTIFIER: app.orchestrabuddy.ios
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+    info:
+      path: OrchestraBuddy/Info.plist
+      properties:
+        CFBundleDisplayName: Orchestra Buddy
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        UIBackgroundModes: [audio]
+        CADisableMinimumFrameDurationOnPhone: true
+        UILaunchScreen: { UIColorName: Paper }
+        LSApplicationCategoryType: public.app-category.music
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]

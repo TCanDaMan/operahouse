@@ -1,0 +1,183 @@
+import MediaPlayer
+import Observation
+import SwiftUI
+
+/// Everything the buttons and the music share: where we are, who is in front, and how the page is shown.
+@Observable final class Player {
+    static let appName = "Orchestra Buddy"
+
+    @ObservationIgnored let score: Score
+    @ObservationIgnored let stage: Stage
+    @ObservationIgnored let sound = Sound()
+    @ObservationIgnored weak var surface: ScoreSurface?
+    @ObservationIgnored private let kept = UserDefaults.standard
+    @ObservationIgnored private var fresh = true
+    @ObservationIgnored private var lastSlow = 0.0
+    @ObservationIgnored private var hintTurn = 0
+
+    // what the buttons show
+    private(set) var playing = false
+    private(set) var wide = true
+    private(set) var knobX = 0.0
+    private(set) var loud = 0.0
+    private(set) var progress = 0.0
+    private(set) var passage = 0
+    private(set) var lights: [Float]
+    private(set) var above: [Int] = []
+    private(set) var below: [Int] = []
+    private(set) var hint = ""
+    private(set) var pins: Set<Int> = []
+    private(set) var held: Set<Int> = []
+    var every: Bool { didSet { kept.set(!every, forKey: "playing-now"); playersChanged() } }
+    var look: Look { didSet { kept.set(look.rawValue, forKey: "look"); stage.look = look; stage.auto = true; surface?.need() } }
+    var depth: Int { didSet { kept.set(depth, forKey: "depth") } }
+    var piano = false { didSet { if piano != oldValue { let was = playing; stop(); sound.use(piano ? .piano : .orchestra); if was { start() } } } }
+
+    var front: Set<Int> { held.isEmpty ? pins : held }
+    @ObservationIgnored var pos = 0.0 { didSet { pos = clamp(pos, 0, score.total - 0.01); stage.pos = pos } }
+
+    init(score: Score) {
+        self.score = score; stage = Stage(score: score)
+        lights = score.lines.map { _ in 0 }
+        every = !kept.bool(forKey: "playing-now")
+        look = kept.object(forKey: "look").flatMap { $0 as? Int }.flatMap(Look.init) ?? .both
+        depth = min(2, max(0, kept.integer(forKey: "depth")))
+        stage.look = look; stage.every = every
+        sound.interrupted = { [weak self] in self?.stop() }
+        remote()
+    }
+
+    // MARK: playing
+
+    func toggle() { playing ? stop() : { if wide { dive() }; start() }() }
+    func start() {
+        if pos >= score.total - 0.1 { pos = 0 }
+        guard sound.play(from: score.seconds(pos), front: ids(front)) else { say("The sound could not start. Tap to try again.", 5); return }
+        playing = true; stage.on = true; fresh = false; quiet()
+        UIApplication.shared.isIdleTimerDisabled = true
+        card(); surface?.need()
+    }
+    func stop() {
+        guard playing else { return }
+        sound.stop(); playing = false; stage.on = false
+        UIApplication.shared.isIdleTimerDisabled = false
+        card(); surface?.need()
+    }
+    /// Called before every frame.
+    func tick(now: Double, dt: Double) {
+        if playing {
+            let s = sound.heard
+            if s >= score.lastSecond { stop(); pos = score.total } else { pos = score.time(seconds: s) }
+            sound.settle(dt)
+        }
+        regroup()
+    }
+    /// Called after every frame, for the parts that ride along with the music.
+    func drawn(now: Double) {
+        let x = clamp(stage.xAt(pos), 34, max(34, stage.W - 34)); if abs(x - knobX) > 0.2 { knobX = x }
+        guard now - lastSlow > 0.05 || !playing else { return }
+        lastSlow = now
+        let p = pos / score.total; if abs(p - progress) > 0.0004 { progress = p }
+        let bar = score.bar(pos) + 1, i = score.passages.lastIndex { $0.bar <= bar } ?? 0; if i != passage { passage = i }
+        var next = [Float](repeating: 0, count: score.lines.count), most: Float = 0
+        if playing || stage.dragging {
+            for (i, l) in score.lines.enumerated() {
+                let z = seek(l.notes, pos + 0.0101) { $0.at } - 1
+                if z >= 0, l.notes[z].stop > pos { next[i] = ((0.45 + Float(l.notes[z].loud) * 0.7) * 12).rounded() / 12; most = max(most, Float(l.notes[z].loud)) }
+            }
+        }
+        if next != lights { lights = next }
+        let m = playing ? (Double(most) * 20).rounded() / 20 : 0; if m != loud { loud = m }
+        let h = stage.hidden(); if h.above != above { above = h.above }; if h.below != below { below = h.below }
+    }
+
+    // MARK: which players are on the page
+
+    private func ids(_ s: Set<Int>) -> [String] { s.map { score.lines[$0].id } }
+    @ObservationIgnored private var around: [Bool] = []
+    /// Whoever plays in these four bars or the next one. The page changes only where four new bars begin, and someone who has stopped stays for four more.
+    func regroup() {
+        if !held.isEmpty, held.allSatisfy({ stage.shown[$0] }) { return }
+        var want = [Bool](repeating: true, count: score.lines.count)
+        if !wide, !every {
+            if !pins.isEmpty { want = want.indices.map { front.contains($0) || pins.contains($0) } }
+            else {
+                let b = score.bar(pos) & ~3, a = score.bars[b].start, z = score.bars[min(score.bars.count - 1, b + (stage.phone ? 4 : 5))].start + 0.01
+                let keep = score.bars[max(0, b - 4)].start
+                want = score.lines.enumerated().map { i, l in
+                    let since = around.isEmpty || !around[i] ? a : keep
+                    return front.contains(i) || l.notes.contains { $0.at < z && $0.stop > since }
+                }
+                if !want.contains(true) { want = around.isEmpty ? want.indices.map { $0 < 2 } : around }
+                around = want
+            }
+        }
+        if want != stage.shown { stage.shown = want; stage.arrange(); surface?.need() }
+    }
+    private func playersChanged() {
+        stage.every = every; stage.auto = true; around = []
+        if wide { dive() } else { regroup(); stage.arrange(); stage.visit(pos, 0.7, now: CACurrentMediaTime()) }
+        say(every ? "All players: everyone keeps one place. Drag up and down to see them all." : "Playing now: only the players of this moment.", 3.6)
+        surface?.need()
+    }
+    func hold(_ lines: Set<Int>) { guard lines != held else { return }; held = lines; lead() }
+    func pin(_ lines: [Int]) {
+        if lines.allSatisfy(pins.contains) { pins.subtract(lines) } else { pins.formUnion(lines) }
+        lead()
+        let names = pins.sorted().map { score.lines[$0].name }
+        say(names.isEmpty ? "Everyone is equal again." : names.formatted(.list(type: .and)) + " in front. Tap again to put " + (names.count > 1 ? "them" : "it") + " back.", 3.6)
+    }
+    private func lead() { stage.front = front; sound.lean(ids(front)); regroup(); surface?.need() }
+
+    // MARK: going in and out
+
+    func setWide(_ w: Bool) { guard w != wide else { return }; wide = w; stage.wide = w; around = []; regroup(); stage.arrange() }
+    func dive() { stage.auto = true; setWide(false); stage.visit(pos, 1.5, now: CACurrentMediaTime()); surface?.need() }
+    func out() { pins = []; lead(); stage.auto = true; setWide(true); stage.whole(1.3, now: CACurrentMediaTime()); surface?.need() }
+    /// After a pinch: far enough out is the whole piece, far enough in is the page.
+    func pinched() {
+        let sp = stage.cam.sp, lo = stage.least
+        if wide ? sp > lo * 2.4 : sp < lo * 1.5 { setWide(!wide) }
+        if sp <= lo * 1.05 { stage.auto = true }
+        surface?.need()
+    }
+    func seek(_ t: Double, resume: Bool = true) {
+        let was = playing && resume; stop(); pos = t; regroup(); if was { start() }; card(); surface?.need()
+    }
+    func show(_ i: Int, up: Bool) { stage.scroll(to: i, up: up, now: CACurrentMediaTime()); surface?.need() }
+    /// A tap on the music.
+    func tap(x: Double) {
+        if playing { return stop() }
+        let t = stage.timeAt(x)
+        if wide { pos = t; dive() } else if abs(x - stage.xAt(pos)) > 90, !fresh { pos = t; regroup() }
+        start()
+    }
+
+    // MARK: hints
+
+    func say(_ s: String, _ seconds: Double) {
+        hintTurn += 1; let turn = hintTurn; hint = s
+        DispatchQueue.main.asyncAfter(deadline: .now() + seconds) { [weak self] in if self?.hintTurn == turn { self?.hint = "" } }
+    }
+    func quiet() { if !hint.isEmpty { hintTurn += 1; hint = "" } }
+
+    // MARK: the lock screen
+
+    private func remote() {
+        let c = MPRemoteCommandCenter.shared()
+        c.playCommand.addTarget { [weak self] _ in self?.start(); return .success }
+        c.pauseCommand.addTarget { [weak self] _ in self?.stop(); return .success }
+        c.togglePlayPauseCommand.addTarget { [weak self] _ in self?.toggle(); return .success }
+        c.changePlaybackPositionCommand.addTarget { [weak self] e in
+            guard let self, let e = e as? MPChangePlaybackPositionCommandEvent else { return .commandFailed }
+            self.seek(self.score.time(seconds: e.positionTime)); return .success
+        }
+    }
+    private func card() {
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = [
+            MPMediaItemPropertyTitle: "\(score.work): \(score.title)", MPMediaItemPropertyArtist: score.composer,
+            MPMediaItemPropertyPlaybackDuration: score.lastSecond, MPNowPlayingInfoPropertyElapsedPlaybackTime: score.seconds(pos),
+            MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0]
+        MPNowPlayingInfoCenter.default().playbackState = playing ? .playing : .paused
+    }
+}
