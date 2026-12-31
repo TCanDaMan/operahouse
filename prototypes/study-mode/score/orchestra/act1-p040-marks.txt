@@ -67,3 +67,351 @@ words va | 317 ohne Dämpfer
 words vc cb | 317 ohne Dämpfer
 words vc.a vc.b | 321 pizz.
 words vc.a vc.b | 323 Bogen
+slur vn1 | 1:2-2:1.833
+slur fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 | 8:3-9:1
+slur cl3 | 12:3.5-13:2.5 13:3.5-14:2.5 14:3.5-15:2.5 15:3.5-16:2.5 16:3.5-17:2.5 17:3.5-18:2.5 18:3.5-20:2 21:2-22:3
+slur vn1 | 13:1-13:2.5 13:3.5-14:2.5 14:3.5-15:2.5 15:3.5-16:2.5 16:3.5-17:2.5 17:3.5-18:2.5 18:3.5-20:2
+slur vn2 va | 12:3.5-12:3.833
+slur vc | 13:2.5-13:2.875 14:2.5-14:2.875 15:2.5-15:2.875 16:2.5-16:2.875 17:2.5-17:2.875 18:2.5-18:2.875
+slur ob1 | 16:3.5-17:2.5 17:3.5-18:2.5 18:3.5-20:2 21:2-22:3
+slur ob2 ob3 cl1 cl2 | 18:3.5-20:2
+slur cl1 | 21:2-22:3
+slur ob2 cl2 | 22:1-22:3
+slur hn1 hn2 hn3 hn4 | 16:3-17:2 17:3-18:2 18:3-20:2 21:2-22:3
+slur bn1 bn2 bn3 | 14:1-14:3 15:1-15:3 16:1-16:3 17:1-17:3 18:1-18:3
+slur bn1 bn3 | 21:2-22:3
+slur bn2 | 22:1-22:3
+slur hn1 hn2 hn3 hn4 | 23:3-24:3
+slur cl2 cl3 eh | 26:3-28:1 29:1-30:3 31:1-32:2
+slur bn1 | 29:1-32:2
+slur vn1 | 31:2-31:3.5 50:2.5-50:2.833
+slur vc | 32:1.5-32:2
+slur ob1 ob2 cl1 cl2 hn1 hn3 | 52:1-52:3
+words vn2 va vc cb | 1:1 pizz.
+words vn2 va | 2:2 Bogen
+words cl3 vn1 | 16:3.5 più f
+words hn1 hn2 hn3 hn4 vc | 16:3 più f
+words bn1 bn2 bn3 | 17:1 più f
+words bn1 bn2 bn3 | 18:1 più f
+words timp1 | 18:1 cresc.
+words timp1 | 19:1 poco f
+words ob1 ob2 ob3 cl1 cl2 cl3 | 18:3.5 più f
+words hn1 hn2 hn3 hn4 | 18:3 più f
+words vc cb | 20:1 dim.
+words vn2 va | 20:2 pizz.
+words ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 21:2 dim.
+words vn1 | 21:3 dim.
+words timp1 | 21:1 dim.
+words vn2 va | 22:3 dim.
+words timp1 | 23:1 più p
+words vn1 | 23:3 più p
+words vn2 | 23:3 più p, Bogen
+words hn1 hn2 hn3 hn4 | 24:3 dim.
+words va | 24:3 pizz.
+words timp2 | 26:3 gedämpft
+words va | 27:1 mit Dämpfer, Bogen
+words hn1 hn2 hn3 hn4 vn2 | 32:1 cresc.
+words vc | 32:3 cresc.
+words vn1 | 33:1 cresc.
+words ob1 ob2 cl1 cl2 cl3 | 34:1 cresc.
+words va | 34:1 ohne Dämpfer, cresc.
+words hn1 hn2 hn3 hn4 vn2 va | 50:1 cresc.
+words vc | 50:1 Bogen, cresc.
+words vn1 | 50:2.5 Bogen
+words vn1 | 50:3 cresc.
+words cb | 50:3 Bogen
+slur hn1 hn2 | 45:3-47:1
+words vn1 vn2 va vc cb | 42:1 pizz.
+words vn2 va | 47:1 Bogen
+words vc | 47:1 pizz.
+words vn1 vn2 va vc cb | 57:2 dim.
+slur vn2 | 62:1-63:1 71:1-72:1 73:1-76:1 77:1-82:1 84:1-85:3
+slur va | 62:1-66:1 69:1-70:3 71:1-72:1 75:1-76:1 77:1-81:3 82:1-83:1 84:1-85:1
+slur vc | 62:1-66:3 67:1-70:3 71:1-76:3 81:1-83:3 84:1-85:3.75
+slur vn1 | 63:1-68:3 69:1-70:3.5 71:1-73:1 73:1-76:3.5 77:1-77:3
+slur bcl | 67:1-68:3 69:1-70:1
+slur hn1 | 73:1-75:3.5 78:1-78:3.75 81:1-82:1
+slur hn2 | 71:1-72:1 75:1-76:1 77:1-80:1
+slur hn4 | 71:1-76:1 82:1-82:3.5
+slur cl1 | 77:1-80:1
+slur ob1 | 79:1-80:3.75
+slur bn1 | 78:1-80:3 81:1-82:1
+slur eh | 81:1-82:2
+words bcl | 67:1 weich
+words hn2 hn4 | 71:1 weich
+words hn1 | 73:1 weich
+words hn1 | 78:1 weich
+words cl1 | 77:1 weich
+words bn1 | 78:1 weich
+words cb | 77:1 pizz.
+words vc | 78:1 più p
+words vc | 79:1 pizz.
+words ob1 | 79:1 ausdrucksvoll
+words eh | 81:1 ausdrucksvoll
+words vc | 81:1 Bogen
+words cb | 84:1 pizz.
+words vn1 | 86:1 mit Dämpfer
+words vn2 | 87:1 mit Dämpfer
+slur fl1 fl2 fl3 ob1 ob2 ob3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 86:1-87:1 88:1-89:1 94:1-95:1 96:1-97:1
+slur fl1 fl2 fl3 ob1 ob2 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 90:1-91:3.5
+slur ob3 | 90:1-91:1
+slur fl1 ob1 hn1 bn1 | 92:1-93:3
+slur hp | 86:1.5-86:3.75 88:1.5-88:3.75 92:1.5-93:3.75 95:1.5-95:3.75 97:1.5-97:3.75
+slur vn1.a | 86:1-86:1.333 86:2-86:2.333 86:3-86:3.333 88:1-88:1.333 88:2-88:2.333 88:3-88:3.333 90:1-90:1.333 90:2-90:2.333 90:3-90:3.333 91:1-91:1.333 91:2-91:2.333 91:3-91:3.333 94:1-94:1.333 94:2-94:2.333 94:3-94:3.333 96:1-96:1.333 96:2-96:2.333 96:3-96:3.333 98:1-98:1.333 98:2-98:2.333 98:3-98:3.333 99:1-99:1.333 99:2-99:2.333 99:3-99:3.333
+slur vn1.b | 86:1-86:1.333 86:2-86:2.333 86:3-86:3.333 88:1-88:1.333 88:2-88:2.333 88:3-88:3.333 91:1-91:1.333 91:2-91:2.333 91:3-91:3.333 94:1-94:1.333 94:2-94:2.333 94:3-94:3.333 96:1-96:1.333 96:2-96:2.333 96:3-96:3.333 99:1-99:1.333 99:2-99:2.333 99:3-99:3.333 90:2-90:2.333 90:3-90:3.333 98:2-98:2.333 98:3-98:3.333
+slur hn3 | 77:1-80:3.75
+slur fl1 fl2 ob1 ob2 | 98:1-99:3.5
+slur fl3 eh | 98:1-99:3
+slur bn1 bn2 bn3 | 98:1-99:1
+slur hn1 hn3 | 99:1-99:3
+slur hn2 | 99:1-99:3.5
+slur fl1 ob1 | 100:1-101:2
+slur fl2 fl3 ob2 hn1 bn1 | 100:1-101:1
+slur hp | 100:1.5-100:3.75 102:1.5-102:3.75
+slur vn2.a vn2.b | 100:1-100:1.333 100:2-100:2.333 100:3-100:3.333 102:1-102:1.333 102:2-102:2.333 102:3-102:3.333
+slur ob3 cl2 cl3 | 107:1-108:3
+slur cl1 | 107:1-108:3
+slur eh | 108:1-108:3
+slur hn1 hn2 vn1.a | 111:3-115:1
+slur hn3 vn2.a | 111:3-113:3
+slur va.a | 111:3-114:1
+slur hn1 hn2 hn3 | 117:2-120:4
+slur hn4 | 119:1-120:4
+slur vn1 | 117:2-121:1 121:4-122:1
+slur vn1 vn2 va vc | 123:2-124:4
+slur hn1 hn2 hn3 hn4 | 125:2-126:3
+slur vn1 vc | 129:4-130:2
+slur vn2 va | 129:4-130:4
+slur vn1 | 133:4-134:1
+slur vn2 | 133:3-134:1
+slur va vc | 133:2-134:1
+words vn2 | 109:1 ohne Dämpfer
+words vn1 | 112:3 dim.
+words vn2 va vc | 112:1 dim.
+words hn1 hn2 hn3 hn4 | 113:1 dim.
+words hn1 vn1 | 117:2 ausdrucksvoll
+words hn1 vn1 | 118:2 dim.
+words hn2 | 118:3 dim.
+words hn3 vn2 va vc cb | 118:1 dim.
+words hn1 hn2 hn3 hn4 | 125:2 gedämpft
+words vn1 vn2 va vc | 124:2 più p
+words vn1 vn2 va vc | 126:1 pizz.
+words vn1 vn2 va vc | 127:1 Bogen
+words cb | 127:1 pizz.
+words vn1 vn2 va vc | 130:2 più p
+words vn1 | 133:4 cresc.
+words vn2 | 133:3 cresc.
+words va vc | 133:2 cresc.
+slur fl2 fl3 ob2 hn1 hn3 bn1 | 102:1-103:1
+slur fl1 | 103:1-103:2 104:1-104:2 105:1-107:1
+slur ob1 | 103:1-103:2 104:1-104:2 105:1-105:2
+slur hp.a | 103:2-103:2.333 103:3-103:3.333 104:2-104:2.333 104:3-104:3.333 105:2-105:2.333 105:3-105:3.333 106:2-106:2.333 107:2-107:2.333
+words fl1 fl2 fl3 ob1 ob2 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 vn1 | 104:1 dim.
+words hp.a | 104:2 dim.
+words vn2 | 105:1 più p
+words vn1 | 107:1 ohne Dämpfer, cresc.
+words ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 107:1 cresc.
+slur eh hn3 vc | 137:2-139:2
+slur bn1 bn2 | 136:2-138:3
+slur vc | 135:2-136:1 139:3-140:1 144:1-144:3.75
+slur cb | 144:1-144:3.75
+words vn2 va | 135:3 Bogen
+words cb | 135:2 Bogen
+words eh hn3 bn1 va vc | 137:2 dim.
+words bn2 | 137:3 dim.
+words vn2 cb | 137:1 dim.
+words vn1 | 139:3 Bogen
+slur ob1 cl1 | 140:2-143:3
+slur ob2 cl2 hn3 | 140:2-142:2
+slur eh | 140:2-143:2 145:2-146:2
+slur hn1 | 140:2-142:3.5 143:3-144:1.75 144:2-145:3 146:1-146:3.5
+slur hn2 | 140:3-142:3 143:3-144:1.75 144:2-145:3
+slur hn3 | 143:3-144:1.75 145:2-146:1
+slur hn4 | 141:3-142:3
+slur bn3 | 140:1-142:3
+slur vn1 | 140:2-144:1 145:2-145:3 146:1-146:3.5 147:1-150:3.5
+slur ob1 ob2 cl1 cl2 | 145:2-146:2
+slur bn1 | 147:1-148:1
+slur bn2 | 147:1-148:2
+words ob1 ob2 cl1 cl2 eh hn3 hn4 vn1 vn2 va | 140:2 cresc.
+words hn1 | 140:1 cresc.
+words hn2 bn3 vc cb | 140:3 cresc.
+words eh hn2 vn2 | 142:2 dim.
+words ob1 cl1 hn1 vn1 | 142:1.5 dim.
+words hn4 va | 142:3 dim.
+words bn3 vc cb | 142:1 dim.
+words hn1 hn2 hn3 hn4 vn1 va | 144:2 cresc.
+words vn2 vc cb | 144:1 cresc.
+words vn1 | 146:2 dim.
+words hn1 hn2 hn4 vn2 va vc cb | 146:1 dim.
+words bn1 bn2 | 148:1 più p
+slur cb | 151:2-152:1
+slur hn4 | 153:2-154:1
+slur vc | 154:2-155:1
+slur vn1 | 155:2-157:3.5 158:1-160:3.5
+slur va | 157:1-158:3.5 159:1-160:3
+slur vc.a | 163:1-168:1
+slur vc.b | 164:1-168:3
+slur vc.c | 164:1-168:3
+slur vc.d | 167:1-168:1
+words vc.a | 163:1 zart
+words vc.a | 168:1 più p
+slur cb.a cb.b | 169:1-170:1 171:1-172:1
+slur hn1 | 172:1-174:3.5
+slur hn2 | 172:1-174:3
+slur hn3 | 172:1-174:1
+slur vc | 172:2-174:1
+words timp1 | 179:3 gedämpft
+slur ob1 ob2 ob3 | 177:2-177:4
+slur vn1 | 175:2-175:4 176:1-176:1.5 176:2.5-176:3.5 178:2-178:4
+slur vn2 va | 175:1-175:4.5 176:1-176:4 177:1-177:4.5 178:1.5-178:4.5 179:1-179:4.5 180:1-180:4.5 181:1-181:4.5
+slur hn1 hn2 hn3 hn4 | 180:1-180:4
+words ob1 ob2 ob3 | 178:1 dim.
+words vc cb | 179:1 schwer
+slur hn1 hn2 hn3 hn4 | 182:1-182:4 183:1-183:4.5 185:1-185:2 187:1-187:2
+slur vn2 va | 182:1-182:4.5
+slur vc | 183:2-184:1 184:1-184:3.667 185:1-185:3.667 187:3-191:1
+slur ob1 ob2 cl1 cl2 cl3 bn1 bn2 bn3 | 184:1-184:2
+slur ob1 ob2 cl2 cl3 vn1 | 186:1-187:1
+slur vn2 | 187:2-191:3 197:1-199:4
+slur va | 187:3-191:2 196:1-198:1 198:2-200:4
+words hn1 hn2 hn3 hn4 | 185:1 più p
+words vn2 | 184:1 più p
+words ob1 ob2 cl2 cl3 | 186:1 più p
+words cb | 184:1 pizz.
+words vn1 vc cb | 195:2 pizz.
+words vc cb | 197:1 Bogen
+words va | 196:1 zart
+slur vc | 197:1-198:4
+slur vc.b | 199:1-200:4
+words vn2 va vc | 201:3 pizz.
+words vn1 vn2 va vc | 204:1 Bogen
+words cb | 205:4.5 pizz.
+words vn1 vn2 va vc | 206:1.5 pizz.
+slur vn1 | 204:1-204:2.75 204:3-204:3.75 204:4-205:3 210:3-211:3.5 212:1-212:3 213:4-214:2.75 214:3-215:1
+slur vn2 | 204:1-204:2.75 204:3-204:4.75 205:1-205:3 210:3-212:3
+slur va | 204:1-204:2.75 204:3-204:3.75 210:3-212:3
+slur vc | 204:1-204:2.75 204:3-204:3.75 204:4-204:4.75 205:1-205:3 210:3-212:3
+words vn1 vn2 va vc | 208:3.5 Bogen
+words hn1 hn2 hn3 hn4 bn3 | 208:2 cresc.
+words vc | 208:3.5 cresc.
+words vn1 vn2 va | 209:1 cresc.
+words cb | 210:1 Bogen, cresc.
+words vn1 vn2 vc | 211:2 dim.
+words va | 211:3 dim.
+slur vn1 vn2 | 217:2.25-217:4 219:1-219:3
+slur eh bn1 | 217:4-219:1 223:1-224:1
+slur ob1 ob2 cl2 cl3 bn1 bn2 | 219:3-220:1
+slur vn1 | 220:1-221:2.5 221:3-222:4 223:1-223:3 224:1-224:3 226:3-226:4.875
+slur vn2 | 220:1-221:1 221:3-221:4.75 223:1-223:3 224:1-224:3
+slur va | 220:1-221:1 221:3-222:1 223:1-223:3 224:1-224:3
+slur vc | 220:1-221:1 221:3-222:3 224:4-225:1
+slur cb | 224:4-224:4.667
+slur ob1 ob2 cl1 cl2 | 225:2-225:4.75 226:1-226:3
+words va | 217:4 pizz.
+words ob1 ob2 eh cl2 cl3 bn1 bn2 | 219:3 dim.
+words va | 220:1 Bogen
+words cb | 223:1 pizz.
+words vn2 va | 225:2 pizz.
+words ob1 ob2 cl1 cl2 vn1 | 226:3 dim.
+words bn1 bn2 bn3 | 227:4 ten.
+words bn1 bn2 bn3 | 228:4 ten.
+words vn2 va | 227:1 Bogen
+slur vn1 | 227:4-227:4.875 231:4.5-231:4.875 237:3-237:3.75 237:4.5-237:4.875 238:3-238:3.75 238:4.5-238:4.875 248:4.5-249:1
+slur tb2 tb3 | 232:4-232:4.75 244:1-245:1
+words timp1 | 232:1 poco cresc.
+words vn1 vn2 va vc | 232:1.75 cresc.
+words vn1 vn2 va | 233:2 pizz.
+words vn1 vn2 va | 233:4 Bogen
+words cb | 233:1 pizz.
+words vn1 vn2 va vc | 235:3 cresc.
+words hn1 hn2 hn3 hn4 bn1 bn2 | 237:4 ten.
+slur vn2 | 237:3-237:3.75 238:3-238:3.75
+slur va | 237:3-237:3.75 237:4.75-237:4.875 238:3-238:3.75
+slur vc | 237:4.5-237:4.875 238:4.5-238:4.833
+words ob2 ob3 cl2 cl3 bn1 bn2 | 244:2.75 cresc.
+words vn1 vn2 va vc cb | 244:1.75 cresc.
+slur vc cb | 248:1-248:2.875
+slur vn1 | 249:3-249:3.5 250:3-250:3.5 251:1-252:1 258:1.5-258:2 259:1-259:1.75 261:2-261:4.75 262:1-262:2.75 264:1-264:1.5
+slur vn2 | 251:1-252:1 253:4.5-255:1 256:1-258:1 261:2-261:4.75 262:1-262:2.75 264:1-264:1.5
+slur va.a va.b | 249:3-249:4 250:3-250:4
+slur vc | 249:3-249:3.5 250:3-250:3.5 251:1-252:1 258:1.5-258:2 259:1-259:1.75 263:1.5-263:2 264:1-264:1.5 274:2.5-274:3
+slur cb | 259:1-259:1.75 276:1-276:4
+slur bn1 | 253:1-255:1
+slur bn2 | 254:1-255:1
+slur va | 254:1-255:1
+slur ob1 ob2 cl1 cl2 hn1 hn2 bn1 bn2 | 259:3-260:1
+slur ob1 eh cl1 cl2 hn2 hn4 bn1 bn2 | 264:3-265:3
+slur vn1 vn2 vc | 266:1.25-266:1.75 266:2-266:2.75 266:3-266:3.75 266:4-266:4.75
+slur va | 266:2-266:2.75 266:3-266:3.75 266:4-266:4.75
+slur bn2 bn3 | 274:3-278:1
+slur bcl | 277:1-281:2
+slur cl1 | 281:4.5-283:3
+slur tb1 tb2 tb3 | 281:1-283:1
+slur tb2 tb3 tu | 284:1-286:1
+slur hn1 | 283:4.5-286:1
+slur vn1 vn2 va | 286:1-286:2.5
+slur cl2 cl3 hn1 hn2 | 287:1.5-287:3
+words vn1 vn2 va vc | 252:1 più p
+words vc | 249:1 Bogen
+words vn1 vn2 va vc | 266:1 Bogen
+words fl1 fl2 fl3 ob1 ob2 ob3 | 267:1 zu 3
+words vn1 vn2 va | 273:3 dim.
+words cb | 274:3 geth.
+words bn2 bn3 cb vc | 277:1 dim.
+words vc | 279:1 più p
+slur fl1 ob1 ob2 | 292:2-292:2.5 292:3-292:3.5 292:4-292:4.5
+slur cl1 cl2 | 290:4-290:4.5 291:2-291:2.5 291:4-291:4.5
+slur cl2 | 292:3-292:4.5
+slur hn4 | 292:2-292:3
+slur vn1 | 290:3-290:3.75 290:4-290:4.5 291:1-291:1.75 291:2-291:2.5 291:3-291:3.75 291:4-291:4.5 292:1-292:1.75 292:2-292:2.5 292:3-292:3.5 292:4-292:4.5 293:1-293:4.833 294:1-294:4.833
+slur vn2 | 290:3-290:3.75
+slur vc | 290:1-290:3 291:1.5-291:2 291:3.5-291:4 292:1.5-292:2 292:2.5-292:3
+slur fl1 | 293:1-294:1
+slur cl1 cl2 | 295:1-295:4.833 296:1-296:4.5 297:1-297:4.5 298:1-299:4
+words fl1 ob1 ob2 hn3 hn4 bn1 | 292:2 cresc.
+words cl1 cl2 | 291:2 cresc.
+words bn2 bn3 vn1 vn2 va | 290:3 cresc.
+words vc | 291:1.5 cresc.
+words cl1 cl2 | 295:1 dim.
+words cl1 cl2 | 297:1 più p
+slur ob1 | 298:1-299:4 300:1-302:4
+slur bn1 | 299:1-300:4
+slur hn1 hn2 | 302:1-302:4.5
+slur hn1 | 303:1-304:1
+slur vn1 | 300:1-302:2
+slur vn2 va | 300:1-304:1
+words vn2 va vc | 304:1 più p
+slur cl2 cl3 | 304:1-306:1
+slur cl3 | 307:1-309:1 310:1-311:1 312:1-313:1 314:1-315:1
+slur bn1 bn2 | 306:1-309:1 312:1-313:1
+slur bn1 | 310:1-311:1
+slur bcl | 307:1-309:1 310:1-311:1 312:1-315:1
+slur va | 308:1-309:4.5 310:1-311:4.5 314:1-314:4.5 318:1-318:4.75
+slur vc | 312:1-313:4.5 315:1-316:4.5
+slur bn2 | 314:1-315:3
+words cl3 bn1 bn2 bcl va | 310:1 più p
+words cl3 bn1 bn2 bcl | 312:1 immer pp
+words cl3 bn1 bn2 bcl vn2 | 316:3 cresc.
+words vc | 316:4 cresc.
+slur vn1 | 317:2-318:1
+slur bn1 bn3 | 319:1-321:1
+slur cl3 | 321:1-321:4.5 323:1-324:3 326:1-327:1 329:1-329:4.5
+words va | 318:1 dim.
+words bn1 bn2 bn3 va vc | 319:1 dim.
+slur bcl | 323:1-324:4.5 325:1-326:1 327:1-328:4.5
+slur bn1 | 324:1-326:1
+slur bn3 | 325:1-326:1 326:1-327:1 328:1-329:4
+slur cbn | 324:1-326:1 326:1-327:1 328:1-329:4
+slur bn1 bn2 | 326:1-327:1
+slur tb1 tb2 tu | 323:1-324:1
+words tb1 tb2 tb3 tu va | 323:3 cresc.
+words bcl va | 324:3 dim.
+words bn1 bn2 bn3 cbn | 325:1 dim.
+words cl3 | 326:1 dim.
+words va | 327:1 più p
+words bn1 bn2 bn3 cbn | 328:1 più p
+words cl3 | 329:1 più p
+words bcl | 330:1 più p
+slur vc | 286:1-286:2.5 289:4.5-289:4.875
+slur bcl | 330:1-330:3
