@@ -27,5 +27,5 @@ def pan(y,p):
 dB=lambda g:10**(g/20)
 def lufs(y):
     e=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','ebur128','-f','null','-'],input=y.astype(np.float32).tobytes(),capture_output=True).stderr.decode(); return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1])
-DEPTH=dict(tp=-5,tb=-5,tu=-5,hn=-4,timp=-4,fl=-6.5,ob=-6.5,eh=-6.5,cl=-6.5,bn=-6.5,cbn=-6.5)   # how much hall each family gets; strings sit nearest
+DEPTH={k:v['hall'] for k,v in P.TEMPLATE['families'].items()}   # how much hall each family gets; strings sit nearest
 fam=lambda p:p.rstrip('0123456789') if p[:2]!='vn' else p

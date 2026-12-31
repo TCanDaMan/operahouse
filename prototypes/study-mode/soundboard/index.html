@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Parsifal soundboard</title>
-<meta name="claude:search" content="A soundboard for comparing instruments playing the same bars of Wagner's Parsifal prelude. Pick horns, trumpets, trombones or all the brass, tap one of three drawn brass bells to switch sound without losing your place, hear it alone or with the whole orchestra, and mark a favorite. Deep red theatre look, like a listening test or A/B player.">
+<meta name="claude:search" content="A soundboard for comparing instruments playing the same bars of Wagner's Parsifal prelude. Pick strings, woodwinds, horns, trumpets or trombones, tap one of three drawn instruments to switch sound without losing your place, hear it alone or with the whole orchestra, and mark a favorite. Deep red theatre look, like a listening test or A/B player.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600;700&display=swap">
 <style>
 :root{--bg:#7a1020;--deep:#560713;--ink:#fff3ea;--soft:#f3c4b8;--gold:#ffc83d;--on:#3a040c}
@@ -12,6 +12,7 @@ p{margin:0;color:var(--soft)}
 button{font:600 16px/1.2 Figtree,system-ui,sans-serif;color:inherit;background:none;border:0;min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--deep);border-radius:14px;padding:4px;margin-top:16px}
+.row.many{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}
 .row button{border-radius:11px;padding:8px 4px;color:var(--soft);font-size:15px}
 .row button[aria-pressed=true]{background:var(--ink);color:var(--on)}
 #what{margin-top:16px;min-height:3em}
@@ -20,8 +21,11 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 .bell svg{width:100%;height:auto;display:block;overflow:visible}
 .bell b{display:block;font-size:16px;margin-top:8px}
 .bell i{display:block;font-style:normal;font-weight:400;font-size:13.5px;line-height:1.35;color:var(--soft)}
-.bell circle{fill:var(--deep);transition:fill .2s}.bell .r2{fill:#8f2334}.bell .r3{fill:#a83a3f}.bell .r4{fill:#3a040c}
+.bell .r1{fill:var(--deep)}.bell svg *{transition:fill .2s}.bell .r2{fill:#8f2334}.bell .r3{fill:#a83a3f}.bell .r4{fill:#3a040c}
 .bell[aria-pressed=true] .r1{fill:var(--gold)}.bell[aria-pressed=true] .r2{fill:#f0a92a}.bell[aria-pressed=true] .r3{fill:#cc7a1c}
+.bell .hole{fill:var(--bg)!important}.bell .line{fill:none;stroke:#3a040c;stroke-width:4;stroke-linecap:round}
+.bell em[hidden]{display:none!important}.bells{align-items:start!important}
+.bell em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;color:var(--on);background:var(--soft);border-radius:8px;padding:2px 8px;margin-top:6px}
 .bell .ring{fill:none;stroke:var(--gold);stroke-width:2;opacity:0}
 @keyframes out{from{r:88px;opacity:.8}to{r:112px;opacity:0}}
 .playing .bell[aria-pressed=true] .ring{animation:out 1.6s ease-out infinite}
@@ -36,9 +40,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 #msg{min-height:1.5em;margin-top:6px;font-size:15px}
 @media(min-width:700px){h1{font-size:46px}#bells{gap:28px}main{padding-top:36px}}
 </style></head><body><main>
-<h1>Which brass sounds real?</h1>
-<p>Tap a bell while it plays. The music keeps its place and only the instrument changes.</p>
-<div class="row" id="groups" role="group" aria-label="Instruments"></div>
+<h1>Which one sounds real?</h1>
+<p>Tap an instrument while it plays. The music keeps its place and only the instrument changes.</p>
+<div class="row many" id="groups" role="group" aria-label="Instruments"></div>
 <p id="what" aria-live="polite"></p>
 <div id="bells" role="group" aria-label="Sounds"></div>
 <div id="bar"><button id="play" aria-label="Play"></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Place in the passage"></div>
@@ -49,22 +53,28 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 </main><script>{
 const $=i=>document.getElementById(i);
 const GROUPS={
- horns:{name:'Horns',what:'Bars 66 to 68. Four horns drive the climb toward the big brass statement.',o:[['One player each','What you heard'],['Horn section','Logic’s orchestral horns'],['Both together','A soloist inside the section']]},
- trumpets:{name:'Trumpets',what:'Bars 9 to 12. The trumpet sings the opening tune over shimmering strings.',o:[['Studio trumpet','What you heard'],['Trumpet section','Logic’s orchestral trumpets'],['Both together','A soloist inside the section']]},
- trombones:{name:'Trombones',what:'Bars 50 to 54. The big swell.',o:[['Studio trombones','What you heard'],['Trombone section','Logic’s orchestral trombones'],['Both together','A soloist inside the section']]},
- brass:{name:'All brass',what:'Bars 45 to 49. The Faith theme, passed from trumpets and horns to everyone.',o:[['As you heard it','Studio brass and solo horns'],['Sections','Logic’s orchestral brass'],['Both together','Soloists inside the sections']]}};
+ softstrings:{name:'Soft strings',kind:'violin',rec:2,what:'Bars 1 to 4. Violins and cellos sing the opening tune with no harmony under it.',o:[['Studio strings','What you heard'],['Orchestra strings','Bigger, warmer sections'],['Both together','Joined notes and a big section']]},
+ fullstrings:{name:'Full strings',kind:'violin',rec:2,what:'Bars 68 to 71. The whole string section digs in.',o:[['Studio strings','What you heard'],['Orchestra strings','Bigger, warmer sections'],['Both together','Joined notes and a big section']]},
+ winds:{name:'Woodwinds',kind:'pipe',rec:0,what:'Bars 73 to 76. Flutes and clarinets answer softly. Oboes and bassoons only come one way in Logic.',o:[['One player each','What you heard'],['Whole sections','Several players on each line'],['Both together','A soloist inside the section']]},
+ horns:{name:'Horns',kind:'bell',what:'Bars 66 to 68. You picked one player each.',o:[['One player each','Your pick'],['Horn section','Logic’s orchestral horns'],['Both together','A soloist inside the section']]},
+ trumpets:{name:'Trumpets',kind:'bell',what:'Bars 9 to 12. You picked the section.',o:[['Studio trumpet','The jazzy one'],['Trumpet section','Your pick'],['Both together','A soloist inside the section']]},
+ trombones:{name:'Trombones',kind:'bell',what:'Bars 50 to 54. You picked the section.',o:[['Studio trombones','The jazzy one'],['Trombone section','Your pick'],['Both together','A soloist inside the section']]}};
+const ART={
+ bell:'<circle class="ring" cx="100" cy="100" r="88"/><circle class="r1" cx="100" cy="100" r="88"/><circle class="r2" cx="100" cy="100" r="66"/><circle class="r3" cx="100" cy="100" r="44"/><circle class="r4" cx="100" cy="100" r="20"/>',
+ violin:'<circle class="ring" cx="100" cy="100" r="88"/><path class="r1" d="M100 14C70 14 50 30 50 54C50 70 60 76 62 88C63 98 52 104 44 118C30 146 46 186 100 186C154 186 170 146 156 118C148 104 137 98 138 88C140 76 150 70 150 54C150 30 130 14 100 14Z"/><path class="r4" d="M92 4h16l4 104H88Z"/><path class="line" d="M72 100C62 104 82 132 70 138M128 100C138 104 118 132 130 138"/><path class="r2" d="M82 118h36l-4 10H86Z"/><path class="r4" d="M90 140h20l-5 40H95Z"/>',
+ pipe:'<circle class="ring" cx="100" cy="100" r="88"/><path class="r1" d="M86 12h28v126c0 14 12 24 16 46H70c4-22 16-32 16-46Z"/><path class="r2" d="M82 40h36v8H82zM82 84h36v8H82zM82 128h36v8H82z"/><circle class="r4" cx="100" cy="62" r="7"/><circle class="r4" cx="100" cy="74" r="0"/><circle class="r4" cx="100" cy="104" r="7"/><circle class="r4" cx="100" cy="118" r="5"/>'};
 const O=['now','section','blend'],M={solo:'On their own',all:'With the orchestra'};
-let g='horns',o='now',m='solo',ctx,master,nodes=null,buf={},pos=0,t0=0,playing=false,busy=0,picks={};
-try{picks=JSON.parse(localStorage.getItem('brass-picks'))||{}}catch{}
+let g='softstrings',o='now',m='solo',ctx,master,nodes=null,buf={},pos=0,t0=0,playing=false,busy=0,picks={horns:'now',trumpets:'section',trombones:'section'};
+try{picks={...picks,...JSON.parse(localStorage.getItem('sound-picks'))}}catch{}
 const keep=new Audio('clips/silence.mp3');keep.loop=true;
 const PLAY='<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>';
 $('groups').innerHTML=Object.entries(GROUPS).map(([k,v])=>`<button data-g="${k}">${v.name}</button>`).join('');
 $('modes').innerHTML=Object.entries(M).map(([k,v])=>`<button data-m="${k}">${v}</button>`).join('');
-$('bells').innerHTML=O.map(k=>`<button class="bell" data-o="${k}"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring" cx="100" cy="100" r="88"/><circle class="r1" cx="100" cy="100" r="88"/><circle class="r2" cx="100" cy="100" r="66"/><circle class="r3" cx="100" cy="100" r="44"/><circle class="r4" cx="100" cy="100" r="20"/></svg><b></b><i></i></button>`).join('');
+$('bells').innerHTML=O.map(k=>`<button class="bell" data-o="${k}"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b></b><i></i><em hidden>My suggestion</em></button>`).join('');
 function draw(){
  document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));
  document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
- document.querySelectorAll('.bell').forEach((b,i)=>{b.setAttribute('aria-pressed',b.dataset.o===o);b.querySelector('b').textContent=GROUPS[g].o[i][0];b.querySelector('i').textContent=GROUPS[g].o[i][1]});
+ document.querySelectorAll('.bell').forEach((b,i)=>{b.setAttribute('aria-pressed',b.dataset.o===o);const v=b.querySelector('svg');if(v.dataset.k!==GROUPS[g].kind){v.dataset.k=GROUPS[g].kind;v.innerHTML=ART[GROUPS[g].kind]}b.querySelector('em').hidden=GROUPS[g].rec!==i;b.querySelector('b').textContent=GROUPS[g].o[i][0];b.querySelector('i').textContent=GROUPS[g].o[i][1]});
  $('what').textContent=GROUPS[g].what;$('play').innerHTML=playing?PAUSE:PLAY;$('play').setAttribute('aria-label',playing?'Pause':'Play');
  document.body.classList.toggle('playing',playing);
  const mine=picks[g]===o;$('fav').setAttribute('aria-pressed',mine);$('fav').textContent=mine?'Your favorite here':'Make this my favorite';
@@ -96,7 +106,7 @@ document.addEventListener('click',e=>{
  else if(d.m){m=d.m;swap()}
  else if(d.g){if(d.g!==g){const was=playing;halt();playing=false;pos=0;g=d.g;draw();if(was){wake();start()}else busy++}}
  else if(b.id==='play'){wake();if(playing){pos=place();halt();playing=false;busy++;keep.pause();draw()}else start()}
- else if(b.id==='fav'){picks[g]===o?delete picks[g]:picks[g]=o;try{localStorage.setItem('brass-picks',JSON.stringify(picks))}catch{}draw()}
+ else if(b.id==='fav'){picks[g]===o?delete picks[g]:picks[g]=o;try{localStorage.setItem('sound-picks',JSON.stringify(picks))}catch{}draw()}
  if(!playing&&(d.o||b.id==='play'))draw();
 });
 let drag=false;const L=()=>nodes?.len||20;

@@ -164,21 +164,6 @@ def midi():
             s=[n for n in mine if mark in n['marks']]
             if s: tr.append((f'{name} ({label})',track(s,(p,''),gm,ch)))
     write(HERE+'/midi/parsifal-prelude-orchestra.mid',tr)
-    best={}
-    for n in snd:
-        if n['part']=='timp': continue
-        k=(n['midi'],n['t']); 
-        if k not in best or best[k]['sus']<n['sus']: best[k]=n
-    write(HERE+'/midi/parsifal-prelude-piano.mid',[('Grand piano',piano(best.values()))])
+    # the piano version is Rubinstein's own two-hand score: pianoscore.py
     print(len(tr),'tracks')
-def piano(sel):
-    ev=[(F(0),mido.Message('program_change',program=0))]; by={}
-    for n in sel: by.setdefault(n['midi'],[]).append(n)
-    for m,l in by.items():
-        l.sort(key=lambda n:n['t'])
-        for i,n in enumerate(l):
-            e=n['t']+n['sus']
-            if i+1<len(l): e=min(e,l[i+1]['t']-F(1,48))
-            v=round(24+80*level((n['part'],n['div']),n['t'])); ev+=[(n['t'],mido.Message('note_on',note=m,velocity=v)),(max(e,n['t']+F(1,24)),mido.Message('note_off',note=m))]
-    return ev
 if __name__=='__main__': main()

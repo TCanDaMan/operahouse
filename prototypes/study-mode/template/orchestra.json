@@ -1,0 +1,240 @@
+{
+ "about": "Our orchestra: one entry per family. Change 'sound' to now, section or blend to swap players. seat: 0 left, 64 middle, 127 right. hall: dB sent to the hall. gain: dB on the exported line. match: dB that levels the section with the studio players when blended.",
+ "tremolo_and_pizzicato": "always Studio Strings",
+ "players_sit_apart": 3,
+ "families": {
+  "fl": {
+   "name": "Flutes",
+   "sound": "now",
+   "patches": {
+    "now": "Flute Solo",
+    "section": "Flutes"
+   },
+   "players": 3,
+   "picked": "Tyler",
+   "seat": 57,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "ob": {
+   "name": "Oboes",
+   "sound": "now",
+   "patches": {
+    "now": "Oboe"
+   },
+   "players": 3,
+   "picked": "only choice",
+   "seat": 71,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "eh": {
+   "name": "English horn",
+   "sound": "now",
+   "patches": {
+    "now": "English Horn"
+   },
+   "players": 1,
+   "picked": "only choice",
+   "seat": 77,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "cl": {
+   "name": "Clarinets",
+   "sound": "now",
+   "patches": {
+    "now": "Clarinet Solo",
+    "section": "Clarinets"
+   },
+   "players": 3,
+   "picked": "Tyler",
+   "seat": 51,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "bn": {
+   "name": "Bassoons",
+   "sound": "now",
+   "patches": {
+    "now": "Bassoon Solo"
+   },
+   "players": 3,
+   "picked": "only choice",
+   "seat": 76,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "cbn": {
+   "name": "Contrabassoon",
+   "sound": "now",
+   "patches": {
+    "now": "Bassoon Solo"
+   },
+   "players": 1,
+   "picked": "only choice",
+   "seat": 84,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)",
+   "note": "silent under B0 in Logic; low_bassoon() in fullmix.py makes those notes"
+  },
+  "hn": {
+   "name": "Horns",
+   "sound": "now",
+   "patches": {
+    "now": "French Horn Solo",
+    "section": "French Horns"
+   },
+   "players": 4,
+   "picked": "Tyler",
+   "seat": 40,
+   "hall": -4,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "tp": {
+   "name": "Trumpets",
+   "sound": "section",
+   "patches": {
+    "now": "Studio Trumpet 1-3",
+    "section": "Trumpets"
+   },
+   "players": 3,
+   "picked": "Tyler",
+   "seat": 82,
+   "hall": -5,
+   "gain": -3.5,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "tb": {
+   "name": "Trombones",
+   "sound": "section",
+   "patches": {
+    "now": "Studio Trombone 1-2, Studio Bass Trombone",
+    "section": "Trombones"
+   },
+   "players": 3,
+   "picked": "Tyler",
+   "seat": 90,
+   "hall": -5,
+   "gain": 6,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "tu": {
+   "name": "Tuba",
+   "sound": "now",
+   "patches": {
+    "now": "Tuba"
+   },
+   "players": 1,
+   "picked": "only choice",
+   "seat": 97,
+   "hall": -5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0 (it picks the playing style)"
+  },
+  "timp": {
+   "name": "Timpani",
+   "sound": "section",
+   "patches": {
+    "section": "Timpani"
+   },
+   "players": 1,
+   "picked": "only choice",
+   "seat": 50,
+   "hall": -4,
+   "gain": -3,
+   "control": "CC11 fixed at 110, touch is loudness; rolls are written as about 13 strokes a second"
+  },
+  "vn1": {
+   "name": "Violins 1",
+   "sound": "blend",
+   "patches": {
+    "now": "Studio Violins 1",
+    "section": "Violins 1"
+   },
+   "players": 1,
+   "match": -3.9,
+   "picked": "Tyler",
+   "seat": 32,
+   "hall": -8,
+   "gain": 0,
+   "control": "Dynamics via Ctrl on, Monophonic on for single lines, CC1 is loudness and tone",
+   "control_section": "touch (92-118) picks tone and bite; CC11 is loudness; CC1 stays at 0"
+  },
+  "vn2": {
+   "name": "Violins 2",
+   "sound": "blend",
+   "patches": {
+    "now": "Studio Violins 2",
+    "section": "Violins 2"
+   },
+   "players": 1,
+   "match": -1.3,
+   "picked": "Tyler",
+   "seat": 47,
+   "hall": -8,
+   "gain": 0,
+   "control": "Dynamics via Ctrl on, Monophonic on for single lines, CC1 is loudness and tone",
+   "control_section": "touch (92-118) picks tone and bite; CC11 is loudness; CC1 stays at 0"
+  },
+  "va": {
+   "name": "Violas",
+   "sound": "blend",
+   "patches": {
+    "now": "Studio Violas",
+    "section": "Violas"
+   },
+   "players": 1,
+   "match": 0.4,
+   "picked": "Tyler",
+   "seat": 78,
+   "hall": -8,
+   "gain": 0,
+   "control": "Dynamics via Ctrl on, Monophonic on for single lines, CC1 is loudness and tone",
+   "control_section": "touch (92-118) picks tone and bite; CC11 is loudness; CC1 stays at 0"
+  },
+  "vc": {
+   "name": "Cellos",
+   "sound": "blend",
+   "patches": {
+    "now": "Studio Cellos",
+    "section": "Cellos"
+   },
+   "players": 1,
+   "match": 2.5,
+   "picked": "Tyler",
+   "seat": 88,
+   "hall": -8,
+   "gain": 0,
+   "control": "Dynamics via Ctrl on, Monophonic on for single lines, CC1 is loudness and tone",
+   "control_section": "touch (92-118) picks tone and bite; CC11 is loudness; CC1 stays at 0"
+  },
+  "cb": {
+   "name": "Basses",
+   "sound": "blend",
+   "patches": {
+    "now": "Studio Basses",
+    "section": "Basses"
+   },
+   "players": 1,
+   "match": -1.5,
+   "picked": "Tyler",
+   "seat": 98,
+   "hall": -8,
+   "gain": 0,
+   "control": "Dynamics via Ctrl on, Monophonic on for single lines, CC1 is loudness and tone",
+   "control_section": "touch (92-118) picks tone and bite; CC11 is loudness; CC1 stays at 0"
+  }
+ },
+ "master": {
+  "lufs": -18,
+  "peak": 0.89
+ }
+}

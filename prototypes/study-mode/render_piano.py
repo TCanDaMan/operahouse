@@ -1,4 +1,4 @@
-"""midi/passages/*-piano.mid -> mp3, with the Salamander grand (Alexander Holm, CC BY 3.0).  python3 render_piano.py out.mp3"""
+"""a piano .mid -> mp3, with the Salamander grand (Alexander Holm, CC BY 3.0).  python3 render_piano.py midi/parsifal-prelude-piano.mid out.mp3"""
 import subprocess, sys, glob, re, numpy as np, mido
 SR=44100; HERE=__file__.rsplit('/',1)[0] if '/' in __file__ else '.'
 PC=dict(C=0,Ds=3,Fs=6,A=9)
@@ -32,8 +32,8 @@ def render(fn):
     g=np.random.default_rng(1); L=int(2.2*SR); tt=np.arange(L)/SR; ir=g.normal(size=(L,2))*np.exp(-tt/.36)[:,None]; ir[:int(.022*SR)]=0
     F=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(F/3200)**2)[:,None],L,axis=0); ir/=np.sqrt((ir**2).sum(0))
     M=len(y)+L; w=np.fft.irfft(np.fft.rfft(y,M,axis=0)*np.fft.rfft(ir,M,axis=0),M,axis=0); y=np.vstack([y,np.zeros((L,2))]); return y+.22*w
+def norm(y): end=np.nonzero(np.abs(y).max(1)>1e-4*np.abs(y).max())[0][-1]; y=y[:end]; y=y*(.89/np.abs(y).max()); f=int(1.5*SR); y[-f:]*=np.linspace(1,0,f)[:,None]; return y
 if __name__=='__main__':
-    parts=[render(f'{HERE}/midi/passages/parsifal-{p}-piano.mid') for p in('opening','swell')]
-    y=np.vstack([parts[0][:int(33*SR)],np.zeros((SR,2)),parts[1]]); end=np.nonzero(np.abs(y).max(1)>1e-4*np.abs(y).max())[0][-1]; y=y[:end]; y*=.84/np.abs(y).max(); f=int(.8*SR); y[-f:]*=np.linspace(1,0,f)[:,None]
-    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','224k','-metadata','title=Parsifal Prelude, Rubinstein piano version (test)','-metadata','comment=Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0',sys.argv[1]],input=y.astype(np.float32).tobytes(),check=True)
-    db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9); print('length',round(len(y)/SR,1),'peak',round(float(np.abs(y).max()),2),'loudness per 3 s',[round(float(db(y[i:i+3*SR])),0) for i in range(0,len(y)-SR,3*SR)])
+    y=norm(render(sys.argv[1]))
+    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title=Parsifal Prelude, piano version by Joseph Rubinstein (1882)','-metadata','comment=Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0. Bars 111-116 (concert ending) are our own reduction.',sys.argv[2]],input=y.astype(np.float32).tobytes(),check=True)
+    db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9); print('length',round(len(y)/SR,1),'peak',round(float(np.abs(y).max()),2),'loudness per 10 s',[int(db(y[i:i+10*SR])) for i in range(0,len(y)-SR,10*SR)])

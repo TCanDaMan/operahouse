@@ -1,0 +1,39 @@
+{
+ "about": "Balance moves that belong to this piece only: [bar, dB], joined by straight lines.",
+ "ride": {
+  "tp": [
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    14,
+    6
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    28,
+    6
+   ],
+   [
+    34,
+    6
+   ],
+   [
+    35,
+    0
+   ]
+  ]
+ }
+}

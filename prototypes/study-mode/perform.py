@@ -5,9 +5,10 @@ who are not exactly together, sitting left to right (CC10).
 Tracks come out in the order of the Logic project "Parsifal Prelude Shaped v1". Two kinds of instrument:
   Studio Strings and Studio Horns: "Dynamics via Ctrl" on, so CC1 is loudness and tone; CC11 only trims.
   Jam Pack winds, horns, tuba, timpani: CC11 is loudness. There the mod wheel CHOOSES THE PLAYING STYLE
-  (staccato from 64 up), so CC1 must stay at 0; the timpani roll is CC1 = 60."""
+  (staccato from 64 up), so CC1 must stay at 0. Timpani rolls are written out stroke by stroke."""
 import bisect, math, os, random, sys
-import mido, build as B
+import json, mido, build as B
+HERE=os.path.dirname(os.path.abspath(__file__)); TEMPLATE=json.load(open(HERE+'/template/orchestra.json'))
 PASSAGES={'opening':(1,5),'swell':(50,55),'whole':(1,116)}
 PPQ=960; STEP=1/16
 smooth=lambda x:x*x*(3-2*x)
@@ -43,7 +44,7 @@ SECTION={'vn1','vn2','va','vc','cb'}
 # seconds each group speaks early (-) or late (+): basses and low winds speak slowly, so they start a hair sooner
 SPEAK=dict(cb=-.018,vc=-.010,cbn=-.018,tu=-.015,bn1=-.004,bn2=-.004,bn3=-.004,timp=.004)
 STUDIO={'tp1','tp2','tp3','tb1','tb2','tb3','vn1','vn2','va','vc','cb'}
-SEAT=dict(fl=57,ob=71,eh=77,cl=51,bn=76,cbn=84,hn=40,tp=82,tb=90,tu=97,timp=50,vn1=32,vn2=47,va=78,vc=88,cb=98)   # 64 is the middle
+SEAT={k:v['seat'] for k,v in TEMPLATE['families'].items()}   # 64 is the middle; the numbers live in template/orchestra.json
 seat=lambda p:SEAT.get(p) or SEAT[p[:-1]]+dict(zip('1234',(0,3,6,9)))[p[-1]]
 def split_chords():
     """single-line tracks can join their notes, so the lower notes of a chord move to the divided track"""
@@ -124,7 +125,7 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 if studio: c1=round(8+119*v); c11=round(74+53*v)
                 else:
                     c11=round(26+101*v**.85); c1=0
-                    if p=='timp': c1=60 if any('tr' in n['marks'] and float(n['t'])-.13<=q<float(n['t']+n['sus'])-.02 for n in ns) else 0
+                    if p=='timp': c11=110                                                 # a drum's loudness is in the strokes
                 if (c11,c1)!=prev:
                     x=max(0,q-lo); ev+=[(x,mido.Message('control_change',control=11,value=c11,channel=ch)),(x,mido.Message('control_change',control=1,value=c1,channel=ch))]; prev=(c11,c1)
                 q+=STEP
@@ -143,7 +144,14 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 else: off=e-lo+rnd.uniform(-.02,.03)*r                        # before a rest or the end
                 s=inside(t); mid=s is not None and t>s[0]+1e-6
                 v=34+82*loud(t)-(9 if mid else 0)+(12 if '^' in n['marks'] else 0)+rnd.gauss(0,2.5)
+                if p in SECTION and not studio: L=loud(t); v=(92+26*min(1,max(0,(L-.35)/.3)) if e-t>r else 112)+rnd.gauss(0,2)   # orchestral strings: touch picks the tone layer and the bite, CC11 the loudness
                 on=max(0,on); off=max(off,on+.04)
+                if p=='timp' and 'tr' in n['marks']:                          # a roll is two sticks, about 13 strokes a second
+                    x,i=on,0
+                    while x<off-.03*r:
+                        g=30+88*loud(min(lo+x,e-.01))**.9-(5 if i%2 else 0)+(5 if i==0 else 0)+rnd.gauss(0,2.5)
+                        ev+=[(x,mido.Message('note_on',note=n['midi'],velocity=max(14,min(122,round(g))),channel=ch)),(x+.045*r,mido.Message('note_off',note=n['midi'],channel=ch))]; x+=r/13*(1+rnd.gauss(0,.06)); i+=1
+                    continue
                 ev+=[(on,mido.Message('note_on',note=n['midi'],velocity=max(12,min(127,round(v))),channel=ch)),(off,mido.Message('note_off',note=n['midi'],channel=ch))]
             tracks.append((label+(' (divided)' if div else '')+(f' ({how})' if how else ''),[(0,mido.Message('program_change',program={'tremolo':44,'pizzicato':45}.get(how,gm),channel=ch))]+ev)); stats.append((label,len(ns)))
     assert not groups,groups.keys()
