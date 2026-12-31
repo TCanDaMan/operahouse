@@ -12,8 +12,8 @@ It shares the viewer, notes and art in `../merged` and adds only what is here.
 - `build.py OUT_DIR TAPE_DIR ACT_DIR`: puts the folder to publish together. `ACT_DIR` is the output of `acts/refresh.sh`. `TAPE_DIR` is not in git (22 MB).
 
 ## Cutting the recordings
-From the project files `study-mode/Parsifal Prelude Orchestra v6.mp3` and `Piano v3.mp3`, for N = 0 to 34:
-start at N x 20 - 0.05 s (0 for the first), length 20.1 s (the last orchestra piece 8.3 s, up to where the sound ends; give -ss after -i), 128 kbit/s mp3, named `orch-N.mp3` and `piano-N.mp3`.
+From the project files `study-mode/Parsifal Prelude Orchestra v7 (lossless).flac` (320 kbit/s) and `Piano v3.mp3`, for N = 0 to 34:
+start at N x 20 - 0.05 s (0 for the first), length 20.1 s (the last orchestra piece 8.3 s, up to where the sound ends; give -ss after -i), 128 kbit/s mp3, named `orch7-N.mp3` and `piano-N.mp3`.
 
 Scenes of Act I recorded in Logic (project files `study-mode/scenes/*/`) are cut the same way, from bar 1 of the scene, but from the lossless mix.flac at 320 kbit/s, never from an mp3: `walk4-0` to `walk4-41`. `p007`, the prelude and the piano follow when their FLACs are there. A changed recording gets a new file name, so that no browser plays the old one. Which bars they cover and their clocks: `ACT1_TAPES` in `tape-data.js`.
 
