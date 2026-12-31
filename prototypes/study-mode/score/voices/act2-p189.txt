@@ -542,6 +542,7 @@ M 55 3 M1 tenuto
 V par 55 | 0+1:E4=höch- 1+1:Eb4=sten 2+1:Eb4=Hei- 3+1:D4=les
 U1 55 | 0+.5:~E5,G#5 .5+.5:r 1+1:C5,Eb5,G5 2+.5:~C5,Eb5,G5 2.5+.5:r 3+1:D5,F#5
 S1 55 | 0+2:A2 2+2:Bb2
+# ? bar 55 M1 at 1.5: the print has a flat at the height of the upper note, G4; the right hand has G natural in the same chord and bars 54 and 56 are parallel, so the flat is probably meant for the E below; G4 is kept
 M1 55 | 0+.5:r .5+1:A3,C4 1.5+.5:Eb4,G4 2+1:/Eb4,G4 3+.5:\D4,F#4 3.5+.5:r
 M 56 0 S1 tenuto
 M 56 .5 M1 slur 56 1.5
@@ -939,7 +940,7 @@ V kun 101 | 0+2:Eb5=Gött- 2+1:D5=li- 3+1:C#5=chen
 U1 101 | 0+2:Eb5 2+1:D5 3+1:C#5
 R1 101 | 0+1%:^G4,G4,G4 1+1%:G4,G4,G4 2+1%:^G4,G4,G4 3+1%:^G4,G4,G4
 L1 101 | 0+1.5:Db4 1.5+.5:Db4 2+.5:D4 2.5+.5:D4 3+.5:Eb4 3.5+.5:E4
-S1 101 | 0+4:B3
+S1 101 | 0+4:Bb3
 M 102 0 U (Hob.)
 M 102 0 L1 wedge
 M 102 .5 R1 tenuto
@@ -1107,7 +1108,7 @@ M 120 2.5 R1 slur 120 3.5
 M 120 2.75 U1 wedge
 M 120 3.75 U1 wedge
 V kun 120 | 0+.5:r .5+.5:C5=lass' 1+.5:C5=ihn 1.5+.5:A4=ver- 2+2:F#5=der-
-U1 120 | 0+.75:F4 .75+.25:E4 1+.75:D#4 1.75+.25:C5 2+.75:B4 2.75+.25:E5 3+.75:D#5 3.75+.25:F#5
+U1 120 | 0+.75:F4 .75+.25:E4 1+.75:D#4 1.75+.25:C5 2+.75:B4 2.75+.25:E5 3+.75:D#5 3.75+.25:G5
 R1 120 | 0+.5:r .5+1:A3,C4 1.5+.5:A3,C4 2+.5:r 2.5+1:D#4,F#4 3.5+.5:F#4,A4
 L1 120 | 0+1:F3 1+1:F#3 2+1:A3 3+1:C4
 S1 120 | 0+2:E2 2+2:E3
@@ -1917,7 +1918,7 @@ M 199 1 L p
 M 199 1 L (Fag.)
 M 199 1 L1 slur 200 0
 D1 199 | 0+1:A4 1+2:r
-R1 199 | 0+1%:F5,A5,F5,E5,G5,E5 1+1%:D5,F5,D5,B4,D5,B4 2+1%:G#4,B4,G#4,F4,A4,F4
+R1 199 | 0+1%:F5,A5,F5,E5,G#5,E5 1+1%:D5,F5,D5,B4,D5,B4 2+1%:G#4,B4,G#4,F4,A4,F4
 L1 199 | 0+1:D2,D3 1+2:D3,F3,A3
 M 200 0 L1 slur 200 1
 M 200 0 R1 slur 202 0
