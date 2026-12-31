@@ -880,9 +880,13 @@
           <octave>2</octave>
         </pitch>
         <duration>1920</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>whole</type>
         <staff>1</staff>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -935,9 +939,13 @@
           <octave>2</octave>
         </pitch>
         <duration>1920</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>whole</type>
         <staff>1</staff>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -1056,9 +1064,13 @@
           <octave>2</octave>
         </pitch>
         <duration>1920</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>whole</type>
         <staff>1</staff>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -1149,9 +1161,13 @@
           <octave>2</octave>
         </pitch>
         <duration>960</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <staff>1</staff>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <pitch>

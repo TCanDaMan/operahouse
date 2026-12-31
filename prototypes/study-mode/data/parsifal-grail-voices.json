@@ -8372,6 +8372,7 @@
      "len": 4.0,
      "midi": 44,
      "pitch": "Ab2",
+     "tied": true,
      "id": "b2.pianoR.1"
     },
     {
@@ -8416,6 +8417,7 @@
      "len": 2.0,
      "midi": 44,
      "pitch": "Ab2",
+     "tied": true,
      "id": "b5.pianoR.1"
     },
     {
@@ -12619,6 +12621,7 @@
      "len": 2.0,
      "midi": 43,
      "pitch": "G2",
+     "tied": true,
      "id": "b23.pianoR.1"
     },
     {
@@ -41142,6 +41145,7 @@
      "len": 0.5,
      "midi": 51,
      "pitch": "Eb3",
+     "tied": true,
      "id": "b17.pianoL.1"
     },
     {
@@ -41340,6 +41344,7 @@
      "len": 0.5,
      "midi": 56,
      "pitch": "Ab3",
+     "tied": true,
      "id": "b18.pianoL.1"
     },
     {
@@ -57592,16 +57597,38 @@
    }
   ],
   "second_reading": {
+   "bars_124_135": "None of the 14 drawn bars fell here. All 12 bars, voices and piano, were compared with the scan on 2026-12-31 by the first reader: no differences. Not an independent reading.",
+   "by": "Transcribe the swan scene, Act I",
    "bars": [
-    73,
-    87,
-    95,
+    9,
+    14,
+    25,
+    28,
+    36,
+    39,
+    58,
+    84,
+    92,
     97,
-    107,
-    111
+    108,
+    113,
+    121,
+    123
    ],
    "differences": [],
-   "how": "six of bars 71-123 drawn at random and read again from the PDF by the same reader, who already knew the passage; not an independent reading"
+   "how": "14 bars drawn at random from 1-135 before looking; file and scan side by side; notes, lengths and words, not the marks",
+   "earlier_same_reader": {
+    "bars": [
+     73,
+     87,
+     95,
+     97,
+     107,
+     111
+    ],
+    "differences": [],
+    "how": "six of bars 71-123 drawn at random and read again from the PDF by the same reader, who already knew the passage; not an independent reading"
+   }
   }
  }
 }
