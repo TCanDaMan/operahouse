@@ -20,6 +20,12 @@ def whole():
     return full, {k: ([e if e[0] != 'n' else (*e[:4], [(*h[:3], 'x' if h[3] == '##' else h[3]) for h in e[4]], *e[5:]) for e in v[0]], *v[1:]) for k, v in c.items()}
 parse.load = whole
 import build, musicxml
+# players the prelude does not have: name, and the line they stand after in the score
+for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('bell1', 'Stage bells 1', 'timp'), ('bell2', 'Stage bells 2', 'bell1')]:
+    build.NAMES.insert([n[0] for n in build.NAMES].index(after) + 1, (p, name, 0))
+if any(n['part'] == 'bcl' for n in build.ns) and 'bcl' not in parse.TR: sys.exit(f'{NAME}: parse.py does not say how far the bass clarinet sounds from its written note (TR, CROOK, CROOKKEY)')
+gap = [b for b in range(min(own), max(own)) if b not in own]
+if gap: sys.exit(f'{NAME}: the orchestra is missing in bars {gap[0]} to {gap[-1]}, in between bars that have it')  # the piano would be left out there too
 known = [n[0] for n in build.NAMES]; parts = {n['part'] for n in build.ns}; new = sorted(parts - set(known))
 if new: sys.exit(f'{NAME}: lines the page does not know yet: {new}. Give them a name and clef in build.py, and a seat and a sound in ../surface.js and sound.js')
 build.NAMES[:] = [n for n in build.NAMES if n[0] in parts]; speed = {b['bar']: b['quarterBpm'] for b in D['bars']}

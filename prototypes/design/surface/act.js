@@ -29,7 +29,7 @@ function near(t){const need=around(t),k=need.join();if(k!==want){want=k;need.for
 function join_(){
  const on=want.split(',').filter(Boolean).map(i=>got.get(+i)).filter(g=>g?.P).map(g=>g.P),solo=!!host?.core.piano,k=on.map(P=>P.a).join()+solo;if(k===shown||!host)return;shown=k
  const E0=()=>({h:[],g:[],l:[],b:[],s:[],p:[],d:[],t:[],up:4,dn:6,ly:0}),lines=A.lines.map(()=>({n:[],sy:null,me:[],E:null})),text={}
- for(const P of on){Object.assign(text,P.text);for(const id in P.lines){if(P.orch&&(solo?plays(id):id.startsWith('piano')))continue // orchestra or piano, never both
+ for(const P of on){Object.assign(text,P.text);for(const id in P.lines){if(P.orch&&(solo?plays(id):id.startsWith('piano')||id==='bells'&&index.bell1!==undefined))continue // orchestra or piano, never both; the same for the bells of the two scores
   const l=P.lines[id],o=lines[index[id]],n0=o.n.length,E=o.E??=E0();o.n=o.n.concat(l.n)
   if(l.sy){o.sy??={};for(const i in l.sy)o.sy[+i+n0]=l.sy[i];for(const i of l.me||[])o.me.push(i+n0);E.ly=Math.max(E.ly,l.ly)}
   for(const k of 'hglbspdt')E[k]=E[k].concat(l[k]);E.up=Math.max(E.up,l.up);E.dn=Math.max(E.dn,l.dn)}}
@@ -63,7 +63,7 @@ const engine=(clock,files,bar)=>m=>{
   cut(i){return i*20>=cutS?null:super.cut(i)}
   needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
   // the instruments that play between two moments, where the orchestra is in the notes
-  players(a,z){const o=new Set;if(A.orch)for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&plays(n.line)){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;o.add(i)}return[...o]}
+  players(a,z){const o=new Set;if(A.orch)for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&plays(n.line)){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;if(i!=='piano')o.add(i)}return[...o]}
   // what comes later is fetched while the music plays
   ahead(){if(this.sound==='piano')return;const o=this.players(0,1/0);if(o.length)this.orch.load(o).catch(()=>{})}
   load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();if(n[0]!=='piano')return this.orch.load(n,{onProgress:f});return n.length<2?this.pianoIn(f):this.orch.load(n.slice(1),{onProgress:f}).then(()=>this.pianoIn())}

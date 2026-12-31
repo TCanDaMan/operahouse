@@ -7,6 +7,6 @@
  {"from":["act3-p251"],"name":"Parsifal heals Amfortas","bars":122,"moments":[[1,"Amfortas asks for death"],[11,"The spear heals him"],[42,"The spear comes home"],[63,"The shrine is opened"],[86,"The last chorus"]]}],
  "groups":[
  ["gur","Gurnemanz","g1","gur"],["kun","Kundry","g2","kun"],["pars","Parsifal","g4","pars"],["amf","Amfortas","g3","amf"],
- ["zug1","First knights","g7","t1 t1b b1 b1b"],["zug2","Second knights","g8","t2 t2b b2 b2b"],["oben","From above","g6","s1 s2 a1 a2"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
+ ["zug1","First knights","g7","t1 t1b b1 b1b"],["zug2","Second knights","g8","t2 t2b b2 b2b"],["oben","From above","g6","s1 s2 a1 a2"],["bells","Bells","b","bells bell1 bell2"],["piano","Piano","t","pianoR pianoL"]],
  "same":{"par":"pars"},
  "names":{"s1":"High above, sopranos 1","s2":"High above, sopranos 2","a1":"Above, altos 1","a2":"Above, altos 2","gur":"Gurnemanz","kun":"Kundry","pars":"Parsifal","amf":"Amfortas","t1":"First knights, tenors","t1b":"First knights, tenors, lower","b1":"First knights, basses","b1b":"First knights, basses, lower","t2":"Second knights, tenors","t2b":"Second knights, tenors, lower","b2":"Second knights, basses","b2b":"Second knights, basses, lower","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}
