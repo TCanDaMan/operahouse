@@ -29,7 +29,7 @@ function near(t){const need=around(t),k=need.join();if(k!==want){want=k;need.for
 function join_(){
  const on=want.split(',').filter(Boolean).map(i=>got.get(+i)).filter(g=>g?.P).map(g=>g.P),solo=!!host?.core.piano,k=on.map(P=>P.a).join()+solo;if(k===shown||!host)return;shown=k
  const E0=()=>({h:[],g:[],l:[],b:[],s:[],p:[],d:[],t:[],up:4,dn:6,ly:0}),lines=A.lines.map(()=>({n:[],sy:null,me:[],E:null})),text={}
- for(const P of on){Object.assign(text,P.text);for(const id in P.lines){if(P.orch&&(solo?plays(id):id.startsWith('piano')||id==='bells'&&index.bell1!==undefined))continue // orchestra or piano, never both; the same for the bells of the two scores
+ for(const P of on){Object.assign(text,P.text);for(const id in P.lines){if(P.orch&&(solo?plays(id):id.startsWith('piano')||id==='bells'&&(index.bell1??index.thunder)!==undefined))continue // orchestra or piano, never both; the same for the bells and the thunder of the two scores
   const l=P.lines[id],o=lines[index[id]],n0=o.n.length,E=o.E??=E0();o.n=o.n.concat(l.n)
   if(l.sy){o.sy??={};for(const i in l.sy)o.sy[+i+n0]=l.sy[i];for(const i of l.me||[])o.me.push(i+n0);E.ly=Math.max(E.ly,l.ly)}
   for(const k of 'hglbspdt')E[k]=E[k].concat(l[k]);E.up=Math.max(E.up,l.up);E.dn=Math.max(E.dn,l.dn)}}

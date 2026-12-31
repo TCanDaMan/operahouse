@@ -20,7 +20,7 @@ def whole():
         q = dict(beats=F(x['time'][0] * 4, x['time'][1]), fifths=x['keyFifths']); full[x['bar']] = q
         if x['bar'] in b and b[x['bar']] != q: print(f"{NAME} bar {x['bar']}: the orchestra has {b[x['bar']]}, the voices {q}"); assert b[x['bar']]['beats'] == q['beats']; full[x['bar']] = b[x['bar']]
     for k in c:  # a drum has no pitch: its notes stand on the middle line
-        if k[0] == 'drum': c[k] = ([e if e[0] != 'n' else (*e[:4], [('d', 0, 3, '')], *e[5:]) for e in c[k][0]], *c[k][1:])
+        if k[0] in ('drum', 'thunder'): c[k] = ([e if e[0] != 'n' else (*e[:4], [('d', 0, 3, '')], *e[5:]) for e in c[k][0]], *c[k][1:])
     # a double sharp is x in everything that follows
     return full, {k: ([e if e[0] != 'n' else (*e[:4], [(*h[:3], 'x' if h[3] == '##' else h[3]) for h in e[4]], *e[5:]) for e in v[0]], *v[1:]) for k, v in c.items()}
 parse.load = whole
@@ -79,7 +79,7 @@ def five(m):
         if i == 4: run = []
     assert not run, 'five notes that do not make a group'
 # players the prelude does not have: name, and the line they stand after in the score
-for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('timp2', 'Timpani 2', 'timp'), ('stp', 'Stage trumpets', 'tu'), ('stb1', 'Stage trombones 1', 'stp'), ('stb2', 'Stage trombones 2', 'stb1'), ('drum', 'Side drum', 'timp2'), ('hp', 'Harp', 'drum'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
+for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('timp2', 'Timpani 2', 'timp'), ('stp', 'Stage trumpets', 'tu'), ('stb1', 'Stage trombones 1', 'stp'), ('stb2', 'Stage trombones 2', 'stb1'), ('drum', 'Side drum', 'timp2'), ('thunder', 'Thunder machine', 'drum'), ('hp', 'Harp', 'thunder'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
     build.NAMES.insert([n[0] for n in build.NAMES].index(after) + 1, (p, name, 0))
 if any(n['part'] == 'bcl' for n in build.ns) and 'bcl' not in parse.TR: sys.exit(f'{NAME}: parse.py does not say how far the bass clarinet sounds from its written note (TR, CROOK, CROOKKEY)')
 build.CLEF.update(stp='treble')
@@ -99,7 +99,7 @@ def hands(p):
         if c: now = [c[2], None if c[5] is None else c[5] - build.bars[b]['fifths']]
         if now: w = [b, now[0], None if now[1] is None else now[1] + build.bars[b]['fifths'] - key[b]]; o += [w] if not o or o[-1][1:] != w[1:] else []
     return o
-for l in j['lines']: l['clef'] = 'drum' if l['id'] == 'drum' else l['clef']
+for l in j['lines']: l['clef'] = 'drum' if l['id'] in ('drum', 'thunder') else l['clef']
 for l in j['lines']: l['hands'] = hands(l['id']); l['tr'] = [[0, l['hands'][0][1]]]; l['shift'] = l['hands'][0][2]
 for l in j['lines']:
     hit = {(d[0], d[1]) for d in l['d'] if d[2] in ATONCE}

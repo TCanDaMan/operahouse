@@ -128,7 +128,7 @@ function pluck(id,m,n){
 const VO={fl:{h:[0,1,.28,.08,.03],lp:4200,g:.17,det:[0],a:.09},ob:{h:[0,.5,.75,1,.6,.4,.2,.1],lp:3300,g:.11,det:[0],a:.07},eh:{h:[0,.7,1,.8,.4,.25,.1],lp:2300,g:.12,det:[0],a:.08},hn:{h:[0,1,.7,.4,.2,.1,.05],lp:1100,g:.17,det:[-2,2],a:.11},tp:{h:[0,.7,1,.9,.7,.5,.35,.2,.1],lp:2600,g:.11,det:[-2,2],a:.07},tb:{h:[0,.8,1,.8,.6,.35,.2,.1],lp:1300,g:.15,det:[-3,3],a:.1},tu:{h:[0,1,.6,.3,.12],lp:700,g:.24,det:[0],a:.12},timp:{h:[0,1,.35,.2,.08],lp:420,g:.3,det:[-4,4],a:.03}}
 function voice(id,m,t,d,dest,v){
  if(piano||id==='hp'||id.startsWith('piano'))return note('piano',m,t,Math.max(.25,d),dest,v*.9)
- const k=id.replace(/\d/,'');if(!V[k])V[k]=VO[k]||(k==='drum'?VO.timp:k==='cbn'?V.bn:k==='bcl'?V.cl:k==='cb'?V.vc:k==='va'?V.vn:V.br);note(k,m,t,d,dest,v)
+ const k=id.replace(/\d/,'');if(!V[k])V[k]=VO[k]||(k==='drum'||k==='thunder'?VO.timp:k==='cbn'?V.bn:k==='bcl'?V.cl:k==='cb'?V.vc:k==='va'?V.vn:V.br);note(k,m,t,d,dest,v)
 }
 function synth(){
  halt();const dest=wake(),mine=new Set(lines()),rate=slow?.65:1
