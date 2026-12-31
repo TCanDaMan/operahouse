@@ -72,3 +72,56 @@ def join(y,ns,skip=()):
         if c is None: continue
         G=np.interp(np.arange(m*H),np.arange(m)*H+H/2,g).astype(np.float32); G[:H]*=np.linspace(0,1,H); G[-H:]*=np.linspace(1,0,H); out[i0*H:i0*H+m*H]+=c*G[:,None]; done+=1
     return out.astype(np.float32),done
+def ease(y,ns,dark=0.):
+    """Softer front ends (Tyler on version 3 of the walk: "a bit too heavy on the front end articulation, if we can tune that down a little").
+    No note may start louder than it goes on; dark: share of the start that loses its bow noise.  Leaves notes alone that already speak gently."""
+    E=T['ease']; ns=sorted(ns,key=lambda n:n[:3]); e=env(y); N=len(e); on=[]
+    for n in ns:
+        if not on or n[0]-on[-1][0]>=.04: on.append(n)
+    body=[]
+    for i,n in enumerate(on):
+        z=min(n[1],on[i+1][0] if i+1<len(on) else 9e9); w=e[int((n[0]+.15)*HZ):int(min(z-.03,n[0]+.8)*HZ)]; body.append(db(np.median(w)) if len(w)>=10 else None)
+    g=np.zeros(N); d=np.zeros(N)
+    for i,n in enumerate(on):
+        b=body[i]
+        if b is None:                                                   # a short note: measured against its neighbours
+            near=[body[j] for j in(i-1,i+1) if 0<=j<len(on) and body[j] is not None and abs(on[j][0]-n[0])<1.5]
+            if not near: continue
+            b=np.mean(near)
+        i0,i1=max(0,int((n[0]-.03)*HZ)),min(N,int((n[0]+E['over'])*HZ)); x=(np.arange(i0,i1)/HZ-n[0]); fade=np.clip((E['over']-x)/.06,0,1)
+        g[i0:i1]=np.minimum(g[i0:i1],np.clip(b+E['cap']-db(e[i0:i1]),-E['most'],0)*fade); d[i0:i1]=np.maximum(d[i0:i1],np.clip((x+.03)/.03,0,1)*np.clip((E['over']-x)/(E['over']*.7),0,1))
+    k=np.hanning(9)[1:-1]; k/=k.sum(); g=np.convolve(g,k,'same'); t=np.arange(len(y)); q=np.arange(N)*H+H/2
+    if dark:
+        import polish; s=(np.interp(t,q,d)*dark).astype(np.float32)[:,None]; y=y*(1-s)+polish.lowpass(y,E['tone'],1).astype(np.float32)*s
+    return (y*(10**(np.interp(t,q,g)/20)).astype(np.float32)[:,None]).astype(np.float32)
+def printed(p,t):
+    """the marking (0 to 1) of a player's line at the seconds t"""
+    global _Q
+    import build as B, phrase
+    if '_Q' not in globals(): q=np.arange(float(min(B.t0.values() if isinstance(B.t0,dict) else B.t0)),float(max(B.t0.values() if isinstance(B.t0,dict) else B.t0)),.25); _Q=(q,np.array([phrase.sec(B.F(float(x)).limit_denominator(960)) for x in q]))
+    q,s=_Q; k=phrase.key(p); return np.interp(t,s,[B.level(k,B.F(float(x)).limit_denominator(960)) for x in q])
+def hold(y,ns,mark):
+    """Long line, level tone.  Logic's strings often swell after the start of a note and then sink by 10 dB while Wagner writes nothing, or a crescendo
+    (walk, bar 140, cellos: "aggressively starting then getting softer after the first articulation").  Inside a line the level is drawn towards its own slow course.
+    Printed changes stay: where the marking itself moves quickly (fp, sf, a short swell) nothing is evened."""
+    E=T['hold']; e=env(y); N=len(e); on=np.zeros(N,bool)
+    for a,z,*_ in ns: on[int(a*HZ):int(z*HZ)+1]=True
+    gapf=int(T['gap']*HZ); i=np.flatnonzero(on)
+    if len(i)<HZ: return y
+    d=np.flatnonzero(np.diff(i)>1)
+    for j in d:
+        if i[j+1]-i[j]<=gapf: on[i[j]:i[j+1]]=True
+    W=int(E['course']*HZ)|1; k=np.hanning(W+2)[1:-1]; conv=lambda x,k:np.convolve(np.pad(x,len(k)//2,'edge'),k,'valid')
+    f=on.astype(float); c=db(np.maximum(conv(e*f,k),0)/np.maximum(conv(f,k),1e-6)); s=np.hanning(25)[1:-1]; s/=s.sum(); m=mark(np.arange(N)/HZ); r=int(.6*HZ); still=np.ones(N)
+    for sh in(-r,-r//2,r//2,r): still=np.minimum(still,np.clip(1.5-abs(np.roll(m,sh)-m)/E['moves'],0,1))
+    g=np.clip((c-db(conv(e,s)))*E['share'],-E['down'],E['up'])*still*f; edge=np.hanning(33)[1:-1]; w=np.clip((conv(f,edge/edge.sum())-.5)*2,0,1); g=conv(g*w,s)
+    return (y*(10**(np.interp(np.arange(len(y)),np.arange(N)*H+H/2,g)/20)).astype(np.float32)[:,None]).astype(np.float32)
+def untouched(o,y,skip):
+    """the stretches in skip exactly as they were"""
+    if not skip: return o
+    t=np.arange(len(y))/SR; w=np.zeros(len(y),np.float32)
+    for a,z in skip: w=np.maximum(w,np.clip(np.minimum((t-a+.1)/.1,(z+.1-t)/.1),0,1))
+    return (o*(1-w)[:,None]+y*w[:,None]).astype(np.float32)
+def sing(y,ns,p,skip=()):
+    """strings, all three steps"""
+    return untouched(ease(hold(join(y,ns,skip)[0],ns,lambda t:printed(p,t)),ns,T['ease']['strings']),y,skip)

@@ -27,14 +27,15 @@ def clang(y):
     """bells over a loud orchestra: more of their own strike and ring above 300 Hz, where ears and small speakers find them ("presence": [bar, dB] in the piece's file)"""
     c=X.PIECE.get('presence')
     if not c: return y
-    N=len(y); F=np.fft.rfftfreq(N,1/X.SR); w=F**2/(F**2+300**2); hi=np.stack([np.fft.irfft(np.fft.rfft(y[:,k])*w,N) for k in(0,1)],1).astype(np.float32); t=np.arange(0,N,480)
+    N=len(y); K2=Z.fast(N); F=np.fft.rfftfreq(K2,1/X.SR); w=F**2/(F**2+300**2); hi=np.stack([np.fft.irfft(np.fft.rfft(y[:,k],K2)*w,K2)[:N] for k in(0,1)],1).astype(np.float32); t=np.arange(0,N,480)
     g=10**(np.interp(t/X.SR,[J['barStarts'][b-1] for b,_ in c],[d for _,d in c])/20)-1; return y+hi*np.interp(np.arange(N),t,g)[:,None].astype(np.float32)
 def lines(ld,sd,_,want=None):
     for i,(p,_n,_g,div,how) in enumerate(FULL):
         if want and p!=want: continue
-        f=X.T[M.fam(p)]; y=file(ld,i+1); long=p in P.SECTION and not how; sung=lambda y:L.join(y,Z.NOTES[i])[0]
+        f=X.T[M.fam(p)]; y=file(ld,i+1); long=p in P.SECTION and not how; sung=lambda y:L.sing(y,Z.NOTES[i],p)
         if long: y=sung(y)                                     # strings: no holes between the bows
         if f['sound']=='blend' and not how: y=(y+alone(sung(file(sd,STR[p+div]))*X.dB(f.get('match',0)),p,f))*X.dB(-3)
+        if not how and M.fam(p) in L.T['ease']['players']: y=L.ease(y,Z.NOTES[i])       # nobody starts harder than they go on
         if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
@@ -45,5 +46,5 @@ if __name__=='__main__':
         if gone: sys.exit(f'{d}: no single file for {gone}')
     if only: X.LINES=[x for x in M.LINES if x[0] in only]
     y,f=X.mix(ld,sd,None,folder); X.report(f); top=P.TEMPLATE['master']; peak=abs(y).max(); print('peak before limiting',round(20*np.log10(peak),1),'dB'); y=X.limit(y,top['peak']); y*=min(1,.95/abs(y).max()); a=3*X.SR; y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
-    print('LUFS',X.lufs(y),'seconds',round(len(y)/X.SR)); subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(X.SR),'-ac','2','-i','-','-b:a','192k',out],input=y.astype(np.float32).tobytes(),check=True)
+    print('LUFS',X.lufs(y),'seconds',round(len(y)/X.SR)); X.save(y,out)
     if folder: json.dump(J['barStarts'],open(folder+'/bar-times.json','w'))

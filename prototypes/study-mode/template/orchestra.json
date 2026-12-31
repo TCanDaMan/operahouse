@@ -27,7 +27,9 @@
   "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
   "drums": ["timp", "drum", "bell", "hp"], "roll_out": 9, "no_lean": ["cb"]
  },
- "join": {"about": "join.py; Tyler, 2026-12-31: laaa la laaa, a building wall of sound without breaks. gap: seconds of silence between two notes that still count as joined; dip_same, dip_other: dB the line may dip at a new bow on the same or another pitch; short: notes shorter than this many seconds are lifted, at most short_lift dB, to short_under dB below their long neighbours", "gap": 0.16, "dip_same": 4, "dip_other": 1.5, "short": 0.4, "short_lift": 6, "short_under": 1},
+ "join": {"about": "join.py; Tyler, 2026-12-31: laaa la laaa, a building wall of sound without breaks. gap: seconds of silence between two notes that still count as joined; dip_same, dip_other: dB the line may dip at a new bow on the same or another pitch; short: notes shorter than this many seconds are lifted, at most short_lift dB, to short_under dB below their long neighbours", "gap": 0.16, "dip_same": 4, "dip_other": 1.5, "short": 0.4, "short_lift": 6, "short_under": 1,
+  "hold": {"about": "inside a line of strings the level is drawn to its own slow course (course: seconds) by this share, at most down/up dB; not where the printed marking moves by more than moves", "course": 2.4, "share": 0.85, "down": 7, "up": 5, "moves": 0.14},
+  "ease": {"about": "softer front ends: the first seconds (over) of a note stay this many dB (cap) around its own body, turned down at most (most) dB; tone: Hz above which the bow noise of a start is softened; strings: share of the start that is; players: families that get the level part only (trombones stay as Tyler loves them)", "over": 0.16, "cap": -1, "most": 6, "tone": 1500, "strings": 0.6, "players": ["fl", "ob", "eh", "cl", "bn", "bcl", "cbn", "hn", "tp"]}},
  "polish": {
   "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",
   "trumpets": {

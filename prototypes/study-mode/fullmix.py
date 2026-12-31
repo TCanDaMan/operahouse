@@ -35,11 +35,12 @@ def lines(ld,bd,td,only=None):
     for i,(p,div,how) in enumerate(LINES):
         if not p or only and p!=only: continue
         k=fam(p); snd=T[k]['sound'] if not how else 'now'; g1=lambda d,j:seg(glob.glob(f'{d}/{j:02d}*')[0],0,END).astype(np.float32); y=0
-        sing=lambda y:L.join(y,Z.NOTES[i],skip)[0] if p in P.SECTION and not how else y     # strings: one long line
+        sing=lambda y:L.sing(y,Z.NOTES[i],p,skip) if p in P.SECTION and not how else y     # strings: one long line
         if snd!='section': y=sing(g1(ld,i+1))
         if snd!='now': y=y+sing(g1(bd,SECTIONS[p]) if p in SECTIONS else g1(td,NEW[p,div]))*dB(T[k].get('match',0))
         if snd=='blend': y=y*dB(-3)
         if p=='cbn': y=low_bassoon(ld)
+        if not how and k in L.T['ease']['players']: y=L.untouched(L.ease(y,Z.NOTES[i]),y,skip)       # nobody starts harder than they go on
         if POLISH: y=Z.polish(y,i,p,how)
         yield p,div,how,y*dB(GAIN[k])
 def part(a):
@@ -51,7 +52,7 @@ def part(a):
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
-    if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','112k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
+    if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=3):
     if out: os.makedirs(out,exist_ok=True)
@@ -67,10 +68,14 @@ def limit(y,top):
     for i in range(1,n): s[i]=min(g[i],s[i-1]+(1-s[i-1])*.025)
     s=np.minimum(np.convolve(np.pad(s,1,'edge'),[.25,.5,.25],'valid'),np.minimum(s,1)+0)
     return y*np.interp(np.arange(len(y)),np.arange(n)*h+h/2,s)[:,None].astype(np.float32)
+def save(y,out,tags=[]):
+    """the lossless master (24-bit FLAC) and beside it the 320 kbps copy made from the same sound"""
+    raw=y.astype(np.float32).tobytes(); base=os.path.splitext(out)[0]; src=['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-']
+    subprocess.run(src+['-c:a','flac','-sample_fmt','s32','-bits_per_raw_sample','24',*tags,base+'.flac'],input=raw,check=True); subprocess.run(src+['-b:a','320k',*tags,base+'.mp3'],input=raw,check=True)
 def report(fams):
     for k,e in fams.items(): print(f'{k:5}',' '.join(f'{max(-99,x):4.0f}' for x in e))
 if __name__=='__main__':
     out=sys.argv[4]; y,f=mix(*sys.argv[1:4],sys.argv[5] if len(sys.argv)>5 else None); report(f); T0=P.TEMPLATE['master']
     print('peak before limiting',round(20*np.log10(abs(y).max()),1),'dB'); y=limit(y,T0['peak']); y=y*min(1,.95/abs(y).max()); a=int(2*SR); y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
     print('L-R',round(rms(y[:,0])-rms(y[:,1]),2),'LUFS',lufs(y),'peak',round(float(abs(y).max()),2),'seconds',round(len(y)/SR))
-    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title=Parsifal Prelude','-metadata','artist=Study recording, computer orchestra',out],input=y.astype(np.float32).tobytes(),check=True)
+    save(y,out,['-metadata','title=Parsifal Prelude','-metadata','artist=Study recording, computer orchestra'])
