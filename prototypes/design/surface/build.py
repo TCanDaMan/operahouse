@@ -11,7 +11,7 @@ S = out / 'sound/samples'; m = json.loads((S / 'manifest.json').read_text()); fu
 for i in (1, 4, 7, 10, 12, 14, 16, 18, 21, 25):
     mp3 = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-t', '5', '-af', 'afade=t=out:st=3.6:d=1.4', '-b:a', '96k', '-f', 'mp3', '-'], input=base64.b64decode(notes[i]), capture_output=True, check=True).stdout
     keep.append({**full['samples'][i], 'file': f'pianoFirst.json#{len(pack)}'}); pack.append(base64.b64encode(mp3).decode())
-m['instruments'].update(json.loads((here / 'samples/manifest.json').read_text())); [shutil.copy(here / f'samples/{n}.json', S) for n in ('harp', 'snareRoll', 'thunder')]  # the harp and the side drum, from the same free collection (tiny-orchestra 0.2.0, CC0); the thunder machine is ours (samples/thunder.py)
+m['instruments'].update(json.loads((here / 'samples/manifest.json').read_text())); [shutil.copy(here / f'samples/{n}.json', S) for n in ('harp', 'snareRoll', 'thunder')]  # the harp and the side drum, from the same free collection (tiny-orchestra 0.2.0, CC0); the thunder machine is by Astra (samples/thunder_astra.py)
 m['instruments']['pianoFirst'] = {**full, 'samples': keep}; (S / 'pianoFirst.json').write_text(json.dumps(pack)); (S / 'manifest.json').write_text(json.dumps(m))
 o = out / 'sound/vendor/orchestra.js'; t = o.read_text(); a = 'async function get(url, signal) { '; assert t.count(a) == 1
 o.write_text(t.replace(a, a + "const e = globalThis.EARLY?.get(new URL(url, document.baseURI).href); if (e) { EARLY.delete(new URL(url, document.baseURI).href); const r = await e.catch(() => null); if (r?.ok) return r; } "))

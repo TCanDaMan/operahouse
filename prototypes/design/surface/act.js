@@ -86,7 +86,10 @@ const engine=(clock,files,bar)=>m=>{
    Plain.sing.call(Object.create(this,{bus:{value:(...b)=>(g.connect(this.bus(...b).input),{input:g})}}),{...n,v:.74,w:.74},...a)}
   // the notes in use have changed: go on from the next one that has not been struck yet
   feed(d){const o=this.notes,next=o[this.i]?.a??(o.length?o.at(-1).a+1e-4:0)
-   this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);if(!this.playing)return this.ahead()
+   this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);
+   // the thunder machine rolls on through bars of the same loudness
+   for(let i=0,h;i<this.notes.length;i++){const n=this.notes[i];if(n.line!=='thunder')continue;if(h&&h.v===n.v&&Math.abs(h.z-n.a)<.01){h.z=n.z;this.notes.splice(i--,1)}else h=n}
+   if(!this.playing)return this.ahead()
    this.i=this.notes.findIndex(n=>n.a>=next-1e-5);if(this.i<0)this.i=this.notes.length;clearTimeout(this.timer);this.tick();this.ahead()}
  }
 }
