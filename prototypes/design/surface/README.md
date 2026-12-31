@@ -23,4 +23,4 @@ Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of 
 - A part that is not typed yet is striped, on the act's page and in the score. The music stops there and never runs on across it. `bars` is only a rough length for the page.
 - Bars are numbered through the act up to the first missing part, and from 1 in each scene after it.
 - A scene counts as read twice when its data says so for at least 8% of its bars, or when it has `"checked":true`. `"draft":true` forces the Unchecked label.
-- Known gaps: grace notes are drawn but silent; the bells play on the piano; after the first prelude there is only the piano, no orchestra; a slur from one staff to the other can swing too wide.
+- Known gaps: grace notes are drawn but silent; the bells play on the piano; after the first prelude there is only the piano, no orchestra.

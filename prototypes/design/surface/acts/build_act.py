@@ -107,6 +107,14 @@ def stretch(name):
     p = subprocess.run([sys.executable, 'pack.py', str(EN / name), str(j)], cwd=merged / 'engrave', capture_output=True, text=True); print(name, len(B), 'bars;', p.stderr.strip().split('\n')[-1])
     if p.returncode: print(p.stderr[-1500:]); sys.exit(1)
     sr = d['text'].get('second_reading') or {}; s['read'] = len(sr.get('bars') or []) >= .08 * len(B); return s, json.loads(p.stdout)
+def calm(w):
+    """A slur from one staff of the piano to the other comes out of Verovio as a tall arch. Keep its two ends and lower the arch to what a printer would draw."""
+    if len(w) != 14 or abs(w[7] - w[1]) < 160 and max(abs(w[i] - w[1]) for i in (3, 5, 9, 11)) < 280: return w
+    x0, y0, x1, y1 = w[0], w[1], w[6], w[7]; at = lambda x: y0 + (y1 - y0) * (x - x0) / ((x1 - x0) or 1); off = {i: w[i + 1] - at(w[i]) for i in (2, 4, 8, 10)}; top = max(map(abs, off.values())); most = min(130, 60 + .12 * abs(x1 - x0))
+    if top <= most: return w
+    v = list(w)
+    for i, f, q in ((2, .28, 1), (4, .72, 1), (8, .72, .86), (10, .28, .86)): v[i] = x0 + (x1 - x0) * f; v[i + 1] = at(v[i]) + (1 if off[2] + off[4] > 0 else -1) * most * q
+    return v
 def load(n):
     if n == 'prelude': d, e = finished('score-data.js', 'engraving.json'); d['bars'] = d['bars'][:110]; d.update(text=[], stage=[], moments=[], read=True); return d, e
     if n == 'grail': d, e = finished('grail-data.js', 'engraving-grail.json'); d.update(moments=[], read=bool(json.load(open(ST / 'score/voices/grail-text.json')).get('second_reading', {}).get('independent'))); return d, e
@@ -121,7 +129,7 @@ for sc in C['scenes']:
         for _ in range(GAP): BARS.append([4, 4, 0, 60, r(beat)]); X0.append(x); XN.append(x + 60); beat += 4; x += 900
         key = None
     for part in parts if ok else []:
-        d, e = part; first = len(BARS) + 1; n = len(d['bars']); B = d['bars']; E_ = e['lines']; at = e['at']; bx = e['bars'][:n + 1]; base = B[0][4]; off = beat - base
+        d, e = part; [G.update(s=[calm(w) for w in G['s']]) for G in e['lines']]; first = len(BARS) + 1; n = len(d['bars']); B = d['bars']; E_ = e['lines']; at = e['at']; bx = e['bars'][:n + 1]; base = B[0][4]; off = beat - base
         onset = {round(t, 3): v for t, v in at}; left = next((v for t, v in at if t >= base), bx[0] + 300) - 84; same = key == (B[0][:3])  # the clef again only where the key or the metre changes
         U = left if same else bx[0]; shift = x - U; gm = []
         for g in e['glyphs']:

@@ -1,11 +1,13 @@
 {"id":"act2","name":"Act II","sub":"Parsifal. The whole act, with voices, words and piano",
  "scenes":[
- {"from":["act2-p094"],"name":"Klingsor’s castle","bars":387},
- {"from":["act2-p117","act2-p133","act2-p147"],"name":"The Flower Maidens","bars":317},
+ {"from":["act2-p094"],"name":"Klingsor’s castle","bars":426,"moments":[[1,"Orchestra alone"],[69,"Klingsor at his mirror"],[104,"He calls Kundry up"],[205,"Kundry refuses"],[274,"Her despair"],[303,"Klingsor on the wall"],[373,"Parsifal on the wall"]]},
+ {"from":["act2-p117"],"name":"The Flower Maidens","bars":95,"moments":[[11,"The maidens rush in"],[33,"They find Parsifal"],[60,"He comes down to them"]]},
+ {"from":["act2-p133"],"name":"The maidens’ waltz","bars":111},
+ {"from":["act2-p147"],"name":"The maidens quarrel","bars":125,"moments":[[1,"They offer themselves"],[22,"They quarrel"],[50,"They mock him"],[79,"Kundry calls his name"],[111,"The maidens leave"]]},
  {"from":["act2-p163"],"name":"Kundry’s story","bars":230,"moments":[[1,"His name"],[40,"His mother, Herzeleide"],[131,"Parsifal’s grief"],[172,"The kiss"]]},
  {"from":["act2-p175"],"name":"After the kiss","bars":265,"moments":[[1,"The wound"],[35,"He remembers the Grail"],[111,"Kundry’s plea"],[261,"Parsifal answers"]]},
- {"from":["act2-p189"],"name":"Kundry’s curse and the spear","bars":223}],
+ {"from":["act2-p189"],"name":"Kundry’s curse and the spear","bars":259,"moments":[[1,"Parsifal answers"],[63,"Kundry’s offer"],[116,"Her rage"],[165,"The curse"],[206,"Klingsor throws the spear"]]}],
  "groups":[
- ["kun","Kundry","g2","kun"],["pars","Parsifal","g4","pars"],["kli","Klingsor","g3","kli"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
+ ["kun","Kundry","g2","kun"],["pars","Parsifal","g4","pars"],["kli","Klingsor","g3","kli"],["m1","First maidens","g6","g1a g1b g1c g1cb"],["m2","Second maidens","g7","g2a g2b g2c g2cb"],["c1","First choir","g8","c1a c1ab c1b c1bb c1c c1cb"],["c2","Second choir","g9","c2a c2ab c2b c2bb c2c c2cb"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
  "same":{"par":"pars"},
- "names":{"kun":"Kundry","pars":"Parsifal","kli":"Klingsor","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}
+ "names":{"g1a": "First maidens, 1", "c1a": "First choir, sopranos 1", "c1ab": "First choir, sopranos 1, lower", "g1ab": "First maidens, 1, lower", "g1b": "First maidens, 2", "c1b": "First choir, sopranos 2", "c1bb": "First choir, sopranos 2, lower", "g1bb": "First maidens, 2, lower", "g1c": "First maidens, 3", "c1c": "First choir, sopranos 3", "c1cb": "First choir, sopranos 3, lower", "g1cb": "First maidens, 3, lower", "g2a": "Second maidens, 1", "c2a": "Second choir, sopranos 1", "c2ab": "Second choir, sopranos 1, lower", "g2ab": "Second maidens, 1, lower", "g2b": "Second maidens, 2", "c2b": "Second choir, sopranos 2", "c2bb": "Second choir, sopranos 2, lower", "g2bb": "Second maidens, 2, lower", "g2c": "Second maidens, 3", "c2c": "Second choir, sopranos 3", "c2cb": "Second choir, sopranos 3, lower", "g2cb": "Second maidens, 3, lower","kun":"Kundry","pars":"Parsifal","kli":"Klingsor","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}

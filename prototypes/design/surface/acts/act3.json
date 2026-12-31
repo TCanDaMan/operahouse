@@ -4,9 +4,9 @@
  {"from":["act3-p213"],"name":"Parsifal comes back","bars":321,"moments":[[1,"Gurnemanz knows the spear"],[47,"His wandering"],[96,"News of the Grail knights"],[183,"Parsifal blames himself"],[221,"The spring"],[285,"Washing his feet"]]},
  {"from":["act3-p229"],"name":"Good Friday","bars":270,"moments":[[1,"The anointing"],[46,"Kundry is baptized"],[81,"The meadow"],[105,"Why nature smiles"],[184,"Thanks"],[220,"The meadow laughs"],[243,"To the castle"]]},
  {"from":["act3-p240"],"name":"Titurel’s funeral","bars":191,"moments":[[1,"The walk"],[35,"Two processions"],[82,"The knights turn on Amfortas"],[112,"Amfortas to his father"],[166,"The knights press closer"]]},
- {"from":["act3-p251"],"name":"Parsifal heals Amfortas","bars":106}],
+ {"from":["act3-p251"],"name":"Parsifal heals Amfortas","bars":122,"moments":[[1,"Amfortas asks for death"],[11,"The spear heals him"],[42,"The spear comes home"],[63,"The shrine is opened"],[86,"The last chorus"]]}],
  "groups":[
  ["gur","Gurnemanz","g1","gur"],["kun","Kundry","g2","kun"],["pars","Parsifal","g4","pars"],["amf","Amfortas","g3","amf"],
- ["zug1","First knights","g7","t1 t1b b1 b1b"],["zug2","Second knights","g8","t2 t2b b2 b2b"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
+ ["zug1","First knights","g7","t1 t1b b1 b1b"],["zug2","Second knights","g8","t2 t2b b2 b2b"],["oben","From above","g6","s1 s2 a1 a2"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
  "same":{"par":"pars"},
- "names":{"gur":"Gurnemanz","kun":"Kundry","pars":"Parsifal","amf":"Amfortas","t1":"First knights, tenors","t1b":"First knights, tenors, lower","b1":"First knights, basses","b1b":"First knights, basses, lower","t2":"Second knights, tenors","t2b":"Second knights, tenors, lower","b2":"Second knights, basses","b2b":"Second knights, basses, lower","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}
+ "names":{"s1":"High above, sopranos 1","s2":"High above, sopranos 2","a1":"Above, altos 1","a2":"Above, altos 2","gur":"Gurnemanz","kun":"Kundry","pars":"Parsifal","amf":"Amfortas","t1":"First knights, tenors","t1b":"First knights, tenors, lower","b1":"First knights, basses","b1b":"First knights, basses, lower","t2":"Second knights, tenors","t2b":"Second knights, tenors, lower","b2":"Second knights, basses","b2b":"Second knights, basses, lower","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}
