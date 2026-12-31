@@ -178,7 +178,7 @@
    ],
    "singers": "Second choir; First group, 1st maiden; Second group, 1st maiden",
    "german": "Wer ist der Frevler?",
-   "english": "Who is the offender?",
+   "english": "Who is the evildoer?",
    "words": [
     [
      "Wer",
@@ -190,7 +190,7 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
    "older": {},
@@ -208,7 +208,7 @@
    ],
    "singers": "First group, 2nd maiden; Second group, 2nd maiden; First group, 3rd maiden; Second group, 3rd maiden",
    "german": "Wo ist der Frevler?",
-   "english": "Where is the offender?",
+   "english": "Where is the evildoer?",
    "words": [
     [
      "Wo",
@@ -220,7 +220,7 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
    "older": {
@@ -240,7 +240,7 @@
    ],
    "singers": "First group, 2nd maiden; Second group, 1st maiden; Second group, 2nd maiden",
    "german": "Wo ist der Frevler?",
-   "english": "Where is the offender?",
+   "english": "Where is the evildoer?",
    "words": [
     [
      "Wo",
@@ -252,7 +252,7 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
    "older": {
@@ -1170,7 +1170,7 @@
    ],
    "singers": "First group, 2nd maiden",
    "german": "Meines Liebsten Blut hab' ich erkannt.",
-   "english": "I recognized the blood of my dearest.",
+   "english": "I recognised the blood of my dearest.",
    "words": [
     [
      "Meines Liebsten",
@@ -1182,7 +1182,7 @@
     ],
     [
      "hab' ich erkannt",
-     "I have recognized"
+     "I have recognised"
     ]
    ],
    "older": {},
@@ -1987,7 +1987,7 @@
    ],
    "singers": "Second choir, 3rd sopranos",
    "german": "Was schufst du uns solche Noth, ach! welche Noth!",
-   "english": "Why did you bring us such distress, ah! what distress!",
+   "english": "Why did you bring about such distress for us, ah! what distress!",
    "words": [
     [
      "Was",
@@ -2400,7 +2400,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Ihr schönen Kinder, musst' ich sie nicht schlagen?",
-   "english": "You lovely children, did I not have to strike them?",
+   "english": "You beautiful children, did I not have to strike them?",
    "words": [
     [
      "Ihr schönen Kinder",
@@ -3021,7 +3021,7 @@
    "bar": 1,
    "beat": 0.5,
    "german": "(Auf der Mauer steht PARSIFAL, staunend in den Garten hinabblickend. Von allen Seiten her, zuerst aus dem Garten, dann aus dem Palaste, stürzen, wirr durcheinander, einzeln, dann zugleich immer mehre, schöne MÄDCHEN herein; sie sind mit flüchtig übergeworfenen, zartfarbigen Schleiern verhüllt, wie soeben aus dem Schlafe aufgeschreckt.)",
-   "english": "(On the wall stands Parsifal, looking down into the garden in astonishment. From all sides, first from the garden, then from the palace, lovely maidens rush in, in wild confusion, singly at first, then more and more at once; they are wrapped in lightly thrown-on, delicately coloured veils, as if just startled out of sleep.)"
+   "english": "(On the wall stands Parsifal, looking down into the garden in astonishment. From all sides, first from the garden, then from the palace, beautiful maidens rush in, in wild confusion, singly at first, then more and more at once; they are wrapped in lightly thrown-on, delicately coloured veils, as if just startled out of sleep.)"
   },
   {
    "bar": 34,

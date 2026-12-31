@@ -149,7 +149,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Sei heil, entsündigt und gesühnt! Denn ich verwalte nun dein Amt.",
-   "english": "Be whole, freed from sin and atoned for! For I now hold your office.",
+   "english": "Be whole, cleansed of sin and atoned for! For I now hold your office.",
    "words": [
     [
      "Sei",
@@ -161,7 +161,7 @@
     ],
     [
      "entsündigt",
-     "freed from sin"
+     "cleansed of sin"
     ],
     [
      "gesühnt",
@@ -892,7 +892,7 @@
   },
   "durfte": {
    "flag": "loaded word",
-   "text": "durfte is \"was allowed to\": the healing is a favor given to the spear, and not only something it can do. Forman's \"had power\" loses this."
+   "text": "durfte is \"was allowed to\": the healing is a favour given to the spear, and not only something it can do. Forman's \"had power\" loses this."
   },
   "der-gral": {
    "flag": "who is meant",

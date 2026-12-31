@@ -116,7 +116,7 @@
    ],
    "singers": "Knights (tenors and basses), unseen, behind the scene",
    "german": "Wer ist der Frevler?",
-   "english": "Who is the offender?",
+   "english": "Who is the evildoer?",
    "words": [
     [
      "Wer ist",
@@ -124,7 +124,7 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
    "older": {
@@ -473,7 +473,7 @@
    ],
    "singers": "Gurnemanz (bass)",
    "german": "Bist du's, der diesen Schwan erlegte?",
-   "english": "Is it you who killed this swan?",
+   "english": "Is it you who brought down this swan?",
    "words": [
     [
      "Bist du's",
@@ -598,7 +598,7 @@
    ],
    "singers": "Squires (sopranos and altos, tenors) and knights (tenors and basses)",
    "german": "Strafe den Frevler!",
-   "english": "Punish the offender!",
+   "english": "Punish the evildoer!",
    "words": [
     [
      "Strafe",
@@ -606,7 +606,7 @@
     ],
     [
      "den Frevler",
-     "the offender"
+     "the evildoer"
     ]
    ],
    "older": {

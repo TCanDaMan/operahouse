@@ -419,7 +419,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Oh, Weltenwahn's Umnachten: in höchsten Heiles heisser Sucht nach der Verdammniss Quell zu schmachten!",
-   "english": "Oh, darkness of the world's delusion: in hot craving for the highest salvation, to thirst for the spring of damnation!",
+   "english": "Oh, darkness of the world's delusion: in hot craving for the highest salvation, to languish for the spring of damnation!",
    "words": [
     [
      "Oh",
@@ -625,7 +625,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Erlösung, Frevlerin, biet' ich auch dir.",
-   "english": "Redemption, sinner, I offer to you too.",
+   "english": "Redemption, evildoer, I offer to you too.",
    "words": [
     [
      "Erlösung",
@@ -1451,7 +1451,7 @@
    ],
    "singers": "Klingsor (bass)",
    "german": "Halt da! Dich bann' ich mit der rechten Wehr!",
-   "english": "Halt there! I hold you spellbound with the right weapon!",
+   "english": "Halt there! I bind you with the right weapon!",
    "words": [
     [
      "Halt da!",
@@ -1698,7 +1698,7 @@
   },
   "schmachten": {
    "flag": "no English word",
-   "text": "schmachten is to waste away with thirst or longing. It is said here of the knights, who long for the Grail, and a moment later of people who thirst for the wrong spring."
+   "text": "schmachten is to waste away with thirst or longing. It is said here of the knights, who long for the Grail, and a moment later of people who languish for the wrong spring."
   },
   "ertoedten": {
    "flag": "loaded word",
@@ -1742,7 +1742,7 @@
   },
   "frevlerin": {
    "flag": "loaded word",
-   "text": "Frevler is someone who offends against what is holy; Frevlerin is the feminine. \"Sinner\" is a little weak."
+   "text": "Frevler is someone who offends against what is holy; Frevlerin is the feminine. We write \"evildoer\", as for der Frevler in the swan scene and among the Flowermaidens; \"sinner\" is kept for Sünder."
   },
   "gabst": {
    "flag": "grammar",
