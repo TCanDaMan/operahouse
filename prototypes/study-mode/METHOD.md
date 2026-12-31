@@ -49,6 +49,8 @@ These are not in the project files, and the cloud container cannot open archive.
    - marks only: loudness, hairpins with their ends, slurs, accents, dots, wedges, fermatas. Pedal signs are not needed.
    - then run the checker with `--same-letter` too. It lists notes of the same letter with different accidentals that sound together (G against Gb). Wagner often means it,
      but a missed sharp or flat shows up here. Look at each one in the print. The checker also lists signs and slurs that fall where no note starts.
+   - then run it with `--ties`. It lists places where a note is struck again exactly as the same note ends, over a bar line or on a beat. Missed ties are a common slip (13 in act3-p229),
+     and nothing else shows them. Most of the list is right as typed; compare each place with the print and correct only what the print shows.
    - **Count the lines of music on every page of the scan before you call a stretch finished**, and put the counts in `score/voices/lines-per-page.txt`. The checker compares them with your `S` lines.
      In act1-p056 a whole line (4 bars, page 58) had been skipped and nothing else showed it.
    - **Check every singer's octave.** A tenor in the treble clef sounds an octave lower than printed. The checker compares each singer's middle note with their kind of voice. Parsifal had been typed an octave too high in act1-p056.

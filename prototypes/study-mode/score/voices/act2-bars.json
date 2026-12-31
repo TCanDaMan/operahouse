@@ -1,9 +1,7 @@
 {
  "about": "Act-long bar number = bar in the stretch + add.",
  "total": 1539,
- "gaps": [
-  "act2-p133: C3 is tied over the join but does not sound at the end of the stretch before"
- ],
+ "gaps": [],
  "stretches": [
   {
    "name": "act2-p094",
