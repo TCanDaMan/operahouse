@@ -36,4 +36,4 @@ When the singers' branch has `prototypes/study-mode/score/orchestra/<stretch>.tx
 - Singers stand above the orchestra on the page, and in the seats.
 - The instruments needed for the first 20 seconds load before the sound starts, the others while it plays.
 - What a player reads (a clarinet in A, a horn in E) is kept bar by bar in `hands`.
-- An instrument that is new to us stops the build with a message: it needs a name in `acts/orchestra.py`, a seat and a sound in `surface.js` (`actPiece`, `HOUSE`). The bass clarinet (`bcl`), a fourth trombone (`tb4`), the harp (`hp`, its samples in `samples/`) and the stage bells (`bell1`, `bell2`) are known; where the full score's bells play, those of the vocal score are left out.
+- An instrument that is new to us stops the build with a message: it needs a name in `acts/orchestra.py`, a seat and a sound in `surface.js` (`actPiece`, `HOUSE`). The bass clarinet (`bcl`), a fourth trombone (`tb4`), a second timpani player (`timp2`), the harp (`hp`, its samples in `samples/`) and the stage bells (`bell1`, `bell2`) are known; where the full score's bells play, those of the vocal score are left out.

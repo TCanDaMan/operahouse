@@ -100,7 +100,10 @@ def stretch(name):
     seen = None
     for b in d['bars']:
         if b['passage'] != seen: seen = b['passage']; s['moments'] += [[b['bar'], seen[0].upper() + seen[1:].replace("'", '’')]] if seen != 'opening' else []
-    # the full orchestra, where it has been entered (orchestra.py)
+    e = engraved(name, s); sr = d['text'].get('second_reading') or {}; s['read'] = len(sr.get('bars') or []) >= .08 * len(B); return s, e
+def engraved(name, s):
+    """Adds the full orchestra, where it has been entered (orchestra.py), and matches Verovio's drawing to the notes"""
+    B = s['bars']
     if (EN / name / 'orch.json').exists(): o = json.load(open(EN / name / 'orch.json')); s['lines'] += o['lines']; s['orch'] = [o['a'], o['z']]
     j = EN / name / 'score.js'; j.write_text('const SCORE=' + json.dumps(s, ensure_ascii=False))
     # Verovio's clock runs over in a bar with nested tuplets: start every bar again on time
@@ -111,7 +114,7 @@ def stretch(name):
     tj.write_text(json.dumps(tm))
     p = subprocess.run([sys.executable, 'pack.py', str(EN / name), str(j)], cwd=merged / 'engrave', capture_output=True, text=True); print(name, len(B), 'bars;', p.stderr.strip().split('\n')[-1])
     if p.returncode: print(p.stderr[-1500:]); sys.exit(1)
-    sr = d['text'].get('second_reading') or {}; s['read'] = len(sr.get('bars') or []) >= .08 * len(B); return s, json.loads(p.stdout)
+    return json.loads(p.stdout)
 def calm(w):
     """A slur from one staff of the piano to the other comes out of Verovio as a tall arch. Keep its two ends and lower the arch to what a printer would draw."""
     if len(w) != 14 or abs(w[7] - w[1]) < 160 and max(abs(w[i] - w[1]) for i in (3, 5, 9, 11)) < 280: return w
@@ -122,7 +125,10 @@ def calm(w):
     return v
 def load(n):
     if n == 'prelude': d, e = finished('score-data.js', 'engraving.json'); d['bars'] = d['bars'][:110]; d.update(text=[], stage=[], moments=[], read=True); return d, e
-    if n == 'grail': d, e = finished('grail-data.js', 'engraving-grail.json'); d.update(moments=[], read=bool(json.load(open(ST / 'score/voices/grail-text.json')).get('second_reading', {}).get('independent'))); return d, e
+    if n == 'grail':
+        d, e = finished('grail-data.js', 'engraving-grail.json')
+        if (EN / 'grail/orch.json').exists(): e = engraved('grail', d)
+        d.update(moments=[], read=bool(json.load(open(ST / 'score/voices/grail-text.json')).get('second_reading', {}).get('independent'))); return d, e
     return stretch(n) if (ST / f'data/parsifal-{n}.json').exists() and (EN / n / 'full.svg').exists() else None
 # ---------- joined: one row of bars, one row of x
 ORCH = []; BARS = []; X0 = []; XN = []; scenes = []; pieces = []; glyph = {}; glyphs = []; lines = {}; order = []; texts = 0; stage = []; tempo = []; beat = 0; x = 965; known = True; key = None; clefs = {}; prev = {}
@@ -190,7 +196,7 @@ for sc in C['scenes']:
         over[id_] = flat
     scenes.append(dict(name=sc['name'], a=a, z=len(BARS), first=a if known else 1, **({} if ok else {'about_bars': sc['bars']}), sub=sc.get('sub', ''), about=sc.get('about'), ok=ok, read=ok and not sc.get('draft') and bool(sc.get('checked') or all(p[0]['read'] for p in parts)), moments=sorted(mom), who=who, over=over)); print(sc['name'], a, len(BARS), 'typed' if ok else 'GAP', 'read twice' if scenes[-1]['read'] else 'draft')
 X0.append(r(x))
-rank = {l: i for i, l in enumerate(x for g in C['groups'] for x in g[3].split())}; orch = [i for i in order if i not in rank]; PIT = [l['id'] for l in finished('score-data.js', 'engraving.json')[0]['lines']]; PIT.insert(PIT.index('cl3') + 1, 'bcl'); PIT.insert(PIT.index('tb3') + 1, 'tb4'); PIT.insert(PIT.index('timp') + 1, 'hp'); orch.sort(key=PIT.index); sung = sorted((i for i in order if i in rank), key=lambda i: rank[i]); keys = [i for i in sung if i.startswith(('piano', 'bell'))]; order = [i for i in sung if i not in keys] + orch + keys  # singers, orchestra, piano
+rank = {l: i for i, l in enumerate(x for g in C['groups'] for x in g[3].split())}; orch = [i for i in order if i not in rank]; PIT = [l['id'] for l in finished('score-data.js', 'engraving.json')[0]['lines']]; PIT.insert(PIT.index('cl3') + 1, 'bcl'); PIT.insert(PIT.index('tb3') + 1, 'tb4'); PIT.insert(PIT.index('timp') + 1, 'timp2'); PIT.insert(PIT.index('timp2') + 1, 'hp'); orch.sort(key=PIT.index); sung = sorted((i for i in order if i in rank), key=lambda i: rank[i]); keys = [i for i in sung if i.startswith(('piano', 'bell'))]; order = [i for i in sung if i not in keys] + orch + keys  # singers, orchestra, piano
 for l in lines.values():
     if not l['hands']: del l['hands']
 print('lines', len(order), 'without a group:', orch)

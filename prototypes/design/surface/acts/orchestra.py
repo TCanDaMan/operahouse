@@ -7,7 +7,9 @@ from fractions import Fraction as F
 from lxml import etree as E
 ST, NAME, OUT = pathlib.Path(sys.argv[1]).resolve(), sys.argv[2], pathlib.Path(sys.argv[3]).resolve(); here = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ST)); import parse
-D = json.load(open(ST / f'data/parsifal-{NAME}.json')); marks = ST / f'score/orchestra/{NAME}-marks.txt'
+GRAIL = NAME == 'grail-nehmet-hin'  # typed first, so its files have names of their own
+VOICES, SCORE = (ST / 'data/parsifal-grail-voices.json', OUT / 'score.musicxml') if GRAIL else (ST / f'data/parsifal-{NAME}.json', ST / f'musicxml/parsifal-{NAME}.musicxml')
+D = json.load(open(VOICES)); D['bars'].sort(key=lambda b: b['bar']); marks = ST / f'score/orchestra/{NAME}-marks.txt'
 parse.FILES = [str(ST / f'score/orchestra/{NAME}.txt')]; (OUT / 'none.txt').write_text(''); parse.MARKFILE = str(marks if marks.exists() else OUT / 'none.txt')
 # the orchestra file knows only its own bars. The rest of the stretch is rests, with the metre and key of the voices
 load = parse.load; own = {}
@@ -23,7 +25,18 @@ parse.load = whole
 ATONCE = ('fp', 'sfp', 'mfp'); parse.DYN.update({m: parse.DYN['p'] for m in ATONCE})
 import build, musicxml
 # five notes in the time of four ("32q"), which the exporter does not know: it writes them as plain notes, and five() puts the rest right
-musicxml.DIV = 1440; musicxml.TYPE.update({v + 'q': v + 'q' for v in ('8', '16', '32')})
+musicxml.DIV = 1440; musicxml.TYPE.update({v + 'q': v + 'q' for v in ('8', '16', '32')}, **{'64': '64th'})
+# triplets inside a longer triplet are written as nine in the time of four, as in the prelude, because Verovio loses its place in a tuplet within a tuplet. Crooks stay as printed.
+parse.CROOK = type('Crooks', (dict,), {'__contains__': lambda s, k: False})(parse.CROOK)
+def tails(m):  # the quick notes that end a trill (64ths): the exporter leaves them unbeamed
+    run = []
+    for n in m.findall('note') + [None]:
+        if n is not None and n.find('chord') is not None: continue
+        if n is not None and n.findtext('type') == '64th' and n.find('pitch') is not None: run.append(n); continue
+        for i, k in enumerate(run if len(run) > 1 else []):
+            at = next(k.find(t) for t in ('stem', 'time-modification', 'accidental', 'type') if k.find(t) is not None)
+            for q in (4, 3, 2, 1): x = E.Element('beam', number=str(q)); x.text = 'begin' if i == 0 else 'end' if i == len(run) - 1 else 'continue'; at.addnext(x)
+        run = []
 def five(m):
     run = []
     for n in m.findall('note'):
@@ -38,7 +51,7 @@ def five(m):
         if i == 4: run = []
     assert not run, 'five notes that do not make a group'
 # players the prelude does not have: name, and the line they stand after in the score
-for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('hp', 'Harp', 'timp'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
+for p, name, after in [('bcl', 'Bass clarinet', 'cl3'), ('tb4', 'Trombone 4', 'tb3'), ('timp2', 'Timpani 2', 'timp'), ('hp', 'Harp', 'timp2'), ('bell1', 'Stage bells 1', 'hp'), ('bell2', 'Stage bells 2', 'bell1')]:
     build.NAMES.insert([n[0] for n in build.NAMES].index(after) + 1, (p, name, 0))
 if any(n['part'] == 'bcl' for n in build.ns) and 'bcl' not in parse.TR: sys.exit(f'{NAME}: parse.py does not say how far the bass clarinet sounds from its written note (TR, CROOK, CROOKKEY)')
 gap = [b for b in range(min(own), max(own)) if b not in own]
@@ -62,12 +75,12 @@ for l in j['lines']:
     hit = {(d[0], d[1]) for d in l['d'] if d[2] in ATONCE}
     for n in l['n']: n[7] |= 4096 if (n[0], n[1]) in hit else 0
 (OUT / 'orch.json').write_text(json.dumps(dict(a=min(own), z=max(own), lines=j['lines']), ensure_ascii=False))
-X = E.parse(str(ST / f'musicxml/parsifal-{NAME}.musicxml')); root = X.getroot(); pl = root.find('part-list'); voices = root.findall('part'); time = [m.find('attributes/time') for m in voices[0].findall('measure')]
+X = E.parse(str(SCORE)); root = X.getroot(); pl = root.find('part-list'); voices = root.findall('part'); time = [m.find('attributes/time') for m in voices[0].findall('measure')]
 for p, name, _ in build.NAMES:
     s = E.SubElement(pl, 'score-part', id=p); E.SubElement(s, 'part-name').text = name
-    musicxml.part(root, p, False); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
+    musicxml.part(root, p, True); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
     for i, m in enumerate(ms):
-        five(m)
+        five(m); tails(m)
         for x in m.iter('mfp'): x.tag = 'other-dynamics'; x.text = 'mfp'
         for a in m.findall('attributes'):
             for k in a.findall('key'): a.remove(k)
