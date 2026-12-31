@@ -3156,5 +3156,60 @@
    "german": "(Sie verfällt in heftiges Zittern und lässt die Arme matt sinken.)",
    "english": "(She falls into violent trembling and lets her arms sink limply.)"
   }
- ]
+ ],
+ "second_reading": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "bars": [
+   7,
+   8,
+   24,
+   27,
+   38,
+   41,
+   58,
+   68,
+   77,
+   79,
+   102,
+   105,
+   113,
+   117,
+   125,
+   138,
+   158,
+   169,
+   171,
+   200,
+   212,
+   218,
+   220,
+   224,
+   228,
+   234,
+   252,
+   261,
+   288,
+   292,
+   304,
+   305,
+   318
+  ],
+  "differences": [
+   {
+    "bar": 228,
+    "what": "D3 on beats 1.75 and 2: the first reader has D sharp as in bar 227, the print has no sharp for it here",
+    "right": "print has D natural, D sharp likely; now marked as doubtful"
+   },
+   {
+    "bar": 292,
+    "what": "tremolo written two ways, same notes",
+    "right": "first"
+   },
+   {
+    "bar": 304,
+    "what": "D flat 4 in the left hand is tied over from bar 303, second reader had D natural",
+    "right": "first"
+   }
+  ]
+ }
 }
