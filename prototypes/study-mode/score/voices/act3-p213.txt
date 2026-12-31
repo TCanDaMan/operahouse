@@ -1120,7 +1120,8 @@ M 81 0 I1 slur 81 2
 M 81 2 L <
 M 81 4 L !
 U1 81 | 0+.5:D5 .5+.5:G4 1+1:Bb4 2+.5:~Bb4 2.5+.5:A4 3+.75:G#4 3.75+.25:F5
-D1 81 | 0+1:r 1+2:Bb3 3+1:B3
+# ? bar 81, last beat, upper staff: B3 has no natural after the Bb3 of beat 2; entered as Bb3, as printed, though B natural would fit the harmony
+D1 81 | 0+1:r 1+2:Bb3 3+1:Bb3
 S1 81 | 0+.5:Bb3 .5+3.5:r
 I1 81 | 0+1.5:F3 1.5+.5:E3 2+1:Eb3 3+1:D3
 T1 81 | 0+2:G2 2+1:Gb2 3+1:F2
@@ -1165,6 +1166,7 @@ M 84 0 L fp
 M 84 1.5 L p
 M 84 1.5 S1 tenuto
 M 84 2 L cresc.
+# ? bar 84, beat 3, upper staff: E5 has no flat in print, though the singer and the voice below both have Eb there; entered as printed
 U1 84 | 0+.75:r .75+.25:Db4 1+.75:D5 1.75+.25:G4 2+1.5:E5 3.5+.5:Ab4
 D1 84 | 0+1.5!:F4 1.5+.5:r 2+1:Eb4 3+1:r
 S1 84 | 0+1.5!:G3,Bb3 1.5+.5:E4 2+1:r 3+1:D4
@@ -1268,7 +1270,7 @@ M 93 0 L1 wedge-1.75
 M 93 2 L (Pk.)
 U1 93 | 0+3:^Bb4 3+1:Ab4
 D1 93 | 0+2:Bb3,Eb4,Gb4 2+2:Cb4,F4
-L1 93 | 0+.75:Eb2,Eb3 .75+.25:D2,D3 1+.75:Db2,Db3 1.75+.25:C2,C3 2+2*24:Bb1,Db3
+L1 93 | 0+.75:Eb2,Eb3 .75+.25:D2,D3 1+.75:Db2,Db3 1.75+.25:C2,C3 2+2*12:Db2,Db3
 M 94 0 U p
 M 94 0.25 U (Vl.)
 M 94 0.25 U p
@@ -2141,6 +2143,7 @@ M 201 0.25 L >
 M 201 1.5 L !
 M 201 2.5 L dim.
 M 201 2 S1 slur 201 3
+# ? bar 201, beat 3: the singer's F has no flat in print while the lower staff has Fb3 (and the singer had Fb in bar 199); entered as printed
 U1 201 | 0+1:r 1+2:Ab4 3+.5:~Ab4 3.5+.5:Db4
 D1 201 | 0+2:Fb3,Cb4 2+2:r
 S1 201 | 0+2:Db3 2+1:Cb4 3+1:Bb3
