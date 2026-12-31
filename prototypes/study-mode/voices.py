@@ -190,7 +190,7 @@ def data():
     text=json.load(open(HERE+'/score/voices/grail-text.json'))
     d=dict(section='act1-grail-nehmet-hin',title='Parsifal, Act I: the uncovering of the Grail, "Nehmet hin"',source='Vocal score, Rubinstein, Schott 1882, pp. 78-89, archive.org/details/parsifaleinbhn00wage',
       barNote='Bars count from "Sehr langsam". Bars 7-19 (passage "link") are the orchestra alone, nobody sings, and so are 26-35 ("light") and 41-53 ("fade"); bar 88 is orchestra too. preludeBar is the prelude bar with the same music; after bar 30 the scene leaves the prelude and it is null. For piano notes, staff is the printed staff (1 upper, 2 lower). statement is the number of the statement in text.statements (from 0), word the number of the entry in its words.',
-      bars=[dict(bar=b,passage=n,time=[4,4],keyFifths=fifths(b),quarterBpm=bpm(b),preludeBar=b if b<=30 else None) for n,a,z in pas for b in range(a,z+1)],tempoWords=[dict(bar=b,beat=0,text=t) for b,t in TW],stage=text['stage'],lines=lines,text=text)
+      bars=[dict(bar=b,passage=n,time=[4,4],keyFifths=fifths(b),quarterBpm=bpm(b),preludeBar=b if b<=30 else None) for n,a,z in pas for b in range(a,z+1)],tempoWords=[dict(bar=b,beat=0,text=t) for b,t in TW],marks=[dict(bar=b,beat=r(q),on=t,text=w) for b,q,t,w in printed()],stage=text['stage'],lines=lines,text=text)
     json.dump(d,open(HERE+'/data/parsifal-grail-voices.json','w'),ensure_ascii=False,indent=1)
 TREM=F(1,8)
 # loudness of the piano from bar 26, from the printed pp p cresc. f dim. (bar, beat, key speed)
@@ -307,6 +307,84 @@ def mark(m,k,staff=None):
 # printed clef changes and octave lines: (bar, beat, what, staff)
 CH=((6,F(3),'treble',1),(8,F(0),'treble',2),(14,F(2),'bass',2),(15,F(2),'bass',1),(16,F(3,2),'treble',1),(16,F(5,2),'bass',1),(17,F(1,4),'treble',1),(18,F(3,2),'treble',2),(20,F(0),'bass',1),(20,F(0),'bass',2),(26,F(0),'treble',1),(27,F(0),'treble',2),(30,F(3),'bass',2),(27,F(5,4),'8va',1),(31,F(1,2),'8end',1),
             (8,F(1,2),'8va',1),(11,F(0),'8end',1),(46,F(0),'8va',1),(46,F(9,8),'8end',1),(47,F(0),'8va',1),(47,F(7,6),'8end',1),(48,F(0),'8va',1),(48,F(7,6),'8end',1),(18,F(9,4),'8va',1),(20,F(0),'8end',1),(103,F(3),'bass',1),(104,F(0),'treble',1),(108,F(3),'bass',1),(109,F(0),'treble',1),(125,F(0),'bass',1),(132,F(0),'treble',1),(132,F(0),'treble',2))
+def printed():   # the "M" lines of the .txt: bar, beat, on what (a voice, a hand, or U and L for the staves), what
+    out=[]
+    for l in open(HERE+'/score/voices/grail-nehmet-hin.txt'):
+        h=l.split(None,4)
+        if h and h[0]=='M' and '|' not in l: out.append((int(h[1]),F(h[2]),h[3],h[4].strip()))
+    return out
+XV={'R':'1','L':'5','A':'5','M':'6','B':'7','U1':'1','D1':'2','I1':'3','S1':'5','I2':'7','T1':'6','A1':'8'}
+SIGNS={'accent':'accent','^':'strong-accent','stacc':'staccato','wedge':'staccatissimo','tenuto':'tenuto','fermata':'','tr':''}
+def putmarks(R,a,z,ids):   # write them into the finished pages; what stood there from the first version gives way to the same mark
+    miss=[]; pr=[x for x in printed() if a<=x[0]<=z]; words={}
+    for b,q,t,w in pr:
+        if not w.startswith('slur'): words.setdefault(b,set()).update([w]+w.split()); words[b]|={re.sub(r'[().]','',x).strip() for x in [w]+re.findall(r'\([^)]*\)',w)}
+    on={}; M={}
+    for i,pt in enumerate(R.findall('part')):
+        for m in pt:
+            b=int(m.get('number')); M[i,b]=m; t=0
+            for d in m.findall('direction'):
+                k=d.find('direction-type')[0]; v=k[0].tag if k.tag=='dynamics' else k.text
+                if k.tag=='wedge' or k.tag in('dynamics','words') and k.get('font-weight')!='bold' and (v in words.get(b,()) or re.sub(r'[().]','',v).strip() in words.get(b,())): m.remove(d)
+            for x in m:
+                d=int(x.findtext('duration') or 0)
+                if x.tag=='backup': t-=d
+                elif x.tag=='forward': t+=d
+                elif x.tag=='note' and x.find('chord') is None:
+                    if x.find('rest') is None: on.setdefault((i,x.findtext('voice') or '1'),{})[(b-a)*4+F(t,DIV)]=x
+                    t+=d
+    def place(t,b):
+        if t in ids: return ids.index(t),'1'
+        return (len(ids),XV[t if b>30 else t[0]]) if t not in('U','L') and t[0] in 'RLAMBUDIST' else None
+    def near(t,b,q):
+        k=place(t,b); L=on.get(k,{}) if k else {}; x=(b-a)*4+q; y=min(L,key=lambda v:abs(v-x),default=None)
+        return (y,L[y]) if y is not None and abs(y-x)<=F(1,8) else (None,None)
+    def nots(n):
+        N=n.find('notations')
+        if N is None:
+            N=E.Element('notations'); ly=n.find('lyric'); ly.addprevious(N) if ly is not None else n.append(N)
+        return N
+    busy=[]
+    for b,q,t,w in pr:
+        m=re.match(r'slur (\d+) ([\d./]+)',w)
+        if m:
+            if int(m[1])>z: continue
+            x,n=near(t,b,q); y,o=near(t,int(m[1]),F(m[2]))
+            if o is None or y<=(x or 0) and t not in ids:   # it ends in another voice of the piano
+                want=(int(m[1])-a)*4+F(m[2]); y,o=next(((v,L[v]) for k,L in on.items() if k[0]==len(ids) for v in L if abs(v-want)<=F(1,8)),(None,None))
+            if n is None or o is None or x>=y: miss.append((b,float(q),t,w)); continue
+            i=place(t,b)[0]
+            if any(s.get('type')=='start' for s in n.iter('slur')) and any(s.get('type')=='stop' for s in o.iter('slur')) and i<len(ids): continue
+            k=next(k for k in range(1,17) if not any(j==i and k==c and x<=e and y>=d for j,c,d,e in busy)); busy.append((i,k,x,y))
+            sub(nots(n),'slur',type='start',number=k); sub(nots(o),'slur',type='stop',number=k); continue
+        rest=[]
+        for v in w.split():
+            m=re.fullmatch(r'(accent|\^|stacc|wedge|tenuto|fermata|tr)(?:-([\d./]+))?',v)
+            if not m: rest.append(v); continue
+            L=on.get(place(t,b) or next((k for k in((len(ids),v) for v in(('1','2','3') if t=='U' else ('5','6','7'))) if any(abs(x-(b-a)*4-q)<F(1,8) for x in on.get(k,{}))),None),{}); lo=(b-a)*4+q-F(1,8); hi=(b-a)*4+(F(m[2]) if m[2] else q)+F(1,8); hit=[n for x,n in L.items() if lo<=x<=hi]
+            if not hit: miss.append((b,float(q),t,v))
+            for n in hit:
+                N=nots(n)
+                if m[1]=='fermata': sub(N,'fermata',type='upright'); continue
+                if m[1]=='tr': sub(sub(N,'ornaments'),'trill-mark'); continue
+                A=N.find('articulations'); A=sub(N,'articulations') if A is None else A
+                if A.find(SIGNS[m[1]]) is None: sub(A,SIGNS[m[1]])
+        k=ids.index(t) if t in ids else len(ids); at=M.get((k,b)); st=None if t in ids else 1 if t=='U' or t[0] in 'RUMDI' else 2; run=[]
+        if at is None: continue
+        if t not in ids and t!='U' and t!='L' and t[0] not in 'RLAMBUDIST': continue   # a singer who is not on this page
+        def one(f):
+            d=E.Element('direction',placement='above'); f(sub(d,'direction-type'))
+            if q: sub(d,'offset',round(q*DIV))
+            if st: sub(d,'staff',st)
+            i=next((i for i,x in enumerate(at) if x.tag in('note','forward','backup')),len(at)); at.insert(i,d)
+        def words_():
+            if run: x=' '.join(run); run.clear(); one(lambda T:sub(T,'words',x,font_style='italic'))
+        for v in rest:
+            if v in('<','>','!'): words_(); one(lambda T:sub(T,'wedge',type={'<':'crescendo','>':'diminuendo','!':'stop'}[v]))
+            elif v in('p','f','pp','ppp','ff','mf','fp','sf','sfz') and not(run and run[-1] in('più','molto')): words_(); one(lambda T:sub(sub(T,'dynamics'),v))
+            else: run.append(v)
+        words_()
+    for x in miss: print('mark without a note:',*x)
 def xml(name,a,z,ids):
     hiB=z
     R=E.Element('score-partwise',version='4.0'); sub(sub(R,'work'),'work-title','Parsifal, Act I: “Nehmet hin”'+('' if name=='whole' else ' ('+{'first':'first statement','second':'second statement','link':'between the statements','light':'the light falls','titurel':'Titurel','fade':'the light fades','bread':'Wein und Brod','blood':'Blut und Leib','knights':'the knights','selig':'Selig in Liebe'}[name]+')'))
@@ -459,6 +537,7 @@ def xml(name,a,z,ids):
             p=x.find('pitch'); k=accs[x.findtext('staff')](p.findtext('step')+{'1':'#','-1':'b','-2':'bb',None:''}[p.findtext('alter')]+p.findtext('octave'))
             if k:
                 o=E.Element('accidental'); o.text=k; at=x.findall('dot') or [x.find('type')]; at[-1].addnext(o)
+    putmarks(R,a,hiB,ids)   # z is used again above
     os.makedirs(HERE+'/musicxml',exist_ok=True); E.ElementTree(R).write(f'{HERE}/musicxml/parsifal-grail-{name}.musicxml',xml_declaration=True,encoding='UTF-8',pretty_print=True)
 if __name__=='__main__':
     check(); data(); make_midi()

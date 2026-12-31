@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 89-93 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 89-93 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "statements": [
   {
    "passage": "gurnemanz",
@@ -32,7 +36,10 @@
      "there"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why standest thou there?",
+    "forman": "Why still standest thou here?"
+   },
    "notes": [
     "was-why"
    ]
@@ -59,7 +66,10 @@
      "you saw"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Wist thou what thou saw'st?",
+    "forman": "Know'st thou what thou saw'st?"
+   },
    "notes": [
     "weisst"
    ]
@@ -90,7 +100,10 @@
      "a fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou art then nothing but a Fool!",
+    "forman": "A fool thou art and nothing more!"
+   },
    "notes": [
     "thor"
    ]
@@ -113,7 +126,10 @@
      "toward your own path"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come away, on thy road be gone",
+    "forman": "Up now and out and hence away!"
+   },
    "notes": []
   },
   {
@@ -170,7 +186,10 @@
      "the goose"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And put my rede to use: Leave all our swans for the future alone And seek thyself, gander, a goose.",
+    "forman": "But put my word to use: vex not the swans here again from to-day, and seek, like a gander, thy goose!"
+   },
    "notes": [
     "gans",
     "schwan"
@@ -198,12 +217,16 @@
      "the pure fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "\"By pity 'lightened, The guileless Fool\"",
+    "forman": "\"The spotless fool by fellow-pain who knows\""
+   },
    "notes": [
     "mitleid",
     "wissend",
     "broken-off",
-    "thor"
+    "thor",
+    "poem-5"
    ]
   },
   {
@@ -225,7 +248,10 @@
      "in the faith (im = in dem, \"in the\")"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Blessed Believing!",
+    "forman": "Blessed in faith!"
+   },
    "notes": [
     "selig"
    ]
@@ -271,7 +297,10 @@
      "in the faith (im = in dem, \"in the\")"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Blessed Believing!",
+    "forman": "Blessed in faith!"
+   },
    "notes": [
     "selig"
    ]
@@ -317,6 +346,10 @@
   "one-word": {
    "flag": "odd in the print",
    "text": "The middle soprano line has only the word Selig, stretched over five bars, while the lines above and below it sing all of Selig im Glauben."
+  },
+  "poem-5": {
+   "flag": "not in the poem",
+   "text": "The printed poem of 1877 ends the act with Gurnemanz's words. The voice from above and the last Selig im Glauben were added with the music; Corder and Forman have them only earlier in the scene, and their lines from there are given here."
   }
  },
  "stage": [
@@ -338,7 +371,7 @@
   {
    "bar": 57,
    "german": "Die letzten Ritter und Knappen haben hier den Saal verlassen: die Thüren werden geschlossen. Parsifal hatte bei dem vorangehenden stärksten Klagerufe des Amfortas eine heftige Bewegung nach dem Herzen gemacht, welches er krampfhaft eine Zeitlang gefasst hielt; jetzt steht er noch, wie erstarrt, regungslos da.",
-   "english": "The last knights and squires have now left the hall: the doors are closed. At Amfortas's loudest cry of pain, earlier, Parsifal had made a violent movement toward his heart, which he held clutched for some time; now he still stands there motionless, as if frozen."
+   "english": "The last knights and squires have now left the hall: the doors are closed. At Amfortas's loudest cry of pain, earlier, Parsifal had made a violent movement toward his heart, which he held clutched for some time; now he still stands there motionless, as if turned to stone."
   },
   {
    "bar": 61,
@@ -368,7 +401,49 @@
  ],
  "second_reading": {
   "by": "Transcribe Parsifal opening and Klingsor scene",
-  "bars": [7, 19, 36, 51, 67, 68, 72, 84, 85, 86],
+  "bars": [
+   7,
+   19,
+   36,
+   51,
+   67,
+   68,
+   72,
+   84,
+   85,
+   86
+  ],
   "differences": []
+ },
+ "marks": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "what": "slurs, dots, wedges, accents, dashes and hairpins added for all 92 bars",
+  "second_reading": "not done",
+  "notes_changed": [
+   {
+    "bar": 19,
+    "what": "Eb4 held over from bar 18, not struck again"
+   },
+   {
+    "bar": 20,
+    "what": "first Eb4 held over from bar 19"
+   },
+   {
+    "bar": 27,
+    "what": "first Ab4 held over from bar 26"
+   },
+   {
+    "bar": 31,
+    "what": "beat 4: F#5 and A4 held over (printed before as Gb5 and Bbb4)"
+   },
+   {
+    "bar": 36,
+    "what": "Ab3 held over from bar 35"
+   },
+   {
+    "bar": 84,
+    "what": "G3 and E3 held over from bar 83"
+   }
+  ]
  }
 }
