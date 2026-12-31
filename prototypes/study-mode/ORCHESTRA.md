@@ -183,6 +183,8 @@ The work folder's expand.py adds to that of act2-p117: `Q( )` quarters, `E( )` e
 
 Rehearsal numbers: 213 at bar 1; 214 at 13; 215 at 25; 216 at 39; 217 at 49; 218 at 61; 219 at 69; 220 at 86; 221 at 108; 222 at 130; 223 at 147; 224 at 159; 225 at 170; 226 at 187; 227 at 208; 228 at 231.
 
+Second reading of act3-p202, all 239 bars, by another thread (2026-12-31): 1 wrong bar, corrected: 31 (English horn, a tie that is not printed). Bar 118, cellos respelled F double sharp. Bar 231, English horn: E really has no flat in print, kept as E flat (tied from bar 230).
+
 ## Pages of act2-p147 (vol. 2, image = bars)
 
 Sideways pairs unless marked: 155/156 (from the new key) = 1-4; 157/158 = 5-12; 159/160 = 13-19; 161/162 = 20-26; 163/164 = 27-34; 165/166 = 35-41; 167/168 = 42-47; 169/170 = 48-53; 171/172 = 54-58; 173/174 = 59-64; 175/176 = 65-68; 177/178 = 69-73; 179/180 = 74-78; upright: 181 = 79-85; 182 = 86-96; 183 = 97-104; 184 = 105-110; sideways: 185/186 = 111-114; 187/188 = 115-117; 189/190 = 118-120; upright: 191 = 121-125, then act2-p163.
