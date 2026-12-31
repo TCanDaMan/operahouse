@@ -11,7 +11,7 @@ key 1 1 Ab
 13 1 Bbm7 ii7
 13 3 Eb7 V7
 14 1 Ab I
-19 1 .
+19 3.5 .
 key 20 2 c
 20 2 -
 25 3 Cm i
@@ -25,7 +25,7 @@ key 20 2 c
 32 1 Dh7/F iih7
 32 3 G7 V7
 33 1 Cm i
-37 1 .
+38 4 .
 key 39 1 Ab
 39 1 Ab I
 39 3 Fm vi

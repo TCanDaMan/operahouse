@@ -71,3 +71,16 @@ tuba|instrument|Bass tuba|tuba,bass tuba|tu|The lowest brass instrument in the o
 harp|instrument|Harp|harp,harps|hp|A large instrument with upright strings plucked with both hands. Seven pedals change the notes.
 grailbells|instrument|Grail bells|castle bells,Grail bells,bells of the Grail castle|act1:1105|Bells in the castle that sound the same four low notes over and over as Gurnemanz leads Parsifal there. Real bells that low would weigh many tons, so theaters use special instruments or recordings.
 thundermachine|instrument|Thunder machine|thunder machine,thunder|thunder|A device that makes the sound of thunder in a theater. Wagner's full score writes a line for it at the end of Act II, when the castle falls.
+romannumerals|music|Roman numerals|Roman numeral,Roman numerals||In music theory, numbers for the chords of a key: I is the chord on the first note of the key, the home chord, V the chord on the fifth. Capital letters mean a major chord, small letters a minor one. They show what a chord does, whatever the key.
+dominant|music|Dominant|dominant||The chord on the fifth note of a key. It pulls toward the home chord more strongly than any other. In A flat major it is E flat.
+seventhchord|music|Seventh chord|seventh chord,seventh chords||A chord of four notes, with a seventh above its lowest note. It sounds less settled than a chord of three notes and usually wants to move on.
+halfdiminished|music|Half-diminished|half-diminished||A soft, unsettled chord of four notes: a minor third, another minor third, then a major third. Wagner is known for it, above all at the start of Tristan und Isolde.
+diminishedseventh|music|Diminished seventh|diminished seventh,diminished sevenths||A tense chord of four notes, each a minor third above the last. As all the steps are equal, it can lead to several different keys.
+minorthird|music|Minor third|minor third,minor thirds||The distance of three half steps, for example from A flat to C flat.
+cadence|music|Cadence|cadence,full close||The chords that end a phrase, like punctuation in a sentence. The strongest goes from the dominant to the home chord.
+deceptive|music|Deceptive cadence|deceptive cadence||The dominant leads you to expect the home chord, and another chord comes instead. The music goes on where it could have ended. Wagner uses it often.
+suspension|music|Suspension|suspension,suspensions||One note of a chord is held while the chord under it changes. It rubs against the new chord, then steps down into it.
+sequence|music|Sequence|sequence||A short piece of music repeated at once, higher or lower each time.
+modulation|music|Modulation|modulation||A change from one key to another in the course of a piece.
+pedalnote|music|Pedal note|pedal note||A low note held or repeated while the chords above it change. The name comes from the pedals of the organ.
+enharmonic|music|Enharmonic|enharmonic||One key on the piano with two names, for example C flat and B. The sound is the same; the spelling shows where the music is going.
