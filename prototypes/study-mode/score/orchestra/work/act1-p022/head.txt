@@ -3,7 +3,7 @@
 # Typed 2026-12-31 by one reader; all 348 bars second-read the same day by another thread: 1 bar with a wrong note (19), corrected.
 # Written pitch, except: horns in the old bass clef (e.g. bars 266-276) are entered an octave higher than printed, to sound right.
 # The contrabassoon is printed at its sounding pitch.
-# Slurs are not entered yet. Loudness signs fp and sfp were compared with the print in every bar.
+# Slurs, wedges, cresc., dim., pizz. and arco typed afterwards for all bars, one reader, not second-read; that pass found missing ties in bars 28, 59, 67, 74, 121, 135, 309 and 341, entered. Loudness signs fp and sfp were compared with the print in every bar.
 # Not in the data (no way to write them): grace notes, in bars 28-32 (string trills), 57 and 125 (violins), 144 (violins 2), 167 (violas), 252 (violins 1), 274-275 (flute 1, violins 1), 278 and 280-281 (cellos).
 # Bar 5: the violas have one eighth rest too many in the print.
 # Bar 96: "Cl. 1 u. 2" is probably a misprint for 2 and 3.
