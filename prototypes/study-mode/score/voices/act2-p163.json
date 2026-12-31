@@ -10,7 +10,7 @@
  },
  "poem_checked": true,
  "older_checked": true,
- "second_reading": {},
+ "second_reading": {"by": "Transcribe Parsifal Act III ending", "bars": [12, 15, 48, 64, 81, 83, 87, 90, 102, 116, 120, 124, 133, 154, 178, 187, 197, 200, 204, 205, 211, 215, 227], "differences": [{"bar": 200, "what": "trombone chord: G sharp (first) or G (second). The print has no sharp; bar 202 repeats the chord with G sharp, and bar 199 opens with the same chord spelled F, A flat, C flat, E flat. The first reader had noted it as a misprint.", "right": "first"}]},
  "statements": [
   {
    "passage": "The name",
