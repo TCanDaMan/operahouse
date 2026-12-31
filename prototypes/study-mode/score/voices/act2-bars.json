@@ -1,8 +1,8 @@
 {
  "about": "Act-long bar number = bar in the stretch + add.",
- "total": 1400,
+ "total": 1539,
  "gaps": [
-  "pages 133-146 missing before act2-p147"
+  "act2-p133: C3 is tied over the join but does not sound at the end of the stretch before"
  ],
  "stretches": [
   {
@@ -26,43 +26,53 @@
    ]
   },
   {
-   "name": "act2-p147",
-   "page": 147,
+   "name": "act2-p133",
+   "page": 133,
    "add": 521,
-   "bars": 125,
+   "bars": 139,
    "act": [
     522,
-    646
+    660
+   ]
+  },
+  {
+   "name": "act2-p147",
+   "page": 147,
+   "add": 660,
+   "bars": 125,
+   "act": [
+    661,
+    785
    ]
   },
   {
    "name": "act2-p163",
    "page": 163,
-   "add": 646,
+   "add": 785,
    "bars": 230,
    "act": [
-    647,
-    876
+    786,
+    1015
    ]
   },
   {
    "name": "act2-p175",
    "page": 175,
-   "add": 876,
+   "add": 1015,
    "bars": 265,
    "act": [
-    877,
-    1141
+    1016,
+    1280
    ]
   },
   {
    "name": "act2-p189",
    "page": 189,
-   "add": 1141,
+   "add": 1280,
    "bars": 259,
    "act": [
-    1142,
-    1400
+    1281,
+    1539
    ]
   }
  ]
