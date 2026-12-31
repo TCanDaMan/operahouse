@@ -1,6 +1,6 @@
 # Parsifal, Act II, act2-p094: Klingsor and Kundry, 426 bars, the orchestra
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 8 to 88 (page table in ORCHESTRA.md).
-# One reader, 2026-12-31. No slurs, no grace notes (only the notes they lead to). Notes with one or two slashes are written out as sixteenths.
+# One reader, 2026-12-31. Slurs, swells, tempo and words by the same reader, not second-read; no grace notes (only the notes they lead to). Notes with one or two slashes are written out as sixteenths.
 # Second-read against the pages by another thread, all 426 bars, 2026-12-31: bars 9-10, 50-55, 145, 282, 381-382 corrected.
 # Contrabassoon at the pitch it is printed.
 # ? 145-146: horn 1 repeats its F without a printed tie

@@ -1657,7 +1657,7 @@ D1 99 | 0+1.5:B3 1.5+1.5:A#3 3+1.5:Db4
 S1 99 | 0+1.5:~C#3 1.5+1:~C#3 2.5+.5:D3 3+1.5:Eb3
 T1 99 | 0+1.5:E#2 1.5+1.5:F#2 3+1.5:G2
 V kun 100 | 0+1:r 1+.5:Fb4=wann 1.5+.5:Eb4=spät 2+.5:r 2.5+.5:B4=und 3+.5:B4=fern 3.5+.75:C5=du 4.25+.25:C5=ge-
-# ? bar 100 U1, F flat printed, with a natural before the flat; bassoon, clarinet, violins and violas were typed as F natural. For another look at the full score.
+# FULL SCORE: bar 100 U1: F flat, printed as a natural and a flat (clarinet 1, bassoon 1, first violins, violas); the piano was right, the four players are corrected.
 U1 100 | 0+.5:~B4 .5+.5:C5 1+.5:Fb4 1.5+.5:Eb4 2+.5:Db5 2.5+.5:B4 3+.5:~B4 3.5+.5:C5 4+.5:Fb4
 D1 100 | 0+1.5:C4 1.5+1.5:Db4 3+1.5:C4
 S1 100 | 0+1:~Eb3 1+.5:Fb3 1.5+1.5:Eb3 3+1:~Eb3 4+.5:Fb3
