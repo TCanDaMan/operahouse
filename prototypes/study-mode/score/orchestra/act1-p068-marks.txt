@@ -1,0 +1,67 @@
+tempo 3 Etwas lebhafter.
+tempo 11 Wieder wie zuvor.
+tempo 24 Sehr beschleunigend.
+tempo 26 Lebhaft.
+tempo 42 Lebhaft.
+tempo 58 rall.
+tempo 59 a tempo
+tempo 67 Langsamer werdend.
+tempo 71 Sehr mässig.
+tempo 84 Immer langsamer.
+tempo 91 Sehr langsam.
+tempo 101 Allmählich etwas belebter.
+tempo 114 Gedehnt und breit.
+tempo 120 Wieder belebend.
+tempo 126 Immer lebhafter.
+tempo 138 Wieder zurückhaltend und gedehnt.
+tempo 161 Immer langsamer.
+words cb | 8:1 pizz.
+words cb | 9:1 Bogen
+words bn12 tb12 tu | 24:1 molto cresc.
+words vc cb | 24:1 cresc.
+words vn2 va | 25:1 cresc.
+words vn2 cb | 40:1 pizz.
+words vn2 va | 42:1 cresc.
+words cb | 43:1 Bogen
+words vn1 | 47:1 dim.
+words vc cb | 53:1 dim.
+words vn1 vn2 va | 54:1 trem.
+words vn1 vn2 va vc cb | 56:1 cresc.
+words vn1 vn2 va vc cb | 58:1 dim.
+words vn1 vn2 va vc cb | 59:1 cresc.
+words vn1 vn2 va vc cb | 62:1 cresc.
+words vn1 vn2 va vc cb | 65:1 dim.
+words vn1 vn2 va | 82:1 cresc.
+words vc cb | 84:1 dim.
+words eh cl1 | 91:1 ausdrucksvoll
+words ob1 eh | 96:1 ausdrucksvoll
+words ob1 eh | 98:1 dim.
+words vn2 va vc | 104:1 poco cresc.
+words cb | 105:2 pizz.
+words cl1 | 107:1 ausdrucksvoll
+words vn1 | 108:1 ausdrucksvoll
+words cb | 113:4 Bogen
+words cl1 | 115:1 ausdrucksvoll
+words cb | 116:1 pizz.
+words cb | 117:1 Bogen
+words ob1 | 117:1 ausdrucksvoll
+words vn1 vn2 va | 123:1 immer pp
+words fl1 | 125:3 cresc.
+words ob1 ob2 cl1 | 125:1 cresc.
+words bn1 bn2 vn1 vn2 va vc cb | 125:1 cresc.
+words vn1 | 128:3 cresc.
+words ob1 ob23 hn34 bn12 bn3 vn1 vn2 va vc cb | 132:1 cresc.
+words cl1 cl23 | 132:3 cresc.
+words fl12 ob1 ob23 eh cl1 cl23 hn12 bn1 | 138:2 molto cresc.
+words vn2 va | 138:1 molto cresc.
+words vc cb | 138:1 cresc.
+words vn1 | 139:4 dim.
+words vn2 va | 139:3 dim.
+words vc cb | 140:1 dim.
+words vn1 | 141:2.5 cresc.
+words vn2 va | 141:3 cresc.
+words vc cb | 141:3 cresc.
+words vn1 | 142:4 dim.
+words vn2 va vc cb | 142:3 dim.
+words vn1 vn2 va | 160:1 poco cresc.
+words vc | 183:1 ersterbend
