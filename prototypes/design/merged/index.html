@@ -291,6 +291,13 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .fabout{margin:18px 0 6px;max-width:760px}.fabout h2{margin:0 0 4px;font-size:26px}.fabout h2 span{font:500 14px/1 system-ui,sans-serif;color:var(--dim);white-space:nowrap;letter-spacing:0}.fabout p{margin:0 0 12px;font-size:18px;line-height:1.5;max-width:62ch}.fabout .tabs{max-width:460px}
 .fcred{font-size:13px;color:var(--dim);max-width:70ch}.fcred a{min-height:0;min-width:0}.hint .link{display:inline;min-height:0;font-size:16px;text-decoration:underline}
 @media(max-width:760px){.fmap{height:112px}.fmap span{font-size:11px;padding-left:3px}.pit{padding:12px 8px;border-radius:16px}.pit>div{gap:4px;max-width:100%!important}.pit button{font-size:12px}.fwho h2{font-size:26px}.fwho .tabs button{padding:0 10px}.full{gap:11px}.fmix .tabs button{font-size:13px}}
+@media(max-width:760px){.inside nav{display:none}.inside main{padding-bottom:calc(28px + env(safe-area-inset-bottom))}.ways{grid-auto-rows:1fr}.fcap{max-height:80px}
+.fsong .tabs{-webkit-mask-image:linear-gradient(90deg,#0000,#000 18px calc(100% - 34px),#0000);mask-image:linear-gradient(90deg,#0000,#000 18px calc(100% - 34px),#0000);padding:4px 34px 4px 18px;scroll-snap-type:x proximity}.fsong .tabs button{scroll-snap-align:center}}
+.item .range{white-space:nowrap}.fabout .tabs{margin-bottom:14px}
+.pan .cols button{text-shadow:0 1px 6px #182e2bcc,0 0 2px #182e2b}
+.pit button[aria-pressed=true]{background:#4a3d35;color:#fff;box-shadow:inset 0 0 0 2.5px #fffdf6}
+#fpull svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#fpull[aria-pressed=true]{background:var(--ink);color:#fff}#fpull:disabled{opacity:.4}
+.panGo{display:none}@media(max-width:1100px){.panGo{display:flex}}
 </style>
 </head>
 <body>
@@ -364,7 +371,7 @@ function threads(){
 }
 const paths=['Going tonight','Motifs','In the pit','Ideas','Stagings']
 const titles=['The opening','The Grail','Faith'],ranges=['1–6','39–41','44–46']
-let view='home',piece=0,depth=-1,topic=0,zoom=3,beat=0,look=0,source=0,loop=false,part=0,mix=1,count=true,speed=100
+let view='home',piece=0,depth=0,topic=0,zoom=3,beat=0,look=0,source=0,loop=false,part=0,mix=1,count=true,speed=100
 let saved=[]
 try{const k=localStorage.operaLook;if(/^[012]$/.test(k||''))look=+k;else view='door'}catch{view='door'}
 try{
@@ -392,13 +399,13 @@ function door(){
 }
 function home(){
  return '<div class="poster">'+art('hero')+'<div><div class="kicker">Richard Wagner</div><h1>Parsifal</h1><div class="split"><button data-do="open:0" class="pill hot">'+icon(source?'arrow':'play')+['Start with the tune','Follow my recording','Follow silently'][source]+'</button><button aria-label="Listening mode" title="Listening mode" data-do="source">'+icon('down')+'</button></div></div></div>'+
- '<section class="section"><div class="between whole"><h2>The whole opera</h2>'+keys()+'</div>'+pan()+'</section>'+
+ '<section class="section"><div class="between whole"><h2>The whole opera</h2>'+keys()+'<div class="pathArrows panGo">'+ib('prev','pan:-1','Earlier in the opera')+ib('next','pan:1','Later in the opera')+'</div></div>'+pan()+'</section>'+
  '<section class="section"><div class="between"><h2>Listening paths</h2><div class="pathArrows">'+ib('prev','scroll:-1','Previous paths')+ib('next','scroll:1','Next paths')+'</div></div><div class="paths">'+paths.map((p,i)=>'<button class="path" data-do="path:'+i+'">'+art(i)+p+icon('up')+'</button>').join('')+'</div></section>'+
  '<section class="section"><div class="between"><h2>The prelude, every instrument</h2></div>'+PRELUDE.map()+'<div class="hands" style="margin-top:14px"><button class="pill" data-do="full:1">Open the score</button><button class="pill line" data-do="fsit:tb">Sit with the trombones</button></div></section><section class="section"><div class="between"><h2>The Grail scene, with voices</h2></div>'+[[1,'Altos and tenors, unseen'],[20,'The boys, higher up'],[30,'The light falls on the cup'],[36,'Titurel gives thanks'],[54,'The boys, as bread and wine are shared']].map(([b,t])=>'<button class="item" data-do="vox:'+b+'"><span class="round">'+icon('play')+'</span>'+t+'<span class="range">Bar '+b+'</span>'+icon('next')+'</button>').join('')+'</section><section class="section"><div class="between"><h2>Klingsor’s garden, with voices</h2></div><button class="item" data-do="garden:1"><span class="round">'+icon('play')+'</span>The Flower Maidens’ waltz, with a drawn scene<span class="range">24 bars</span>'+icon('next')+'</button></section><section class="section"><div class="between"><h2>Short passages</h2></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
 }
 function render(){
  observe.disconnect();header()
- document.body.classList.toggle('atdoor',view==='door')
+ document.body.classList.toggle('atdoor',view==='door');document.body.classList.toggle('inside',view==='full'||view==='listen')
  $('app').innerHTML=view==='door'?door():view==='home'?home():view==='houses'?houses():view==='full'?FULL.html():player()
  document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads();if(view!=='full')FULL=PRELUDE;FULL.after()
  if(view==='listen'||view==='practice')update(true)
@@ -1054,6 +1061,7 @@ function act(action,button){
  }
  if(FULL.act(cmd,arg))return
  switch(cmd){
+  case 'pan':{const w=document.querySelector('.panwrap');w.scrollBy({left:+arg*w.clientWidth*.8,behavior:'smooth'});break}
   case 'only':only=only===arg?'':arg;document.querySelectorAll('.pan').forEach(p=>p.dataset.only=only);button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='only:'+only));if(only)playMotif(only);break
   case 'motif':playMotif(arg);break
   case 'scene':{const s=SCENES[i];if(!i)openPiece(0);else if(i===6)sheetReturn();else show(s.t,'<p class="prose">'+s.s+'</p><div class="hands">'+s.m.map(m=>'<button class="pill line" data-do="motif:'+(i===3?'bent':m)+'">'+(i===3?'Hear it distorted':'Hear '+(m==='tune'?'the tune':m==='grail'?'the Grail':'Faith'))+'</button>').join('')+(i===3?'<button class="pill line" data-do="motif:grail">Hear the original</button>':'')+'</div>');break}

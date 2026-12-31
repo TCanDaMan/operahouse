@@ -190,7 +190,7 @@ function sungPanel(){
 const ABOUTS=cfg.about||[],aboutAt=b=>ABOUTS.findLastIndex(p=>p[0]<=b);let told2=-1
 const level=()=>depth<0?0:depth
 const aboutHtml=()=>{const i=aboutAt(barAt(pos)+first),p=ABOUTS[i];told2=i;if(!p)return'';const end=(ABOUTS[i+1]?.[0]??B.length+first)-1;return`<h2>${p[1]} <span>bars ${p[0]} to ${end}</span></h2><p>${p[2+level()]}</p>`}
-const about=()=>ABOUTS.length?`<section class="fabout" aria-label="What happens here"><div id="fabout">${aboutHtml()}</div>${tabs(depths,level(),'fdepth','How much to explain')}</section>`:''
+const about=()=>ABOUTS.length?`<section class="fabout" aria-label="What happens here">${tabs(depths,level(),'fdepth','How much to explain')}<div id="fabout">${aboutHtml()}</div></section>`:''
 const meaning=()=>word===null?'Tap a word to see what it means.':(([a,b])=>`<i lang="de">${a}</i>: ${b}`)(SCORE.text[word/100|0].words[word%100])
 function sayWord(w){word=word===w?null:w;ver++;const m=$('fmean');if(m)m.innerHTML=meaning();document.querySelectorAll('[data-do^="fword:"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='fword:'+word));told=word===null?'':meaning();stage.need();cap()}
 let told='',front=[],lastBar=-1,lastWin=''
@@ -240,7 +240,8 @@ function part(i,quiet){
 function sceneHead(){
  return cfg.parts?`<div class="fsong"><h1>${cfg.head[0]}</h1><p>${cfg.head[1]}</p>${cfg.scene?cfg.scene.html():''}${cfg.parts.length<2?'':`<div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||cfg.parts.findLastIndex((q,k)=>k<=seg&&q.tab)===i)}">${p.tab}</button>`:'').join('')}</div>`}</div>`:''
 }
-function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
+let gripOn=false
+function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';const far=stage.info.a<.6,g=$('fgrip'),q=$('fpull');g.hidden=far||!gripOn;if(q.disabled!==far)q.disabled=far;cap()}
 function bits(){
  cfg.tell?.()
  document.querySelectorAll('.full [data-do="fplay"]').forEach(t=>{t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')})
@@ -252,13 +253,13 @@ function html(){
  return `<div class="full"><div class="between fhead"><button class="crumb" data-do="home">${icon('back')} Parsifal</button><div class="looks">${tabs(['Notes','Both','Ribbons'],look,'look','How to see the music')}</div></div>
  ${sceneHead()}
  <div class="fstage"><canvas id="fcv" tabindex="0" role="application" aria-label="The score, ${title()}. Arrow keys move by a bar, plus and minus change the size, space plays."></canvas><div class="fgrip" id="fgrip" role="slider" tabindex="0" aria-label="Pull the lines apart" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5h18M3 13h18"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M3 12h18M3 20h18"/></svg><i></i></div></div>
- <div class="fcaprow"><p class="fcap" id="fcap" aria-live="polite"></p><div class="fzoom">${ib('plus','fzoom:1','Closer','circle')}${ib('minus','fzoom:-1','Wider','circle')}<button class="circle" data-do="fwhole" aria-label="See all of it" title="See all of it">All</button></div></div>
+ <div class="fcaprow"><p class="fcap" id="fcap" aria-live="polite"></p><div class="fzoom"><button class="circle" id="fpull" data-do="fpull" aria-pressed="${gripOn}" aria-label="Pull the lines apart" title="Pull the lines apart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 12h16M4 15h16M12 6V2m-2.5 2L12 1.5 14.5 4M12 18v4m-2.5-2 2.5 2.5 2.5-2.5"/></svg></button>${ib('plus','fzoom:1','Closer','circle')}${ib('minus','fzoom:-1','Wider','circle')}<button class="circle" data-do="fwhole" aria-label="See all of it" title="See all of it">All</button></div></div>
  <div class="hands" id="fbend" role="group" aria-label="Bend the notes">${bendHtml()}</div>
  ${map(true)}
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
- ${sungPanel()}${about()}<div class="between fwho"><h2>${title()}</h2>${parts()}${cfg.parts&&!auto?'<button class="pill line all" data-do="fauto">Follow the singers</button>':sel.size?'<button class="pill line all" data-do="fsec:all">Show everyone</button>':''}</div>
+ ${sungPanel()}${about()}<div class="between fwho"><h2>${title()}</h2>${parts()}${cfg.parts&&!auto?'<button class="pill line all" data-do="fauto">Follow the singers</button>':sel.size?'<button class="pill line all" data-do="fsec:all">See everyone</button>':''}</div>
  <div class="pit" role="group" aria-label="${cfg.all?'The performers':'The orchestra'}. Choose whose parts to see.">${ROWS.map(([a,b])=>`<div>${SEC.slice(a,b).map(s=>`<button data-do="fsec:${s.id}" aria-pressed="${sel.has(s.id)}" style="--c:${COL[s.f]}"><i>${'<b></b>'.repeat(s.lines.length)}</i>${s.name}</button>`).join('')}</div>`).join('')}</div>
- <div class="fmix">${sel.size?tabs(['Everyone','Just mine','Without mine'],mix,'fmix','Who to hear'):''}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button>${sel.size?'<button class="pill line" data-do="fnext">Next entrance</button>':''}</div>
+ <div class="fmix">${sel.size?tabs(['Hear everyone','Hear mine','Hear the rest'],mix,'fmix','Who to hear'):''}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button>${sel.size?'<button class="pill line" data-do="fnext">Next entrance</button>':''}</div>
  <p class="hint">Seats light up as they play. Tap seats to bring those players forward, and again to send them back. In the score, drag a player’s name to lift that line out in front.</p><p class="fcred" id="fcred">${credit()}</p></div>`
 }
 let boxes=0
@@ -280,6 +281,7 @@ function act(cmd,arg){
   case 'fpart':{const b=cfg.parts[i].to||cfg.parts[i].from;if(on)stop();pos=B[b-1][4];auto=false;part(i);bits();stage.visit(pos,1200);break}
   case 'fauto':part(segAt(barAt(pos)+1));stage.visit(pos,700);break
   case 'fflip':{const b=barAt(pos)+1;if(!voices.size)sungScore().open(b<=GRAIL.prelude?b:1);else if(b<=SCORE.prelude)PRELUDE.open(b);else{told=`The scene leaves the prelude in bar ${SCORE.prelude}. Go back to an earlier bar to compare them.`;cap()}break}
+  case 'fpull':gripOn=!gripOn;$('fpull').setAttribute('aria-pressed',gripOn);windowBox();if(gripOn&&!$('fgrip').hidden)$('fgrip').focus({preventScroll:true});break
   case 'fdepth':depth=i;redo();break
   case 'fword':sayWord(i);break
   case 'look':if(!here())return false;look=i;save_();redo();break
@@ -307,7 +309,7 @@ const PIT_SEATS=[['timp','Timpani','t','timp'],['tp','Trumpets','b','tp1 tp2 tp3
  ['hn','Horns','b','hn1 hn2 hn3 hn4'],['cl','Clarinets','w','cl1 cl2 cl3'],['bn','Bassoons','w','bn1 bn2 bn3'],['cbn','Contra','w','cbn'],
  ['fl','Flutes','w','fl1 fl2 fl3'],['ob','Oboes','w','ob1 ob2 ob3'],['eh','Eng. horn','w','eh'],
  ['vn1','Violins 1','s','vn1'],['vn2','Violins 2','s','vn2'],['va','Violas','s','va'],['vc','Cellos','s','vc'],['cb','Basses','s','cb']]
-const PRELUDE_CFG={score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Tune'],[20,'Shadow'],[39,'Grail'],[44,'Faith'],[78,'Hope?']],start:['vn1','vc']},PRELUDE=globalThis.SURFACE?null:makeScore(PRELUDE_CFG)
+const PRELUDE_CFG={score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Opening tune'],[20,'In C minor'],[39,'Grail'],[44,'Faith'],[78,'Tune in pieces']],start:['vn1','vc']},PRELUDE=globalThis.SURFACE?null:makeScore(PRELUDE_CFG)
 let FULL=PRELUDE
 /** The uncovering of the Grail, Act I, bars 1 to 70. Made when first opened. The page shows whoever is singing. */
 const GLOW=[[0,'#efe6ee'],[.343,'#e8e2ee'],[.406,'#f0dfe0'],[.423,'#f9d9b4'],[.48,'#efb9a6'],[.514,'#e6dbe8'],[.571,'#dfd9ea'],[.643,'#f3ead2'],[1,'#f6ecd4']]

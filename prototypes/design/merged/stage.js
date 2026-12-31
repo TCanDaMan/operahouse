@@ -131,7 +131,7 @@ function wash(){
  const g=c.createLinearGradient(xAt(0),0,xAt(T),0);(tint||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b))
  c.globalAlpha=1-v.a*(1-light);c.fillStyle=g;c.fillRect(0,0,W,H)
  if(!noise){noise=document.createElement('canvas');noise.width=noise.height=160;const k=noise.getContext('2d'),im=k.createImageData(160,160);let s=7;for(let i=0;i<im.data.length;i+=4){s=Math.imul(s,1664525)+1013904223>>>0;im.data[i]=im.data[i+1]=im.data[i+2]=s>>>31?255:0;im.data[i+3]=(s>>>8)%34}k.putImageData(im,0,0)}
- c.fillStyle=c.createPattern(noise,'repeat');c.globalAlpha=1-v.a*.8;c.fillRect(0,0,W,H);c.globalAlpha=1
+ c.fillStyle=c.createPattern(noise,'repeat');c.globalAlpha=.5-v.a*.3;c.fillRect(0,0,W,H);c.globalAlpha=1
 }
 function ribbon(l,r,t0,t1,upto){
  const s=l.s;c.beginPath();for(let i=seek(s,t0-l.long,n=>n.at);i<s.length&&s[i].at<t1;i++){const n=s[i];if(n.at+n[8]<t0)continue
@@ -158,9 +158,9 @@ function paintScore(q){
   for(const [,r] of seen){if(r.v<.05)continue;c.globalAlpha=v.apart*r.o*(a-.25)/.75*step(sp,1.8,3.6);if(c.globalAlpha<.01)continue;c.beginPath();const ry=r.y+r.lift;for(let i=0;i<5;i++){const y=oy+(ry+i)*sp;c.moveTo(Math.max(0,barX(0)),y);c.lineTo(Math.min(W,ox+XT*k),y)}for(let b=b0;b<=b1+1;b++){const x=barX(b);c.moveTo(x,oy+ry*sp);c.lineTo(x,oy+(ry+4)*sp)}c.stroke()}}
  if(barX(b0+1)-barX(b0)>12){c.globalAlpha=.16*(look===2?1:1-n);c.strokeStyle=INK;c.lineWidth=1;c.beginPath();for(let b=b0;b<=b1+1;b++){c.moveTo(barX(b),28);c.lineTo(barX(b),H)}c.stroke()}
  // ribbons
- const wide=Math.max(1.8,lerp(2.6,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),rib=look===1?lerp(.85,.3,n):look===2?.8:lerp(.85,0,n)
+ const wide=Math.max(2,lerp(2.8,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),rib=look===1?lerp(.85,.3,n):look===2?.8:lerp(.85,0,n)
  if(rib>.01)for(const pass of [0,1,2])for(const [l,r] of seen){if(pass!==(state.front().includes(l.id)?2:mine.has(l.id)?1:0))continue
-  c.strokeStyle=colour(l.id);c.globalAlpha=rib*r.o*(every?lerp(.62,1,a):1);c.lineWidth=wide;ribbon(l,r,t0,t1)}
+  c.strokeStyle=colour(l.id);c.globalAlpha=rib*r.o*(every?lerp(.8,1,a):1);c.lineWidth=wide;ribbon(l,r,t0,t1)}
  // where Wagner had the notes you have bent
  if(rib>.1){c.setLineDash([2,5]);c.strokeStyle=INK;c.lineWidth=1.6;for(const [l,r] of seen)for(let z=seek(l.s,t0-l.long,w=>w.at);z<l.s.length&&l.s[z].at<t1;z++){const w=l.s[z];if(!w.b)continue;const y=noteY({3:w.m0,y:w.y0},r);c.globalAlpha=.6*r.o;c.beginPath();c.moveTo(noteX(w),y);c.lineTo(endX(w),y);c.stroke()}c.setLineDash([])}
  // the engraved notes
@@ -206,7 +206,7 @@ function mine_(l,m,w,E,Q,Y,sp){
 const inSight=mine=>LN.map((l,i)=>[l,rows[i],i]).filter(([l,r])=>{const fr=state.front(),o=lerp(mine.has(l.id)?1:.25,r.v,v.a)*(!fr.length||fr.includes(l.id)||lifted===r.i?1:.3);r.o=o;const y=v.oy+(r.y+r.lift)*v.sp;return o>.01&&(v.a<.9||pull<1||y>-v.sp*16&&y<H+v.sp*16)})
 // what is sounding: the ribbon fills as far as the music has got
 function paintNow(){
- const {sp,k,a,n,PL,ox,oy}=v,p=state.pos(),look=state.look(),live=state.on()||scrubbing||performance.now()<glow,wide=Math.max(1.8,lerp(2.6,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),seen=live?inSight(new Set(state.shown())):[]
+ const {sp,k,a,n,PL,ox,oy}=v,p=state.pos(),look=state.look(),live=state.on()||scrubbing||performance.now()<glow,wide=Math.max(2,lerp(2.8,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),seen=live?inSight(new Set(state.shown())):[]
  c.save();c.beginPath();c.rect(a>.5?PL:0,26,W,H);c.clip();c.lineCap=c.lineJoin='round'
  if(live)for(const [l,r,i] of seen){
   for(let z=seek(l.s,p-l.long,w=>w.at);z<l.s.length&&l.s[z].at<=p+.004;z++){const w=l.s[z];if(w.at+w[8]<=p+.004)continue

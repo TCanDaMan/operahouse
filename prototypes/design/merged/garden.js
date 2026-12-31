@@ -155,16 +155,16 @@ function size(){
  layers={sky:layer(sky,1923),sky2:layer((g,r)=>sky(g,r,true),41),castle:layer(castle,3),floor:layer(floor,8),floor2:layer((g,r)=>floor(g,r,true),9),grain:layer(grain,1923)};plantKit();draw()
 }
 const need=()=>{if(!raf&&seen)raf=requestAnimationFrame(()=>{raf=0;draw()})}
-const SAY=[[.01,'The Flower Maidens dance around Parsifal. Move the slider to see how the garden ends.'],[.24,'Klingsor throws the spear at Parsifal. It stops in the air above his head.'],[.44,'Parsifal takes the spear and makes the sign of the cross with it.'],[.86,'The castle sinks as if in an earthquake, and the garden dries up.'],[2,'A desert is left, strewn with faded flowers.']]
+const SAY=[[.01,'The Flower Maidens dance around Parsifal.'],[.24,'Klingsor throws the spear at Parsifal. It stops in the air above his head.'],[.44,'Parsifal takes the spear and makes the sign of the cross with it.'],[.86,'The castle sinks as if in an earthquake, and the garden dries up.'],[2,'A desert is left, strewn with faded flowers.']]
 const words=()=>SAY.find(s=>fall<s[0])[1]
-function set(v){fall=clamp(v);const r=$('gfall');if(r){r.value=fall*1000;r.setAttribute('aria-valuetext',words())}const p=$('gsay');if(p&&p.textContent!==words())p.textContent=words();const b=$('gend');if(b)b.textContent=fall>=1||anim?'Back to the garden':'Show how it ends';need()}
+function set(v){fall=clamp(v);const p=$('gsay');if(p&&p.textContent!==words())p.textContent=words();const b=$('gend');if(b)b.textContent=fall>=1||anim?'Back to the garden':'Show how it ends';need()}
 function end(){if(anim||fall>=1){cancelAnimationFrame(anim);anim=0;return set(0)}if(still.matches)return set(1)
  let t0=0;const f0=fall,go=now=>{t0||=now;const v=f0+(now-t0)/11000;anim=v<1&&cv?.isConnected?requestAnimationFrame(go):0;set(v)};anim=requestAnimationFrame(go)}
 const io=new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;if(seen)need()}),ro=new ResizeObserver(size)
 return{
- html:()=>`<div class="garden"><canvas id="gcv" role="img" aria-label="Klingsor’s garden: a castle with domes and round arches, giant leaves and blossoms, and Flower Maidens in blossom gowns dancing around Parsifal."></canvas><p id="gsay" aria-live="polite">${words()}</p><div class="gend"><button class="circle hot" data-do="fplay"></button><input id="gfall" type="range" min="0" max="1000" value="${fall*1000}" aria-label="From garden to desert"><button class="pill line" id="gend">${fall>=1||anim?'Back to the garden':'Show how it ends'}</button></div></div>`,
+ html:()=>`<div class="garden"><canvas id="gcv" role="img" aria-label="Klingsor’s garden: a castle with domes and round arches, giant leaves and blossoms, and Flower Maidens in blossom gowns dancing around Parsifal."></canvas><p id="gsay" aria-live="polite">${words()}</p><div class="gend"><button class="pill line" id="gend">${fall>=1||anim?'Back to the garden':'Show how it ends'}</button></div></div>`,
  attach(a){api=a;cv=$('gcv');if(!cv)return;io.disconnect();ro.disconnect();W=0;c=cv.getContext('2d');io.observe(cv);ro.observe(cv);size()
-  if($('gfall')){$('gfall').oninput=e=>{cancelAnimationFrame(anim);anim=0;set(e.target.value/1000)};$('gend').onclick=end}
+  if($('gend'))$('gend').onclick=end
   cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,h=hits.map(([a,b,s,id])=>[Math.hypot(a-x,b-y)/s,id]).sort((a,b)=>a[0]-b[0])[0];if(h&&h[0]<1.25)api.lift(h[1])}},
  need,set,leave(){cancelAnimationFrame(anim);anim=0;fall=0}
 }})()
