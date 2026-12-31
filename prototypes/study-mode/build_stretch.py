@@ -14,7 +14,7 @@ LEV={'ppp':.08,'pp':.18,'p':.32,'mp':.42,'mf':.55,'f':.74,'ff':.92,'fff':1.}
 TITLES={'act1-p007':'Parsifal, Act I: the last bars of the prelude, as the curtain opens','act1-p008':'Parsifal, Act I: the opening, to the squires and Kundry','act1-p022':"Parsifal, Act I: Gurnemanz's story",'act1-p040':'Parsifal, Act I: the swan','act1-p056':'Parsifal, Act I: the walk to the Grail castle',
   'act1-p068':"Parsifal, Act I: Titurel's demand and Amfortas's lament",'act1-p089':'Parsifal, Act I: the end of the Grail scene','act2-p163':"Parsifal, Act II: Kundry tells of Parsifal's mother",'act3-p229':'Parsifal, Act III: Good Friday',
   'act3-p202':'Parsifal, Act III: prelude, Kundry found, Parsifal arrives','act3-p240':'Parsifal, Act III: the funeral procession',
-  'act2-p175':'Parsifal, Act II: after the kiss','act2-p189':'Parsifal, Act II: the spear, to the end of the act','act2-p094':'Parsifal, Act II: Klingsor and Kundry','act3-p213':"Parsifal, Act III: Parsifal and Gurnemanz"}
+  'act2-p175':'Parsifal, Act II: after the kiss','act2-p189':'Parsifal, Act II: the spear, to the end of the act','act2-p117':'Parsifal, Act II: the Flowermaidens, first part','act2-p147':'Parsifal, Act II: the Flowermaidens, third part, and Kundry\'s call','act2-p094':'Parsifal, Act II: Klingsor and Kundry','act3-p213':"Parsifal, Act III: Parsifal and Gurnemanz"}
 
 class Piece:
     def __init__(s,name):
