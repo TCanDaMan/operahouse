@@ -76,7 +76,7 @@ final class Stage {
         let first = W == 0, far = !first && cam.sp <= least * 1.02
         W = w; H = h; names = 0
         arrange(now: true)
-        if first || far { whole(0, now: now) } else { cam.sp = clamp(cam.sp, least, most); if fixed { focus(pos, 0, now: now) } }
+        if first || far { wide ? whole(0, now: now) : visit(pos, 0, now: now) } else { cam.sp = clamp(cam.sp, least, most); if fixed { focus(pos, 0, now: now) } }
     }
 
     // MARK: rows

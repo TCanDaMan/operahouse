@@ -2,6 +2,8 @@ import SwiftUI
 
 struct ContentView: View {
     let player: Player
+    /// Back to the page the music was opened from.
+    let close: () -> Void
     @State private var details = false
 
     var body: some View {
@@ -10,7 +12,7 @@ struct ContentView: View {
             let low = h < 500, phone = min(w, h) <= 500 || w <= 760, foot = (low ? 84 : 202) + under
             ZStack(alignment: .topLeading) {
                 ScoreView(player: player, top: top, foot: foot, side: side)
-                Tools(player: player, phone: phone).padding(.horizontal, 14 + side).padding(.top, top + 34)
+                Tools(player: player, phone: phone, close: close).padding(.horizontal, 14 + side).padding(.top, top + 34)
                 Away(player: player, lines: player.above, up: true, phone: phone)
                     .frame(maxWidth: .infinity, alignment: .trailing).padding(.trailing, 14 + side).padding(.top, top + 88)
                 VStack(spacing: 0) {
@@ -31,11 +33,13 @@ struct ContentView: View {
 }
 
 private struct Tools: View {
-    @Bindable var player: Player; let phone: Bool
+    @Bindable var player: Player; let phone: Bool, close: () -> Void
     var body: some View {
         HStack(spacing: 8) {
+            Button(action: close) { Image(systemName: "xmark").font(.system(size: 16, weight: .semibold)).frame(width: 44, height: 44).contentShape(.circle) }
+                .background(Color.pill.opacity(0.95), in: .circle).shadow(color: .ink.opacity(0.17), radius: 3, y: 1).accessibilityLabel("Close the music")
             if !player.wide {
-                Button { player.out() } label: { Label("Whole piece", systemImage: "chevron.left").padding(.horizontal, 14).frame(minHeight: 44) }
+                Button { player.out() } label: { Text("Whole piece").lineLimit(1).padding(.horizontal, 16).frame(minHeight: 44) }
                     .background(Color.pill.opacity(0.95), in: .capsule).shadow(color: .ink.opacity(0.17), radius: 3, y: 1)
             }
             Spacer(minLength: 0)

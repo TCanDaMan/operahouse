@@ -2,13 +2,21 @@ import AVFoundation
 import SwiftUI
 
 @main struct OrchestraBuddyApp: App {
-    @State private var player: Player? = Bundle.main.url(forResource: "music", withExtension: "json").flatMap { try? Score(url: $0) }.map(Player.init)
+    @State private var player: Player?
+    @State private var guide: Guide?
+    /// For the tests: launched with `-straight-in YES`, the music itself comes first.
+    @State private var straight = UserDefaults.standard.bool(forKey: "straight-in")
+    init() {
+        let p = Bundle.main.url(forResource: "music", withExtension: "json").flatMap { try? Score(url: $0) }.map { Player(score: $0) }
+        _player = State(initialValue: p); _guide = State(initialValue: p.flatMap { Guide(player: $0) })
+    }
     var body: some Scene {
         WindowGroup {
             Group {
-                if let player { ContentView(player: player) } else { Text("The music could not be opened.").font(.title2) }
+                if let player, straight || guide == nil { ContentView(player: player) { straight = false; guide?.close() } }
+                else if let guide { Shelf(guide: guide) } else { Text("The music could not be opened.").font(.title2) }
             }.preferredColorScheme(.light)
-            #if DEBUG
+            #if DEBUG || PROBE
             .onAppear { unplug() }
             #endif
             #if PROBE
@@ -18,7 +26,7 @@ import SwiftUI
     }
 }
 
-#if DEBUG
+#if DEBUG || PROBE
 /// For the tests: launched with `-unplug-after 12`, the app is told after that many seconds that the headphones are gone.
 private func unplug() {
     let s = UserDefaults.standard.double(forKey: "unplug-after"); guard s > 0 else { return }

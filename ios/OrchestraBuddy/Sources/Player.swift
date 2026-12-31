@@ -171,6 +171,11 @@ import SwiftUI
     func setWide(_ w: Bool) { guard w != wide else { return }; wide = w; stage.wide = w; around = []; asked = nil; regroup(); stage.arrange() }
     func dive() { stage.auto = true; setWide(false); stage.visit(pos, 1.5, now: CACurrentMediaTime()); surface?.need() }
     func out() { pins = []; lead(); stage.auto = true; setWide(true); stage.whole(1.3, now: CACurrentMediaTime()); surface?.need() }
+    /// In from a page, at one bar, with these players in front.
+    func enter(bar: Int, lines: [String]) {
+        stop(); held = []; pins = Set(score.lines.indices.filter { lines.contains(score.lines[$0].id) })
+        pos = score.bars[max(0, min(score.bars.count - 1, bar - 1))].start; stage.auto = true; setWide(false); lead(); stage.visit(pos, 0, now: CACurrentMediaTime()); start()
+    }
     /// After a pinch: far enough out is the whole piece, far enough in is the page.
     func pinched() {
         let sp = stage.cam.sp, lo = stage.least
