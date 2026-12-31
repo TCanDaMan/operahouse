@@ -57,8 +57,9 @@ final class Stage {
     /// A narrow page: the names are the short ones.
     private var brief: Bool { W <= 700 }
     var anchor: Double { W * (brief ? 0.36 : 0.38) }
-    private var ruler: Double { safeTop + 26 }
-    private var head: Double { safeTop + (wide ? 30 : 82) }
+    /// From the top: the buttons, the strip of tempo words and bar numbers, and below its edge the staves, which never run under either.
+    private var ruler: Double { safeTop + 78 }
+    private var head: Double { ruler + 6 }
     private var inset: Double { foot + 56 }
     private var bottom: Double { H - inset }
     private var fixed: Bool { every && !wide }
@@ -153,7 +154,7 @@ final class Stage {
         return names + side
     }
     private weak var painter: Painter?
-    /// Clef and key grow with the staff only until the music beside them would reach the red line; from there on they are drawn smaller than the staff.
+    /// Clef and key grow with the staff only until the music beside them would reach the red line; from there on they stand on a small staff of their own, centred on the row, and the music's staff begins to the right of it.
     private func headWidth(_ n: Double) -> (wide: Double, sign: Double) {
         let b = score.bar(cam.t), gut = column(painter); var f = 0
         for (i, l) in score.lines.enumerated() where rows[i].wanted > 0 { f = max(f, abs(score.key(l, bar: b))) }
@@ -180,7 +181,7 @@ final class Stage {
         for _ in 0..<30 { let m = (a + b) / 2; if xAt(m) < x { a = m } else { b = m } }
         return a
     }
-    private func pitchY(_ m: Double) -> Double { bottom - 14 - (m - score.low) / (score.high - score.low) * (bottom - 46 - safeTop) }
+    private func pitchY(_ m: Double) -> Double { bottom - 14 - (m - score.low) / (score.high - score.low) * (bottom - 20 - ruler) }
     private func noteX(_ n: Score.Note) -> Double { v.ox + lerp(left + n.at / score.total * (score.end - left), n.x, v.a) * v.k }
     private func endX(_ n: Score.Note) -> Double { v.ox + lerp(left + min(score.total, n.stop) / score.total * (score.end - left), n.end, v.a) * v.k }
     private func noteY(_ n: Score.Note, _ i: Int) -> Double { lerp(pitchY(n.midi), v.oy + (rows[i].y + n.y / unit) * v.sp, v.a) }
@@ -487,7 +488,8 @@ final class Stage {
                 let l = score.lines[s.i], r = rows[s.i], y = v.oy + r.y * sp
                 if n > 0.01 {
                     p.alpha = o * n * r.show
-                    for j in 0..<5 { p.line(gut, y + Double(j) * sp, pl + 2, y + Double(j) * sp, max(0.5, sp * 0.11), .staff) }
+                    let first = y + 2 * (sp - small), end = lerp(pl + 2, pl - 10, clamp((1 - v.sign) / 0.08, 0, 1))
+                    for j in 0..<5 { p.line(gut, first + Double(j) * small, end, first + Double(j) * small, max(0.5, small * 0.11), .staff) }
                     let (sign, at, shift): (String, Double, Int) = switch l.clef(bar: bar + 1, beat: t - score.bars[bar].start) {
                     case "bass": ("E062", 1, -2)
                     case "alto": ("E05C", 2, -1)
@@ -495,12 +497,12 @@ final class Stage {
                     case "treble8": ("E052", 3, 0)
                     default: ("E050", 3, 0)
                     }
-                    if let g = score.glyph(sign) { p.glyph(g, max(gut + small * 0.5, 5), y + at * sp, small, .ink) }
+                    if let g = score.glyph(sign) { p.glyph(g, max(gut + small * 0.5, 5), first + at * small, small, .ink) }
                     let f = score.key(l, bar: bar)
                     if f != 0, let g = score.glyph(f < 0 ? "E260" : "E262") {
                         for j in 0..<min(7, abs(f)) {
                             var h = (f < 0 ? [4, 7, 3, 6, 2, 5, 1] : [8, 5, 9, 6, 3, 7, 4])[j] + shift; if h > 9 { h -= 7 }
-                            p.glyph(g, gut + small * (3.5 + Double(j) * 1.02), y + Double(8 - h) * sp / 2, small, .ink)
+                            p.glyph(g, gut + small * (3.5 + Double(j) * 1.02), first + Double(8 - h) * small / 2, small, .ink)
                         }
                     }
                 }
@@ -512,8 +514,8 @@ final class Stage {
             }
         }
         // the ruler: tempo words and bar numbers
-        p.alpha = a; if a > 0.05 { p.rect(0, 0, W, ruler, .paper) }
-        let base = safeTop + 17, w = barX(b0 + 1) - barX(b0), avg = (barX(min(score.bars.count, b1 + 1)) - barX(b0)) / Double(b1 + 1 - b0)
+        p.alpha = 1; p.rect(0, 0, W, ruler, .paper)
+        let base = ruler - 9, w = barX(b0 + 1) - barX(b0), avg = (barX(min(score.bars.count, b1 + 1)) - barX(b0)) / Double(b1 + 1 - b0)
         let by = [1, 2, 5, 10, 20, 50, 100].first { Double($0) * min(w > 0 ? avg : 1e9, avg) > 38 } ?? 100
         var said: [(Double, Double)] = []
         if sp > 1.6 {

@@ -12,7 +12,7 @@ struct ContentView: View {
             let low = h < 500, phone = min(w, h) <= 500 || w <= 760, foot = (low ? 84 : 202) + under
             ZStack(alignment: .topLeading) {
                 ScoreView(player: player, top: top, foot: foot, side: side)
-                Tools(player: player, phone: phone, close: close).padding(.horizontal, 14 + side).padding(.top, top + 34)
+                Tools(player: player, phone: phone, close: close).padding(.horizontal, 14 + side).padding(.top, top + 4)
                 Away(player: player, lines: player.above, up: true, phone: phone)
                     .frame(maxWidth: .infinity, alignment: .trailing).padding(.trailing, 14 + side).padding(.top, top + 88)
                 VStack(spacing: 0) {
