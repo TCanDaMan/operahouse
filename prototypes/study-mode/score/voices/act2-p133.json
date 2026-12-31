@@ -1,10 +1,15 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 133-146 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 133-146 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "poem_checked": false,
- "older_checked": false,
+ "poem_checked": true,
+ "older_checked": true,
  "second_reading": {},
  "statements": [
   {
@@ -44,10 +49,15 @@
      "from us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "If thou art friendly come more nigh.",
+    "forman": "If us thou art fain for, pass not by:",
+    "glyn": "Art thou our friend, stay not afar"
+   },
    "notes": [
     "hold",
-    "bist-if"
+    "bist-if",
+    "poem-0"
    ]
   },
   {
@@ -74,7 +84,9 @@
      "far, away"
     ]
    ],
-   "older": {},
+   "older": {
+    "glyn": "Stay not afar"
+   },
    "notes": []
   },
   {
@@ -133,7 +145,11 @@
      "(to) scold"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Let kindness be accorded,",
+    "forman": "and of blame if thou spare us the burden,",
+    "glyn": "And so thou wilt not chide us,"
+   },
    "notes": [
     "shared",
     "bist-if"
@@ -161,7 +177,11 @@
      "(to) repay, make good"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And thou shalt be rewarded:",
+    "forman": "we have for thee thy guerdon;",
+    "glyn": "reward wilt find beside us."
+   },
    "notes": [
     "shared",
     "entgelten"
@@ -195,7 +215,11 @@
      "gold"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For gold we do not play,",
+    "forman": "for gold we do not play,",
+    "glyn": "'Tis not for gold we play."
+   },
    "notes": [
     "um"
    ]
@@ -226,7 +250,10 @@
      "pay, wages, reward"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But only for love's sweet pay.",
+    "forman": "we look but to love for pay;"
+   },
    "notes": [
     "minne",
     "sold",
@@ -259,10 +286,14 @@
      "(to) think of, plan for"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Wouldst thou console us rightly",
+    "forman": "with it if thou soothe our trouble,"
+   },
    "notes": [
     "shared",
-    "trost"
+    "trost",
+    "poem-7"
    ]
   },
   {
@@ -291,10 +322,14 @@
      "win (in play) from"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Then win it from us, and lightly.",
+    "forman": "we back will yield it thee double."
+   },
    "notes": [
     "shared",
-    "den"
+    "den",
+    "poem-7"
    ]
   },
   {
@@ -315,7 +350,11 @@
      "the boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Touch not the stripling!",
+    "forman": "Back from the boy, thou!",
+    "glyn": "Leave ye our playmate!"
+   },
    "notes": []
   },
   {
@@ -336,7 +375,11 @@
      "to me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "He's for none but me.",
+    "forman": "To me he belongs.",
+    "glyn": "He is mine alone!"
+   },
    "notes": []
   },
   {
@@ -354,7 +397,10 @@
      "no!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No!",
+    "forman": "No!"
+   },
    "notes": []
   },
   {
@@ -378,7 +424,10 @@
      "to me!"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No! Me!",
+    "forman": "No! To me!"
+   },
    "notes": []
   },
   {
@@ -401,9 +450,13 @@
      "the false ones, the cheats"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah, the minxes!",
+    "forman": "Ah, the tricksters!"
+   },
    "notes": [
-    "falschen"
+    "falschen",
+    "poem-13"
    ]
   },
   {
@@ -441,10 +494,14 @@
      "the false ones"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
    "notes": [
     "falschen",
-    "schmuecken"
+    "schmuecken",
+    "poem-13"
    ]
   },
   {
@@ -490,10 +547,14 @@
      "themselves"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
    "notes": [
     "falschen",
-    "schmuecken"
+    "schmuecken",
+    "poem-13"
    ]
   },
   {
@@ -527,10 +588,14 @@
      "themselves"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
    "notes": [
     "falschen",
-    "schmuecken"
+    "schmuecken",
+    "poem-13"
    ]
   },
   {
@@ -556,7 +621,10 @@
      "secretly"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "They've slily adorned them.",
+    "forman": "To deck without telling!"
+   },
    "notes": [
     "schmuecken"
    ]
@@ -579,9 +647,13 @@
      "the false ones, the cheats"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah, the minxes!",
+    "forman": "Ah, the tricksters!"
+   },
    "notes": [
-    "falschen"
+    "falschen",
+    "poem-13"
    ]
   },
   {
@@ -613,7 +685,10 @@
      "boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
    "notes": [
     "hold"
    ]
@@ -644,7 +719,10 @@
      "boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
    "notes": [
     "hold"
    ]
@@ -682,7 +760,10 @@
      "(to) blossom, bloom"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come! Come! I'll be thy flower!",
+    "forman": "Be mine! Be mine! in bloom before thee,"
+   },
    "notes": [
     "erbluehen"
    ]
@@ -729,13 +810,17 @@
      "toil, taking pains"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
    "notes": [
     "hold",
     "wonne",
     "labe",
     "gelten",
-    "minnig"
+    "minnig",
+    "poem-22"
    ]
   },
   {
@@ -772,7 +857,8 @@
    "notes": [
     "labe",
     "gelten",
-    "minnig"
+    "minnig",
+    "poem-22"
    ]
   },
   {
@@ -816,12 +902,16 @@
      "toil, taking pains"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
    "notes": [
     "wonne",
     "labe",
     "gelten",
-    "minnig"
+    "minnig",
+    "poem-22"
    ]
   },
   {
@@ -846,7 +936,10 @@
      "boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
    "notes": [
     "hold"
    ]
@@ -872,7 +965,10 @@
      "boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Handsome stripling,",
+    "forman": "Thou sweet new-comer,"
+   },
    "notes": [
     "hold"
    ]
@@ -912,7 +1008,10 @@
      "boy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
    "notes": [
     "hold"
    ]
@@ -964,13 +1063,17 @@
      "toil, taking pains"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I'll be thy flower! Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "in bloom before thee, with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
    "notes": [
     "erbluehen",
     "wonne",
     "labe",
     "gelten",
-    "minnig"
+    "minnig",
+    "poem-22"
    ]
   },
   {
@@ -1021,7 +1124,8 @@
     "wonne",
     "labe",
     "gelten",
-    "minnig"
+    "minnig",
+    "poem-22"
    ]
   },
   {
@@ -1046,7 +1150,10 @@
      "lovely, sweetly"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "How sweet is your scent!",
+    "forman": "How sweetly you smell!"
+   },
    "notes": [
     "hold"
    ]
@@ -1073,7 +1180,10 @@
      "flowers"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Are ye then flowers?",
+    "forman": "Are you then flowers?"
+   },
    "notes": [
     "blumen"
    ]
@@ -1096,7 +1206,10 @@
      "adornment, ornament"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The garden's pride",
+    "forman": "The garden we deck"
+   },
    "notes": [
     "shared2",
     "zier"
@@ -1124,7 +1237,10 @@
      "spirits"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And odour we've given.",
+    "forman": "and scent to it bring,"
+   },
    "notes": [
     "shared2",
     "geister"
@@ -1157,7 +1273,10 @@
      "the master"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "In spring time we were riven;",
+    "forman": "by the master plucked in the spring;"
+   },
    "notes": [
     "lenz",
     "meister"
@@ -1182,7 +1301,10 @@
      "here"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "We here abide,",
+    "forman": "we ripen"
+   },
    "notes": [
     "shared3"
    ]
@@ -1218,10 +1340,14 @@
      "in bliss"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Through sunlight and summer, To bloom still on each comer.",
+    "forman": "at beck of summer and sun, in bliss for thee blooming, each one."
+   },
    "notes": [
     "shared3",
-    "wonne"
+    "wonne",
+    "poem-36"
    ]
   },
   {
@@ -1247,9 +1373,13 @@
      "in bliss"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "To bloom still on each comer.",
+    "forman": "in bliss for thee blooming, each one."
+   },
    "notes": [
-    "wonne"
+    "wonne",
+    "poem-36"
    ]
   },
   {
@@ -1283,7 +1413,10 @@
      "and fond, kind"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh be but kind and true,",
+    "forman": "Be good to us here to-day,"
+   },
    "notes": [
     "freund",
     "hold"
@@ -1320,7 +1453,10 @@
      "and fond, kind"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh be but kind and true,",
+    "forman": "Be good to us here to-day,"
+   },
    "notes": [
     "freund",
     "hold"
@@ -1382,7 +1518,10 @@
      "the wages, the reward"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And grudge not the flowers their due:",
+    "forman": "begrudge not the flowers their pay:"
+   },
    "notes": [
     "kargen",
     "sold"
@@ -1497,7 +1636,10 @@
      "away, hence"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "If thou wilt not fondle and cherish, We swiftly must wither and perish.",
+    "forman": "for bring'st thou not love to us hither, away we shall dwindle and wither."
+   },
    "notes": [
     "bist-if",
     "lieben-minnen",
@@ -1661,6 +1803,26 @@
   "dahinnen": {
    "flag": "hard to parse",
    "text": "dahinnen is a rare word. It sounds like von hinnen, \"from hence\", and dahin, \"gone, away\", and we read it so: die away. By its parts it could also mean \"in here\"."
+  },
+  "poem-0": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Bist du uns hold, so bleib' nicht fern, \"if you are fond of us, then do not stay away\". The score at first drops so and adds von uns, \"from us\". The poem's comma confirms that the first half is a condition."
+  },
+  "poem-7": {
+   "flag": "sung text differs",
+   "text": "The printed poem has willst du auf Trost uns sinnen, sollst den du uns abgewinnen; the score has Willst auf Trost du uns sinnen. Same sense. In the poem a comma sets den right after Trost, which supports \"that comfort\" rather than \"that pay\"."
+  },
+  "poem-13": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Ah, die Schlimmen!, \"ah, the bad ones!\"; the score has Ha! die Falschen!, \"ha! the false ones!\""
+  },
+  "poem-22": {
+   "flag": "sung text differs",
+   "text": "The printed poem has one line, Dir zu wonniger Labe gilt mein minniges Mühen. The score shares it out and varies it: zur Wonn' und Labe, \"for delight and refreshment\", and unser, \"our\", for mein, \"my\"."
+  },
+  "poem-36": {
+   "flag": "sung text differs",
+   "text": "The printed poem has blühend, \"blooming\"; the score has erblühend, \"coming into bloom\"."
   }
  },
  "stage": [

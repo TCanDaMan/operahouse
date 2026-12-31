@@ -1,9 +1,13 @@
 {
  "status": "draft, not reviewed",
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 22-39 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 22-39 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
  "statements": [
   {
@@ -38,7 +42,11 @@
    ],
    "notes": [
     "schaden"
-   ]
+   ],
+   "older": {
+    "corder": "Hath she done harm to ye?",
+    "forman": "H'm! Has she ever worked you harm?"
+   }
   },
   {
    "passage": "Has she ever harmed you?",
@@ -93,7 +101,11 @@
    "notes": [
     "kunde",
     "rathlos"
-   ]
+   ],
+   "older": {
+    "corder": "When all are sore perplext For ways to send tidings to distant lands, Where warrior brethren are battling, Their whereabouts scarcely known",
+    "forman": "When all bewildered stand, in farthest of lands to our fighting brothers how to forward our tidings, and scarce where they are can tell"
+   }
   },
   {
    "passage": "Has she ever harmed you?",
@@ -143,7 +155,11 @@
    ],
    "notes": [
     "treue"
-   ]
+   ],
+   "older": {
+    "corder": "Who, ere ye are even resolved, Starts and dashes thither and back, The charge fulfilling with faith and knack?",
+    "forman": "who is it, ere yet you have even bethought you, storms off and thither comes and is back, and has left the word that our brothers lack?"
+   }
   },
   {
    "passage": "Has she ever harmed you?",
@@ -173,7 +189,11 @@
    ],
    "notes": [
     "naehrt-naht"
-   ]
+   ],
+   "older": {
+    "corder": "She needs ye not, she's nigh you ne'er, Nought common hath she with you;",
+    "forman": "You feed her not, nor house her head, in nothing with you she shares;"
+   }
   },
   {
    "passage": "Has she ever harmed you?",
@@ -228,7 +248,11 @@
    "notes": [
     "schier",
     "kundry-dank"
-   ]
+   ],
+   "older": {
+    "corder": "But when ye need help in danger time, She breathes the breath of zeal through your ranks, And never wants a word of thanks.",
+    "forman": "but when in a danger help you need, with zeal, on the wind, she almost flies, and never for thanks or guerdon cries."
+   }
   },
   {
    "passage": "Has she ever harmed you?",
@@ -268,7 +292,11 @@
     "waehnen",
     "schaden",
     "thaet"
-   ]
+   ],
+   "older": {
+    "corder": "If only thus she harm ye. It need not so much alarm ye.",
+    "forman": "Methinks if harm is in it, 't were good for you to win it!"
+   }
   },
   {
    "passage": "The squires' suspicion",
@@ -287,7 +315,11 @@
      "hasst sie uns",
      "she hates us"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "She hates us, though.",
+    "forman": "Yet hates she us."
+   }
   },
   {
    "passage": "The squires' suspicion",
@@ -321,7 +353,11 @@
    ],
    "notes": [
     "haemisch"
-   ]
+   ],
+   "older": {
+    "corder": "See there, how hellishly she looks at us!",
+    "forman": "See how she spitefully watches us now!"
+   }
   },
   {
    "passage": "The squires' suspicion",
@@ -348,7 +384,11 @@
    "notes": [
     "heidin",
     "weib"
-   ]
+   ],
+   "older": {
+    "corder": "'Tis a Pagan, sure; a sorceress.",
+    "forman": "A heathen she is, a working witch."
+   }
   },
   {
    "passage": "Kundry and her penance",
@@ -374,7 +414,11 @@
    ],
    "notes": [
     "verwuenscht"
-   ]
+   ],
+   "older": {
+    "corder": "Yea, under a curse she may have been:",
+    "forman": "Yes, bound in a curse she well may be,"
+   }
   },
   {
    "passage": "Kundry and her penance",
@@ -430,7 +474,11 @@
     "frueheres-leben",
     "buessen",
     "dorten"
-   ]
+   ],
+   "older": {
+    "corder": "Here now's her home, Renewed become, That of her sins she may be shriven From former life yet unforgiven.",
+    "forman": "here now on earth by later birth, till blame away from her be driven of former life yet unforgiven."
+   }
   },
   {
    "passage": "Kundry and her penance",
@@ -477,8 +525,13 @@
    "notes": [
     "buessen",
     "heil",
-    "recht-sicherlich"
-   ]
+    "recht-sicherlich",
+    "poem-11"
+   ],
+   "older": {
+    "corder": "Seeking her shrift by such good actions As advantage all our knightly factions. Sure she does well in working thus: Serves herself and also us.",
+    "forman": "Seeks she of sin to loose the fetter by deeds for which we fare the better, 't is clearly good she follows thus, who helps herself and works for us."
+   }
   },
   {
    "passage": "Kundry and her penance",
@@ -511,8 +564,13 @@
     ]
    ],
    "notes": [
-    "schuld"
-   ]
+    "schuld",
+    "poem-12"
+   ],
+   "older": {
+    "corder": "Then is it not surely her fault So much distress hath come on us?",
+    "forman": "And may't not be that guilt of hers which oft has brought us so much ill?"
+   }
   },
   {
    "passage": "Kundry and her penance",
@@ -551,6 +609,13 @@
      "wohl",
      "indeed, as a rule"
     ]
+   ],
+   "older": {
+    "corder": "Aye, when she often stayed afar from us Then broke misfortune ever in.",
+    "forman": "Yes, often when afar from us she stayed, an evil over us has come."
+   },
+   "notes": [
+    "poem-13"
    ]
   },
   {
@@ -588,8 +653,13 @@
     ]
    ],
    "notes": [
-    "titurel"
-   ]
+    "titurel",
+    "poem-14"
+   ],
+   "older": {
+    "corder": "I long have known her now; But Titurel knew her yet longer:",
+    "forman": "And long I now have known her; still longer knows her Titurel:"
+   }
   },
   {
    "passage": "How Kundry was found",
@@ -634,8 +704,13 @@
     ]
    ],
    "notes": [
-    "kundry-schlaf"
-   ]
+    "kundry-schlaf",
+    "poem-15"
+   ],
+   "older": {
+    "corder": "When he yon castle consecrated, He found her sleeping in this wood, All stiff, rigid, like death.",
+    "forman": "when here our fortress he was raising, asleep he found her in the woods, breathless and stiffened as dead."
+   }
   },
   {
    "passage": "How Kundry was found",
@@ -686,8 +761,13 @@
    "notes": [
     "unheil",
     "letztlich",
-    "klingsor"
-   ]
+    "klingsor",
+    "poem-16"
+   ],
+   "older": {
+    "corder": "Thus I myself did find her lately. Just when the trouble came on us Which yonder miscreant beyond the mountain So shamefully did bring about.",
+    "forman": "And so myself I found her lately, when hardly had the evil happed, which yonder wizard over the mountain so blackly brought upon us all."
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -706,7 +786,11 @@
      "Du",
      "you, to one person, and here rough"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "Hey, thou!",
+    "forman": "Hi! Thou!"
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -756,7 +840,11 @@
    ],
    "notes": [
     "speer"
-   ]
+   ],
+   "older": {
+    "corder": "Hearken and say: Where wert thou wandering around When our commander lost the spear?",
+    "forman": "Hear me, and say; where strayed thy feet about the world, the day our Master lost the spear?"
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -779,7 +867,11 @@
      "damals",
      "then, at that time"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "Wherefore didst thou not help us then?",
+    "forman": "Why had we from thee then no help?"
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -801,7 +893,11 @@
    ],
    "notes": [
     "kundry-hilft-nie"
-   ]
+   ],
+   "older": {
+    "corder": "I never help.",
+    "forman": "I never help."
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -824,7 +920,11 @@
      "selbst",
      "herself"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "She says't herself.",
+    "forman": "She says it herself."
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -862,8 +962,13 @@
    ],
    "notes": [
     "treue",
-    "wehr"
-   ]
+    "wehr",
+    "poem-22"
+   ],
+   "older": {
+    "corder": "If she's so true and void of fear, Then send her to search for the missing spear.",
+    "forman": "Is she so true and bold in fence, for the spear we lost why send her not hence?"
+   }
   },
   {
    "passage": "Gurnemanz questions Kundry",
@@ -889,7 +994,11 @@
    ],
    "notes": [
     "wehr"
-   ]
+   ],
+   "older": {
+    "corder": "That is quite different! 'Tis denied to all.",
+    "forman": "Another matter! To all it is forbid."
+   }
   },
   {
    "passage": "The holy spear",
@@ -916,7 +1025,11 @@
    "notes": [
     "wunden",
     "speer"
-   ]
+   ],
+   "older": {
+    "corder": "Oh, wounding, wonderful and hallowed spear!",
+    "forman": "Wound-wonder-filled and holy-holden spear!"
+   }
   },
   {
    "passage": "The holy spear",
@@ -946,7 +1059,11 @@
    ],
    "notes": [
     "schwingen"
-   ]
+   ],
+   "older": {
+    "corder": "I saw thee swayed by th' unholiest hand!",
+    "forman": "I saw thee grasped in all-ungodly hand!"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -986,7 +1103,11 @@
     "wehr",
     "beheeren",
     "klingsor"
-   ]
+   ],
+   "older": {
+    "corder": "When thus equipped, Amfortas, all too bold one, Who could thine arm be staying Th' enchanter from essaying?",
+    "forman": "When armed with it, Amfortas, first in daring, who back could hold thee so before the wizard-foe?"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1016,7 +1137,11 @@
    ],
    "notes": [
     "entrueckt"
-   ]
+   ],
+   "older": {
+    "corder": "While near the walls, from us the king was ta'en:",
+    "forman": "The hero, near the gate, was drawn apart;"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1044,7 +1169,11 @@
     "entrueckt",
     "furchtbar",
     "weib"
-   ]
+   ],
+   "older": {
+    "corder": "A maid of fearful beauty turned his brain.",
+    "forman": "a woman, dreadly fair, bewitched his heart;"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1078,7 +1207,11 @@
    ],
    "notes": [
     "seinen-armen"
-   ]
+   ],
+   "older": {
+    "corder": "He lay bewitched, her form enfolding, The spear no longer holding:",
+    "forman": "upon her bosom lies he drunken, the spear from his hand is sunken;"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1100,7 +1233,11 @@
    ],
    "notes": [
     "gegenwart"
-   ]
+   ],
+   "older": {
+    "corder": "A deathly cry! I rushed anigh;",
+    "forman": "a deadly cry! to him I fly;"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1135,7 +1272,11 @@
    "notes": [
     "klingsor",
     "entwandt"
-   ]
+   ],
+   "older": {
+    "corder": "But laughing, Klingsor fled before; The sacred spear away he bore.",
+    "forman": "with laughter Klingsor went from sight, the holy spear was in his might."
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1161,7 +1302,11 @@
    ],
    "notes": [
     "geleite"
-   ]
+   ],
+   "older": {
+    "corder": "I fought to aid the flying king's returning;",
+    "forman": "With sword and shield I helped the King's escaping;"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1191,7 +1336,11 @@
    ],
    "notes": [
     "seite"
-   ]
+   ],
+   "older": {
+    "corder": "A fatal wound, though, in his side was burning.",
+    "forman": "but in his side a fiery wound was gaping:"
+   }
   },
   {
    "passage": "How the spear was lost",
@@ -1217,7 +1366,11 @@
    ],
    "notes": [
     "wunde-will"
-   ]
+   ],
+   "older": {
+    "corder": "That wound it is which none may make to close.",
+    "forman": "the wound it is that closes not again."
+   }
   },
   {
    "passage": "The squires return",
@@ -1239,7 +1392,11 @@
    ],
    "notes": [
     "klingsor"
-   ]
+   ],
+   "older": {
+    "corder": "Thou knewest then Klingsor?",
+    "forman": "So knew'st thou Klingsor?"
+   }
   },
   {
    "passage": "The squires return",
@@ -1258,7 +1415,11 @@
      "dem König",
      "with the King"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "How fares the king now?",
+    "forman": "With the King how fares it?"
+   }
   },
   {
    "passage": "The squires return",
@@ -1284,7 +1445,11 @@
    ],
    "notes": [
     "bad"
-   ]
+   ],
+   "older": {
+    "corder": "Refreshed by 's bath.",
+    "forman": "The bath has eased him."
+   }
   },
   {
    "passage": "The squires return",
@@ -1309,8 +1474,13 @@
     ]
    ],
    "notes": [
-    "wich"
-   ]
+    "wich",
+    "poem-38"
+   ],
+   "older": {
+    "corder": "The balsam soothes the smart.",
+    "forman": "The balsam stayed the pain."
+   }
   },
   {
    "passage": "The squires return",
@@ -1336,7 +1506,11 @@
    ],
    "notes": [
     "wunde-will"
-   ]
+   ],
+   "older": {
+    "corder": "That wound it is which none may make to close.",
+    "forman": "the wound it is that closes not again."
+   }
   },
   {
    "passage": "The squires return",
@@ -1370,7 +1544,11 @@
    ],
    "notes": [
     "vaeterchen"
-   ]
+   ],
+   "older": {
+    "corder": "But look ye now, father, I'd like to know:",
+    "forman": "But, father, speak and tell it me;"
+   }
   },
   {
    "passage": "The squires return",
@@ -1396,7 +1574,11 @@
    ],
    "notes": [
     "klingsor"
-   ]
+   ],
+   "older": {
+    "corder": "Thou knewest Klingsor: how was that so?",
+    "forman": "thou knewest Klingsor, how can it be?"
+   }
   },
   {
    "passage": "Titurel receives the Grail and the spear",
@@ -1422,7 +1604,11 @@
    ],
    "notes": [
     "titurel"
-   ]
+   ],
+   "older": {
+    "corder": "Titurel, the pious lord, He knew him well;",
+    "forman": "Titurel, the godly hero, he knew him well."
+   }
   },
   {
    "passage": "Titurel receives the Grail and the spear",
@@ -1483,7 +1669,11 @@
     "neigten",
     "heiland",
     "selig"
-   ]
+   ],
+   "older": {
+    "corder": "For, when the savage foe with craft and might The true believers' kingdom rended, Anon to him, in midst of holy night The Saviour's messengers descended.",
+    "forman": "To him, when foes had made with craft and might the realm of true believers waver, to him came down, in holy noiseless night, the blessed servers of the Saver:"
+   }
   },
   {
    "passage": "Titurel receives the Grail and the spear",
@@ -1564,8 +1754,13 @@
     "gral",
     "speer",
     "zeugengueter",
-    "satz-gral"
-   ]
+    "satz-gral",
+    "poem-44"
+   ],
+   "older": {
+    "corder": "The sacred Cup, the vessel pure, unstained, Which at the Last Passover Feast He drained, Which at the Cross received His holy blood, With eke the Spear that shed the sacred flood, These signs and tokens of a worth untold The angels gave into our monarch's hold.",
+    "forman": "the cup whose draught at his last meal he swallowed, the hallowed bowl in which, as after followed, upon the cross he shed his heavenly blood, the spear as well whose point had drawn its flood, the highest wealth of all the witness-things, they gave to be a treasure of our King's."
+   }
   },
   {
    "passage": "Titurel receives the Grail and the spear",
@@ -1591,7 +1786,11 @@
    ],
    "notes": [
     "heilthum"
-   ]
+   ],
+   "older": {
+    "corder": "A house he builded for the holy things.",
+    "forman": "To hold the relics he upreared the shrine."
+   }
   },
   {
    "passage": "Titurel receives the Grail and the spear",
@@ -1650,8 +1849,13 @@
    "notes": [
     "zugesindet",
     "rein",
-    "rettung"
-   ]
+    "rettung",
+    "poem-46"
+   ],
+   "older": {
+    "corder": "Ye, who their service have attained to By paths no sinners ever gained to, Ye know 'tis but permitted The pure to be admitted 'Mid those the Grail's divinely magic power With strength for high salvation's work doth dower.",
+    "forman": "You all, who flocked to our Beginner by paths where never walks a sinner, you know that only he of spotless heart is free to join the breth'ren whom the Grail asunder has called for saving work and strengthened with its wonder;"
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1698,8 +1902,13 @@
    "notes": [
     "klingsor",
     "wehr",
-    "muehe"
-   ]
+    "muehe",
+    "poem-47"
+   ],
+   "older": {
+    "corder": "He whom you named had therefore been denied: Klingsor, however long and hard he tried.",
+    "forman": "to him it was, of whom you ask, forbid, Klingsor, though mighty toil for it he did."
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1725,7 +1934,11 @@
    ],
    "notes": [
     "eingesiedelt"
-   ]
+   ],
+   "older": {
+    "corder": "Far in yon valley then he found asylum;",
+    "forman": "As hermit yonder dwelt he in the valley,"
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1755,7 +1968,11 @@
    ],
    "notes": [
     "heidenland"
-   ]
+   ],
+   "older": {
+    "corder": "For over there 'tis rankest Pagan land.",
+    "forman": "behind it, wide and rich, lies heathenland:"
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1793,8 +2010,13 @@
    ],
    "notes": [
     "buessen",
-    "dorten"
-   ]
+    "dorten",
+    "poem-50"
+   ],
+   "older": {
+    "corder": "I ne'er found out what sin he had committed; Absolved he now would be, yea holy even.",
+    "forman": "I knew not what the sin that weighed upon him; but shrift now sought he, and would fain be holy."
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1849,7 +2071,11 @@
    "notes": [
     "frevlerhand",
     "hueter"
-   ]
+   ],
+   "older": {
+    "corder": "Unable in himself to stifle thoughts of evil, He set to work with guilty hand, Resolved to gain the Grail's command; But with contempt was by its guardian spurned.",
+    "forman": "Unable in his soul the rooted sin to smother, bane on himself with felon hand he wrought, which, after, tow'rds the Grail outstraught, with scorn its holy keeper thrust aside;"
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1900,7 +2126,11 @@
    "notes": [
     "frevlerhand",
     "rath"
-   ]
+   ],
+   "older": {
+    "corder": "Wherefore in rage hath Klingsor surely learn'd How by the damnable act he wrought An infamous magic might be taught;",
+    "forman": "whereon his wrath to Klingsor grew a guide, from his deed of shameful sacrifice how wisdom of wicked spells might rise;"
+   }
   },
   {
    "passage": "Klingsor is turned away",
@@ -1925,8 +2155,13 @@
     ]
    ],
    "notes": [
-    "rath"
-   ]
+    "rath",
+    "poem-53"
+   ],
+   "older": {
+    "corder": "Which now he's found:",
+    "forman": "which now he found:"
+   }
   },
   {
    "passage": "Klingsor's garden",
@@ -1965,7 +2200,11 @@
    "notes": [
     "wonne",
     "wachsen"
-   ]
+   ],
+   "older": {
+    "corder": "The waste he hath transformed to wondrous gardens Where women bide, of charms infernal;",
+    "forman": "the waste he made a gardenland of blisses, where fair and fiendish women flower,"
+   }
   },
   {
    "passage": "Klingsor's garden",
@@ -1999,7 +2238,11 @@
    ],
    "notes": [
     "lust"
-   ]
+   ],
+   "older": {
+    "corder": "Thither he seeks to draw the Grail's true wardens To wicked joys and pain eternal.",
+    "forman": "in hope to snare the Grailhood with their kisses and thrall it deep in devils'-power;"
+   }
   },
   {
    "passage": "Klingsor's garden",
@@ -2022,7 +2265,11 @@
      "hat er erworben",
      "he has acquired, won"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "Those who are lured find him their master;",
+    "forman": "who yields, to hold him fast knows Klingsor how,"
+   }
   },
   {
    "passage": "Klingsor's garden",
@@ -2048,7 +2295,11 @@
    ],
    "notes": [
     "verdorben"
-   ]
+   ],
+   "older": {
+    "corder": "To many happens such disaster.",
+    "forman": "and many he has wrecked for us ere now."
+   }
   },
   {
    "passage": "Amfortas goes against Klingsor",
@@ -2094,8 +2345,13 @@
    ],
    "notes": [
     "titurel",
-    "ruhn"
-   ]
+    "ruhn",
+    "poem-58"
+   ],
+   "older": {
+    "corder": "When Titurel decayed in manhood's power And with the regal might his son did dower Amfortas gave himself no rest, But sought to quell this magic pest;",
+    "forman": "When Titurel, with hoary age fordone, had yielded here the lordship to his son, Amfortas, on an early day, this wizard-plague set out to stay;"
+   }
   },
   {
    "passage": "Amfortas goes against Klingsor",
@@ -2114,6 +2370,13 @@
      "wie es dort sich fand",
      "how it was found to be there, how things went"
     ]
+   ],
+   "older": {
+    "corder": "The sequel ye have all been told;",
+    "forman": "what then befell you have been told;"
+   },
+   "notes": [
+    "poem-59"
    ]
   },
   {
@@ -2140,7 +2403,11 @@
    ],
    "notes": [
     "speer"
-   ]
+   ],
+   "older": {
+    "corder": "The spear is now in Klingsor's hold.",
+    "forman": "the spear is now in Klingsor's hold;"
+   }
   },
   {
    "passage": "Amfortas goes against Klingsor",
@@ -2183,7 +2450,11 @@
    "notes": [
     "waehnen",
     "entwunden"
-   ]
+   ],
+   "older": {
+    "corder": "Even the holy it can cleave asunder: The Grail already he counts as his plunder.",
+    "forman": "and with it since our saints themselves he pierces, to gain the Grail a steadfast hope he nurses."
+   }
   },
   {
    "passage": "Amfortas goes against Klingsor",
@@ -2213,7 +2484,11 @@
    ],
    "notes": [
     "speer"
-   ]
+   ],
+   "older": {
+    "corder": "Behoves us then that spear soon to reclaim.",
+    "forman": "Then first of all the spear must back be won!"
+   }
   },
   {
    "passage": "Amfortas goes against Klingsor",
@@ -2240,7 +2515,11 @@
      "zu Ruhm und Glück",
      "for fame and good fortune, happiness"
     ]
-   ]
+   ],
+   "older": {
+    "corder": "Ha! he who could would get both joy and fame.",
+    "forman": "Both weal and fame were his by whom 't were done!"
+   }
   },
   {
    "passage": "The promise",
@@ -2282,8 +2561,13 @@
    ],
    "notes": [
     "verwaist",
-    "rettung"
-   ]
+    "rettung",
+    "poem-64"
+   ],
+   "older": {
+    "corder": "Before the plundered sanctuary In pray'r impassioned knelt Amfortas, Imploring for a sign of safety:",
+    "forman": "At the bereaved and darkened shrine in burning prayer was stretched Amfortas, of healing to behold some token;"
+   }
   },
   {
    "passage": "The promise",
@@ -2313,7 +2597,11 @@
    ],
    "notes": [
     "selig"
-   ]
+   ],
+   "older": {
+    "corder": "A heav'nly radiance from the Grail then floated;",
+    "forman": "light from the Grail streamed softly out unfettered:"
+   }
   },
   {
    "passage": "The promise",
@@ -2354,8 +2642,13 @@
     ]
    ],
    "notes": [
-    "mahle"
-   ]
+    "mahle",
+    "poem-66"
+   ],
+   "older": {
+    "corder": "A sacred phantom face From lips divine did chase These words, whose purport clearly could be noted:",
+    "forman": "a holy dream-sight then said clearly to his ken in word-show plainly out before him lettered:"
+   }
   },
   {
    "passage": "The promise",
@@ -2398,7 +2691,11 @@
     "rein",
     "harren",
     "erkor"
-   ]
+   ],
+   "older": {
+    "corder": "\"By pity 'lightened A guileless Fool; Wait for him My chosen tool.\"",
+    "forman": "\"the spotless fool by fellow-pain who knows; wait for him, whom I forechose.\""
+   }
   },
   {
    "passage": "The promise",
@@ -2752,6 +3049,74 @@
   "abbruch": {
    "flag": "stage",
    "text": "The squires repeat the prophecy very softly and break off at Thor, because of the noise from the lake that opens the next scene. The fourth squire has different words, mitleidvoll for durch Mitleid wissend, perhaps only to fit his notes."
+  },
+  "poem-11": {
+   "flag": "sung text differs",
+   "text": "The printed poem has ganz sicherlich, \"quite surely\"; the score has recht sicherlich, \"right surely\". Same sense."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem begins Dann ist's and has was uns; the score has So ist's and die uns, \"the guilt that\". Same sense."
+  },
+  "poem-14": {
+   "flag": "sung text differs",
+   "text": "The printed poem has noch länger kennt sie Titurel, \"longer still has Titurel known her\". The score turns it round. Same sense."
+  },
+  "poem-15": {
+   "flag": "sung text differs",
+   "text": "The printed poem has weih'te, \"consecrated\"; the score has baute, \"built\". Corder translated the poem, Forman writes \"was raising\"."
+  },
+  "poem-22": {
+   "flag": "sung text differs",
+   "text": "The printed poem has so treu und kühn, \"so true and bold\"."
+  },
+  "poem-38": {
+   "flag": "sung text differs",
+   "text": "The printed poem has der Schmerz, \"the pain\"; the score has das Weh', \"the ache, the woe\"."
+  },
+  "poem-44": {
+   "flag": "sung text differs",
+   "text": "The poem confirms how to read the first word: daraus er trank, \"out of which he drank\", at the last supper. The score's der is an old \"he\". Where the score has dazu, \"and with it\", the poem has zugleich, \"at the same time\"."
+  },
+  "poem-46": {
+   "flag": "sung text differs",
+   "text": "The printed poem has heil'ge Wunderkräfte, \"holy powers of wonder\"; the score leaves out \"holy\"."
+  },
+  "poem-53": {
+   "flag": "sung text differs",
+   "text": "The printed poem has fand er jetzt; the score has nun. Same sense."
+  },
+  "poem-58": {
+   "flag": "sung text differs",
+   "text": "The printed poem has dem Sohne nun die Herrschaft; the score leaves out nun, \"now\"."
+  },
+  "poem-59": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wie es da sich fand, \"how it turned out then\"; the score has dort, \"there\"."
+  },
+  "poem-64": {
+   "flag": "sung text differs",
+   "text": "The printed poem has heiss erflehend, \"imploring hotly\"; the score has bang, \"in fear\"."
+  },
+  "poem-66": {
+   "flag": "sung text differs",
+   "text": "The odd phrase Wortezeichen Mahle stands the same way in the printed poem, so it is no misprint. Forman reads it as lettering: \"in word-show plainly out before him lettered\"."
+  },
+  "poem-13": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wann sie oft uns lange ferne blieb; the score only changes the order. Same sense."
+  },
+  "poem-16": {
+   "flag": "sung text differs",
+   "text": "The printed poem has dort über'm Berge, \"there over the mountain\"; the score has über den Bergen, \"over the mountains\"."
+  },
+  "poem-47": {
+   "flag": "sung text differs",
+   "text": "The printed poem has so hart; the score has wie hart, \"however hard\". Same sense."
+  },
+  "poem-50": {
+   "flag": "sung text differs",
+   "text": "The printed poem has doch büssen wollt er nun; the score only changes the order. Same sense."
   }
  },
  "stage": [

@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 202-212 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 202-212 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "second_reading": {
   "by": "not done yet: needs another thread",
   "bars": [],
@@ -33,7 +37,10 @@
      "the groaning, moaning"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "From thence the groaning cometh.",
+    "forman": "From yonder came the groaning."
+   },
    "notes": [
     "stoehnen"
    ]
@@ -76,7 +83,10 @@
      "today"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No animal grieves like that; And on this, besides, the holiest day we have.",
+    "forman": "So woefully cries no beast, and least of all this holiest morning here."
+   },
    "notes": [
     "wild",
     "heiligster"
@@ -104,7 +114,10 @@
      "this cry of lament"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Methinks I recognize those rueful tones.",
+    "forman": "I sure have heard this wailing sound before?"
+   },
    "notes": [
     "duenkt"
    ]
@@ -131,7 +144,10 @@
      "here again, back"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ha! She, here again?",
+    "forman": "Ha! She, here again?"
+   },
    "notes": []
   },
   {
@@ -156,7 +172,10 @@
      "how long already"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The hedge with its thorns overgrown Has been her grave for how long?",
+    "forman": "The thicket of wintry thorn held her from sight: already how long?"
+   },
    "notes": []
   },
   {
@@ -189,7 +208,10 @@
      "is here"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Up, Kundry! Up! The winter's fled, and Spring is here!",
+    "forman": "Up! Kundry! Up! The winter has fled and spring is here!"
+   },
    "notes": []
   },
   {
@@ -210,9 +232,13 @@
      "to the spring"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Awake, awake to the Spring!",
+    "forman": "Awake, awake to the spring!"
+   },
    "notes": [
-    "erwache-dem"
+    "erwache-dem",
+    "poem-6"
    ]
   },
   {
@@ -233,7 +259,10 @@
      "stiff, rigid"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Cold and stiff!",
+    "forman": "Cold and stiff!"
+   },
    "notes": []
   },
   {
@@ -278,7 +307,10 @@
      "that I heard"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "This time truly I deem she's dead: Yet was't her groaning I heard just now?",
+    "forman": "Dead, this time, I should deem her to be: but hers must have been the groaning I heard?"
+   },
    "notes": [
     "hielt-fuer",
     "stoehnen"
@@ -314,7 +346,10 @@
      "for me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou crazy wench! Hast not a word for me?",
+    "forman": "Thou witless woman! Hast thou no word for me?"
+   },
    "notes": [
     "toll"
    ]
@@ -357,9 +392,13 @@
      "woke out of"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Are these thy thanks, When from deathly slumber I have waked thee yet again?",
+    "forman": "Is this thy thanks, that I here awake thee once more from thy deadly sleep?"
+   },
    "notes": [
-    "entweckt"
+    "entweckt",
+    "poem-10"
    ]
   },
   {
@@ -376,7 +415,10 @@
      "to serve"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Service... service!",
+    "forman": "Service.. service!"
+   },
    "notes": [
     "dienen"
    ]
@@ -431,9 +473,13 @@
      "from the animal"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Now will thy work be light! We send no errands out since long: Simples and herbs Must ev'ryone find for himself: 'Tis learnt in the woods from the beasts.",
+    "forman": "Little of such is left! On messages we send no more: for herbs and roots forage we each for himself; we learn of the beasts in the wood."
+   },
    "notes": [
-    "sendet-sich"
+    "sendet-sich",
+    "poem-12"
    ]
   },
   {
@@ -458,7 +504,10 @@
      "than at other times"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "How unlike this her step of yore!",
+    "forman": "How otherwise she walks than of old!"
+   },
    "notes": [
     "anders"
    ]
@@ -485,8 +534,13 @@
      "the holy day (the day is the one that acts)"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Is this Holy morning the cause?",
+    "forman": "Works on her so the holy day?"
+   },
+   "notes": [
+    "poem-14"
+   ]
   },
   {
    "passage": "Kundry has changed",
@@ -510,7 +564,10 @@
      "without equal"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh, day of mercy unimagined!",
+    "forman": "Oh! Day of grace to all free-given!"
+   },
    "notes": [
     "gnade"
    ]
@@ -553,7 +610,10 @@
      "chase away"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No doubt for her salvation Heaven through me revived This wretch from deathly slumber.",
+    "forman": "For weal to her it happens that out of her to-day the death-sleep I have driven."
+   },
    "notes": [
     "heile",
     "durft",
@@ -586,7 +646,10 @@
      "to the holy spring (of water)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Who comes towards the sanctified stream?",
+    "forman": "Who yonder walks to the holy well?"
+   },
    "notes": []
   },
   {
@@ -607,8 +670,13 @@
      "adornment of weapons, armour"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "In gloomy war apparel",
+    "forman": "In gloomy weapon-harness,"
+   },
+   "notes": [
+    "poem-18"
+   ]
   },
   {
    "passage": "The stranger in armour",
@@ -628,7 +696,10 @@
      "none of the brothers"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "None of our brethren is he.",
+    "forman": "none of the brothers is it."
+   },
    "notes": [
     "brueder-keiner"
    ]
@@ -651,7 +722,10 @@
      "my guest"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Greet thee, my friend!",
+    "forman": "Hail to thee here, my guest!"
+   },
    "notes": [
     "heil-dir"
    ]
@@ -678,7 +752,10 @@
      "direct you, show you the way"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Art thou astray, and shall I direct thee?",
+    "forman": "Lost is thy way, and shall I befriend thee?"
+   },
    "notes": [
     "weisen"
    ]
@@ -705,7 +782,10 @@
      "no greeting"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And hast thou no greeting for me?",
+    "forman": "No greeting to me wilt thou give?"
+   },
    "notes": []
   },
   {
@@ -726,7 +806,10 @@
      "what"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Hey! what?",
+    "forman": "Hei! What?"
+   },
    "notes": []
   },
   {
@@ -775,7 +858,10 @@
      "what is fitting"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "If by thy vow Thou art bound to perfect silence. So mine remindeth me Straight to inform thee what is due.",
+    "forman": "If the vow, that binds thee, has brought thee to this thy dumbness, the oath I am under bids me to tell thee plainly what befits."
+   },
    "notes": [
     "das-meine"
    ]
@@ -818,7 +904,10 @@
      "and today of all days"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here thou art in a holy place; No man with weapons hither comes, With shut up helmet, shield and spear. This day, besides!",
+    "forman": "Here art thou on a holy spot: no passer comes with weapons here, with bolted helmet, shield and spear. This morning too!"
+   },
    "notes": [
     "geschlossnen-helmes"
    ]
@@ -845,7 +934,10 @@
      "is today"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Dost thou not know What holy day hath dawned?",
+    "forman": "Know'st thou then not what holy day it is?"
+   },
    "notes": []
   },
   {
@@ -874,7 +966,10 @@
      "then"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No? From whence com'st thou then?",
+    "forman": "So! From whence com'st thou then?"
+   },
    "notes": [
     "ja-sung"
    ]
@@ -917,10 +1012,14 @@
      "is"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What heathen darkness hast thou left To hear not that to-day is The ever hallowed Good-Friday morn?",
+    "forman": "What heathen hast thou dwelt amid, who know'st not that to-day all-blest-and-holy-held Good-Friday is?"
+   },
    "notes": [
     "heiden",
-    "charfreitag-day"
+    "charfreitag-day",
+    "poem-28"
    ]
   },
   {
@@ -945,7 +1044,10 @@
      "the weapons"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Quick, doff thy weapons!",
+    "forman": "Put off thy weapons!"
+   },
    "notes": []
   },
   {
@@ -994,11 +1096,15 @@
      "offered"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Trouble not this morn the Master, Who once did free all men from hell, When bare of defence He bled for us.",
+    "forman": "Vex not the Lord who, lone and naked, the treasure of his holy blood shed for the sinful world to-day!"
+   },
    "notes": [
     "kraenke",
     "baar-wehr",
-    "suehne-bot"
+    "suehne-bot",
+    "poem-30"
    ]
   }
  ],
@@ -1101,11 +1207,39 @@
   },
   "baar-wehr": {
    "flag": "check the print",
-   "text": "baar jeder Gefahr is \"bare of every danger\", which is hard to make sense of here. Wehr, \"defence\", would fit better: the Lord who gave his blood unarmed. The vocal score clearly prints Gefahr. Not yet compared with the full score or the printed poem."
+   "text": "baar jeder Gefahr is \"bare of every danger\", which is hard to make sense of here. Wehr, \"defence\", would fit better: the Lord who gave his blood unarmed. The vocal score clearly prints Gefahr. The printed poem of 1877 does have Wehr. Not yet compared with the full score."
   },
   "suehne-bot": {
    "flag": "grammar",
    "text": "zur Sühne bot is \"offered as atonement\". Welt has the \"to\" form, der sündigen Welt: the blood is offered to the sinful world, or for it."
+  },
+  "poem-6": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Erwach', erwache dem Lenz! Same sense."
+  },
+  "poem-10": {
+   "flag": "sung text differs",
+   "text": "The printed poem has entweckt; the score prints entweckt' with an apostrophe. The meaning does not change: \"that I have woken you\"."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wir lernen's, \"we learn it\"; the score has lernten's, \"we learned it\"."
+  },
+  "poem-14": {
+   "flag": "sung text differs",
+   "text": "The printed poem has das; the score has diess. Same sense."
+  },
+  "poem-18": {
+   "flag": "sung text differs",
+   "text": "The printed poem has a comma after Waffenschmucke, so the words \"in dark array\" belong to \"that is none of the brothers\"; the score makes them a question."
+  },
+  "poem-28": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Char-Freitag sei; the score has ist. Same sense."
+  },
+  "poem-30": {
+   "flag": "sung text differs",
+   "text": "The printed poem has bar jeder Wehr, \"without any weapon or defence\"; the score has baar jeder Gefahr, literally \"free of any danger\", which hardly fits a man giving up his life. Corder (\"bare of defence\") and Forman (\"lone and naked\") translated the poem's word. Our line keeps to the score; a German scholar should judge whether Gefahr is a misprint."
   }
  },
  "stage": [

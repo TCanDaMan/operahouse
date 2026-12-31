@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 213-228 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 213-228 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "second_reading": {
   "by": "Transcribe Gurnemanz's story, pages 22 to 39",
   "bars": [
@@ -110,7 +114,10 @@
      "him"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Dost know who 'tis?",
+    "forman": "Beholdest thou?"
+   },
    "notes": []
   },
   {
@@ -139,7 +146,10 @@
      "brought down (a hunter's word)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "He who, long since, laid low the swan.",
+    "forman": "'T is he who slaughtered once the swan."
+   },
    "notes": [
     "erlegen",
     "helping-verb"
@@ -179,9 +189,13 @@
      "turned away from us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For sure 'tis he! The Fool whom in anger I dismissed?",
+    "forman": "None else than he! The fool, that in wrath I thrust away!"
+   },
    "notes": [
-    "thor"
+    "thor",
+    "poem-2"
    ]
   },
   {
@@ -206,7 +220,10 @@
      "did he find"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ha! by what path came he?",
+    "forman": "Ha! To what halt-place came he?"
+   },
    "notes": []
   },
   {
@@ -231,7 +248,10 @@
      "him; here it, because der Speer is masculine"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "That Spear, I recognize!",
+    "forman": "The spear, I know it well."
+   },
    "notes": [
     "speer"
    ]
@@ -266,10 +286,14 @@
      "was to awake, was meant to awake"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh! holiest day, To which my happy soul awakes!",
+    "forman": "Oh! Holiest day, to which I here have lived to wake!"
+   },
    "notes": [
     "heiligster",
-    "sollt"
+    "sollt",
+    "poem-5"
    ]
   },
   {
@@ -298,7 +322,10 @@
      "find again"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thank Heaven that I again have found thee!",
+    "forman": "Blest am I to again have found thee!"
+   },
    "notes": [
     "heil"
    ]
@@ -329,7 +356,10 @@
      "still"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And dost thou know me too?",
+    "forman": "Still see'st thou who I am?"
+   },
    "notes": []
   },
   {
@@ -370,7 +400,10 @@
      "(have) bowed, bent"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Dost recognize me, So lowly bent by grief and care?",
+    "forman": "Of me art mindful, whom grief and need so deep have bowed?"
+   },
    "notes": [
     "gram",
     "noth",
@@ -403,7 +436,10 @@
      "from where"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "How cam'st thou here? From whence?",
+    "forman": "How cam'st thou to-day? From whence?"
+   },
    "notes": []
   },
   {
@@ -472,11 +508,15 @@
      "greet anew"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Through error and through suff'ring lay my pathway; May I believe that I have freed me from it, Now that this forest's murmur Falls upon my senses. And worthy voice of age doth welcome?",
+    "forman": "By ways of search and suffering I came; if even yet I dare to deem them ended, when here again the forest greets me with its rustle, and thou, good father, giv'st me welcome?"
+   },
    "notes": [
     "irre",
     "entwunden-hier",
-    "waehnen"
+    "waehnen",
+    "poem-10"
    ]
   },
   {
@@ -501,7 +541,10 @@
      "again"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Or yet, is't new error?",
+    "forman": "Or... am I still but wand'ring?"
+   },
    "notes": [
     "irre"
    ]
@@ -528,9 +571,13 @@
      "everything"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "All's altered here, meseemeth.",
+    "forman": "All looks to have been altered."
+   },
    "notes": [
-    "duenkt"
+    "duenkt",
+    "poem-12"
    ]
   },
   {
@@ -559,7 +606,10 @@
      "did you seek"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But say, where points the path thou seekest?",
+    "forman": "But say to whom the way thou soughtest?"
+   },
    "notes": []
   },
   {
@@ -620,7 +670,10 @@
      "may suppose"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "To him, whose dire complainings Once came to me, an awestruck Fool, And for whose healing surely I must believe myself ordained.",
+    "forman": "To him, whose heart-poured woe-cry I, fool-like, once with wonder heard; to whom this day with healing I dare believe myself am sent."
+   },
    "notes": [
     "klage",
     "thor",
@@ -670,11 +723,15 @@
      "me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But, ah! The wished for path for aye denied me, I wandered at random. Driven ever on by a curse:",
+    "forman": "But, ah! far from the path of weal to keep me, through passageless tangles drove me a wildering curse astray:"
+   },
    "notes": [
     "heil",
     "irre",
-    "fluch"
+    "fluch",
+    "poem-15"
    ]
   },
   {
@@ -727,7 +784,10 @@
      "(to have) recognised"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Countless distresses. Battles and conflicts Drove me far from the pathway; Well though I knew it, methought.",
+    "forman": "toils without number, battles and struggles back from the way still forced me, soon as I fancied it found."
+   },
    "notes": [
     "noth",
     "waehnen"
@@ -787,13 +847,17 @@
      "of (from) every weapon"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Then hopeless despair overtook me To hold the holy Thing safely. In its behalf, in its safe warding I won from ev'ry weapon a wound;",
+    "forman": "Then fierce unhopefulness seized me that safe my charge I should harbour, whose holiness from foes to shelter I wounds from every weapon have borne."
+   },
    "notes": [
     "heilthum",
     "heil-whole",
     "bergen-hier",
     "wehr",
-    "um-das"
+    "um-das",
+    "poem-17"
    ]
   },
   {
@@ -826,7 +890,10 @@
      "in the fight"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For 'twas forbidden That in battle I bore it;",
+    "forman": "For not itself I dared in battle to wield it:"
+   },
    "notes": [
     "ihn-speer",
     "fuehren"
@@ -886,12 +953,16 @@
      "holy spear"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Undefiled E'er at my side I wore it, And now I home restore it. 'Tis this that gleaming hails thee here, The Grail's most holy spear.",
+    "forman": "free from fleck I sought at my side to shield it, till home to-day I yield it: behold it safe and shining here, the Grailhood's holy spear!"
+   },
    "notes": [
     "fuehren",
     "heil-whole",
     "hehr",
-    "speer"
+    "speer",
+    "poem-19"
    ]
   },
   {
@@ -912,7 +983,10 @@
      "highest salvation, healing"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh Glory! Bounteous bliss!",
+    "forman": "Oh, welfare! Topmost grace!"
+   },
    "notes": [
     "gnade",
     "heil"
@@ -944,7 +1018,10 @@
      "most sublime"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh marvel! Beauteous, boundless marvel!",
+    "forman": "Oh, wonder! Holy highest wonder!"
+   },
    "notes": [
     "hehr"
    ]
@@ -991,7 +1068,10 @@
      "it has yielded, has gone"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Great knight! If 'twere a curse, Which drove thee from thy proper path, Be sure it has departed.",
+    "forman": "But, Lord! was it a curse that drove thee from the rightful way, believe me, it is over."
+   },
    "notes": [
     "fluch",
     "herr-now"
@@ -1027,7 +1107,10 @@
      "its knighthood, its company of knights"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here art thou, in the Grail's domain; Here waits for thee the knightly band.",
+    "forman": "Here art thou; here where sways the Grail, and for thee all its Knighthood waits."
+   },
    "notes": [
     "harren"
    ]
@@ -1058,7 +1141,10 @@
      "that you bring"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ah! how they need the blessing, The blessing that thou bring'st!",
+    "forman": "Ah! there is need of healing, the healing that thou bring'st!"
+   },
    "notes": [
     "heil"
    ]
@@ -1101,12 +1187,16 @@
      "to the highest need"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Since that first day in which thou camest here. The mourning, which thou heardest then, The anguish sorely has increased.",
+    "forman": "For since the day that here thou madest halt, the sorrow that thou then beheldest, the sickness to its height has wrought:"
+   },
    "notes": [
     "bangen",
     "noth",
     "helping-verb",
-    "kund-print"
+    "kund-print",
+    "poem-25"
    ]
   },
   {
@@ -1159,9 +1249,13 @@
      "death"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Amfortas, struggling with his torture, With the wound that tore his spirit, Desired with reckless daring then his death:",
+    "forman": "Amfortas, with his wound o'er-maddened, to still the pangs his soul was sore with, for death, in frantic stubbornness, besought:"
+   },
    "notes": [
-    "wunden-plural"
+    "wunden-plural",
+    "poem-26"
    ]
   },
   {
@@ -1202,7 +1296,10 @@
      "to carry out, to preside over"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No pray'rs, no sorrow of his comrades Could move him to fulfil his holy office.",
+    "forman": "no prayers, no woes amid the Knighthood, could move him more to lead the holy service."
+   },
    "notes": [
     "amt",
     "walten"
@@ -1238,7 +1335,10 @@
      "the Grail"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "In shrouded shrine the Grail has long remained.",
+    "forman": "Within its shrine has long been shut the Grail:"
+   },
    "notes": [
     "schrein"
    ]
@@ -1301,7 +1401,10 @@
      "to end"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Its sin-repentant warder wishing, Since he could perish not, While he beheld its light, To speed his dissolution, And with his life to end his bitter sorrows.",
+    "forman": "thus hopes its sin-bewailing keeper, since still he cannot die while it he ever sees, his end by force to hasten, and with his life his pain at once to finish."
+   },
    "notes": [
     "suendenreu",
     "ihn-gral",
@@ -1342,7 +1445,10 @@
      "must nourish us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The Holy Meal to us is now denied. And common viands must content us;",
+    "forman": "The holy meal for us is never set, on common food we have to fare,"
+   },
    "notes": [
     "atzung",
     "comma-versagt"
@@ -1374,9 +1480,13 @@
      "strength"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thereby hath withered all our heroes' strength:",
+    "forman": "which brings our heroes into heartless plight:"
+   },
    "notes": [
-    "versiegte"
+    "versiegte",
+    "poem-31"
    ]
   },
   {
@@ -1413,7 +1523,10 @@
      "from afar"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ne'er cometh message now, Nor call to holy warfare from far countries;",
+    "forman": "of news we get no sound, or call from far to deeds of holy battle:"
+   },
    "notes": [
     "ruf-hier"
    ]
@@ -1452,7 +1565,10 @@
      "knighthood"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Pale, dejected, strays around The crushed and leader-lacking band of knights.",
+    "forman": "wan and wretched lags around the Knighthood without leadership or might."
+   },
    "notes": [
     "losse"
    ]
@@ -1499,12 +1615,16 @@
      "fell, became forfeit"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here on the woodside lone I hid myself, For death with calmness waiting. To which my old commander has succumbed;",
+    "forman": "Here in the wood I hide myself alone, for death each day more ready, to whom my hoary weapon-lord has fallen;"
+   },
    "notes": [
     "bergen-hier2",
     "gewaertig",
     "waffenherr",
-    "verfallen"
+    "verfallen",
+    "poem-34"
    ]
   },
   {
@@ -1553,7 +1673,10 @@
      "like all"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For Titurel, my cherished chief, When he no more beheld the Grail's refulgence, Expired, a man like others!",
+    "forman": "for Titurel, my holy hero, when sight no longer of the Grail he fed on, he died, a man like others!"
+   },
    "notes": [
     "titurel-died",
     "laben"
@@ -1589,7 +1712,10 @@
      "created"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And I, I 'tis. Who all this woe have wrought!",
+    "forman": "And I, 't is I, who all this woe have wrought!"
+   },
    "notes": [
     "schuf"
    ]
@@ -1680,7 +1806,10 @@
      "vanishes from me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ha! what a grievous, What a heinous guilt Must then my foolish head For ever be oppressed with! If no atonement, expiation My blindness e'er can banish! I, who to save men was selected. Must wander undirected; All paths of safety from me vanish!",
+    "forman": "Ha! of what mischief, what sin, the blame must here on this fool-head have weighed from everlasting, since never sorrow, never penance from bane of blindness could restore me! Whom Heav'n to work of ransom chose, in maze and madness seems to close the last-left ransom-path before me!"
+   },
    "notes": [
     "schuld-hier",
     "frevler",
@@ -1688,7 +1817,8 @@
     "suehne",
     "rettung",
     "irre",
-    "selbst"
+    "selbst",
+    "poem-37"
    ]
   },
   {
@@ -1705,9 +1835,13 @@
      "no, don't; not that"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Not so!",
+    "forman": "Not so!"
+   },
    "notes": [
-    "nicht-doch"
+    "nicht-doch",
+    "poem-38"
    ]
   },
   {
@@ -1740,7 +1874,10 @@
      "bath"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The holy fount itself Befitteth more our pilgrim's bath.",
+    "forman": "The holy well itself shall fresher make our pilgrim's bath."
+   },
    "notes": [
     "erquicke"
    ]
@@ -1783,11 +1920,15 @@
      "(of) a holy office"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I ween a mighty feat Must he this morning finish, Fulfil a sacred, mystic duty:",
+    "forman": "I lofty work forebode that yet to-day awaits him as leader of a holy service:"
+   },
    "notes": [
     "amt",
     "walten",
-    "werk-hier"
+    "werk-hier",
+    "poem-40"
    ]
   },
   {
@@ -1832,10 +1973,14 @@
      "be washed"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "He should be pure as day; So let his travel stains Be now completely washed away.",
+    "forman": "so cleansed be he from stain, and lengthened wandering's dust shall now from him be washed again."
+   },
    "notes": [
     "rein",
-    "irre"
+    "irre",
+    "poem-41"
    ]
   },
   {
@@ -1864,8 +2009,13 @@
      "led, escorted"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Shall I straight be guided unto Amfortas?",
+    "forman": "Amfortas shall I yet to-day be led to?"
+   },
+   "notes": [
+    "poem-42"
+   ]
   },
   {
    "passage": "The spring",
@@ -1889,7 +2039,10 @@
      "the noble, sublime castle"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Most surely; there the Court our coming waits.",
+    "forman": "The Grail-burg yonder waits us even now:"
+   },
    "notes": [
     "harren",
     "hehr"
@@ -1925,7 +2078,10 @@
      "there"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The obsequies of my beloved chief, Have even summoned me.",
+    "forman": "the grave-rites of my old beloved lord sore-hearted call me thither."
+   },
    "notes": []
   },
   {
@@ -2006,13 +2162,17 @@
      "Amfortas to us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The Grail to us will once more be uncovered, The long neglected office Once more performed before us To sanctify the sovereign father, Who through his son's great sin has died, Which he now fain would expiate. 'Tis thus Amfortas wills.",
+    "forman": "The Grail once further for us to unmuffle, in the long-unwonted service once more to-day to lead us that hallowed may be made his father, who sank beneath the guilt which now his grieving son would thus atone, Amfortas gave his word."
+   },
    "notes": [
     "amt",
     "walten",
     "die-der",
     "erlag",
-    "buessen"
+    "buessen",
+    "poem-45"
    ]
   },
   {
@@ -2049,7 +2209,10 @@
      "the friend: Gurnemanz (the subject)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou'st washed my feet so humbly: This friend besprinkles now my head.",
+    "forman": "My feet since thou hast watered, the friend here... let him dew my head."
+   },
    "notes": [
     "netze"
    ]
@@ -2076,7 +2239,10 @@
      "through the pure (thing): the water"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Now blessed be, thou pure one, through pure water!",
+    "forman": "Be hallowed, thou unspotted, by the spotless!"
+   },
    "notes": [
     "rein",
     "das-reine"
@@ -2104,7 +2270,10 @@
      "grief, affliction, care"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "So may all care and sin Be driven far from thee.",
+    "forman": "Of every blame begone the burden from thee now!"
+   },
    "notes": [
     "bekuemmerniss"
    ]
@@ -2358,6 +2527,74 @@
   "buessen": {
    "flag": "loaded word",
    "text": "büssen is to atone, to do penance, and Busse is the penance. The words are used of Kundry and of Klingsor in the same story."
+  },
+  "poem-5": {
+   "flag": "sung text differs",
+   "text": "The printed poem has zu dem ich heut' erwachen sollt', \"to which I was to wake today\"; the score has an dem, \"on which\"."
+  },
+  "poem-10": {
+   "flag": "sung text differs",
+   "text": "The printed poem has dich guten Alten, \"you good old one\"; the score has Greisen, \"aged man\". Same sense."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Verwandelt, \"transformed\"; the score has Verändert, \"changed\"."
+  },
+  "poem-15": {
+   "flag": "sung text differs",
+   "text": "The printed poem has jagt', \"a wild curse hunted me about\"; the score has trieb, \"drove\"."
+  },
+  "poem-17": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Da musste Verzweiflung mich fassen; the score only changes the order. The poem's comma after fassen, and the same words das Heilthum heil mir zu bergen, support reading it as despair of ever bringing the holy thing home unharmed, as Corder and Forman do."
+  },
+  "poem-2": {
+   "flag": "sung text differs",
+   "text": "The printed poem closes this sentence with a question mark, as if Gurnemanz were still asking himself. The words are the same."
+  },
+  "poem-19": {
+   "flag": "sung text differs",
+   "text": "The printed poem has führt' ich, \"I carried\"; the score has führ' ich, \"I carry\"."
+  },
+  "poem-25": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Seit jenem Tage, \"since that day\", and die Trauer, so da kund dir ward; the score has Seit dem Tage and die da. Same sense."
+  },
+  "poem-26": {
+   "flag": "sung text differs",
+   "text": "The printed poem has gegen seiner Wunde, \"his wound\", and in wildem Trotze, \"in wild defiance\"; the score has Wunden and in wüthendem, \"raging\"."
+  },
+  "poem-31": {
+   "flag": "sung text differs",
+   "text": "The printed poem has versiechte, \"sickened, wasted away\"; the score has versiegte, \"ran dry\"."
+  },
+  "poem-34": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Hier in der Waldeck' barg ich einsam mich, \"alone\"; the score has In dieser Waldeck' barg ich selber mich, \"myself\"."
+  },
+  "poem-37": {
+   "flag": "sung text differs",
+   "text": "The printed poem has welcher Frevel Schuld, the guilt \"of what crimes\"; the score has welches Frevel's, \"of what crime\". The poem has mir, selbst zur Rettung auserkoren, \"me, myself chosen to bring rescue\", where the score has zur Rettung selbst ich auserkoren. So selbst belongs to the person, \"I myself\", and not to Rettung."
+  },
+  "poem-38": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Nicht so!, \"not like that!\"; the score has Nicht doch!, \"no, don't!\""
+  },
+  "poem-40": {
+   "flag": "sung text differs",
+   "text": "The printed poem has hat er, \"he has\"; the score has hab' er, \"that he is to have\"."
+  },
+  "poem-41": {
+   "flag": "sung text differs",
+   "text": "The printed poem has soll jetzt; the score has soll nun. Same sense."
+  },
+  "poem-42": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Werd' heut' ich zu Amfortas noch geleitet?; the score changes the order. Same sense."
+  },
+  "poem-45": {
+   "flag": "compared",
+   "text": "The printed poem has die Der nun also büssen will, with a capital in Der. That points to the son, Amfortas, as the one who now wants to atone."
   }
  },
  "stage": [
