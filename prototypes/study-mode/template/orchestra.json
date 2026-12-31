@@ -23,7 +23,7 @@
   "marking_db": [[0.12, -61], [0.22, -54], [0.36, -46], [0.48, -42], [0.6, -39], [0.76, -35], [0.92, -33]],
   "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
   "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
-  "leave": ["timp"], "no_lean": ["cb"]
+  "drums": ["timp", "drum", "bell"], "roll_out": 9, "no_lean": ["cb"]
  },
  "polish": {
   "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",

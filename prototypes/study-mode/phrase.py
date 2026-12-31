@@ -19,11 +19,19 @@ def runs(ns,gap=.3):
         if n[0]>end+gap: out.append([])
         out[-1].append(n); end=max(end,n[1])
     return out
+def drums(p,ns):
+    """only a breath out at the end of a long soft roll, so that it does not stop dead"""
+    g=np.zeros(K.N); held={(a,z) for a,z,*_ in F.held(p)}
+    for r in runs(ns):
+        a,z=max((n[0] for n in r if 'tr' in n[5]),default=None),r[-1][1]
+        if a is None or z-a<2 or r[-1][4]>.7 or (a,z) in held or r[-1][4]>r[-1][3]+.02: continue
+        i,j=int(a*HZ),min(K.N,int(z*HZ)); x=np.linspace(0,1,j-i); g[i:j]=-T['roll_out']*np.clip((x-.35)/.65,0,1)**1.3; k=min(K.N,j+3*HZ); g[j:k]=-T['roll_out']*np.linspace(1,0,k-j)
+    return K.smooth(g,.16)
 def gain(p,keep=(),say=False,heard=None,playing=False):
     """heard: the line's real loudness, dB per 1/50 s; the drawn-in falls then follow what was played and not only what was marked.
     playing: the curve is for the players themselves (MIDI, before Logic), so held notes get it too"""
     N=K.N; drawn=[]; g=np.zeros(N); fam=M.fam(p)
-    if fam in T['leave']: return None
+    if fam in T['drums']: return drums(p,ns:=sorted(K.notes(p),key=lambda n:n[:3])) if not playing else None
     ns=sorted(K.notes(p),key=lambda n:n[:3])
     if not ns: return None
     k=key(p); slurs=sorted({(sec(B.t0[m['bar']]+m['beat']),sec(B.t0[m['toBar']]+m['toBeat'])) for m in B.MARKS['slurs'] if m['part']==p}); marks=B.curves[k]
@@ -46,9 +54,12 @@ def gain(p,keep=(),say=False,heard=None,playing=False):
                 before=min(want*(.35 if rising else 1),.75*(c-up)/HZ if not rising else .6*want,(t[c]-a)*.75); new=any(abs(s-t[e])<.15 for s,_ in slurs)
                 after=min(want*(.25 if new else .7),(z-t[e])*.8); up2=e
                 while up2<len(L)-1 and L[up2+1]<=L[up2]+1e-6: up2+=1
-                after=max(0,min(after,(up2-e)/HZ*.8)); s0,s1=max(0,c-int(before*HZ)),min(len(L)-1,e+int(after*HZ))
+                after=max(0,min(after,(up2-e)/HZ*.8));
+                on=[n for n in r if n[0]<=t[e]+.1 and n[1]>=z-.05]; final=bool(on) and up2>=len(L)-3 and 1<z-t[e]<9
+                if final: after=(z-t[e])*.95                                     # the soft place is the last note: sink all through it
+                s0,s1=max(0,c-int(before*HZ)),min(len(L)-1,e+int(after*HZ))
                 D[s0:s1+1]=np.minimum(L[s0],L[s0]+(L[s1]-L[s0])*ease(np.linspace(0,1,s1-s0+1)))
-                drawn.append((i+s0,i+s1,T['late'] if new else T['late']+6)) if s1>s0+HZ*.5 else None
+                drawn.append((i+s0,i+s1,12 if final else T['late'] if new else T['late']+6)) if s1>s0+HZ*.5 else None
                 if say: print(f'  {p} bar {F.bar(t[c])}: fall of {drop:.0f} dB, {long:.1f} s -> {(s1-s0)/HZ:.1f} s')
                 c=max(s1,e)
             else: c=e
@@ -57,7 +68,7 @@ def gain(p,keep=(),say=False,heard=None,playing=False):
             for u0,u1,most in drawn:
                 E=heard[u0:u1]; c3=HZ//3; lo=heard[u1:min(j,u1+HZ)]; lo=np.median(lo) if len(lo)>c3 else np.median(E[-c3:]); hi=np.median(E[:c3]); u1=u0+len(E)
                 if hi-lo<2: continue
-                fix=np.clip(hi+(lo-hi)*ease(np.linspace(0,1,len(E)))-E,-7,most); w=np.clip(np.minimum(np.arange(len(E)),np.arange(len(E))[::-1])/(.25*HZ),0,1); h[u0-i:u1-i]=h[u0-i:u1-i]*(1-w)+fix*w
+                fix=np.clip(hi+(lo-hi)*(.4*ease(np.linspace(0,1,len(E)))+.6*np.linspace(0,1,len(E)))-E,-7,most); w=np.clip(np.minimum(np.arange(len(E)),np.arange(len(E))[::-1])/(.25*HZ),0,1); h[u0-i:u1-i]=h[u0-i:u1-i]*(1-w)+fix*w
         drawn=[]
         # lean toward the top of each slur
         if fam not in T['no_lean']:
