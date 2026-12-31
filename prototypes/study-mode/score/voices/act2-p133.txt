@@ -1,0 +1,2713 @@
+# Act II, the garden: the Flowermaidens around Parsifal, from "Bist du uns hold" to "wir welken und sterben dahinnen"
+# Source: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406), printed pages 133-146.
+# Read by eye from the scan (archive.org parsifaleinbhn00wage and the same scan as PDF). Bars count from the first bar of page 133 = 1.
+# Format: METHOD.md. Parsifal (tenor) is entered as he sounds, an octave below the print.
+# Staves: two groups of three solo voices (g11-g13, g21-g23) and two choirs of three lines (c11-c13, c21-c23). Lines ending in b are the lower part of a choir line where it divides.
+# Page 135, second system: the 2nd and 3rd voices of the first group share one staff. Page 140: both choirs are printed together on three staves.
+S 133 1 1 4
+S 133 2 5 8
+S 133 3 9 13
+S 134 1 14 18
+S 134 2 19 23
+S 135 1 24 28
+S 135 2 29 33
+S 136 1 34 37
+S 136 2 38 45
+S 137 1 46 53
+S 137 2 54 61
+S 138 1 62 69
+S 139 1 70 76
+S 140 1 77 83
+S 140 2 84 88
+S 141 1 89 93
+S 141 2 94 99
+S 141 3 100 104
+S 142 1 105 109
+S 142 2 110 115
+S 143 1 116 120
+S 144 1 121 127
+S 145 1 128 133
+S 146 1 134 139
+T 1 3/4
+K 1 -1
+K 14 -4
+W 2 0 (Hlzbl.) (Celli.)
+W 3 0 (Hr.)
+W 4 0 (Bässe.)
+W 6 0 (Hb.)
+W 7 0 (Hr.)
+W 8 0 (Hb.)
+W 11 1 (Fl.)
+W 13 1.5 (Vl.)
+W 14 0 (Hr.)
+W 14 1 (Celli.)
+W 15 0 (Clar.)
+W 17 0 (Clar.)
+W 19 0 (Hb.)
+W 20 0 (Clar.) (Hr.)
+W 20 2 (Vl.)
+W 21 0 (Clar.)
+W 23 0 (Vl.)
+W 27 1 (Vl.)
+W 29 2 (pizz.)
+W 30 0 (Saiten.)
+W 32 0 (Celli.)
+W 34 0 (Vl.)
+W 36 1 (Hlzbl.)
+W 37 0 (Vl.)
+W 37 1 (Hlzbl.)
+W 38 0 (Vl.)
+W 38 1 (Hlzbl.) (Fag.)
+W 39 0 Das Zeitmaass sanft belebend bis zu:
+W 40 0 (Vl.)
+W 40 1 (Clar.)
+W 42 0 (Br.)
+W 42 1 (3 Clar.)
+W 46 0 Leicht bewegt. (Saiten.)
+W 62 0 (Hb. u. Fl.) Mit Pedalgebrauch.
+W 66 1 (Clar.)
+W 70 0 (Vl. u. Hb.)
+W 74 1 (Fl.)
+W 76 1 (Hlzbl.)
+W 80 0 (Vl.)
+W 80 2 (Celli.)
+W 82 0 (Vl. Hob.) (Harfe.)
+W 85 2 (Vl.)
+W 88 2 (Hrn.)
+W 92 0 (Streichquart.)
+W 94 1 (Harfe.)
+W 100 0 (Vl.)
+W 102 1 (Fl.)
+W 104 0 (Hlzbl.) (Celli.)
+W 106 1.5 (Vl.)
+W 112 0 (Vl.) (Celli.)
+W 115 .5 (Harfe.)
+W 117 1.667 l. H.
+W 120 0 (Vl.)
+W 121 1.667 l. H.
+W 123 .5 (Harfe.)
+W 124 0 (Saiten.)
+W 126 .5 (Clar.)
+W 128 1 (Celli.)
+W 130 0 l. H.
+W 131 0 (Vl.)
+W 136 0 Hlzbl.
+N g11 treble Eb4 Bb5 | Flowermaidens, first group, 1st solo voice (1. Gruppe, 1. Mädchen)
+N g12 treble Eb4 Bb5 | Flowermaidens, first group, 2nd solo voice
+N g13 treble Eb4 Bb5 | Flowermaidens, first group, 3rd solo voice
+N g21 treble Eb4 Bb5 | Flowermaidens, second group, 1st solo voice (2. Gruppe, I. Mädchen)
+N g22 treble Eb4 Bb5 | Flowermaidens, second group, 2nd solo voice
+N g23 treble Eb4 Bb5 | Flowermaidens, second group, 3rd solo voice
+N c11 treble Eb4 Bb5 | Flowermaidens, first choir, top line
+N c12 treble Eb4 F5 | Flowermaidens, first choir, middle line
+N c12b treble Eb4 F5 | Flowermaidens, first choir, middle line, lower part where it is divided
+N c13 treble Cb4 Eb5 | Flowermaidens, first choir, bottom line
+N c21 treble Eb4 Bb5 | Flowermaidens, second choir, top line
+N c21b treble Eb4 Bb5 | Flowermaidens, second choir, top line, lower part where it is divided
+N c22 treble Eb4 F5 | Flowermaidens, second choir, middle line
+N c22b treble Eb4 F5 | Flowermaidens, second choir, middle line, lower part where it is divided
+N c23 treble Cb4 Eb5 | Flowermaidens, second choir, bottom line
+N c23b treble Cb4 Eb5 | Flowermaidens, second choir, bottom line, lower part where it is divided
+N par tenor C3 A4 | Parsifal
+# bar 121 c22: the A flat is printed as a plain half note without its dot; entered dotted
+# ? bar 1 T1/S1: C3 is tied from the last bar of page 132 (stretch act2-p117)
+# bar 23 R1: the first trilled B flat has no dot in the print, entered dotted so that the bar adds up
+# ? bar 128 S1, bar 129: the print has no flat before the G3 of the left hand (bars 128 and 129); entered as G flat, like the G flats around it (voices, cellos)
+# ? bar 134 D1: upper note read as E natural 4 (it sits on the bottom line); an engraving slip for D natural 4 is possible, compare with the full score
+M 1 0 U ff
+M 1 0 R1 wedge-8/3
+M 1 0.5 T1 slur 1 1
+M 1 1 T1 accent
+M 1 1.5 S1 slur 1 2
+M 1 2 S1 slur 2 0
+M 2 0 U ff
+M 2 0 R1 accent
+M 2 0 L ff
+M 2 0 L1 tr
+M 2 0.75 R1 wedge
+M 2 1 R1 accent
+M 2 2 R1 wedge-8/3
+M 3 0 R1 wedge
+M 3 0 L ff
+M 3 0 L1 ^
+M 3 1 R1 accent
+M 3 2 R1 wedge-8/3
+M 3 2.5 L ff
+M 4 0 U ff
+M 4 0 R1 wedge-2.5
+M 4 0 L1 wedge-2.5
+M 5 0 R1 accent
+M 5 0 L1 accent
+M 5 0.75 R1 wedge-2.5
+M 5 0.75 L1 wedge-2.5
+M 6 0 R1 ^
+M 6 0 L ff
+M 6 0.75 R1 wedge
+M 6 1 R1 ^
+M 6 2 R1 wedge-8/3
+M 6 2 L1 ^
+M 7 0 U ff
+M 7 0 R1 ^
+M 7 0 L1 ^
+M 7 0.75 L1 wedge
+M 7 1 L1 ^
+M 7 2 L1 wedge-8/3
+M 8 0 U1 ^
+M 8 0 D1 ^
+M 8 0 L1 ^
+M 8 0.75 U1 wedge
+M 8 1 U1 ^
+M 8 2 U1 wedge-8/3
+M 9 0.5 U dim.
+M 9 2 L1 stacc-8/3
+M 10 1 R1 slur 10 2
+M 10 2 L1 slur 11 0
+M 11 1 R1 slur 11 2
+M 11 2 S1 slur 12 0
+M 12 0 g21 slur 14 0
+M 12 0 g22 slur 14 0
+M 12 0 g23 slur 14 0
+M 12 1/3 U1 slur 12 1
+M 12 1 L più dim.
+M 12 1 c21 (geth.)
+M 12 4/3 T1 slur 12 2
+M 12 2 D1 slur 13 0
+M 13 0 c21 slur 14 1
+M 13 0 c21b slur 14 1
+M 13 0 c23 slur 14 0
+M 13 0 c23b slur 14 0
+M 13 1/3 D1 slur 14 0
+M 13 0.5 U più
+M 14 0 L p
+M 14 0 c22 slur 14 1
+M 14 0 c22b slur 14 1
+M 14 0.75 D1 slur 15 0
+M 14 1 L p
+M 14 1 S1 slur 17 0
+M 15 0 U p
+M 15 0 U1 slur 16 0
+M 16 0.75 D1 slur 17 0
+M 17 0 U1 slur 17 8/3
+M 17 1 S1 slur 18 2
+M 18 0 R1 slur 18 2
+M 18 0 L1 slur 18 2
+M 18 1 U <
+M 18 1 L <
+M 18 17/10 U !
+M 18 17/10 L !
+M 18 9/5 U >
+M 18 9/5 L >
+M 18 27/10 U !
+M 18 27/10 L !
+M 19 0 U p
+M 19 0 U1 slur 19 1
+M 19 1 L1 slur 19 1.75
+M 19 5/3 U1 slur 19 7/3
+M 19 2 S1 stacc-8/3
+M 19 8/3 U1 stacc
+M 20 0 D1 tenuto
+M 20 0.5 L1 wedge
+M 20 1.5 U (Praller)
+M 20 2 U1 stacc-8/3
+M 21 0 U (Praller)
+M 21 0.5 D1 wedge
+M 21 0.5 S1 wedge
+M 21 1.5 U (Praller)
+M 21 2 U1 stacc-8/3
+M 22 0 U1 slur 22 4/3
+M 22 0 T1 slur 22 1.75
+M 22 5/3 U1 slur 22 7/3
+M 23 0 R1 tr
+M 23 0 S1 slur 23 2
+M 23 0 g21 slur 23 1
+M 23 0.75 R1 slur 23 1
+M 23 1 R1 tr
+M 23 1.75 R1 slur 23 2
+M 23 2 R1 tr
+M 23 2 g21 tr
+M 23 2.75 U p
+M 23 2.75 R1 slur 24 0
+M 23 2.75 T1 slur 24 0
+M 24 0 R1 tr
+M 24 0.75 R1 slur 24 1
+M 24 1 R1 tr
+M 24 1.75 R1 slur 24 2
+M 24 2 R1 tr
+M 24 2 T1 slur 25 0
+M 24 2.75 R1 slur 25 0
+M 25 0 U1 wedge-8/3
+M 25 0 L p
+M 25 0 D1 slur 26 0
+M 25 0 L1 slur 26 0
+M 26 0 U1 wedge-8/3
+M 26 0 U poco cresc.
+M 27 0 L sf
+M 27 0 S1 wedge
+M 27 1 U f
+M 27 1 L fp
+M 27 1.5 U p
+M 27 1.5 U1 wedge-7/3
+M 27 2.5 D1 slur 28 0
+M 27 8/3 U1 slur 28 0
+M 28 1/3 U1 wedge
+M 28 0.5 D1 slur 28 1
+M 28 2/3 U1 slur 28 1
+M 28 5/3 U1 slur 28 2
+M 28 7/3 U1 wedge
+M 28 8/3 U1 slur 29 0
+M 29 2 U sf
+M 29 2 R1 wedge
+M 29 2 L1 wedge
+M 30 0 U poco forte
+M 30 0 R1 wedge-8/3
+M 30 0 T1 ^
+M 30 0.5 S1 wedge-8/3
+M 31 0 R1 wedge-8/3
+M 31 0 L1 wedge-8/3
+M 32 0 U stacc.
+M 32 0.5 U1 wedge
+M 32 0.5 T1 wedge
+M 32 2/3 U1 wedge
+M 32 2/3 T1 wedge
+M 32 1.5 U1 wedge
+M 32 1.5 T1 wedge
+M 32 5/3 U1 wedge
+M 32 5/3 T1 wedge
+M 32 2.5 T1 wedge
+M 32 8/3 T1 wedge
+M 33 0 U1 wedge-8/3
+M 33 0 D1 wedge
+M 33 0 S1 wedge-8/3
+M 33 1 D1 wedge-8/3
+M 34 0 U f
+M 34 0.5 R1 wedge
+M 34 0.5 L1 stacc
+M 34 2/3 R1 wedge
+M 34 2/3 L1 stacc
+M 34 1.5 R1 wedge
+M 34 1.5 L1 stacc
+M 34 5/3 R1 wedge
+M 34 5/3 L1 stacc
+M 34 2.5 R1 wedge
+M 34 2.5 L1 stacc
+M 34 8/3 R1 wedge
+M 34 8/3 L1 stacc
+M 35 0.5 R1 wedge
+M 35 0.5 L1 stacc
+M 35 2/3 R1 wedge
+M 35 2/3 L1 stacc
+M 35 1.5 R1 wedge
+M 35 1.5 L1 stacc
+M 35 5/3 R1 wedge
+M 35 5/3 L1 stacc
+M 35 2.5 R1 wedge
+M 35 2.5 L1 stacc
+M 35 8/3 R1 wedge
+M 35 8/3 L1 stacc
+M 36 0.5 R1 wedge
+M 36 0.5 L1 stacc
+M 36 2/3 R1 wedge
+M 36 2/3 L1 stacc
+M 36 1 U ff
+M 36 1 R1 wedge-2.5
+M 37 0 U dim.
+M 37 0.5 R1 wedge
+M 37 0.5 S1 stacc
+M 37 2/3 R1 wedge
+M 37 2/3 S1 stacc
+M 37 1 U dim.
+M 37 1 R1 wedge-2.5
+M 38 0 U dim.
+M 38 0.5 R1 wedge
+M 38 2/3 R1 wedge
+M 38 1 U dolce
+M 38 1 R1 slur 39 2
+M 38 1 S1 slur 39 2
+M 38 2 R1 tr
+M 39 0 U >
+M 39 0 L >
+M 39 19/10 U !
+M 39 19/10 L !
+M 40 0 U dimin. sempre
+M 40 0.5 R1 wedge
+M 40 2/3 R1 wedge
+M 40 1 R1 slur 41 2
+M 40 1 U <
+M 40 1 S1 slur 41 2
+M 40 2 R1 tr
+M 40 2.5 U !
+M 41 0 U >
+M 41 19/10 U !
+M 42 0.5 D1 wedge
+M 42 2/3 D1 wedge
+M 42 1 R1 slur 42 2
+M 42 2 S1 slur 45 0
+M 43 1 R1 slur 43 2
+M 44 1 R1 slur 44 2
+M 45 0 S1 slur 45 2
+M 45 1 R1 slur 45 2
+M 45 1 L1 slur 45 2
+M 46 0 L p
+M 46 0 S1 slur 46 2
+M 46 1 U p
+M 46 1 R1 slur 46 2
+M 46 1 c11 slur 46 2
+M 46 1 c12 slur 46 2
+M 46 1 c12b slur 46 2
+M 46 1 c13 slur 46 2
+M 47 0 S1 slur 47 2
+M 47 1 R1 slur 47 2
+M 47 1 c11 slur 47 2
+M 47 1 c12 slur 47 2
+M 47 1 c12b slur 47 2
+M 47 1 c13 slur 47 2
+M 48 0 S1 slur 49 2
+M 48 1 R1 slur 49 2
+M 48 1 c11 slur 49 2
+M 48 1 c12 slur 49 2
+M 48 1 c13 slur 49 2
+M 49 0 c11 slur 49 1
+M 50 0 S1 slur 50 2
+M 50 0 g11 p
+M 50 1 R1 slur 50 2
+M 50 1 c11 slur 50 2
+M 50 1 c12 slur 50 2
+M 50 1 c12b slur 50 2
+M 50 1 c13 slur 50 2
+M 51 0 S1 slur 51 2
+M 51 1 R1 slur 51 2
+M 51 1 c11 slur 51 2
+M 51 1 c12 slur 51 2
+M 51 1 c12b slur 51 2
+M 51 1 c13 slur 51 2
+M 52 0 S1 slur 53 2
+M 52 0 g12 p
+M 52 0 c12 (geth.)
+M 52 0 g12 slur 53 1
+M 52 1 R1 slur 53 2
+M 52 1 c11 slur 52 2
+M 52 1 c12 slur 52 2
+M 52 1 c12b slur 52 2
+M 52 1 c13 slur 52 2
+M 53 0 g11 slur 53 1
+M 53 1 c11 slur 53 2
+M 53 1 c12 slur 53 2
+M 53 1 c12b slur 53 2
+M 53 1 c13 slur 53 2
+M 54 0 S1 slur 54 2
+M 54 1 R1 slur 54 2
+M 54 1 g13 p
+M 55 0 S1 slur 55 2
+M 55 0 g13 slur 58 1
+M 55 1 R1 slur 55 2
+M 55 1 c11 slur 55 2
+M 55 1 c12 slur 55 2
+M 55 1 c12b slur 55 2
+M 55 1 c13 slur 55 2
+M 56 0 S1 slur 59 2
+M 56 1 R1 slur 59 2
+M 57 0 g12 slur 57 1
+M 57 0 c11 slur 57 1
+M 58 0 g12 slur 58 1
+M 58 0 c11 slur 58 1
+M 59 1 g12 slur 59 2
+M 59 1 g13 slur 59 2
+M 59 1 c11 slur 59 2
+M 59 1 c12 slur 59 2
+M 59 1 c12b slur 59 2
+M 59 1 c13 slur 59 2
+M 60 0 R1 slur 61 2
+M 60 0 S1 slur 61 8/3
+M 60 0 c11 slur 60 2
+M 60 0 c12 slur 60 2
+M 60 0 c13 slur 60 2
+M 61 1 c11 slur 61 2
+M 61 1 c12 slur 61 2
+M 61 1 c13 slur 61 2
+M 61 8/3 S1 slur 62 0
+M 62 0 U p (ausdrucksvoll)
+M 62 0 D1 pp
+M 62 0 L pp
+M 62 0 I1 slur 63 0
+M 62 0 g11 slur 63 17/6
+M 62 1 L dolciss.
+M 63 0 I1 slur 64 0
+M 63 2 D1 slur 64 0
+M 63 2.5 U1 slur 64 0
+M 64 0 D1 slur 65 2
+M 64 0 g11 slur 65 0
+M 64 2.5 U1 slur 65 0
+M 65 0 S1 slur 66 0
+M 65 2.5 U1 slur 66 0
+M 66 0 L p
+M 66 0 S1 slur 69 2
+M 66 0 g12 p
+M 66 0 g13 p
+M 66 0 g22 p
+M 66 0 g23 p
+M 66 0 g12 slur 69 1
+M 66 0 g13 slur 69 1
+M 66 0 g22 slur 69 1
+M 66 0 g23 slur 69 1
+M 66 1 D1 p dolce
+M 66 1 c11 p
+M 66 1 c12 p
+M 66 1 c13 p
+M 66 1 c21 p
+M 66 1 c22 p
+M 66 1 c23 p
+M 66 1 D1 slur 69 2
+M 66 1 c11 slur 66 2
+M 66 1 c12 slur 66 2
+M 66 1 c12b slur 66 2
+M 66 1 c13 slur 66 2
+M 66 1 c21 slur 66 2
+M 66 1 c21b slur 66 2
+M 66 1 c22 slur 66 2
+M 66 1 c22b slur 66 2
+M 66 1 c23 slur 66 2
+M 66 1 c23b slur 66 2
+M 67 0 g12 <
+M 67 0 g13 <
+M 67 0 g22 <
+M 67 0 g23 <
+M 67 1 c11 slur 67 2
+M 67 1 c12 slur 67 2
+M 67 1 c12b slur 67 2
+M 67 1 c13 slur 67 2
+M 67 1 c21 slur 67 2
+M 67 1 c21b slur 67 2
+M 67 1 c22 slur 67 2
+M 67 1 c22b slur 67 2
+M 67 1 c23 slur 67 2
+M 67 1 c23b slur 67 2
+M 67 29/10 g12 !
+M 67 29/10 g13 !
+M 67 29/10 g22 !
+M 67 29/10 g23 !
+M 68 0 g12 >
+M 68 0 g13 >
+M 68 0 g22 >
+M 68 0 g23 >
+M 68 29/10 g12 !
+M 68 29/10 g13 !
+M 68 29/10 g22 !
+M 68 29/10 g23 !
+M 69 0 c11 slur 69 1
+M 69 0 c21 slur 69 1
+M 69 0 c21b slur 69 1
+M 70 0 D1 slur 74 0
+M 70 0 g11 slur 71 17/6
+M 70 0 g12 slur 70 1
+M 70 0 g13 slur 70 1
+M 70 0 g21 slur 71 17/6
+M 70 0 g22 slur 70 1
+M 70 0 g23 slur 70 1
+M 70 1 S1 slur 73 2
+M 70 2.5 U1 slur 71 0
+M 71 0 U (ausdrucksvoll)
+M 71 2.5 U1 slur 72 0
+M 72 0 g11 slur 72 17/6
+M 72 0 g21 slur 72 17/6
+M 72 2.5 U1 slur 73 0
+M 73 2.5 U1 slur 74 0
+M 74 0 U dolce
+M 74 0 L p
+M 74 0 g12 p
+M 74 0 g13 p
+M 74 0 g22 p
+M 74 0 g23 p
+M 74 0 c11 p
+M 74 0 c12 p
+M 74 0 c13 p
+M 74 0 c21 p
+M 74 0 c22 p
+M 74 0 c23 p
+M 74 0 g12 slur 78 1
+M 74 0 g13 slur 78 1
+M 74 0 g22 slur 78 1
+M 74 0 g23 slur 78 1
+M 74 0 c11 slur 78 1
+M 74 0 c12 slur 78 0
+M 74 0 c12b slur 78 0
+M 74 0 c13 slur 78 0
+M 74 0 c21 slur 78 1
+M 74 0 c21b slur 78 1
+M 74 0 c22 slur 78 0
+M 74 0 c22b slur 78 0
+M 74 0 c23 slur 78 0
+M 74 0 c23b slur 78 0
+M 74 1 U p
+M 74 1 U1 slur 75 0
+M 74 1 S1 slur 75 0
+M 75 1 U pp
+M 75 1 R1 slur 76 0
+M 75 1 S1 slur 76 0
+M 76 1 U dolciss.
+M 76 1 R1 slur 79 2
+M 76 1 S1 slur 80 0
+M 77 0 g11 slur 78 0
+M 77 0 g21 slur 78 0
+M 78 1 D1 slur 79 0
+M 79 0 g11 slur 79 1
+M 79 0 g12 slur 79 1
+M 79 0 g13 slur 79 1
+M 79 0 g21 slur 79 1
+M 79 0 g22 slur 79 1
+M 79 0 g23 slur 79 1
+M 79 0 c11 slur 79 1
+M 79 0 c12 slur 79 1
+M 79 0 c12b slur 79 1
+M 79 0 c13 slur 79 1
+M 79 0 c21 slur 79 1
+M 79 0 c21b slur 79 1
+M 79 0 c22 slur 79 1
+M 79 0 c22b slur 79 1
+M 79 0 c23 slur 79 1
+M 79 0 c23b slur 79 1
+M 80 0 U1 slur 81 2
+M 80 0 S1 slur 81 2
+M 80 1 U <
+M 80 2 L <
+M 81 1 U cresc.
+M 81 2 U !
+M 81 2 L !
+M 82 0 U p (espressivo)
+M 82 0 L p subito
+M 82 0 S1 slur 83 8/3
+M 82 2 L crescendo molto
+M 83 0.5 U cresc.
+M 83 2.5 U1 slur 84 0
+M 84 0 U1 ^
+M 84 0 L ff
+M 84 0 T1 accent
+M 84 0 S1 slur 85 8/3
+M 84 2 U molto dim.
+M 84 2 U >
+M 84 11/5 L molto dim.
+M 84 11/5 L >
+M 84 2.5 U1 slur 85 0
+M 85 2 T1 slur 86 0
+M 85 2 U !
+M 85 23/10 L !
+M 85 2.5 U1 slur 86 0
+M 85 8/3 L pp
+M 86 1 D1 pp
+M 86 1 D1 slur 86 2
+M 86 1 S1 tr
+M 86 1 L dolciss.
+M 86 2.5 U1 slur 87 0
+M 87 0 S1 tr
+M 87 1 D1 pp
+M 87 1 D1 slur 87 2
+M 87 2 D1 slur 88 0
+M 87 2.5 U1 slur 88 0
+M 88 0 U ppp
+M 88 0 D1 sehr zart
+M 88 0 L pp
+M 88 2 S1 slur 89 2
+M 88 2.5 U1 slur 89 0
+M 89 0 T1 slur 90 0
+M 89 2 S1 slur 90 0
+M 89 2.5 U1 slur 90 0
+M 90 0 U pp
+M 90 0 D1 slur 90 1
+M 90 0 D1 >
+M 90 0 S1 slur 91 2.5
+M 90 1 D1 !
+M 90 2.5 U1 slur 91 0
+M 91 1 L più p
+M 91 2.5 U1 slur 92 0
+M 92 0 U pp
+M 92 0 L pp
+M 92 0 D1 slur 92 2
+M 92 0 g11 slur 93 0
+M 92 2 S1 slur 94 0
+M 92 2.5 U1 slur 93 0
+M 93 2.5 U1 slur 94 0
+M 94 1 D1 tenuto
+M 94 1 D1 slur 94 2
+M 94 1 S1 slur 95 1
+M 94 1.5 U pp
+M 94 2 U1 tenuto
+M 94 2 U1 slur 95 0
+M 95 1 D1 tenuto
+M 95 1 D1 slur 95 2
+M 95 1 S1 slur 95 2
+M 95 1.5 U pp
+M 95 2 U1 tenuto
+M 96 0 D1 slur 97 2
+M 96 0 g21 slur 97 0
+M 96 2.5 U1 slur 97 0
+M 97 0 B1 slur 98 0
+M 97 2 S1 slur 98 0
+M 97 2.5 U1 slur 98 0
+M 98 0 U1 tenuto
+M 98 1 D1 slur 98 2
+M 98 1 B1 slur 98 2
+M 99 0 U1 tenuto
+M 99 0 S1 slur 99 2
+M 99 1 D1 tenuto
+M 99 1 D1 slur 99 2
+M 99 2 U1 tenuto
+M 100 0 U1 slur 103 2
+M 100 0 S1 slur 101 1
+M 100 0 T1 slur 101 0
+M 100 0 g11 slur 100 2
+M 100 0 g21 slur 100 2
+M 101 1 S1 slur 101 2
+M 101 2 S1 slur 102 0
+M 102 1 U pp
+M 102 1 B1 slur 103 0
+M 103 0 B1 slur 103 2
+M 103 0 L <
+M 103 1 R1 slur 103 2
+M 103 19/10 L !
+M 104 0 U pp
+M 104 0 D1 slur 104 2
+M 104 0 g12 slur 105 0
+M 104 0 g22 slur 105 0
+M 104 2.5 U1 slur 105 0
+M 105 0 S1 slur 106 0
+M 105 2.5 U1 slur 106 0
+M 106 1 S1 tr
+M 106 1 S1 slur 106 2
+M 106 1.5 U pp
+M 106 1.5 D1 slur 106 2
+M 106 2 D1 slur 107 0
+M 107 0 S1 slur 107 1
+M 107 1 S1 tr
+M 107 1 S1 slur 107 2
+M 107 1.5 U pp
+M 107 1.5 D1 slur 107 2
+M 108 0 D1 slur 108 2
+M 108 0 g11 slur 109 0
+M 108 0 g21 slur 109 0
+M 108 2 S1 slur 110 0
+M 108 2.5 U1 slur 109 0
+M 109 2.5 U1 slur 110 0
+M 110 0 U1 tenuto
+M 110 1 S1 tr
+M 110 1 S1 slur 110 2
+M 110 1.5 D1 slur 110 2
+M 110 2 S1 slur 111 0
+M 111 0 U1 tenuto
+M 111 0 S1 slur 111 2
+M 111 1 S1 tr
+M 111 1.5 D1 slur 111 2
+M 112 0 U p
+M 112 0 L p
+M 112 0 T1 slur 114 0
+M 112 1 D1 slur 114 2
+M 112 2 L <
+M 112 2.5 U1 slur 113 0
+M 113 0 U poco cresc.
+M 113 0 g11 slur 114 0
+M 113 0 g12 slur 114 0
+M 113 0 g21 slur 114 0
+M 113 0 g22 slur 114 0
+M 113 2.5 U1 slur 115 2
+M 115 0 L !
+M 115 0 L >
+M 115 0.5 U dim.
+M 115 0.5 S1 slur 115 2.5
+M 115 2.5 S1 slur 116 0
+M 115 27/10 L !
+M 116 0 U p
+M 116 0 U1 slur 119 0
+M 116 0 S1 slur 116 2.5
+M 116 0 c12 p
+M 116 0 g13 slur 118 1
+M 116 0 g23 slur 118 1
+M 117 0 S1 slur 117 8/3
+M 117 0 c11 p
+M 117 0 c13 p
+M 117 0 g13 slur 117 2.25
+M 117 0 g23 slur 117 2.25
+M 117 2/5 U <
+M 117 1 U cresc.
+M 117 29/10 U !
+M 118 0 U dimin. molto
+M 118 0 U >
+M 118 0 U1 slur 118 1
+M 118 0 T1 accent
+M 118 0 S1 slur 119 2
+M 118 0 g13 slur 118 1
+M 118 0 g23 slur 118 1
+M 118 1 U !
+M 118 2 D1 slur 119 2
+M 119 1 D1 >
+M 119 2 g12 slur 122 1
+M 119 2 g22 slur 122 1
+M 119 23/10 D1 !
+M 120 0 U p
+M 120 0 U1 slur 121 8/3
+M 120 0 S1 slur 120 2.5
+M 120 0 c22 p
+M 121 0 U1 tr
+M 121 0 S1 slur 121 8/3
+M 121 0 c21 p
+M 121 0 c23 p
+M 121 0 c23 (geth.)
+M 121 0.5 U cresc.
+M 121 0.5 U <
+M 121 8/3 U !
+M 122 0 U1 accent
+M 122 0 T1 accent
+M 122 0 S1 slur 123 0
+M 122 0 c21 slur 124 0
+M 122 0 c22 slur 124 0
+M 122 0 c23 slur 124 0
+M 122 0 g12 slur 122 1
+M 122 0 g22 slur 122 1
+M 122 1 U dim.
+M 123 0.5 U pp
+M 123 0.5 D1 slur 123 1
+M 123 0.5 D1 stacc-2.5
+M 123 1.5 D1 slur 123 2.5
+M 124 0 D1 slur 124 2
+M 124 0 S1 slur 124 2
+M 124 1 D1 tr
+M 124 2 U1 slur 125 0
+M 124 2 g11 slur 124 8/3
+M 124 2 g21 slur 124 8/3
+M 125 0 D1 slur 125 2
+M 125 0 S1 slur 125 2
+M 125 1 D1 tr
+M 125 2 U1 slur 126 0
+M 126 0 S1 slur 127 2
+M 126 0 T1 slur 127 0
+M 126 0.5 D1 stacc-2.5
+M 126 0.5 D1 slur 126 2.5
+M 127 0 U <
+M 127 0 L <
+M 127 0 D1 slur 128 0
+M 127 0 g12 slur 127 1
+M 127 0 g13 slur 127 1
+M 127 0 g22 slur 127 1
+M 127 0 g23 slur 127 1
+M 127 14/5 U !
+M 127 14/5 L !
+M 128 0 U p
+M 128 0 L p
+M 128 0.5 S1 stacc-2.5
+M 128 0.5 S1 slur 128 2.5
+M 129 0 U pp
+M 129 0 U1 stacc-2.5
+M 129 0 U1 slur 129 2.5
+M 130 0 U1 stacc-2.5
+M 130 0 U1 slur 130 2.5
+M 130 0 c11 slur 131 2
+M 130 0 c12 slur 131 2
+M 130 0 c13 slur 131 2
+M 130 0 c21 slur 131 2
+M 130 0 c22 slur 131 2
+M 130 0 c23 slur 131 2
+M 130 1 S1 stacc-2.5
+M 130 1 S1 slur 130 2.5
+M 131 0 U dim.
+M 131 0 D1 slur 132 0
+M 131 0 S1 slur 133 2
+M 131 0 T1 slur 133 0
+M 131 0 g11 slur 131 17/6
+M 131 0 g12 slur 131 17/6
+M 131 0 g13 slur 131 17/6
+M 131 0 g21 slur 131 17/6
+M 131 0 g22 slur 131 17/6
+M 131 0 g23 slur 131 17/6
+M 131 2.5 U1 slur 132 0
+M 132 0 D1 slur 133 0
+M 132 0 g11 slur 132 17/6
+M 132 0 g12 slur 132 17/6
+M 132 0 g13 slur 132 17/6
+M 132 0 g21 slur 132 17/6
+M 132 0 g22 slur 132 17/6
+M 132 0 g23 slur 132 17/6
+M 132 0 c11 slur 133 0
+M 132 0 c12 slur 133 0
+M 132 0 c21 slur 133 0
+M 132 0 c21b slur 133 0
+M 132 0 c22 slur 133 0
+M 132 2.5 U1 slur 133 0
+M 133 0 U1 slur 135 1
+M 134 0 U perdendosi
+M 134 0 D1 slur 135 0
+M 134 0 g11 dim.
+M 134 0 g12 dim.
+M 134 0 g13 dim.
+M 134 0 g21 dim.
+M 134 0 g22 dim.
+M 134 0 g23 dim.
+M 134 0 c11 dim.
+M 134 0 c12 dim.
+M 134 0 c12b dim.
+M 134 0 c13 dim.
+M 134 0 c21 dim.
+M 134 0 c21b dim.
+M 134 0 c22 dim.
+M 134 0 c22b dim.
+M 134 0 c23 dim.
+M 134 0 c23b dim.
+M 135 2.5 g11 p
+M 135 2.5 g12 p
+M 135 2.5 g13 p
+M 135 2.5 g21 p
+M 135 2.5 g22 p
+M 135 2.5 g23 p
+M 135 2.5 c11 p
+M 135 2.5 c12 p
+M 135 2.5 c12b p
+M 135 2.5 c13 p
+M 135 2.5 c21 p
+M 135 2.5 c21b p
+M 135 2.5 c22 p
+M 135 2.5 c22b p
+M 135 2.5 c23 p
+M 135 2.5 c23b p
+M 136 0 U p
+M 136 0 L p
+M 136 0 S1 slur 137 0
+M 137 0 U cresc.
+M 137 0 L p cresc.
+M 137 2.5 U1 slur 138 0
+M 138 0 D1 slur 139 0
+M 138 2.5 U1 slur 139 0
+M 139 0 U f
+M 139 0 L f
+M 139 7/10 U dim.
+M 139 7/10 U >
+M 139 7/10 L dim.
+M 139 7/10 L >
+M 139 27/10 U !
+M 139 27/10 L !
+# bar 1
+R1 1 | 0+1%:E5&G5&D6,Eb5&C6,D5&Bb5 1+1%:C5&A5,Bb4&G5,A4&F5 2+1%:G4&E5,F4&D5,E4&G4&C5
+S1 1 | 0+1:~C3 1+.5:r 1.5+.5%:C2,C3 2+1:C4
+T1 1 | 0+.5:r .5+.5%:G3,Bb3,E4 1+1:G4 2+1:r
+# bar 2
+L1 2 | 0+3:C4 3+g:B3,C4,D4
+R1 2 | 0+.75:C5,F5,A5 .75+.25:C5,F5,A5 1+1:F5,A5,C6 2+1%:C5&F5&A5,A4&C5&F5,C5&F5&A5
+# bar 3
+L1 3 | 0+.75:C4,F4,A4 .75+.25:C4,F4,A4 1+1:r 2+.5:r 2.5+.5%:F3,E3,D3
+R1 3 | 0+.5:F5,A5,D6 .5+.5:r 1+1:F4,A4,C5 2+1%:C4&F4&A4,A3&C4&F4,C4&F4&A4
+# bar 4
+L1 4 | 0+3%:C3,D3,E3&G3,F3&A3,G3&Bb3,A3
+R1 4 | 0+3%:F4&A4&D5,F4&A4&C5,D4&G4&Bb4,D4&F4&A4,D4&E4&G4,D4&F4&A4
+# bar 5
+L1 5 | 0+.75:G3 .75+.25:Bb3 1+2%:A3,F3,D3,B2
+R1 5 | 0+.75:D4,F4,Bb4 .75+.25:C4,E4,G4 1+2%:C4&F4&C5,C4&F4&A4,A3&D4&F4,D4&F4&A4
+# bar 6
+L1 6 | 0+2*12:C2,C3 2+1:C2
+R1 6 | 0+.75:G4,C5,E5 .75+.25:G4,C5,E5 1+1:C5,E5,G5 2+1%:G4&C5&E5,E4&G4&C5,G4&C5&E5
+# bar 7
+L1 7 | 0+.75:G3,C4,E4 .75+.25:G3,C4,E4 1+1:C4,E4,G4 2+1%:G3&C4&E4,E3&G3&C4,G3&C4&E4
+R1 7 | 0+3:C5,E5,A5
+# bar 8
+D1 8 | 0+1:E4,A4
+L1 8 | 0+3:C3,G3,C4
+U1 8 | 0+.75:G4,C5,E5 .75+.25:G4,C5,E5 1+1:C5,E5,G5 2+1%:G4&C5&E5,E4&G4&C5,G4&C5&E5
+# bar 9
+V g21 9 | 0+3:r
+V g22 9 | 0+3:r
+V g23 9 | 0+3:r
+V c21 9 | 0+3:r
+V c21b 9 | 0+3:r
+V c22 9 | 0+3:r
+V c22b 9 | 0+3:r
+V c23 9 | 0+1.5:r 1.5+.5:E4=Bist 2+.5:E4=du 2.5+.5:E4=uns
+V c23b 9 | 0+1.5:r 1.5+.5:E4=Bist 2+.5:E4=du 2.5+.5:E4=uns
+V par 9 | 0+3:r
+L1 9 | 0+.75:G3,C4,E4 .75+.25:G3,C4,E4 1+1:C4,E4,G4 2+1%:G3&C4&E4,E3&G3&C4,G3&C4&E4
+R1 9 | 0+3:C5,E5,A5
+# bar 10
+V g21 10 | 0+3:r
+V g22 10 | 0+3:r
+V g23 10 | 0+3:r
+V c21 10 | 0+3:r
+V c21b 10 | 0+3:r
+V c22 10 | 0+1.5:r 1.5+.5:C5=Bist 2+.5:A4=du 2.5+.5:E4=uns
+V c22b 10 | 0+1.5:r 1.5+.5:C5=Bist 2+.5:A4=du 2.5+.5:E4=uns
+V c23 10 | 0+1:C5=hold 1+.5:C5=~ 1.5+1.5:r
+V c23b 10 | 0+1:C5=hold 1+.5:C5=~ 1.5+1.5:r
+V par 10 | 0+3:r
+L1 10 | 0+2:C4,A4 2+1%:G3&E4,E3&C4,G3&E4
+R1 10 | 0+1:~C5,E5,A5 1+1%:G4&E5,E4&C5,G4&E5 2+1:C5,E5,A5
+# bar 11
+V g21 11 | 0+1.5:r 1.5+.5:E5=So 2+.5:C5=bleib' 2.5+.5:A4=nicht
+V g22 11 | 0+1.5:r 1.5+.5:E5=So 2+.5:C5=bleib' 2.5+.5:A4=nicht
+V g23 11 | 0+1.5:r 1.5+.5:E5=So 2+.5:C5=bleib' 2.5+.5:A4=nicht
+V c21 11 | 0+3:r
+V c21b 11 | 0+3:r
+V c22 11 | 0+1:E5=hold 1+.5:E5=~ 1.5+1.5:r
+V c22b 11 | 0+1:E5=hold 1+.5:E5=~ 1.5+1.5:r
+V c23 11 | 0+3:r
+V c23b 11 | 0+3:r
+V par 11 | 0+3:r
+R1 11 | 0+1:~C5,E5,A5 1+1%:A4&E5,E4&C5,A4&E5 2+1:C5,E5,A5
+S1 11 | 0+1:E4,A4 1+1:r 2+2/3%:A3&C4,E3 8/3+1/3:^E3,A3,C4
+T1 11 | 0+2:C4 2+1:C3
+# bar 12
+V g21 12 | 0+3:F#5=fern!
+V g22 12 | 0+3:F#5=fern!
+V g23 12 | 0+3:F#5=fern!
+V c21 12 | 0+1:r 1+1:C5=bleib' 2+1:C5=nicht
+V c21b 12 | 0+1:r 1+1:C5=bleib' 2+1:C5=nicht
+V c22 12 | 0+1:r 1+2:A4=bleib'
+V c22b 12 | 0+1:r 1+2:A4=bleib'
+V c23 12 | 0+1:r 1+1:E4=bleib' 2+1:E4=nicht
+V c23b 12 | 0+1:r 1+1:E4=bleib' 2+1:E4=nicht
+V par 12 | 0+3:r
+D1 12 | 0+2:F#4 2+1:F#4
+I1 12 | 7/3+2/3:C5
+S1 12 | 0+1:~A3,C4 1+1/3:~A3,C4 4/3+2/3%:C3,E3 2+1:^E3,A3,C4
+T1 12 | 0+1:^C3,^E3 1+1/3:^C3 4/3+2/3:C3 2+1:^C3
+U1 12 | 0+1/3:~C5,E5,A5 1/3+2/3%:C5,E5 1+1:F#5,A5 2+1/3:~F#5,A5 7/3+2/3%:C5,E5
+# bar 13
+V g21 13 | 0+3:F#5=~
+V g22 13 | 0+3:F#5=~
+V g23 13 | 0+3:F#5=~
+V c21 13 | 0+3:C5=fern
+V c21b 13 | 0+3:C5=fern
+V c22 13 | 0+2:A4=~ 2+1:A4=nicht
+V c22b 13 | 0+2:A4=~ 2+1:A4=nicht
+V c23 13 | 0+3:E4=fern
+V c23b 13 | 0+3:E4=fern
+V par 13 | 0+3:r
+D1 13 | 0+1/3:~F#4,C5,E5 1/3+2/3%:C5,D5 1+1%:D#5,E5,F5 2+1%:F#5,G5,A5
+S1 13 | 0+.5:~C3,E3,A3,C4 .5+1:C4,E4,F#4,A4 1.5+1:C4,E4,F#4,A4 2.5+.5:C4,E4,A4
+U1 13 | 0+1:F#5,A5 1+1:A5 2+1:F#5
+# bar 14
+V g21 14 | 0+.5:Gb5=_ .5+2:r 2.5+.5:D5=Und
+V g22 14 | 0+.5:Gb5=_ .5+2.5:r
+V g23 14 | 0+.5:Gb5=_ .5+2.5:r
+V c21 14 | 0+1:C5=~ 1+1:Gb5=_ 2+1:Ab4=von
+V c21b 14 | 0+1:C5=~ 1+1:Bb4=_ 2+1:Ab4=von
+V c22 14 | 0+1:Ab4=fern 1+1:Gb4=_ 2+1:F4=von
+V c22b 14 | 0+1:Ab4=fern 1+1:Gb4=_ 2+1:F4=von
+V c23 14 | 0+2:Eb4=_ 2+1:F4=von
+V c23b 14 | 0+2:Eb4=_ 2+1:F4=von
+D1 14 | .75+.25:C4,Eb4 1+1:Gb4,Bb4 2+1%:B3&D4,C4&Eb4,D4&F4
+S1 14 | 0+.75:C4,Eb4 .75+.25:r 1+1:Gb3 2+1:F3
+T1 14 | 0+1:Ab3 1+2:Ab2
+U1 14 | 0+1:C5,Eb5,Gb5,Bb5
+# bar 15
+V g21 15 | 0+1.5:Eb5=willst 1.5+.5:Eb5=du 2+1/3:D5=uns 7/3+1/3:Eb5=_ 8/3+1/3:F5=nicht
+V g22 15 | 0+3:r
+V g23 15 | 0+3:r
+V c21 15 | 0+1:Gb4=uns. 1+2:r
+V c21b 15 | 0+1:Gb4=uns. 1+2:r
+V c22 15 | 0+1:Eb4=uns. 1+2:r
+V c22b 15 | 0+1:Eb4=uns. 1+2:r
+V c23 15 | 0+1:Eb4=uns. 1+2:r
+V c23b 15 | 0+1:Eb4=uns. 1+2:r
+D1 15 | 0+1:Eb4,Gb4
+S1 15 | 0+2:Eb3 2+1:F3
+T1 15 | 0+3:~Ab2
+U1 15 | 0+.75:C5,Eb5 .75+.25:C5,Eb5 1+1:Gb5,Bb5 2+1%:B4&D5,C5&Eb5,D5&F5
+# bar 16
+V g21 16 | 0+1:Gb5=schel- 1+.5:Bb4=ten 1.5+1.5:r
+V g22 16 | 0+2.5:r 2.5+.5:D5=wir
+V g23 16 | 0+3:r
+V c21 16 | 0+3:r
+V c21b 16 | 0+3:r
+V c22 16 | 0+3:r
+V c22b 16 | 0+3:r
+V c23 16 | 0+3:r
+V c23b 16 | 0+3:r
+D1 16 | 0+.75:Eb4 .75+.25:C4,Eb4 1+1:Gb4,Bb4 2+1%:B3&D4,C4&Eb4,D4&F4
+S1 16 | 0+2:Eb3 2+1:F3
+T1 16 | 0+3:Ab2
+U1 16 | 0+1:C5,Eb5,Gb5
+# bar 17
+V g21 17 | 0+3:r
+V g22 17 | 0+1.5:Eb5=wer- 1.5+.5:Eb5=den 2+1/3:D5=dir's 7/3+1/3:Eb5=_ 8/3+1/3:F5=ent-
+V g23 17 | 0+3:r
+V c21 17 | 0+3:r
+V c21b 17 | 0+3:r
+V c22 17 | 0+3:r
+V c22b 17 | 0+3:r
+V c23 17 | 0+3:r
+V c23b 17 | 0+3:r
+D1 17 | 0+1:Eb4,Gb4
+L1 17 | 1+1:Gb4 2+.75:F4 2.75+.25:B3
+S1 17 | 0+1:Eb3 1+1:Bb4 2+1:Ab4
+T1 17 | 0+1:~Ab2 1+2:Ab3
+U1 17 | 0+.75:C5,Eb5 .75+.25:C5,Eb5 1+1:^C5,^Eb5,Gb5,Bb5 2+1%:B4&D5,C5&Eb5,D5&F5
+# bar 18
+V g21 18 | 0+3:r
+V g22 18 | 0+1:Gb5=gel- 1+.5:Bb4=ten: 1.5+1.5:r
+V g23 18 | 0+3:r
+V c21 18 | 0+3:r
+V c21b 18 | 0+3:r
+V c22 18 | 0+3:r
+V c22b 18 | 0+3:r
+V c23 18 | 0+3:r
+V c23b 18 | 0+3:r
+L1 18 | 0+2:C4 2+1:Db4
+R1 18 | 0+.75:Eb5,Gb5 .75+.25:Gb5,Bb5 1+1:Gb5,Bb5 2+1:Db5,Fb5,Bbb5
+S1 18 | 0+1:Gb4 1+1:Eb4 2+1:G4
+T1 18 | 0+3:~Ab3
+# bar 19
+V g21 19 | 0+1:Eb5=Wir 1+1/3:Gb5=spie- 4/3+1/3:Eb5=_ 5/3+1/3:Ab5=len 2+1/3:F5=nicht 7/3+1/3:Db5=_ 8/3+1/3:Eb5=um
+V g22 19 | 0+3:r
+V g23 19 | 0+3:r
+D1 19 | 0+1:C5
+L1 19 | 1+.75:Bb3 1.75+.25:C4
+S1 19 | 0+1:Eb4,Gb4 1+.5:~Eb4,Gb4 1.5+.5:r 2+1%:Db4,F4,Gb4
+T1 19 | 0+2:Ab3
+U1 19 | 0+1/2:Ab5 1/2+1/6:Bb5 2/3+1/3:Ab5 1+1%:Gb5,Eb5,Ab5 2+1%:F5,Db5,Eb5
+# bar 20
+V g21 20 | 0+1:Ab4=Gold. 1+2:r
+V g22 20 | 0+3:r
+V g23 20 | 0+.5:r .5+.5:Ab4=Wir 1+.5:Bb4=spie- 1.5+.5:C5=len 2+1/3:Db5=nicht 7/3+1/3:Eb5=_ 8/3+1/3:F5=um
+D1 20 | 0+1:Ab4 1+.5:~Ab4 1.5+1:Ab4 2.5+.5:r
+L1 20 | 0+1/2:Ab3,C4,Eb4,Gb4 1/2+1/6:Ab3,C4,Eb4,Gb4 2/3+1/3:Ab3,C4,Eb4,Gb4 1+.5:~Ab3,C4,Eb4,Gb4 1.5+1:Ab3,C4,Eb4,Gb4 2.5+.5:Ab3,Db4,F4,Ab4
+U1 20 | 0+2:r 2+g:Bb4,C5 2+1%:Db5,Eb5,F5
+# bar 21
+V g21 21 | 0+3:r
+V g22 21 | 0+.5:r .5+.5:Bb4=Wir 1+.5:C5=spie- 1.5+.5:Db5=len 2+1/3:Eb5=nicht 7/3+1/3:F5=_ 8/3+1/3:Gb5=um
+V g23 21 | 0+.5:Bb4=Gold. .5+2.5:r
+D1 21 | 0+1/2:Bb4 1/2+1/6:Bb4 2/3+1/3:Bb4 1+.5:~Bb4 1.5+1:Bb4 2.5+.5:Bb4
+S1 21 | 0+1/2:^Db4,Gb4 1/2+1/6:Db4,Gb4 2/3+1/3:Db4,Gb4 1+.5:~Db4,Gb4 1.5+1:Db4,Gb4 2.5+.5:Eb4,Gb4
+T1 21 | 0+3:~Ab3
+U1 21 | 0+2:r 2+g:C5,Db5 2+1%:Eb5,F5,Gb5
+# bar 22
+V g21 22 | 0+1:Eb5=Wir 1+1:Gb5=spie- 2+.5:F5=len 2.5+.5:Gb5=um
+V g22 22 | 0+1:C5=Gold. 1+2:r
+V g23 22 | 0+3:r
+D1 22 | 0+1:C5 1+2/3:Db5 5/3+1/3:C5 2+2/3:Cb5 8/3+1/3:Ab4
+L1 22 | 1+.75:Bb3 1.75+.25:C4 2+.75:Db4 2.75+.25:D4
+S1 22 | 0+1:~Eb4,Gb4 1+2:r
+T1 22 | 0+3:Ab3
+U1 22 | 0+1/2:Ab5 1/2+1/6:Bb5 2/3+1/3:Ab5 1+1%:Gb5,Eb5,Ab5 2+1%:F5,Db5,Gb5
+# bar 23
+V g21 23 | 0+1:Gb5=Min- 1+1:Bb4=_ 2+1:C5=ne's 3+g:Bb4,C5
+V g22 23 | 0+3:r
+V g23 23 | 0+3:r
+D1 23 | 0+2:Gb4 2+1:Gb4
+R1 23 | 0+.75:Bb4 .75+.25%:A4,Bb4,C5 1+.75:Bb4 1.75+.25%:A4,Bb4 2+.75:C5 2.75+.25%:Bb4,C5
+S1 23 | 0+1:Eb4 1+1:Db4 2+1:Eb4
+T1 23 | 0+2:Eb3 2+.75:A3 2.75+.25%:G3,A3
+# bar 24
+V g21 24 | 0+1:Db5=Sold. 1+2:r
+V g22 24 | 0+1:r 1+1:Db5=Willst 2+1:Db5=auf
+R1 24 | 0+.75:Db5 .75+.25%:C5,Db5 1+.75:Eb5 1.75+.25%:D5,Eb5 2+.75:F5 2.75+.25%:Eb5,F5,G5
+S1 24 | 0+3:Bb3,Db4,G4
+T1 24 | 0+2:r 2+1:Eb4
+# bar 25
+V g21 25 | 0+3:r
+V g22 25 | 0+2:D5=Trost 2+1/3:D5=du 7/3+1/3:Eb5=_ 8/3+1/3:F5=uns
+D1 25 | 0+3:Ab4,D5
+L1 25 | 0+3:F3,B3,D4
+U1 25 | 0+1/2:Ab5 1/2+1/6:Bb5 2/3+1/3:Ab5 1+1/2:Ab5 3/2+1/6:Bb5 5/3+1/3:Ab5 2+1/2:Ab5 5/2+1/6:Bb5 8/3+1/3:Ab5
+# bar 26
+V g21 26 | 0+2:r 2+1:Ab4=sollst
+V g22 26 | 0+1:Gb5=sin- 1+.5:C5=nen, 1.5+1.5:r
+D1 26 | 0+3:Ab4,Eb5
+L1 26 | 0+3:Eb3,Gb3,C4,Eb4
+U1 26 | 0+1/2:Ab5 1/2+1/6:Bb5 2/3+1/3:Ab5 1+1/2:Ab5 3/2+1/6:Bb5 5/3+1/3:Ab5 2+1/2:Ab5 5/2+1/6:Bb5 8/3+1/3:Ab5
+# bar 27
+V g21 27 | 0+3:Ab5=den
+V g22 27 | 0+3:r
+D1 27 | 0+1:r 1+1:Db5 2+.5:C5 2.5+.5:C5
+S1 27 | 0+.5:Ab2 .5+.5:r 1+1:F4 2+.75:Bb3 2.75+.25:C4
+T1 27 | 1+2:Ab3
+U1 27 | 0+1:r 1+1/2:Ab5 3/2+1/6:Bb5 5/3+1/3:Ab5 2+1%:Gb5,Eb5,Ab5
+# bar 28
+V g21 28 | 0+3:Ab5=~
+V g22 28 | 0+3:r
+D1 28 | 0+.5:Cb5 .5+.5:Ab4 1+.5:Gb4
+S1 28 | 0+.75:Db4 .75+.25:D4 1+.75:Eb4 1.75+.25:Db4 2+.75:Bb3 2.75+.25:C4
+T1 28 | 0+3:~Ab3
+U1 28 | 0+1%:F5,Db5,Gb5 1+1%:Eb5,C5,G4&F5 2+1%:E4&Db5,G4&Bb4,Gb4&Eb5
+# bar 29
+V g11 29 | 0+3:r
+V g12 29 | 0+3:r
+V g13 29 | 0+3:r
+V g21 29 | 0+.5:Ab5=~ .5+.5:r 1+.5:Ab4=du 1.5+.5:Db5=uns 2+.75:Eb5=ab- 2.75+.25:Ab5=ge-
+V c11 29 | 0+3:r
+V c12 29 | 0+3:r
+V c12b 29 | 0+3:r
+V c13 29 | 0+3:r
+L1 29 | 0+1:Ab3,Db4 1+1:r 2+.5:Ab3,Eb4,Gb4 2.5+.5:r
+R1 29 | 0+1:F4,Ab4 1+1:r 2+.5:C5,Eb5,Ab5 2.5+.5:r
+# bar 30
+V g11 30 | 0+3:r
+V g12 30 | 0+1:r 1+1:F5=Las- 2+1/2:F5=~ 5/2+1/6:F5=set 8/3+1/3:F5=den
+V g13 30 | 0+3:r
+V g21 30 | 0+.5:Ab5=win- .5+.5:Db5=nen! 1+2:r
+V c11 30 | 0+3:r
+V c12 30 | 0+3:r
+V c12b 30 | 0+3:r
+V c13 30 | 0+3:r
+R1 30 | 0+1/2:Db5,Ab5,Db6 1/2+1/6:Eb6 2/3+1/3:Db5,Db6 1+1/2:Db5,Db6 3/2+1/6:Eb6 5/3+1/3:Db5,Db6 2+1/2:Db5,Db6 5/2+1/6:Eb6 8/3+1/3:Db5,Db6
+S1 30 | 0+1/2:r 1/2+1/6:Db4,F4 2/3+1/3:Eb4,G4 1+1/2:F4,Ab4 3/2+1/6:Db4,F4 5/3+1/3:Eb4,G4 2+1/2:F4,Ab4 5/2+1/6:Db4,F4 8/3+1/3:Eb4,G4
+T1 30 | 0+3:Bb2,F3,Db4
+# bar 31
+V g11 31 | 0+1/3:r 1/3+1/3:F5=Er 2/3+1/3:F5=ge- 1+.75:F5=hö- 1.75+.25:F5=ret 2+1:Ab5=mir
+V g12 31 | 0+.5:F5=Kna- .5+.5:Bb4=ben! 1+2:r
+V g13 31 | 0+3:r
+V g21 31 | 0+3:r
+V c11 31 | 0+3:r
+V c12 31 | 0+3:r
+V c12b 31 | 0+3:r
+V c13 31 | 0+3:r
+L1 31 | 0+1/2:F4,Ab4 1/2+1/6:Db4,F4 2/3+1/3:Eb4,G4 1+1%:F4&Ab4,Eb4&G4,Db4&F4 2+1%:C4&Eb4,Bb3&Db4,Ab3&C4
+R1 31 | 0+1/2:Db5,Db6 1/2+1/6:Eb6 2/3+1/3:Db5,Db6 1+1%:Db5&Db6,C5&C6,Bb4&Bb5 2+1%:Ab4&Ab5,G4&G5,F4&F5
+# bar 32
+V g11 32 | 0+1.5:r 1.5+1:G5=Nein! 2.5+.5:r
+V g12 32 | 0+3:r
+V g13 32 | 0+.5:r .5+1:Eb5=Nein! 1.5+1.5:r
+V g21 32 | 0+3:r
+V c11 32 | 0+2.5:r 2.5+.5:Eb5=Nein!
+V c12 32 | 0+2.5:r 2.5+.5:Db5=Nein!
+V c12b 32 | 0+2.5:r 2.5+.5:Db5=Nein!
+V c13 32 | 0+2.5:r 2.5+.5:Bb4=Nein!
+D1 32 | 0+1/2:\G4 1/2+1/6:/Bb4 2/3+1/3:Db5 1+1/2:\G4 3/2+1/6:/Bb4 5/3+1/3:Db5 2+1/2:\G4 5/2+1/6:/Bb4 8/3+1/3:Db5
+T1 32 | 0+1/2:Bb3 1/2+1/6:Db4 2/3+1/3:Bb3 1+1/2:Bb3 3/2+1/6:Db4 5/3+1/3:Bb3 2+1/2:Bb3 5/2+1/6:Db4 8/3+1/3:Bb3
+U1 32 | 0+1/2:Eb5 1/2+1/6:G5 2/3+1/3:F5 1+1/2:Eb5 3/2+1/6:G5 5/3+1/3:F5 2+1/2:Eb5 5/2+1/6:G5 8/3+1/3:F5
+# bar 33
+V g11 33 | 0+3:r
+V g12 33 | 0+3:r
+V g13 33 | 0+3:r
+V g21 33 | 0+3:r
+V c11 33 | 0+1:r 1+1:Bb5=Mir! 2+.5:Bb5=~ 2.5+.5:r
+V c12 33 | 0+1:r 1+1:F5=Mir! 2+.5:F5=~ 2.5+.5:r
+V c12b 33 | 0+1:r 1+1:Db5=Mir! 2+.5:Db5=~ 2.5+.5:r
+V c13 33 | 0+1:r 1+1:G4=Mir! 2+.5:G4=~ 2.5+.5:r
+D1 33 | 0+1%:Db5,F4,G4 1+1%:Ab4,Bb4,C5 2+1%:Db5,Eb5,F5
+S1 33 | 0+1%:G4,Db4,Eb4 1+1%:F4,G4,Ab4 2+1%:Bb4,C4,Db4
+T1 33 | 0+2:Bb3
+U1 33 | 0+1%:Eb5,Bb4,C5 1+1%:Db5,Eb5,F5 2+1%:G5,Ab5,Bb5
+# bar 34
+V g21 34 | 0+1:r 1+1:F5=Ha! 2+.5:r 2.5+.5:F5=die
+V g22 34 | 0+1:r 1+1:Db5=Ha! 2+.5:r 2.5+.5:Db5=die
+V g23 34 | 0+1:r 1+1:Bb4=Ha! 2+.5:r 2.5+.5:Bb4=die
+V c21 34 | 0+1:r 1+1:Db5=Ha! 2+.5:r 2.5+.5:Db5=die
+V c21b 34 | 0+1:r 1+1:Db5=Ha! 2+.5:r 2.5+.5:Db5=die
+V c22 34 | 0+1:r 1+1:Bb4=Ha! 2+.5:r 2.5+.5:Bb4=die
+V c22b 34 | 0+1:r 1+1:Bb4=Ha! 2+.5:r 2.5+.5:Bb4=die
+V c23 34 | 0+1:r 1+1:G4=Ha! 2+.5:r 2.5+.5:G4=die
+V c23b 34 | 0+1:r 1+1:G4=Ha! 2+.5:r 2.5+.5:G4=die
+L1 34 | 0+1/2:Eb3,Db4 1/2+1/6:G3 2/3+1/3:Bb3 1+1/2:Eb3,Db4 3/2+1/6:G3 5/3+1/3:Bb3 2+1/2:Eb3,Db4 5/2+1/6:G3 8/3+1/3:Bb3
+R1 34 | 0+1/2:F5,Bb5 1/2+1/6:F6 2/3+1/3:Db6 1+1/2:F5,Bb5 3/2+1/6:F6 5/3+1/3:Db6 2+1/2:F5,Bb5 5/2+1/6:F6 8/3+1/3:Db6
+# bar 35
+V g21 35 | 0+1:Bb5=Fal- 1+.5:F5=schen! 1.5+1.5:r
+V g22 35 | 0+1:F5=Fal- 1+.5:Db5=schen! 1.5+1:r 2.5+.5:Db5=Sie
+V g23 35 | 0+1:Db5=Fal- 1+.5:Bb4=schen! 1.5+1.5:r
+V c21 35 | 0+1:F5=Fal- 1+.5:Db5=schen! 1.5+1.5:r
+V c21b 35 | 0+1:F5=Fal- 1+.5:Db5=schen! 1.5+1.5:r
+V c22 35 | 0+1:Db5=Fal- 1+.5:Bb4=schen! 1.5+1.5:r
+V c22b 35 | 0+1:Db5=Fal- 1+.5:Bb4=schen! 1.5+1.5:r
+V c23 35 | 0+1:G4=Fal- 1+.5:G4=schen! 1.5+1.5:r
+V c23b 35 | 0+1:G4=Fal- 1+.5:G4=schen! 1.5+1.5:r
+L1 35 | 0+1/2:Eb3,Db4 1/2+1/6:G3 2/3+1/3:Bb3 1+1/2:Eb3,Db4 3/2+1/6:G3 5/3+1/3:Bb3 2+1/2:Eb3,Db4 5/2+1/6:G3 8/3+1/3:Bb3
+R1 35 | 0+1/2:F5,Bb5 1/2+1/6:F6 2/3+1/3:Db6 1+1/2:F5,Bb5 3/2+1/6:F6 5/3+1/3:Db6 2+1/2:F5,Bb5 5/2+1/6:F6 8/3+1/3:Db6
+# bar 36
+V g21 36 | 0+1.5:r 1.5+.5:Bb4=Sie 2+1/2:Eb5=schmück- 5/2+1/6:Eb5=ten 8/3+1/3:F5=sich
+V g22 36 | 0+1/2:Bb4=schmück- 1/2+1/6:F5=ten 2/3+1/3:Db5=sich 1+1.5:Bb4=heim- 2.5+.5:G4=lich.
+V g23 36 | 0+3:r
+V c21 36 | 0+.5:r .5+.5:Bb4=Sie 1+.5:F5=schmück- 1.5+.5:G5=ten 2+.5:Eb5=heim- 2.5+.5:F5=lich
+V c21b 36 | 0+.5:r .5+.5:Bb4=Sie 1+.5:F5=schmück- 1.5+.5:G5=ten 2+.5:Eb5=heim- 2.5+.5:F5=lich
+V c22 36 | 0+.5:r .5+.5:Bb4=Sie 1+.5:Db5=schmück- 1.5+.5:Eb5=ten 2+.5:C5=heim- 2.5+.5:Db5=lich
+V c22b 36 | 0+.5:r .5+.5:Bb4=Sie 1+.5:Db5=schmück- 1.5+.5:Eb5=ten 2+.5:C5=heim- 2.5+.5:Db5=lich
+V c23 36 | 0+3:r
+V c23b 36 | 0+3:r
+L1 36 | 0+1/2:Eb3,Db4 1/2+1/6:G3 2/3+1/3:Bb3 1+2:r
+R1 36 | 0+1/2:F5,Bb5 1/2+1/6:F6 2/3+1/3:Db6 1+2%:Db5&F5&Bb5,Eb5&G5&C6,C5&Eb5&Ab5,Db5&F5&Bb5
+# bar 37
+V g21 37 | 0+1:G5=heim- 1+.5:Db5=lich. 1.5+1.5:r
+V g22 37 | 0+3:r
+V g23 37 | 0+1:r 1+1:Eb5=Ha! 2+.5:r 2.5+.5:Eb5=die
+V c21 37 | 0+.5:Db5=sich! .5+2:r 2.5+.5:Eb5=Die
+V c21b 37 | 0+.5:Db5=sich! .5+2:r 2.5+.5:Eb5=Die
+V c22 37 | 0+.5:Bb4=sich, .5+.5:Bb4=sie 1+.5:Db5=schmück- 1.5+.5:Eb5=ten 2+.5:C5=heim- 2.5+.5:Db5=lich
+V c22b 37 | 0+.5:Bb4=sich, .5+.5:Bb4=sie 1+.5:Db5=schmück- 1.5+.5:Eb5=ten 2+.5:C5=heim- 2.5+.5:Db5=lich
+V c23 37 | 0+.5:r .5+.5:Bb4=Sie 1+.5:Bb4=schmück- 1.5+.5:C5=ten 2+.5:Ab4=heim- 2.5+.5:Bb4=lich
+V c23b 37 | 0+.5:r .5+.5:Bb4=Sie 1+.5:Bb4=schmück- 1.5+.5:C5=ten 2+.5:Ab4=heim- 2.5+.5:Bb4=lich
+R1 37 | 0+1/2:Bb4,G5 1/2+1/6:F5,Db6 2/3+1/3:Db5,Bb5 1+2%:Bb4&Db5&G5,C5&Eb5&Ab5,Ab4&C5&F5,Bb4&Db5&G5
+S1 37 | 0+1/2:r 1/2+1/6:G3 2/3+1/3:F4 1+2:r
+T1 37 | 0+.5:Eb3 .5+.5:r 1+2:r
+# bar 38
+V g23 38 | 0+1:F5=Fal- 1+.5:C5=schen! 1.5+1.5:r
+V c21 38 | 0+1:F5=Fal- 1+.5:Ab4=schen! 1.5+1.5:r
+V c21b 38 | 0+1:F5=Fal- 1+.5:Ab4=schen! 1.5+1.5:r
+V c22 38 | 0+.5:C5=sich. .5+2.5:r
+V c22b 38 | 0+.5:C5=sich. .5+2.5:r
+V c23 38 | 0+.5:Ab4=sich. .5+2.5:r
+V c23b 38 | 0+.5:Ab4=sich. .5+2.5:r
+R1 38 | 0+1/2:Ab4,F5 1/2+1/6:C6 2/3+1/3:D5,Ab5 1+1:Ab4,C5,F5 2+1:Bb4,D5,G5 3+g:F5,G5
+S1 38 | 0+1:r 1+1:D4 2+1:Bb3
+T1 38 | 0+3:Eb3
+# bar 39
+V g23 39 | 0+3:r
+V c21 39 | 0+3:r
+V c21b 39 | 0+3:r
+V c22 39 | 0+3:r
+V c22b 39 | 0+3:r
+V c23 39 | 0+3:r
+V c23b 39 | 0+3:r
+D1 39 | 0+2:C5,Eb5
+S1 39 | 0+2:F3 2+1:Bb3
+T1 39 | 0+3:~Eb3
+U1 39 | 0+1:Bb5 1+1:Ab5 2+1:Bb4,D5,F5
+# bar 40
+V g23 40 | 0+3:r
+V c21 40 | 0+3:r
+V c21b 40 | 0+3:r
+V c22 40 | 0+3:r
+V c22b 40 | 0+3:r
+V c23 40 | 0+3:r
+V c23b 40 | 0+3:r
+R1 40 | 0+1/2:Db4 1/2+1/6:Bb4 2/3+1/3:G4 1+1:G4,Bb4,Eb5 2+1:Ab4,C5,F5 3+g:Eb5,F5
+S1 40 | 0+1:r 1+1:Db4 2+1:Bb3
+T1 40 | 0+3:Eb3
+# bar 41
+V g23 41 | 0+3:r
+V c21 41 | 0+3:r
+V c21b 41 | 0+3:r
+V c22 41 | 0+3:r
+V c22b 41 | 0+3:r
+V c23 41 | 0+3:r
+V c23b 41 | 0+3:r
+D1 41 | 0+2:Bb4,Db5
+S1 41 | 0+2:G3,^Bb3,Db4 2+1:A3,C4,Eb4
+T1 41 | 0+3:~Eb3
+U1 41 | 0+1:Ab5 1+1:G5 2+1:Gb4,C5,F5
+# bar 42
+V g23 42 | 0+3:r
+V c21 42 | 0+3:r
+V c21b 42 | 0+3:r
+V c22 42 | 0+3:r
+V c22b 42 | 0+3:r
+V c23 42 | 0+3:r
+V c23b 42 | 0+3:r
+D1 42 | 1/2+1/6:F4 2/3+1/3:Db4
+R1 42 | 0+1:r 1+1:G4,Db5,Eb5 2+1:Gb4,C5,F5
+S1 42 | 0+1/2:Bb3 1/2+3/2:r 2+1:A3
+T1 42 | 0+3:Eb3
+# bar 43
+V g23 43 | 0+3:r
+V c21 43 | 0+3:r
+V c21b 43 | 0+3:r
+V c22 43 | 0+3:r
+V c22b 43 | 0+3:r
+V c23 43 | 0+3:r
+V c23b 43 | 0+3:r
+R1 43 | 0+1:r 1+1:F4,Ab4,Db5 2+1:G4,Eb5
+S1 43 | 0+2:Bb3 2+1:Bbb3,Db4
+T1 43 | 0+3:~Eb3
+# bar 44
+V g23 44 | 0+3:r
+V c21 44 | 0+3:r
+V c21b 44 | 0+3:r
+V c22 44 | 0+3:r
+V c22b 44 | 0+3:r
+V c23 44 | 0+3:r
+V c23b 44 | 0+3:r
+R1 44 | 0+1:r 1+1:D4,F4,C5 2+1:Fb4,Db5
+S1 44 | 0+2:Ab3 2+1:G3,Bb3
+T1 44 | 0+3:~Eb3
+# bar 45
+V g23 45 | 0+3:r
+V c21 45 | 0+3:r
+V c21b 45 | 0+3:r
+V c22 45 | 0+3:r
+V c22b 45 | 0+3:r
+V c23 45 | 0+3:r
+V c23b 45 | 0+3:r
+L1 45 | 0+1:r 1+1:Ab3 2+1:Eb3
+R1 45 | 0+1:r 1+1:Fb4,Bb4 2+1:Db4,C5
+S1 45 | 0+2:Db4 2+1:G3
+T1 45 | 0+2:~Eb3
+# bar 46
+V g11 46 | 0+3:r
+V g12 46 | 0+3:r
+V g13 46 | 0+3:r
+V c11 46 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 46 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 46 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 46 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+R1 46 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 46 | 0+2:Ab3 2+1:Eb3
+T1 46 | 0+3:Ab2
+# bar 47
+V g11 47 | 0+3:r
+V g12 47 | 0+3:r
+V g13 47 | 0+3:r
+V c11 47 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 47 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 47 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 47 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+R1 47 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 47 | 0+2:Ab3 2+1:Eb3
+T1 47 | 0+3:~Ab2
+# bar 48
+V g11 48 | 0+3:r
+V g12 48 | 0+3:r
+V g13 48 | 0+3:r
+V c11 48 | 0+1:r 1+1:Bb4=Hol- 2+1:C5=der
+V c12 48 | 0+1:r 1+1:F4=Hol- 2+1:Gb4=der
+V c12b 48 | 0+1:r 1+1:F4=Hol- 2+1:Gb4=der
+V c13 48 | 0+1:r 1+1:Db4=Hol- 2+1:Eb4=der
+R1 48 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,Gb4,C5
+S1 48 | 0+2:Ab3 2+1:Eb3
+T1 48 | 0+2:~Ab2 2+1:r
+# bar 49
+V g11 49 | 0+3:r
+V g12 49 | 0+3:r
+V g13 49 | 0+3:r
+V c11 49 | 0+1:Eb5=Kna- 1+1:Db5=_ 2+1:Bb4=be!
+V c12 49 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c12b 49 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c13 49 | 0+2:F4=Kna- 2+1:Eb4=be!
+D1 49 | 0+2:F4,Ab4 2+1:Eb4,G4
+S1 49 | 0+2:Bb2 2+1:Eb3
+T1 49 | 0+3:r
+U1 49 | 0+1:Eb5 1+1:Db5 2+1:Bb4
+# bar 50
+V g11 50 | 0+3:Eb5=Komm'!
+V g12 50 | 0+3:r
+V g13 50 | 0+3:r
+V c11 50 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 50 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 50 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 50 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+R1 50 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 50 | 0+2:Ab3 2+1:Eb3
+T1 50 | 0+3:Ab2
+# bar 51
+V g11 51 | 0+3:Eb5=~
+V g12 51 | 0+3:r
+V g13 51 | 0+3:r
+V c11 51 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 51 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 51 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 51 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+R1 51 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 51 | 0+2:Ab3 2+1:Eb3
+T1 51 | 0+3:~Ab2
+# bar 52
+V g11 52 | 0+2:Eb5=~ 2+1:Eb5=Oh
+V g12 52 | 0+3:Eb5=Hol-
+V g13 52 | 0+3:r
+V c11 52 | 0+1:r 1+1:Db5=Lass' 2+1:Bb4=_
+V c12 52 | 0+1:r 1+1:Ab4=Lass' 2+1:Bb4=_
+V c12b 52 | 0+1:r 1+1:Ab4=Lass' 2+1:G4=_
+V c13 52 | 0+1:r 1+1:F4=Lass' 2+1:G4=_
+R1 52 | 0+1:r 1+1:F4,Ab4,Db5 2+1:G4,Bb4,Eb5
+S1 52 | 0+2:Ab3 2+1:Eb3
+T1 52 | 0+3:Ab2
+# bar 53
+V g11 53 | 0+1:F5=hol- 1+1:G5=_ 2+1:Ab5=der
+V g12 53 | 0+1:F5=_ 1+1:G5=_ 2+1:Ab5=der
+V g13 53 | 0+3:r
+V c11 53 | 0+1:C5=mich 1+1:Db5=dir 2+1:Eb5=_
+V c12 53 | 0+1:C5=mich 1+1:Db5=dir 2+1:Eb5=_
+V c12b 53 | 0+1:Ab4=mich 1+1:Bb4=dir 2+1:C5=_
+V c13 53 | 0+1:Ab4=mich 1+1:Bb4=dir 2+1:C5=_
+R1 53 | 0+1:Ab4,C5,F5 1+1:Bb4,Db5,G5 2+1:C5,Eb5,Ab5
+S1 53 | 0+1:C3 1+1:Bb2 2+1:Ab2
+T1 53 | 0+1:~Ab2
+# bar 54
+V g11 54 | 0+2:Bb5=Kna- 2+1:F5=be!
+V g12 54 | 0+3:Bb5=Kna-
+V g13 54 | 0+1:r 1+1:F5=dir 2+1:Db5=zur
+V c11 54 | 0+2:F5=blü- 2+1:Db5=hen!
+V c12 54 | 0+2:F5=blü- 2+1:Db5=hen!
+V c12b 54 | 0+2:Db5=blü- 2+1:G4=hen!
+V c13 54 | 0+2:Db5=blü- 2+1:G4=hen!
+R1 54 | 0+1:r 1+1:Db5,F5,Bb5 2+1:G4,Db5,F5
+S1 54 | 0+2:Eb3 2+1:Bb2
+T1 54 | 0+3:Eb2
+# bar 55
+V g11 55 | 0+3:r
+V g12 55 | 0+2:Bb5=~ 2+1:F5=be,
+V g13 55 | 0+3:Bb5=La-
+V c11 55 | 0+1:r 1+1:F5=Komm'! 2+1:Db5=_
+V c12 55 | 0+1:r 1+1:F5=Komm'! 2+1:Db5=_
+V c12b 55 | 0+1:r 1+1:Db5=Komm'! 2+1:G4=_
+V c13 55 | 0+1:r 1+1:Db5=Komm'! 2+1:G4=_
+R1 55 | 0+1:r 1+1:Db5,F5,Bb5 2+1:G4,Db5,F5
+S1 55 | 0+2:Eb3 2+1:Bb2
+T1 55 | 0+3:~Eb2
+# bar 56
+V g11 56 | 0+3:r
+V g12 56 | 0+1:r 1+1:F5=dir 2+1:Db5=zur
+V g13 56 | 0+2:Bb5=~ 2+1:F5=_
+V c11 56 | 0+1:r 1+1:F5=Dir 2+1:Db5=zur
+V c12 56 | 0+1:r 1+1:F5=Dir 2+1:Db5=zur
+V c12b 56 | 0+1:r 1+1:Db5=Dir 2+1:Ab4=zur
+V c13 56 | 0+1:r 1+1:Db5=Dir 2+1:Ab4=zur
+R1 56 | 0+1:r 1+1:Db5,F5,Bb5 2+1:Ab4,Db5,F5
+S1 56 | 0+2:Eb3 2+1:Bb2
+T1 56 | 0+3:Eb2
+# bar 57
+V g11 57 | 0+3:r
+V g12 57 | 0+1:Ab5=Wonn' 1+1:G5=_ 2+1:E5=und
+V g13 57 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V c11 57 | 0+1:Ab5=Wonn' 1+1:G5=_ 2+1:E5=und
+V c12 57 | 0+2:Db5=Wonn' 2+1:Bb4=und
+V c12b 57 | 0+2:Db5=Wonn' 2+1:Bb4=und
+V c13 57 | 0+2:Bb4=Wonn' 2+1:C4=und
+D1 57 | 0+2:Bb4,Db5 2+1:G4,Bb4
+S1 57 | 0+2:~Bb2 2+1:C3
+T1 57 | 0+3:~Eb2
+U1 57 | 0+1:Ab5 1+1:G5 2+1:E5
+# bar 58
+V g11 58 | 0+3:r
+V g12 58 | 0+1:G5=La- 1+1:F5=_ 2+1:C5=be
+V g13 58 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=be
+V c11 58 | 0+1:G5=La- 1+1:F5=_ 2+1:C5=be
+V c12 58 | 0+2:Ab4=La- 2+1:Gb4=be
+V c12b 58 | 0+2:Ab4=La- 2+1:Gb4=be
+V c13 58 | 0+2:Db4=La- 2+1:Eb4=be
+D1 58 | 0+1:Ab4 1+1:F4,^Ab4 2+1:Gb4
+S1 58 | 0+2:Db3 2+1:Eb3
+T1 58 | 0+3:Eb2
+U1 58 | 0+1:G5 1+1:F5 2+1:C5
+# bar 59
+V g11 59 | 0+3:r
+V g12 59 | 0+1:Db5=gilt 1+1:Eb5=mein 2+1:F5=_
+V g13 59 | 0+1:Db5=gilt 1+1:Eb5=mein 2+1:F5=_
+V c11 59 | 0+1:Db5=gilt 1+1:Eb5=mein 2+1:F5=_
+V c12 59 | 0+1:Ab4=gilt 1+1:Bb4=mein 2+1:C5=_
+V c12b 59 | 0+1:Ab4=gilt 1+1:Bb4=mein 2+1:C5=_
+V c13 59 | 0+1:F4=gilt 1+1:G4=mein 2+1:Ab4=_
+R1 59 | 0+1:F4,Ab4,Db5 1+1:G4,Bb4,Eb5 2+1:Ab4,C5,F5
+S1 59 | 0+1:F3 1+1:Db3 2+1:Bb2
+T1 59 | 0+3:~Eb2
+# bar 60
+V g11 60 | 0+3:r
+V g12 60 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V g13 60 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c11 60 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c12 60 | 0+1:F4=min- 1+1:G4=ni- 2+1:Ab4=ges
+V c12b 60 | 0+1:F4=min- 1+1:G4=ni- 2+1:Ab4=ges
+V c13 60 | 0+1:Db4=min- 1+1:Eb4=ni- 2+1:F4=ges
+R1 60 | 0+1:Db4,F4,Bb4 1+1:Eb4,G4,C5 2+1:F4,Ab4,Db5
+S1 60 | 0+1:Eb3 1+1:Db3 2+1:Bb2
+T1 60 | 0+3:Eb2
+# bar 61
+V g11 61 | 0+3:r
+V g12 61 | 0+2:F5=Mü- 2+1:G4=hen!
+V g13 61 | 0+2:F5=Mü- 2+1:G4=hen!
+V c11 61 | 0+1:r 1+1:Bb4=Mü- 2+1:C5=hen!
+V c12 61 | 0+1:r 1+1:F4=Mü- 2+1:G4=hen!
+V c12b 61 | 0+1:r 1+1:F4=Mü- 2+1:G4=hen!
+V c13 61 | 0+1:r 1+1:Db4=Mü- 2+1:Eb4=hen!
+R1 61 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 61 | 0+2:Eb3 2+1%:^Eb3,F3,G3
+T1 61 | 0+1:~Eb2
+# bar 62
+V g11 62 | 0+3:Ab5=Komm',
+V g12 62 | 0+3:r
+V g13 62 | 0+3:r
+V g21 62 | 0+3:r
+V g22 62 | 0+3:r
+V g23 62 | 0+3:r
+V c11 62 | 0+3:r
+V c12 62 | 0+3:r
+V c12b 62 | 0+3:r
+V c13 62 | 0+3:r
+V c21 62 | 0+3:r
+V c21b 62 | 0+3:r
+V c22 62 | 0+3:r
+V c22b 62 | 0+3:r
+V c23 62 | 0+3:r
+V c23b 62 | 0+3:r
+D1 62 | 0+2:C5,Eb5 2+1:Ab4,C5
+I1 62 | 0+2:Ab3 2+1:Eb3
+S1 62 | 0+1:r 1+2:C4,Eb4
+T1 62 | 0+3:Ab2
+U1 62 | 0+3:Ab5
+# bar 63
+V g11 63 | 0+2:Ab5=~ 2+.5:Ab5=~ 2.5+1/6:Ab5=_ 8/3+1/6:Bb5=_ 17/6+1/6:Ab5=_
+V g12 63 | 0+3:r
+V g13 63 | 0+3:r
+V g21 63 | 0+3:r
+V g22 63 | 0+3:r
+V g23 63 | 0+3:r
+V c11 63 | 0+3:r
+V c12 63 | 0+3:r
+V c12b 63 | 0+3:r
+V c13 63 | 0+3:r
+V c21 63 | 0+3:r
+V c21b 63 | 0+3:r
+V c22 63 | 0+3:r
+V c22b 63 | 0+3:r
+V c23 63 | 0+3:r
+V c23b 63 | 0+3:r
+D1 63 | 0+2:C5,^Eb5 2+1:C5,Eb5
+I1 63 | 0+1:Ab3 1+.5:~Ab3 1.5+1:G3 2.5+.5:Gb3
+S1 63 | 0+1:~C4,Eb4 1+2:C4,Eb4
+T1 63 | 0+3:~Ab2
+U1 63 | 0+2:~Ab5 2+.5:~Ab5 2.5+.5%:Ab5,Bb5,Ab5
+# bar 64
+V g11 64 | 0+2:G5=hol- 2+.5:G5=~ 2.5+1/6:G5=_ 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g12 64 | 0+3:r
+V g13 64 | 0+3:r
+V g21 64 | 0+3:r
+V g22 64 | 0+3:r
+V g23 64 | 0+3:r
+V c11 64 | 0+3:r
+V c12 64 | 0+3:r
+V c12b 64 | 0+3:r
+V c13 64 | 0+3:r
+V c21 64 | 0+3:r
+V c21b 64 | 0+3:r
+V c22 64 | 0+3:r
+V c22b 64 | 0+3:r
+V c23 64 | 0+3:r
+V c23b 64 | 0+3:r
+B1 64 | 0+2:Fb3
+D1 64 | 0+1:Bb4 1+1:G4 2+1:Bb4,Db5
+I2 64 | 0+2:Db5
+S1 64 | 0+1:Fb3 1+1:Bb3 2+1:Eb3
+T1 64 | 0+3:Ab2
+U1 64 | 0+2:G5 2+.5:~G5 2.5+.5%:G5,Ab5,G5
+# bar 65
+V g11 65 | 0+2:F5=_ 2+1/3:F5=der 7/3+1/3:G5=_ 8/3+1/3:F5=_
+V g12 65 | 0+3:r
+V g13 65 | 0+3:r
+V g21 65 | 0+3:r
+V g22 65 | 0+3:r
+V g23 65 | 0+3:r
+V c11 65 | 0+3:r
+V c12 65 | 0+3:r
+V c12b 65 | 0+3:r
+V c13 65 | 0+3:r
+V c21 65 | 0+3:r
+V c21b 65 | 0+3:r
+V c22 65 | 0+3:r
+V c22b 65 | 0+3:r
+V c23 65 | 0+3:r
+V c23b 65 | 0+3:r
+B1 65 | 0+2:D3 2+1:Db3
+D1 65 | 0+1:Ab4,C5 1+1:Ab4 2+1:G4,Bb4
+S1 65 | 0+1:D3 1+1:Cb4 2+1:Db3
+T1 65 | 0+3:~Ab2
+U1 65 | 0+2:F5 2+.5:~F5 2.5+.5%:F5,G5,F5
+# bar 66
+V g11 66 | 0+2:Eb5=Kna- 2+1:Eb4=be!
+V g12 66 | 0+3:Eb5=Hol-
+V g13 66 | 0+3:Eb5=Hol-
+V g21 66 | 0+3:r
+V g22 66 | 0+3:Eb5=Hol-
+V g23 66 | 0+3:Eb5=Hol-
+V c11 66 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 66 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 66 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 66 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+V c21 66 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c21b 66 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c22 66 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c22b 66 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c23 66 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+V c23b 66 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+D1 66 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 66 | 0+2:Ab3 2+1:Eb3
+T1 66 | 0+1:^Ab2,C3 1+2:Ab2
+U1 66 | 0+3:Eb5
+# bar 67
+V g11 67 | 0+3:r
+V g12 67 | 0+3:Eb5=~
+V g13 67 | 0+3:Eb5=~
+V g21 67 | 0+3:r
+V g22 67 | 0+3:Eb5=~
+V g23 67 | 0+3:Eb5=~
+V c11 67 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c12 67 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c12b 67 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c13 67 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+V c21 67 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c21b 67 | 0+1:r 1+1:Bb4=Komm'! 2+1:C5=_
+V c22 67 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c22b 67 | 0+1:r 1+1:F4=Komm'! 2+1:G4=_
+V c23 67 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+V c23b 67 | 0+1:r 1+1:Db4=Komm'! 2+1:Eb4=_
+D1 67 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,G4,C5
+S1 67 | 0+2:Ab3 2+1:Eb3
+T1 67 | 0+3:~Ab2
+U1 67 | 0+1:~Eb5
+# bar 68
+V g11 68 | 0+3:r
+V g12 68 | 0+3:Eb5=~
+V g13 68 | 0+3:Eb5=~
+V g21 68 | 0+3:r
+V g22 68 | 0+3:Eb5=~
+V g23 68 | 0+3:Eb5=~
+V c11 68 | 0+1:r 1+1:Bb4=hol- 2+1:C5=der
+V c12 68 | 0+1:r 1+1:F4=hol- 2+1:Gb4=der
+V c12b 68 | 0+1:r 1+1:F4=hol- 2+1:Gb4=der
+V c13 68 | 0+1:r 1+1:Db4=hol- 2+1:Eb4=der
+V c21 68 | 0+1:r 1+1:Bb4=hol- 2+1:C5=der
+V c21b 68 | 0+1:r 1+1:Bb4=hol- 2+1:C5=der
+V c22 68 | 0+1:r 1+1:F4=hol- 2+1:Gb4=der
+V c22b 68 | 0+1:r 1+1:F4=hol- 2+1:Gb4=der
+V c23 68 | 0+1:r 1+1:Db4=hol- 2+1:Eb4=der
+V c23b 68 | 0+1:r 1+1:Db4=hol- 2+1:Eb4=der
+R1 68 | 0+1:r 1+1:Db4,F4,Bb4 2+1:Eb4,Gb4,C5
+S1 68 | 0+2:Ab3 2+1:Eb3
+T1 68 | 0+1:~Ab2
+# bar 69
+V g11 69 | 0+3:r
+V g12 69 | 0+1:Eb5=~ 1+1:Db5=_ 2+1:Bb4=der
+V g13 69 | 0+1:Eb5=~ 1+1:Db5=_ 2+1:Bb4=der
+V g21 69 | 0+3:r
+V g22 69 | 0+1:Eb5=~ 1+1:Db5=_ 2+1:Bb4=der
+V g23 69 | 0+1:Eb5=~ 1+1:Db5=_ 2+1:Bb4=der
+V c11 69 | 0+1:Eb5=Kna- 1+1:Db5=_ 2+1:Bb4=be!
+V c12 69 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c12b 69 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c13 69 | 0+2:F4=Kna- 2+1:Eb4=be!
+V c21 69 | 0+1:Eb5=Kna- 1+1:Db5=_ 2+1:Bb4=be!
+V c21b 69 | 0+1:Eb5=Kna- 1+1:Db5=_ 2+1:Bb4=be!
+V c22 69 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c22b 69 | 0+2:Ab4=Kna- 2+1:G4=be!
+V c23 69 | 0+2:F4=Kna- 2+1:Eb4=be!
+V c23b 69 | 0+2:F4=Kna- 2+1:Eb4=be!
+D1 69 | 0+2:F4,Ab4 2+1:Eb4,G4
+S1 69 | 0+2:Bb2 2+1:Eb3
+U1 69 | 0+1:Eb5 1+1:Db5 2+1:Bb4
+# bar 70
+V g11 70 | 0+2:Ab5=Lass' 2+.5:Ab5=~ 2.5+1/6:Ab5=_ 8/3+1/6:Bb5=_ 17/6+1/6:Ab5=_
+V g12 70 | 0+1:Ab4=Kna- 1+1:C5=_ 2+1:Eb4=be!
+V g13 70 | 0+1:Ab4=Kna- 1+1:C5=_ 2+1:Eb4=be!
+V g21 70 | 0+2:Ab5=Lass' 2+.5:Ab5=~ 2.5+1/6:Ab5=_ 8/3+1/6:Bb5=_ 17/6+1/6:Ab5=_
+V g22 70 | 0+1:Ab4=Kna- 1+1:C5=_ 2+1:Eb4=be!
+V g23 70 | 0+1:Ab4=Kna- 1+1:C5=_ 2+1:Eb4=be!
+V c11 70 | 0+3:r
+V c12 70 | 0+3:r
+V c12b 70 | 0+3:r
+V c13 70 | 0+3:r
+V c21 70 | 0+3:r
+V c21b 70 | 0+3:r
+V c22 70 | 0+3:r
+V c22b 70 | 0+3:r
+V c23 70 | 0+3:r
+V c23b 70 | 0+3:r
+D1 70 | 0+2:Ab4,C5 2+1:C5,Eb5
+S1 70 | 0+1:r 1+1:Eb3 2+1:Ab3
+T1 70 | 0+3:Ab2
+U1 70 | 0+2:Ab5 2+.5:~Ab5 2.5+.5%:Ab5,Bb5,Ab5
+# bar 71
+V g11 71 | 0+2:G5=_ 2+.5:G5=~ 2.5+1/6:G5=_ 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g12 71 | 0+3:r
+V g13 71 | 0+3:r
+V g21 71 | 0+2:G5=_ 2+.5:G5=~ 2.5+1/6:G5=_ 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g22 71 | 0+3:r
+V g23 71 | 0+3:r
+V c11 71 | 0+3:r
+V c12 71 | 0+3:r
+V c12b 71 | 0+3:r
+V c13 71 | 0+3:r
+V c21 71 | 0+3:r
+V c21b 71 | 0+3:r
+V c22 71 | 0+3:r
+V c22b 71 | 0+3:r
+V c23 71 | 0+3:r
+V c23b 71 | 0+3:r
+B1 71 | 0+2:Fb3 2+1:Fb3
+D1 71 | 0+1:Db5 1+1:Bbb4 2+1:Db5
+S1 71 | 0+1:Bbb3 1+1:Db4 2+1:Fb3
+T1 71 | 0+3:~Ab2
+U1 71 | 0+2:G5 2+.5:~G5 2.5+.5%:G5,Ab5,G5
+# bar 72
+V g11 72 | 0+2:Gb5=mich 2+.5:Gb5=~ 2.5+1/6:Gb5=_ 8/3+1/6:Ab5=_ 17/6+1/6:Gb5=_
+V g12 72 | 0+3:r
+V g13 72 | 0+3:r
+V g21 72 | 0+2:Gb5=mich 2+.5:Gb5=~ 2.5+1/6:Gb5=_ 8/3+1/6:Ab5=_ 17/6+1/6:Gb5=_
+V g22 72 | 0+3:r
+V g23 72 | 0+3:r
+V c11 72 | 0+3:r
+V c12 72 | 0+3:r
+V c12b 72 | 0+3:r
+V c13 72 | 0+3:r
+V c21 72 | 0+3:r
+V c21b 72 | 0+3:r
+V c22 72 | 0+3:r
+V c22b 72 | 0+3:r
+V c23 72 | 0+3:r
+V c23b 72 | 0+3:r
+D1 72 | 0+1:C5 1+1:Gb4,Eb5 2+1:Bb4
+S1 72 | 0+1:Eb3,Bb3 1+1:Ab3 2+1:Eb3,C4
+T1 72 | 0+3:Ab2
+U1 72 | 0+2:Gb5 2+.5:~Gb5 2.5+.5%:Gb5,Ab5,Gb5
+# bar 73
+V g11 73 | 0+2:F5=dir 2+.5:F5=~ 2.5+1/6:Fb5=er- 8/3+1/6:Eb5=_ 17/6+1/6:Fb5=_
+V g12 73 | 0+3:r
+V g13 73 | 0+3:r
+V g21 73 | 0+2:F5=dir 2+.5:F5=~ 2.5+1/6:Fb5=er- 8/3+1/6:Eb5=_ 17/6+1/6:Fb5=_
+V g22 73 | 0+3:r
+V g23 73 | 0+3:r
+V c11 73 | 0+3:r
+V c12 73 | 0+3:r
+V c12b 73 | 0+3:r
+V c13 73 | 0+3:r
+V c21 73 | 0+3:r
+V c21b 73 | 0+3:r
+V c22 73 | 0+3:r
+V c22b 73 | 0+3:r
+V c23 73 | 0+3:r
+V c23b 73 | 0+3:r
+D1 73 | 0+1:Cb5 1+1:Bb4 2+1:Cb5
+S1 73 | 0+1:F3,D4 1+1:E3,Db4 2+1:F3,D4
+T1 73 | 0+3:~Ab2
+U1 73 | 0+2:F5 2+.5:~F5 2.5+.5%:Fb5,Eb5,Fb5
+# bar 74
+V g11 74 | 0+2:F5=blü- 2+1:G4=hen,
+V g12 74 | 0+3:F5=Wonn'
+V g13 74 | 0+3:F5=Wonn'
+V g21 74 | 0+2:F5=blü- 2+1:G4=hen,
+V g22 74 | 0+3:F5=Wonn'
+V g23 74 | 0+3:F5=Wonn'
+V c11 74 | 0+3:Db5=Wonn'
+V c12 74 | 0+3:Bb4=Wonn'
+V c12b 74 | 0+3:Bb4=Wonn'
+V c13 74 | 0+3:G4=Wonn'
+V c21 74 | 0+3:Db5=Wonn'
+V c21b 74 | 0+3:Db5=Wonn'
+V c22 74 | 0+3:Bb4=Wonn'
+V c22b 74 | 0+3:Bb4=Wonn'
+V c23 74 | 0+3:G4=Wonn'
+V c23b 74 | 0+3:G4=Wonn'
+D1 74 | 0+3:G4,Bb4,Db5,F5
+S1 74 | 0+1:r 1+1:Bb2 2+1:Db3,G3
+T1 74 | 0+3:Eb2
+U1 74 | 0+1:r 1+1:Bb5 2+1:Bb4,F5
+# bar 75
+V g11 75 | 0+3:r
+V g12 75 | 0+3:F5=~
+V g13 75 | 0+3:F5=~
+V g21 75 | 0+3:r
+V g22 75 | 0+3:F5=~
+V g23 75 | 0+3:F5=~
+V c11 75 | 0+3:Db5=~
+V c12 75 | 0+3:Bb4=~
+V c12b 75 | 0+3:Bb4=~
+V c13 75 | 0+3:G4=~
+V c21 75 | 0+3:Db5=~
+V c21b 75 | 0+3:Db5=~
+V c22 75 | 0+3:Bb4=~
+V c22b 75 | 0+3:Bb4=~
+V c23 75 | 0+3:G4=~
+V c23b 75 | 0+3:G4=~
+R1 75 | 0+1:~Bb4,F5 1+1:Bb5,Db6,Bb6 2+1:F5,Bb5,Db6,F6
+S1 75 | 0+1:^Db3,Bb3 1+1:G3,Eb4 2+1:Bb3,G4
+T1 75 | 0+3:~Eb2
+# bar 76
+V g11 76 | 0+1:r 1+1:Db5=dir 2+1:F5=zu
+V g12 76 | 0+1:F5=~ 1+1:Bb5=_ 2+1:Db5=_
+V g13 76 | 0+2:F5=~ 2+1:Db5=_
+V g21 76 | 0+1:r 1+1:Db5=dir 2+1:F5=zu
+V g22 76 | 0+1:F5=~ 1+1:Bb5=_ 2+1:Db5=_
+V g23 76 | 0+2:F5=~ 2+1:Db5=_
+V c11 76 | 0+1:Db5=~ 1+1:Bb5=_ 2+1:F5=_
+V c12 76 | 0+1:Bb4=~ 1+1:F5=_ 2+1:Db5=_
+V c12b 76 | 0+1:Bb4=~ 1+1:F5=_ 2+1:Db5=_
+V c13 76 | 0+1:G4=~ 1+1:Db5=_ 2+1:Ab4=_
+V c21 76 | 0+1:Db5=~ 1+1:Bb5=_ 2+1:F5=_
+V c21b 76 | 0+1:Db5=~ 1+1:Bb5=_ 2+1:F5=_
+V c22 76 | 0+1:Bb4=~ 1+1:F5=_ 2+1:Db5=_
+V c22b 76 | 0+1:Bb4=~ 1+1:F5=_ 2+1:Db5=_
+V c23 76 | 0+1:G4=~ 1+1:Db5=_ 2+1:Ab4=_
+V c23b 76 | 0+1:G4=~ 1+1:Db5=_ 2+1:Ab4=_
+R1 76 | 0+1:~F5,Bb5,Db6,F6 1+1:Db5,F5,Bb5 2+1:Ab4,Db5,F5
+S1 76 | 0+1:Db4,Bb4 1+1:G3 2+1:Bb2
+T1 76 | 0+3:~Eb2
+# bar 77
+V g11 77 | 0+1:Ab5=won- 1+1:G5=_ 2+1:E5=_
+V g12 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V g13 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V g21 77 | 0+1:Ab5=won- 1+1:G5=_ 2+1:E5=_
+V g22 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V g23 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V c11 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V c12 77 | 0+2:Db5=_ 2+1:Bb4=_
+V c12b 77 | 0+2:Db5=_ 2+1:Bb4=_
+V c13 77 | 0+2:Bb4=_ 2+1:C4=_
+V c21 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V c21b 77 | 0+1:Ab5=_ 1+1:G5=_ 2+1:E5=_
+V c22 77 | 0+2:Db5=_ 2+1:Bb4=_
+V c22b 77 | 0+2:Db5=_ 2+1:Bb4=_
+V c23 77 | 0+2:Bb4=_ 2+1:C4=_
+V c23b 77 | 0+2:Bb4=_ 2+1:C4=_
+D1 77 | 0+2:Bb4,Db5 2+1:G4,Bb4
+S1 77 | 0+2:~Bb2 2+1:C3
+T1 77 | 0+3:~Eb2
+U1 77 | 0+1:Ab5 1+1:G5 2+1:E5
+# bar 78
+V g11 78 | 0+1:G5=_ 1+1:F5=ni- 2+1:C5=ger
+V g12 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V g13 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V g21 78 | 0+1:G5=_ 1+1:F5=ni- 2+1:C5=ger
+V g22 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V g23 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V c11 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V c12 78 | 0+2:Ab4=_ 2+1:Gb4=und
+V c12b 78 | 0+2:Ab4=_ 2+1:Gb4=und
+V c13 78 | 0+2:Db4=_ 2+1:Eb4=und
+V c21 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V c21b 78 | 0+1:G5=_ 1+1:F5=_ 2+1:C5=und
+V c22 78 | 0+2:Ab4=_ 2+1:Gb4=und
+V c22b 78 | 0+2:Ab4=_ 2+1:Gb4=und
+V c23 78 | 0+2:Db4=_ 2+1:Eb4=und
+V c23b 78 | 0+2:Db4=_ 2+1:Eb4=und
+D1 78 | 0+1:Ab4 1+1:F4,^Ab4 2+1:Gb4
+S1 78 | 0+2:Db3 2+1:Eb3
+T1 78 | 0+3:~Eb2
+U1 78 | 0+1:G5 1+1:F5 2+1:C5
+# bar 79
+V g11 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V g12 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V g13 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V g21 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V g22 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V g23 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V c11 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V c12 79 | 0+1:Ab4=La- 1+1:Bb4=_ 2+1:C5=be
+V c12b 79 | 0+1:Ab4=La- 1+1:Bb4=_ 2+1:C5=be
+V c13 79 | 0+1:F4=La- 1+1:G4=_ 2+1:Ab4=be
+V c21 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V c21b 79 | 0+1:Db5=La- 1+1:Eb5=_ 2+1:F5=be
+V c22 79 | 0+1:Ab4=La- 1+1:Bb4=_ 2+1:C5=be
+V c22b 79 | 0+1:Ab4=La- 1+1:Bb4=_ 2+1:C5=be
+V c23 79 | 0+1:F4=La- 1+1:G4=_ 2+1:Ab4=be
+V c23b 79 | 0+1:F4=La- 1+1:G4=_ 2+1:Ab4=be
+R1 79 | 0+1:F4,Ab4,Db5 1+1:G4,Bb4,Eb5 2+1:Ab4,C5,F5
+S1 79 | 0+1:F3 1+1:Db3 2+1:Bb2
+T1 79 | 0+3:~Eb2
+# bar 80
+V g11 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V g12 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V g13 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V g21 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V g22 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V g23 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V c11 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V c12 80 | 0+1:F4=gilt 1+1:G4=un- 2+1:Ab4=ser
+V c12b 80 | 0+1:F4=gilt 1+1:G4=un- 2+1:Ab4=ser
+V c13 80 | 0+1:Db4=gilt 1+1:Eb4=un- 2+1:F4=ser
+V c21 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V c21b 80 | 0+1:Bb4=gilt 1+1:C5=un- 2+1:Db5=ser
+V c22 80 | 0+1:F4=gilt 1+1:G4=un- 2+1:Ab4=ser
+V c22b 80 | 0+1:F4=gilt 1+1:G4=un- 2+1:Ab4=ser
+V c23 80 | 0+1:Db4=gilt 1+1:Eb4=un- 2+1:F4=ser
+V c23b 80 | 0+1:Db4=gilt 1+1:Eb4=un- 2+1:F4=ser
+D1 80 | 0+1%:Bb4,Db4,F4,Db4 1+1%:C5,Eb4,G4,Eb4 2+1%:Db5,F4,Ab4,F4
+S1 80 | 0+1:Eb3 1+1:Db3 2+1%:Bb2,Db3,F3
+T1 80 | 0+3:~Eb2
+U1 80 | 0+1:Bb4 1+1:C5 2+1:Db5
+# bar 81
+V g11 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V g12 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V g13 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V g21 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V g22 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V g23 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V c11 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:G5=ges
+V c12 81 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c12b 81 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c13 81 | 0+1:G4=min- 1+1:Ab4=ni- 2+1:Bb4=ges
+V c21 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:Eb5=ges
+V c21b 81 | 0+1:Eb5=min- 1+1:F5=ni- 2+1:Eb5=ges
+V c22 81 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c22b 81 | 0+1:Bb4=min- 1+1:C5=ni- 2+1:Db5=ges
+V c23 81 | 0+1:G4=min- 1+1:Ab4=ni- 2+1:Bb4=ges
+V c23b 81 | 0+1:G4=min- 1+1:Ab4=ni- 2+1:Bb4=ges
+D1 81 | 0+1%:Eb5,G4,Bb4,G4 1+1%:F5,Ab4,C5,Ab4 2+1%:G5,Bb4,Db5,Bb4
+S1 81 | 0+1:Db4 1+1:Bb3 2+1:Eb4
+T1 81 | 0+1:~Eb2
+U1 81 | 0+1:Eb5 1+1:F5 2+1:G5
+# bar 82
+V g11 82 | 0+3:Ab5=Müh'n!
+V g12 82 | 0+3:Ab5=Müh'n!
+V g13 82 | 0+3:Ab5=Müh'n!
+V g21 82 | 0+3:Ab5=Müh'n!
+V g22 82 | 0+3:Ab5=Müh'n!
+V g23 82 | 0+3:Ab5=Müh'n!
+V c11 82 | 0+3:Ab5=Müh'n!
+V c12 82 | 0+3:D5=Müh'n!
+V c12b 82 | 0+3:D5=Müh'n!
+V c13 82 | 0+3:F4=Müh'n!
+V c21 82 | 0+3:D5=Müh'n!
+V c21b 82 | 0+3:D5=Müh'n!
+V c22 82 | 0+3:D5=Müh'n!
+V c22b 82 | 0+3:D5=Müh'n!
+V c23 82 | 0+3:F4=Müh'n!
+V c23b 82 | 0+3:F4=Müh'n!
+S1 82 | 0+2%:Bb2,F3,Ab3,/D4 2+1%:/F4,D5,Ab4
+T1 82 | 0+3:Bb2
+U1 82 | 0+3:Ab5
+# bar 83
+V g11 83 | 0+1:Ab5=~ 1+2:r
+V g12 83 | 0+1:Ab5=~ 1+2:r
+V g13 83 | 0+1:Ab5=~ 1+2:r
+V g21 83 | 0+1:Ab5=~ 1+2:r
+V g22 83 | 0+1:Ab5=~ 1+2:r
+V g23 83 | 0+1:Ab5=~ 1+2:r
+V c11 83 | 0+1:Ab5=~ 1+2:r
+V c12 83 | 0+1:D5=~ 1+2:r
+V c12b 83 | 0+1:D5=~ 1+2:r
+V c13 83 | 0+1:F4=~ 1+2:r
+V c21 83 | 0+1:D5=~ 1+2:r
+V c21b 83 | 0+1:D5=~ 1+2:r
+V c22 83 | 0+1:D5=~ 1+2:r
+V c22b 83 | 0+1:D5=~ 1+2:r
+V c23 83 | 0+1:F4=~ 1+2:r
+V c23b 83 | 0+1:F4=~ 1+2:r
+S1 83 | 0+1%:/F4,Ab4,F4 1+1%:/D4,F4,D4 2+1%:\Ab3,/D4,\F3
+T1 83 | 0+3:~Bb2
+U1 83 | 0+2:~Ab5 2+.5:~Ab5 2.5+.5%:Ab5,Bb5,Ab5
+# bar 84
+V par 84 | 0+3:r
+S1 84 | 0+2%:Bb2,F3,Ab3,D4,Ab3,D4,/F4,Ab4 2+1%:/F4,\D4,Ab3
+T1 84 | 0+3:Bb2
+U1 84 | 0+2:G5 2+.5:~G5 2.5+.5%:G5,Ab5,G5
+# bar 85
+V par 85 | 0+1:r 1+2:D4=Wie
+S1 85 | 0+1%:D4,Ab3,F3 1+1%:Ab3,F3,D3 2+1%:Bb2,D3,Ab3
+T1 85 | 0+2:~Bb2 2+1:Bb2
+U1 85 | 0+2:F5 2+.5:~F5 2.5+.5%:Fb5,Eb5,Fb5
+# bar 86
+V par 86 | 0+2:D4=duf- 2+1:Ab3=tet
+B1 86 | .5+.5:F3 1+2:^F3
+D1 86 | 0+1:r 1+1:D4,Ab4 2+1:F4,^Ab4
+S1 86 | 0+1%:^Ab3,Bb3,Ab3,Bb3 1+2:Ab3
+T1 86 | 0+3:B2
+U1 86 | 0+2:F5 2+.5:~F5 2.5+.5%:E5,F5,E5
+# bar 87
+V par 87 | 0+3:Ab3=ihr
+B1 87 | 0+3:~F3
+D1 87 | 0+1:r 1+1:F4,Ab4 2+1:~Ab4
+S1 87 | 0+3:Ab3 3+g:G3,Ab3
+T1 87 | 0+3:~B2
+U1 87 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:D5,C#5,D5
+# bar 88
+V par 88 | 0+2:Ab3=hold! 2+.5:Ab3=~ 2.5+.5:r
+B1 88 | 1+1:G#3
+D1 88 | 0+2%:Ab4,G#4,B4,G#4,B4,G#4,B4,G#4 2+1:^G#4,B4
+S1 88 | 0+2%:E2,E3,G#3,B3 2+1:^G#3,^B3,D4
+T1 88 | 0+3:E2
+U1 88 | 0+2:F5 2+.5:~F5 2.5+.5%:E5,F5,E5
+# bar 89
+V g11 89 | 0+3:r
+V g21 89 | 0+3:r
+V par 89 | 0+1:Cb4=Seid 1+1:Cb4=ihr 2+1:Ab3=denn
+B1 89 | 0+3:~G#3,B3
+D1 89 | 0+2%:^G#4&^B4,B4,G#4,B4,G#4,B4,G#4,B4 2+1:G#4,^B4
+S1 89 | 0+1:D#4 1+1:E4 2+1:F4
+T1 89 | 0+3:~E2
+U1 89 | 0+2:D#5 2+.5:~D#5 2.5+.5%:D5,C#5,D5
+# bar 90
+V g11 90 | 0+3:r
+V g21 90 | 0+3:r
+V par 90 | 0+2:F4=Blu- 2+.5:Bb3=men? 2.5+.5:r
+D1 90 | 0+1:Ab4 1+2:G4
+S1 90 | 0+3*12:Bb3,Db4
+T1 90 | 0+3:Eb3
+U1 90 | 0+2:F5 2+.5:~F5 2.5+.5%:Eb5,F5,Eb5
+# bar 91
+V g11 91 | 0+2:r 2+1:Eb5=Des
+V g21 91 | 0+3:r
+V par 91 | 0+3:r
+D1 91 | 0+3:~G4
+S1 91 | 0+2%:Bb3,Db4,Bb3,Db4,Bb3,Db4 2+1%:Bb3,Db4
+T1 91 | 0+3:~Eb3
+U1 91 | 0+2:D5 2+.5:~D5 2.5+.5%:Db5,C5,Db5
+# bar 92
+V g11 92 | 0+2:Eb5=Gar- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g21 92 | 0+3:r
+V par 92 | 0+3:r
+D1 92 | 0+1:Ab4 1+1:C5
+S1 92 | 0+1:C4 1+1:Eb4 2+1:C4,^Eb4
+T1 92 | 0+3:Ab3
+U1 92 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:Eb5,F5,Eb5
+# bar 93
+V g11 93 | 0+2:D5=_ 2+1/3:D5=ten's 7/3+1/3:Eb5=_ 8/3+1/3:F5=_
+V g21 93 | 0+3:r
+V par 93 | 0+3:r
+S1 93 | 0+1:Cb4,F4 1+1:C4,Gb4 2+1:Db4,G4
+T1 93 | 0+3:~Ab3
+U1 93 | 0+2:D5 2+.5:~D5 2.5+.5%:D5,Eb5,F5
+# bar 94
+V g11 94 | 0+3:Eb5=Zier,
+V g21 94 | 0+3:r
+D1 94 | 1+.5%:\Ab4,/C5 1.5+.5%:/Eb5,Ab5,C6
+S1 94 | 0+1:Ab4 1+1:Ab4
+T1 94 | 0+2:Ab3,C4 2+1:^Ab3,Eb4
+U1 94 | 0+2:Eb5 2+1:Db5,F5,Bb5
+# bar 95
+V g11 95 | 0+1:Eb5=~ 1+2:r
+V g21 95 | 0+2:r 2+1:Eb5=und
+D1 95 | 1+.5%:\Bb4,Db5 1.5+.5%:/F5,Bb5,F6
+S1 95 | 0+1:F4 1+1:G4,Bb4 2+1:Db4
+T1 95 | 0+2:~Ab3
+U1 95 | 0+1:Eb5 2+1:G5,Bb5,Eb6
+# bar 96
+V g11 96 | 0+3:r
+V g21 96 | 0+2:Eb5=duf- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+D1 96 | 0+1:Ab4 1+1:C5
+S1 96 | 0+1:C4 1+1:Eb4 2+1:C4,^Eb4
+T1 96 | 0+3:Ab3
+U1 96 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:Eb5,F5,Eb5
+# bar 97
+V g11 97 | 0+3:r
+V g21 97 | 0+2:D5=_ 2+1/3:D5=ten- 7/3+1/3:Eb5=_ 8/3+1/3:F5=de
+B1 97 | 0+2:Cb4
+S1 97 | 0+1:Fb4 1+1:F4 2+1:C4,Gb4
+T1 97 | 0+3:~Ab3
+U1 97 | 0+2:D5 2+.5:~D5 2.5+.5%:D5,Eb5,F5
+# bar 98
+V g11 98 | 0+3:r
+V g21 98 | 0+3:F5=Geis-
+B1 98 | 1+1:Bb3,Db4 2+1:G3,^Bb3
+D1 98 | 1+.5%:\Db4,G4 1.5+.5%:/Bb4,Db5,Bb5 2+1:/F5
+S1 98 | 0+3:Db4
+T1 98 | 0+3:Eb3
+U1 98 | 0+3:G4,Bb4,F5
+# bar 99
+V g11 99 | 0+2:r 2+1:Eb4=im
+V g21 99 | 0+1:Eb5=ter, 1+1:r 2+1:Eb4=im
+D1 99 | 1+.5%:\Bb4,Db5 1.5+.5%:/F5,Bb5,F6
+S1 99 | 0+1:Bb3,G4 1+1:Eb4,G4,Bb4 2+1:Db4,Eb4,Bb4
+T1 99 | 0+3:~Eb3
+U1 99 | 0+2:Eb5 2+1:G5,Eb6
+# bar 100
+V g11 100 | 0+2:Ab4=Lenz 2+1:Bb4=_
+V g21 100 | 0+2:Ab4=Lenz 2+1:Bb4=_
+D1 100 | 2+1:Db4
+S1 100 | 0+1:B3 1+1:C4
+T1 100 | 0+3:F3
+U1 100 | 0+2:Eb4,Ab4 2+1:E4,Bb4
+# bar 101
+V g11 101 | 0+1:Cb5=pflückt 1+1:C5=uns 2+1:D5=der
+V g21 101 | 0+1:Cb5=pflückt 1+1:C5=uns 2+1:D5=der
+R1 101 | 0+1:D4,F4,Cb5 1+1:Eb4,C5 2+1:Ab4,D5
+S1 101 | 1+1:Ab3 2+1%:F3,G3,Ab3
+T1 101 | 0+3:Bb2
+# bar 102
+V g11 102 | 0+3:Eb5=Mei-
+V g21 102 | 0+3:Eb5=Mei-
+B1 102 | 1+1:Eb4 2+1:Bb3
+R1 102 | 0+1:G4,Eb5 1+1:Ab4,C5,F5 2+1:Bb4,D5,G5
+S1 102 | 0+1:Bb3 1+2*8:Eb4,F4
+T1 102 | 0+3:Eb3
+# bar 103
+V g11 103 | 0+1:Eb4=ster! 1+2:r
+V g12 103 | 0+2:r 2+1:Eb5=Wir
+V g21 103 | 0+1:Eb4=ster! 1+2:r
+V g22 103 | 0+2:r 2+1:Eb5=Wir
+B1 103 | 0+1:F3 1+1:Bb3 2+1:r
+I1 103 | 2+1:G4
+R1 103 | 0+1:C5,Eb5,Ab5 1+1:Ab4,D5,F5 2+1:Db5,Bb5
+S1 103 | 0+2*8:Eb4,F4 2+1%:Eb4,F4,Eb4
+T1 103 | 0+3:~Eb3
+# bar 104
+V g11 104 | 0+3:r
+V g12 104 | 0+2:Eb5=wach- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g21 104 | 0+3:r
+V g22 104 | 0+2:Eb5=wach- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+D1 104 | 0+1:Ab4 1+1:C5
+S1 104 | 0+1:C4 1+1:Eb4 2+1:C4,^Eb4
+T1 104 | 0+3:Ab3
+U1 104 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:Eb5,F5,Eb5
+# bar 105
+V g11 105 | 0+3:r
+V g12 105 | 0+2:D5=_ 2+1/3:D5=sen 7/3+1/3:Eb5=_ 8/3+1/3:F5=_
+V g21 105 | 0+3:r
+V g22 105 | 0+2:D5=_ 2+1/3:D5=sen 7/3+1/3:Eb5=_ 8/3+1/3:F5=_
+S1 105 | 0+1:Cb4,F4 1+1:C4,Gb4 2+1:Db4,G4
+T1 105 | 0+2:~Ab3
+U1 105 | 0+2:D5 2+.5:~D5 2.5+.5%:D5,Eb5,F5
+# bar 106
+V g11 106 | 0+3:r
+V g12 106 | 0+3:Eb5=hier,
+V g21 106 | 0+3:r
+V g22 106 | 0+3:Eb5=hier,
+D1 106 | 1+.5:r 1.5+.5%:C5,Eb5,C6 2+1:Db5,F5,Bb5
+S1 106 | 0+1:C4,Ab4 1+1:Ab4 2+1:Eb4
+T1 106 | 0+3:Ab3
+U1 106 | 0+3:Eb5
+# bar 107
+V g11 107 | 0+2:r 2+1:Eb5=in
+V g12 107 | 0+1:Eb5=~ 1+2:r
+V g21 107 | 0+2:r 2+1:Eb5=in
+V g22 107 | 0+1:Eb5=~ 1+2:r
+D1 107 | 1+.5:r 1.5+.5%:F5,Bb5,F6 2+1:G5,Bb5,Eb6
+S1 107 | 0+1:F4 1+1:G4,Bb4 2+g:C5 2+1:Db4,Bb4
+T1 107 | 0+3:~Ab3
+U1 107 | 0+1:Eb5
+# bar 108
+V g11 108 | 0+2:Eb5=Som- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g12 108 | 0+3:r
+V g21 108 | 0+2:Eb5=Som- 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g22 108 | 0+3:r
+D1 108 | 0+1:Ab4 1+1:C5
+S1 108 | 0+1:C4 1+1:Eb4 2+1:C4,^Eb4
+T1 108 | 0+3:Ab3
+U1 108 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:Eb5,F5,Eb5
+# bar 109
+V g11 109 | 0+2:D5=_ 2+1/3:D5=mer 7/3+1/3:Eb5=_ 8/3+1/3:F5=und
+V g12 109 | 0+3:r
+V g21 109 | 0+2:D5=_ 2+1/3:D5=mer 7/3+1/3:Eb5=_ 8/3+1/3:F5=und
+V g22 109 | 0+3:r
+B1 109 | 0+2:Cb4
+S1 109 | 0+1:Fb4 1+1:F4 2+1:C4,Gb4
+T1 109 | 0+3:~Ab3
+U1 109 | 0+2:D5 2+.5:~D5 2.5+.5%:D5,Eb5,F5
+# bar 110
+V g11 110 | 0+3:F5=Son-
+V g12 110 | 0+3:r
+V g21 110 | 0+3:F5=Son-
+V g22 110 | 0+3:r
+D1 110 | 1+.5:r 1.5+.5%:Bb4,Db5,Bb5 2+1:F5
+S1 110 | 0+1:r 1+1:Bb3,Db4 2+1:G3,Db4
+T1 110 | 0+3:Eb3,Db4
+U1 110 | 0+3:G4,Bb4,F5
+# bar 111
+V g11 111 | 0+1:Eb5=ne, 1+1:r 2+1:Eb5=für
+V g12 111 | 0+2:r 2+1:Eb5=für
+V g21 111 | 0+1:Eb5=ne, 1+1:r 2+1:Eb5=für
+V g22 111 | 0+2:r 2+1:Eb5=für
+D1 111 | 1+.5:r 1.5+.5%:F5,Bb5,F6 2+1:G5,Eb6
+S1 111 | 0+1:Bb3 1+1:Eb4,G4,Bb4 2+1:Db4,Bb4
+T1 111 | 0+3:Eb3
+U1 111 | 0+1:G4,Eb5
+# bar 112
+V g11 112 | 0+2:Ab5=dich 2+.5:Ab5=~ 2.5+1/6:G5=er- 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g12 112 | 0+2:Ab5=dich 2+.5:Ab5=~ 2.5+1/6:G5=er- 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g21 112 | 0+2:Ab5=dich 2+.5:Ab5=~ 2.5+1/6:G5=er- 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+V g22 112 | 0+2:Ab5=dich 2+.5:Ab5=~ 2.5+1/6:G5=er- 8/3+1/6:Ab5=_ 17/6+1/6:G5=_
+D1 112 | 0+1:r 1+1:B4 2+1:C5
+S1 112 | 0+1:r 1+1:D4 2+1:Eb4
+T1 112 | 0+2:F3 2+1:Eb3
+U1 112 | 0+2:Ab5 2+.5:~Ab5 2.5+.5%:G5,Ab5,G5
+# bar 113
+V g11 113 | 0+2:F5=blü- 2+.5:F5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g12 113 | 0+2:F5=blü- 2+.5:F5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g21 113 | 0+2:F5=blü- 2+.5:F5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+V g22 113 | 0+2:F5=blü- 2+.5:F5=~ 2.5+1/6:Eb5=_ 8/3+1/6:F5=_ 17/6+1/6:Eb5=_
+D1 113 | 0+1:~C5 1+1:Bb4 2+1:A4
+S1 113 | 0+1:A3 1+1:Bb3 2+1:Cb4
+T1 113 | 0+2:Db3 2+1:Cb3
+U1 113 | 0+2:F5 2+.5:~F5 2.5+.5%:Eb5,F5,Eb5
+# bar 114
+V g11 114 | 0+1:D5=_ 1+1:Eb5=hend 2+1:C5=in
+V g12 114 | 0+1:D5=_ 1+1:Eb5=hend 2+1:C5=in
+V g21 114 | 0+1:D5=_ 1+1:Eb5=hend 2+1:C5=in
+V g22 114 | 0+1:D5=_ 1+1:Eb5=hend 2+1:C5=in
+D1 114 | 0+1:Ab4 1+1:A4 2+1:Eb4
+S1 114 | 0+1:C4 1+1:F#3 2+1:A3
+T1 114 | 0+3:Bb2
+U1 114 | 0+1:D5 1+1:Eb5 2+1:C5
+# bar 115
+V g11 115 | 0+2:C5=Won- 2+1:Bb4=ne.
+V g12 115 | 0+2:C5=Won- 2+1:Bb4=ne.
+V g21 115 | 0+2:C5=Won- 2+1:Bb4=ne.
+V g22 115 | 0+2:C5=Won- 2+1:Bb4=ne.
+D1 115 | 0+3:D4,F4
+S1 115 | 0+.5:r .5+2.5%:Bb2,F3,Ab3,/D4,F4
+T1 115 | 0+3:^Bb2,Ab3
+U1 115 | 0+2:C5 2+1:Bb4
+# bar 116
+V g11 116 | 0+3:r
+V g12 116 | 0+3:r
+V g13 116 | 0+1:A4=Nun 1+1:C5=sei 2+1:D5=uns
+V g21 116 | 0+3:r
+V g22 116 | 0+3:r
+V g23 116 | 0+1:A4=Nun 1+1:C5=sei 2+1:D5=uns
+V c11 116 | 0+3:r
+V c12 116 | 0+3:A4=Nun
+V c12b 116 | 0+3:A4=Nun
+V c13 116 | 0+3:r
+V c21 116 | 0+3:r
+V c21b 116 | 0+3:r
+V c22 116 | 0+3:r
+V c22b 116 | 0+3:r
+V c23 116 | 0+3:r
+V c23b 116 | 0+3:r
+D1 116 | 0+3:Eb4,^F4
+S1 116 | 0+3%:C2,C3,F3,A3,Eb4,F4
+T1 116 | 0+3:C2
+U1 116 | 0+1:A4 1+1:C5 2+1:D5
+# bar 117
+V g11 117 | 0+3:r
+V g12 117 | 0+3:r
+V g13 117 | 0+2:Eb5=freund 2+.25:Eb5=~ 2.25+.25:D5=_ 2.5+.25:Eb5=und 2.75+.25:E5=_
+V g21 117 | 0+3:r
+V g22 117 | 0+3:r
+V g23 117 | 0+2:Eb5=freund 2+.25:Eb5=~ 2.25+.25:D5=_ 2.5+.25:Eb5=und 2.75+.25:E5=_
+V c11 117 | 0+3:Eb5=Sei
+V c12 117 | 0+1:A4=~ 1+2:A4=sei
+V c12b 117 | 0+1:A4=~ 1+2:A4=sei
+V c13 117 | 0+3:F4=Sei
+V c21 117 | 0+3:r
+V c21b 117 | 0+3:r
+V c22 117 | 0+3:r
+V c22b 117 | 0+3:r
+V c23 117 | 0+3:r
+V c23b 117 | 0+3:r
+D1 117 | 0+3:F4,A4
+S1 117 | 0+1%:Cb2,Cb3,F3 1+1%:A3,Eb4,/F4 2+1%:Eb4,F4,A4
+T1 117 | 0+3:Cb2
+U1 117 | 0+2:Eb5 2+.25:~Eb5 2.25+.75%:D5,Eb5,E5
+# bar 118
+V g11 118 | 0+3:r
+V g12 118 | 0+3:r
+V g13 118 | 0+1:G5=hold! 1+2:F5=_
+V g21 118 | 0+3:r
+V g22 118 | 0+3:r
+V g23 118 | 0+1:G5=hold! 1+2:F5=_
+V c11 118 | 0+3:D5=freund
+V c12 118 | 0+3:Ab4=freund
+V c12b 118 | 0+3:Ab4=freund
+V c13 118 | 0+3:F4=freund
+V c21 118 | 0+3:r
+V c21b 118 | 0+3:r
+V c22 118 | 0+3:r
+V c22b 118 | 0+3:r
+V c23 118 | 0+3:r
+V c23b 118 | 0+3:r
+D1 118 | 0+2:Ab4,D5 2+1%:Ab4,Bb4,Ab4,Bb4
+S1 118 | 0+1%:Bb1,Bb2,D3,F3 1+1%:Ab3,Bb3,D4,F4 2+1%:D4,F4,D4,F4
+T1 118 | 0+3:Bb1
+U1 118 | 0+1:G5 1+2:F5
+# bar 119
+V g11 119 | 0+3:r
+V g12 119 | 0+2:r 2+1:Bb4=Nicht
+V g13 119 | 0+3:r
+V g21 119 | 0+3:r
+V g22 119 | 0+2:r 2+1:Bb4=Nicht
+V g23 119 | 0+3:r
+V c11 119 | 0+1:D5=~ 1+1:C5=uns 2+1:Bb4=und
+V c12 119 | 0+1:Ab4=~ 1+1:Ab4=uns 2+1:Ab4=und
+V c12b 119 | 0+1:Ab4=~ 1+1:Ab4=uns 2+1:Ab4=und
+V c13 119 | 0+1:F4=~ 1+1:F4=uns 2+1:F4=und
+V c21 119 | 0+3:r
+V c21b 119 | 0+3:r
+V c22 119 | 0+3:r
+V c22b 119 | 0+3:r
+V c23 119 | 0+3:r
+V c23b 119 | 0+3:r
+D1 119 | 0+2*8:Ab4,Bb4 2+1:Ab4
+S1 119 | 0+2*8:D4,F4 2+1:D4
+U1 119 | 0+3:~F5
+# bar 120
+V g11 120 | 0+3:r
+V g12 120 | 0+1:A4=kar- 1+1:C5=ge 2+1:D5=den
+V g13 120 | 0+3:r
+V g21 120 | 0+3:r
+V g22 120 | 0+1:A4=kar- 1+1:C5=ge 2+1:D5=den
+V g23 120 | 0+3:r
+V c11 120 | 0+1:A4=hold! 1+2:r
+V c12 120 | 0+1:F4=hold! 1+2:r
+V c12b 120 | 0+1:F4=hold! 1+2:r
+V c13 120 | 0+1:Eb4=hold! 1+2:r
+V c21 120 | 0+3:r
+V c21b 120 | 0+3:r
+V c22 120 | 0+3:A4=Oh!
+V c22b 120 | 0+3:A4=Oh!
+V c23 120 | 0+3:r
+V c23b 120 | 0+3:r
+D1 120 | 0+3:Eb4,F4
+S1 120 | 0+3%:C2,C3,F3,A3,Eb4,F4
+T1 120 | 0+3:C2
+U1 120 | 0+1:A4 1+1:C5 2+1:D5
+# bar 121
+V g11 121 | 0+3:r
+V g12 121 | 0+1.5:Eb5=Blu- 1.5+.5:D5=men 2+1:Eb5=den
+V g13 121 | 0+3:r
+V g21 121 | 0+3:r
+V g22 121 | 0+1.5:Eb5=Blu- 1.5+.5:D5=men 2+1:Eb5=den
+V g23 121 | 0+3:r
+V c11 121 | 0+3:r
+V c12 121 | 0+3:r
+V c12b 121 | 0+3:r
+V c13 121 | 0+3:r
+V c21 121 | 0+3:Eb5=Nicht
+V c21b 121 | 0+3:Eb5=Nicht
+V c22 121 | 0+3:Ab4=Nicht
+V c22b 121 | 0+3:Ab4=Nicht
+V c23 121 | 0+3:F4=Nicht
+V c23b 121 | 0+3:F4=Nicht
+D1 121 | 0+3:Ab4
+S1 121 | 0+1%:Cb2,Cb3,F3 1+1%:Ab3,/Eb4,F4 2+1%:Eb4,F4,Ab4
+T1 121 | 0+3:Cb2
+U1 121 | 0+1.5:Eb5 1.5+.5:D5 2+1%:Eb5,D5,Eb5
+# bar 122
+V g11 122 | 0+3:r
+V g12 122 | 0+1:Gb5=Sold! 1+2:Fb5=_
+V g13 122 | 0+3:r
+V g21 122 | 0+3:r
+V g22 122 | 0+1:Gb5=Sold! 1+2:Fb5=_
+V g23 122 | 0+3:r
+V c11 122 | 0+3:r
+V c12 122 | 0+3:r
+V c12b 122 | 0+3:r
+V c13 122 | 0+3:r
+V c21 122 | 0+3:Fb5=kar-
+V c21b 122 | 0+3:Fb5=kar-
+V c22 122 | 0+3:Bb4=kar-
+V c22b 122 | 0+3:Bb4=kar-
+V c23 122 | 0+3:Fb4=kar-
+V c23b 122 | 0+3:Db4=kar-
+S1 122 | 0+1%:Gb1,Gb2,Db3 1+1%:Gb3,Bb3,Db4 2+1%:/Fb4,Bb4,Db5
+T1 122 | 0+3:Gb1
+U1 122 | 0+3:Fb4,Bb4,Db5,Gb5
+# bar 123
+V g11 123 | 0+3:r
+V g12 123 | 0+3:r
+V g13 123 | 0+3:r
+V g21 123 | 0+3:r
+V g22 123 | 0+3:r
+V g23 123 | 0+3:r
+V c11 123 | 0+3:r
+V c12 123 | 0+3:r
+V c12b 123 | 0+3:r
+V c13 123 | 0+3:r
+V c21 123 | 0+1:Fb5=~ 1+1:Eb5=ge 2+1:Db5=den
+V c21b 123 | 0+1:Fb5=~ 1+1:Eb5=ge 2+1:Db5=den
+V c22 123 | 0+1:Bb4=~ 1+1:Bb4=ge 2+1:Bb4=den
+V c22b 123 | 0+1:Bb4=~ 1+1:Bb4=ge 2+1:Bb4=den
+V c23 123 | 0+1:Fb4=~ 1+1:Gb4=ge 2+1:Gb4=den
+V c23b 123 | 0+1:Db4=~ 1+1:Gb4=ge 2+1:Fb4=den
+D1 123 | 0+3%:Gb5,Fb5,Ab5,Gb5,Cb6,Bb5
+S1 123 | 0+3:~Db3,Gb3,Bb3,Db4
+T1 123 | 0+3:~Gb1
+U1 123 | 0+3:~Fb4,Bb4,Db5,Gb5
+# bar 124
+V g11 124 | 0+2:Eb5=Kannst 2+1/3:Eb5=du 7/3+1/3:Fb5=_ 8/3+1/3:Eb5=_
+V g12 124 | 0+3:r
+V g13 124 | 0+3:r
+V g21 124 | 0+2:Eb5=Kannst 2+1/3:Eb5=du 7/3+1/3:Fb5=_ 8/3+1/3:Eb5=_
+V g22 124 | 0+3:r
+V g23 124 | 0+3:r
+V c11 124 | 0+3:r
+V c12 124 | 0+3:r
+V c12b 124 | 0+3:r
+V c13 124 | 0+3:r
+V c21 124 | 0+1:Cb5=Sold! 1+2:r
+V c21b 124 | 0+1:Cb5=Sold! 1+2:r
+V c22 124 | 0+1:Cb5=Sold! 1+2:r
+V c22b 124 | 0+1:Cb5=Sold! 1+2:r
+V c23 124 | 0+1:Gb4=Sold! 1+2:r
+V c23b 124 | 0+1:Eb4=Sold! 1+2:r
+D1 124 | 0+1:Gb4 1+1:F4 2+1:Gb4
+S1 124 | 0+1:Gb3 1+1:Abb3 2+1:Gb3
+T1 124 | 0+3:Cb3
+U1 124 | 0+2:Eb5 2+1:Eb5
+# bar 125
+V g11 125 | 0+2:D5=uns 2+1/3:D5=nicht 7/3+1/3:Eb5=_ 8/3+1/3:D5=_
+V g12 125 | 0+3:r
+V g13 125 | 0+3:r
+V g21 125 | 0+2:D5=uns 2+1/3:D5=nicht 7/3+1/3:Eb5=_ 8/3+1/3:D5=_
+V g22 125 | 0+3:r
+V g23 125 | 0+3:r
+V c11 125 | 0+3:r
+V c12 125 | 0+3:r
+V c12b 125 | 0+3:r
+V c13 125 | 0+3:r
+V c21 125 | 0+3:r
+V c21b 125 | 0+3:r
+V c22 125 | 0+3:r
+V c22b 125 | 0+3:r
+V c23 125 | 0+3:r
+V c23b 125 | 0+3:r
+D1 125 | 0+1:F4 1+1:E4 2+1:F4
+S1 125 | 0+1:G3 1+1:Ab3 2+1:G3
+T1 125 | 0+3:~Cb3
+U1 125 | 0+2:D5 2+1:D5
+# bar 126
+V g11 126 | 0+3:Db5=lie-
+V g12 126 | 0+1:r 1+1:Db5=Kannst 2+1:Db5=du
+V g13 126 | 0+1:r 1+1:Db5=Kannst 2+1:Db5=du
+V g21 126 | 0+3:Db5=lie-
+V g22 126 | 0+1:r 1+1:Db5=Kannst 2+1:Db5=du
+V g23 126 | 0+1:r 1+1:Db5=Kannst 2+1:Db5=du
+V c11 126 | 0+3:r
+V c12 126 | 0+3:r
+V c12b 126 | 0+3:r
+V c13 126 | 0+3:r
+V c21 126 | 0+3:r
+V c21b 126 | 0+3:r
+V c22 126 | 0+3:r
+V c22b 126 | 0+3:r
+V c23 126 | 0+3:r
+V c23b 126 | 0+3:r
+D1 126 | 0+.5:r .5+2.5%:Gb4,Ab4,Bb4,Cb5,C5
+S1 126 | 0+2:Ab3 2+1:A3
+T1 126 | 0+3:Gb2
+U1 126 | 0+3:Fb4,Db5
+# bar 127
+V g11 127 | 0+1:Db5=~ 1+1:Eb5=ben 2+1:Fb5=und
+V g12 127 | 0+1:Db5=uns 1+1:Eb5=_ 2+1:Fb5=nicht
+V g13 127 | 0+1:Db5=uns 1+1:Eb5=_ 2+1:Fb5=nicht
+V g21 127 | 0+1:Db5=~ 1+1:Eb5=ben 2+1:Fb5=und
+V g22 127 | 0+1:Db5=uns 1+1:Eb5=_ 2+1:Db5=nicht
+V g23 127 | 0+1:Db5=uns 1+1:Cb5=_ 2+1:Bb4=nicht
+V c11 127 | 0+3:r
+V c12 127 | 0+3:r
+V c12b 127 | 0+3:r
+V c13 127 | 0+3:r
+V c21 127 | 0+3:r
+V c21b 127 | 0+3:r
+V c22 127 | 0+3:r
+V c22b 127 | 0+3:r
+V c23 127 | 0+3:r
+V c23b 127 | 0+3:r
+D1 127 | 0+1%:Db5,C5,Db5 1+1%:Cb5&Eb5,D5,Eb5 2+1%:Bb4&Fb5,Eb5,Fb5
+S1 127 | 0+1:Bb3 1+1:Cb4 2+1:Db4
+T1 127 | 0+3:Gb3,Fb4
+U1 127 | 0+1:^Db5 1+1:Eb5 2+1:Fb5
+# bar 128
+V g11 128 | 0+3:Ab5=min-
+V g12 128 | 0+3:Ab5=min-
+V g13 128 | 0+3:Ab5=min-
+V g21 128 | 0+3:Ab5=min-
+V g22 128 | 0+3:Eb5=min-
+V g23 128 | 0+3:Cb5=min-
+V c11 128 | 0+1:r 1+1:Ab5=Kannst 2+1:Eb5=du
+V c12 128 | 0+1:r 1+1:Cb5=Kannst 2+1:Cb5=du
+V c12b 128 | 0+1:r 1+1:Cb5=Kannst 2+1:Cb5=du
+V c13 128 | 0+1:r 1+1:Eb4=Kannst 2+1:Gb4=du
+V c21 128 | 0+1:r 1+1:Eb5=Kannst 2+1:Ab5=du
+V c21b 128 | 0+1:r 1+1:Eb5=Kannst 2+1:Ab5=du
+V c22 128 | 0+1:r 1+1:Cb5=Kannst 2+1:Cb5=du
+V c22b 128 | 0+1:r 1+1:Cb5=Kannst 2+1:Cb5=du
+V c23 128 | 0+1:r 1+1:Gb4=Kannst 2+1:Eb4=du
+V c23b 128 | 0+1:r 1+1:Gb4=Kannst 2+1:Eb4=du
+B1 128 | 0+1:r 1+1:Eb2 2+1:Gb2
+S1 128 | 0+.5:r .5+2.5%:Eb3,/Gb3,Cb4,Eb4,Gb4
+T1 128 | 0+3:Cb3
+U1 128 | 0+3:Cb5,Eb5,Ab5
+# bar 129
+V g11 129 | 0+3:Ab5=~
+V g12 129 | 0+3:Ab5=~
+V g13 129 | 0+3:Ab5=~
+V g21 129 | 0+3:Ab5=~
+V g22 129 | 0+3:Eb5=~
+V g23 129 | 0+3:Cb5=~
+V c11 129 | 0+2:Eb5=uns 2+1:Cb5=nicht
+V c12 129 | 0+2:Cb5=uns 2+1:Gb4=nicht
+V c12b 129 | 0+2:Cb5=uns 2+1:Gb4=nicht
+V c13 129 | 0+2:Gb4=uns 2+1:Eb4=nicht
+V c21 129 | 0+2:Cb5=uns 2+1:Eb5=nicht
+V c21b 129 | 0+2:Cb5=uns 2+1:Eb5=nicht
+V c22 129 | 0+2:Gb4=uns 2+1:Cb5=nicht
+V c22b 129 | 0+2:Gb4=uns 2+1:Cb5=nicht
+V c23 129 | 0+2:Eb4=uns 2+1:Gb4=nicht
+V c23b 129 | 0+2:Eb4=uns 2+1:Gb4=nicht
+D1 129 | 0+3:~Gb4,Cb5,Eb5,Ab5
+S1 129 | 0+1:Cb3 1+1:Eb3 2+1:Gb3
+T1 129 | 0+3:~Cb3,Eb3,Gb3,Cb4
+U1 129 | 0+3%:Cb5,Eb5,Cb6,Eb6,Bb6,Ab6
+# bar 130
+V g11 130 | 0+1:Gb5=nen, 1+2:r
+V g12 130 | 0+1:Gb5=nen, 1+2:r
+V g13 130 | 0+1:Gb5=nen, 1+2:r
+V g21 130 | 0+1:Gb5=nen, 1+2:r
+V g22 130 | 0+1:Eb5=nen, 1+2:r
+V g23 130 | 0+1:Cb5=nen, 1+2:r
+V c11 130 | 0+1:Gb5=lie- 1+1:Cb5=ben 2+1:Eb5=und
+V c12 130 | 0+1:Eb5=lie- 1+1:Gb4=ben 2+1:Cb5=und
+V c12b 130 | 0+1:Eb5=lie- 1+1:Gb4=ben 2+1:Cb5=und
+V c13 130 | 0+1:Cb5=lie- 1+1:Eb4=ben 2+1:Gb4=und
+V c21 130 | 0+1:Gb4=lie- 1+1:Cb5=ben 2+1:Eb5=und
+V c21b 130 | 0+1:Gb4=lie- 1+1:Cb5=ben 2+1:Eb5=und
+V c22 130 | 0+1:Eb4=lie- 1+1:Gb4=ben 2+1:Cb5=und
+V c22b 130 | 0+1:Eb4=lie- 1+1:Gb4=ben 2+1:Cb5=und
+V c23 130 | 0+1:Cb4=lie- 1+1:Eb4=ben 2+1:Gb4=und
+V c23b 130 | 0+1:Cb4=lie- 1+1:Eb4=ben 2+1:Gb4=und
+D1 130 | 0+2:Gb5
+S1 130 | 0+1:r 1+2%:Gb4,Eb4,Cb4,Gb3
+T1 130 | 0+3:~Cb3,Eb3,Gb3,Cb4
+U1 130 | 0+3%:Gb6,Eb6,Eb5&Cb6,Cb5&Gb5,Eb5,Gb4
+# bar 131
+V g11 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V g12 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V g13 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V g21 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V g22 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V g23 131 | 0+2:Eb5=wir 2+.5:Eb5=~ 2.5+1/6:Eb5=_ 8/3+1/6:Fb5=_ 17/6+1/6:Eb5=_
+V c11 131 | 0+1:Eb5=min- 1+1:Gb4=nen, 2+1:Cb5=wir
+V c12 131 | 0+1:Cb5=min- 1+1:Eb4=nen, 2+1:Gb4=wir
+V c12b 131 | 0+1:Cb5=min- 1+1:Eb4=nen, 2+1:Gb4=wir
+V c13 131 | 0+1:Gb4=min- 1+1:Cb4=nen, 2+1:Eb4=wir
+V c21 131 | 0+1:Eb5=min- 1+1:Gb4=nen, 2+1:Cb5=wir
+V c21b 131 | 0+1:Eb5=min- 1+1:Gb4=nen, 2+1:Cb5=wir
+V c22 131 | 0+1:Cb5=min- 1+1:Eb4=nen, 2+1:Gb4=wir
+V c22b 131 | 0+1:Cb5=min- 1+1:Eb4=nen, 2+1:Gb4=wir
+V c23 131 | 0+1:Gb4=min- 1+1:Cb4=nen, 2+1:Eb4=wir
+V c23b 131 | 0+1:Gb4=min- 1+1:Cb4=nen, 2+1:Eb4=wir
+D1 131 | 0+1:~Gb4 1+1:Eb4 2+1:Gb4
+S1 131 | 0+1:~Gb3 1+1:Gb3 2+1:Cb4
+T1 131 | 0+2:Cb3
+U1 131 | 0+2:Eb5 2+.5:~Eb5 2.5+.5%:Eb5,Fb5,Eb5
+# bar 132
+V g11 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V g12 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V g13 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V g21 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V g22 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V g23 132 | 0+2:D5=wel- 2+.5:D5=~ 2.5+1/6:D5=_ 8/3+1/6:Eb5=_ 17/6+1/6:D5=_
+V c11 132 | 0+3:Ab4=wel-
+V c12 132 | 0+3:Ab4=wel-
+V c12b 132 | 0+3:F4=wel-
+V c13 132 | 0+3:F4=wel-
+V c21 132 | 0+3:Ab4=wel-
+V c21b 132 | 0+3:Ab4=wel-
+V c22 132 | 0+3:Ab4=wel-
+V c22b 132 | 0+3:F4=wel-
+V c23 132 | 0+3:F4=wel-
+V c23b 132 | 0+3:F4=wel-
+D1 132 | 0+3:F4
+S1 132 | 0+1:Ab3 1+1:G3 2+1:Ab3
+T1 132 | 0+3:C3
+U1 132 | 0+2:D5 2+.5:~D5 2.5+.5%:D5,Eb5,D5
+# bar 133
+V g11 133 | 0+2:Db5=ken 2+1:Gb4=und
+V g12 133 | 0+2:Db5=ken 2+1:Gb4=und
+V g13 133 | 0+2:Db5=ken 2+1:Gb4=und
+V g21 133 | 0+2:Db5=ken 2+1:Gb4=und
+V g22 133 | 0+2:Db5=ken 2+1:Gb4=und
+V g23 133 | 0+2:Db5=ken 2+1:Gb4=und
+V c11 133 | 0+1:A4=_ 1+1:Bb4=ken 2+1:Gb4=und
+V c12 133 | 0+1:A4=_ 1+1:Bb4=ken 2+1:Gb4=und
+V c12b 133 | 0+2:Gb4=ken 2+1:Gb4=und
+V c13 133 | 0+2:Gb4=ken 2+1:Gb4=und
+V c21 133 | 0+1:A4=_ 1+1:Bb4=ken 2+1:Gb4=und
+V c21b 133 | 0+1:A4=_ 1+1:Bb4=ken 2+1:Gb4=und
+V c22 133 | 0+1:A4=_ 1+1:Bb4=ken 2+1:Gb4=und
+V c22b 133 | 0+2:Gb4=ken 2+1:Gb4=und
+V c23 133 | 0+2:Gb4=ken 2+1:Gb4=und
+V c23b 133 | 0+2:Gb4=ken 2+1:Gb4=und
+D1 133 | 0+2:Gb4
+S1 133 | 0+1:A3 1+1:Bb3 2+1:Db4
+T1 133 | 0+3:Db3
+U1 133 | 0+2:Db5 2+1:Bb3,Gb4
+# bar 134
+V g11 134 | 0+3:Bb4=ster-
+V g12 134 | 0+3:Bb4=ster-
+V g13 134 | 0+3:Bb4=ster-
+V g21 134 | 0+3:Bb4=ster-
+V g22 134 | 0+3:Bb4=ster-
+V g23 134 | 0+3:Bb4=ster-
+V c11 134 | 0+3:Bb4=ster-
+V c12 134 | 0+3:Bb4=ster-
+V c12b 134 | 0+3:Bb4=ster-
+V c13 134 | 0+3:Bb4=ster-
+V c21 134 | 0+3:Bb4=ster-
+V c21b 134 | 0+3:Bb4=ster-
+V c22 134 | 0+3:Bb4=ster-
+V c22b 134 | 0+3:Bb4=ster-
+V c23 134 | 0+3:Bb4=ster-
+V c23b 134 | 0+3:Bb4=ster-
+D1 134 | 0+3:Cb4,E4
+T1 134 | 0+3:~Db3
+U1 134 | 0+3:Bb4
+# bar 135
+V g11 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V g12 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V g13 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V g21 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V g22 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V g23 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c11 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c12 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c12b 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c13 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c21 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c21b 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c22 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c22b 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c23 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+V c23b 135 | 0+1:Bb4=~ 1+1:Ab4=ben 2+.5:r 2.5+.5:Db5=da-
+D1 135 | 0+2:^Cb4,F4
+T1 135 | 0+2:~Db3 2+1:r
+U1 135 | 0+1:~Bb4 1+1:Ab4 2+1:r
+# bar 136
+V g11 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V g12 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V g13 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V g21 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V g22 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V g23 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c11 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c12 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c12b 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c13 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c21 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c21b 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c22 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c22b 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c23 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+V c23b 136 | 0+1:Db5=hin- 1+1:Gb4=nen. 2+1:r
+D1 136 | 0+3:Bb4,Db5
+S1 136 | 0+1%:Eb2,Bb2,Eb3 1+1%:Gb3,Bb3,Db4 2+1%:Gb4,/Bb4,Db5
+T1 136 | 0+3:Eb2
+U1 136 | 0+3:Gb5
+# bar 137
+V g11 137 | 0+3:r
+V g12 137 | 0+3:r
+V g13 137 | 0+3:r
+V g21 137 | 0+3:r
+V g22 137 | 0+3:r
+V g23 137 | 0+3:r
+V c11 137 | 0+3:r
+V c12 137 | 0+3:r
+V c12b 137 | 0+3:r
+V c13 137 | 0+3:r
+V c21 137 | 0+3:r
+V c21b 137 | 0+3:r
+V c22 137 | 0+3:r
+V c22b 137 | 0+3:r
+V c23 137 | 0+3:r
+V c23b 137 | 0+3:r
+D1 137 | 0+3:~Bb4,Db5
+S1 137 | 0+3*12:Bb3&Db4,Gb4
+T1 137 | 0+3:~Eb2
+U1 137 | 0+2:Gb5 2+.5:~Gb5 2.5+.5%:Gb5,Ab5,Gb5
+# bar 138
+V g11 138 | 0+3:r
+V g12 138 | 0+3:r
+V g13 138 | 0+3:r
+V g21 138 | 0+3:r
+V g22 138 | 0+3:r
+V g23 138 | 0+3:r
+V c11 138 | 0+3:r
+V c12 138 | 0+3:r
+V c12b 138 | 0+3:r
+V c13 138 | 0+3:r
+V c21 138 | 0+3:r
+V c21b 138 | 0+3:r
+V c22 138 | 0+3:r
+V c22b 138 | 0+3:r
+V c23 138 | 0+3:r
+V c23b 138 | 0+3:r
+D1 138 | 0+2:C5 2+1:Db5
+I1 138 | 0+3:A4
+S1 138 | 0+2*8:A3,C4 2+1*4:A3,Db4
+T1 138 | 0+3:Eb3
+U1 138 | 0+2:F5 2+.5:~F5 2.5+.5%:F5,G5,F5
+# bar 139
+V g11 139 | 0+3:r
+V g12 139 | 0+3:r
+V g13 139 | 0+3:r
+V g21 139 | 0+3:r
+V g22 139 | 0+3:r
+V g23 139 | 0+3:r
+V c11 139 | 0+3:r
+V c12 139 | 0+3:r
+V c12b 139 | 0+3:r
+V c13 139 | 0+3:r
+V c21 139 | 0+3:r
+V c21b 139 | 0+3:r
+V c22 139 | 0+3:r
+V c22b 139 | 0+3:r
+V c23 139 | 0+3:r
+V c23b 139 | 0+3:r
+D1 139 | 0+3:G#4,D5
+S1 139 | 0+3*12:E3&B3,D4
+U1 139 | 0+2:E5 2+.5:~E5 2.5+.5%:D#5,E5,F#5
