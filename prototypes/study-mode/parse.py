@@ -167,7 +167,7 @@ def marks(bars,cells,problems=problems):
     parts=sorted({k[0] for k in cells}); out=dict(slurs=[],tempo=[],words=[],fermatas=[],clefs=[])
     def spot(p,h,b,x,which='n'):
         """nearest note (or rest) of the line in bar b to beat x (0 = first beat): (div, beat)"""
-        c=[(hh,e[1]*cells[p,hh,b][1]) for hh in('','a','b') if (p,hh,b) in cells and (not h or hh in(h,'')) for e in cells[p,hh,b][0] if e[0] in which]
+        c=[(hh,e[1]*cells[p,hh,b][1]) for hh in('','a','b','c','d') if (p,hh,b) in cells and (not h or hh in(h,'')) for e in cells[p,hh,b][0] if e[0] in which]
         if not c: return None
         if x in('first','last'): t=(min if x=='first' else max)(c,key=lambda q:q[1])[1]; return next(q for q in c if q[1]==t)
         q=min(c,key=lambda q:abs(q[1]-x)); return q if abs(q[1]-x)<=F(1,3) else None
