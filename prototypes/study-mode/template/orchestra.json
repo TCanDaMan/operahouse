@@ -21,7 +21,7 @@
  "phrase": {
   "about": "phrase.py; Tyler, 2026-12-31: a breath exhaling, not loud sound made soft; model = prelude bars 99-102. step/steep: a fall of this many dB at more than this many dB a second is drawn in; draw_in: seconds it starts sooner (and .7 of that later) for an 8 dB fall; lean: dB toward the top of a slur; exhale: dB for the last sound before a rest, more for longer ones; last_chord: dB and seconds for the very last chord of a piece, which sinks into the hall; round: how much of the rounder tone is mixed in when 12 dB softer",
   "marking_db": [[0.12, -61], [0.22, -54], [0.36, -46], [0.48, -42], [0.6, -39], [0.76, -35], [0.92, -33]],
-  "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
+  "downbeat": 0.8, "accent_breath": 1.5, "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
   "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
   "drums": ["timp", "drum", "bell"], "roll_out": 9, "no_lean": ["cb"]
  },
@@ -300,7 +300,7 @@
    "name": "Basses",
    "sound": "blend",
    "patches": {
-    "now": "Studio Basses",
+    "now": "Studio Double Basses",
     "section": "Basses"
    },
    "players": 1,

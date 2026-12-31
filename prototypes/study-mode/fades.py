@@ -24,15 +24,16 @@ def brassy(y,p):
     if not f.any(): return y
     w=np.hanning(2*r+1); f=np.convolve(f,w/w.sum(),'same').astype(np.float32)[:,None]; return y*(1-f)+Z.lowpass(y,A['tone']).astype(np.float32)*f
 def bar(t): return next(b for b in range(M.LAST,0,-1) if M.at(b)<=t+.05)
-def stepped(p,a,z,d,e):
-    """True where the marking stays loud and only falls near the end; a printed hairpin was already played as one"""
-    q=float(np.interp(a+.62*(z-a),M._s,M._q)); k=next((k for k in((p,''),(p,'1')) if k in M.B.curves),None) or next(k for k in M.B.curves if k[0]==p)
-    return M.B.level(k,M.B.F(q).limit_denominator(960))>d-.25*(d-e)
+def step(p,a,z,d,e):
+    """when the marking drops from loud to soft inside the note, in seconds; None where the print has a hairpin, which was already played as one"""
+    k=next((k for k in((p,''),(p,'1')) if k in M.B.curves),None) or next(k for k in M.B.curves if k[0]==p); t=np.linspace(a,z-.02,400)
+    L=np.array([M.B.level(k,float(np.interp(x,M._s,M._q))) for x in t]); hi=t[L>=d-.05*(d-e)][-1]; lo=t[L<=e+.05*(d-e)]
+    return hi if len(lo) and lo[0]-hi<.3 and hi>a+.5*(z-a) else None
 def held(p):
     """notes that go from loud to soft without a hairpin and are followed by a rest"""
     ns=sorted(set(q[:5]+(tuple(q[5]),) for q in K.notes(p)))
     for a,z,m,d,e,k in ns:
-        if d-e>=T['drop'] and z-a>=T['at_least'] and 'trem' not in k and not any(z-.05<=q[0]<z+.3 for q in ns) and stepped(p,a,z,d,e): yield a,z,d,e,k
+        if d-e>=T['drop'] and z-a>=T['at_least'] and 'trem' not in k and not any(z-.05<=q[0]<z+.3 for q in ns) and step(p,a,z,d,e) is not None: yield a,z,d,e,k
 def carried(x,c):
     """the held tone from before sample c, laid end to end with long crossfades, in place of what came after c"""
     n=len(x); f=int(.5*SR); src=x[max(int(.3*n),c-int(1.6*SR)):c].copy()
@@ -43,7 +44,7 @@ def fades(y,p):
     y=brassy(y,p); ns=list(K.notes(p)); tone=M.fam(p) in T['carry_tone']
     for a,z,d,e,k in dict.fromkeys(held(p)):
         i=int(a*SR); n=int(z*SR)-i; x=y[i:i+n].copy(); roll='tr' in k; t=np.arange(n)/SR; u=t/(z-a); H=T['hold']
-        if tone and not roll: x=carried(x,int(T['cut']*n))
+        if tone and not roll: x=carried(x,int(min(T['cut']*(z-a),step(p,a,z,d,e)-a-.06)*SR))   # copy only what was played before the drop
         L=level(x,T['even_over']); ref=np.median(L[int(.12*len(L)):int((H+.15)*len(L))]); v=np.clip((u-H)/(1-H),0,1)
         want=-T['per_mark']*(d-e)*v**1.25                                                    # an even dying away, a little slower to begin
         now=np.clip(np.interp(t,(np.arange(len(L))+.5)/100,L)-ref,-14,9); g=np.clip((u-H*.4)/(H*.6),0,1)*(want-now)

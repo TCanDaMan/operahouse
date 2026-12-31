@@ -24,14 +24,32 @@ def drums(p,ns):
     g=np.zeros(K.N); held={(a,z) for a,z,*_ in F.held(p)}
     for r in runs(ns):
         a,z=max((n[0] for n in r if 'tr' in n[5]),default=None),r[-1][1]
-        if a is None or z-a<2 or r[-1][4]>.7 or (a,z) in held or r[-1][4]>r[-1][3]+.02: continue
+        if a is None or z-a<2 or r[-1][4]>.7 or (a,z) in held or abs(r[-1][4]-r[-1][3])>.02: continue       # a printed hairpin on the roll was already played
         i,j=int(a*HZ),min(K.N,int(z*HZ)); x=np.linspace(0,1,j-i); g[i:j]=-T['roll_out']*np.clip((x-.35)/.65,0,1)**1.3; k=min(K.N,j+3*HZ); g[j:k]=-T['roll_out']*np.linspace(1,0,k-j)
     return K.smooth(g,.16)
+_bars=None
+def onbeat(t):
+    """a note that starts on a bar line: a long one there carries the weight of its phrase, even under a higher upbeat"""
+    global _bars
+    if _bars is None: _bars=np.array([M.at(b) for b in range(1,M.LAST+2)])
+    return abs(_bars-t).min()<.07
+_last=None
+def together():
+    """the very last chord sinks from the moment its last player joins, so that everybody breathes out at once"""
+    global _last
+    if _last is None:
+        e=M.at(M.LAST+1); _last=min([z-a for l in K.D['lines'] for a,z,*_ in K.notes(l['id']) if z>e-1.5 and z-a>1],default=9)
+    return _last
+def guard(g,keep):
+    """passages Tyler already loves stay exactly as they were; done last, so that no smoothing leaks into them"""
+    x=np.arange(len(g))/HZ
+    for (b0,q0),(b1,q1) in keep: a,z=M.at(b0,q0),M.at(b1,q1); g=g*(1-np.clip(np.minimum((x-a+.8)/.8,(z+.8-x)/.8),0,1))
+    return g
 def gain(p,keep=(),say=False,heard=None,playing=False):
     """heard: the line's real loudness, dB per 1/50 s; the drawn-in falls then follow what was played and not only what was marked.
     playing: the curve is for the players themselves (MIDI, before Logic), so held notes get it too"""
     N=K.N; drawn=[]; g=np.zeros(N); fam=M.fam(p)
-    if fam in T['drums']: return drums(p,ns:=sorted(K.notes(p),key=lambda n:n[:3])) if not playing else None
+    if fam in T['drums']: return guard(drums(p,sorted(K.notes(p),key=lambda n:n[:3])),keep) if not playing else None
     ns=sorted(K.notes(p),key=lambda n:n[:3])
     if not ns: return None
     k=key(p); slurs=sorted({(sec(B.t0[m['bar']]+m['beat']),sec(B.t0[m['toBar']]+m['toBeat'])) for m in B.MARKS['slurs'] if m['part']==p}); marks=B.curves[k]
@@ -41,7 +59,7 @@ def gain(p,keep=(),say=False,heard=None,playing=False):
         if j-i<HZ*.6: continue
         q=np.interp(t,M._s,M._q); L=np.array([db(B.level(k,float(x))) for x in q]); L[:3]=L[3]; D=L.copy()
         # draw in: every quick fall
-        c=0
+        c=0; sunk=False
         while c<len(L)-1:
             if L[c+1]>=L[c]-1e-6: c+=1; continue
             e=c+1
@@ -56,6 +74,7 @@ def gain(p,keep=(),say=False,heard=None,playing=False):
                 while up2<len(L)-1 and L[up2+1]<=L[up2]+1e-6: up2+=1
                 after=max(0,min(after,(up2-e)/HZ*.8));
                 on=[n for n in r if n[0]<=t[e]+.1 and n[1]>=z-.05]; final=bool(on) and up2>=len(L)-3 and 1<z-t[e]<9
+                sunk|=final
                 if final: after=(z-t[e])*.95                                     # the soft place is the last note: sink all through it
                 s0,s1=max(0,c-int(before*HZ)),min(len(L)-1,e+int(after*HZ))
                 D[s0:s1+1]=np.minimum(L[s0],L[s0]+(L[s1]-L[s0])*ease(np.linspace(0,1,s1-s0+1)))
@@ -75,18 +94,17 @@ def gain(p,keep=(),say=False,heard=None,playing=False):
             for s,u in slurs:
                 x=[n for n in r if s-.05<=n[0]<=u+.05]
                 if len({n[2] for n in x})<3 or len({round(n[0],2) for n in x})<len(x) or u-s<2: continue
-                w=[(db(n[3])/6+(n[2]-min(m[2] for m in x))/5+min(1,(n[1]-n[0])/2)*.6,n[0]) for n in x]; top=max(w)[1]; v=np.array([s,max(s+.1,top),max(top+.2,x[-1][1])]); m=(t>=s)&(t<=x[-1][1]); h[m]+=np.interp(t[m],v,[-T['lean'],T['lean']*.6,-T['lean']])
+                w=[(db(n[3])/6+(n[2]-min(m[2] for m in x))/5+min(1,(n[1]-n[0])/2)*.6+(T['downbeat'] if onbeat(n[0]) and n[1]-n[0]>.9 else 0),n[0]) for n in x]; top=max(w)[1]; v=np.array([s,max(s+.1,top),max(top+.2,x[-1][1])]); m=(t>=s)&(t<=x[-1][1]); h[m]+=np.interp(t[m],v,[-T['lean'],T['lean']*.6,-T['lean']])
         # exhale before a rest
         n=max(r,key=lambda n:(round(n[1],1),n[1]-n[0])); d=n[1]-n[0]; w=max(d*.75,min(1.3,(z-a)*.4)); fell=db(n[3])-db(n[4]); drop=db(max(m[3] for m in r))-db(n[4])
-        if d>=T['short'] and '^' not in n[5] and (playing or (n[0],n[1]) not in held) and n[4]<=n[3]+.02:
-            end=z>M.at(M.LAST+1)-1.5; w=d*.9 if end else w; depth=T['last_chord'][0] if end else min(T['exhale_most'],T['exhale']*(1.2+.9*w)); depth*=1 if n[4]<.7 else .6; depth-=min(depth*.6,fell*.4); h+=-depth*np.clip((t-(z-w))/w,0,1)**1.4
+        if d>=T['short'] and ('^' not in n[5] or d>=T['accent_breath']) and (playing or (n[0],n[1]) not in held) and n[4]<=n[3]+.02:
+            end=z>M.at(M.LAST+1)-1.5; w=min(d*.9,together()) if end else w; depth=T['last_chord'][0] if end else min(T['exhale_most'],T['exhale']*(1.2+.9*w)); depth*=1 if n[4]<.7 else .6; depth-=min(depth*.6,fell*.4); depth*=.5 if sunk and not end else 1; h+=-depth*np.clip((t-(z-w))/w,0,1)**1.4
+            # (a last note that already sinks from its first moment gets only half of this)
             h+=20*np.log10(np.maximum(.12,np.sin(np.clip((z+.02-t)/(T['last_chord'][1] if end else T['last_taper']),0,1)*np.pi/2)))
         g[i:j]=h; g[j:min(N,j+int(.25*HZ))]=h[-1]
     for a,z in () if playing else held:
         g[int((a-.02)*HZ):int((z+.1)*HZ)]=0
-    for (b0,q0),(b1,q1) in keep:                                                       # passages Tyler already loves
-        x=np.arange(N)/HZ; a,z=M.at(b0,q0),M.at(b1,q1); g*=1-np.clip(np.minimum((x-a+.8)/.8,(z+.8-x)/.8),0,1)
-    return K.smooth(g,.16)
+    return guard(K.smooth(g,.16),keep)
 def undb(x): return np.interp(x,*np.array(T['marking_db'],float).T[::-1])
 def player(p):
     """for perform.py: loudness 0..1 at a score time -> the same, bent by the phrase"""
