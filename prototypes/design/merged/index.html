@@ -275,6 +275,7 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .fwho h2{font-size:30px}.fwho .tabs button{padding:0 14px}
 .fstage{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px var(--hair)}
 #fcv{display:block;width:100%;height:clamp(300px,calc(100dvh - 416px),760px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#fcv:active{cursor:grabbing}#fcv:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.fgrip{--p:1;position:absolute;right:8px;top:50%;width:40px;height:156px;margin-top:-65px;border-radius:20px;background:#fffdf6e8;box-shadow:0 1px 5px #182e2b40;touch-action:none;cursor:ns-resize;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:9px 0}.fgrip[hidden]{display:none}.fgrip svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.8;position:relative;z-index:1;pointer-events:none}.fgrip i{position:absolute;left:3px;right:3px;height:34px;top:calc(3px + var(--p)*116px);border-radius:17px;box-shadow:inset 0 0 0 2.5px var(--red);pointer-events:none}.fgrip:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .fcaprow{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:46px}.fzoom{display:flex;gap:6px;flex:none}.fzoom .circle{width:44px;height:44px;background:#fffdf6;color:var(--ink);box-shadow:0 1px 5px #182e2b40;font-size:14px;font-weight:700}
 .pill.all{white-space:nowrap;flex:none}.fcap{margin:0;max-height:60px;overflow:hidden;font-size:15px;line-height:20px;color:var(--dim)}.fcap i{color:var(--ink)}
 .fmap.strip{height:48px;border-radius:10px;touch-action:none}.strip b{position:absolute;top:0;bottom:0;border-radius:7px;box-shadow:0 0 0 2px var(--ink),0 0 0 999px #fbf8f088;min-width:6px;pointer-events:none}
@@ -468,16 +469,31 @@ function illustrate(canvas){
    for(let i=0;i<10;i++)box(-50+rand()*70,37+rand()*14,rand()*55,1.6,cream)
   }
   if(n===2){
-   c.rotate(-.48);c.translate(0,6);c.scale(.93,.91)
-   c.lineCap='round'
-   for(let [width,col] of [[7,ink],[3,'#e79139'],[1,cream]]){
-    draw('M65 12H-51a13 13 0 0 1 0 -26H74M2 -14v26M-29 12H-50C-101 12 -101 -34 -54 -34H-38',col,width)
-   }
-   draw('M-45 -37Q20 -36 50 -55V-7Q19 -29 -45 -30Z',ink)
-   draw('M-39 -35Q29 -35 47 -48V-17Q15 -31 -39 -31Z','#c97732')
-   draw('M-21 -34Q22 -34 50 -42L50 -35Z',cream)
-   oval(52,-31,8,26,ink);oval(53,-31,5,22,'#542f24')
-   box(73,-20,5,12,ink);box(-28,-14,4,26,ink)
+   // A bass trombone, about 1.45 units to the centimetre: slide in front, bell loop behind the player.
+   c.rotate(-.4);c.translate(2,11)
+   c.lineCap='round';c.lineJoin='round'
+   const brass='#e79139',tube=(d,b=5)=>{for(const [l,col] of [[b,ink],[b-2,brass],[.8,cream]])draw(d,col,l)}
+   // Two valves' worth of extra tubing, wrapped inside the bell loop
+   tube('M-64 2V-3Q-64 -7 -68 -7H-93A5 5 0 0 1 -93 -17H-57Q-52 -17 -52 -12V2',4)
+   tube('M-48 2V-5Q-48 -9 -44 -9H-37Q-33 -9 -33 -5V2',4)
+   // Inner slide tubes, then the wider outer slide with its crook
+   tube('M-26 2H0M-26 15H0',3.6)
+   tube('M-10 2H80A6.5 6.5 0 0 1 80 15H-10',5.4)
+   // Slide receiver back through the valves, round the tuning slide, into the bell
+   tube('M-24 2H-76A13.5 13.5 0 0 1 -76 -25H-40',5.4)
+   draw('M-46 -28.2C-22 -29 -4 -31 8 -45V-5C-4 -19 -22 -21 -46 -21.8Z',ink)
+   draw('M-46 -26.8C-20 -27.6 -4 -30 6.5 -41V-9C-4 -20 -20 -22.4 -46 -23.2Z',brass)
+   draw('M-44 -26C-20 -26.6 -5 -29 5.5 -37.5C-3 -27 -20 -25.2 -44 -25Z',cream)
+   oval(8,-25,4.6,20.5,ink);oval(8.7,-25,2.9,17.6,'#542f24')
+   // Tuning slide ferrules, braces, receiver
+   for(const [x,y] of [[-73,2],[-73,-25],[-27,2],[-27,15],[-10,2],[-10,15],[76,2],[76,15]])box(x-2,y-3.6,4,7.2,ink)
+   for(const [x,y,a] of [[-23,2,13],[-6,2,13],[-29,-23,25],[-79,-25,27]])box(x-1.2,y,2.4,a,ink)
+   // Rotary valves
+   for(const x of [-58,-40]){oval(x,2,7.6,7.6,ink);oval(x,2,5.6,5.6,brass);oval(x,2,2.2,2.2,ink);box(x-.7,-3,1.4,5,ink)}
+   draw('M-61 9L-66 16M-55 9L-59 17',ink,1.8)
+   // Mouthpiece, and the water key at the crook
+   draw('M-27 12.6L-38 13.4Q-41 9.6 -48 9.6V20.4Q-41 20.4 -38 16.6L-27 17.4Z',ink);draw('M-29 14.5L-38 14.8Q-41 12 -46 11.6',cream,1)
+   draw('M78 19L70 21',ink,2)
   }
   if(n===3){
    c.translate(0,-3)
