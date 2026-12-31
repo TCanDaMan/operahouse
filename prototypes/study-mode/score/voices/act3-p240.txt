@@ -36,7 +36,7 @@ U1 6 | 0+2:^Gb4 2+2:F4
 D1 6 | 0+4:Ab3,D4
 I1 6 | 2+1:r 3+1:B3
 S1 6 | 0+0.5:Bb1,Bb2 0.5+0.5:Ab1,Ab2 1+0.75:Gb1,Gb2 1.75+0.25:Ab1,Ab2 2+0.5:Bb1,Bb2 2.5+0.5:Ab1,Ab2 3+0.75:Gb1,Gb2 3.75+0.25:F1,F2
-# ? bars 7-10 G1: the bell staff has no "8" below it; it starts at bar 11. Entered an octave down like the bars around them.
+# bars 7-10 G1: the bell staff has no "8" below it; it starts at bar 11. Entered an octave down like the bars around them. FULL SCORE p. 339: the bells are written at the same pitch here as everywhere else, with no octave sign at all, so they sound the same octave throughout; as entered
 U1 7 | 0+2:E3,G3,Bb3,Db4,E4 2+.5:~E3,G3,Bb3,Db4,E4 2.5+.5:r 3+1:Bb3,Bb4
 S1 7 | 0+0.5:Fb1,Fb2 0.5+0.5:Eb1,Eb2 1+0.75:Db1,Db2 1.75+0.25:Eb1,Eb2 2+0.5:Fb1,Fb2 2.5+0.5:Eb1,Eb2 3+0.75:Db1,Db2 3.75+0.25:Eb1,Eb2
 G1 7 | 0+2:E1
@@ -389,14 +389,14 @@ U1 82 | 0+1:G4,C5
 I1 82 | 0+1.5:Bb3 1.5+.5:C4 2+.5:Eb4 2.5+1:Db4 3.5+.5:C4
 D1 82 | 1+1:Gb3 2+1:F3,Bb3 3+1:E3,G3
 S1 82 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:Bb1,Bb2
-# ? bars 82-91 G1: no "8va bassa" under the bells, so the pitches are entered as printed; the sign comes at bar 92, just after the first note
-G1 82 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+# bars 82-91 G1: no "8va bassa" under the bells, so the pitches are entered as printed; the sign comes at bar 92, just after the first note. FULL SCORE p. 348: the bells are written at the same pitch as in bars 7-22 and 92 on; the vocal score only forgot the sign. Put an octave down
+G1 82 | 0+1:E1 1+1:C2 2+1:G1 3+1:r
 V t1 83 | 0+1.5:Bb3=Ach, 1.5+.5:C4=zum 2+.5:Eb4=letz- 2.5+1:Db4=_ 3.5+.5:C4=ten
 V b2 83 | 0+1:r 1+1:Gb3=Du 2+1:F3=Hü- 3+.5:E3=ter 3.5+.5:E3=des
 U1 83 | 0+1.5:Bb4 1.5+.5:C5 2+.5:Eb5 2.5+1:Db5 3.5+.5:C5
 D1 83 | 0+1:C4,G4 1+1:Gb4 2+1:F4,Bb4 3+1:E4,G4
 S1 83 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:Bb1,Bb2
-G1 83 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+G1 83 | 0+1:E1 1+1:C2 2+1:G1 3+1:r
 V t1 84 | 0+1:C4=Mal! 1+.5:C4=~ 1.5+2.5:r
 V b1 84 | 0+1:r 1+2:Bb3=We- 3+1:E3=he!
 V t2 84 | 0+1.5:Bb3=Ach, 1.5+.5:C4=zum 2+.5:Eb4=letz- 2.5+1:Db4=_ 3.5+.5:C4=ten
@@ -405,7 +405,7 @@ U1 84 | 0+1:G4,C5
 I1 84 | 0+1.5:Bb3 1.5+.5:C4 2+.5:Eb4 2.5+1:Db4 3.5+.5:C4
 D1 84 | 1+1:Gb3 2+1:F3,Bb3 3+1:E3,G3
 S1 84 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:Bb1,Bb2
-G1 84 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+G1 84 | 0+1:E1 1+1:C2 2+1:G1 3+1:r
 K 85 0
 V t1 85 | 0+1.5:C#4=Weh'! 1.5+.5:D4=Zum 2+.5:F4=letz- 2.5+1:E4=_ 3.5+.5:D#4=ten
 V b1 85 | 0+1:r 1+1:Gb3=Du 2+1:F3=Hü- 3+.5:F#3=ter 3.5+.5:F#3=des
@@ -415,7 +415,7 @@ U1 85 | 0+1.5:C#4 1.5+.5:D4 2+.5:F4 2.5+1:E4 3.5+.5:D#4
 D1 85 | 0+2:Bb3
 S1 85 | 0+1:G3 1+1:F#3 2+1:F3,B3 3+1:F#3,C4
 T1 85 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:A1,A2
-G1 85 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 85 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 S 245 1 86 91
 V t1 86 | 0+1:E4=Mal 1+.5:E4=sei 1.5+.5:D#4=des 2+.5:F4=Am- 2.5+1:E4=tes 3.5+.5:D#4=ge-
 V b1 86 | 0+1:G3=Gral's, 1+1:A#3=zum 2+1:B3=letz- 3+1:C4=ten
@@ -424,7 +424,7 @@ V b2 86 | 0+1:G3=mahnt, 1+1:F#3=zum 2+1:F3=letz- 3+1:F#3=ten
 U1 86 | 0+1.5:E4 1.5+.5:D#4 2+.5:F4 2.5+1:E4 3.5+.5:D#4
 S1 86 | 0+1:G3,B3 1+1:F#3,A#3 2+1:F3,B3 3+1:F#3,C4
 T1 86 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:A1,A2
-G1 86 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 86 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 V t1 87 | 0+1.5:E4=mahnt! 1.5+.5:D#4=Zum 2+.5:F4=letz- 2.5+1:E4=_ 3.5+.5:D#4=ten
 V b1 87 | 0+1:B3=Mal 1+.5:F#3=sei 1.5+.5:F#3=des 2+1:F3=Am- 3+.5:F#3=tes 3.5+.5:F#3=ge-
 V t2 87 | 0+1.5:E4=mahnt 1.5+.5:D#4=zum 2+.5:F4=letz- 2.5+1:E4=_ 3.5+.5:D#4=ten
@@ -432,7 +432,7 @@ V b2 87 | 0+1:G3=Mal 1+.5:A#3=sei 1.5+.5:A#3=des 2+1:B3=Am- 3+.5:C4=tes 3.5+.5:C
 U1 87 | 0+1.5:E4 1.5+.5:D#4 2+.5:F4 2.5+1:E4 3.5+.5:D#4
 S1 87 | 0+1:G3,B3 1+1:F#3,A#3 2+1:F3,B3 3+1:F#3,C4
 T1 87 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:A1,A2
-G1 87 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 87 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 V t1 88 | 0+1:E4=Mal! 1+3:r
 V b1 88 | 0+1:G3=mahnt! 1+.5:r 1.5+.5:D#3=Zum 2+.5:F3=letz- 2.5+1:E3=_ 3.5+.5:D#3=ten
 V t2 88 | 0+1:E4=Mal! 1+3:r
@@ -440,23 +440,23 @@ V b2 88 | 0+1:E3=mahnt! 1+3:r
 U1 88 | 0+1.5:E4 1.5+.5:D#4 2+.5:F4 2.5+1:E4 3.5+.5:D#4
 S1 88 | 0+1:G3,B3 1+1:F#3,A#3 2+1:F3,B3 3+1:F#3,C4
 T1 88 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:A1,A2
-G1 88 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 88 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 V b1 89 | 0+1:E3=Mal! 1+.5:E3=~ 1.5+2.5:r
 V b2 89 | 0+1.5:r 1.5+.5:D#3=Zum 2+.5:F3=letz- 2.5+1:E3=_ 3.5+.5:D#3=ten
 U1 89 | 0+1.5:E4 1.5+.5:D#4 2+.5:F4 2.5+1:E4 3.5+.5:D#4
 S1 89 | 0+1:G3,B3 1+1:F#3,A#3 2+1:F3,B3 3+1:F#3,C4
 T1 89 | 0+1:E1,E2 1+1:C2,C3 2+1:G1,G2 3+1:A1,A2
-G1 89 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 89 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 V b2 90 | 0+1:E3=Mal! 1+.5:E3=~ 1.5+2.5:r
 U1 90 | 0+3:E4 3+.5:~E4 3.5+.5:r
 S1 90 | 0+3:E3 3+.5:~E3 3.5+.5:r
 L1 90 | 0+1:G3,B3
 T1 90 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
-G1 90 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 90 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 U1 91 | 0+3:E4 3+.5:~E4 3.5+.5:r
 S1 91 | 0+3:E3 3+.5:~E3 3.5+.5:r
 T1 91 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
-G1 91 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+G1 91 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 S 245 2 92 97
 U1 92 | 0+3:E3,E4 3+1:C4,E4
 S1 92 | 0+1:E1 1+1:r 2+1:r 3+1:F#3
@@ -511,7 +511,7 @@ U1 103 | 0+.5:r .5+1:F3,G3 1.5+.5:^F3,Ab3 2+.5:r 2.5+1:G3 3.5+.5:Ab3
 D1 103 | 0+2:r 2+1:r 3+.75:F3 3.75+.25:D3
 S1 103 | 0+2*16:F2,C3 2+2*16:D2&F2,B2
 U2 104 | 0+2:r 2+.5:r 2.5+1.5%:G#3&G#4,A3&A4,B3&B4,C#4&C#5,D4&D5,E4&E5,F4&F5,G4&G5,G#4&G#5,A4&A5,B4&B5,C#5&C#6
-# ? 104: the G at beat 3.5 has no natural sign in print although G sharp stands earlier in the bar; read as G natural. Compare with the full score.
+# 104: the G at beat 3.5 has no natural sign in print although G sharp stands earlier in the bar; read as G natural. Compare with the full score. FULL SCORE p. 350: G natural, as entered
 U1 104 | 0+.5:r .5+1:G3,G4 1.5+.5:G#3,G#4 2+.5:r 2.5+1:G3,D4,F4,G4 3.5+.5:A3,D4,F4,A4
 D1 104 | 0+.75:D4 .75+.25:E4 1+1.5:D4,F4 2.5+1.5:r
 # bar 104 S1 beat 2: printed as dotted quarters with "12", that is 12 notes in the time of 8
@@ -602,13 +602,13 @@ I1 122 | 0+2:D4 2+2:D#4
 S1 122 | 0+2:F3 2+2:F#3
 T1 122 | 0+2:G2 2+2:F#2
 V amf 123 | 0+1.5:A#3=En- 1.5+.5:A3=_ 2+1.5:G#3=gel 3.5+.5:F#3=sich
-# ? bar 123 U1 beat 4.5: F4 has no sharp in print; the singer and the bass have F sharp, entered as F#4
+# bar 123 U1 beat 4.5: F4 has no sharp in print; the singer and the bass have F sharp, entered as F#4. FULL SCORE p. 352: F sharp, as entered
 U1 123 | 0+1.5:A#4 1.5+.5:A4 2+1.5:G#4 3.5+.5:F#4
 D1 123 | 0+2:G#3,E4 2+2:B#3
 S1 123 | 0+2:B2 2+2:D#3,F#3
 T1 123 | 0+2:E2 2+2:G#2
 V amf 124 | 0+1.5:E3=neig- 1.5+.5:D#3=_ 2+1:D3=ten: 3+1:r
-# ? bar 124 beat 3: one natural stands before the pair D4, B3; read as B natural with D natural meant too, because the singer has D natural
+# bar 124 beat 3: one natural stands before the pair D4, B3; read as B natural with D natural meant too, because the singer has D natural. FULL SCORE p. 352: B natural and D natural, as entered
 U1 124 | 0+1.5:E4 1.5+.5:D#4 2+1.5:D4 3.5+.5:F#4
 D1 124 | 0+2:C#4 2+1:B3 3+.5:A3 3.5+.5:G#3
 S1 124 | 0+2:G3 2+2:F#3
@@ -650,7 +650,7 @@ U1 132 | 0+1.5:^Ab4,C6 1.5+.5:Bb4,Bb5 2+1.5:C5,Ab5 3.5+.5:Bb4,Bb5
 D1 132 | 0+2:F5 2+2:Eb5
 S1 132 | 0+2:F2,C3,Ab3 2+2:Ab2,Eb3,Ab3
 V amf 133 | 0+3:B3=Glanz 3+.5:C#3=den 3.5+.5:C#3=Er-
-# ? bar 133 U1 beat 1: B5 has no natural in print (B flat in the key and in bar 132); the voice and bass have B natural, entered as B5
+# bar 133 U1 beat 1: B5 has no natural in print (B flat in the key and in bar 132); the voice and bass have B natural, entered as B5. FULL SCORE p. 353: B natural, as entered
 U1 133 | 0+1.5:G#4,B5 1.5+.5:A#4,A#5 2+1.5:A5 3.5+.5:G#5
 D1 133 | 0+2:E5 2+2:B4,E#5
 S1 133 | 0+2:E3,B3,E4 2+1:B3,D4 3+.5:C#4 3.5+.5:B3

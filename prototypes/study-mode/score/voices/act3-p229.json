@@ -829,8 +829,8 @@
     "gur"
    ],
    "singers": "Gurnemanz (bass)",
-   "german": "Das dankt dann alle Kreatur, was all' da blüht und bald erstirbt, da sie entsündigte Natur heut' ihren Unschuld'stag erwirbt.",
-   "english": "For this, then, every creature gives thanks, all that blooms there and soon dies, since it, nature cleansed of sin, today gains its day of innocence.",
+   "german": "Das dankt dann alle Kreatur, was all' da blüht und bald erstirbt, da die entsündigte Natur heut' ihren Unschuld'stag erwirbt.",
+   "english": "For this, then, every creature gives thanks, all that blooms there and soon dies, since nature, cleansed of sin, today gains its day of innocence.",
    "words": [
     [
      "Das dankt",
@@ -857,11 +857,7 @@
      "since, because"
     ],
     [
-     "sie",
-     "it, she (as printed in the score)"
-    ],
-    [
-     "entsündigte Natur",
+     "die entsündigte Natur",
      "nature cleansed of sin"
     ],
     [
@@ -1144,7 +1140,7 @@
   },
   "da-sie": {
    "flag": "sung text",
-   "text": "This vocal score clearly prints da sie entsündigte Natur, \"since it, nature cleansed of sin\". Wagner's 1877 poem and Glyn's 1904 vocal score both have da die entsündigte Natur, \"since nature, cleansed of sin\". So sie is probably a misprint here; the full score should settle it. We keep the print for now."
+   "text": "The full score (p. 332), Wagner's 1877 poem and Glyn's 1904 vocal score all have da die entsündigte Natur, \"since nature, cleansed of sin\". Our vocal score prints da sie entsündigte Natur, \"since it, nature cleansed of sin\", which is taken as a misprint."
   },
   "lachen": {
    "flag": "loaded word",

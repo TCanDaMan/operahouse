@@ -20,9 +20,10 @@ Each one changes the meaning. "Ours" is what the draft says now; every other rea
 | Act II, Kundry | harre ich deiner, des Heiland's | I have waited for you, the Saviour | for you, a saviour of my own; the German cannot show which |
 | Act II, Parsifal | Ein And'res ist's | It is another (spring) | It is another thing. The 1877 poem has "Ein andrer", another spring |
 | Act II, Kundry | Er, der einst mein Lachen bestraft | He, who once punished my laughter: Christ, by our note | Klingsor. The text names nobody |
-| Act III, Gurnemanz | baar jeder Gefahr | bare of every danger | The 1877 poem has "bar jeder Wehr", without defence. Perhaps a misprint; also to be checked in the full score |
 | Act III, knights | der in Gottes Hut Gott selbst einst beschirmte | Titurel shielded God | God shielded Titurel (Corder, Glyn) |
 | Act III, last words | Erlösung dem Erlöser | Redemption to the Redeemer | Left open on purpose: who is redeemed? |
+
+Settled by the full score (Schott, about 1910): "bar jeder Wehr", bare of all defence (the vocal score has "baar jeder Gefahr"); "da die entsündigte Natur", since nature, cleansed of sin (vocal score: "da sie").
 
 Two choices of wording for the same expert:
 - **Frevler, Frevlerin**: "evildoer" everywhere. The word means one who commits an outrage against something holy, and English has no exact match.

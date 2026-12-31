@@ -31,7 +31,7 @@ S 251 2 4 7
 V amf 4 | 0+1:r 1+1:C#4=Ihr 2+1:D4=Hel- 3+.5:A3=den: 3.5+.5:r
 A1 4 | 0+4%:\C#2&C#3,/C#4,\E3,/E4,\F##3,/F##4,\G#3,/G#4,\D2&D3,/D4,\F3,/F4,\G#3,/G#4,\A3,/A4
 V amf 5 | 0+1:r 1+2:F#4=töd- 3+.5:C4=tet 3.5+.5:C4=den
-# ? bar 5 A1 beat 3: the first notes of the third group (B3, B4) have no natural in print; read as B natural in the rising half steps A, A sharp, B, C
+# bar 5 A1 beat 3: the first notes of the third group (B3, B4) have no natural in print; read as B natural in the rising half steps A, A sharp, B, C. FULL SCORE p. 359: B natural, printed, as entered
 A1 5 | 0+3%:\D#2&D#3,/D#4,\F#2&F#3,/F#4,\A2&A3,/A4,\A#2&A#3,/A#4,\B2&B3,/B4,\C3&C4,/C5
 U1 5 | 3+1%:D#5,F#5,A4&A5
 S1 5 | 3+1%:D#3,F#3,A3
@@ -296,12 +296,12 @@ S1 60 | 0+2:A2,A3 2+2:D3
 G1 60 | 2+1:G#3 3+.5:A3 3.5+.5:Bb3
 S 254 3 61 65
 V par 61 | 0+1:Bb3=Gra- 1+2:Ab3=_ 3+1:G3=les
-# ? bar 61 U1 beat 2: the half note A4 has no flat in print, but the voice sings A flat with it; entered as A flat
+# ? bar 61 U1 beat 2: the half note A4 has no flat in print, but the voice sings A flat with it; entered as A flat. FULL SCORE p. after 364: page missing from the scan (it stops at printed p. 364), still open
 U1 61 | 0+1:~Bb4 1+2:Ab4 3+1:G4
 D1 61 | 0+1:Eb4 1+1%:~Eb4,D4,Db4 2+1:F4 3+1%:~F4,Eb4,Db4
 S1 61 | 0+1:C4 1+1%:~C4,B3,Bb3 2+1:Db4 3+1%:~Db4,C4,Bb3
 T1 61 | 0+4:Eb3
-# ? bar 62: the voice's E3 (Wel-le) and the right hand's E4 on beat 4 have no flat in print, but bar 63 cancels an E flat and the chord has E flat below; entered as E flat
+# ? bar 62: the voice's E3 (Wel-le) and the right hand's E4 on beat 4 have no flat in print, but bar 63 cancels an E flat and the chord has E flat below; entered as E flat. FULL SCORE p. after 364: page missing from the scan (it stops at printed p. 364), still open
 V par 62 | 0+1:Bb3=Wel- 1+1:Eb3=le. 2+2:r
 U1 62 | 0+1:r 1+2:Bb4 3+1:r
 D1 62 | 0+3:Eb3,C4,Gb4 3+1:Gb3,C4,Eb4
@@ -387,7 +387,7 @@ S 255 5 80 81
 U1 80 | 0+2:D5,G5,B5,D6 2+2%:Gb5,Bb5,Eb6,F5,Ab5,F6,Gb5,Bb5,Gb6,Ab5,C6,Ab6
 D1 80 | 0+2:r 2+2%:Eb5,F5,Gb5,Ab5
 A1 80 | 0+2%:\B2,\D3,\G3,\B3,\D4,\G4,/B4,/D5,/G5,/B5,/D6,/G5
-# ? bar 80 S1 beat 3: the lowest note of the third eighth (B3) has no flat in print after the B natural of beat 1; entered as B flat (G flat major, as in the right hand)
+# ? bar 80 S1 beat 3: the lowest note of the third eighth (B3) has no flat in print after the B natural of beat 1; entered as B flat (G flat major, as in the right hand). FULL SCORE p. after 364: page missing from the scan (it stops at printed p. 364), still open
 S1 80 | 0+2:r 2+2%:Gb3&Eb4,Ab3&F4,Bb3&Db4&Gb4,C4&Ab4
 B1 80 | 0+2:G2 2+2:Eb3
 U1 81 | 0+3.5:Ab5,Db6,F6,Ab6 3.5+.5:r
@@ -587,7 +587,7 @@ V b2 101 | 0+1:Db3=ser! 1+5:r
 V b2b 101 | 0+1:Db3=ser! 1+5:r
 G1 101 | 0+6:~Ab4,Ab5
 U1 101 | 0+6%:C6,Eb5&Gb5,C6,Eb5&Gb5,Bb5,C5&Gb5,Ab5,Db5,Ab5,Bb4,Gb5,Bb4,Gb5,Db5,Gb5,C5,Ab5,C5
-# ? bar 101 D1 beat 4: the half note G4 has no flat of its own (the printed flat stands at the B4 above it, which the key already flattens); entered as G flat like the other G flats of the bar
+# ? bar 101 D1 beat 4: the half note G4 has no flat of its own (the printed flat stands at the B4 above it, which the key already flattens); entered as G flat like the other G flats of the bar. FULL SCORE p. after 364: page missing from the scan (it stops at printed p. 364), still open
 D1 101 | 0+1:C5 1+1:Bb4 2+1:Ab4 3+2:Gb4 5+1:Ab4
 S1 101 | 0+3:Ab3 3+1:C4 4+1:Bb3 5+1:Ab3,Eb4
 B1 101 | 0+6:~Db3
@@ -679,7 +679,7 @@ S1 119 | 0+.75:~Ab3,Db4,F4,Ab4 .75+.25:Bb3,Db4,F4,Bb4 1+1:Bb3,Db4,F4,Bb4 2+.5:~B
 B1 119 | 0+4:Db2,Ab2,Db3
 U1 120 | 0+4:Eb4,Ab4,C5,Eb5
 D1 120 | 0+4%:r,r,Ab6,Eb6,C6,Ab5,Eb5,C5,Ab4,Eb4,C4,Ab3,Eb3,C3,Eb3,Ab3,C4,Eb4,Ab4,C5,Eb5,Ab5,C6,Eb6
-# ? bar 120 beat 2.5, left hand: a treble clef stands before beat 2 and a bass clef before beat 3, but the three notes read in the treble (F5, C5, A flat 4) do not fit the A flat chord and lie above the right hand; read in the bass clef (A flat 3, E flat 3, C3)
+# ? bar 120 beat 2.5, left hand: a treble clef stands before beat 2 and a bass clef before beat 3, but the three notes read in the treble (F5, C5, A flat 4) do not fit the A flat chord and lie above the right hand; read in the bass clef (A flat 3, E flat 3, C3). FULL SCORE p. after 364: page missing from the scan (it stops at printed p. 364), still open
 S1 120 | 0+4%:Ab1,Eb2,Ab2,C3,Eb3,Ab3,C4,Eb4,C4,Ab3,Eb3,C3,Ab2,Eb2,Ab1,Eb2,Ab2,C3,Eb3,Ab3,C4,Eb4,Ab4,C5
 B1 120 | 0+4:Ab1
 S 261 6 121 122
