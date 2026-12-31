@@ -49,7 +49,7 @@ bn1@11 | !p c#4/2 a3/2 | b3/4~ b3/8 r8 r2
 bn2@11 | !p a3/2 f#3/2 | e3/4~ e3/8 r8 r2
 bn3@11 | !p a3/2 f#3/2 | e3/4~ e3/8 r8 r2
 hn1 in F@14 | db5/2. c5/4~ | c5/4 cb5/2~ cb5/8 bb4/8 | ab4/4~ ab4/8 r8 r2
-tb1@14 | r2 c=4/2 | db4/2. c4/4 | !p db4/4~ db4/8 r8 r2
+tb1@14 | r2 c=4/2 | db4/2. c=4/4 | !p db4/4~ db4/8 r8 r2
 tb2@14 | r2 a3/2 | bb3/4. bbb3/8 ab3/8 g=3/8 gb3/4 | !p fb3/4~ fb3/8 r8 r2
 tb3@14 | r2 eb3/2 | db3/2 eb3/2 | -
 tu@14 | r2 f=2/2 | gb2/2 ab2/2 | !p a=2/4~ a2/8 r8 r2

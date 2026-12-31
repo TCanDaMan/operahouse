@@ -1,1 +1,257 @@
-
+slur eh cl2 cl3 bn1 bn2 bn3 | 1:1-1:3
+slur vn1 | 1:1.5-1:2 1:3.5-1:4 7:1-7:3 7:4-8:1 8:2.5-8:2.83 12:2-12:4.5 13:1-13:4 14:1-14:4 31:2-32:1 33:2-34:1 35:2-36:1 37:2-37:4 37:4.5-37:4.875 40:2-40:3 41:4-42:1
+slur cl1 | 7:1-8:1
+slur ob1 ob2 eh hn1 hn2 hn3 hn4 bn1 | 7:1-8:3
+slur cl2 | 7:1-7:4.5 8:1-10:1
+slur cl3 bn2 bn3 | 7:1-7:4.5 8:1-10:1
+slur fl1 fl2 | 8:1-10:1
+slur vn2 | 8:1.5-8:2 8:3.5-8:3.83 12:1-12:4 13:1-13:4.5 31:1-32:4.5 33:1-34:4.5 35:1-35:4.5 36:1-36:4.5 37:1-37:4.5 38:2-38:3 39:1.5-39:2 39:2.5-39:3 40:1-40:2 41:4-42:1
+slur tp1 tp2 tp3 tb1 tb2 tb3 | 10:1-11:1
+slur fl2 ob1 ob2 eh hn1 hn3 bn1 bn2 bn3 | 11:1-12:1
+slur hn1 | 14:1-16:1
+slur tb1 tb2 tu | 14:3-16:1
+slur tb3 | 14:3-15:3
+slur va | 12:1-12:3 13:1-13:3 31:1-32:1 34:1-34:4.5 35:1-35:4.5 36:1-36:4.5 37:1-37:3 38:2-38:3 39:1.5-39:2 39:2.5-39:3 40:1-40:2 41:4-42:1
+slur vc | 12:1-13:4.5 14:1-15:1 16:1-19:1 28:1-29:4.5 30:1-30:2.75 30:3-30:4.67 38:2-38:3 39:1.5-39:2 39:2.5-39:3 40:1-40:2 41:3.75-42:1
+slur vc.a | 37:4.5-37:4.875
+slur cb | 13:3-13:4.5 14:1-14:3 38:2.5-38:3
+slur fl1 fl2 fl3 ob1 ob2 ob3 | 16 17 18 19
+slur eh bn1 bn2 | 18:1-19:1
+slur hn2 hn4 | 20:2-21:4.5 22:1-23:1
+slur cl1 | 22:1-23:1
+slur bn1 bcl | 24:1-26:1
+slur ob1 | 26:1-28:1
+slur fl1 | 28:1-30:4
+slur fl2 fl3 | 28:1-30:1
+slur cl1 bn1 | 32:2-33:1 36:2-37:1
+slur ob1 hn2 | 34:2-35:1 36:2-37:1
+slur bn1 bn2 bn3 | 42:3-44:1
+slur tp3 | 43:2-45:1
+# 45-61
+slur fl1 cl1 | 45:1-48:1
+slur ob1 | 45:1-47:4.5 48:1-50:1 57:1-59:2
+slur ob3 | 45:1-48:1
+slur eh | 45:1-49:1 50:2-51:1 51:4-53:2 54:1-56:1 56:4-59:1
+slur cl3 | 45:1-47:3 48:1-50:1 53:2-54:1
+slur cl2 hn3 hn4 | 53:2-54:1
+slur bcl | 45:1-48:1
+slur hn2 | 45:1-49:1
+slur hn1 | 48:1-49:1 50:2-51:1
+slur hn4 | 45:1-47:1
+slur bn1 | 45:1-47:3 51:1-53:1 54:1-56:2 57:1-59:1
+slur bn2 | 45:1-48:1 52:1-53:1 55:1-56:1 57:1-59:1
+slur bn3 | 45:1-48:1 51:1-52:4.5 57:1-59:1
+slur cbn | 47:1-48:1
+slur tp1 | 45:1-47:4 48:1-51:1
+slur tb1 tb2 tb3 | 48:1-51:1
+slur hp | 45:1-46:1 48:1-49:1 54:1-54:3 57:1-57:3 62:2-62:3 69:1.5-69:3.33 69:3.5-70:1.33 70:1.5-70:3.33 70:3.5-70:4.83
+slur vc cb | 48:3-51:1 51:1-52:1 53:1-55:1 56:1-58:3 59:1-61:1 62:1-63:1 64:1-65:1
+slur cl1 | 53:2-54:1 54:4-56:2 56:4-57:1
+slur ob1 ob2 ob3 tb2 | 56:2-57:1
+slur tp3 | 56:2-57:1
+slur tb1 tb3 | 56:3-57:1
+slur vn1 | 58:4-59:4.5 60:1-62:1 63:1.5-67:4.5
+slur vn2 | 59:3-60:3 61:1-61:4.67 63:1-67:4.5
+slur va | 59:3-60:4.5 61:1-61:4.67 63:1-67:4.5
+# 62-68
+slur hn1 | 62:2-63:1 66:2-68:1
+slur ob2 ob3 cl2 cl3 bn1 bn2 | 63:2-64:4
+slur tb1 | 63:3-64:3
+slur fl1 | 64:2-64:4
+slur ob2 | 65:1-68:4
+slur ob3 bn2 bn3 | 65:1-68:1
+slur cl1 | 65:2-68:4.5
+slur cl2 cl3 | 65:1-67:1 67:1-68:4
+slur bcl | 65:2-67:4 68:1-68:4
+slur hn2 | 65:2-66:2 66:2-68:1
+slur hn3 hn4 | 65:2-66:2 66:2-68:2
+slur bn1 | 65:2-66:2 66:4-68:1
+slur fl2 fl3 | 67:2-68:4.5
+slur ob1 | 66:2-68:2
+slur eh | 66:2-68:4.5
+# 69-79
+slur tb1 tb2 tb3 | 69:1-71:1
+slur tp1 tp2 tp3 | 70:3-71:1
+slur fl1 | 71:1-72:4.5
+slur ob1 ob3 cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 71:1-73:1
+slur bcl | 72:1-73:1 73:1-74:1
+slur bn1 bn2 | 73:3-74:3
+slur bn3 | 73:1-74:3
+slur fl2 ob2 eh | 73:3-74:3
+slur fl3 | 73:3-75:1
+slur cl2 cl3 | 74:1-75:1
+slur tb1 | 73:2-74:4.5
+slur tb2 | 73:2-74:2
+slur tp3 | 74:2-75:1
+slur fl2 | 75:1-78:6
+slur ob2 | 75:1-78:5
+slur eh | 75:1-78:1
+slur hn1 hn3 | 75:1-79:1
+slur hp1 | 75:1-75:1.75 75:2-75:2.75 75:3-75:3.75 75:4-75:4.75 75:5-75:5.75 75:6-75:6.75
+slur vn1 | 74:3-78:6
+slur vn2 | 74:3-78:5
+slur va | 74:3-78:6
+slur vc | 75:1-78:4
+slur fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bn1 bn2 bn3 cbn tb1 tb2 tb3 tu | 79:1-79:4.75
+slur bcl | 79:3-79:4.75
+# 80-87
+slur fl1 fl2 fl3 ob2 cl1 cl2 eh | 80:1-80:4.5
+slur ob1 | 80:1-80:4
+slur ob3 cl3 bn1 bn2 bn3 bcl cbn tb1 tb2 tb3 tu | 80:1-80:3
+slur hn2 | 80:3-80:4.5 81:1-87:1
+slur fl1 | 82:3-86:1
+slur fl2 | 81:3-86:1
+slur fl3 | 82:3-83:1
+slur ob1 ob2 | 81:3-87:1
+slur ob3 | 81:3-83:1
+slur cl1 cl2 | 82:3-87:1
+slur cl3 | 81:1-86:1
+slur eh | 82:3-86:1
+slur hn1 hn3 | 81:3-86:1
+slur hn4 | 81:3-87:1
+slur bn1 | 82:3-86:6
+slur bn2 | 82:3-86:4
+slur bn3 | 82:1-83:1
+slur bcl | 81:3-83:1
+slur cbn | 81:1-83:1
+slur tp1 | 82:2-83:1
+slur tp2 | 81:2-82:4.5
+slur tp3 | 81:2-82:2
+slur tb1 tb2 tb3 | 82:3-83:1
+slur vn2 va | 81:4-82:4
+slur vc cb | 82:1-83:1 87:1-88:1 89:1-92:1
+# 87-99
+slur vn1 | 87 88 89 90 91:1-92:1 94 95 98 99
+slur vn2.a | 87:1-88:1 89:1-90:3
+slur vn2.b va.a va.b | 87:1-88:1
+slur vn2.b | 89:1-90:1
+slur va.a va.b | 89:1-91:3
+slur vn2 | 91:1-91:3 92 93:1-94:1 96 97 98 99
+slur va | 92 93 94 95 96 97 98 99
+slur fl1 fl2 | 90:3-92:1 92:1-94:1
+slur fl3 | 90:3-92:1 92:1-94:1
+slur fl2 fl3 | 94:3-96:1 97:3-99:1
+slur fl1 | 96:3-98:1 99:1-99:4.5
+slur fl3 | 99:1-99:4.5
+slur ob1 | 92:3-94:1 94:1-96:1 96:3-98:1 99:1-99:4.5
+slur ob2 | 93:1-94:1 94:1-96:1 96:1-98:1 98:1-99:2
+slur ob3 | 94:3-96:1 96:1-98:1
+slur cl1 | 94:3-96:1 98:2-99:4.5
+slur cl2 | 92:3-94:1 96:3-98:1 98:1-99:4.5
+slur cl3 | 90:3-92:1 92:1-94:1 96:3-98:1 98:1-99:1
+slur eh | 92:3-94:1 96:2-98:3 99:1-99:4.5
+slur hn1 | 96:2-98:1
+slur hn2 | 94:3-96:1 96:1-97:1
+slur hn3 | 96:2-98:1 98:1-99:3
+slur hn4 | 92:3-94:1 98:1-99:1
+slur bn1 | 90:3-92:1 92:1-93:3 94:3-96:1 96:3-98:1 98:1-99:2
+slur bn2 | 90:3-92:1 92:1-93:3 94:3-96:1 96:3-98:1
+slur bn3 | 92:3-94:1 94:1-96:1 96:3-98:1
+slur bcl | 92:3-94:1 96:1-99:4
+slur tp3 | 96:2-98:1
+slur tp1 | 98:2-99:4.5
+slur tp2 | 98:2-99:2
+slur tb1 tb2 | 98:2-99:4.5
+slur vc | 98:1-98:3
+# 100-107
+slur fl2 fl3 ob2 ob3 cl1 cl2 cl3 | 100 101 102 103
+slur eh hn1 hn3 | 100:1-101:1 101:6-102:6 103
+slur hn2 hn4 bn1 bn2 va | 100 101 102 103
+slur vn1 vn2 | 100:1-100:3.67 100:4-100:6.67 101:1-101:3.67 101:4-101:6.67 102:1-102:3.67 102:4-102:6.67 103:1-103:3.67 103:4-103:6.67
+slur fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 cbn tp1 tp2 tp3 tu | 104:1-106:1
+slur eh hn3 hn4 bn1 bn2 bn3 bcl tb1 tb2 tb3 | 104:1-105:1 105:1-106:1
+slur hp2 | 104:1-104:3.67 104:4-104:6.67
+slur fl2 fl3 ob2 ob3 tp3 | 106:1-107:4
+slur ob1 eh hn2 hn4 bn3 cbn bcl tb3 tu | 106:1-107:1
+slur bn1 bn2 | 106:1-107:3
+slur tb1 tb2 | 106:1-108:1
+slur fl1 | 107:4.5-109:6 110:1-111:1
+# 108-122
+slur fl2 fl3 ob1 | 108:1-109:6 110 111
+slur ob2 ob3 | 108:1-109:5 110 111
+slur cl1 | 109:6-110:6 111
+slur cl2 | 110 111
+slur cl3 | 108:1-109:6 110 111
+slur eh | 108:1-110:1
+slur bn1 | 108:1-110:1 110:3-111:5
+slur bn2 | 110:1-111:5
+slur bn3 | 110:1-111:1
+slur hn2 | 110:1-111:5
+slur hn4 | 110:1-111:6
+slur eh hn1 | 111:6-113:6
+slur hn3 | 111:6-112:6 113
+slur fl2 ob1 cl1 cl3 | 112 113 114 115
+slur fl3 ob2 ob3 cl2 | 112:1-113:1 113 115
+slur ob2 ob3 cl2 | 114:1-115:1
+slur fl3 | 114
+slur hn1 hn3 eh | 114 115
+slur hn2 | 112 113 114 115
+slur hn4 | 112:1-113:1 113 114 115
+slur bn1 bn2 | 112 113 114 115
+slur bn3 bcl | 114:1-115:6
+slur cbn vc cb | 114 115
+slur tb3 tu | 114 115:1-116:1
+slur fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn | 116:1-117:4.5
+slur vc cb | 117
+slur tp1 tp2 tp3 tb1 tb2 | 118:2-119:4.5
+slur hp1 | 122:1-122:2
+# words
+words eh cl2 cl3 bn1 bn2 bn3 vn1 vn2 va | 1:1 cresc.
+words ob1 ob2 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 vn1 vn2 va vc | 7:1 cresc.
+words fl1 fl2 ob1 ob2 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 8:1 dim.
+words cb | 9:1 pizz.
+words vn2 va vc | 12:1 cresc.
+words vn1 | 12:2 cresc.
+words cb | 13:3 Bogen
+words vn1 vn2 va vc cb | 14:3 dim.
+words vc | 16:1 sehr ausdrucksvoll
+words hn2 hn4 | 20:2 ausdrucksvoll
+words bn1 | 24:1 ausdrucksvoll
+words bcl | 24:1 zart
+words ob1 | 26:1 ausdrucksvoll
+words vn1 vn2 va | 30:1 dim.
+words cl1 bn1 vn2 va vc cb | 33:1 poco cresc.
+words vn1 | 33:2 poco cresc.
+words ob1 hn2 | 34:2 poco cresc.
+words cl1 bn1 | 36:2 cresc.
+words vn1 | 37:2 molto cresc.
+words tp3 | 43:2 ausdrucksvoll
+words cb | 45:1 pizz.
+words tp1 | 46:1 ausdrucksvoll
+words tp1 | 48:1 zart
+words cb | 48:3 Bogen
+words tp1 | 50:1 dolce
+words ob1 eh bn1 bn2 bn3 vn1 vn2 va vc cb | 57:1 cresc.
+words ob1 eh bn1 bn2 bn3 vn1 vn2 va vc cb | 59:1 dim.
+words fl1 ob2 ob3 cl2 cl3 bn2 bn3 vn1 vn2 va vc cb | 65:1 cresc.
+words bcl hn2 hn3 hn4 bn1 | 65:2 cresc.
+words ob1 eh cl1 hn1 | 66:2 cresc.
+words fl2 fl3 | 67:2 cresc.
+words tb1 tb2 | 73:2 ausdrucksvoll
+words fl1 fl2 ob1 ob2 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn | 86:1 dim.
+words tp1 tp2 tb1 tb2 | 98:2 ausdrucksvoll
+words cl1 | 98:2 marc.
+words fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl tp1 tp2 vn1 vn2 va vc cb | 100:1 immer p
+words fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn tp1 tp2 tp3 tb1 tb2 tb3 tu hp2 vn1 vn2 va | 104:4 cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn tp1 tp2 tp3 tb1 tb2 tb3 tu timp hp1 vn1 vn2 va | 105:3 dim.
+words fl2 fl3 ob1 ob2 ob3 eh hn4 bn1 bn2 bn3 bcl cbn tp3 tb1 tb2 tb3 tu timp vn1 vn2 va | 107:1 più p
+words vn1 vn2 va | 108:1 immer p
+words vc cb | 108:1 pizz.
+words vc cb | 114:1 Bogen
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn | 117:1 cresc.
+words tp1 tp2 tp3 tb1 tb2 hp1 hp2 vn1 vn2 va vc cb | 118:1 cresc.
+words timp | 119:1 poco cresc.
+words timp | 120:1 poco f
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 bcl cbn tp1 tp2 tp3 tb1 tb2 tb3 tu | 120:3 dim.
+words hp1 hp2 | 120:4 dim.
+words timp vn1 vn2 va vc cb | 121:1 dim.
+words timp | 122:1 più p
+words vn2 va | 87:1 geth.
+tempo 8 rallent.
+tempo 10 Sehr zurückhaltend.
+tempo 11 Langsam.
+tempo 16 Etwas bewegter, aber sehr ruhig.
+tempo 38 Breit.
+tempo 68 riten.
+tempo 69 Sehr langsam und feierlich.
+fermata all | 122

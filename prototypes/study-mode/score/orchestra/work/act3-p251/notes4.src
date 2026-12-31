@@ -38,3 +38,10 @@ vn1@74 | r2 !p c6/2 | Q(eb6 d=6 c6) bb5/2 c6/4 | Q(d=6 c6 bb5) ab5/2 bb5/4 | Q(c
 vn2@74 | r2 !p f5/2 | g5/2 eb5/4 f5/2 eb5/4 | Q(f5 d=5 eb5 c5 eb5 d5) | Q(eb5 c5 d=5) eb5/2 bb4/4 | eb5/2.~ eb5/4 d=5/2
 va@74 | r2 !p ab4/2 | Q(eb4 f4 g4) ab4/2.~ | ab4/2.~ ab4/2 f4/4~ | Q(f4 eb4 f4) g4/2 eb4/4 | Q(c4 d=4 eb4 f4 g4 ab4)
 vc@75 | !p eb4/2.~ Q(eb4 d=4 c4) | bb3/2. Q(d=4 c4 bb3) | ab3/2. g3/4 c4/2 | f3/2. bb3/2.
+fl1@79 | !p bb5/2 b=5/4.. d=6/16
+fl3@79 | !p bb5/2 b=5/4.. d=6/16
+ob1@79 | !p eb5/2 d=5/4.. g5/16
+ob3@79 | !p g4/2 f#4/4.. b=4/16
+cl1 in B@79 | !p c5/2 c#5/4.. e=5/16
+cl2 in B@79 | !p f4/2 g#4/4.. c#5/16
+cl3 in B@79 | !p a4/2 e=4/4.. a4/16
