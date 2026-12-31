@@ -5,8 +5,8 @@
 {b2/2 d3} = unmeasured tremolo (three slashes): each note gets :trem.
 "vc.a, cb, vc.b-1 @3 | ..." = the same line for several players; -1 or +1 moves it by an octave. "cl12 in A" keeps its "in A".
 P(a b c) = eighth, 16th triplet, eighth triplet (printed as a triplet of dotted eighth, sixteenth, eighth; same lengths).
-Q() quarters, E() eighths, W() 32nds, Y() 16th triplets, V() 32nd quintuplets. K(a b c) = a/2 tied to an eighth, then the 16th triplet b c b.
-H(a b c) = a/8. a/16 b/4 and the triplet a c a. a%b*n = the two notes in turn as 32nds, n times (a printed two-note tremolo)."""
+Q() quarters, E() eighths, W() 32nds, Y() 16th triplets. K(a b c) = a/2 tied to an eighth, then the 16th triplet b c b.
+B(a b c d) = a/8 b/8 c/8. d/16. H(a b c) = a/8. a/16 b/4 and the triplet a c a. a%b*n = the two notes in turn as 32nds, n times (a printed two-note tremolo)."""
 import re,glob
 N=r'(<[^>]+>|[a-g](?:bb|##|b|#|=)?\d)(?:/(\d+(?:t|\.\.?)?))?'
 def sixt(m):
@@ -25,9 +25,10 @@ for f in glob.glob('notes*.src'):
         l=l.rstrip('\n')
         if not l.strip() or l[0]=='#': L.append(l); continue
         h,b=l.split('|',1); hs,st=h.rsplit('@',1)
-        b=re.sub(r'\bR\((\S+) (\S+)\)',lambda m:f"{m[1]}/4~ {re.sub('[#=]','',m[1])}/8t {re.sub('[#=]','',m[1])}/8t {re.sub('[#=]','',m[1])}/8t {m[2]}/8t {re.sub('[#=]','',m[2])}/8t {re.sub('[#=]','',m[2])}/8t~ {re.sub('[#=]','',m[2])}/8 {re.sub('[#=]','',m[2])}/8",b)  # R(a4 a4) = quarter tied into two triplets, tied into two eighths
         b=re.sub(r'(\S+)%(\S+?)\*(\d+)',lambda m:' '.join([m[1]+'/32 '+m[2]+'/32']*int(m[3])),b)
-        for k,d in (('Q','4'),('E','8'),('W','32'),('Y','16t'),('V','32q')): b=re.sub(r'\b'+k+r'\(([^)]+)\)',lambda m:' '.join(x+'/'+d for x in m[1].split()),b)
+        b=re.sub(r'(<[^>]+>|[a-g][b#=]*\d)\*(\d+)(/\w+)?',lambda m:' '.join([m[1]+(m[3] or '/8')]*int(m[2])),b)  # n*6 = six eighths, n*4/16 = four sixteenths
+        for k,d in (('Q','4'),('E','8'),('W','32'),('Y','16t')): b=re.sub(r'\b'+k+r'\(([^)]+)\)',lambda m:' '.join(x+'/'+d for x in m[1].split()),b)
+        b=re.sub(r'\bB\((\S+) (\S+) (\S+) (\S+)\)',r'\1/8 \2/8 \3/8. \4/16',b)
         b=re.sub(r'\bP\((\S+) (\S+) (\S+)\)',r'\1/8 \2/16t \3/8t',b)
         b=re.sub(r'\bK\((\S+) (\S+) (\S+)\)',r'\1/2~ \1/8 \2/16t \3/16t \2/16t',b)
         b=re.sub(r'\bH\((\S+) (\S+) (\S+)\)',r'\1/8. \1/16 \2/4 \1/8t \3/8t \1/8t',b)
@@ -37,8 +38,8 @@ for f in glob.glob('notes*.src'):
         b=re.sub(r'(<[^>]+>|[a-g][b#=]*\d) D(?![a-z])',lambda m:f'{m[1]}/8. {m[1]}/16',b)
         b=re.sub(r'\[([^\]]+)\]',sixt,b); b=re.sub(r'\{([^}]+)\}',trem,b)
         for p in hs.split(','):
-            p=p.strip(); m=re.match(r'(\S+?)([+-]\d)?((?: in \w+)?(?: \[\d/4\])?)$',p)
-            L.append(f"{m[1]}{m[3] or ''}@{st.strip()} |{octv(b,int(m[2])) if m[2] else b}")
+            p=p.strip(); m=re.match(r'(\S+(?: (?!in )[a-z]\S*)*?)([+-]\d)?( in \w+)?( \[[^\]]+\])?$',p)
+            L.append(f"{m[1]}{m[3] or ''}{m[4] or ''}@{st.strip()} |{octv(b,int(m[2])) if m[2] else b}")
     open(f[:-3]+'txt','w').write('\n'.join(L)+'\n')
 # hairpins.txt: printed wedges ("< players | bar:beat ..."), put into the notes*.txt as !< and !>
 import sys,collections
@@ -48,7 +49,7 @@ H=collections.defaultdict(list); left=set()
 def pl(t):
     a=t.split('.')[0]; m=re.match(r'(vn)(\d)|([a-z]+)(\d*)',a)
     return [a] if m[1] else [m[3]+d for d in m[4]] or [m[3]]
-for l in [x for h in sorted(glob.glob('hairpins*.txt')) for x in open(h)]:
+for l in (l for f in sorted(glob.glob('hairpins*.txt')) for l in open(f)):
     if l[0] not in '<>': continue
     ps,bs=l[1:].split('|')
     for p in ps.split():
