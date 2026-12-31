@@ -2,11 +2,12 @@
 python3 check_stretch.py score/voices/<stretch>.txt            format and rules: METHOD.md
     --loose          older files that have no written rests and no text file of the same name
     --draw           draws one bar in ten for the second reading, and says where each is printed
+    --same-letter    also lists notes of the same letter with different accidentals that sound together (G and Gb)
     --fill           writes the missing rests into the file: piano bars or staves with nothing in them. Lists each one; look at the scan that they really are empty
     --against FILE   compares with a second reader's file (only the bars that file holds)
 Faults (exit 1): a note outside its bar, overlapping notes, a bar not filled, a bad tie, sung words that differ from the text file.
 Looks (listed, not faults): sung notes outside the piano's chord or the line's range, ties with nothing to tie to, bars where a singer has no line."""
-import sys,os,json,random
+import sys,os,json,random,re
 from stretch import load,midi,UPPER,LOWER,F
 def spans(bs):
     out=[]
@@ -65,6 +66,29 @@ def main(path,loose):
             if any(x<q+d and y>q for x,y,c in snd.get(b,[])) and not any(x<q+d and y>q and c==m%12 for x,y,c in snd[b]): look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} ({s}) is not in the piano chord')
             if s not in'_~': w+=s[:-1] if s.endswith('-') else s+' '
         words[ln]=w.strip()
+        ps=sorted(midi(n[3]) for n in ns if n[3]!='r'); kind=' '.join(map(str,N[ln][2:])).lower() if ln in N else ''; mid=ps[len(ps)//2] if ps else 0
+        kind=next((k for w,k in(('tenor','tenor'),('treble8','tenor'),('barit','bass'),('bass','bass'),('mezzo','mezzo'),('alt','alto'),('sopr','soprano')) if w in kind),'')
+        lo,hi=dict(bass=(45,60),tenor=(50,65),alto=(55,72),mezzo=(57,76),soprano=(60,79)).get(kind,(0,127))
+        if ps and not lo<=mid<=hi: bad.append(f'{ln}: middle note {mid} (MIDI) is unusual for a {kind}; is the line typed an octave off?')
+    ev=[(start[p.b]+t,start[p.b]+t+l,n.strip("^'()"),p.k) for p in P for t,l,c in p.notes() for n,_ in c]+[(start[b]+q,start[b]+q+d,p,ln) for ln in V for b,q,d,p,_ in V[ln] if p!='r' and b in start]; seen=set()
+    if '--same-letter' in sys.argv:      # G and G flat at once: sometimes meant, often a missed or a wrong accidental
+        ev.sort(key=lambda e:e[0])
+        for i,(x,y,n,k) in enumerate(ev):
+            for x2,y2,n2,k2 in ev[i+1:]:
+                if x2>=y: break
+                if n[0]==n2[0] and n.rstrip('0123456789')!=n2.rstrip('0123456789'):
+                    b=max(c for c in start if start[c]<=x2); key=(b,*sorted((n,n2)))
+                    if key not in seen: seen.add(key); look.append(f'bar {b} beat {float(x2-start[b])+1:g}: {n} ({k}) and {n2} ({k2}) sound together'+(' and start together' if x==x2 else ''))
+    on={}                                  # signs on single notes and ends of slurs must fall on a note
+    for x,y,n,k in ev:
+        for t in {k,'U' if k[0] in UPPER else '','L' if k[0] in LOWER else ''} if k not in V else {k}: on.setdefault(t,set()).add(x)
+    for b,q,t,w in o['M']:
+        z=[(b,q)] if re.search(r'(?<!\S)(accent|\^|stacc|wedge|tenuto|tr)(?![\w])',w) else []
+        g=re.search(r'slur (\d+) ([\d./]+)',w)
+        if g: z+=[(b,q),(int(g[1]),F(g[2]))]
+        hand=on.get(t,set()) if t in V or not t else on.get(t,set())|on.get('U' if t[0] in UPPER else 'L',set())      # a slur may end in another voice of the same hand
+        for b1,q1 in z:
+            if b1 in start and start[b1]+q1 not in hand: look.append(f'bar {b1} beat {float(q1)+1:g}: no note starts here for "{w}" on {t}')
     tx=path[:-4]+'.json'
     if not loose:
         if not os.path.exists(tx): bad.append('no text file '+os.path.basename(tx))
@@ -76,6 +100,12 @@ def main(path,loose):
                 if words[ln]!=said.get(ln): bad.append(f'{ln}: words differ\n   score: {words[ln]}\n   text:  {said.get(ln)}')
     if S:
         if S[0][2]!=bars[0] or S[-1][3]!=bars[-1] or any(y[2]!=x[3]+1 for x,y in zip(S,S[1:])): bad.append('the S lines do not cover the bars without a break')
+        count={int(a):int(b) for a,b in (l.split()[:2] for l in open(os.path.join(os.path.dirname(path) or '.','lines-per-page.txt')) if l.strip() and l[0]!='#')}
+        for pg in sorted({x[0] for x in S}):          # a whole line of music is easily skipped: compare with the count made on the scan
+            sy=sorted(x[1] for x in S if x[0]==pg)
+            if sy!=list(range(sy[0],sy[-1]+1)): bad.append(f'page {pg}: lines of music {sy}, one is missing')
+            if pg not in count: look.append(f'page {pg}: count its lines of music on the scan and add it to lines-per-page.txt')
+            elif sy[-1]!=count[pg] and pg!=S[-1][0] or sy[0]!=1 and pg!=S[0][0] or sy[-1]>count[pg]: bad.append(f'page {pg}: typed lines {sy[0]}-{sy[-1]}, the page has {count[pg]}')
     elif not loose: bad.append('no S lines (page, system, first bar, last bar)')
     print(f'{os.path.basename(path)}: bars {bars[0]}-{bars[-1]}, {len(P)} piano entries, '+', '.join(f'{k} {sum(n[3]!="r" for n in v)} notes' for k,v in V.items()))
     for x in look: print('  look:',x)
