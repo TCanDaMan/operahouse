@@ -1,0 +1,32 @@
+tempo 46 Sehr allmählich das Zeitmaass etwas bewegter.
+slur vc | 36:2-37:4 39-40:3 41 42-44:1
+slur cb.a cb.b | 36:2-37:1
+slur cb.a | 44-45
+slur vn1 | 37 38 39-40:1.75
+slur vn2 | 37:1-37:4 38
+slur va | 37 38
+slur bn2 bn3 | 38:3-39:1 41-44:1
+slur bn1 | 41-44:1 45
+slur bn2 | 45
+slur bn3 cbn | 44-45
+slur cbn | 41 42-43:1
+slur tb3 | 39-41:1 45
+slur tp1 tp3 | 40:2-40 41-42 45
+slur tb1 tb2 | 40:2-40 41-42
+slur tb2 | 45
+slur fl123 | 44-45
+slur fl1 fl2 ob3 | 49-51:1
+slur ob1 ob2 | 42:3-43 44-45
+slur ob3 | 42:3-44:1
+slur cl1 | 41 42-43 44-45 51-53
+slur cl2 | 41 42-44:1 45 51-53:1
+slur cl3 | 45
+slur eh | 41 42-44:1 45
+slur hn1 hn2 hn3 hn4 | 44-45
+words vn1 vn2 vc | 37:4 più p
+words cbn | 44 più p
+words bn1 bn2 bn3 cbn | 45 più p
+words vc cb.a cb.b | 46:2 etwas markirt
+words vc cb.a cb.b | 49:2 dim.
+words timp timp2 | 52 più p
+words vc cb.a | 53:2 più p

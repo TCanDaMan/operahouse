@@ -1,0 +1,21 @@
+tempo 54 Mässig.
+slur fl1 | 54 55 56 57 59 60 61 62
+slur fl2 | 55 56 57 58 59 60 61 62
+slur fl3 | 54 55 56 57 58 59 60 61 62
+slur ob1 | 54 55 56 57 59 60 61 62
+slur ob2 | 57 58 59 60 61 62
+slur ob3 | 54 55 56 57 61 62
+slur cl1 | 54 55 56 57 59 60 61 62
+slur cl2 cl3 | 54 55 56 57 58 59 60 61 62
+slur eh | 54 55 56 57 58 59 60 61 62
+slur hn1 | 54 57 61:3-62:1 63:2-64 65-67:1
+slur bn1 | 54-57 67-68 69-71:1 75-79:1
+slur bn2 | 54-57 62-63 64-65 66-67 68-71:1 79-81 82-83 84-86
+slur bn3 | 58-61 62-63 64-66:1
+slur bcl | 58-61 62-63 64-67:1 71-74
+slur vn1 vn2 va | 71 72 73 74
+slur vc | 71-72 73-74 75-76 77-78 79-80 81 82-83 84-86
+words fl1 fl2 fl3 ob1 ob3 cl1 cl2 cl3 eh | 55 immer pp
+words vn1 vn2 va vc | 71 ohne Dämpfer
+words bn2 vn1 vn2 va vc | 81:4 dim.
+words vn1 vn2 va vc | 86 più p

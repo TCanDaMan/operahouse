@@ -1,0 +1,19 @@
+tempo 87 Noch etwas bewegter.
+tempo 123 Etwas riten.
+tempo 124 Langsam.
+slur hn12 hn34 | 108:1-108:2 111-112:1
+slur tb1 tb2 tb3 tu | 124-126:1
+slur ob1 ob2 cl1 cl2 | 132-134:1
+slur fl1 fl2 fl3 | 134-135
+words cb | 87:2 ohne Dämpfer
+words bn123 vn1 vn2 va | 87 cresc.
+words vc cb | 87:2 cresc.
+words hn12 hn34 | 93 cresc.
+words vc cb | 93:4 poco cresc.
+words vc cb | 102 cresc.
+words hn12 hn34 | 109:3.5 cresc.
+words bn123 | 109:3 cresc.
+words tb1 tb3 vc cb | 109 cresc.
+words tp1 | 122:2 cresc.
+words tb1 tb2 tb3 tu | 125 dim.
+words vn1 | 135:4 mit Dämpfer
