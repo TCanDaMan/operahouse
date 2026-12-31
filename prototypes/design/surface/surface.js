@@ -56,7 +56,7 @@ function regroup(){if(lit.length&&near_&&lit.every(l=>near_.includes(l)))return;
 
 /* ---------- the pieces. Nothing here is about opera only: a symphony has notes, passages and a clock too */
 const own=(cfg,x)=>({...cfg,...x.more,parts:null,places:x.places??cfg.places,show:()=>near_||cfg.score.lines.map(l=>l.id),tell:()=>P&&bits(),engine:x.engine,scene:null,credit:x.credit??cfg.credit,
- stage:{...cfg.stage,...x.stage,anchor:w=>w*(phone()?.32:.38),head:()=>wide||P?.scene?30:82,pad:()=>foot()+56,light:.34,hands,steady:steady_,room,near:()=>!wide&&!!P?.s},
+ stage:{...cfg.stage,...x.stage,anchor:w=>w*(phone()?.36:.38),ruler:()=>P?.scene?0:topH,short:shortName,head:()=>(P?.scene?0:topH)+(wide?30:34),pad:()=>foot()+56,light:.34,hands,steady:steady_,room,near:()=>!wide&&!!P?.s},
  state:{auto:()=>auto&&!wide&&!drag,drawn:frame_}})
 // one act as a single piece: its scenes, who sings in it, and what is said about it
 const SOLO=/^(gur|kun|amf|pars|tit|kli|alt|rit\d|kn\d)$/
@@ -143,7 +143,7 @@ function hands(g,cv){
   if(mode==='scroll'){mode='';if(performance.now()-lastT>70)vel=0;if(ok&&!still.matches&&Math.abs(vel)>.12){let last=performance.now();const roll=now=>{const dt=Math.min(40,now-last);last=now;vel*=Math.exp(-dt/320);up(vel*dt);spin=Math.abs(vel)>.03?requestAnimationFrame(roll):0};spin=requestAnimationFrame(roll)}return}
   if(mode!=='wait')return;mode='';if(!ok||moved){if(on&&!P.s.on&&!k().loading)k().start();return}
   const p=f.p;g.view()
-  if(g.v.a>.8&&p[0]<g.v.PL&&p[1]>26){const l=g.rowAt(p[1]);if(l){pin(l.id);return}}
+  if(g.v.a>.8&&p[0]<g.v.PL&&p[1]>g.v.R){const l=g.rowAt(p[1]);if(l){pin(l.id);return}}
   const w=g.v.sp>4?g.wordAt(...p):null;if(w!==null&&w!==undefined){word(w);return}
   ring(e,'#be3b21');if(P.s.on||k().loading)return P.s.stop()
   // far away, a tap goes to that place in the piece and dives in
@@ -337,7 +337,12 @@ function quiet(){$('hint').classList.remove('on')}
 function learned(k){if(done.has(k))return;done.add(k);mem.set('done',[...done].join());quiet();clearTimeout(learned.t);learned.t=setTimeout(nudge,k==='play'?6000:9000)}
 function nudge(){const h=HINTS.find(h=>!done.has(h[0])&&(h[0]!=='scroll'||P?.s.stage.tall));if(!h||!$('shelf').hidden||!$('page').hidden||!$('door').hidden||open_)return;if(h[0]!=='play'&&!P.s.on)return void(learned.t=setTimeout(nudge,5000));hint(h[1],h[0]==='play'?0:7000)}
 
-function size(){const f=$('foot');footH=f.classList.contains('open')?footH:f.offsetHeight||202}
+// the buttons at the top have the height to themselves; bar numbers and music begin below them
+let topH=54
+// names as a printed score shortens them, for narrow screens
+const SHORT=[[/^Second (choir|maidens|knights)/,(_,a)=>a[0].toUpperCase()+a.slice(1)+' II'],[/^First (choir|maidens|knights)/,(_,a)=>a[0].toUpperCase()+a.slice(1)+' I'],[/^A voice from above/,'Voice'],[/^(High )?above/i,'Ab.'],[/^Everyone/,'All'],[/^All the boys/,'Boys'],[/^Boy /,'Boy '],[/Chorus/,'Ch.'],[/Choir/,'Ch.'],[/Maidens/i,'Mai.'],[/Knights?/,'Kn.'],[/Squires?/,'Sq.'],[/Youths/,'Yo.'],[/Flower/,'Fl. M.'],[/Low sopranos/,'Mez.'],[/,? ?sopranos/i,' S.'],[/,? ?altos/i,' A.'],[/,? ?tenors?/i,' T.'],[/,? ?basses/,' B.'],[/, lower/,'b'],[/, (high|middle|low)/,' $1'],[/Gurnemanz/,'Gurn.'],[/Kundry/,'Kun.'],[/Amfortas/,'Amf.'],[/Parsifal/,'Pars.'],[/Titurel/,'Tit.'],[/Klingsor/,'Kli.'],[/Flute/,'Fl.'],[/Oboe/,'Ob.'],[/English horn/,'E. H.'],[/Bass clarinet/,'B. Cl.'],[/Clarinet/,'Cl.'],[/Contrabassoon/,'C. Bn.'],[/Bassoon/,'Bn.'],[/Horn/,'Hn.'],[/Stage trumpets/,'St. Tpt.'],[/Stage trombones/,'St. Tbn.'],[/Stage bells/,'St. Bells'],[/Trumpet/,'Tpt.'],[/Trombone/,'Tbn.'],[/Timpani/,'Timp.'],[/Side drum/,'S. D.'],[/Thunder machine/,'Thun.'],[/Violins/,'Vln.'],[/Violas/,'Vla.'],[/Cellos/,'Vc.'],[/^Basses/,'D. B.'],[/Piano, right/,'Pno. R'],[/Piano, left/,'Pno. L']]
+const shortName=n=>SHORT.reduce((s,[a,b])=>s.replace(a,b),n).trim().replace(/, /g,' ')
+function size(){const f=$('foot'),t=$('top');topH=t.offsetTop+Math.max(44,t.offsetHeight)+2;footH=f.classList.contains('open')?footH:f.offsetHeight||202}
 function boot(){
  pieces=PIECES();pieces.forEach(p=>p.s=null);size()
  pitHands();$('knob').onclick=toggle;$('back').onclick=back;$('next').onclick=()=>{const[,id,bar]=AFTER[P.id],t=[...trail];openAt(id,bar);trail=t;bits()};$('where').onclick=()=>open_?sheet(false):sheet(true,'where');$('say').onclick=()=>sheet(!open_);$('say').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sheet(!open_)}}

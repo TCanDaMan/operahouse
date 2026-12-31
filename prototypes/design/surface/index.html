@@ -22,10 +22,10 @@ body:has(#next:not([hidden])) #hint{margin-bottom:64px}
 #knob{position:absolute;left:0;bottom:calc(var(--foot) - 15px);z-index:2;width:60px;height:60px;margin-left:-30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 3px 14px #5a1a0a44;will-change:transform}
 #knob svg{width:26px;height:26px;fill:currentColor}#knob::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--red);opacity:.22;transform:scale(calc(1 + var(--loud,0)*.6));z-index:-1}
 #knob.wait svg{animation:wait 1s infinite alternate}@keyframes wait{to{opacity:.25}}
-#top{position:absolute;left:14px;right:14px;pointer-events:none;top:calc(34px + env(safe-area-inset-top,0px));display:flex;gap:8px;align-items:center}
+#top{position:absolute;left:14px;right:14px;pointer-events:none;top:calc(8px + env(safe-area-inset-top,0px));display:flex;gap:8px;align-items:center}
 #top>*{pointer-events:auto;flex:none}#top #where{flex:0 1 auto;min-width:0}
 #tools{margin-left:auto;display:flex;gap:8px}#tools>div{display:flex;background:#fffdf6f2;border-radius:22px;padding:3px;box-shadow:0 1px 6px #182e2b2b}#tools>div button{min-height:38px;padding:0 13px;border-radius:19px;font-size:15px;white-space:nowrap}#tools>div button[aria-pressed=true]{background:var(--ink);color:#fffaf0}#tools .pillb{padding:0 14px}
-.away{position:absolute;right:14px;background:#fffdf6f2;border-radius:18px;padding:0 14px;min-height:36px;font-size:14px;box-shadow:0 1px 6px #182e2b2b;opacity:0;pointer-events:none;transition:opacity .3s}.away.on{opacity:1;pointer-events:auto}#above{top:calc(88px + env(safe-area-inset-top,0px))}#below{bottom:calc(var(--foot) + 40px)}
+.away{position:absolute;right:14px;background:#fffdf6f2;border-radius:18px;padding:0 14px;min-height:36px;font-size:14px;box-shadow:0 1px 6px #182e2b2b;opacity:0;pointer-events:none;transition:opacity .3s}.away.on{opacity:1;pointer-events:auto}#above{top:calc(94px + env(safe-area-inset-top,0px))}#below{bottom:calc(var(--foot) + 40px)}
 .pillb{display:flex;align-items:center;gap:6px;padding:0 16px 0 10px;border-radius:22px;background:#fffdf6e8;box-shadow:0 1px 6px #182e2b2b;font-weight:500;font-size:16px}
 .pillb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #who{position:absolute;left:0;top:0;pointer-events:none;font:400 34px/1 var(--serif);letter-spacing:-.02em;color:#fff;padding:9px 16px 11px;border-radius:14px;opacity:0;transition:opacity .16s;white-space:nowrap;will-change:transform}

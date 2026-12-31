@@ -1,7 +1,7 @@
 /* The viewer: one canvas and one camera, from the whole prelude down to a single note.
    Far out it is the drawn picture (time across, pitch up). Closer, every line slides to its own row as a ribbon.
    Closer still the engraved notes appear on the ribbons. Engraving: engraving.json, drawn beforehand by Verovio (engrave/). */
-const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null,act=null,fams=null,steady=null,room=null,near:close=null})=>{
+const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null,act=null,fams=null,steady=null,room=null,near:close=null,ruler=0,short=null})=>{
 const INK='#182e2b',PAPER='#fbf8f0',RED='#be3b21',SP=40,still=matchMedia('(prefers-reduced-motion:reduce)')
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,step=(v,a,b)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)}
 let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',seen_='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,gen=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
@@ -128,25 +128,30 @@ function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=stil
 const ALL=act?[24,96]:LN.flatMap(l=>l.s.map(n=>n[3])),HI=Math.max(94,...ALL),LO=tint?Math.min(28,Math.min(...ALL)-5):28
 const least=()=>(W-16)/(act?act.far:XT-U0)*SP,most=()=>Math.min(46,W/9)
 const spread=()=>{if(T<90)return 1;const a=Math.log(least()*1.35),b=Math.log(clamp((H-inset()-40)/rowsH,.8,2.4));return step(Math.log(cam.sp),a,Math.max(a+.7,b))} // 0 picture, 1 rows
-const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows[k].tv)f=Math.max(f,Math.abs(keyOf(l,b)))});return tagW()+lerp(innerWidth<600?64:tagW()?6:78,sp*(4+f*1.05),n)}
+const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows[k].tv)f=Math.max(f,Math.abs(keyOf(l,b)))});return tagW()+lerp(tagW()?6:innerWidth<600?64:78,headSp(sp,f)*(4+f*1.05),n)}
+// close in, the clef and key stop growing before they reach the line that stands still, and keep a small staff of their own
+const headSp=(sp,f)=>anchor?Math.min(sp,(anchor(W)-tagW()-26)/(4+f*1.05)):sp
 // names have a column of their own beside the staves where there is room for one
 let tagKey='',tagW_=0
-const tagW=()=>{if(!anchor||W<=700)return 0;const on=state.shown(),k=on.length+on[0]+on.at(-1);if(k!==tagKey&&c){tagKey=k;c.font='600 14px "Helvetica Neue",Arial,sans-serif';tagW_=Math.max(...on.map(id=>c.measureText(LN.find(l=>l.id===id).name).width))+20}return tagW_}
+// (short forms as in a printed score where the screen is narrow, or the full name is too long)
+const narrow=()=>W<=700,tagFont=()=>`600 ${narrow()?12:14}px "Helvetica Neue",Arial,sans-serif`
+const tagOf=l=>{if(!short)return l.name;const s=short(l.name);return narrow()||(l.nw??=c.measureText(l.name).width)>124?s:l.name}
+const tagW=()=>{if(!anchor||narrow()&&!short)return 0;const on=state.shown(),k=on.length+on[0]+on.at(-1)+narrow();if(k!==tagKey&&c){tagKey=k;c.font=tagFont();tagW_=Math.max(...on.map(id=>c.measureText(tagOf(LN.find(l=>l.id===id))).width))+(narrow()?13:20)}return tagW_}
 const showNotes=(a,sp)=>state.look()===2||!eng?0:a*(anchor?step(sp,2.9,3.4):step(sp,2.2,3.8))
-const val=f=>typeof f==='function'?f():f,inset=()=>val(pad)
+const val=f=>typeof f==='function'?f():f,inset=()=>val(pad),TOP=()=>val(ruler)
 let v={}
 function view(){
  const sp=cam.sp,k=sp/SP,a=spread(),room=anchor?a*W:0,apart=step(pull,.72,1),n=showNotes(a,sp)*apart,PL=lerp(8,headW(n,sp)+10,a*step(pull,.1,.5)),ux=t=>lerp(U0+t/T*(XT-U0),X(t),a)
  let ox=cam.sx-ux(cam.t)*k;ox=clamp(ox,W-8-XT*k-room,PL-U0*k+room);cam.sx=ox+ux(cam.t)*k
  const h=rowsH*sp,top=val(head),L=H-inset();let oy=cam.sy-cam.ry*sp;oy=h<=L-top?top+(L-top-h)/2:clamp(oy,L-h,top);cam.sy=oy+cam.ry*sp
- v={sp,k,a,n,PL,ox,oy,ux,apart};if(pull<1)band();return v
+ v={sp,k,a,n,PL,ox,oy,ux,apart,R:TOP()+26};if(pull<1)band();return v
 }
-const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-inset()-14-(m-LO)/(HI-LO)*(H-inset()-46)
+const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-inset()-14-(m-LO)/(HI-LO)*(H-inset()-46-TOP())
 // pulled by hand: 0 everyone on one shared pitch scale, .5 the four families, 1 each player's own row
 const FAM=fams||[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn va vc cb'],['Voices','alto ten boyS boyA tit'],['Piano','pianoR pianoL']],famOf=LN.map(l=>FAM.findIndex(f=>{const w=f[1].split(' ');return w.includes(l.id)||w.includes(l.id.replace(/\d/,''))}))
 let bands=[]
 function band(){
- const on=FAM.map((_,i)=>i).filter(f=>rows.some((r,i)=>r.tv&&famOf[i]===f)),span=on.map(f=>{let a=99,b=0;LN.forEach((l,i)=>{if(rows[i].tv&&famOf[i]===f)for(const n of l.s){a=Math.min(a,n[3]);b=Math.max(b,n[3])}});return[a,b]}),sum=span.reduce((t,s)=>t+s[1]-s[0]+5,0),free=H-inset()-34-on.length*24;let y=30;bands=[]
+ const on=FAM.map((_,i)=>i).filter(f=>rows.some((r,i)=>r.tv&&famOf[i]===f)),span=on.map(f=>{let a=99,b=0;LN.forEach((l,i)=>{if(rows[i].tv&&famOf[i]===f)for(const n of l.s){a=Math.min(a,n[3]);b=Math.max(b,n[3])}});return[a,b]}),sum=span.reduce((t,s)=>t+s[1]-s[0]+5,0),free=H-inset()-34-TOP()-on.length*24;let y=30+TOP();bands=[]
  on.forEach((f,i)=>{const h=(span[i][1]-span[i][0]+5)/sum*free;bands[f]={y:y+20,h,lo:span[i][0],hi:span[i][1],top:y};y+=h+24})
 }
 const famY=(n,i)=>{const b=bands[famOf[i]];return b?b.y+(b.hi-n[3]+2)/(b.hi-b.lo+4)*b.h:picY(n[3])}
@@ -226,10 +231,10 @@ function paintScore(q){
  // staves
  const gap=sp*4*a;if(a>.25&&look!==2){c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,sp*.11);
   for(const [,r] of seen){if(r.v<.05)continue;c.globalAlpha=v.apart*r.o*(a-.25)/.75*step(sp,1.8,3.6);if(c.globalAlpha<.01)continue;c.beginPath();const ry=r.y+r.lift;for(let i=0;i<5;i++){const y=oy+(ry+i)*sp;c.moveTo(Math.max(0,barX(0)),y);c.lineTo(Math.min(W,ox+XT*k),y)}for(let b=b0;b<=b1+1;b++){const x=barX(b);c.moveTo(x,oy+ry*sp);c.lineTo(x,oy+(ry+4)*sp)}c.stroke()}}
- if(barX(b0+1)-barX(b0)>12){c.globalAlpha=.16*(look===2?1:1-n);c.strokeStyle=INK;c.lineWidth=1;c.beginPath();for(let b=b0;b<=b1+1;b++){c.moveTo(barX(b),28);c.lineTo(barX(b),H)}c.stroke()}
+ if(barX(b0+1)-barX(b0)>12){c.globalAlpha=.16*(look===2?1:1-n);c.strokeStyle=INK;c.lineWidth=1;c.beginPath();for(let b=b0;b<=b1+1;b++){c.moveTo(barX(b),v.R+2);c.lineTo(barX(b),H)}c.stroke()}
  // a part of the act that is not typed yet: striped, with its name, so nobody takes the two sides for neighbours
- if(act)for(const s of act.scenes){if(s.ok||s.a-1>b1||s.z-1<b0)continue;const x0=Math.max(-20,barX(s.a-1)),x1=Math.min(W+20,barX(s.z)),m=(Math.max(x0,PL)+x1)/2;c.save();c.beginPath();c.rect(x0,26,x1-x0,H);c.clip();c.globalAlpha=1;c.fillStyle=PAPER;c.fillRect(x0,26,x1-x0,H);c.globalAlpha=.13;c.strokeStyle=INK;c.lineWidth=1.5;c.beginPath();const o=((ox%22)+22)%22;for(let x=Math.floor((x0-H)/22)*22+o;x<x1;x+=22){c.moveTo(x,H);c.lineTo(x+H,0)}c.stroke()
-  c.globalAlpha=1;const y=26+(H-26-inset())*.45,w=x1-Math.max(x0,PL);if(w>150){c.textAlign='center';c.fillStyle=PAPER;c.fillRect(m-Math.min(w,330)/2,y-40,Math.min(w,330),74);c.fillStyle=INK;c.font=`${Math.min(27,w/11)}px Baskerville,"Times New Roman",serif`;c.fillText(s.name,m,y-8,w-20);c.font='15px "Helvetica Neue",Arial,sans-serif';c.fillText('Not ready yet',m,y+17,w-20);c.textAlign='left'}c.restore()}
+ if(act)for(const s of act.scenes){if(s.ok||s.a-1>b1||s.z-1<b0)continue;const x0=Math.max(-20,barX(s.a-1)),x1=Math.min(W+20,barX(s.z)),m=(Math.max(x0,PL)+x1)/2;c.save();c.beginPath();c.rect(x0,v.R,x1-x0,H);c.clip();c.globalAlpha=1;c.fillStyle=PAPER;c.fillRect(x0,v.R,x1-x0,H);c.globalAlpha=.13;c.strokeStyle=INK;c.lineWidth=1.5;c.beginPath();const o=((ox%22)+22)%22;for(let x=Math.floor((x0-H)/22)*22+o;x<x1;x+=22){c.moveTo(x,H);c.lineTo(x+H,0)}c.stroke()
+  c.globalAlpha=1;const y=v.R+(H-v.R-inset())*.45,w=x1-Math.max(x0,PL);if(w>150){c.textAlign='center';c.fillStyle=PAPER;c.fillRect(m-Math.min(w,330)/2,y-40,Math.min(w,330),74);c.fillStyle=INK;c.font=`${Math.min(27,w/11)}px Baskerville,"Times New Roman",serif`;c.fillText(s.name,m,y-8,w-20);c.font='15px "Helvetica Neue",Arial,sans-serif';c.fillText('Not ready yet',m,y+17,w-20);c.textAlign='left'}c.restore()}
  // ribbons
  const wide=ribW(look),rib=look===1?lerp(.85,.24,n):look===2?.8:lerp(.85,0,n)
  if(rib>.01)for(const pass of [0,1,2])for(const [l,r] of seen){if(pass!==(state.front().includes(l.id)?2:mine.has(l.id)?1:0))continue
@@ -282,9 +287,9 @@ const inSight=mine=>LN.map((l,i)=>[l,rows[i],i]).filter(([l,r])=>{const fr=state
 const glows=new Map(),beats=(s,p)=>s*B[state.bar(p)][3]/60
 function paintNow(){
  const {sp,k,a,n,PL,ox,oy}=v,p=state.pos(),look=state.look(),live=state.on()||scrubbing||performance.now()<glow,wide=ribW(look),seen=live?inSight(new Set(state.shown())):[],px=xAt(p)
- c.save();c.beginPath();c.rect(a>.5?PL:0,26,W,H);c.clip();c.lineCap=c.lineJoin='round'
+ c.save();c.beginPath();c.rect(a>.5?PL:0,v.R,W,H);c.clip();c.lineCap=c.lineJoin='round'
  if(live){
-  if(n<.9||look){const tail=clamp(sp*13,70,230),t0=timeAt(px-tail);c.save();c.beginPath();c.rect(px-tail,26,tail,H);c.clip();c.globalCompositeOperation='multiply';c.lineWidth=wide
+  if(n<.9||look){const tail=clamp(sp*13,70,230),t0=timeAt(px-tail);c.save();c.beginPath();c.rect(px-tail,v.R,tail,H);c.clip();c.globalCompositeOperation='multiply';c.lineWidth=wide
    for(const [l,r] of seen){let g=glows.get(l.id);if(!g||g.x!==px||g.t!==tail){const f=c.createLinearGradient(px-tail,0,px,0),q=colour(l.id);f.addColorStop(0,q+'00');f.addColorStop(.55,q+'70');f.addColorStop(1,q+'ff');glows.set(l.id,g={x:px,t:tail,f})}c.globalAlpha=r.o*lerp(1,.62,n);c.strokeStyle=g.f;ribbon(l,r,t0,p+.001)}
    c.restore()}
   if(n>.01&&eng){const rise=beats(.05,p),fall=beats(.22,p);for(const [l,r,i] of seen)for(let z=seek(l.s,p-l.long-fall,w=>w.at);z<l.s.length&&l.s[z].at<=p+.004;z++){const w=l.s[z],end=w.at+w[8],on=end>p+.004;if(end+fall<p)continue
@@ -292,26 +297,26 @@ function paintNow(){
    if(on&&l.sy){let q=w.i;while(q>0&&!l.sy[q])q--;c.save();sung([[l,r,i]],timeAt(-20),w.at+1,q);c.restore();c.lineCap='round'}}}}
  const pk=state.bending()&&state.pick();if(pk){const r=rows[LN.indexOf(pk.l)];if(r.v>.5){c.globalAlpha=.9;c.strokeStyle=colour(pk.l.id);c.lineWidth=2;c.beginPath();c.arc(noteX(pk.n)+(n>.5?0:4),noteY(pk.n,r),Math.max(11,sp*1.15),0,7);c.stroke()}}
  // playhead
- c.globalAlpha=px<PL-4&&a>.5?0:1;c.strokeStyle=RED;c.lineWidth=2;c.beginPath();c.moveTo(px,26);c.lineTo(px,H);c.stroke();c.restore()
+ c.globalAlpha=px<PL-4&&a>.5?0:1;c.strokeStyle=RED;c.lineWidth=2;c.beginPath();c.moveTo(px,v.R);c.lineTo(px,H);c.stroke();c.restore()
 }
 function names(seen,b0,b1,barX,t0){
  const {sp,a,n,PL,oy,ox,k}=v,sans='"Helvetica Neue",Arial,sans-serif',gut=tagW()
- if(a>.3&&pull>.1){const o=(a-.3)/.7*step(pull,.1,.5),f=c.createLinearGradient(PL-6,0,PL+12,0);f.addColorStop(0,PAPER);f.addColorStop(1,'#fbf8f000');c.globalAlpha=o;c.fillStyle=f;c.fillRect(0,26,PL+12,H)
-  const bar=state.bar(Math.max(0,timeAt(PL+4)));let lastY=-99
-  for(const [l,r,i] of anchor?[...seen].sort((a,b)=>a[1].y-b[1].y):seen){if(r.v<.3||v.apart<.02)continue;const y=oy+(r.y+r.lift)*sp,dim=Math.max(.45,r.o)
-   if(n>.01){c.globalAlpha=o*n*r.v;c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,sp*.11);c.beginPath();for(let j=0;j<5;j++){c.moveTo(gut,y+j*sp);c.lineTo(PL+2,y+j*sp)}c.stroke()
-    const cf=clefAt(l,bar+1,Math.max(0,timeAt(PL+4)-B[bar][4])),K={treble:['E050',3,0],bass:['E062',1,-2],alto:['E05C',2,-1],tenor:['E05C',1,1],treble8:['E052',3,0]}[cf];if(K)put(G(K[0]),gut+sp*.5,y+K[1]*sp,sp);else{c.fillStyle=INK;c.fillRect(gut+sp*1.1,y+sp,sp*.45,sp*2);c.fillRect(gut+sp*1.95,y+sp,sp*.45,sp*2)}
-    const f=keyOf(l,bar);for(let j=0;j<Math.abs(f);j++){let h=(f<0?[4,7,3,6,2,5,1]:[8,5,9,6,3,7,4])[j]+K[2];if(h>9)h-=7;put(G(f<0?'E260':'E262'),gut+sp*(3.5+j*1.02),y+(8-h)*sp/2,sp)}}
+ if(a>.3&&pull>.1){const o=(a-.3)/.7*step(pull,.1,.5),f=c.createLinearGradient(PL-6,0,PL+12,0);f.addColorStop(0,PAPER);f.addColorStop(1,'#fbf8f000');c.globalAlpha=o;c.fillStyle=f;c.fillRect(0,v.R,PL+12,H)
+  const bar=state.bar(Math.max(0,timeAt(PL+4)));let lastY=-99,most_=0;LN.forEach((l,k)=>{if(rows[k].tv)most_=Math.max(most_,Math.abs(keyOf(l,bar)))});const hs=headSp(sp,most_)
+  for(const [l,r,i] of anchor?[...seen].sort((a,b)=>a[1].y-b[1].y):seen){if(r.v<.3||v.apart<.02)continue;const y=oy+(r.y+r.lift)*sp,dim=Math.max(.45,r.o),hy=y+2*(sp-hs)
+   if(n>.01){c.globalAlpha=o*n*r.v;c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,hs*.11);c.beginPath();for(let j=0;j<5;j++){c.moveTo(gut,hy+j*hs);c.lineTo(hs<sp?PL-8:PL+2,hy+j*hs)}c.stroke()
+    const cf=clefAt(l,bar+1,Math.max(0,timeAt(PL+4)-B[bar][4])),K={treble:['E050',3,0],bass:['E062',1,-2],alto:['E05C',2,-1],tenor:['E05C',1,1],treble8:['E052',3,0]}[cf];if(K)put(G(K[0]),gut+hs*.5,hy+K[1]*hs,hs);else{c.fillStyle=INK;c.fillRect(gut+hs*1.1,hy+hs,hs*.45,hs*2);c.fillRect(gut+hs*1.95,hy+hs,hs*.45,hs*2)}
+    const f=keyOf(l,bar);for(let j=0;j<Math.abs(f);j++){let h=(f<0?[4,7,3,6,2,5,1]:[8,5,9,6,3,7,4])[j]+K[2];if(h>9)h-=7;put(G(f<0?'E260':'E262'),gut+hs*(3.5+j*1.02),hy+(8-h)*hs/2,hs)}}
    // names above the staff once there is room, beside the row before that
-   c.globalAlpha=o*r.v*v.apart*dim;c.font=`600 ${n>.5||sp>5?14:11}px ${sans}`;c.fillStyle=colour(l.id);c.textAlign='left';const ny=gut?y+2*sp+5:lerp(y+2*sp+4,y-Math.max(anchor?5:10,sp*(anchor?1.1:2.1)),n),nx=anchor?8:5;if(anchor)c.fillRect(0,y,3,4*sp);if(ny-lastY<11)continue;lastY=ny;c.lineWidth=4;c.strokeStyle=PAPER;c.lineJoin='round';c.strokeText(l.name,nx,ny);c.fillText(l.name,nx,ny)}}
+   c.globalAlpha=o*r.v*v.apart*dim;c.font=gut?tagFont():`600 ${n>.5||sp>5?14:11}px ${sans}`;c.fillStyle=colour(l.id);c.textAlign='left';const ny=gut?y+2*sp+(narrow()?4:5):lerp(y+2*sp+4,y-Math.max(anchor?5:10,sp*(anchor?1.1:2.1)),n),nx=anchor?8:5;if(anchor)c.fillRect(0,y,3,4*sp);if(ny-lastY<11)continue;lastY=ny;c.lineWidth=4;c.strokeStyle=PAPER;c.lineJoin='round';const tag=gut?tagOf(l):l.name;c.strokeText(tag,nx,ny);c.fillText(tag,nx,ny)}}
  // family names while the strands are half apart
  const fo=a*step(pull,.22,.45)*(1-step(pull,.58,.8));if(fo>.01){c.font=`600 14px ${sans}`;c.textAlign='left';bands.forEach((b,f)=>{if(!b)return;c.globalAlpha=fo;c.fillStyle=['#17728a','#c27a0a',INK,RED,'#6b559c',INK][f%6];c.lineWidth=4;c.strokeStyle=PAPER;c.strokeText(FAM[f][0],8,b.top+15);c.fillText(FAM[f][0],8,b.top+15)})}
  // ruler
- c.globalAlpha=.94;c.fillStyle=PAPER;if(a>.05){c.globalAlpha=.94*a;c.fillRect(0,0,W,26)}
+ c.globalAlpha=.94;c.fillStyle=PAPER;if(a>.05){c.globalAlpha=(TOP()?1:.94)*a;c.fillRect(0,0,W,v.R)}
  const w=barX(b0+1)-barX(b0),avg=(barX(Math.min(B.length,b1+1))-barX(b0))/(b1+1-b0),by=[1,2,5,10,20].find(s=>s*Math.min(w>0?avg:1e9,avg)>38)||20;c.textAlign='left'
- const said=[];if(sp>1.6)for(const [b,t,eq] of tempo){const i=b-1;if(i<b0||i>b1)continue;const x=Math.max(barX(i)+26,said.length?said.at(-1)[1]+4:-1e9);c.globalAlpha=1;c.fillStyle=INK;c.font=`700 14px Baskerville,"Times New Roman",serif`;c.fillText(t,x,17);let e=x+(t?c.measureText(t).width+10:0);if(eq){e=equal(eq,e,16)}said.push([x-4,e+8])}
+ const said=[];if(sp>1.6)for(const [b,t,eq] of tempo){const i=b-1;if(i<b0||i>b1)continue;const x=Math.max(barX(i)+26,said.length?said.at(-1)[1]+4:-1e9);c.globalAlpha=1;c.fillStyle=INK;c.font=`700 14px Baskerville,"Times New Roman",serif`;c.fillText(t,x,v.R-9);let e=x+(t?c.measureText(t).width+10:0);if(eq){e=equal(eq,e,v.R-10)}said.push([x-4,e+8])}
  c.font=`600 12px ${sans}`;c.fillStyle='#53615a'
- for(let b=b0;b<=b1;b++){const no=act?act.num(b):b+first;if(no===null||no%by&&!(no===1&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(no,x,17)}
+ for(let b=b0;b<=b1;b++){const no=act?act.num(b):b+first;if(no===null||no%by&&!(no===1&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(no,x,v.R-9)}
  if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;const ends=[];places.forEach(([b,t])=>{const x=barX(b-1);let j=0;while(ends[j]>x-6)j++;ends[j]=x+5+c.measureText(t).width;const y=H-inset()-8-j*18;c.fillRect(x,y-12,1.5,14+j*18);c.fillText(t,x+5,y)})}
  c.globalAlpha=1
 }
@@ -340,7 +345,7 @@ function attach(el){
  const xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
  const sweep=([x,y],free)=>{view();const h=near(x,y,free?40:26),t=h&&!free?h.n.at:clamp(timeAt(x),0,T-.01);const k=h?h.l.id+h.n.i:'';if(k!==last||!k){last=k;if(h){glow=performance.now()+700;setTimeout(need,720)}state.touch(t,h&&[[h.l,h.n]])}else state.touch(t);need();return h}
  cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);P.set(e.pointerId,xy(e));fly=null;held=performance.now()+4000;clearTimeout(wait)
-  if(P.size===1){start=xy(e);moved=false;last='';way=0;view();const s=start;if(v.a>.8&&pull>=.95&&s[0]<v.PL&&s[1]>26){const l=rowAt(s[1]);lifted=l?LN.indexOf(l):-1;return}if(state.bending()){const h=grabAt(...s);if(h){grab={...h,b:h.n.b||0,px:Math.max(cam.sp/2,e.pointerType==='touch'?9:6)};state.bend(h.l,h.n,grab.b,true);return}}wait=setTimeout(()=>{if(P.size===1&&!moved){scrubbing=true;state.pause();sweep(s,true)}},260)}else{moved=true;scrubbing=false;lifted=-1;grab=null;way=0}}
+  if(P.size===1){start=xy(e);moved=false;last='';way=0;view();const s=start;if(v.a>.8&&pull>=.95&&s[0]<v.PL&&s[1]>v.R){const l=rowAt(s[1]);lifted=l?LN.indexOf(l):-1;return}if(state.bending()){const h=grabAt(...s);if(h){grab={...h,b:h.n.b||0,px:Math.max(cam.sp/2,e.pointerType==='touch'?9:6)};state.bend(h.l,h.n,grab.b,true);return}}wait=setTimeout(()=>{if(P.size===1&&!moved){scrubbing=true;state.pause();sweep(s,true)}},260)}else{moved=true;scrubbing=false;lifted=-1;grab=null;way=0}}
  cv.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;const p=xy(e);held=performance.now()+4000
   if(P.size===2){const other=[...P].find(([i])=>i!==e.pointerId)[1],d0=Math.hypot(o[0]-other[0],o[1]-other[1]),d1=Math.hypot(p[0]-other[0],p[1]-other[1]),m0=[(o[0]+other[0])/2,(o[1]+other[1])/2],m1=[(p[0]+other[0])/2,(p[1]+other[1])/2]
    // two fingers up and down part the strands; any other pinch changes the size
@@ -359,7 +364,7 @@ function attach(el){
   const p=xy(e),now=performance.now();view()
   if(now-tap<320&&Math.hypot(p[0]-tx,p[1]-ty)<30){tap=0;return zoom(cam.sp>=most()*.8?least()/cam.sp:v.a<.9?readable()/cam.sp:2.1,...p,700)}
   tap=now;tx=p[0];ty=p[1]
-  if(v.a>.8&&p[0]<v.PL&&p[1]>26){const l=rowAt(p[1]);if(l)state.front().includes(l.id)?state.lift(l):state.solo(l)}else{const w=wordAt(...p);w===null?sweep(p):state.word(w)}}
+  if(v.a>.8&&p[0]<v.PL&&p[1]>v.R){const l=rowAt(p[1]);if(l)state.front().includes(l.id)?state.lift(l):state.solo(l)}else{const w=wordAt(...p);w===null?sweep(p):state.word(w)}}
  cv.onpointerup=up;cv.onpointercancel=up
  cv.onwheel=e=>{const r=cv.getBoundingClientRect(),d=e.deltaMode?16:1;held=performance.now()+4000;if(e.ctrlKey||e.metaKey){e.preventDefault();return zoom(Math.exp(-e.deltaY*d*.008),e.clientX-r.left,e.clientY-r.top)}
   view();const x=cam.sx,y=cam.sy;fly=null;cam.sx-=(e.shiftKey?e.deltaY:e.deltaX)*d;if(!e.shiftKey)cam.sy-=e.deltaY*d;view();if(Math.abs(cam.sx-x)+Math.abs(cam.sy-y)>.5)e.preventDefault();need()}
