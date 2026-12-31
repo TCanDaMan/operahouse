@@ -55,7 +55,9 @@ function studyData(){
 function recorded(){
  actx??=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'});actx.resume()
  return getting??=import('./sound/sound.js').then(m=>{
-  rec=new m.StudySound(studyData(),'sound/samples/',actx);rec.voicing=m.VOICES
+  rec=new m.StudySound(studyData(),'sound/samples/',actx);rec.level=id=>rec.on.has(id)?weight(id):0
+  // the piano has one set of keys, so softer players simply strike more gently
+  const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)):1;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES
   rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));sweepF()}
   rec.onEnd=()=>{stop();pos=0;bits();stage.reveal(0,900)}
   return rec
@@ -116,12 +118,27 @@ const BOT={treble:30,alto:24,tenor:22,bass:18},clefAt=(l,bar,beat)=>l.cl.findLas
 LN.forEach(l=>l.n.forEach(n=>n.h=n[4]-BOT[clefAt(l,n[0],n[1])]))
 const SAYS={'Sehr langsam':'very slow','Wie vorher':'as before','Etwas zurückhaltend':'holding back a little','Sehr gehalten':'very sustained','Etwas gedehnt':'stretched a little','ten.':'held for its full length','ausdrucksvoll':'with expression','sehr gehalten':'very sustained','sehr ausdrucksvoll':'with great expression','sehr getragen':'solemn and very sustained','get.':'the section divides','Dämpfer weg':'mutes off','mit Dämpfer':'with mutes','sehr zart':'very tender','weich':'soft and gentle'}
 const NAMES=i=>B[i][2]<0?['C','D♭','D','E♭','E','F','G♭','G','A♭','A','B♭','B']:['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B']
-let told='',lastBar=-1,lastWin=''
+let told='',front=[],lastBar=-1,lastWin=''
 const stage=Stage({B,LN,T,colour:col,clefAt,keyOf,tempo:SCORE.tempo,places:PLACES,state:{
  shown:lines,look:()=>look,pos:()=>pos,on:()=>on&&!loading,bar:barAt,
  pause(){if(on)stop()},done:bits,nudge:s=>seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+s))][4]),
+ front:()=>front,lift(l){front=front.includes(l.id)?front.filter(x=>x!==l.id):[...front,l.id];balance();told=front.length?front.map(id=>byId[id].name).join(' and ')+' in front, everyone else softer. Tap the name to put '+(front.length>1?'one':'it')+' back.':'';stage.need();cap()},
+ pulled:gripAt,
  solo(l){const s=secOf(l.id);act('fsec',s.id)},
  touch(t,notes){if(on&&notes===undefined)return;if(on)stop();pos=t;if(notes){if(!rec)wake();notes.forEach(([l,n])=>pluck(l.id,n[3]));const [l,n]=notes[0];told=`${l.name}: ${NAMES(barAt(n.at))[n[3]%12]}, bar ${n[0]}`}sweepF();bits()}}})
+// the balance: whoever is lifted out comes forward, the rest soften
+const weight=id=>!front.length?1:front.includes(id)?1.2:.2
+function balance(){if(!rec)return;rec.setLines([...rec.on]);if(piano&&rec.playing)rec.replan()}
+const PULLS=[[.25,'One strand: everyone on the same scale. Lines that merge are playing the same notes.'],[.75,'The four families.'],[2,'Every player on their own line.']]
+function gripAt(p){const g=$('fgrip');if(!g)return;g.style.setProperty('--p',p);g.setAttribute('aria-valuenow',Math.round(p*100));g.setAttribute('aria-valuetext',PULLS.find(v=>p<v[0])[1]);if(!front.length){told=PULLS.find(v=>p<v[0])[1];cap()}}
+function grip(){
+ const g=$('fgrip');if(!g)return;let y0=0,p0=0,moved=false;gripNow()
+ g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);y0=e.clientY;p0=stage.pulled;moved=false}
+ g.onpointermove=e=>{if(!g.hasPointerCapture(e.pointerId))return;if(Math.abs(e.clientY-y0)>4)moved=true;if(moved)stage.pull(p0+(e.clientY-y0)/104,true)}
+ g.onpointerup=e=>{if(moved)return stage.pull([0,.5,1].reduce((m,s)=>Math.abs(s-stage.pulled)<Math.abs(m-stage.pulled)?s:m));const r=g.getBoundingClientRect();stage.pull(e.clientY<r.top+r.height/3?0:e.clientY<r.top+r.height*2/3?.5:1)}
+ g.onkeydown=e=>{const d={ArrowDown:.5,ArrowRight:.5,ArrowUp:-.5,ArrowLeft:-.5}[e.key];if(d){e.preventDefault();e.stopPropagation();stage.pull(stage.pulled+d)}}
+}
+const gripNow=()=>{const g=$('fgrip');if(g){g.style.setProperty('--p',stage.pulled);g.setAttribute('aria-valuenow',Math.round(stage.pulled*100))}}
 function wordsHere(a,b){
  const w=[...new Set([...SCORE.tempo.filter(t=>t[1]&&t[0]>=a&&t[0]<=b).map(t=>t[1]),...lines().flatMap(id=>byId[id].w.filter(v=>v[0]>=a&&v[0]<=b).map(v=>v[2]))])]
  return w.slice(0,innerWidth<=760?2:4).map(t=>`<i lang="de">${t}</i> ${SAYS[t]||''}`).join('; ')
@@ -137,7 +154,7 @@ function cap(){
  const el=$('fcap');if(!el||!stage.info.cam)return;const [a,b]=stage.window,close=stage.info.sp>3.4,k=told+'|'+(close?barAt(a+.01)+'-'+barAt(b-.01):'far')
  if(k===lastWin)return;lastWin=k;el.innerHTML=told||(close&&look!==2&&wordsHere(barAt(a+.01)+1,barAt(b-.01)+1))||(close?'Tap a note to hear it. Hold, then slide, to play along the line.':'Pinch, double-tap or press + to go in, all the way to one note.')
 }
-function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';cap()}
+function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
 function bits(){
  const t=$('fplay');if(t){t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')}
  const p=$('fbar');if(p)p.textContent=loading||'Bar '+(barAt(pos)+1);lastBar=barAt(pos)
@@ -146,18 +163,18 @@ function parts(){const s=SEC.find(s=>sel.has(s.id));return sel.size===1&&s.lines
 function nextIn(){const ls=lines();let t=Infinity;for(const id of ls){const l=byId[id];if(l.s.some(n=>n.at<=pos+.01&&n.at+n[8]>pos+.01))return null;const n=l.s.find(n=>n.at>pos);if(n)t=Math.min(t,n.at)}return t===Infinity?null:t}
 function html(){
  return `<div class="full"><div class="between fhead"><button class="crumb" data-do="home">${icon('back')} Parsifal</button><div class="looks">${tabs(['Notes','Both','Ribbons'],look,'look','How to see the music')}</div></div>
- <div class="fstage"><canvas id="fcv" tabindex="0" role="application" aria-label="The score, ${title()}. Arrow keys move by a bar, plus and minus change the size, space plays."></canvas></div>
+ <div class="fstage"><canvas id="fcv" tabindex="0" role="application" aria-label="The score, ${title()}. Arrow keys move by a bar, plus and minus change the size, space plays."></canvas><div class="fgrip" id="fgrip" role="slider" tabindex="0" aria-label="Pull the lines apart" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5h18M3 13h18"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M3 12h18M3 20h18"/></svg><i></i></div></div>
  <div class="fcaprow"><p class="fcap" id="fcap" aria-live="polite"></p><div class="fzoom">${ib('plus','fzoom:1','Closer','circle')}${ib('minus','fzoom:-1','Wider','circle')}<button class="circle" data-do="fwhole" aria-label="See the whole prelude" title="See the whole prelude">All</button></div></div>
  ${map(true)}
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
  <div class="between fwho"><h2>${title()}</h2>${parts()}${sel.size?'<button class="pill line all" data-do="fsec:all">Show everyone</button>':''}</div>
  <div class="pit" role="group" aria-label="The orchestra. Choose whose parts to see.">${ROWS.map(([a,b])=>`<div>${SEC.slice(a,b).map(s=>`<button data-do="fsec:${s.id}" aria-pressed="${sel.has(s.id)}" style="--c:${COL[s.f]}"><i>${'<b></b>'.repeat(s.lines.length)}</i>${s.name}</button>`).join('')}</div>`).join('')}</div>
  <div class="fmix">${sel.size?tabs(['Everyone','Just mine','Without mine'],mix,'fmix','Who to hear'):''}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button>${sel.size?'<button class="pill line" data-do="fnext">Next entrance</button>':''}</div>
- <p class="hint">Seats light up as they play. Tap seats to bring those players forward, and again to send them back.</p><p class="fcred" id="fcred">${credit()}</p></div>`
+ <p class="hint">Seats light up as they play. Tap seats to bring those players forward, and again to send them back. In the score, drag a player’s name to lift that line out in front.</p><p class="fcred" id="fcred">${credit()}</p></div>`
 }
 let boxes=0
 function after(){
- if(view==='full'){lastWin='';stage.load();stage.attach($('fcv'));bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(view!=='full')return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
+ if(view==='full'){lastWin='';stage.load();stage.attach($('fcv'));grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(view!=='full')return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
 }
 function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}told='';view='full';pos=B[bar-1][4];render();scrollTo(0,0);$('app').focus({preventScroll:true});stage.arrange();stage.whole();clearTimeout(open.t);open.t=setTimeout(()=>{if(view==='full')stage.visit(pos,2200)},650)}
 function act(cmd,arg){
@@ -170,7 +187,7 @@ function act(cmd,arg){
   case 'full':open(i||1);break
   case 'fsit':open(1,arg);break
   case 'look':if(view!=='full')return false;look=i;save_();redo();break
-  case 'fplay':if(on)stop();else{const [a,b]=stage.window;if(pos<a-.01||pos>b){pos=Math.min(T-1,B[Math.min(B.length-1,barAt(a+.01)+(a>.5?1:0))][4])}told='';start();stage.need()}break
+  case 'fplay':if(on)stop();else{const [a,b]=stage.window;if(pos<a-.01||pos>b){pos=Math.min(T-1,B[Math.min(B.length-1,barAt(a+.01)+(a>.5?1:0))][4])}if(!front.length)told='';start();stage.need()}break
   case 'fzoom':stage.zoom(i>0?1.9:1/1.9);break
   case 'fwhole':stage.whole(1400);break
   case 'fpage':{const [a,b]=stage.window,n=Math.max(1,Math.floor((barAt(b)-barAt(a))*.7));seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+i*(n>40?8:n)))][4]);break}
@@ -178,7 +195,7 @@ function act(cmd,arg){
   case 'fmix':live(()=>mix=i);break
   case 'fpiano':again(()=>piano=!piano);break
   case 'fone':live(()=>one=i);regroup();break
-  case 'fsec':live(()=>{one=0;if(arg==='all')sel=new Set();else if(sel.has(arg))sel.delete(arg);else sel.add(arg);if(!sel.size)mix=0});regroup();break
+  case 'fsec':live(()=>{one=0;if(arg==='all')sel=new Set();else if(sel.has(arg))sel.delete(arg);else sel.add(arg);if(!sel.size)mix=0;front=[];told=''});regroup();break
   case 'fnext':{const t=nextIn();let q=t;if(q===null){q=Infinity;for(const id of lines()){const l=byId[id];let end=pos;for(const n of l.s)if(n.at>end+1.9){q=Math.min(q,n.at);break}else if(n.at+n[8]>end)end=n.at+n[8]}}if(q<T)seek(B[barAt(q)][4]);break}
   default:return false}
  return true
