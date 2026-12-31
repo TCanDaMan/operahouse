@@ -1,0 +1,98 @@
+# printed wedges, by the note where they begin: < or >, players | bar:beat; expand.py puts them into the notes.
+< vn1 | 4:1 5:4 8:4 10:3.5 11:1 12:1 17:3 20:1 26:3.5 27:4
+< vn2 | 4:1 5:3 8:1 10:3 11:1 12:1 17:3 20:1 26:3.5 27:4
+< va | 4:3 5:3 8:3 10:3 11:1 12:1 17:3 20:1 26:3
+< vc | 4:4 8:2 10:4 11:1.5 12:1.5 13:1.5 14:1.5 15:1.5 16:1.5 17:3 20:2 26:3
+< cb | 11:1 26:3
+> cb | 12:1
+> vn1 vn2 va | 7:1 9:1
+> vc | 7:1
+< ob1 | 26:4 27:4 28:1
+< cl1 cl2 | 27:4 28:1
+< eh | 27:1
+< hn2 | 26:2.5 28:1
+< hn3 | 28:3
+< hn4 | 26:2.5 28:2
+< bn1 bn2 | 26:2.5 28:3
+< bn3 cbn | 26:3 28:3
+< tb2 | 28:2
+< tu | 28:3
+< ob1 ob2 cl1 cl2 cl3 | 30:3.5
+< eh hn1 | 30:2 31:4 32:4
+< hn2 | 30:2.5 32:4
+< hn3 | 30:1 32:3
+< hn4 bn1 bn2 | 30:2.5 32:4
+< bn3 cbn tu | 30:3 32:3
+< vn1 vn2 | 30:3.5 31:4 32:3 33:4 34:4
+< va vc | 30:3
+< cb | 32:4.5
+< tb1 tb2 | 32:2
+> ob1 ob2 cl1 cl2 cl3 | 31:1 32:1
+> eh hn1 hn2 hn4 | 31:1 32:1 33:1 34:1
+> hn3 | 31:1 33:1 34:1
+> bn1 bn2 | 31:1 33:1 34:1
+> bn3 | 31:1 32:1
+> cbn | 31:1 32:1 33:1
+> tu | 31:1 33:1 34:1
+> tb1 tb2 tb3 | 33:1 34:1
+> vn1 vn2 | 31:1 33:1
+< vn1 | 41:1 43:1 51:1
+> vn1 | 41:2 43:2 52:1
+< vc | 41:1 43:1 51:1
+> vc | 41:4 43:4 52:1
+< bn1 bn2 bn3 | 51:1 58:1
+> bn1 bn2 bn3 | 52:1 59:2
+< vn2 va | 51:1
+> vn2 va | 52:1
+< eh | 58:1
+> cl1 cl2 cl3 hn1 hn3 hn4 | 59:2
+> eh | 60:1
+< cl1 bn1 bn2 bn3 | 71:1
+< cb | 71:2 73:1
+< ob2 ob3 cl1 cl2 bn1 bn2 bn3 vn1 vc | 73:1
+< hn1 | 73:2
+< hn2 | 73:3
+< hn2 hn3 hn4 vn1 vn2 va vc | 77:4
+< eh | 85:2 98:3 99:1
+> eh | 86:1 99:3
+> cl2 cl3 bn2 bn3 | 86:1
+< hn1 hn2 hn3 hn4 | 88:1
+> hn1 hn2 hn3 hn4 bn3 | 89:1 92:1
+< hn1 | 91:3
+< vc | 89:1.33 90:1 92:3 96:1 100:2
+> vc | 89:3 91:1 100:4
+< vn1 | 94:3 97:3 101:3
+> vn1 | 95:1 102:1
+> vn2 va cb | 95:1
+< cl2 bn1 | 98:3 99:1
+> cl2 bn1 | 99:3
+< bn1 ob1 | 103:1
+< bn3 | 104:1
+< vn2 va cb | 107:1
+> hn2 | 129:2
+< cl1 cl2 cl3 bcl | 133:1
+< bcl vc cb | 142:1
+< vn2 va | 142:2
+< fl1 fl2 ob1 eh cl1 bn1 bn2 bn3 bcl | 152:3
+> fl1 fl2 ob1 ob2 eh cl1 cl2 bn1 bn2 bn3 bcl va | 153:3
+< fl1 fl2 ob1 cl2 | 154:2
+< ob2 eh cl1 bn1 bn2 bn3 bcl va | 154:3
+> fl1 fl2 ob1 ob2 eh cl1 cl2 bn1 bn2 bn3 bcl | 155:1
+< hn1 | 156:3.5
+> hn1 | 157:1
+> vn1 vn2 | 178:3
+> bn3 vc | 179:3
+< bn1 bn2 bn3 vn2 va vc cb | 181:1
+< vn1 | 181:2
+> bn1 bn2 bn3 vn1 vn2 va vc cb | 182:1
+> vn1 | 194:2
+> hn1 hn2 hn3 | 200:2
+< vn1 vn2 va vc | 209:3 216:1 224:1
+> vn1 vn2 va vc | 210:1 216:3
+> vn1 | 224:3 225:2.5
+> vn2 va vc | 224:3 225:3
+< vn1 vn2 va vc | 225:1
+> tb1 tb2 tb3 tu | 213:2
+< hn1 hn2 hn4 | 217:3
+< hn1 hn3 hn4 bn1 bn2 bn3 cbn tb1 tb2 tb3 tu vn1 vn2 va vc | 231:1 237:1
+< hn2 | 237:1
