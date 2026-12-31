@@ -769,7 +769,7 @@ S1 44 | 0+2:r 2+2:D3
 T1 44 | 0+1:r 1+2:Gb2 3+1:F2
 M 45 0 U p
 M 45 0 L p
-U1 45 | 0+1:Ab3 1+1:Bb3 2+1:r 3+1:B3,C4
+U1 45 | 0+1:Ab3 1+1:Bb3 2+1:r 3+1:Bb3,C4
 S1 45 | 0+2:Eb3 2+1:r 3+1:E3
 T1 45 | 0+2:Gb2 2+1:r 3+1:Gb2
 M 46 1 U (4 Hr.)
@@ -797,6 +797,7 @@ T1 48 | 0+1:C#3 1+1:C3 2+1:B2 3+1:F#2
 M 49 0.5 U1 slur 49 1.5
 M 49 2.5 U1 slur 49 3.5
 M 49 0 T1 slur 49 3.75
+# ? bar 49 U1 at 2.5: no natural is printed before D4, after the D sharp at 0.5; entered as D natural
 U1 49 | 0+.5:r .5+1:B3,D#4,A4 1.5+.5:C4,E4,G4 2+.5:r 2.5+1:A3,D4,F#4 3.5+.5:^A3,C4,F4
 T1 49 | 0+1:G2 1+.75:A2 1.75+.25:B2 2+1:C3 3+.75:D#3 3.75+.25:E#3
 # bar 50, last note of the lower staff (F3): no sharp in print after the F natural of beat 2; entered as F#3, as in bar 47. FULL SCORE p. 299: F sharp, as entered
@@ -1019,6 +1020,7 @@ M 73 4 L !
 M 73 3.5 L cresc.
 M 73 .5 S1 slur 73 1.5
 U1 73 | 0+.5:r .5+1:F#4,B#4 1.5+.5:F#4,C#5 2+.5:r 2.5+.5:D5 3+.25:~D5 3.25+.25:E#5 3.5+.5%:F#5,F##5,G#5
+# ? bar 73 D1 at 3.5: no natural is printed before B4, after the B sharp at 0.5; entered as B natural
 D1 73 | 0+2.5:r 2.5+1:G#4 3.5+.5:B4
 S1 73 | 0+.5:r .5+1:A3 1.5+.5:A3 2+.5:r 2.5+1:F#3 3.5+.5:E#3
 T1 73 | 0+1:D#3 1+1:D3 2+1:C#3 3+.5:B2 3.5+.25:G#2 3.75+.25:F2
@@ -1161,7 +1163,8 @@ M 83 0 T1 slur 83 3.5
 U1 83 | 0+1:G4,Bb4,F5 1+1:D4 2+1:E4 3+1:F4
 S1 83 | 0+.5:C#3 .5+.5:E3 1+.5:/G3 1.5+.5:/A3 2+1:/Bb3 3+.5:D3 3.5+.5:Db3
 I1 83 | 0+.5:r .5+1.5:E3 2+.5:r 2.5+1.5:/G3
-T1 83 | 0+2:E2 2+1.5:D2 3.5+.5:Db2
+# ? bar 83 T1: the sharp before E2 is clear in print, though the harmony is odd; entered as printed
+T1 83 | 0+2:E#2 2+1.5:D2 3.5+.5:Db2
 # bar 84: the first chord is rolled up to F4; a dotted line shows the inner voice F4 - E4 - Eb4 moving from the upper staff to the lower and back
 M 84 0 U fp
 M 84 0.75 U p
@@ -1257,7 +1260,7 @@ L1 90 | 0+.5:D#3,F#3,B3,D#4 .5+.5:C#3,C#4 1+.75:B2,B3 1.75+.25:A#2,A#3 2+.75:G#2
 M 91 0 U1 tenuto
 M 91 2 U1 tenuto-3.5
 M 91 0 L1 wedge-3.75
-U1 91 | 0+2:B4,E5,G#5,B5 2+.5:C#5,E5,A#5,C#6 2.5+.5:D#5,F#5,D#6 3+.5:E5,G5,E6 3.5+.5:F#5,A5,E6,F#6
+U1 91 | 0+2:B4,E5,G#5,B5 2+.5:C#5,E5,A#5,C#6 2.5+.5:D#5,F#5,D#6 3+.5:E5,G#5,E6 3.5+.5:F#5,A#5,E6,F#6
 L1 91 | 0+.75:C#2,C#3 .75+.25:B1,B2 1+.75:A#1,A#2 1.75+.25:G#1,G#2 2+.75:F#1,F#2 2.75+.25:E2 3+.75:D#2 3.75+.25:C#2
 M 92 0 U1 tenuto
 M 92 1 D1 slur 92 2
@@ -1402,6 +1405,7 @@ M 106 0 S1 slur 106 2.5
 U1 106 | 0+1.5:Bb5 1.5+.5:A5 2+1.5:Ab5 3.5+.25:G5 3.75+.25:F5
 D1 106 | 0+1.5:G4 1.5+.5:r 2+1:F4 3+.5:^F4 3.5+.5:r
 I1 106 | 0+2:Eb5 2+1:C5 3+1:Bb4
+# ? bar 106 S1 at 1.5: no natural is printed before F4, though the key has F sharp; F natural fits the harmony and is kept
 S1 106 | 0+1.5:Bb3 1.5+.5:C4,F4 2+.5:Eb4 2.5+1:D4 3.5+.5:Ab4
 T1 106 | 0+2:Eb3 2+2:Bb2
 M 107 2.5 U1 slur 108 0
@@ -1414,7 +1418,7 @@ M 108 1.25 U1 slur 108 3.5
 M 108 0.5 D1 slur 108 2
 M 108 0 D1 slur 108 .5
 U1 108 | 0+1:Bb4 1+.25:~Bb4 1.25+.25:Bb4 1.5+.5%:C5,Bb4,A4,Bb4 2+1.5:F5 3.5+.5:Eb5
-D1 108 | 0+.5:~F4 .5+1.5:Eb4 2+2:Eb4,Ab4
+D1 108 | 0+.5:~F4 .5+1.5:Eb4 2+2:Eb4,A4
 L1 108 | 0+2:G2,Bb3 2+2:Gb2,C3
 M 109 0 U1 slur 110 1
 M 109 0 D1 slur 109 2
