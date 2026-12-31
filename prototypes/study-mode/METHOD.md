@@ -12,23 +12,33 @@ Accuracy matters more than distance. A stretch that is half done and checked is 
 ## Sources (all out of copyright in the US; check other countries before a release)
 | what | archive.org id | notes |
 |---|---|---|
-| Notes, sung words, stage directions, piano | `parsifaleinbhn00wage` | Rubinstein, Schott, Mainz 1882. Image n = printed page + 3 |
+| Notes, sung words, stage directions, piano | `parsifaleinbhn00wage` | Rubinstein, Schott, Mainz 1882. PDF in the project files |
 | Orchestra, whole opera (later step) | `wagner23571parsifal` | Schott full score, 377 pages, about 1910, with rehearsal numbers. Image n150 = p. 139 = end of Act I. Looked at one page only: complete and readable |
 | Wagner's printed poem, 1877 | `11359925bsb` | differs from the sung words in places |
 | Older English | `parsifalfestival1880wagn` Corder; `parsifalinenglis00wagn` Forman 1899; `parsifalstagecon00wagn` Glyn 1904 | text at `/stream/<id>/<id>_djvu.txt`, double spaces between words, many reading errors |
 
-The cloud container cannot open archive.org. The browser pane of the desktop app can.
-Open `https://archive.org/download/parsifaleinbhn00wage/page/n89_w1600.jpg` (n89 = p. 86). It moves to another host, so run
-the first script in a separate call after the page has loaded, and repeat it once if refused. Then define a zoom:
+### Reading the vocal score
+Tyler put the scan in the project files: `/mnt/project-files/study-mode/scans/parsifaleinbhn00wage.pdf`. **Page of the PDF = printed page + 4**
+(checked at pp. 2, 8, 56, 94, 117, 163, 202, 229 and 261). No browser and no desktop app is needed. Use printed page numbers with the script:
 
-    window.V=(x,y,w)=>{let i=document.images[0];document.body.style.cssText='margin:0;overflow:hidden;background:#fff';i.style.cssText=`position:absolute;max-width:none;max-height:none;cursor:auto;width:${w}px;height:auto;left:${-x*w}px;top:${-y*w*3136/2318}px`;return i.src.match(/page=n\d+/)[0]}; V(.03,.04,2400)
+    python3 scan.py 88 out                                        whole page, to look at first
+    python3 scan.py 88 out .03 .50 .45 .25  .32 .50 .45 .25       two views: left, top, width, height as fractions of the page
 
-x and y are fractions of the page. At w=2400 one view shows 43% of the width: use x = .03, .32, .58. Use w=3000 (x = .03, .33, .63)
-for dense piano. Batch several views and screenshots in one call (limit 50 seconds).
+Then open the PNG files. .45 x .25 is good for voices; use .30 x .18 for dense piano, and smaller still for a doubtful note.
+Write views to a scratch folder, not to the project files. If you started in the browser, change over: the pictures here are sharper.
+(In the browser, archive.org image n = printed page + 3. The PDF is one page further on.)
+
+### Older translations and the 1877 poem
+These are not in the project files, and the cloud container cannot open archive.org.
+- If your thread already has the desktop app's browser pane, read them there at the addresses above.
+- If not, do NOT ask Tyler for it, look for another way in, or quote from memory. Leave them out of `older` and put
+  `"older_checked": false` and `"poem_checked": false` at the top of the JSON. Write your own line from the German as sung.
+  One thread that can open them compares every stretch later and adds the notes. A stretch counts as finished without this step.
+- Check the list in `/mnt/project-files/study-mode/scans/` first: if the PDFs have been added since, use `pdftotext -layout`.
 
 ## Order of work
 1. Look at each page whole; count bars per system; write the `S` lines.
-2. Zoom and read every system in three overlapping views, voice first, then piano. Look at anything doubtful again at w=3600.
+2. Zoom and read every system in three overlapping views, voice first, then piano. Look at anything doubtful again in a smaller view.
 3. Type the notes. Write what is printed. If the print looks wrong, enter the likely note and say so in a `#` comment above the bar.
 4. Run `python3 check_stretch.py score/voices/<stretch>.txt`. Fix faults. Look at each "look" item again on the scan:
    a sung note outside the piano chord is often right (passing note), but it is where reading errors show up.
@@ -69,11 +79,11 @@ for dense piano. Batch several views and screenshots in one call (limit 50 secon
 One statement per sentence or verse, in the order sung. For each line, its statements joined with spaces must equal its sung words; the checker compares.
 
 ## Translation rules (Tyler wants it faithful: purists will notice)
-1. The German as sung is the main text. Take it from the score, never from the 1877 poem. Where the poem differs, say so in a note.
+1. The German as sung is the main text. Take it from the score, never from the 1877 poem. Where the poem differs, say so in a note (if you can open it).
 2. Meanings, word by word or phrase by phrase, plain, with a hint where grammar misleads (`mein'` in "mein' gedenkt" is "of me").
 3. One plain English line. It is a guide, not a singing version. No rhyme, no added ideas, no softening, no invented old English. If Wagner is odd or unclear, stay odd and explain in a note.
 4. A note for every loaded, disputed or old word. Reuse the ids and wording already in `grail-text.json` (`mitleid`, `wandeln`, `leib`, ...).
-5. Compare with Corder, Forman and Glyn AFTER writing your own line. If one of them understood the sentence differently, write a note.
+5. Where you can open them, compare with Corder, Forman and Glyn AFTER writing your own line. If one of them understood the sentence differently, write a note.
    Their texts come from machine reading: quote only words you can read clearly, and mark gaps.
 6. Everything stays a draft until a named human expert has reviewed it. Contact nobody outside the project.
 
