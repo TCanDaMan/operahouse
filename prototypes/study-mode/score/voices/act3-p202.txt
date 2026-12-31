@@ -38,6 +38,7 @@ U1 5 | 0+3:C4 3+1:B3
 D1 5 | 0+1.5:Bb3 1.5+.5:A3 2+2:Ab3
 I1 5 | 0+2:~Eb3 2+2:x
 L1 5 | 0+1:~F2 1+1:Gb2 2+2:D3,F3
+M 5 0 I1 slur 5 2
 M 5 0 U p
 M 5 0 U slur 6 0
 M 5 0 U slur 5 2
@@ -223,7 +224,7 @@ M 16 0.25 L slur 16 0.75
 M 16 1.25 L slur 16 1.75
 M 16 2.25 L slur 16 2.75
 M 16 3.25 L slur 16 3.75
-U1 17 | 0+1%:Gb4,Ab4,A4,C5 1+1%:Gb4&^C5,A4&Eb5,A4&F5,C5&Gb5 2+1%:G4,A4,Bb4,Db5 3+1%:G4&^Db5,G4&Bb4&E5,G4&Bb4&F#5,Db5&G5
+U1 17 | 0+1%:Gb4,Ab4,A4,C5 1+1%:Gb4&^C5,A4&Eb5,^A4&F5,C5&Gb5 2+1%:G4,A4,Bb4,Db5 3+1%:G4&^Db5,^G4&Bb4&E5,^G4&^Bb4&F#5,Db5&G5
 D1 17 | 0+.5:Eb4 .5+.25:E4 .75+.25:F4 1+1:x 2+.5:E4 2.5+.25:F4 2.75+.25:Gb4 3+1:x
 S1 17 | 0+.75:C4 .75+.25:A3 1+.25:~A3 1.25+.25:C4 1.5+.5:/E4 2+.75:\Db4 2.75+.25:Bb3 3+.25:~Bb3 3.25+.5:Db4 3.75+.25:/E5
 L1 17 | 0+1%:A3,Ab3,Gb3,F3 1+1%:Fb3,Eb3,C3,A2 2+1%:Bb3,A3,G3,Gb3 3+1%:F3,E3,Db3,Bb2
@@ -330,6 +331,7 @@ N gur bass F2 F4 | Gurnemanz
 U1 23 | 0+.25:^C#5,^Bb5 .25+.5:Bb4,C#5,G5,Bb5 .75+.25:Bb4,C#5,E5,G5,Bb5 1+.25:~Bb4,C#5,E5,G5,Bb5 1.25+.5:B4,D5,F#5,B5 1.75+.125:B4,D5,B5 1.875+.125:D5,G5,D6 2+.25:~D5,G5,D6 2.25+.5:D5,G5,B5,D6 2.75+.25:D5,G5,B5,D6 3+.25:E5,^G5,^B5,^D6,E6 3.25+.25:F#5,Ab5,D6,F#6 3.5+.25:G5,B5,C#6,G6 3.75+.25:Ab5,C6,F6,Ab6
 S1 23 | 0+1.25:x 1.25+.5:D4,F#4 1.75+.125:D4,F#4 1.875+.125:G4,B4
 L1 23 | 0+.5:E3,G3,Bb3,E4 .5+.25:D#3,G3,Bb3,D#4 .75+.25:C#3,^G3,^Bb3,C#4 1+.5:B2,B3 1.5+.5:A2,A3 2+.5:G2,B2,D3,G3 2.5+.5:F#2,B2,F#3 3+.5:E2,E3 3.5+.375:Eb2,Eb3 3.875+.125:D2,D3
+M 23 1.75 U1 slur 23 1.875
 M 23 .25 U (ten.)
 M 23 0 L (ten.)
 M 23 0 U f
@@ -620,7 +622,6 @@ M 38 0 A1 slur 38 3
 M 38 0 D1 slur 38 1.5
 # this slur runs into the other hand, as printed
 M 38 1.5 D1 slur 38 2
-M 38 2 T1 slur 39 0
 M 38 0 L1 slur 39 0
 U1 39 | 0+4:G4
 D1 39 | 0+4:Db4
@@ -1197,6 +1198,7 @@ M 93 3.5 U !
 U1 94 | 0+2:r 2+1.5:A#3 3.5+.5:G#4
 D1 94 | 0+.5:/^G3 .5+.5:A#3 1+1%:\C#3,E3,G3,A#3 2+1:D4 3+1:/C#4
 L1 94 | 0+2:x 2+2:r
+M 94 0 D1 slur 94 .5
 M 94 0 U p
 M 94 2 U1 p
 M 94 2 U1 (Vl.)
@@ -1532,7 +1534,7 @@ M 134 0 L p
 M 134 3 L più p
 R1 135 | 0+4:r
 L1 135 | 0+.75:~Bb2 .75+.25%:A2,Bb2 1+1%:Db3,Cb3,Bb2 2+1:Bb2 3+.5:r 3.5+.5:Bb2
-M 135 0 L1 slur 135 5/3
+M 134 3 L1 slur 135 5/3
 M 135 3.5 L1 wedge
 R1 136 | 0+2:F4,A4 2+1.5:D4,F4 3.5+.5:Bb3,D4
 L1 136 | 0+.5:A2,D3 .5+3.5:r
@@ -1815,6 +1817,7 @@ U1 172 | 0+3.5:Ab4 3.5+.5:G4
 D1 172 | 0+4:Bb3,Db4
 L1 172 | 0+4:E2
 T1 172 | 0+1:E1 1+3:x
+M 172 0 L1 slur 173 0
 M 172 0 U pp
 M 172 0 U1 slur 173 2
 S 210 1 173 178
@@ -1868,6 +1871,8 @@ M 177 2 L1 wedge
 M 177 3.5 L1 wedge
 L1 178 | 0+4:E2
 T1 178 | 0+1:E1 1+3:x
+M 178 2 U1 slur 179 0
+# ? 179: the held Db4 is entered as tied, but the print draws ties only for G4 and Bb3; it may be struck again as the end of the slur
 S 210 2 179 184
 S 210 3 185 191
 S 210 4 192 197
@@ -1967,11 +1972,12 @@ U1 191 | 0+2:~F4 2+1.5:Bb3 3.5+.5:C4
 D1 191 | 0+4:Bb3
 S1 191 | 0+3.5:Db3 3.5+.5:Eb3
 L1 191 | 0+4:Gb2
+# 191: the inner slur ends on the right hand's F3 in bar 192
 M 191 0 U p
 M 191 0 U (Saiten.)
 M 191 0 L p
 M 191 0 U1 slur 192 3
-M 191 0 S1 slur 191 3.5
+M 191 0 S1 slur 192 0
 M 191 0 L1 slur 192 3
 U1 179 | 0+2:~G4 2+.5:~G4 2.5+1.5:r
 I1 179 | 0+3:~Db4 3+.5:~Db4 3.5+.5:r
@@ -2090,6 +2096,7 @@ M 209 0 S1 slur 209 3
 V gur 210 | 0+1:B2=Ort: 1+1.5:r 2.5+.5:G3=da 3+.5:G3=zieht 3.5+.5:C4=man
 R1 210 | 0+2:G#3,E4,B4 2+1:Eb4,C5 3+.5:~Eb4,C5 3.5+.5:r
 L1 210 | 0+2:E2 2+2:C3,Eb3,G3,C4
+# 210: a slur also goes from the right hand's G#3 down to the left hand's G3
 M 210 0 U >
 M 210 1.75 U !
 M 210 0 L >
@@ -2296,7 +2303,7 @@ M 232 1 U molto cresc.
 M 232 1 L molto cresc.
 U1 233 | 0+3:G4 3+1:A4
 D1 233 | 0+.25:G3,Bb3 .25+.75%:\D3,/G3&Bb3,\D3,/G3&Bb3,\D3,/G3&Bb3 1+1%:\D3,/G3&Bb3,\D3,/G3&Bb3,\D3,/G3&Bb3,\D3,/G3&Bb3 2+1%:\D3&G3,/Bb3&D4,\D3&G3,/Bb3&D4,\D3&G3,/Bb3&D4,\D3&G3,/Bb3&D4 3+1%:\D3&G3&Bb3,/D4&G4,\D3&G3&Bb3,/D4&G4,\D3&G3&Bb3,/D4&G4,\D3&G3&Bb3,/D4&G4
-S1 233 | 0+.25:D3 .25+3.75:x
+S1 233 | 0+.25:~D3 .25+3.75:x
 L1 233 | 0+4:E2
 M 233 0 U ff
 M 233 0 U1 ^
@@ -2330,8 +2337,9 @@ D1 238 | 0+2~3:G3,Bb3 2+2~3:G3,Bb3
 L1 238 | 0+2~3:Eb2,Db3 2+2~3:Eb2,Db3
 U1 239 | 0+1:Gb4 1+1:Ab4 2+1:Cb5 3+1:Bbb4
 D1 239 | 0+.25:Gb3,Bbb3 .25+.75%:\Db3,/Gb3&Bbb3,\Db3,/Gb3&Bbb3,\Db3,/Gb3&Bbb3 1+1%:\Db3&Gb3,/Bbb3&Db4,\Db3&Gb3,/Bbb3&Db4,\Db3&Gb3,/Bbb3&Db4,\Db3&Gb3,/Bbb3&Db4 2+1%:\Db3&Gb3&Bbb3,/Db4&Gb4,\Db3&Gb3&Bbb3,/Db4&Gb4,\Db3&Gb3&Bbb3,/Db4&Gb4,\Db3&Gb3&Bbb3,/Db4&Gb4 3+1%:\Db3&Gb3&Bbb3,/Db4,\Db3&Gb3&Bbb3,/Db4,\Db3&Gb3&Bbb3,/Db4,\Db3&Gb3&Bbb3,/Db4
-S1 239 | 0+.25:Db3 .25+3.75:x
+S1 239 | 0+.25:~Db3 .25+3.75:x
 L1 239 | 0+4:Eb2
+# 239: the slur in the upper staff and the ties of Db4 and Eb2 go on into the next stretch
 M 239 0 U ff
 M 239 0 U1 ^
 M 239 1 U1 ^
