@@ -48,7 +48,7 @@ const TINT=[['#f9e8c4','#e7d3c4'],['#e3ead2','#f6e7bd'],['#f3e3bd','#ead0b4'],['
 const wash=scenes.flatMap(s=>[[s.t0/T,tint(s)[0]],[Math.min(1,s.t1/T-1e-6),tint(s)[1]]])
 /* ---------- sound: a recording where there is one (the prelude), the sampled players from there on */
 const SPECIAL={tr:{timpani:'timpaniRoll'},pizz:{celli:'celliPizz',basses:'celliPizz',violins:'violinsPizz'}} // as in sound.js
-/* tapes: the recordings, in order: first and last bar, clock [quarter notes from its start, seconds], files for each sound. fade: it goes on beyond its last bar, so it is taken down there */
+/* tapes: the recordings, in order: first and last bar, clock [quarter notes from its start, seconds], files for each sound. singers: how strongly the sampled singers sing over it (a sampler's strength counts twice in dB). fade: it goes on beyond its last bar, so it is taken down there */
 const engine=tapes=>m=>{
  const line=(c,v,i)=>{let a=1,b=c.length-1;while(a<b){const k=a+b>>1;c[k][i]<v?a=k+1:b=k}const p=c[a-1],n=c[a];return p[1-i]+(n[1-i]-p[1-i])*(v-p[i])/(n[i]-p[i])}
  const sec=[],R=tapes.map(r=>({...r,q0:B[r.a-1][4],q1:B[r.z-1][4]+size(r.z-1)}));let s=0
@@ -82,7 +82,8 @@ const engine=tapes=>m=>{
   lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}
   // where a recording ends, the sampled players of the same names come up
   tick(){const on=this.taped('vn1');if(on!==this.under){this.under=on;for(const x of Object.values(this.buses||{}))x.b.fade(1.6*m.VOICES[x.line][2]*this.level(x.line),.06)}super.tick()}
-  sing(n,...a){const r=plays(n.line)&&!this.lit?.includes(n.line)&&atQ(n.t)
+  sing(n,...a){const q=sings.has(n.line)&&atQ(n.t);if(q?.singers&&this.usable(q))n={...n,v:n.v*q.singers,w:n.w*q.singers}
+   const r=plays(n.line)&&!this.lit?.includes(n.line)&&atQ(n.t)
    // a note tied over the end of a recording is held on by the samples
    if(this.usable(r)&&a[0]<r.t0+r.len-1e-4){if(n.z<r.t0+r.len+.3)return;a[0]=r.t0+r.len}
    if(this.sound==='piano'||!n.marks.includes('fp')||a[0]!==n.a)return Plain.sing.call(this,n,...a)
