@@ -1,0 +1,13 @@
+# Famous moments
+
+Passages people may already know from films, television, adverts and sport, each traced to the opera or symphony it comes from.
+
+- `make.py` holds the list and writes `moments.json`. It adds up every bar and refuses a film or programme without a source.
+- `moments.json` is a plain list, for the web page, the music finder and the iOS app. `kind` is opera, symphony, orchestral or other; nothing in it is opera-only.
+  - `place`: what the work is divided into (`unit`, `of`), which one (`n`) and roughly how far through it (`spot`, 0 to 1, a guess by eye).
+  - `tune.notes`: [MIDI number or null, length in quarter notes]. `by` is a tiny-orchestra instrument, `under` holds other lines, `drawOnly` means the sound is all in `under`. `checked` is the score it was read from; empty means from memory.
+  - `seen`: each use has at least one source that was read. `year` is null when it is not one single event.
+  - `open`: a piece and bar in our own player.
+- Ids match `prototypes/finder/pieces.txt` where both have the passage.
+
+Not in the list because no source confirmed them: Mendelssohn's "Italian" in Breaking Away, Schubert's Unfinished in The Smurfs, the Symphonie fantastique in Sleeping with the Enemy.
