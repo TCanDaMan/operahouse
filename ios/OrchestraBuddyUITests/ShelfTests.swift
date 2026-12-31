@@ -53,11 +53,11 @@ final class ShelfTests: XCTestCase {
     }
     /// A name in a text opens its card; the card leads to the music, and the page of all of them can be searched.
     func testNamesAndWords() {
-        find(app.buttons["The Grail hall"]).tap(); wait(1); find(app.links["Grail"].firstMatch.exists ? app.links["Grail"].firstMatch : app.links.firstMatch).tap(); wait(1.2); shot("word"); app.buttons["Close"].firstMatch.tap(); wait(1)
-        find(app.buttons["Gurnemanz"].firstMatch); shot("who-is-who"); app.buttons["Gurnemanz"].firstMatch.tap(); wait(1.2); shot("gurnemanz")
+        find(app.buttons["The Grail hall"]).coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.5)).tap(); wait(1); find(app.links["word://grail"].firstMatch).tap(); wait(1.2); shot("word"); app.buttons["Close"].firstMatch.tap(); wait(1)
+        find(app.buttons["All names and words"]); shot("who-is-who"); app.buttons["Gurnemanz"].firstMatch.tap(); wait(1.2); shot("gurnemanz")
         app.buttons["Hear Gurnemanz"].tap(); inMusic(116...118); shot("gurnemanz-sings"); app.buttons["Close the music"].tap(); wait(1.2)
         find(app.buttons["All names and words"]).tap(); wait(1); shot("words")
-        app.searchFields.firstMatch.tap(); app.typeText("spear"); wait(1); shot("words-searched"); XCTAssert(app.staticTexts["The holy spear"].exists); XCTAssertFalse(app.staticTexts["Harp"].exists)
+        app.searchFields.firstMatch.tap(); app.typeText("spear"); wait(1); shot("words-searched"); XCTAssert(app.staticTexts["The holy spear"].isHittable, "found by name, so in sight"); XCTAssertFalse(app.staticTexts["Harp"].exists)
     }
     /// The largest reading size: nothing cut off or on top of something else.
     func testLargeText() {

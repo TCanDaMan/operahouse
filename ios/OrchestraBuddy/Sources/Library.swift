@@ -32,9 +32,10 @@ struct Library: Decodable {
         let at: At?
         let tune: String?
         let drawn: Bool
-        func answers(_ asked: String) -> Bool {
+        /// How well it answers a search: 2 by its name, 1 by its text, 0 not at all.
+        func answers(_ asked: String) -> Int {
             let q = asked.trimmingCharacters(in: .whitespaces)
-            return q.isEmpty || ([name] + forms).contains { $0.localizedStandardContains(q) } || q.count > 3 && text.localizedStandardContains(q)
+            return q.isEmpty || ([name] + forms).contains { $0.localizedStandardContains(q) } ? 2 : q.count > 3 && text.localizedStandardContains(q) ? 1 : 0
         }
     }
 

@@ -91,9 +91,10 @@ struct WordsPage: View {
     @State private var shown: Library.Entry?
     @State private var after: (() -> Void)?
     var body: some View {
-        let kinds = guide.library.kinds.map { k in (name: k.name, entries: guide.library.entries.filter { $0.kind == k.id && $0.answers(asked) }) }.filter { !$0.entries.isEmpty }
+        // found by name first, then those whose text speaks of it
+        let kinds = [2, 1].flatMap { how in guide.library.kinds.map { k in (id: "\(k.id) \(how)", name: k.name, entries: guide.library.entries.filter { $0.kind == k.id && $0.answers(asked) == how }) } }.filter { !$0.entries.isEmpty }
         List {
-            ForEach(kinds, id: \.name) { k in
+            ForEach(kinds, id: \.id) { k in
                 Section {
                     ForEach(k.entries) { e in
                         Button { shown = e } label: {

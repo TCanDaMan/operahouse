@@ -507,9 +507,10 @@ final class Stage {
                     }
                 }
                 p.alpha = o * r.show * max(0.45, s.o)
-                let ny = y + 2 * sp + (brief ? 4 : 5)
                 p.rect(side, y, 3, 4 * sp, colour[s.i])
-                if ny - lastY < 11 { continue }
+                // a name stands whole between the strip and the overview, on its own staff, or not at all
+                let mid = y + 2 * sp + (brief ? 4 : 5), ny = clamp(mid, ruler + 14, H - foot - 35)
+                if abs(ny - mid) > max(0, 2 * sp - 5) || ny - lastY < 11 { continue }
                 lastY = ny; p.text(brief ? l.short : l.name, .sans, n > 0.5 || sp > 5 ? (brief ? 12 : 14) : 11, side + 8, ny.rounded(), colour[s.i], halo: true)
             }
         }

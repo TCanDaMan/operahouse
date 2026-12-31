@@ -164,6 +164,13 @@ final class HandsTests: XCTestCase {
         open(0.5); for _ in 0..<3 { score.pinch(withScale: 3, velocity: 3); wait(0.6) }; shot("closest")
         app.buttons["Play"].tap(); wait(2); shot("closest-playing")
     }
+    /// The small staff at deep zoom, in a flat key: treble, alto and bass rows.
+    func testClosestInFlats() {
+        open(0.2); for _ in 0..<6 { drag(at(0.7, 0.55), at(0.7, 0.2)) }; wait(1); shot("low-strings")
+        for _ in 0..<3 { score.pinch(withScale: 3, velocity: 3); wait(0.6) }
+        for i in 1...4 { shot("flats-\(i)"); drag(at(0.7, 0.45), at(0.7, 0.26)); wait(0.8) }
+        for _ in 0..<5 { drag(at(0.7, 0.3), at(0.7, 0.5)) }; wait(0.8); shot("flats-treble")
+    }
     func testLandscape() {
         XCUIDevice.shared.orientation = .landscapeLeft; wait(1.5); shot("landscape-whole")
         at(0.62, 0.4).tap(); wait(3.5); shot("landscape-playing")
