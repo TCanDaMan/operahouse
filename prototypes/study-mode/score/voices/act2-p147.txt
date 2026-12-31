@@ -129,6 +129,7 @@ V c2c 4 | 0+2:F#4=Kna- 2+1:E4=be!
 U1 4 | 0+1:E5 1+1:F5 2+1:G#5
 I1 4 | 0+1:E5 1+1:F#4,A4,D5 2+1:E4,B4
 S1 4 | 0+2:B2 2+1:E3
+M 4 1 I1 slur 4 2
 M 4 0 U1 tr F#5
 M 4 1 U1 tr G#5
 M 4 2 U1 tr A#5
@@ -139,14 +140,16 @@ U1 5 | 0+3:A5
 D1 5 | 0+2:x 2+.5:C#5 2.5+.5:D#5
 S1 5 | 0+1%:F#2,C#3,D#3 1+1%:A3,/C#4,D#4 2+.5:A4 2.5+.5:r
 T1 5 | 0+3:F#2
+# 5: the long slur runs from the left hand up to the right hand's D#5; C#5 is also joined by a curve to C#5 in bar 6
+M 5 2 D1 slur 6 0
 M 5 0 U p
 M 5 0 L p
 M 5 2.5 U cresc.
-M 5 0 S1 slur 5 2
+M 5 0 S1 slur 5 2.5
 
 # bar 6
 U1 6 | 0+2:A5 2+.5:~A5 2.5+.5%:A5,B5,A5
-D1 6 | 0+3:C#5,D#5
+D1 6 | 0+3:C#5,^D#5
 S1 6 | 0+2~2:/C#4&D#4,A4 2+1~2:C#4&D#4,A4
 T1 6 | 0+3:~F#2
 M 6 0 L cresc.
@@ -215,6 +218,7 @@ U1 11 | 0+3:G5 3+g:F#5,G5,A5
 I1 11 | 0+1:r 1+1:F4,A4,D5 2+1:G4,Bb4,E5
 S1 11 | 0+2:C4 2+1:G3
 T1 11 | 0+3:C3
+M 11 1 I1 slur 11 2
 M 11 0 U (Vl.)
 M 11 0 U1 tr
 M 11 1 I1 slur 12 2
@@ -243,7 +247,7 @@ T1 13 | 0+3:Ab2
 M 13 0 U p
 M 13 0 L p
 M 13 2 U cresc.
-M 13 0 S1 slur 14 8/3
+M 13 0 S1 slur 15 0
 
 # bar 14
 V g1b 14 | 0+1:r 1+2:Eb5=Lass'
@@ -373,7 +377,6 @@ M 23 0 U f
 M 23 0 L f
 M 23 0 U1 slur 27 2
 M 23 0 S1 slur 23 2.75
-M 23 2.75 S1 slur 24 0
 
 # bar 24
 V g1a 24 | 0+1:F5=~ 1+1:r 2+1:F5=Die
@@ -394,7 +397,7 @@ S1 25 | 0+2:Bb2 2+1:C3
 T1 25 | 0+3:Eb2
 M 25 0 U p
 M 25 0 L p
-M 25 0 S1 slur 27 2
+M 25 0 S1 slur 28 2.5
 
 # bar 26
 V g1a 26 | 0+1:G5=bin 1+1:F5=ich. 2+1:r
@@ -421,9 +424,9 @@ U1 28 | 0+1:r 1+1:G5 2+1:Ab4,C5,Eb5,Ab5
 D1 28 | 0+2:Bb4,Db5 2+1:x
 S1 28 | 0+1:Bb3 1+2%:Ab3,G3,F3,Eb3
 T1 28 | 0+3:~Eb2
+M 28 0 D1 slur 28 2
 M 28 1 U1 ^
 M 28 2 U1 ^
-M 28 0 S1 slur 28 2.5
 
 # bar 29
 V g1a 29 | 0+2:Bb5=schö- 2+1:F5=ner!
@@ -538,7 +541,7 @@ R1 36 | 0+1:~Ab4,C5,F5 1+2:G4,Db5,F5
 S1 36 | 0+1:/D4 1+2:\Db3
 T1 36 | 0+2:Bb2 2+1:A2
 M 36 1 U cresc.
-M 36 0 T1 slur 37 0
+M 36 0 T1 slur 37 2
 
 # bar 37
 V par 37 | 0+1:Db4=drän- 1+.5:G3=ge, 1.5+1.5:r
@@ -1097,7 +1100,7 @@ M 77 2 R1 ^
 
 # bar 78
 V par 78 | 0+.5:r 0.5+.5:Eb4=Ihr 1+1:Eb4=fangt 2+1:Eb4=mich
-R1 78 | 0+1:~Eb5,Ab5,Eb6 1+1:Eb4 2+1%:Eb4&Ab4&Eb5,Db4&Db5,Eb4&Eb5
+R1 78 | 0+1:~Eb5,Ab5,Eb6 1+1:Eb4 2+1%:^Eb4&Ab4&Eb5,Db4&Db5,Eb4&Eb5
 L1 78 | 0+3%:Cb4&F4,Ab3,F3,Cb3,Ab2,F2
 M 78 1 R1 ^
 M 78 2 R1 wedge-8/3
@@ -1132,6 +1135,7 @@ V kun 81 | 0+2:D5=fal! 2+2:r
 U1 81 | 0+4:D4,D5
 D1 81 | 0+2~3:F4,Ab4 2+2~3:F4,Ab4
 L1 81 | 0+4:Db3,Cb4
+# 81: the short curves over the tremolos in bars 81, 82, 85 and 86 are not entered
 M 81 0 U (Hob.)
 
 # bar 82
@@ -1180,7 +1184,7 @@ M 87 0 U1 slur 88 2
 # bar 88
 V par 88 | 0+1:G#3=träu- 1+.5:G#3=mend 1.5+.5:G#3=mich 2+1:A#3=einst 3+.5:r 3.5+.5:B3=die
 U1 88 | 0+2:C#5 2+.5:~C#5 2.5+.5:r 3+1:r
-D1 88 | 0+1~3:E4,G#4 1+1:E4,G#4 2+.5:~E4,G#4 2.5+1.5:x
+D1 88 | 0+1~3:E4,G#4 1+1:E4,^G#4 2+.5:~E4,G#4 2.5+1.5:x
 L1 88 | 0+2:F#3,A#3,C#4 2+.5:~F#3,A#3,C#4 2.5+.5:r 3+1:r
 
 # bar 89
@@ -1225,6 +1229,7 @@ D1 93 | 0+3:D4 3+.5:~D4 3.5+.5:C#4
 M1 93 | 0+2:x 2+1.5:\Bb3 3.5+.5:G3
 S1 93 | 0+3:D3 3+.5:Eb3 3.5+.5:E3
 T1 93 | 0+2:F#2 2+2:G2
+M 93 0 S1 slur 93 3.5
 M 93 0 D1 slur 94 0
 M 93 2 L (Clar.)
 M 93 2 M1 slur 93 3.5
@@ -1239,6 +1244,7 @@ U1 94 | 0+2:B4 2+1:A4 3+1:Ab4
 I1 94 | 0+1:E4 1+1:D4 2+.5:~D4 2.5+1.5:x
 D1 94 | 0+2:C4 2+.5:~C4 2.5+1.5:x
 L1 94 | 0+2:A2,F#3 2+.5:~A2,F#3 2.5+.5:r 3+1:r
+M 94 0 I1 slur 94 2
 M 94 0 U1 slur 96 3
 M 94 0 U >
 M 94 1.5 U !
@@ -1375,8 +1381,9 @@ U1 106 | 0+.5:G5 .5+.5:r 1+.5:r 1.5+1.5%:Eb4,D4,C#4
 M1 106 | 0+1.5:C#4,E4 1.5+1.5:G3
 S1 106 | 0+1.5:x 1.5+1%:C#3,D3 2.5+.5%:D#3,E3
 T1 106 | 0+1.5%:A3,A3,A2 1.5+1.5:Bb2
+# 106: the slur from the left hand's first chord runs up to the right hand's C#4
 M 106 .5 L p
-M 106 0 M1 slur 106 1.5
+M 106 0 M1 slur 106 2.5
 M 106 .5 T1 slur 106 1
 M 106 1 T1 slur 106 1.5
 M 106 1.5 S1 slur 106 2.75
@@ -1392,6 +1399,7 @@ U1 107 | 0+1.5:E5 1.5+1.5%:Eb5,D5,C#5
 D1 107 | 0+3:G4
 S1 107 | 0+.5:C#3 .5+1%:A3,C#4 1.5+1.5%:C4,D4,Eb4
 T1 107 | 0+.5:A2 .5+1:x 1.5+1.5:A3
+M 107 0 T1 slur 107 .5
 M 107 0 U (Hoboe)
 M 107 0 U ausdrucksvoll
 M 107 0 U1 slur 107 2.5
@@ -1408,6 +1416,7 @@ U1 108 | 0+1.5:G5 1.5+1.5:G5
 D1 108 | 0+1.5%:Eb5,D5,C#5 1.5+.5:E5 2+.5%:D5,C#5,C5 2.5+.5%:B4,G4,\E4
 S1 108 | 0+1%:C#4,D4 1+.5%:D#4,E4 1.5+.5:G4 2+1:x
 T1 108 | 0+1.5:Bb3 1.5+.5:B3 2+.5:r 2.5+.5:r
+# 108: the slur from E5 runs down to the left hand's chord in bar 109
 M 108 0 D1 slur 108 1.5
 M 108 0 S1 slur 108 1.5
 M 108 0 T1 slur 108 1.5
@@ -1415,7 +1424,7 @@ M 108 0 U >
 M 108 1 U !
 M 108 .5 L >
 M 108 1 L !
-M 108 1.5 D1 slur 108 17/6
+M 108 1.5 D1 slur 109 0
 M 108 2.5 U p
 
 # bar 109
@@ -1441,6 +1450,10 @@ U1 111 | 0+.25:B4 .25+.25%:C5,B4 .5+.25:A#4 .75+.25%:B4,A#4 1+.25:A4 1.25+.25%:G
 D1 111 | 0+1.5:D#4 1.5+1:Eb4 2.5+.5:Eb4
 S1 111 | 0+1%:A3,Bb3 1+.5%:B3,C4 1.5+1.5%:A3,C4,A3
 T1 111 | 0+1.5:F#3 1.5+1.5:F3
+# 111: in bars 111 to 114 the slurs from the left hand end on the right hand's notes at 1.5 and 2.5; D#4 at the start of 112 is joined to Eb4 like a tie
+M 111 2.5 D1 slur 112 0
+M 111 0 S1 slur 111 1.5
+M 111 2 S1 slur 111 2.5
 M 111 0 U (Saiten)
 M 111 0 U p
 M 111 0 U1 slur 111 1.5
@@ -1454,6 +1467,8 @@ U1 112 | 0+.25:B4 .25+.25%:C5,B4 .5+.25:A#4 .75+.25%:B4,A#4 1+.25:A4 1.25+.25%:G
 D1 112 | 0+1.5:D#4 1.5+1:Eb4 2.5+.5:Eb4
 S1 112 | 0+.5:~A3 .5+.5:Bb3 1+.5%:B3,C4 1.5+1.5%:A3,C4,A3
 T1 112 | 0+1.5:F#3 1.5+1.5:F3
+M 112 0 S1 slur 112 1.5
+M 112 2 S1 slur 112 2.5
 M 112 0 U1 slur 112 1.5
 M 112 0 T1 slur 112 1.5
 
@@ -1465,6 +1480,8 @@ U1 113 | 0+.25:C5 .25+.25%:Db5,C5 .5+.25:B4 .75+.25%:C5,B4 1+.25:Bb4 1.25+.25%:A
 D1 113 | 0+1.5:E4 1.5+1:E4 2.5+.5:E4
 S1 113 | 0+1%:Bb3,B3 1+.5%:C4,C#4 1.5+1.5%:A#3,C#4,A#3
 T1 113 | 0+1.5:G3 1.5+1.5:F#3
+M 113 0 S1 slur 113 1.5
+M 113 2 S1 slur 113 2.5
 M 113 0 U p
 M 113 0 U1 slur 113 1.5
 M 113 0 T1 slur 113 1.5
@@ -1481,6 +1498,8 @@ U1 114 | 0+.25:C5 .25+.25%:Db5,C5 .5+.25:B4 .75+.25%:C5,B4 1+.25:A#4 1.25+.25%:G
 D1 114 | 0+1.5:~E4 1.5+1:E4 2.5+.5:F#4
 S1 114 | 0+.5:~A#3 .5+.5:B3 1+.5%:C4,C#4 1.5+1.5%:A#3,G4,A#3
 T1 114 | 0+1.5:G3 1.5+1.5:F#3
+M 114 0 S1 slur 114 1.5
+M 114 2 S1 slur 114 2.5
 M 114 0 U1 slur 114 1.5
 M 114 2 U1 slur 114 2.75
 M 114 2 U1 stacc-2.75
@@ -1687,5 +1706,6 @@ T1 124 | 0+4:F2
 # bar 125: the slurs over the upper staff and under both staves run on into act2-p163
 R1 125 | 0+3:B3,A4 3+1:Bb3,Bb4
 L1 125 | 0+4:D3,F3
+# 125: the slur in the upper staff, the one from Bb3 and the one in the left hand go on into the next stretch
 M 125 0 U (Viol)
 M 125 0 L pp
