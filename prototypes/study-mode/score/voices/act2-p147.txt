@@ -1112,7 +1112,7 @@ M 78 2.5 L !
 # bar 79 R1: the A in the chord has no flat in print, but the bar before was in A flat and bar 80 has A flat. FULL SCORE p. 209: A flat, printed in the oboes, as entered
 V kun 79 | 0+2:r 2+2:Gb5=Par-
 V par 79 | 0+1:Gb4=nicht! 1+3:r
-R1 79 | 0+4:Gb4,A4,Cb5,Gb5
+R1 79 | 0+4:Gb4,Ab4,Cb5,Gb5
 L1 79 | 0+2~3:Db2,Db3 2+2~3:Db2,Db3
 M 79 0 U ff
 M 79 0 L ff
@@ -1496,6 +1496,7 @@ V c2b 114 | 0+2.5:r 2.5+.5:A#4=Oh!
 V c2c 114 | 0+2.5:r 2.5+.5:F#4=Oh!
 U1 114 | 0+.25:C5 .25+.25%:Db5,C5 .5+.25:B4 .75+.25%:C5,B4 1+.25:A#4 1.25+.25%:G##4,A#4 1.5+.5:C#5 2+1%:C##5,D#5,E5,E#5
 D1 114 | 0+1.5:~E4 1.5+1:E4 2.5+.5:F#4
+# ? bar 114 S1 beat 2.5: G with no sign in print (looked at again); the full score prints G sharp (violins 2). To be changed if the second reading of the orchestra confirms it.
 S1 114 | 0+.5:~A#3 .5+.5:B3 1+.5%:C4,C#4 1.5+1.5%:A#3,G4,A#3
 T1 114 | 0+1.5:G3 1.5+1.5:F#3
 M 114 0 S1 slur 114 1.5

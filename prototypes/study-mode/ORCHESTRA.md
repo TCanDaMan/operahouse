@@ -102,7 +102,9 @@ Second reading of act1-p022, all 348 bars, by another thread (2026-12-31, about 
 Second reading of grail-nehmet-hin (135 bars) and act1-p089 (92 bars), every bar, by another thread (2026-12-31, read at 2f99599): 0 wrong bars. Slurs, tempo and written words not second-read.
 Second reading of act2-p175, all 265 bars, by another thread (2026-12-31): 7 wrong bars, corrected: 6 (horn 2, last note A, not C), 14 (bass clarinet and bassoon 3, length), 43 and 44 (upper violas, no tremolo), 87 (violins 2, D flat, not E flat), 101 (cellos and basses, G, not F sharp), 225 (violas, last chord is one note). Slurs, tempo and written words not second-read.
 Second reading of act1-p040, all 330 bars, by another thread (2026-12-31): 12 wrong. Wrong notes: 52 (horn 1), 61 (violas), 95 and 97 (bassoon 3), 165-166 (cellos), 293 (bassoon 1 and cellos, A as in the vocal score, no longer doubtful). Left out: 177 (horns 3 and 4), 205-206 (contrabass). Lengths and ties: 176 (cellos), 255 (violins 2). Corrected. Slurs not typed yet.
-Second reading of act1-p056, all 184 bars, by another thread (2026-12-31, 48 pages): 4 wrong. Bars 45 and 67 (cellos), 69-70 (bass clarinet, one held note). Corrected. Slurs not typed yet.
+Second reading of act1-p056, all 184 bars, by another thread (2026-12-31, 48 pages): 4 wrong. Bars 45 and 67 (cellos), 69-70 (bass clarinet, one held note). Corrected. Slurs (588), printed wedges, cresc. and dim. entered afterwards by one reader, not second-read.
+
+Wedges and swells: a printed wedge goes into the notes as `!<` or `!>` at the note where it begins; the words "cresc." and "dim." go into the marks file as `words`, also inside a held note. Anything that plays the score should read both. In act1-p056 the wedges are listed in work/act1-p056/hairpins.txt and its expand.py puts them into the notes; copy that for other stretches.
 Second reading of act1-p068, all 184 bars, by another thread (2026-12-31, 36 pages): 2 wrong. Bar 116 (violas, last note an octave higher) and 117 (bassoon 2, one sixteenth note). Corrected. Slurs not typed yet.
 Second reading of act2-p163, all 230 bars, by another thread (2026-12-31): 3 wrong. Bar 104 (violins 2, G sharp), 133 (violas, G sharp and E) and 187 (violas, lower half, D). Corrected. Slurs not typed yet.
 
@@ -184,3 +186,10 @@ Rehearsal numbers: 213 at bar 1; 214 at 13; 215 at 25; 216 at 39; 217 at 49; 218
 ## Pages of act3-p213 (vol. 3, image = bars)
 
 40 (from its 4th bar) = 1-4; 41 = 5-11; 42 = 12-14; 43 = 15-19; 44 = 20-22; sideways: 45/46 = 23-27; 47/48 = 28-32; 49/50 = 33-39; upright: 51 = 40-46; 52 = 47-53; 53 = 54-59; 54 = 60-66; 55 = 67-72; 56 = 73-74; 57 = 75-76; 58 = 77-78; 59 = 79-81; 60 = 82-84; 61 = 85-87; 62 = 88-90; sideways: 63/64 = 91-95; 65/66 = 96-101; 67/68 = 102-108; upright: 69 = 109-113; 70 = 114-121; 71 = 122-129; 72 = 130-131; 73 = 132-133; 74 = 134-140; 75 = 141-146; 76 = 147-152; 77 = 153-159; 78 = 160-168; 79 = 169-174; 80 = 175-180; 81 = 181-186; 82 = 187-190; 83 = 191-197; 84 = 198-200; 85 = 201-207; 86 = 208-218; 87 = 219-231 (no bar 223); 88 = 232-238; 89 = 239-249; 90 = 250-258; 91 = 259-266; 92 = 267-272; 93 = 273-283; 94 = 284-288; 95 = 289-293; 96 = 294-303; 97 = 304-308; 98 = 309-312; 99 = 313-321, then act3-p229.
+Second reading of act3-p202, all 239 bars, by another thread (2026-12-31): 1 wrong bar, corrected: 31 (English horn, a tie that is not printed). Bar 118, cellos respelled F double sharp. Bar 231, English horn: E really has no flat in print, kept as E flat (tied from bar 230).
+
+## Pages of act2-p147 (vol. 2, image = bars)
+
+Sideways pairs unless marked: 155/156 (from the new key) = 1-4; 157/158 = 5-12; 159/160 = 13-19; 161/162 = 20-26; 163/164 = 27-34; 165/166 = 35-41; 167/168 = 42-47; 169/170 = 48-53; 171/172 = 54-58; 173/174 = 59-64; 175/176 = 65-68; 177/178 = 69-73; 179/180 = 74-78; upright: 181 = 79-85; 182 = 86-96; 183 = 97-104; 184 = 105-110; sideways: 185/186 = 111-114; 187/188 = 115-117; 189/190 = 118-120; upright: 191 = 121-125, then act2-p163.
+
+Rehearsal numbers: 167 at bar 13; 168 at 34; 169 at 43; 170 at 57; 171 at 79; 172 at 97; 173 at 111; 174 at 121. On sideways pages the two halves of the viewer overlap: count barlines on one half only.

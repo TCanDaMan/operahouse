@@ -1,0 +1,31 @@
+# printed wedges, by the note where they begin: < or >, players | bar:beat; expand.py puts them into the notes. Where "cresc." is followed by a wedge inside one long note, the wedge stands at that note.
+< timp | 65:3 68:1 76:1
+> timp | 66:1
+< fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 | 115:1 119:1
+< bn2 bn3 | 119:1
+< timp2 | 115:1
+< timp1 | 119:1
+< ob1 ob2 ob3 | 142:3.5
+< cl1 cl2 cl3 | 142:1.5
+< ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 | 149:1.5
+< bn2 bn3 | 149:2
+> ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 149:3
+> vn1 vn2 va | 149:4
+> vc cb | 153:3
+> ob1 ob2 ob3 cl1 cl2 cl3 bn1 bn2 bn3 | 153:4
+> hn1 hn2 hn3 hn4 | 153:3
+< fl1 ob1 ob2 cl1 bn1 bn2 bn3 tp1 tp2 tb1 tb2 tb3 tu timp1 | 158:1
+> fl1 fl2 ob1 ob2 cl1 bn1 bn2 bn3 tp1 tp2 tb1 tb2 tb3 tu | 158:4
+< tb2 tb3 | 19:3.5
+< tu | 19:3
+< vn1 vn2 va vc | 24:1
+< cl1 cl2 cl3 hn1 hn2 hn3 bn1 bn2 bn3 | 28:1
+< cl1 bn1 | 34:1
+> cl1 bn1 | 34:4
+< vn1 | 38:4
+< tb1 tb2 tb3 | 39:3
+< tp1 tb1 | 45:1
+> tp1 tb1 | 45:4
+> tp2 | 45:3
+< vn1 vn2 | 47:4
+< tp1 tp2 | 51:4

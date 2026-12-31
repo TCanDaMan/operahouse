@@ -59,7 +59,7 @@ tb23@77 | !f <f3,db3>/1~ | <f3,db3>/2.~ <f3,db3>/8 r8
 tu@76 | r2 !p g2/4 c2/4 | !f db2/1~ | db2/2.~ db2/8 r8
 timp@76 | !p c3/1:tr
 vn1@75 | r4 !p bb5 D gb5/4 c=6 D | ab5/4 d=6 D bb5/8 c6/8 d6/8 e=6/8 | !ff g6/8 f6/4 eb6/4 db6/8 c6/8 bb5/8 | ab5/8 g5/8 f5/8 e=5/8 g5/8 f5/8 eb5/8 !p db5/8
-vn2@73 | r4 !p ab5 D eb5/4 f5/4 | r4 ab5 D eb5/4 f5/4 | r4 <f5,bb4> D <eb5,bb4>/4 <e=5,g4> D | <f5,ab4>/4 <a=5,c5> D d4/4 e=4/32 f4/32 g4/32 ab4/32 bb4/32 c5/32 d5/32 e=5/32 | !ff g5/8 f5/4 f5/8 f5/2:tr | f5/2:tr g5/8 f5/8 eb5/8 !p db5/8
+vn2@73 | r4 !p ab5 D eb5/4 f5/4 | r4 ab5 D eb5/4 f5/4 | r4 <f5,bb4> D <eb5,bb4>/4 <e=5,g4> D | <f5,ab4>/4 <a=5,c5> D d4/4 e=4/32 f4/32 g4/32 ab4/32 bb4/32 c5/32 d5/32 e=5/32 | !ff g5/8 f5/4 f5/8~ f5/2:tr | f5/2:tr g5/8 f5/8 eb5/8 !p db5/8
 va@73 | r4 !p ab4 D eb4/4 f4/4 | r4 ab4 D eb4/4 f4/4 | r4 ab3 D bb3/4 bb4/8. bb3/16 | c4/4 <f#4,a=3> D d4/8 e=4/8 f=4/8 g4/8 | !ff f3/1:tr | f3/1:tr
 stp@77 | !ff ab3/2 c4/4:^ eb4/4:^~ | eb4/8 f4/8:^~ f4/4~ f4/8 g4/4 ab4/8
 stp@79 | !ff g4/1~ | g4/1~ | !p g4/4 r4 r2

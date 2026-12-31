@@ -192,7 +192,7 @@ def marks(bars,cells,problems=problems):
                     out['slurs'].append(dict(part=p,bar=b1,div=s[0],beat=s[1],toBar=b2,toDiv=e[0],toBeat=e[1]))
             elif kind=='words':
                 w,text=body.strip().split(None,1); b,x=at(w); s=spot(p,h,b,x if x is not None else 'first','nr')
-                if not s and x is not None and has_bar(cells,p,b): bad(f'{p} has nothing there')
+                if not s and x is not None and has_bar(cells,p,b) and not (re.match(r'(poco |molto )?(cresc|dim)',text) and spot(p,h,b,'first')): bad(f'{p} has nothing there') # cresc. and dim. may stand inside a held note
                 for one in text.split(';'): out['words'].append(dict(part=p,div=h,bar=b,beat=s[1] if s else x or F(0),text=one.strip()))
             elif kind=='fermata':
                 b,x=at(body.strip()); s=spot(p,h,b,x or 0,'nr')
