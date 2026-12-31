@@ -8,7 +8,7 @@ const SEC=[['timp','Timpani','t','timp'],['tp','Trumpets','b','tp1 tp2 tp3'],['t
  ['vn1','Violins 1','s','vn1'],['vn2','Violins 2','s','vn2'],['va','Violas','s','va'],['vc','Cellos','s','vc'],['cb','Basses','s','cb']].map(([id,name,f,l])=>({id,name,f,lines:l.split(' ')}))
 const ROWS=[[0,4],[4,8],[8,11],[11,16]]
 const byId=Object.fromEntries(LN.map(l=>[l.id,l])),secOf=id=>SEC.find(s=>s.lines.includes(id)),col=id=>COL[secOf(id).f]
-LN.forEach(l=>{l.by={};l.n.forEach((n,i)=>{n.i=i;n.at=B[n[0]-1][4]+n[1];(l.by[n[0]]??=[]).push(n)});l.rb={};l.r.forEach(x=>(l.rb[x[0]]??=[]).push(x));l.s=l.n.filter(n=>n[8])})
+LN.forEach(l=>{l.by={};l.n.forEach((n,i)=>{n.i=i;n.m0=n[3];n.b=0;n.at=B[n[0]-1][4]+n[1];(l.by[n[0]]??=[]).push(n)});l.rb={};l.r.forEach(x=>(l.rb[x[0]]??=[]).push(x));l.s=l.n.filter(n=>n[8])})
 const barLen=i=>B[i][0]*4/B[i][1],barAt=t=>{let i=B.findLastIndex(b=>b[4]<=t+1e-6);return Math.max(0,i)}
 const PLACES=[[1,'Tune'],[20,'Shadow'],[39,'Grail'],[44,'Faith'],[78,'Hope?']]
 let sel=new Set(['vn1','vc']),one=0,mix=0,piano=false,slow=false,pos=0,on=false,raf=0,queue=[],qi=0,t0=0,p0=0
@@ -49,7 +49,7 @@ const hear=()=>{const m=lines();return mix===0?LN.map(l=>l.id):mix===1?m:LN.map(
 function studyData(){
  const MK=[[4,'^'],[8,'trem'],[16,'tr'],[32,'pizz']]
  return{bars:B.map((b,i)=>({bar:i+1,time:[barLen(i),4],start:b[4],quarterBpm:b[3]})),
-  lines:LN.map(l=>({id:l.id,notes:l.n.map(n=>({bar:n[0],beat:n[1],midi:n[3],sounds:n[8],dyn:n[9],dynEnd:n[10]??n[9],tied:!!(n[7]&2),marks:MK.filter(m=>n[7]&m[0]).map(m=>m[1])}))}))}
+  lines:LN.map(l=>({id:l.id,notes:l.n.map(n=>({bar:n[0],beat:n[1],midi:n.m0,sounds:n[8],dyn:n[9],dynEnd:n[10]??n[9],tied:!!(n[7]&2),marks:MK.filter(m=>n[7]&m[0]).map(m=>m[1])}))}))}
 }
 // Call from a tap, so that the browser lets the sound out.
 function recorded(){
@@ -57,7 +57,7 @@ function recorded(){
  return getting??=import('./sound/sound.js').then(m=>{
   rec=new m.StudySound(studyData(),'sound/samples/',actx);rec.level=id=>rec.on.has(id)?weight(id):0
   // the piano has one set of keys, so softer players simply strike more gently
-  const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)):1;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES
+  const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)):1;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES;showBends()
   rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));sweepF()}
   rec.onEnd=()=>{stop();pos=0;bits();stage.reveal(0,900)}
   return rec
@@ -118,12 +118,52 @@ const BOT={treble:30,alto:24,tenor:22,bass:18},clefAt=(l,bar,beat)=>l.cl.findLas
 LN.forEach(l=>l.n.forEach(n=>n.h=n[4]-BOT[clefAt(l,n[0],n[1])]))
 const SAYS={'Sehr langsam':'very slow','Wie vorher':'as before','Etwas zurückhaltend':'holding back a little','Sehr gehalten':'very sustained','Etwas gedehnt':'stretched a little','ten.':'held for its full length','ausdrucksvoll':'with expression','sehr gehalten':'very sustained','sehr ausdrucksvoll':'with great expression','sehr getragen':'solemn and very sustained','get.':'the section divides','Dämpfer weg':'mutes off','mit Dämpfer':'with mutes','sehr zart':'very tender','weich':'soft and gentle'}
 const NAMES=i=>B[i][2]<0?['C','D♭','D','E♭','E','F','G♭','G','A♭','A','B♭','B']:['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B']
+/* ---------- bending: your notes in Wagner's rhythm, one step of the key at a time */
+let bending=false,pick=null,asW=false,ver=0;const bends=new Map()
+const nat=d=>12*(Math.floor(d/7)+1)+[0,2,4,5,7,9,11][d%7],keyAlt=(d,f)=>{const i=[3,0,4,1,5,2,6].indexOf(d%7);return f>0?(f>i)+(f>i+7):-(-f>6-i)-(-f>13-i)}
+const crook=(l,n)=>l.tr.findLast(v=>v[0]<=n.i)[1]
+// the key as this player reads it, whatever crook the horn or trumpet has in
+const readKey=(l,n)=>{const k=B[n[0]-1][2],f=((-crook(l,n)*7)%12+12)%12;return[f,f-12].map(v=>k+v).sort((a,b)=>Math.abs(a)-Math.abs(b))[0]}
+const held=(l,n)=>{if(n.held)return n.held;const o=[n];let e=n.at+n[2];for(let j=n.i+1;j<l.n.length&&l.n[j].at<e+.02;j++){const m=l.n[j];if(m[7]&2&&m.m0===n.m0&&Math.abs(m.at-e)<.02){o.push(m);e=m.at+m[2]}}return n.held=o}
+// everyone who has the same note at the same moment, at any octave, for the same length: they move together
+const mates=(l,n)=>n.mates??=LN.flatMap(m=>m===l?[[l,n]]:m.id==='timp'?[]:m.s.filter(x=>Math.abs(x.at-n.at)<.02&&(x.m0-n.m0)%12===0&&Math.abs(x[8]-n[8])<.3).slice(0,1).map(x=>[m,x]))
+const bentTo=(l,n,s)=>{const d=n[4]+s;return s?nat(d)+keyAlt(d,readKey(l,n))+crook(l,n):n.m0}
+function setBend(l,n,s){
+ const m=bentTo(l,n,s)
+ for(const x of held(l,n)){x[3]=m;x.b=s;if(x.y0!==undefined)x.y=x.y0-s*20}
+ if(rec){if(n.of!==rec){n.of=rec;n.rec=rec.notes.filter(x=>x.line===l.id&&x.midi===n.m0&&Math.abs(x.t-n.at)<.002)}n.rec.forEach(x=>x.midi=m)}
+}
+// an accidental only where the key signature, or an earlier note in the bar, would say something else
+function spell(l){
+ const alt=x=>x[3]-nat(x[4]+x.b)-crook(l,x)
+ for(const b of bends.values())if(b.l===l){const n=b.n;n.acc=null;if(!n.b)continue
+  const d=n[4]+n.b,e=l.by[n[0]].findLast(x=>x.at<n.at-.001&&x[4]+x.b===d),want=alt(n),is=e?alt(e):l.shift===null?0:keyAlt(d,keyOf(l,n[0]-1))
+  if(want!==is)n.acc={'-2':'E264','-1':'E260',0:'E261',1:'E262'}[want]}
+}
+function showBends(){for(const b of bends.values())setBend(b.l,b.n,asW?0:b.s);new Set([...bends.values()].map(b=>b.l)).forEach(spell);ver++}
+function bendNote(l,n,s,touch){
+ const had=count(),all=mates(l,n),old=NAMES(n[0]-1)[n.m0%12];pick={l,n};if(asW&&!touch){asW=false;showBends()}
+ if(!touch){const by=bentTo(l,n,s)-n.m0;for(const [m,x] of all){const k=m.id+':'+x.i,
+  // one part may spell B what another spells C flat: go by the sound
+  q=s?[s,s+1,s-1].find(q=>q&&bentTo(m,x,q)-x.m0===by)??0:0;if(q)bends.set(k,{l:m,n:x,s:q});else bends.delete(k);setBend(m,x,q);x.acc=null;spell(m)}ver++}
+ if(!on){pos=B[n[0]-1][4];if(!rec)wake();pluck(l.id,n[3])}
+ told=`${l.name}, bar ${n[0]}: `+(n.b?`${old} is now ${NAMES(n[0]-1)[n[3]%12]}`+(all.length>1?`. ${all.length-1===1?'One other player has':all.length-1+' others have'} the same note, so they move too.`:''):touch?`${old}. Drag it up or down`:`back to Wagner’s ${old}`)
+ if(had!==count())bendRow();stage.need();sweepF()
+}
+const count=()=>new Set([...bends.values()].map(b=>b.n.at.toFixed(2)+'/'+b.n.m0%12)).size
+const bendHtml=()=>`<button class="pill${bending?'':' line'}" data-do="fbend" aria-pressed="${bending}">${bending?'Done bending':'Bend the notes'}</button>`+(bends.size?`<button class="pill line" data-do="fwag">${asW?'Hear yours':'Hear Wagner’s'}</button><button class="pill line" data-do="fback">Put ${count()>1?`all ${count()}`:'it'} back</button>`:'')
+function bendRow(f){const el=$('fbend');if(!el)return;el.innerHTML=bendHtml();if(f)(el.querySelector(`[data-do="${f}"]`)||el.firstChild).focus({preventScroll:true})}
+function bendKey(k){
+ const up={ArrowUp:1,ArrowDown:-1}[k],go={ArrowRight:1,ArrowLeft:-1}[k];if(!up&&!go)return false
+ if(!pick||!lines().includes(pick.l.id)){const l=byId[lines()[0]];const n=l.s.find(n=>n.at>=pos-.001)||l.s.at(-1);bendNote(l,n,n.b,true);return true}
+ const {l,n}=pick;if(up)bendNote(l,n,Math.max(-7,Math.min(7,n.b+up)));else{const m=l.s[l.s.indexOf(n)+go];if(m){bendNote(l,m,m.b,true);stage.reveal(m.at)}}return true
+}
 let told='',front=[],lastBar=-1,lastWin=''
 const stage=Stage({B,LN,T,colour:col,clefAt,keyOf,tempo:SCORE.tempo,places:PLACES,state:{
  shown:lines,look:()=>look,pos:()=>pos,on:()=>on&&!loading,bar:barAt,
  pause(){if(on)stop()},done:bits,nudge:s=>seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+s))][4]),
  front:()=>front,lift(l){front=front.includes(l.id)?front.filter(x=>x!==l.id):[...front,l.id];balance();told=front.length?front.map(id=>byId[id].name).join(' and ')+' in front, everyone else softer. Tap the name to put '+(front.length>1?'one':'it')+' back.':'';stage.need();cap()},
- pulled:gripAt,
+ pulled:gripAt,bending:()=>bending,pick:()=>pick,ver:()=>ver,bend:bendNote,key:bendKey,
  solo(l){const s=secOf(l.id);act('fsec',s.id)},
  touch(t,notes){if(on&&notes===undefined)return;if(on)stop();pos=t;if(notes){if(!rec)wake();notes.forEach(([l,n])=>pluck(l.id,n[3]));const [l,n]=notes[0];told=`${l.name}: ${NAMES(barAt(n.at))[n[3]%12]}, bar ${n[0]}`}sweepF();bits()}}})
 // the balance: whoever is lifted out comes forward, the rest soften
@@ -165,6 +205,7 @@ function html(){
  return `<div class="full"><div class="between fhead"><button class="crumb" data-do="home">${icon('back')} Parsifal</button><div class="looks">${tabs(['Notes','Both','Ribbons'],look,'look','How to see the music')}</div></div>
  <div class="fstage"><canvas id="fcv" tabindex="0" role="application" aria-label="The score, ${title()}. Arrow keys move by a bar, plus and minus change the size, space plays."></canvas><div class="fgrip" id="fgrip" role="slider" tabindex="0" aria-label="Pull the lines apart" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5h18M3 13h18"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M3 12h18M3 20h18"/></svg><i></i></div></div>
  <div class="fcaprow"><p class="fcap" id="fcap" aria-live="polite"></p><div class="fzoom">${ib('plus','fzoom:1','Closer','circle')}${ib('minus','fzoom:-1','Wider','circle')}<button class="circle" data-do="fwhole" aria-label="See the whole prelude" title="See the whole prelude">All</button></div></div>
+ <div class="hands" id="fbend" role="group" aria-label="Bend the notes">${bendHtml()}</div>
  ${map(true)}
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
  <div class="between fwho"><h2>${title()}</h2>${parts()}${sel.size?'<button class="pill line all" data-do="fsec:all">Show everyone</button>':''}</div>
@@ -189,6 +230,9 @@ function act(cmd,arg){
   case 'look':if(view!=='full')return false;look=i;save_();redo();break
   case 'fplay':if(on)stop();else{const [a,b]=stage.window;if(pos<a-.01||pos>b){pos=Math.min(T-1,B[Math.min(B.length-1,barAt(a+.01)+(a>.5?1:0))][4])}if(!front.length)told='';start();stage.need()}break
   case 'fzoom':stage.zoom(i>0?1.9:1/1.9);break
+  case 'fbend':bending=!bending;pick=null;told=bending?'Drag any note up or down. Same rhythm as Wagner, your notes.':'';if(bending&&stage.info.sp<6){const t=Math.max(pos,stage.window[0]);stage.visit(B[barAt(t+.01)][4],900,9)}bendRow('fbend');stage.need();cap();break
+  case 'fwag':{asW=!asW;showBends();const t=B[Math.min(...[...bends.values()].map(b=>b.n[0]))-1][4];told=asW?'As Wagner wrote it.':'Your version.';bendRow('fwag');if(!on){const [a,b]=stage.window,near=[...bends.values()].map(b=>B[b.n[0]-1][4]).filter(x=>x>=a-6&&x<b);seek(near.length?Math.min(...near):t);start()}stage.need();cap();break}
+  case 'fback':for(const b of bends.values()){setBend(b.l,b.n,0);b.n.acc=null}bends.clear();asW=false;ver++;told='Every note is Wagner’s again.';bendRow('fbend');stage.need();cap();break
   case 'fwhole':stage.whole(1400);break
   case 'fpage':{const [a,b]=stage.window,n=Math.max(1,Math.floor((barAt(b)-barAt(a))*.7));seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+i*(n>40?8:n)))][4]);break}
   case 'fslow':live(()=>slow=!slow);break
@@ -200,5 +244,5 @@ function act(cmd,arg){
   default:return false}
  return true
 }
-return{html,after,act,open,stop,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
+return{html,after,act,open,stop,bendNote,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
 })()

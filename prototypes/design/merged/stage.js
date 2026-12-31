@@ -13,7 +13,7 @@ const seek=(a,v,k)=>{let l=0,r=a.length;while(l<r){const m=l+r>>1;(k?k(a[m]):a[m
 const X=t=>{const i=clamp(seek(at,t,v=>v[0]),1,at.length-1),p=at[i-1],q=at[i];return p[1]+(q[1]-p[1])*(t-p[0])/(q[0]-p[0])}
 function place(){
  LN.forEach((l,k)=>{const E=eng?.lines[k]
-  l.n.forEach(n=>{const h=E?.h[n.i];n.x=h?h[1]+24:X(n.at);n.y=h?h[2]:(8-n.h)*SP/2})
+  l.n.forEach(n=>{const h=E?.h[n.i];n.x=h?h[1]+24:X(n.at);n.y0=h?h[2]:(8-n.h)*SP/2;n.y=n.y0-(n.b||0)*SP/2})
   l.s.forEach(n=>{const e=n.at+n[8];n.xe=X(Math.min(T,e))+(eng?14:0);n.nx=null})
   for(let i=0;i<l.s.length;i++){const n=l.s[i],e=n.at+n[8];let best=null;for(let j=i+1;j<l.s.length&&l.s[j].at<e+.03;j++){const m=l.s[j];if(Math.abs(m.at-e)<.03){const d=((m[7]^n[7])&384?50:0)+Math.abs(m[3]-n[3]);if(!best||d<best[0])best=[d,m]}}n.nx=best&&best[1]}
   l.long=Math.max(...l.s.map(n=>n[8]))
@@ -121,7 +121,7 @@ function ribbon(l,r,t0,t1,upto){
  c.stroke()
 }
 function draw(){
- view();const {sp,k,a,n,PL,ox,oy}=v,q=Math.min(2,devicePixelRatio||1),key=[sp,ox,oy,W,H,q,!!eng,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join('')].join()
+ view();const {sp,k,a,n,PL,ox,oy}=v,q=Math.min(2,devicePixelRatio||1),key=[sp,ox,oy,W,H,q,!!eng,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join(''),state.ver()].join()
  // the still part is painted once and kept while the camera rests
  c=back;const fresh=key!==kept;kept=key;if(fresh&&(base.width!==cv.width||base.height!==cv.height)){base.width=cv.width;base.height=cv.height}
  if(fresh)paintScore(q)
@@ -141,6 +141,8 @@ function paintScore(q){
  const wide=Math.max(1.8,lerp(2.6,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),rib=look===1?lerp(.85,.3,n):look===2?.8:lerp(.85,0,n)
  if(rib>.01)for(const pass of [0,1,2])for(const [l,r] of seen){if(pass!==(state.front().includes(l.id)?2:mine.has(l.id)?1:0))continue
   c.strokeStyle=colour(l.id);c.globalAlpha=rib*r.o*(every?lerp(.62,1,a):1);c.lineWidth=wide;ribbon(l,r,t0,t1)}
+ // where Wagner had the notes you have bent
+ if(rib>.1){c.setLineDash([2,5]);c.strokeStyle=INK;c.lineWidth=1.6;for(const [l,r] of seen)for(let z=seek(l.s,t0-l.long,w=>w.at);z<l.s.length&&l.s[z].at<t1;z++){const w=l.s[z];if(!w.b)continue;const y=noteY({3:w.m0,y:w.y0},r);c.globalAlpha=.6*r.o;c.beginPath();c.moveTo(noteX(w),y);c.lineTo(endX(w),y);c.stroke()}c.setLineDash([])}
  // the engraved notes
  if(n>.01&&eng)for(const [l,r,i] of seen){if(r.v<.05)continue
   const E=eng.lines[i],Y=y=>oy+(r.y+r.lift)*sp+y*k,Q=x=>ox+x*k;c.globalAlpha=n*Math.min(r.v,r.o)
@@ -153,11 +155,18 @@ function paintScore(q){
   run(E.d,0,w=>{c.moveTo(Q(w[0])+sp*.22,Y(w[1]));c.arc(Q(w[0]),Y(w[1]),sp*.22,0,7)});c.fill()
   c.lineWidth=Math.max(.6,sp*.1);c.beginPath();for(const w of E.p)if(w.z>u0&&w.a<u1){c.moveTo(Q(w[0]),Y(w[1]));for(let z=2;z<w.length;z+=2)c.lineTo(Q(w[z]),Y(w[z+1]))}c.stroke()
   run(E.g,1,w=>{if(w[1]>=U0)put(w[0],Q(w[1]),Y(w[2]),sp)})
-  for(let z=seek(l.n,t0-1,w=>w.at);z<l.n.length&&l.n[z].at<t1;z++){const w=E.h[l.n[z].i];if(w)put(w[0],Q(w[1]),Y(w[2]),sp)}
+  for(let z=seek(l.n,t0-1,w=>w.at);z<l.n.length&&l.n[z].at<t1;z++){const m=l.n[z],w=E.h[m.i];if(!w)continue;if(!m.b){put(w[0],Q(w[1]),Y(w[2]),sp);continue}const was=c.globalAlpha;c.globalAlpha=was*.22;put(w[0],Q(w[1]),Y(w[2]),sp);c.globalAlpha=was;mine_(l,m,w,E,Q,Y,sp)}
   c.font=`italic ${Math.max(11,sp*2)}px Baskerville,"Times New Roman",serif`;c.textAlign='left';c.textBaseline='alphabetic';for(const w of E.t)if(w[0]>u0-900&&w[0]<u1)c.fillText(w[2],Q(w[0]),Y(w[1]))
   c.lineCap='round'
  }
  names(seen,b0,b1,barX,t0)
+}
+// a note you have moved: in the player's colour, its stem stretched, with the ledger lines and accidental it needs
+function mine_(l,m,w,E,Q,Y,sp){
+ const col=colour(l.id),y=w[2]-m.b*SP/2,h=m.h+m.b;c.strokeStyle=col;c.lineWidth=Math.max(.8,sp*.13)
+ for(let z=seek(E.l,w[1]-6,q=>q[0]);z<E.l.length&&E.l[z][0]<w[1]+54;z++){const q=E.l[z];if(q[0]!==q[2]||Math.abs(q[0]-w[1])>6&&q[0]<w[1]+40||Math.min(q[1],q[3])-14>w[2]||Math.max(q[1],q[3])+14<w[2])continue;c.beginPath();c.moveTo(Q(q[0]),Y(w[2]));c.lineTo(Q(q[0]),Y(y));c.stroke();break}
+ c.beginPath();for(let s=-2;s>=h;s-=2){c.moveTo(Q(w[1]-14),Y((8-s)*SP/2));c.lineTo(Q(w[1]+62),Y((8-s)*SP/2))}for(let s=10;s<=h;s+=2){c.moveTo(Q(w[1]-14),Y((8-s)*SP/2));c.lineTo(Q(w[1]+62),Y((8-s)*SP/2))}c.stroke()
+ put(w[0],Q(w[1]),Y(y),sp,col);if(m.acc&&G(m.acc)>=0)put(G(m.acc),Q(w[1])-sp*1.25,Y(y),sp,col)
 }
 const inSight=mine=>LN.map((l,i)=>[l,rows[i],i]).filter(([l,r])=>{const fr=state.front(),o=lerp(mine.has(l.id)?1:.25,r.v,v.a)*(!fr.length||fr.includes(l.id)||lifted===r.i?1:.3);r.o=o;const y=v.oy+(r.y+r.lift)*v.sp;return o>.01&&(v.a<.9||pull<1||y>-v.sp*16&&y<H+v.sp*16)})
 // what is sounding: the ribbon fills as far as the music has got
@@ -167,7 +176,8 @@ function paintNow(){
  if(live)for(const [l,r,i] of seen){
   for(let z=seek(l.s,p-l.long,w=>w.at);z<l.s.length&&l.s[z].at<=p+.004;z++){const w=l.s[z];if(w.at+w[8]<=p+.004)continue
    const x=noteX(w),y=noteY(w,r),f=(p-w.at)/w[8],x2=lerp(x,Math.max(x,endX(w)),clamp(f,0,1));c.globalAlpha=r.o;c.strokeStyle=colour(l.id);c.lineWidth=wide+lerp(3,0,n);if(n<.9||look){c.beginPath();c.moveTo(x,y);c.lineTo(x2+.5,y);c.stroke()}
-   if(n>.01&&eng){const h=eng.lines[i].h[w.i];if(h)put(h[0],ox+h[1]*k,oy+(r.y+r.lift)*sp+h[2]*k,sp,RED)}}}
+   if(n>.01&&eng){const h=eng.lines[i].h[w.i];if(h)put(h[0],ox+h[1]*k,oy+(r.y+r.lift)*sp+(h[2]-(w.b||0)*SP/2)*k,sp,RED)}}}
+ const pk=state.bending()&&state.pick();if(pk){const r=rows[LN.indexOf(pk.l)];if(r.v>.5){c.globalAlpha=.9;c.strokeStyle=colour(pk.l.id);c.lineWidth=2;c.beginPath();c.arc(noteX(pk.n)+(n>.5?0:4),noteY(pk.n,r),Math.max(11,sp*1.15),0,7);c.stroke()}}
  // playhead
  const px=xAt(p);c.globalAlpha=px<PL-4&&a>.5?0:1;c.strokeStyle=RED;c.lineWidth=2;c.beginPath();c.moveTo(px,26);c.lineTo(px,H);c.stroke();c.restore()
 }
@@ -202,15 +212,21 @@ function near(x,y,far){
  LN.forEach((l,i)=>{if(!mine.has(l.id))return;const r=rows[i];for(let z=seek(l.s,t0-l.long,n=>n.at);z<l.s.length&&l.s[z].at<t1;z++){const n=l.s[z],a=noteX(n),b=Math.max(a,endX(n)),dx=x<a-6?a-6-x:x>b?x-b:0,dy=Math.abs(noteY(n,r)-y),d=Math.hypot(dx,dy);if(d<far&&(!best||d<best.d))best={l,n,d}}})
  return best
 }
+// for bending: the notehead nearest the finger, or the ribbon under it
+function grabAt(x,y){
+ if(v.n<.5)return near(x,y,30);let best=null;const t0=timeAt(x-40),t1=timeAt(x+40);LN.forEach((l,i)=>{const r=rows[i];if(r.tv)for(let z=seek(l.n,t0,n=>n.at);z<l.n.length&&l.n[z].at<=t1;z++){const n=l.n[z],d=Math.hypot(noteX(n)-x,noteY(n,r)-y);if(d<32&&(!best||d<best.d))best={l,n,d}}})
+ // a tied notehead belongs to the note that began it
+ if(best&&!best.n[8]){const {l,n}=best;best.n=l.s.findLast(m=>m.at<n.at&&m.m0===n.m0&&m.at+m[8]>n.at-.02)}return best?.n?best:null
+}
 const rowAt=y=>{let best=null;rows.forEach((r,i)=>{if(r.tv){const d=Math.abs(v.oy+(r.y+2)*v.sp-y+(v.n>.5?v.sp*1.2:0));if(!best||d<best[0])best=[d,i]}});return best&&LN[best[1]]}
 function attach(el){
  const again=el!==cv;cv=el;front=cv.getContext('2d');kept='';measure();if(!cam){arrange(true);cam={t:0,ry:0,sx:0,sy:0,sp:least()};whole()}
  if(!again)return
- const P=new Map();let start=null,way=0,wait=0,moved=false,tap=0,tx=0,ty=0,last=''
+ const P=new Map();let start=null,way=0,wait=0,grab=null,moved=false,tap=0,tx=0,ty=0,last=''
  const xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
  const sweep=([x,y],free)=>{view();const h=near(x,y,free?40:26),t=h&&!free?h.n.at:clamp(timeAt(x),0,T-.01);const k=h?h.l.id+h.n.i:'';if(k!==last||!k){last=k;if(h){glow=performance.now()+700;setTimeout(need,720)}state.touch(t,h&&[[h.l,h.n]])}else state.touch(t);need();return h}
  cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);P.set(e.pointerId,xy(e));fly=null;held=performance.now()+4000;clearTimeout(wait)
-  if(P.size===1){start=xy(e);moved=false;last='';way=0;view();const s=start;if(v.a>.8&&pull>=.95&&s[0]<v.PL&&s[1]>26){const l=rowAt(s[1]);lifted=l?LN.indexOf(l):-1;return}wait=setTimeout(()=>{if(P.size===1&&!moved){scrubbing=true;state.pause();sweep(s,true)}},260)}else{moved=true;scrubbing=false;lifted=-1;way=0}}
+  if(P.size===1){start=xy(e);moved=false;last='';way=0;view();const s=start;if(v.a>.8&&pull>=.95&&s[0]<v.PL&&s[1]>26){const l=rowAt(s[1]);lifted=l?LN.indexOf(l):-1;return}if(state.bending()){const h=grabAt(...s);if(h){grab={...h,b:h.n.b||0,px:Math.max(cam.sp/2,e.pointerType==='touch'?9:6)};state.bend(h.l,h.n,grab.b,true);return}}wait=setTimeout(()=>{if(P.size===1&&!moved){scrubbing=true;state.pause();sweep(s,true)}},260)}else{moved=true;scrubbing=false;lifted=-1;grab=null;way=0}}
  cv.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;const p=xy(e);held=performance.now()+4000
   if(P.size===2){const other=[...P].find(([i])=>i!==e.pointerId)[1],d0=Math.hypot(o[0]-other[0],o[1]-other[1]),d1=Math.hypot(p[0]-other[0],p[1]-other[1]),m0=[(o[0]+other[0])/2,(o[1]+other[1])/2],m1=[(p[0]+other[0])/2,(p[1]+other[1])/2]
    // two fingers up and down part the strands; any other pinch changes the size
@@ -218,11 +234,12 @@ function attach(el){
    if(!way.kind){const ax=Math.abs(Math.abs(p[0]-other[0])-way.x),ay=Math.abs(Math.abs(p[1]-other[1])-way.y);if(Math.max(ax,ay)<12)return;view();way.kind=v.a>.6&&ay>ax*2.2&&Math.abs(p[1]-other[1])+way.y>Math.abs(p[0]-other[0])?'pull':'size'}
    if(way.kind==='pull'){setPull(pull+(Math.abs(p[1]-other[1])-Math.abs(o[1]-other[1]))/(H*.55),true);return}
    hold(...m0);cam.sx=m1[0];cam.sy=m1[1];cam.sp=clamp(cam.sp*d1/Math.max(20,d0),least(),most());return need()}
+  if(grab){moved=true;P.set(e.pointerId,p);const b=clamp(grab.b+Math.round((start[1]-p[1])/grab.px),-7,7);if(b!==(grab.n.b||0))state.bend(grab.l,grab.n,b);return}
   if(lifted>=0){if(Math.abs(p[1]-start[1])>6)moved=true;rows[lifted].lift=(p[1]-start[1])/cam.sp;P.set(e.pointerId,p);return need()}
   if(scrubbing){P.set(e.pointerId,p);return sweep(p,true)}
   if(!moved&&Math.hypot(p[0]-start[0],p[1]-start[1])<8)return
   moved=true;clearTimeout(wait);cam.sx+=p[0]-o[0];cam.sy+=p[1]-o[1];P.set(e.pointerId,p);need()}
- const up=e=>{if(!P.delete(e.pointerId))return;clearTimeout(wait);if(lifted>=0){const i=lifted,far=Math.abs(rows[i].lift)*cam.sp;lifted=-1;need();if(moved){if(far>22)state.lift(LN[i]);return}}
+ const up=e=>{if(!P.delete(e.pointerId))return;clearTimeout(wait);if(grab){grab=null;return need()}if(lifted>=0){const i=lifted,far=Math.abs(rows[i].lift)*cam.sp;lifted=-1;need();if(moved){if(far>22)state.lift(LN[i]);return}}
   if(way?.kind==='pull'&&P.size===0)setPull([0,.5,1].reduce((m,s)=>Math.abs(s-pull)<Math.abs(m-pull)?s:m));if(scrubbing){scrubbing=false;state.done();return need()}
   if(moved||e.type==='pointercancel')return
   const p=xy(e),now=performance.now();view()
@@ -232,12 +249,12 @@ function attach(el){
  cv.onpointerup=up;cv.onpointercancel=up
  cv.onwheel=e=>{const r=cv.getBoundingClientRect(),d=e.deltaMode?16:1;held=performance.now()+4000;if(e.ctrlKey||e.metaKey){e.preventDefault();return zoom(Math.exp(-e.deltaY*d*.008),e.clientX-r.left,e.clientY-r.top)}
   view();const x=cam.sx,y=cam.sy;fly=null;cam.sx-=(e.shiftKey?e.deltaY:e.deltaX)*d;if(!e.shiftKey)cam.sy-=e.deltaY*d;view();if(Math.abs(cam.sx-x)+Math.abs(cam.sy-y)>.5)e.preventDefault();need()}
- cv.onkeydown=e=>{if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();e.stopPropagation();return zoom(e.key==='-'?1/1.6:1.6,W/2,H/2,350)}const s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){e.preventDefault();e.stopPropagation();state.nudge(s)}}
+ cv.onkeydown=e=>{if(state.bending()&&state.key(e.key)){e.preventDefault();e.stopPropagation();return}if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();e.stopPropagation();return zoom(e.key==='-'?1/1.6:1.6,W/2,H/2,350)}const s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){e.preventDefault();e.stopPropagation();state.nudge(s)}}
 }
 function setPull(p,now){pullT=clamp(p,0,1);if(now)pull=pullT;held=performance.now()+800;state.pulled(pullT);need()}
 function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(!w)return;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
 /** Bring the moment into view without changing the size. */
 function reveal(t,ms=350){if(!cam||!W)return;view();const x=xAt(t);if(x<v.PL||x>W-30)go({...cam,t,sx:Math.max(W*.3,v.PL+20)},ms);need()}
-return{attach,load,need,pull:setPull,get pulled(){return pullT},arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
+return{attach,load,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
  get follow(){return held},free(){held=0},get window(){if(!cam||!W)return[0,T];view();return[Math.max(0,timeAt(v.a>.5?v.PL:0)),timeAt(W)]},get close(){return cam?Math.log(cam.sp/least())/Math.log(most()/least()):0},get info(){return{...v,cam,W,H,rowsH,eng:!!eng}}}
 }
