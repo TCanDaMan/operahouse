@@ -1,0 +1,30 @@
+ob12@18 | e4/2. f#4/4 | g4/2. f#4/4 | !ff f=4/2. E(e4 d#4) | e4/2 f4/4 E(e4 d#4) | e4/4 f4/2 E(e4 d#4) | e4/2 r2 | r2 r4 d4/4 | !p e4/2 r2
+ob3@18 | e4/2. d#4/4 | e4/2. d#4/4 | !ff d=4/2. c4/4 | e4/2 f4/4 E(e4 d#4) | e4/4 f4/2 E(e4 d#4) | e4/2 r2 | r2 r4 d4/4 | e4/2 r2 | r2 r4 d4/4 | !p e4/2 r2
+eh@18 | b4/2. c#5/4 | d5/2. c#5/4 | !ff c=5/2. E(b4 a#4) | b4/2 c5/4 E(b4 a#4) | b4/4 c5/2 E(b4 a#4) | b4/2 r2 | r2 r4 a4/4 | b4/2 r2 | r2 r4 a4/4 | !p b4/2 r2
+cl1 in B@18 | f#4/2. g#4/4 | a4/2. g#4/4 | !ff g=4/2. E(f#4 e#4) | f#4/2 g4/4 E(f#4 e#4) | f#4/4 g4/2 E(f#4 e#4) | f#4/2 r2 | r2 r4 e4/4 | f#4/2 r2 | r2 r4 e4/4 | !p f#4/2 r2
+cl2 in B@18 | a3/2. d4/4 | a3/2. f=4/4 | !ff e4/2. d4/4 | a3/2 c#4/4 d4/4 | a3/4 c#4/2 d4/4 | a3/2 r2 | r2 r4 c#4/4 | a3/2 r2 | r2 r4 c#4/4 | !p a3/2 r2
+cl3 in B@18 | f#3/2. e#3/4 | f#3/2. g#3/4 | !ff a#3/2. g#3/4 | f#3/2 a#3/4 g#3/4 | f#3/4 a#3/2 g#3/4 | a=3/2 r2 | r2 r4 a3/4 | c#4/2 r2 | r2 r4 a3/4 | !p c#4/2 r2
+hn1 in F@18 | b4/2. a#4/4 | b4/2. a#4/4 | !ff c=5/2. E(b4 a#4) | b4/2 c5/4 E(b4 a#4) | b4/4 c5/2 E(b4 a#4) | b4/2 r2 | r2 r4 a4/4 | !p b4/2 r2 | - | - | r2 r4 !ff f4/4
+hn2 in F@18 | d4/2. c#4/4 | d4/2. c#4/4 | !ff d#4/2. e4/4 | d=4/2 eb4/4 c#4/4 | d4/4 eb4/2 c#4/4 | d4/2 r2 | r2 r4 f#4/4 | !p d4/2 r2 | - | - | r2 r4 !ff f3/4
+hn3 in F@18 | d4/2. g4/4 | d4/2. g4/4 | !ff a=4/2. g4/4 | b4/2 f#4/4 g4/4 | f#4/4 f#4/2 g4/4 | f#4/2 r2 | r2 r4 a4/4 | !p f#4/2 r2
+hn4 in F@18 | b3/2. a#3/4 | b3/2. e4/4 | !ff f#4/2. c#4/4 | b3/2 a3/4 e4/4 | b3/4 a3/2 e4/4 | b3/2 r2 | r2 r4 d4/4 | !p b3/2 r2
+bn1@18 | e4/2. d#4/4 | e4/2. d#4/4 | !ff f=4/2. E(e4 d#4) | e4/2 f4/4 E(e4 d#4) | e4/4 b3/2 c4/4 | b3/2 r2 | r2 r4 g3/4 | b3/2 r2 | r2 r4 g3/4 | !p b3/2 r2
+bn2@18 | g3/2. c4/4 | g3/2. c4/4 | !ff b3/2. c4/4 | g=3/2 b3/4 c4/4 | g3/4 b3/2 c4/4 | g3/2 r2 | r2 r4 b3/4 | g3/2 r2 | r2 r4 b3/4 | !p g3/2 r2 | r2 !< B(eb2 e=2 f2 f#2)
+bn3@18 | e3/2. f#3/4 | e3/2. f#3/4 | !ff g#3/2. f#3/4 | e3/2 ab3/4 f#3/4 | e3/4 ab3/2 f#3/4 | e3/2 r2 | r2 r4 g3/4 | e3/2 r2 | r2 r4 g3/4 | !p e3/2 r2 | r2 !< B(eb2 e=2 f2 f#2)
+tp1 in E@18 | c4/2. d4/4 | eb4/2. d4/4 | !ff db4/2. E(c4 b3) | c4/2 db4/4 E(c4 b3) | c4/4 db4/2 E(c4 b3) | !p c4/2 r2
+tp2 in C@18 | g3/2. c4/4 | g3/2. c4/4 | !ff g#3/2. c4/4 | g=3/4~ g3/8 r8 r2
+tp3 in C@18 | r4 !f e4/4 B(d4 c4 b3 a3) | g3/4 !ff g4/4 E(f#4 e4) T(eb4 d4 c4) | !ff b3/4 f=4/4 E(e4 d4) T(c4 b3 a3) | g3/4 e4/4 E(d4 c#4) T(c=4 b3 a3) | !p g3/8 r8 r4 r2
+tb1@18 | r4 !f e4/4 B(d4 c4 b3 a3) | g3/4 !ff g4/4 E(f#4 e4) T(eb4 d4 c4) | !ff b3/4 f=4/4 E(e4 d4) T(c4 b3 a3) | g3/4 e4/4 E(d4 c#4) T(c=4 b3 a3) | g3/4 d4/4 E(c4 b3) T(a3 g3 f#3) | !p e3/4 r4 r2
+tb2@18 | e3/4~ e3/8 r8 r2 | r4 !ff g4/4 E(f#4 e4) T(eb4 d4 c4) | !ff b3/4 f=4/4 E(e4 d4) T(c4 b3 a3) | g3/4 e4/4 E(d4 c#4) T(c=4 b3 a3) | g3/4 d4/4 E(c4 b3) T(a3 g3 f#3) | !p e3/4 r4 r2
+tb3@18 | e3/4~ e3/8 r8 r2 | - | r4 !ff f=4/4 E(e4 d4) T(c4 b3 a3) | g3/4 e4/4 E(d4 c#4) T(c=4 b3 a3) | g3/4 d4/4 E(c4 b3) T(a3 g3 f#3) | !p e3/4 r4 r2 | - | - | - | - | r2 r4 !ff bb2/4
+tp2, tp3 in Es@28 | r2 r4 !ff g3/4
+tu@18 | Q(e2 c3 g2 a2) | !f Q(e2 c3 g2 a2) | !ff Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | e2/2 r2 | - | !p e2/4~ e2/8 r8 r2
+cbn@18 | !f Q(e1 c2 g1 a1) | !f Q(e1 c2 g1 a1) | !ff Q(e1 c2 g1 a1) | Q(e1 c2 g1 a1) | Q(e1 c2 g1 a1) | e1/2 r2 | - | !p e1/4~ e1/8 r8 r2
+timp1@18 | r4 c3/4 g2/4 r4 | r4 !f c3/4 g2/4 r4 | r4 !ff c3/4 g2/4 r4 | r4 c3/4 g2/4 r4 | r4 c3/4 g2/4 r4 | r4 c3/4 g2/4 r4 | r2 r4 !p g2/4 | - | r2 r4 g2/4
+timp2@18 | e2/4 r4 r4 a2/4 | !f e2/4 r4 r4 a2/4 | !ff e2/4 r4 r4 a2/4 | e2/4 r4 r4 a2/4 | e2/4 r4 r4 a2/4 | e2/4 r4 r4 a2/4 | e2/4 r4 r2 | !p e2/4 r4 r2 | - | - | r2 !p !< bb2/2:tr
+bell@18 | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 c3 g2 a2) | Q(e2 a2 e2 g2) | Q(e2 c3 g2 a2) | Q(e2 a2 e2 g2) | e2/4 r4 e2/4 r4 | e2/2 r2
+vn1@18 | <e4,g3>/2. <f#4,a3>/4 | <g4,g3>/2. <f#4,a3>/4 | !ff <f=4,g#3>/2. <e4,c4>/8 d#4/8 | <e4,g=3>/2 f4/4 E(e4 d#4) | e4/4 f4/2 E(e4 d#4) | <e4,g3>/2 r2 | r2 r4 <d4,g3>/4 | <e4,g3>/2 r2 | r2 r4 !p <d4,g3>/4 | <e4,g3>/2 r2
+vn2@18 | <e4,g3>/2. <d#4,c4>/4 | <e4,g3>/2. <d#4,c4>/4 | !ff <d=4,b3>/2. <e4,c4>/8 d#4/8 | <e4,g=3>/2 b3/4 c4/4 | g3/4 b3/2 c4/4 | <e4,g3>/2 r2 | r2 r4 <d4,b3>/4 | <e4,b3>/2 r2 | r2 r4 !p <d4,b3>/4 | <e4,b3>/2 r2
+va@18 | <g3,e3>/2. <a3,f#3>/4 | <g3,e3>/2. <a3,f#3>/4 | !ff <b3,d3>/2. <a3,f#3>/4 | <g3,e3>/2 <g#3,d3>/4 <a3,f#3>/4 | <g=3,e3>/4 <ab3,d3>/2 <a=3,f#3>/4 | <b3,e3>/2 r2 | r2 r4 <b3,g3>/4 | <g3,e3>/2 r2 | r2 r4 !p <b3,g3>/4 | <g3,e3>/2 r2
+vc@18 | e3/8 r8 e4/4 B(d=4 c4 b3 a3) | g3/8 r8 g4/4 E(f#4 e4) T(eb4 d4 c4) | b3/8 r8 !ff f4/4 E(e4 d4) T(c4 b3 a3) | g3/8 r8 e4/4 E(d4 c#4) T(c=4 b3 a3) | g3/8 r8 !> d4/4 c4/8 r8 r4 | !f B(e2 d2 c2 d2) B(e2 d2 c2 d2) | B(e2 d2 c2 d2) e2/4 r4 | B(e2 d2 c2 d2) B(e2 d2 c2 d2) | B(e2 d2 c2 d2) e2/4 r4 | !p B(e2 d2 c2 d2) B(e2 d2 c2 d2) | B(e2 d2 c2 d2) B(eb2 e=2 f2 f#2)
+cb.a, cb.b-1@18 | Q(e3 c4 g3 a3) | Q(e3 c4 g3 a3) | !ff Q(e3 c4 g3 a3) | Q(e3 c4 g3 a3) | Q(e3 c4 g3 a3) | !f B(e3 d3 c3 d3) B(e3 d3 c3 d3) | B(e3 d3 c3 d3) e3/4 r4 | B(e3 d3 c3 d3) B(e3 d3 c3 d3) | B(e3 d3 c3 d3) e3/4 r4 | !p B(e3 d3 c3 d3) B(e3 d3 c3 d3) | B(e3 d3 c3 d3) B(eb3 e=3 f3 f#3)
