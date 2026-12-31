@@ -12,16 +12,19 @@ tmp=tempfile.mkdtemp(); one=lambda s:re.sub(r'\btimp1\b','timp',s)           # t
 def copy(fn): t=f'{tmp}/{os.path.basename(fn)}'; open(t,'w').write(one(open(fn).read()) if os.path.exists(fn) else ''); return t
 parse.FILES=[copy(f'{ST}/score/orchestra/{NAME}.txt')]; parse.MARKFILE=copy(f'{ST}/score/orchestra/{NAME}-marks.txt')
 for m in('fp','sfp','mfp'): parse.DYN.setdefault(m,parse.DYN['p'])
+beat=lambda s:F(s or '1').limit_denominator(12)-1                        # printed beats count from 1
+OWN=f'{HERE}/template/{NAME}.json'; OWN=json.load(open(OWN)) if os.path.exists(OWN) else {}
 notes=parse.notes
 def with_words():
     """printed words that change the loudness count as wedges: cresc., abnehmend, dim."""
     bars,cells,ns,mk=notes(); wedge=[]
     for raw in open(parse.MARKFILE):
-        m=re.match(r'words (.+?) \| (\d+):?(\d*)\S* (.*(?:cresc|abnehm|dim).*)',raw)
+        m=re.match(r'words (.+?) \| (\d+):?([\d.]*)\S* (.*(?:cresc|abnehm|dim).*)',raw)
         if not m: continue
         for tok in m[1].split():
-            for p,d in parse.players(tok): wedge.append(dict(part=p,div=d,bar=int(m[2]),beat=F(int(m[3] or 1)-1),mark='<' if 'cresc' in m[4] else '>'))
+            for p,d in parse.players(tok): wedge.append(dict(part=p,div=d,bar=int(m[2]),beat=beat(m[3]),mark='<' if 'cresc' in m[4] else '>'))
     full={(x['part'],x['bar'],x['beat']) for x in mk if x['mark'] in '<>'}
+    wedge+=[dict(part=p,div='',bar=b,beat=F(q),mark=m) for p,b,q,m in OWN.get('wedges',[])]
     return bars,cells,ns,mk+[w for w in wedge if (w['part'],w['bar'],w['beat']) not in full]
 parse.notes=with_words; import build as B; parse.notes=notes
 EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1')]
@@ -41,14 +44,31 @@ def trills():
         out+=[{**n,'id':f"{n['id']}t{j}",'t':n['t']+j*d,'sus':d,'midi':up if j%2 else n['midi'],'marks':[]} for j in range(c)]; B.MARKS['slurs'].append(dict(part=n['part'],div=n['div'],bar=n['bar'],beat=n['t']-B.t0[n['bar']],toBar=n['bar'],toBeat=n['t']+n['sus']-d-B.t0[n['bar']],toDiv=n['div']))
         print('trill',n['part'],'bar',n['bar'],n['midi'],up)
     return out
-B.snd=trills()
+def graces():
+    """small notes, from template/NAME.json: "after" ends the trill on that beat, "before" leads into the note on it"""
+    G=F(1,11); k=0
+    for g in OWN.get('grace',[]):
+        for p in g['parts'].split():
+            pit=[]
+            for w in g['notes'].split(): l,a,o=re.match(r'([a-g])(##|#|bb|b|=)?(\d)',w).groups(); pit.append(12*(int(o)+1)+parse.SEMI[l]+{'##':2,'#':1,'bb':-2,'b':-1}.get(a,0)+parse.TR.get(parse.fam(p),(0,))[0])
+            t=B.t0[g['bar']]+F(g['beat']).limit_denominator(12)-1 if g.get('beat') else None; own=[n for n in B.snd if n['part']==p and n['bar']==g['bar']]
+            own=[n for n in own if ('tr' in n['marks'] if g['when']=='after' else True) and (t is None or n['t']==t)]
+            if not own: print('NO PLACE for small notes',p,g); continue
+            m=min(own,key=lambda n:abs(n['midi']-pit[-1])); d=min(G,m['sus']/(2*len(pit)) if g['when']=='after' else G); e=m['t']+m['sus'] if g['when']=='after' else m['t']
+            if g['when']=='after' and m['midi']!=pit[-1]: print('check: small notes end on',pit[-1],'the trill is on',m['midi'],p,g)
+            s=e-d*len(pit)
+            for n in B.snd:
+                if n['part']==p and n['div']==m['div'] and n['t']<s<n['t']+n['sus']<=e+F(1,99) and (n is m or n['midi']!=m['midi'] or g['when']=='before'): n['sus']=s-n['t']
+            for j,x in enumerate(pit): B.snd.append({**m,'id':f"{m['id']}g{g['when'][0]}{j}",'t':s+j*d,'sus':d,'midi':x,'marks':[]}); k+=1
+    if k: print(k,'small notes')
+graces(); B.snd=trills()
 def plucked():
     """"pizz." and "Bogen" are printed as words: every note between them is plucked; "stacc." shortens the notes of its bar"""
     w={}
     for raw in open(parse.MARKFILE):
-        m=re.match(r'words (.+?) \| (\d+):?(\d*)\S* (pizz|Bogen|arco|stacc)',raw)
+        m=re.match(r'words (.+?) \| (\d+):?([\d.]*)\S* (pizz|Bogen|arco|stacc)',raw)
         for tok in (m[1].split() if m else ()):
-            for p,d in parse.players(tok): w.setdefault((p,d),[]).append((B.t0[int(m[2])]+F(int(m[3] or 1)-1),m[4]))
+            for p,d in parse.players(tok): w.setdefault((p,d),[]).append((B.t0[int(m[2])]+beat(m[3]),m[4]))
     k=0; last={}
     for n in sorted(B.snd,key=lambda n:n['t']):
         key=n['part']; x=sorted(w.get((key,''),[])+(w.get((key,n['div']),[]) if n['div'] else []))
