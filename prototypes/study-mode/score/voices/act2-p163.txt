@@ -103,8 +103,10 @@ W 96 0 (Clar.)
 W 101 0 (Clar.)
 W 106 0 (Bässe)
 W 107 0 (Saiten)
+W 107 0 kun: 3/4 over 9/8
 W 110 0 Wieder etwas mehr zurückhaltend.
 W 111 0 (Fag.)
+W 111 0 kun: 9/8 with the piano
 W 111 2.5 (Hob.)
 W 112 0 (Celli)
 W 112 2.5 (Vl.) Etwas belebend.
@@ -114,9 +116,11 @@ W 115 0 (Celli)
 W 115 2.5 (Vl.)
 W 116 0 Etwas belebend.
 W 117 2 (Clar.)
+W 118 0 kun: 3/4 over 9/8
 W 118 3 (Vl.) (Celli) Allmählig wieder langsamer
 W 120 3 (Vl.) (Celli)
 W 122 0 (Fag.)
+W 122 0 kun: 9/8 with the piano
 W 122 2.5 (Hob.)
 W 123 0 (Celli)
 W 123 2.5 (Vl.)
@@ -152,10 +156,12 @@ W 167 0 (Fag.)
 W 168 .5 (Horn)
 W 169 2.5 (Vl.)
 W 171 0 Sehr ruhig.
+W 171 0 kun, par: 3/4 over 9/8
 W 172 0 (Saiten) zart. (Hrn.)
 W 175 1.5 (Clar.)
 W 176 0 (Saiten)
 W 179 0 (Vl.) Nicht eilen!
+W 179 0 kun: 9/8 with the piano
 W 179 3 (Fl.)
 W 180 0 (Fl.) (Hrn.)
 W 182 0 (Fl. u. Clar.) dolce
@@ -194,214 +200,998 @@ W 224 2 (Vl.)
 W 225 1 (Bl.)
 W 225 1.5 (Bässe.)
 W 225 2.5 (Vl.)
+M 1 0 R1 slur 2 0
+M 1 0 L1 slur 2 0
 M 3 0 U pp
+M 3 0 R1 slur 4 0
 M 5 0 U pp
+M 5 0 U1 slur 6 0
+M 5 0 D1 slur 6 0
+M 5 0 L1 slur 6 0
 M 8 0 U p
+M 8 0 U1 slur 9 0
+M 8 0 D1 slur 9 0
 M 10 0 U pp
+M 10 0 R1 slur 11 2
+M 10 0 L1 slur 11 2
+M 12 0 U1 slur 13 3.5
+M 12 0 D1 slur 13 2
+M 12 0 S1 slur 13 2
+M 14 0 U1 slur 14 3
+M 14 0 D1 slur 14 2
 M 14 2 U più p
 M 15 1 U p
+M 15 1 R1 slur 16 0
+M 16 0 U1 slur 16 2
+M 16 0 D1 slur 16 2
+M 16 0 T1 slur 17 3
+M 16 2 D1 slur 16 3
 M 16 2.5 U p
+M 16 2.5 U1 slur 17 3
+M 16 3 S1 slur 17 2
 M 17 2 U p
-M 18 .5 U p
+M 18 0 T1 slur 19 2
+M 18 0.5 U p
+M 18 0.5 U1 slur 19 2
+M 18 0.5 S1 slur 18 2
+M 18 1 U <
+M 18 1 L <
+M 18 2 D1 slur 19 2
+M 18 2 U !
+M 18 3 L !
 M 19 0 U più p
 M 20 0 U p
 M 20 0 L pp
+M 20 0 U1 slur 20 2
+M 20 0 D1 slur 20 2
+M 20 0 L1 slur 20 2
 M 20 2.5 U p
+M 20 2.5 I1 accent
+M 20 3 D1 accent
+M 20 3.5 D1 accent
 M 21 0 U dim.
+M 21 0 R1 accent
+M 21 0 S1 slur 21 2
 M 21 3 U pp
 M 22 0 L pp
-M 24 .5 U pp
-M 26 .5 U più p
+M 22 1.75 U1 slur 22 2
+M 22 3.75 U1 slur 23 0
+M 23 1.75 U1 slur 23 2
+M 23 3.75 U1 slur 24 0
+M 24 0 D1 slur 24 1.75
+M 24 0.5 U pp
+M 24 1.75 U1 slur 24 2
+M 24 2 L1 slur 24 3.75
+M 24 3.75 U1 slur 25 0
+M 25 1.75 U1 slur 25 2
+M 25 2 L1 slur 25 3.75
+M 25 3.75 U1 slur 26 0
+M 26 0 L1 slur 26 1.75
+M 26 0.5 U più p
+M 26 1.75 U1 slur 26 2
+M 26 2 L1 slur 26 11/3
+M 26 3.75 U1 slur 27 0
 M 27 0 L ppp
+M 27 0 L1 slur 27 5/3
+M 27 1.75 U1 slur 27 2
+M 27 2 U1 slur 28 0
 M 28 0 U p
+M 28 0 L1 slur 29 0
+M 28 0 U1 slur 30 0
 M 30 0 L pp
+M 30 0 D1 slur 33 3.5
+M 30 0 L1 slur 31 0
 M 31 3 U più p
 M 34 0 U pp
+M 34 0 U1 slur 35 3
+M 34 0 D1 slur 35 3
+M 34 0 S1 slur 35 3
+M 34 0 T1 slur 35 0
+M 34 1 U <
+M 34 3.5 U !
+M 35 0 U >
+M 35 1.75 U !
+M 36 0.75 T1 slur 36 1
+M 36 0.75 L <
 M 36 1 L sf
+M 36 1 T1 slur 37 0
+M 36 1 L >
+M 36 2 U1 accent
+M 36 2 S1 accent
+M 36 2 U >
+M 36 2 U1 slur 37 3
+M 36 2 D1 slur 37 0
+M 36 2 S1 slur 37 0
 M 37 0 L più p
+M 37 0 L !
+M 37 1 U !
+M 38 1 R1 wedge
+M 38 1 L1 wedge
+M 39 0 R1 slur 39 2.5
 M 40 0 U p
+M 40 0 U1 slur 42 2.5
+M 40 0 D1 slur 41 0
+M 40 0 S1 slur 43 0
+M 41 0 D1 slur 42 0
+M 42 0 D1 slur 43 0
+M 43 0 U1 slur 44 2.5
+M 43 0 S1 slur 46 0
+M 45 0 U1 slur 45 1
+M 45 0 D1 slur 45 1.5
+M 45 1.5 U1 slur 45 2.5
+M 46 0 U1 slur 48 2.5
+M 46 0 D1 slur 47 0
+M 46 0 L1 slur 47 0
+M 47 0 S1 slur 48 1.5
+M 47 0 T1 slur 48 1.5
+M 48 1.5 U <
 M 49 0 U p
+M 49 0 U !
+M 49 0 U1 slur 49 2.5
+M 49 0 U1 stacc-2.5
+M 49 0 S1 slur 49 1
+M 49 0 S1 stacc-1
+M 49 0 T1 slur 52 0
+M 49 1.5 S1 slur 49 2.5
+M 50 0 U1 slur 50 2.5
+M 50 0 D1 slur 50 1.5
+M 50 1.5 S1 slur 51 0
 M 50 2 U poco cresc.
+M 51 0 U1 slur 52 1
+M 51 0 S1 slur 51 2.5
+M 52 0 D1 slur 52 1
+M 52 0 S1 slur 52 1
 M 52 1 U poco f
+M 52 1.5 U1 wedge
+M 52 1.5 T1 wedge
 M 53 0 U p
+M 53 0 R1 wedge
+M 53 0 L1 wedge
+M 53 1.5 R1 wedge
+M 53 1.5 L1 wedge
 M 54 1.5 U più p
+M 54 1.5 U1 slur 55 0
+M 54 1.5 S1 slur 54 2.5
+M 54 1.5 T1 slur 55 0
 M 55 0 U p
+M 55 0 U1 slur 57 2.5
+M 55 0 D1 slur 58 0
+M 55 0 S1 slur 57 2.5
 M 58 0 U p
+M 58 0 U1 slur 60 2.75
+M 58 0 S1 slur 58 2.5
+M 58 1.5 D1 slur 60 2.5
+M 59 0 S1 slur 60 2.5
+M 59 0 T1 slur 60 0
+M 61 0 U1 slur 63 2.5
+M 61 0 D1 slur 62 0
+M 61 0 S1 slur 63 0
+M 61 0 T1 slur 61 1.5
+M 61 1.5 T1 slur 62 0
+M 62 0 D1 slur 63 1.5
+M 62 0 T1 slur 63 1.5
+M 62 2 U <
+M 62 2 L <
+M 63 2 U !
+M 63 2 L !
 M 64 0 U p
+M 64 0 U1 slur 65 2.5
+M 64 0 D1 slur 65 2.5
+M 64 0 S1 slur 65 2.5
+M 64 0 T1 slur 65 2.5
+M 65 0 L <
+M 65 0.5 U <
+M 66 0 U >
+M 66 0 L >
+M 66 0 U1 slur 67 2.5
+M 66 0 D1 slur 66 2.5
+M 66 0 L1 slur 67 0
+M 66 2 U !
+M 66 2 L !
 M 67 0 U p
+M 67 0 D1 slur 68 0
 M 68 0 U p
+M 68 0 U1 slur 69 0
+M 68 0 D1 slur 69 0
+M 68 0 T1 slur 69 1.5
+M 68 0.75 U <
+M 68 1 L <
+M 69 0 U1 slur 70 1
+M 69 0 S1 slur 69 1.5
+M 69 1.25 U !
+M 69 1.25 L !
+M 69 1.5 D1 accent
+M 69 1.5 T1 accent
+M 69 1.5 U >
+M 69 1.5 L >
+M 70 0 U !
+M 70 0 L !
+M 70 0 D1 slur 71 0
 M 70 1.5 U p
+M 70 1.5 U1 slur 71 1
+M 71 0 L1 slur 71 1
 M 72 0 U pp
+M 72 0 R1 slur 72 1.5
 M 73 0 L pp
+M 73 0 U1 slur 77 0
+M 73 0.5 U <
+M 74 0 U >
+M 74 0 U1 accent
+M 74 0 D1 accent
+M 74 0 S1 accent
+M 74 0 D1 slur 74 2.5
+M 74 0 S1 slur 74 2.5
+M 74 0.5 L >
+M 74 2 U !
+M 74 2.5 L !
 M 75 0 U p
+M 75 0 D1 slur 76 0
+M 75 0 S1 slur 76 0
+M 75 0 T1 slur 76 0
+M 75 1.5 U <
+M 75 1.5 L <
+M 76 0 U >
+M 76 0 L >
+M 76 0 L1 slur 77 0
+M 76 1.5 U !
+M 76 2 L !
 M 77 0 U p
 M 78 0 U più p
+M 78 0 R1 tenuto
+M 78 0 R1 stacc
+M 78 0 L1 tenuto
+M 78 0 L1 stacc
 M 80 0 U p
+M 80 0 R1 slur 82 2.5
+M 80 0 S1 slur 80 1.5
+M 80 0.5 L <
+M 80 1.5 U <
+M 80 1.5 S1 slur 81 0
 M 81 0 U p
+M 81 0 U !
+M 81 0 L !
+M 81 0 D1 slur 82 0
+M 81 0 S1 slur 82 0
+M 82 0 D1 slur 83 0
+M 82 0 S1 slur 83 0
+M 83 0 U1 slur 84 3
+M 83 1 U <
+M 83 1 L <
 M 84 0 U p
+M 84 0 D1 slur 84 3
+M 84 0 U !
+M 84 0 L !
 M 85 0 U p
+M 85 0 R1 slur 86 4
+M 85 0 L1 slur 85 3
+M 86 0 L1 slur 86 3
+M 87 0 R1 slur 88 4
+M 87 0 L1 slur 87 3
+M 87 2.5 U <
+M 87 2.5 L <
+M 88 0 U >
+M 88 0 L >
+M 88 0 T1 slur 89 3
+M 88 2 U !
+M 88 2.5 L !
 M 88 4 U p
+M 89 0 R1 slur 89 4
 M 89 3 L p
+M 90 0 S1 slur 90 4
+M 90 0 T1 slur 90 3
+M 90 1.5 U1 slur 90 4
+M 90 1.5 U <
+M 90 1.5 L <
 M 91 0 U p
+M 91 0 U !
+M 91 0 L !
+M 91 0 U1 slur 91 4
+M 91 0 D1 slur 91 4
+M 91 0 S1 slur 91 3
+M 91 0 T1 slur 91 3
+M 92 0 U1 slur 92 4
+M 92 0 D1 slur 92 4
+M 92 0 S1 slur 92 3
+M 92 0 T1 slur 92 3
+M 93 0 U1 slur 93 4
+M 93 0 D1 slur 93 3
+M 93 0 L1 slur 93 3
+M 94 0 U1 slur 94 4
+M 94 0 D1 slur 95 0
+M 94 0 S1 slur 95 0
+M 94 0 T1 slur 95 0
+M 94 3 U <
 M 95 0 U p
+M 95 0 U !
+M 95 0 U1 slur 95 4
+M 95 0 S1 slur 95 3
+M 95 3 S1 slur 96 0
+M 96 0 U1 slur 97 0
+M 96 0 S1 slur 96 3
+M 96 1.5 U <
+M 96 1.5 L <
+M 97 0 U >
+M 97 0 L >
+M 97 0 U1 slur 97 4
+M 97 0 D1 slur 98 0
+M 97 0 S1 slur 97 3
+M 97 0 T1 slur 97 3
+M 97 3 L !
+M 97 4 U !
 M 98 0 U p
+M 98 0 U1 slur 98 4
+M 98 0 L1 slur 98 3
+M 98 1.5 D1 slur 98 3
+M 99 0 U1 slur 100 4
+M 99 0 D1 slur 99 3
+M 99 0 T1 slur 100 0
+M 99 1.5 S1 slur 99 3
+M 100 0 S1 slur 100 1.5
+M 100 0 D1 slur 100 1.5
+M 100 1.5 T1 slur 100 3
+M 100 3 S1 slur 100 4
+M 100 3 D1 slur 101 0
+M 101 0 U1 slur 101 4
+M 101 0 S1 slur 101 4
+M 101 0 T1 slur 102 0
+M 101 1.5 U <
 M 102 0 U p
+M 102 0 U !
+M 102 0 U1 slur 102 4
+M 102 0 D1 slur 103 0
+M 102 0 S1 slur 102 4
+M 103 0 S1 slur 103 1
+M 103 0 T1 slur 103 4
+M 103 0.5 U1 slur 103 4
 M 103 1.5 U poco cresc.
+M 103 1.5 S1 slur 103 4
+M 104 0 R1 slur 105 4
+M 104 0 S1 slur 105 4
+M 104 0 T1 slur 104 4
+M 105 0 T1 tenuto
+M 105 1.5 T1 tenuto
+M 105 3 T1 tenuto
 M 106 0 U poco f
+M 106 0 T1 accent
+M 106 0 R1 tenuto
+M 106 0 R1 slur 106 0.25
+M 106 0.5 S1 slur 106 1
+M 106 0.5 R1 tenuto
+M 106 0.5 R1 slur 106 0.75
+M 106 1 R1 tenuto
+M 106 1 R1 slur 106 1.25
+M 106 1.5 T1 accent
+M 106 1.5 R1 tenuto
+M 106 1.5 R1 slur 106 1.75
+M 106 2 S1 slur 106 2.5
+M 106 2 R1 tenuto
+M 106 2 R1 slur 106 2.25
+M 106 2.5 R1 tenuto
+M 106 2.5 R1 slur 106 2.75
+M 106 3 T1 accent
+M 106 3 R1 tenuto
+M 106 3 R1 slur 106 3.25
+M 106 3.5 S1 slur 106 4
+M 106 3.5 R1 tenuto
+M 106 3.5 R1 slur 106 3.75
+M 106 4 R1 tenuto
+M 106 4 R1 slur 106 4.25
 M 107 0 U dim.
+M 107 0 R1 slur 107 1.5
 M 108 0 U p
+M 108 0 R1 slur 108 3
+M 109 3 U <
+M 110 0 U >
+M 110 0 L1 slur 110 3
+M 110 1.5 U1 accent
+M 110 1.5 U1 slur 110 4
+M 110 2 U !
 M 111 0 U p
+M 111 0 U1 slur 111 1
 M 111 1 L sf
+M 111 1 S1 slur 111 1.5
+M 111 1.5 L >
+M 111 2.5 U1 accent
+M 111 2.5 U1 slur 111 4
+M 111 2.5 U >
+M 111 3 L !
+M 111 4 U !
 M 112 0 U p
 M 112 0 L p
+M 112 0 U1 slur 112 1
 M 112 1 L sf
+M 112 1 S1 slur 112 1.5
+M 112 1.5 L >
+M 112 2.5 U1 accent
+M 112 2.5 U1 slur 112 4
+M 112 2.5 U >
+M 112 3 L !
+M 112 4 U !
 M 113 0 U p
+M 113 0 U1 slur 113 1
+M 113 0.25 U <
+M 113 1 S1 slur 113 1.5
+M 113 1 T1 slur 113 1.5
+M 113 1.5 U1 slur 113 2.5
+M 113 1.5 L <
+M 113 2.5 S1 slur 113 3
+M 113 3 U1 accent
+M 113 3 U1 slur 113 4
+M 113 3 U >
+M 113 3 S1 accent
+M 113 3 S1 slur 113 4
+M 113 3 L >
+M 113 4.25 U !
+M 113 4.25 L !
 M 114 0 U p
 M 114 0 L p
+M 114 0 U1 slur 114 1
 M 114 1 L sf
+M 114 1 S1 slur 114 1.5
+M 114 1.25 L >
+M 114 2.5 U1 accent
+M 114 2.5 U1 slur 114 4
+M 114 2.5 U >
+M 114 3 L !
+M 114 4 U !
 M 115 0 U p
 M 115 0 L p
+M 115 0 U1 slur 115 1
+M 115 1 S1 slur 115 1.5
+M 115 2.5 U1 accent
+M 115 2.5 U1 slur 115 4
+M 115 2.5 U >
+M 115 4 U !
 M 116 0 U p
+M 116 0 U1 slur 116 1
+M 116 0 T1 slur 116 1.5
+M 116 0.5 U <
+M 116 0.5 L <
+M 116 1 S1 slur 116 1.5
+M 116 1.5 U1 slur 116 2.5
+M 116 2.5 S1 slur 116 3
+M 116 3 U1 accent
+M 116 3 U1 slur 116 4
+M 116 3 U >
+M 116 3 T1 accent
+M 116 3 L >
 M 117 0 U p
 M 117 0 L p
+M 117 0 U !
+M 117 0 L !
+M 117 0 R1 slur 117 1.5
+M 117 2 L1 stacc-4
+M 117 2 L1 slur 118 0
 M 118 3 U più p
+M 118 3 R1 slur 119 1.5
+M 118 3 L1 slur 119 1.5
 M 119 2 L più p
+M 119 2 L1 stacc-4
+M 119 2 L1 slur 120 0
 M 120 3 U p
+M 120 3 R1 slur 121 0
+M 120 3 L1 slur 121 0
+M 121 0 L1 slur 121 3
+M 121 0 U1 slur 122 1.5
+M 121 0 D1 slur 121 1.5
+M 122 0 D1 slur 122 1.5
 M 122 1 L sf
+M 122 1 S1 slur 122 1.5
+M 122 1.25 L >
 M 122 2.5 U sf
+M 122 2.5 U1 accent
+M 122 2.5 U1 slur 122 4
+M 122 2.5 U >
+M 122 3 L !
+M 122 4 U !
 M 123 0 U p
+M 123 0 R1 slur 123 1
+M 123 1 S1 slur 123 1.5
+M 123 1 L >
+M 123 2.5 R1 accent
+M 123 2.5 R1 slur 123 4
+M 123 2.5 U >
+M 123 3 L !
+M 123 4 U !
+M 124 0 U1 slur 126 2.5
+M 124 0 D1 slur 125 0
+M 124 0 S1 slur 125 0
 M 125 0 U più p
+M 126 0 S1 slur 127 0
+M 126 0 T1 slur 128 1.5
+M 127 0 D1 slur 128 1.5
+M 127 0 S1 slur 128 1.5
 M 127 1.5 U più piano
+M 127 2 U1 slur 128 2.5
+M 128 1.5 U >
+M 128 2.5 U !
 M 129 1.5 U pp
 M 129 1.5 L pp
-M 130 .5 U p
-M 130 .5 L molto cresc.
+M 130 0.5 U p
+M 130 0.5 L molto cresc.
+M 130 0.5 U1 tenuto
+M 130 1 U1 wedge
+M 130 1.25 U1 tenuto
+M 130 1.75 U1 tenuto
+M 130 2.25 S1 tenuto
+M 130 8/3 S1 wedge-47/12
 M 130 3 U cresc.
+M 130 3 U1 tenuto
+M 130 3 U1 slur 130 3.75
+M 130 3 U <
 M 131 0 U fp
 M 131 0 L fp
+M 131 0 U !
+M 131 3 U1 wedge
+M 131 3 L <
 M 131 3.25 U cresc.
+M 131 3.25 U1 tenuto
+M 131 3.25 U1 slur 131 3.75
 M 132 0 U fp
+M 132 0 L !
+M 132 3 U1 wedge
+M 132 3 L <
 M 132 3.25 U cresc.
+M 132 3.25 U1 tenuto
+M 132 3.25 U1 slur 133 0
 M 133 0 U p
 M 133 0 L p
+M 133 0 L !
+M 134 2.5 U <
+M 134 3.5 L1 slur 134 3.875
+M 134 3.5 L <
 M 135 0 U fp
 M 135 0 L fp
+M 135 0 U !
+M 135 0 L !
+M 135 0 R1 slur 136 0
+M 135 1 U <
+M 135 1 L >
 M 135 3 U p
+M 135 3.5 L !
+M 136 0 U >
+M 136 0 U1 accent
+M 136 0 U1 slur 137 0
 M 136 2 U p
+M 136 2 D1 slur 137 0
 M 137 0 U dim.
+M 137 0 U !
+M 137 2 L1 slur 138 0
+M 137 2.5 U1 slur 138 1
 M 138 0 U più p
+M 138 1.5 S1 slur 138 2
 M 138 2 L sf
+M 138 2.5 U1 accent
+M 138 2.5 U1 slur 139 1
+M 138 2.5 U >
 M 139 0 U p
+M 139 0 U !
+M 139 1.5 S1 slur 139 2
 M 139 2 L f
 M 139 2.5 U p
+M 139 2.5 R1 accent
+M 139 2.5 R1 slur 139 3.5
+M 139 2.5 L >
+M 140 0 L !
+M 140 0 U1 slur 140 0.75
+M 140 0.5 S1 slur 140 1
 M 140 1 U cresc.
+M 140 1 U1 slur 140 1.75
+M 140 1.5 S1 slur 140 2
+M 140 2 U1 slur 140 2.75
+M 140 2.5 S1 slur 140 3
+M 140 3 U1 slur 140 3.75
+M 140 3 D1 slur 140 3.75
 M 141 0 U sf
+M 141 0 U1 slur 141 1
+M 141 0.25 U >
 M 141 1 L p
+M 141 4/3 T1 slur 141 3
+M 141 1.5 U !
 M 142 0 U p
 M 142 0 L p
+M 142 1/3 R1 slur 142 2
+M 142 1/3 L1 slur 142 2
 M 143 0 U cresc.
 M 143 0 L cresc.
+M 143 1/3 R1 slur 143 2
+M 143 1/3 L1 slur 143 2
+M 143 2 R1 accent
+M 143 2 L1 accent
 M 144 0 L p
+M 144 0 R1 tenuto
+M 144 0 L1 tenuto
 M 144 2 U cresc.
+M 144 2 R1 tenuto
+M 144 2 L1 tenuto
+M 145 0 R1 tenuto
+M 145 0 L1 tenuto
+M 145 2 R1 tenuto
+M 145 2 L1 tenuto
+M 145 3.5 L1 tenuto
+M 146 0 U1 slur 147 3.75
 M 147 0 U f
 M 147 2.5 U sf
+M 147 2.5 U1 accent
 M 147 3 L dim.
 M 148 0 U p
+M 148 0 R1 slur 148 1
+M 148 1.5 S1 slur 148 2
 M 148 2 L sf
+M 148 2 L >
 M 148 2.5 U p
+M 148 2.5 R1 accent
+M 148 2.5 R1 slur 148 3.5
+M 148 2.5 U >
 M 149 0 U p
+M 149 0 U !
+M 149 0 L !
+M 149 0 U1 slur 149 1
+M 149 0 T1 slur 150 0
 M 149 1.5 L sf
+M 149 1.5 S1 slur 149 2
+M 149 2 L >
+M 149 2.5 U1 slur 149 3.5
+M 150 0 L !
+M 150 0 D1 slur 150 1
+M 150 1 U1 slur 151 0
+M 150 1 D1 slur 151 0
+M 152 0 U1 slur 154 1
+M 152 0 D1 slur 154 1
+M 152 0 T1 slur 153 0
+M 152 0 U <
+M 152 1 S1 slur 153 0
+M 153 0 U >
+M 153 3 U !
 M 154 0 U p
+M 154 0 S1 slur 154 2
+M 154 0 T1 slur 154 2
+M 154 0 U <
+M 154 1 U1 slur 155 2
+M 155 0 U >
 M 155 1 U pp
+M 155 1 U !
 M 155 1.5 U più p
 M 156 0 U p
+M 156 0 R1 slur 156 2.75
+M 156 0 U <
+M 156 1 L1 slur 157 0
+M 156 1 L >
 M 157 0 L p
+M 157 0 U >
+M 157 0 R1 accent
+M 157 0 L !
+M 157 3 U !
 M 158 0 U p
+M 158 0 U1 slur 160 1
+M 158 0 D1 slur 161 0
+M 158 0.25 U <
+M 158 1 S1 slur 159 0
+M 159 0 U >
+M 159 0 S1 slur 159 2
+M 159 0 B1 slur 159 1.5
+M 159 0 T1 slur 160 2
+M 159 0 kun accent-1
+M 159 2.75 U !
+M 160 0 S1 slur 160 1
+M 160 0.25 U <
+M 160 1 U >
+M 160 2.5 U !
 M 161 0 U più p
+M 161 0 U1 slur 161 1
+M 161 0 D1 slur 161 1
+M 161 0 L1 slur 161 1
 M 162 0 L p
+M 162 0.75 S1 slur 162 1
+M 162 2.5 R1 slur 162 3.5
+M 162 2.5 U >
 M 162 3.5 U p
+M 162 3.5 U !
+M 163 0 R1 slur 163 1
+M 163 0 S1 slur 163 1
+M 163 2.75 S1 slur 163 3
 M 163 3 L più p
+M 164 0.5 U1 slur 164 1.5
+M 164 1 T1 slur 164 2
+M 164 2 U1 slur 164 3
+M 164 2 D1 slur 164 3
+M 164 2 S1 slur 164 3
+M 165 0.75 B1 slur 165 1
 M 165 1 L pp
 M 165 1.5 U pp
+M 165 1.5 R1 slur 165 3.5
+M 165 1.5 S1 slur 165 3.5
 M 166 0 U pp
+M 166 0.5 R1 slur 166 3.5
+M 166 0.5 R1 accent-2
+M 166 3.25 L1 slur 166 3.5
 M 166 3.5 L pp
+M 166 3.5 L1 slur 167 2
 M 167 0 L pp
+M 167 0 R1 slur 168 0
 M 168 0 U pp
-M 168 .5 U p
+M 168 0.5 U p
+M 168 0.5 U1 slur 169 2
+M 168 0.5 U1 accent-1.5
+M 168 2 U <
+M 168 2 S1 slur 168 3
+M 168 2.5 L <
+M 168 3.5 D1 slur 169 2
 M 169 0 L pp
+M 169 0 U >
+M 169 0 L !
+M 169 0.25 L >
+M 169 1.5 U !
+M 169 1.75 L !
 M 169 2 U p
+M 169 2 D1 accent
+M 169 2.5 U1 slur 170 1.5
+M 169 2 D1 slur 170 0
+M 169 2 L1 slur 170 0
+M 169 2.25 L <
+M 169 2.5 U1 accent-3.5
+M 169 2.5 U <
+M 170 0 U !
+M 170 0 L !
+M 170 0 D1 slur 170 2
+M 170 0 S1 slur 170 1.5
+M 170 0 T1 slur 170 3.5
+M 170 0.25 L >
+M 170 0.5 U <
+M 170 1 L !
+M 170 1.5 U1 accent
+M 170 2 U1 slur 170 3.875
+M 170 2 U >
+M 170 2 T1 accent
+M 170 2.5 U <
+M 170 3.875 U !
+M 171 0 R1 slur 172 0
+M 171 0 U >
+M 171 3.5 U !
 M 172 0 U pp
 M 172 0 L pp
+M 172 0 R1 slur 172 4
+M 172 0 R1 stacc-4
+M 172 0 S1 slur 172 4
+M 172 0 S1 stacc-4
+M 173 0 R1 slur 173 4
+M 173 0 R1 stacc-4
+M 173 0 S1 slur 173 4
+M 173 0 S1 stacc-4
+M 174 0 R1 slur 175 1
+M 174 0 R1 stacc-4
+M 174 0 S1 slur 175 1
+M 174 0 S1 stacc-4
+M 175 0 U1 stacc-1
+M 175 0 S1 stacc-4
 M 175 1.5 U p
+M 175 1.5 U1 slur 175 4
+M 175 1.5 S1 slur 175 4
+M 175 2 U >
 M 175 3 L pp
+M 175 4.25 U !
 M 176 0 U pp
 M 176 0 L pp
+M 176 0 R1 slur 176 4
+M 176 0 R1 stacc-4
+M 176 0 S1 slur 176 4
+M 176 0 S1 stacc-4
+M 177 0 R1 slur 177 4
+M 177 0 R1 stacc-4
+M 177 0 S1 slur 177 4
+M 177 0 S1 stacc-4
+M 178 0 R1 stacc-4
+M 178 0 S1 stacc-4
+M 178 0 S1 slur 178 4
 M 179 0 U pp
+M 179 2.5 S1 slur 179 4
+M 179 3 U1 slur 180 0
+M 180 0 U1 slur 181 0
+M 180 0 L1 slur 180 3
+M 180 1.5 D1 slur 180 3
+M 180 1.5 U <
+M 181 0 U >
+M 181 0 I1 slur 181 3
+M 181 3 U !
+M 181 3 U1 slur 182 0
 M 182 0 U pp
+M 182 0 U1 slur 182 4
 M 182 3 L pp
+M 182 3 U1 slur 182 4
+M 183 1 U1 slur 183 1.5
 M 183 2.5 U cresc.
+M 183 2.5 U1 slur 183 3
+M 183 3 U1 slur 183 4
+M 183 3 T1 slur 183 4
 M 184 0 U f
+M 184 0 U1 slur 184 1
 M 184 1.5 U p
 M 184 1.5 L p
+M 184 1.5 U1 slur 184 2.5
+M 184 3 U1 slur 184 4
+M 185 0 U1 slur 185 1
+M 185 1.5 U1 slur 185 2.5
 M 185 2 U cresc.
+M 185 3 U1 slur 185 4
+M 185 3 T1 slur 186 0
+M 186 0 U1 slur 186 1
+M 186 0 D1 slur 186 1
+M 186 1.5 U1 slur 186 2.875
 M 186 3 U f
 M 186 3 L f
+M 186 3 U1 slur 186 4.375
+M 186 3 L1 wedge
 M 187 0 U p
 M 187 0 L p
+M 187 1.5 U1 slur 189 0
 M 188 0 U più p
+M 189 2.5 U1 slur 191 0
+M 189 2.75 U <
 M 190 0 U pp
 M 190 0 L pp
+M 190 0 U !
+M 190 0 T1 slur 191 0
 M 191 0 U pp
+M 191 0 S1 slur 192 3
+M 191 1.5 D1 slur 192 0
+M 191 1.5 S1 slur 191 3
+M 191 3 U <
+M 192 3 U !
 M 193 0 U più p
 M 193 0 L più p
+M 193 0 U1 slur 193 4
+M 193 3 D1 slur 193 4
+M 194 0 U1 slur 194 1
+M 194 0 D1 slur 194 1
 M 194 1.75 L p
+M 194 1.75 S1 slur 194 2
 M 194 2.5 U p
+M 194 2.5 U1 slur 194 3.5
+M 195 0 U1 slur 196 3
+M 195 0 D1 slur 196 3
+M 195 0 S1 slur 196 3
 M 195 2 L più p
+M 196 0 T1 slur 197 0
 M 197 0 U pp
+M 197 0 D1 slur 197 2
 M 198 0 U p
 M 198 0 L p
 M 198 1 U pp
+M 198 1 D1 slur 199 0
+M 199 0 I1 slur 201 3.5
 M 199 3 L pp
 M 200 2 U pp
 M 201 0 L pp
 M 202 0 U p
 M 202 0 L p
+M 202 0 U1 slur 203 1.5
+M 202 0 L1 slur 203 0
+M 203 0 D1 slur 203 2
+M 203 0 L1 slur 203 2
+M 203 0.5 L <
+M 203 1.5 U1 accent
+M 203 1.5 U1 slur 203 3.5
+M 203 2.25 L !
 M 203 3.5 U p
 M 204 0 U p
+M 204 0 D1 slur 204 2
+M 204 1 U <
+M 204 1.5 U1 accent
+M 204 1.5 U1 slur 204 3.5
+M 204 3 U !
 M 204 3.5 U p
 M 205 0 U cresc.
+M 205 1.5 U1 slur 205 3.5
+M 205 2 D1 slur 205 3
 M 206 0 U f
+M 206 0 U1 slur 206 1.75
+M 206 0 D1 slur 206 2
+M 206 2 U1 ^
+M 206 2 U1 slur 207 0
+M 206 2 L1 wedge
+M 206 2.25 L1 accent-3.25
 M 206 2.5 U cresc.
+M 206 2.5 D1 accent-3.5
+M 206 3.75 L1 wedge
 M 207 0 U più f
+M 207 0 U1 accent
+M 207 1.5 U1 accent
+M 207 2 L1 accent
+M 207 2.5 U1 accent
+M 207 3.5 U1 accent
+M 207 3.5 I1 wedge-23/6
 M 208 0 L più f
+M 208 0 U1 accent-3.5
+M 208 0 L1 accent
+M 208 0.75 L1 wedge
+M 208 1 L1 accent
+M 208 1.75 L1 wedge
+M 208 2 L1 accent
+M 208 2.75 L1 wedge
+M 208 3 L1 accent
+M 208 3.75 L1 wedge
 M 209 0 U ff
 M 209 0 L ff
+M 209 0 R1 ^
 M 211 3 U ff
+M 212 0 S1 slur 212 2
+M 212 2 R1 tenuto
+M 212 2 R1 slur 213 1
+M 212 2 S1 wedge
 M 213 0 U ff
 M 214 3 U ff
+M 215 0 R1 slur 216 1
+M 215 0 S1 slur 215 2
+M 215 2 S1 wedge
 M 216 0 U ff
+M 216 3 R1 accent
+M 217 1 R1 accent
 M 217 3 U ff
+M 217 3 R1 slur 217 23/6
 M 218 0 U ff
 M 218 0 L ff
+M 218 0 R1 wedge
+M 218 0 L1 wedge
 M 218 1 U fp
 M 218 1 L fp
+M 218 3 R1 wedge-11/3
+M 218 3 L1 wedge-11/3
+M 219 2 U1 ^
+M 219 2 D1 slur 219 3.5
+M 219 2 L1 wedge-11/3
 M 219 3.5 U ff
 M 220 0 U fp
 M 220 0 L fp
+M 220 0 U1 slur 220 3
 M 220 2 L p
 M 221 0 U cresc.
 M 221 0 L cresc.
+M 221 1 U1 slur 221 3
 M 222 0 U fp
 M 222 0 L fp
+M 222 0 D1 slur 223 0
 M 223 0 U cresc.
+M 223 1 U1 slur 224 1
+M 223 3 D1 slur 223 11/3
+M 224 1 U1 wedge-5/3
 M 224 2 U f
+M 224 3 U1 slur 225 0
+M 225 0 L1 wedge
+M 225 1 U1 ^
 M 225 1.5 L f
+M 225 1.5 L1 stacc-11/6
+M 225 2 L1 ^
+M 225 2 L1 slur 226 0
+M 225 2.5 D1 ^
+M 225 3 U1 ^
+M 225 10/3 D1 wedge-11/3
 M 226 0 L f
+M 226 0 L1 wedge
 M 226 1 U fp
 M 226 1.5 L p
+M 226 1.5 L1 stacc-11/6
+M 226 2 L1 slur 227 0
 M 226 3 U cresc.
+M 226 10/3 D1 wedge-11/3
+M 227 0 L1 wedge
+M 227 1 U1 tenuto
+M 227 1.5 L1 stacc-11/6
+M 227 2 L1 slur 228 0
+M 227 3 U1 tenuto
+M 227 10/3 D1 wedge-11/3
+M 228 0 L1 wedge
+M 228 1 U1 accent
+M 228 1 L1 accent
+M 228 2 L1 accent
+M 228 3 U1 accent
+M 228 10/3 D1 wedge-11/3
 M 229 0 U più f
+M 229 1 U1 ^
 M 229 2 L ff
+M 229 2 D1 ^
+M 229 3 U1 ^
+M 230 0 L1 wedge
+M 230 0.75 R1 wedge-3.75
 M 230 1 U ff
 # ---- page 163
 V kun 1 | 0+4:r
@@ -414,7 +1204,7 @@ R1 2 | 0+4:B3,E#4,C#5
 L1 2 | 0+4:G#2,G#3
 V kun 3 | 0+2:r 2+1:D5=Dich 3+.5:D5=~ 3.5+.5:r
 R1 3 | 0+4:E4,D5
-# bars 3 and 4: the bass F has no sharp in the print, but F# must be meant (F# major seventh between B7, C#7 and B7; the voice sings F#). Entered as F#.
+# ? bar 3 (and 4) L1: the bass F has no sharp in the print, but F# must be meant (F# major seventh between B7, C#7 and B7; the voice sings F#). Entered as F#.
 L1 3 | 0+4:F#2,A#3
 V kun 4 | 0+.5:C#5=nannt' .5+.5:F#4=ich, 1+1:r 2+.75:E5=thör'- 2.75+.25:D5=ger 3+.5:C#5=Rei- 3.5+.5:E4=ner,
 R1 4 | 0+2:^E4,C#5 2+.5:~E4,C#5 2.5+.5:r 3+1:r
@@ -682,7 +1472,7 @@ D1 64 | 0+1.5:D4 1.5+1.5:C#4
 S1 64 | 0+1.5:F3 1.5+1:G3 2.5+.5:F#3
 T1 64 | 0+3:Bb2
 V kun 65 | 0+1:G4=wacht 1+.5:A4=der 1.5+.5:Bb4=Mut- 2+.5:Eb5=_ 2.5+.5:D5=ter
-# bar 65: the low B is printed without a flat but is tied from bar 64's Bb
+# ? bar 65 T1: the low B is printed without a flat but is tied from bar 64's Bb
 U1 65 | 0+1:G4 1+.5:A4 1.5+.5:Bb4 2+.5:Eb5 2.5+.5:D5
 D1 65 | 0+1:D4 1+.5:C#4 1.5+1:C4 2.5+.5:D4
 S1 65 | 0+1:F3 1+.5:E3 1.5+1:Eb3 2.5+.5:Bb2
@@ -701,7 +1491,7 @@ D1 68 | 0+1.5:D4 1.5+1.5:C#4,E#4
 S1 68 | 0+3:B3
 T1 68 | 0+1.5:B2 1.5+1.5:G#2
 V kun 69 | 0+1:r 1+.5:F#4=der 1.5+1:F#5=heis- 2.5+.5:F#4=se
-# bar 69: the print has no sharps on the first B and C of the upper staff; B#4 and C#4, carried over from bar 68, are probably meant (bar 51 is parallel) and are entered
+# ? bar 69 U1, D1: the print has no sharps on the first B and C of the upper staff; B#4 and C#4, carried over from bar 68, are probably meant (bar 51 is parallel) and are entered
 U1 69 | 0+1.5%:B#4,C#5,F#4 1.5+.5:~F#4 2+.5:F#5 2.5+.5:F#4
 D1 69 | 0+1.5:C#4 1.5+.5:C#4
 S1 69 | 0+1:E#3 1+.5:F#3 1.5+1.5:E3
@@ -938,7 +1728,7 @@ R1 123 | 0+1:B3,G#4 1+.5:C4,A4 1.5+1:r 2.5+.5:B3,G#4,D5 3+1:~B3,G#4,D5 4+.5:B3,G
 S1 123 | 0+1:r 1+.5%:C3,D3,Eb3 1.5+3:D3
 T1 123 | 0+3:F2 3+1.5:~F2
 V kun 124 | 0+3:A4=Tod 3+1.5:Ab4=sie
-# bar 124: the print has no dot after the lower D4, but the bar only adds up with one, and the bass D3 under it has its dot
+# ? bar 124 D1: the print has no dot after the lower D4, but the bar only adds up with one, and the bass D3 under it has its dot
 U1 124 | 0+3:A4 3+1.5:Ab4
 D1 124 | 0+1.5:D4 1.5+3:C#4
 S1 124 | 0+1.5:D3 1.5+3:Eb3
@@ -1021,7 +1811,7 @@ V par 144 | 0+.5:Eb4=hin, .5+.5:r 1+2:Eb4=ih- 3+.5:Cb4=rer 3.5+.5:Ab3=ver-
 R1 144 | 0+2*16:F4,Eb4 2+2*16:Ab4,Eb4
 L1 144 | 0+2*16:Ab3,Cb4 2+2*16:F3,Cb4
 V par 145 | 0+.5:Gb3=ges- .5+.5:F3=send, 1+2:r 3+1:D4=dei-
-# bar 145: the print has no flat before the upper A at beat 2; the left hand has Ab at the same time, so Ab is entered
+# ? bar 145 R1: the print has no flat before the upper A at beat 2; the left hand has Ab at the same time, so Ab is entered
 R1 145 | 0+2*16:Cb5,F4 2+2*16:Ab4&D5,F4
 L1 145 | 0+2*16:D3,Ab3 2+1.5*12:Cb3&F3,Ab3 3.5+.5%:Ab2&F3,Ab3,Ab2&F3,Ab3
 V par 146 | 0+2:D4=~ 2+1:F3=ner, 3+1:r
@@ -1125,7 +1915,7 @@ D1 168 | 0+3:~C4 3+.5:~C4 3.5+.5:Cb4
 S1 168 | 0+1:~C3,Eb3 1+1:C3 2+.75:~C3 2.75+.25%:C#3,D3,Eb3 3+1:D3
 T1 168 | 0+3:~Ab2 3+1:F2
 V par 169 | 0+.25:Cb4=~ .25+.25:r .5+.25:Bb3=war .75+.25:Bb3=ich 1+.25:A3=je 1.25+.25:A3=noch 1.5+.375:F4=ein- 1.875+.125:Ab3=ge- 2+.5:Gb3=denk? 2.5+1.5:r
-# bar 169: the print dots the Gb, but the F after it stands over the fourth eighth, so the Gb is entered as a plain quarter
+# ? bar 169 U1: the print dots the Gb, but the F after it stands over the fourth eighth, so the Gb is entered as a plain quarter
 U1 169 | 0+.5:~G4 .5+1:Gb4 1.5+.5:F4 2+.5:r 2.5+.5:Gb4 3+.5:Ab4 3.5+.5:Bb4
 D1 169 | 0+.5:~Cb4 .5+.5:Bb3 1+.5:A3 1.5+.5:Ab3 2+1:D4 3+.75:Eb4 3.75+.25:D4
 L1 169 | 0+2:Bb2,^D3 2+1:Cb3,Gb3 3+1:Ab2,F3
@@ -1243,7 +2033,7 @@ U1 195 | 0+3:Bb4 3+1:Bbb4
 D1 195 | 0+2:Db4 2+2:C4
 S1 195 | 0+2:~Db3 2+2:D3
 T1 195 | 0+4:F2
-# bar 196: the print shows the Ab as a half note without its dot; the piano shows it lasts three beats
+# ? bar 196 kun: the print shows the Ab as a half note without its dot; the piano shows it lasts three beats
 V kun 196 | 0+3:Ab4=Lie- 3+1:G4=be
 U1 196 | 0+3:Ab4 3+.5:G4 3.5+.5:r
 D1 196 | 0+3:Cb4 3+.5:~Cb4
@@ -1375,6 +2165,6 @@ U1 229 | 0+1:C5 1+2:C5,F5,G#5,C6 3+1:D5,G#5,C6
 D1 229 | 0+.5:F4,G#4 .5+.5:r 2+2:C4,F4,G#4
 L1 229 | 0+2*8:D3,D4 2+2*8:E2,E3
 V par 230 | 0+1:F4=~ 1+1:D4=mer- 2+1.5:D4=voll- 3.5+.5:G#3=ster!
-# bar 230: the last two sixteenths are both printed D without an accidental; a flat before the last may be missing
+# ? bar 230 R1: the last two sixteenths are both printed D without an accidental; a flat before the last may be missing
 R1 230 | 0+.75:~D5,G#5,C6 .75+.25:B5 1+1%:G#5,F5,E5,D#5 2+1%:D5,B4,G#4,F4 3+1%:E4,Eb4,D4,D4
 L1 230 | 0+.5:E2,E3,G#3,D4,F4 .5+.5:r 1+3:r
