@@ -1,0 +1,72 @@
+fl1@14 | bb5/4~ bb5/8 r8 r4
+ob1@14 | bb5/4~ bb5/8 r8 r4
+fl2@14 | eb5/4~ eb5/8 r8 r4
+ob2@14 | eb5/4~ eb5/8 r8 r4
+fl3@14 | c5/4~ c5/8 r8 r4
+ob3@14 | gb5/4~ gb5/8 r8 r4
+eh@14 | g5/4~ g5/8 r8 r4
+cl1 in B@14 | !p ab5/4~ ab5/8 r8 r4 | !p f5/8. f5/16 c6/4 e=5/8t f5/8t g5/8t | ab5/4~ ab5/8 r8 r4 | !p f5/8. f5/16 c6/4 e=5/8t f5/8t g5/8t | ab5/8. c6/16 c6/4 cb6/4 | !pp bb5/4~ bb5/8 r8 r4 | !p bb4/8 bb4/16t bb4/8t~ bb4/8 bb4/4 bb4/8 | c5/8 c5/16t c5/8t~ c5/8 c5/4 c5/8 | d5/2 db5/4 | c5/2 d=5/4 | eb5/2.
+cl2 in B@15 | d5/8. d5/16 ab5/4 c#5/8t d5/8t e=5/8t | f5/4~ f5/8 r8 r4 | !p d5/8. d5/16 ab5/4 c#5/8t d5/8t e=5/8t | f5/8. ab5/16 ab5/4 gb5/4 | f5/4~ f5/8 r8 r4 | !p ab4/8 ab4/16t ab4/8t~ ab4/8 ab4/4 g4/8 | ab4/8 ab4/16t ab4/8t~ ab4/8 ab4/4 ab4/8~ | ab4/2 g4/8. bb4/16 | ab4/2 ab4/4 | a=4/2.
+cl3 in B@14 | c5/4~ c5/8 r8 r4 | - | - | r4 !p c5/4 bb4/4 | ab4/4 d5/4 eb5/4 | !pp d5/4~ d5/8 r8 r4 | d4/8 d4/16t d4/8t~ d4/8 d4/4 eb4/8~ | eb4/8 eb4/16t eb4/8t~ eb4/8 eb4/4 f4/8~ | f4/2 g4/8. bb4/16 | ab4/2 f4/4 | f4/2.
+hn1 in F@14 | !p bb4/8. bb4/16 f5/4 a=4/8t bb4/8t c5/8t | db5/4~ db5/8 r8 r4 | !p bb4/8. bb4/16 f5/4 a=4/8t bb4/8t c5/8t | db5/2 c5/4 | bb4/4 bb4/4 d=5/4 | !pp db5/4~ db5/8 r8 r4
+hn2 in F@14 | !p g4/8. g4/16 db5/4 f#4/8t g4/8t a=4/8t | bb4/4~ bb4/8 r8 r4 | !p g4/8. g4/16 db5/4 f#4/8t g4/8t a=4/8t | bb4/4~ bb4/8 r8 r4 | - | - | !p bb4/8 bb4/16t bb4/8t~ bb4/8 bb4/4 ab4/8 | eb4/2.~ | eb4/8 r8 r4 r4 | - | f4/2.
+hn4 in F@14 | !p eb3/2.~ | eb3/2.~ | eb3/2.~ | eb3/2.~ | eb3/2.
+bn1@14 | eb4/4~ eb4/8 r8 r4 | - | !p ab3/4 c4/4 ab3/4~ | ab3/4 c4/8. eb4/16 d=4/4 | eb4/2 fb4/4 | !pp eb4/4~ eb4/8 r8 r4
+bn2@14 | c4/4~ c4/8 r8 r4 | - | !p eb3/2 f3/4 | eb3/2 ab3/8. b=3/16 | c4/2 db4/4 | !pp c4/4~ c4/8 r8 r4
+bn3@14 | !p ab2/2.~ | ab2/2.~ | ab2/2.~ | ab2/2.~ | ab2/2. | !p ab3/2.~ | ab3/8 r8 r4 r4 | - | - | !p eb3/2 a=3/4 | bb3/4~ bb3/8 r8 r4
+hp@14 | !p ab2/16t c3/16t eb3/16t gb3/16t c4/16t eb4/16t gb4/32 bb4/32 eb5/32 gb5/32 bb5/8 r4
+vn1@14 | !pp bb5/8 r8 r4 r4
+vn2@14 | !pp bb4/8 r8 r4 r4
+va@14 | <eb4,c4>/2 ab3/4~ | ab3/4 c4/4 ab3/4~ | ab3/4 gb3/4 f3/4 | eb3/4~ eb3/8 r8 r4
+vc@14 | !p ab2/4 gb3/4 f3/4 | eb3/2 f3/4 | eb3/4~ eb3/8 r8 r4
+cb@14 | !pp ab3/2.~ | ab3/2.~ | ab3/2~ ab3/8 r8
+vn1@19 | !p ab5/8 bb5/16t ab5/8t gb5/8t eb5/8t ab5/8t f5/8t db5/8t eb5/8t
+ob1@19 | !p ab5/8 bb5/16t ab5/8t gb5/8t eb5/8t ab5/8t f5/8t db5/8t eb5/8t
+ob1@20 | ab4/4 r4 r4
+vn2@19 | !p ab3/8 r8 r4 r4 | r8. eb4/32 gb4/32 eb4/8 r8 r4 | r8. gb4/32 bb4/32 gb4/8 r8 r4 | !p ab3/8 r8 c5/32 db5/32 c5/32 db5/32 r8 cb5/32 bb4/32 cb5/32 bb4/32 r8 | r4 gb4/32 f4/32 gb4/32 f4/32 gb4/32 f4/32 gb4/32 f4/32 gb4/32 f4/32 gb4/32 f4/32 gb4/32 f4/32 gb4/32t f4/32t gb4/32t | g=4/8 r8 r4 r4
+va@19 | !p ab3/4 bb3/8. c4/16 db4/8t f4/8t gb4/8t | ab3/8 r16 eb4/32 c4/32 eb4/8 r8 r4 | r8. db4/32 bb3/32 db4/8 r8 r4 | ab3/4 bb3/8. c4/16 db4/8. d=4/16 | eb4/4 db4/4 c4/8t db4/8t eb4/8t | <db4,bb3>/2.:tr
+vc@19 | !p ab3/2.~ | ab3/2.~ | ab3/2~ ab3/8 r8 | ab3/2. | eb3/2 a=3/8.:tr g3/32 a3/32 | bb3/2~ bb3/8 r8
+vn1@20 | ab4/4 r8 ab4/16t bb4/16t c5/16t db5/8t eb5/8t f5/8t | bb4/4 r8 bb4/16t c5/16t db5/16t eb5/8t f5/8t gb5/8t
+ob1@22 | !p ab5/8 bb5/16t ab5/8t gb5/8t eb5/8t ab5/8t f5/8t db5/8t gb5/8t
+vn1@22 | !p ab5/8 bb5/16t ab5/8t gb5/8t eb5/8t ab5/8t f5/8t db5/8t gb5/8t
+ob1@23 | bb4/4~ bb4/8 r8 r4 | - | !p d=5/2. | eb5/2.
+vn1@23 | bb4/8.:tr a=4/32t bb4/32t c5/32t bb4/8.:tr a4/32 bb4/32 c5/8.:tr bb4/32 c5/32 | db5/8.:tr c5/32 db5/32 eb5/8.:tr d=5/32 eb5/32 f5/8.:tr eb5/32t f5/32t g5/32t | !p ab5/8 bb5/16t ab5/8t ab5/8 bb5/16t ab5/8t ab5/8 bb5/16t ab5/8t | ab5/8 bb5/16t ab5/8t ab5/8 bb5/16t ab5/8t ab5/8 bb5/16t ab5/8t | r4 !fp ab5/8 bb5/16t ab5/8t gb5/8t eb5/8t ab5/8t | f5/8t db5/8t gb5/8t eb5/8t c=5/8t f5/8t db5/8t bb4/8t eb5/8t | ab4/4 r4 !sf <ab5,c5,eb4>/8 r8 | !mf db6/8 eb6/16t db6/8t db6/8 eb6/16t db6/8t db6/8 eb6/16t db6/8t | db6/8 eb6/16t db6/8t db6/8t c6/8t bb5/8t ab5/8t g5/8t f5/8t | eb5/8 g5/16t f5/8t eb5/8 g5/16t f5/8t eb5/8 g5/16t f5/8t | eb5/8t bb4/8t c5/8t db5/8t eb5/8t f5/8t !mf g5/8t ab5/8t bb5/8t | !f bb5/8 f6/16t db6/8t bb5/8 f6/16t db6/8t bb5/8 f6/16t db6/8t | bb5/8 f6/16t db6/8t bb5/8 f6/16t db6/8t bb5/8 f6/16t db6/8t | !ff bb5/8 f6/16t db6/8t r4 r4 | g5/8 db6/16t bb5/8t r4 r4 | f5/8 c6/16t ab5/8t r4 r4
+ob2@26 | c5/2.
+hn1 in F@25 | !p eb5/2. | db5/2.
+hn2 in F@25 | eb4/2.~ | eb4/2.
+hn4 in F@25 | !p c4/2. | bb3/2.
+bn1@25 | !p d=4/2. | eb4/2.
+bn2@25 | !p cb4/2. | c=4/2.
+bn3@25 | !p f3/2. | eb3/2.
+vn2@25 | !p ab4/8 r8 r4 r4 | gb4/8 r8 r4 r4 | r4 !fp db5/4 c5/4 | cb5/4 bb4/4 g4/8. gb4/16 | f4/4 r4 !sf <eb5,gb4>/8 r8 | !mf ab5/8 f5/16t g5/8t ab5/8 f5/16t g5/8t ab5/8 f5/16t g5/8t | ab5/8 f5/16t g5/8t ab5/8t g5/8t f5/8t eb5/8t db5/8t c5/8t | db5/8 bb4/16t db5/8t db5/8 bb4/16t db5/8t db5/8 bb4/16t db5/8t | db5/8t f4/8t g4/8t ab4/8t bb4/8t c5/8t db5/8t eb5/8t f5/8t | !f f5/8 bb5/16t f5/8t f5/8 bb5/16t f5/8t f5/8 bb5/16t f5/8t | f5/8 bb5/16t f5/8t f5/8 bb5/16t f5/8t f5/8 bb5/16t f5/8t | !ff f5/8 bb5/16t f5/8t r4 r4 | db5/8 f5/16t db5/8t r4 r4 | c5/8 f5/16t d=5/8t r4 r4
+va@25 | !p <d=4,cb4>/8 r8 r4 r4 | <eb4,c=4>/8 r8 r4 r4 | r4 !fp f4/4 gb4/4 | ab4/4 gb4/8. g=4/16 e=4/8. bb4/16 | ab4/4 r4 !sf <c5,eb4,ab3>/8 r8 | !mf f5/8 db5/16t eb5/8t f5/8 db5/16t eb5/8t f5/8 db5/16t eb5/8t | f5/8 db5/16t eb5/8t f5/8t eb5/8t db5/8t c5/8t bb4/8t ab4/8t | g4/8 eb4/16t g4/8t g4/8 eb4/16t g4/8t g4/8 eb4/16t g4/8t | g4/8t db4/8t eb4/8t f4/8t g4/8t ab4/8t bb4/8t c5/8t db5/8t | !f db5/8 g4/16t bb4/8t db5/8 g4/16t bb4/8t db5/8 g4/16t bb4/8t | db5/8 g4/16t bb4/8t db5/8 g4/16t bb4/8t db5/8 g4/16t bb4/8t | !ff db5/8 g4/16t bb4/8t r4 r4 | bb4/8 g4/16t f5/8t r4 r4 | ab4/8 d=4/16t f4/8t r4 r4
+vc@25 | f3/8 r8 r4 r4 | eb3/8 r8 r4 r4 | r4 !fp ab3/4 bb3/8. c4/16 | db4/8. d=4/16 eb4/8. db4/16 bb3/8. c4/16 | db4/4 r4 !sf ab3/8 r8 | !mf bb3/4 r4 r4 | - | bb3/8 db4/16t bb3/8t bb3/8 db4/16t bb3/8t bb3/8 db4/16t bb3/8t | bb3/8 r8 r4 r4 | !mf eb3/2~ eb3/8 r8 | - | !f eb3/8 r8 r4 r4 | !sf eb3/8 r8 r4 r4 | eb3/8 r8 r4 r4 | - | !p eb3/8 r8 r4 r4
+cb@27 | !fp ab3/4 r4 r4 | - | - | !mf bb3/4 r4 r4 | - | !sf bb3/4 r4 r4 | - | !sf eb3/4 r4 r4
+hn34 in F@28 | !p eb4/2.~ | eb4/4 r4 r4
+ob1@30 | !mf db5/2.~ | db5/4 r4 r4
+ob2@30 | !mf ab4/2.~ | ab4/4 r4 r4
+ob3@30 | !mf f4/2.~ | f4/4 r4 r4
+cl1 in B@30 | !mf bb5/2.~ | bb5/4 r4 r4
+cl2 in B@30 | !mf g5/2.~ | g5/4 r4 r4
+cl3 in B@30 | !mf bb4/2.~ | bb4/4 r4 r4
+hn1 in F@30 | !mf eb5/2.~ | eb5/4 r4 r4
+hn2 in F@30 | !mf c5/2.~ | c5/4 r4 r4
+bn1@30 | !mf db4/2.~ | db4/4 r4 r4 | !mf db4/2.~ | db4/4 r4 r4 | !f db4/2.~ | db4/2.~ | db4/8 r8 r4 r4 | !sf db4/8 r8 r4 r4
+bn2@30 | !mf bb3/2.~ | bb3/4 r4 r4 | !mf bb3/2.~ | bb3/4 r4 r4 | !f g3/2.~ | g3/2.~ | g3/8 r8 r4 r4 | !sf g3/8 r8 r4 r4
+bn3@30 | !mf bb2/2.~ | bb2/4 r4 r4 | - | - | !f eb3/2.~ | eb3/2.~ | eb3/8 r8 r4 r4 | !sf eb3/8 r8 r4 r4 | eb3/2.~ | eb3/2. | eb3/2. | eb2/2.~ | eb2/2.~ | eb2/2.~ | eb2/2.~ | eb2/2.
+hn3 in F@32 | !mf ab4/2.~ | ab4/4 r4 r4 | !f ab4/2.~ | ab4/2.~ | ab4/8 r8 r4 r4 | !sf ab4/8 r8 r4 r4 | bb3/2.~ | bb3/2. | bb3/2.~ | bb3/2.~ | bb3/2.~ | bb3/2.~ | bb3/4 r4 r4
+hn4 in F@32 | !mf f4/2.~ | f4/4 r4 r4 | !f bb3/2.~ | bb3/2.~ | bb3/8 r8 r4 r4 | !sf bb3/8 r8 r4 r4
+hn1 in F@34 | !f d5/2.~ | d5/2.~ | d5/8 r8 r4 r4 | !sf d5/8 r8 r4 r4 | - | bb4/2 c5/4 | - | ab4/2 bb4/4
+hn2 in F@34 | !f f4/2.~ | f4/2.~ | f4/8 r8 r4 r4 | !sf f4/8 r8 r4 r4 | - | g4/2 a=4/4 | - | f4/2 g4/4
+cl3 in B@34 | !f c5/2.~ | c5/2.~ | c5/8 r8 eb5/8 f5/8 d5/8 eb5/8 | r4 c5/8 d5/8 bb4/8 c5/8 | r4 bb4/4 c5/4 | d5/2 c5/4 | r4 a4/4 bb4/4 | c5/2 ab4/4 | r4 a=4/4 ab4/4 | r4 g4/4 eb4/4 | r4 e=4/4 c4/4 | r4 bb3/4 a3/4
+fl12@36 | r4 !ff bb5/8 c6/8 ab5/8 bb5/8 | r4 g5/8 ab5/8 f5/8 g5/8
+ob1@36 | r4 !ff bb5/8 c6/8 ab5/8 bb5/8 | r4 g5/8 ab5/8 f5/8 g5/8
+ob2@36 | r4 !ff f5/8 g5/8 eb5/8 f5/8 | r4 db5/8 eb5/8 c5/8 db5/8 | r4 c5/4 d=5/4 | eb5/2 d=5/4
+ob3@36 | r4 !ff db5/8 eb5/8 c5/8 db5/8 | r4 bb4/8 c5/8 ab4/8 bb4/8 | r4 ab4/4 bb4/4 | c5/2 bb4/4
+cl2 in B@36 | r4 !ff g5/8 a5/8 f5/8 g5/8 | r4 eb5/8 f5/8 d5/8 eb5/8 | r4 d5/4 e=5/4 | f5/2 e=5/4 | r4 c5/4 d5/4 | eb5/2 d5/4 | r4 eb5/4 d5/4 | r4 bb4/4 a=4/4 | r4 g4/4 gb4/4 | r4 gb4/4 eb4/4
+ob1@38 | r4 f5/4 g5/4:tr | bb5/4 ab5/4 f5/4
+cl1 in B@38 | r4 g5/4 a5/4:tr | c6/4 bb5/4 g5/4 | r4 f5/4 g5/4:tr | bb5/4 a5/4 g5/4 | r4 f5/4 g5/4 | r4 eb5/4 f5/4 | r4 d5/4 eb5/4 | r4 c5/4 d5/4
+bn12@38 | r4 d=4/4 bb3/4 | f3/2 bb3/4 | r4 db4/4 bb3/4 | g3/2 a=3/4 | bb3/2 a=3/4 | bb3/2 bbb3/4
+bn1@44 | ab3/2 g3/4 | db4/2 eb3/4
+vn2@40 | db4/8 bb4/16t g4/8t r4 r4
+cb@42 | !p eb3/8 r8 r4 r4
