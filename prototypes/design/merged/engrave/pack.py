@@ -56,7 +56,7 @@ def draw(e, i, note=None, kind=''):
     elif e.tag == S + 'ellipse': o['d'].append([r(float(e.get('cx'))), r(float(e.get('cy')) - y0)])
     elif e.tag == S + 'text':
         s = ' '.join(''.join(e.itertext()).split())
-        if s and s not in tempo: o['t'].append([r(float(e.get('x'))), r(float(e.get('y')) - y0), s])
+        if s and s not in tempo and not re.match(r'(stacc|accent|tenuto|wedge|slur)-?[\d /.]*$', s): o['t'].append([r(float(e.get('x'))), r(float(e.get('y')) - y0), s])
     for k in e:
         if isinstance(k.tag, str): draw(k, i, note, kind)
 for m in ms:
@@ -75,7 +75,7 @@ start = [b[4] for b in SC['bars']]; miss = 0; X = {}
 for i, l in enumerate(SC['lines']):
     pool = {}
     for j, n in enumerate(l['n']): pool.setdefault((round((start[n[0] - 1] + n[1]) * 48), n[4]), []).append(j)
-    h = [None] * len(l['n'])
+    h = [None] * len(l['n']); left = []
     for k, nid, v in heads:
         if k != i: continue
         t = round(at.get(nid, -9) * 48); near = lambda st, ds: next((pool[t + d, st] for d in ds if pool.get((t + d, st))), None)
@@ -84,8 +84,16 @@ for i, l in enumerate(SC['lines']):
         if not js:  # a tremolo between two notes: the second is printed halfway along
             js = next((a for (q, st), a in pool.items() if a and st == pitch[nid] and l['n'][a[0]][7] & 8 and q <= t < q + l['n'][a[0]][2] * 48), None)
             if js: h[js.pop(0)] = v; continue
-        if not js: miss += 1; L[i]['g'].append(v); continue
+        if not js: left.append((nid, v)); continue
         j = js.pop(0); h[j] = v; q = start[l['n'][j][0] - 1] + l['n'][j][1]; X[round(q, 3)] = min(X.get(round(q, 3), 1e9), v[1])
+    # what is left over: same bar, same written step, in order (Verovio's clock slips inside a bar with nested tuplets)
+    free = {}
+    for j, n in enumerate(l['n']):
+        if h[j] is None: free.setdefault((n[0], n[4]), []).append(j)
+    for nid, v in sorted(left, key=lambda w: w[1][1]):
+        js = free.get((sum(b <= v[1] + 12 for b in bars[1:]) + 1, high.get(nid, pitch[nid])))
+        if js: h[js.pop(0)] = v
+        else: miss += 1; L[i]['g'].append(v)
     L[i]['h'] = h; miss += sum(v is None for v in h)
     for k in 'glbspdt': L[i][k].sort(key=lambda v: v[1] if k == 'g' else v[0])
 print('unmatched notes', miss, 'bars', len(bars), 'glyphs', len(glyphs), file=sys.stderr)

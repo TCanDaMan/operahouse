@@ -1,0 +1,84 @@
+/* A long piece, such as a whole act. Its bars, scene names and a coarse picture come first (act1/act1.js); notes, engraving and words come in sections
+   of about 40 bars, and only those around the moment being heard are in use. Made by act1/build_act.py. Nothing here is about opera only. */
+const Act=(A,dir)=>{
+const B=A.bars,T=B.at(-1)[4]+B.at(-1)[0]*4/B.at(-1)[1],SP=40,size=i=>B[i][0]*4/B[i][1],sings=new Set(A.groups.filter(g=>!['piano','bells'].includes(g[0])).flatMap(g=>g[3].split(' ')))
+const score={bars:B,lines:A.lines.map(l=>({...l,n:[],r:[],d:[],sl:[],fm:[],sings:sings.has(l.id)})),tempo:A.tempo,first:1,text:{},stage:A.stage}
+const from=i=>B[A.pieces[i][0]-1][4],to=i=>{const z=A.pieces[i][1]-1;return B[z][4]+size(z)},scenes=A.scenes.map(s=>({...s,t0:B[s.a-1][4],t1:B[s.z-1][4]+size(s.z-1)}))
+const sceneAt=t=>{let i=scenes.length-1;while(i&&scenes[i].t0>t+1e-6)i--;return i}
+const index=Object.fromEntries(A.lines.map((l,i)=>[l.id,i])),got=new Map();let host=null,shown='',want=''
+/* ---------- one section */
+function open(P){
+ const x=P.x,on=(w,odd)=>{for(let i=0;i<w.length;i+=2)w[i]+=x;return w}
+ P.on=P.at.map(([t,v])=>[t,v+x])
+ for(const id in P.lines){const l=P.lines[id];l.n=l.n.map((n,i)=>{const a=l.x?.[i]||[0,''];return[n[0]+P.a-1,n[1],n[2],n[3],n[4],a[0],a[1],...n.slice(5)]})
+  for(const k of 'glbspdt')l[k]??=[];l.h.forEach(v=>v&&(v[1]+=x));l.g.forEach(v=>v[1]+=x);l.d.forEach(v=>v[0]+=x);l.t.forEach(v=>v[0]+=x);for(const k of 'lbsp')l[k].forEach(v=>on(v));host?.stage.gauge(l,!!l.sy)}
+ return P
+}
+function get(i){let g=got.get(i);if(g){got.delete(i);got.set(i,g);return g}
+ g={i,P:null};g.wait=fetch(`${dir}-${i}.json`).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(P=>g.P=open(P)).catch(e=>{got.delete(i);throw e});g.wait.catch(()=>{});got.set(i,g)
+ // sections far away are let go, unless they hold a note that has been moved
+ if(got.size>16)for(const [k,o] of got){if(Math.abs(k-i)<4||o.P&&Object.values(o.P.lines).some(l=>l.n.some(n=>n.b)))continue;got.delete(k);if(got.size<=16)break}
+ return g}
+const at=t=>{let i=A.pieces.length-1;while(i&&from(i)>t+1e-6)i--;return i}
+/* which sections the page needs around a moment: about 30 bars back and 50 on. The next one is fetched ahead of time */
+function around(t){const b=barAt(t),o=[];A.pieces.forEach(([a,z],i)=>{if(z>=b-28&&a<=b+50)o.push(i)});return o}
+const barAt=t=>{let a=0,b=B.length-1;while(a<b){const m=a+b+1>>1;B[m][4]<=t+1e-6?a=m:b=m-1}return a}
+function near(t){const need=around(t),k=need.join();if(k!==want){want=k;need.forEach(i=>{const g=get(i);if(!g.P)g.wait.then(()=>want===k&&join_()).catch(()=>setTimeout(()=>{if(want===k&&host){want='';near(host.core.pos)}},3000))});const n=need.at(-1)+1;if(n<A.pieces.length)get(n)}
+ join_()}
+function join_(){
+ const on=want.split(',').filter(Boolean).map(i=>got.get(+i)).filter(g=>g?.P).map(g=>g.P),k=on.map(P=>P.a).join();if(k===shown||!host)return;shown=k
+ const E0=()=>({h:[],g:[],l:[],b:[],s:[],p:[],d:[],t:[],up:4,dn:6,ly:0}),lines=A.lines.map(()=>({n:[],sy:null,me:[],E:null})),text={}
+ for(const P of on){Object.assign(text,P.text);for(const id in P.lines){const l=P.lines[id],o=lines[index[id]],n0=o.n.length,E=o.E??=E0();o.n=o.n.concat(l.n)
+  if(l.sy){o.sy??={};for(const i in l.sy)o.sy[+i+n0]=l.sy[i];for(const i of l.me||[])o.me.push(i+n0);E.ly=Math.max(E.ly,l.ly)}
+  for(const k of 'hglbspdt')E[k]=E[k].concat(l[k]);E.up=Math.max(E.up,l.up);E.dn=Math.max(E.dn,l.dn)}}
+ lines.forEach(o=>o.sy??=undefined);const here=on.find(P=>P.a<=barAt(host.core.pos)+1&&P.z>barAt(host.core.pos))
+ host.feed({lines,text,at:on.flatMap(P=>P.on),gap:here?.gap||on.find(P=>P.gap)?.gap});api.fed?.()
+}
+/* ---------- the coarse picture of one scene, or of the whole act */
+function picture(cv,list,colour,pad=0){
+ const W=cv.clientWidth,H=cv.clientHeight;if(!W)return;const q=Math.min(2,devicePixelRatio||1),c=cv.getContext('2d');cv.width=W*q;cv.height=H*q;c.scale(q,q);const t0=list[0].t0,t1=list.at(-1).t1,X=t=>(t-t0)/(t1-t0)*W,h=H-pad,Y=m=>h-h*.06-(m-26)/(96-26)*h*.88
+ for(const s of list){const g=c.createLinearGradient(X(s.t0),0,X(s.t1),0),[a,b]=tint(s);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(X(s.t0),0,X(s.t1)-X(s.t0)+1,H)
+  if(!s.ok){c.strokeStyle='#182e2b22';c.lineWidth=1;c.beginPath();for(let x=X(s.t0)-H;x<X(s.t1);x+=9){c.moveTo(x,H);c.lineTo(x+H,0)}c.save();const p=new Path2D;p.rect(X(s.t0),0,X(s.t1)-X(s.t0),H);c.clip(p);c.stroke();c.restore();continue}
+  c.lineCap='round';for(const pass of [0,1])for(const id in s.over){const v=sings.has(id);if(+v!==pass)continue;const o=s.over[id];let t=0;c.strokeStyle=colour(id);c.globalAlpha=v?.95:id.startsWith('piano')?.2:.5;c.lineWidth=(v?3.4:1.6)*Math.min(1,.45+H/160);c.beginPath();for(let i=0;i<o.length;i+=3){t+=o[i];const x=X(s.t0+t),y=Y(o[i+2]);c.moveTo(x,y);c.lineTo(Math.max(x+.7,X(s.t0+t+o[i+1])-.8),y)}c.stroke()}
+  c.globalAlpha=1}
+}
+const TINT=[['#f9e8c4','#e7d3c4'],['#e3ead2','#f6e7bd'],['#f3e3bd','#ead0b4'],['#d8e6e6','#e9e4cf'],['#ddd9d0','#e6d2b4'],['#ecc9ba','#dccdd8'],['#e8e2ee','#f3d3ae'],['#e4dcea','#d5dbe0']],tint=s=>TINT[scenes.indexOf(s)%TINT.length]
+const wash=scenes.flatMap(s=>[[s.t0/T,tint(s)[0]],[Math.min(1,s.t1/T-1e-6),tint(s)[1]]])
+/* ---------- sound: a recording where there is one (the prelude), the sampled players from there on */
+const engine=(clock,files,bar)=>m=>{
+ const cut=B[bar-1][4],tape=q=>{let a=1,b=clock.length-1;while(a<b){const k=a+b>>1;clock[k][0]<q?a=k+1:b=k}const p=clock[a-1],n=clock[a];return p[1]+(n[1]-p[1])*(q-p[0])/(n[0]-p[0])},cutS=tape(cut),sec=[];let s=cutS
+ B.forEach((b,i)=>{if(b[4]<cut)sec.push(tape(b[4]));else{sec.push(s);s+=size(i)*60/b[3]}});const end=s,Base=Tape(clock,files)(m),Plain=m.StudySound.prototype
+ const beat=v=>{if(v<cutS){let a=0,b=clock.length-1;while(a<b-1){const k=a+b>>1;clock[k][1]<=v?a=k:b=k}const p=clock[a],n=clock[b];return p[0]+(n[0]-p[0])*(v-p[1])/(n[1]-p[1])}let a=0,b=B.length-1;while(a<b){const k=a+b+1>>1;sec[k]<=v?a=k:b=k-1}return Math.min(T-.001,B[a][4]+(v-sec[a])*B[a][3]/60)}
+ return class extends Base{
+  constructor(...a){super(...a);this.endSec=end;this.from=0}
+  sec(q){if(q<cut)return tape(q);if(q>=T)return end;const i=barAt(q);return sec[i]+(q-B[i][4])*60/B[i][3]}
+  bar(q){return this.bars[barAt(q)]}
+  at(v){const q=beat(v),b=this.bars[barAt(q)];return{bar:b.n,beat:q-b.start}}
+  aim(q){this.from=this.sec(q)}
+  usable(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
+  taped(id){return this.usable()&&(id?!sings.has(id)&&id!=='bells'&&!id.startsWith('piano'):(this.playing?this.pos():this.from)<cutS)}
+  cut(i){return i*20>=cutS?null:super.cut(i)}
+  needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano']}
+  load(f){if(this.taped()){this.orch.load(['piano']).catch(()=>{});return Promise.resolve()}return this.orch.load(this.needs(),{onProgress:f})}
+  async play(a,z,o={}){
+   this.halt();if(o.speed)this.speed=o.speed;const b=this.bars[a-1],p=this.sec(b.start+(o.from?.beat||0));this.from=p
+   if(this.taped()){const c=this.cut(Math.floor(p/20));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
+   await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end;this.ctx.resume();this.playing=true;this.replan(p);this.frame()
+  }
+  all(){return this.orch.load([...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir'))]).catch(()=>{})}
+  lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}
+  tick(){super.tick();if(!this.playing)return;const w=this.when(cutS,0);for(const r of this.rolling)if(!r.end&&(r.c.i+1)*20>=cutS){r.end=1;const g=r.g.gain,t=Math.max(w,this.ctx.currentTime+.05);g.cancelScheduledValues(t);g.setTargetAtTime(0,t,.5);r.s.stop(t+3)}}
+  sing(n,...a){if(this.taped(n.line)&&!this.level(n.line))return;return Plain.sing.call(this,n,...a)}
+  // the notes in use have changed: go on from the next one that has not been struck yet
+  feed(d){const o=this.notes,next=o[this.i]?.a??(o.length?o.at(-1).a+1e-4:0)
+   this.notes=d.lines.flatMap(l=>l.notes.filter(n=>!n.tied).map(n=>{const t=B[n.bar-1][4]+n.beat;return{line:l.id,midi:n.midi,t,a:this.sec(t),z:this.sec(Math.min(t+n.sounds,T)),v:n.dyn,w:n.dynEnd??n.dyn,marks:n.marks||[]}})).sort((x,y)=>x.a-y.a);if(!this.playing)return
+   this.i=this.notes.findIndex(n=>n.a>=next-1e-5);if(this.i<0)this.i=this.notes.length;clearTimeout(this.timer);this.tick()}
+ }
+}
+// seconds of a scene at our speeds, for its length on the page
+const secs=(clock,bar)=>scenes.map(s=>{let v=0;for(let i=s.a-1;i<s.z;i++)v+=size(i)*60/B[i][3];return v})
+const api={A,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,sings,T,barAt,join(h){host=h;near(h.core.pos)},
+ ready:t=>Promise.all([get(at(t)).wait]).then(()=>near(t)),
+ gap:t=>{const i=sceneAt(t);if(scenes[i].ok)return null;let k=i;while(k<scenes.length&&!scenes[k].ok)k++;return k<scenes.length?scenes[k].t0:T-.01}}
+return api
+}

@@ -1,10 +1,10 @@
 /* The viewer: one canvas and one camera, from the whole prelude down to a single note.
    Far out it is the drawn picture (time across, pitch up). Closer, every line slides to its own row as a ribbon.
    Closer still the engraved notes appear on the ribbons. Engraving: engraving.json, drawn beforehand by Verovio (engrave/). */
-const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null})=>{
+const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null,act=null,fams=null})=>{
 const INK='#182e2b',PAPER='#fbf8f0',RED='#be3b21',SP=40,still=matchMedia('(prefers-reduced-motion:reduce)')
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,step=(v,a,b)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)}
-let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
+let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,gen=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
 const U0=left
 
 /* ---------- where things are: time to engraved x, one entry per moment that has a note */
@@ -16,14 +16,25 @@ function place(){
   l.n.forEach(n=>{const h=E?.h[n.i];n.x=h?h[1]+24:X(n.at);n.y0=h?h[2]:(8-n.h)*SP/2;n.y=n.y0-(n.b||0)*SP/2})
   l.s.forEach(n=>{const e=n.at+n[8];n.xe=X(Math.min(T,e))+(eng?14:0);n.nx=null})
   for(let i=0;i<l.s.length;i++){const n=l.s[i],e=n.at+n[8];let best=null;for(let j=i+1;j<l.s.length&&l.s[j].at<e+.03;j++){const m=l.s[j];if(Math.abs(m.at-e)<.03){const d=((m[7]^n[7])&384?50:0)+Math.abs(m[3]-n[3]);if(!best||d<best[0])best=[d,m]}}n.nx=best&&best[1]}
-  l.long=Math.max(...l.s.map(n=>n[8]))
+  l.long=l.s.reduce((m,n)=>Math.max(m,n[8]),0)
  })
 }
+/** How far one line's engraving reaches: each slur and beam from left to right, the staff up and down, where its words sit. */
+function gauge(l,sings){
+ for(const k of 'sbp')l[k].forEach(v=>{v.a=Infinity;v.z=-Infinity;for(let i=0;i<v.length;i+=2){v.a=Math.min(v.a,v[i]);v.z=Math.max(v.z,v[i])}})
+ let a=0,b=160;const f=y=>{a=Math.min(a,y);b=Math.max(b,y)};l.h.forEach(v=>v&&f(v[2]));l.l.forEach(v=>{f(v[1]);f(v[3])});l.s.forEach(v=>{for(let i=1;i<v.length;i+=2)f(v[i])});l.g.forEach(v=>f(v[2]));l.t.forEach(v=>f(v[1]-20));l.up=-a/SP;l.dn=b/SP;if(sings){l.ly=Math.max(...l.h.filter(Boolean).map(v=>v[2]),...l.l.filter(w=>w[1]!==w[3]).map(w=>Math.max(w[1],w[3])),...l.b.map(w=>w.z===undefined?0:Math.max(...w.filter((_,i)=>i%2))),...l.s.map(w=>Math.max(...w.filter((_,i)=>i%2))-14))/SP+2.1;l.dn=Math.max(l.dn,l.ly+1)};return l
+}
+/* A long piece arrives in sections (act.js). The bars are known from the start; notes and engraving come and go around the moment being heard. */
+const NONE={h:[],g:[],l:[],b:[],s:[],p:[],d:[],t:[],up:4,dn:6}
+if(act)eng={glyphs:act.glyphs,bars:act.x.slice(),lines:LN.map(()=>NONE),gap:12}
+function feed(lines,on,gap){
+ eng.lines=lines.map(l=>l||NONE);eng.gap=gap||eng.gap;const m=new Map(act.xn.map((x,i)=>[B[i][4],x]));on.forEach(([t,x])=>m.set(t,x));let last=-1
+ at=[...m,[T,act.x.at(-1)]].sort((a,b)=>a[0]-b[0]).filter(v=>v[1]>last&&(last=v[1],true)).map(([t,x])=>[t,x+24]);XT=act.x.at(-1)+20;gen++;place();arrange();need()
+}
 async function load(){
- if(asked)return;asked=true
+ if(asked||act)return;asked=true
  try{const r=await fetch(engraving);if(!r.ok)throw Error(r.status);const e=await r.json()
-  for(const l of e.lines)for(const k of 'sbp')l[k].forEach(v=>{v.a=Infinity;v.z=-Infinity;for(let i=0;i<v.length;i+=2){v.a=Math.min(v.a,v[i]);v.z=Math.max(v.z,v[i])}})
-  e.lines.forEach((l,k)=>{let a=0,b=160;const f=y=>{a=Math.min(a,y);b=Math.max(b,y)};l.h.forEach(v=>v&&f(v[2]));l.l.forEach(v=>{f(v[1]);f(v[3])});l.s.forEach(v=>{for(let i=1;i<v.length;i+=2)f(v[i])});l.g.forEach(v=>f(v[2]));l.t.forEach(v=>f(v[1]-20));l.up=-a/SP;l.dn=b/SP;if(LN[k].sy){l.ly=Math.max(...l.h.map(v=>v[2]),...l.l.filter(w=>w[1]!==w[3]).map(w=>Math.max(w[1],w[3])),...l.b.map(w=>w.z===undefined?0:Math.max(...w.filter((_,i)=>i%2))),...l.s.map(w=>Math.max(...w.filter((_,i)=>i%2))-14))/SP+2.1;l.dn=Math.max(l.dn,l.ly+1)}})
+  e.lines.forEach((l,k)=>gauge(l,!!LN[k].sy))
   e.bars[0]=U0;XT=e.bars.at(-1)+20;at=[[0,e.at[0][0]?Math.min(e.at[0][1]-154,1127):e.at[0][1]],...e.at.filter(v=>v[0]>0),[T,e.bars.at(-1)]].map(([t,x])=>[t,x+24]);eng=e
  }catch(err){console.warn('engraving unavailable',err);asked=false}
  place();arrange(true);need()
@@ -54,14 +65,16 @@ function arrange(now){
  const z=span&&eng&&span();if(z)return tight(z,now)
  const on=new Set(state.shown());let y=0,prev=-1
  rows=LN.map((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},E=eng?.lines[k],show=on.has(l.id)
-  if(show){if(prev<0)y=(E?.up??4)+3;else y+=eng&&prev===k-1?Math.max((eng.tops[k]-eng.tops[k-1])/SP,eng.lines[prev].ly?eng.lines[prev].ly+5.5:0):(eng?.lines[prev].dn??6)+(E?.up??4)+2.5;prev=k;r.ty=y}else r.ty=y
+  if(show){if(prev<0)y=(E?.up??4)+3;else y+=act?9:eng&&prev===k-1?Math.max((eng.tops[k]-eng.tops[k-1])/SP,eng.lines[prev].ly?eng.lines[prev].ly+5.5:0):(eng?.lines[prev].dn??6)+(E?.up??4)+2.5;prev=k;r.ty=y}else r.ty=y
   r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
  rowsH=y+(eng?.lines[Math.max(0,prev)].dn??6)+2
 }
 // only as much room as the music on show needs, so that it can be drawn larger
 function tight(z,now){
  const on=new Set(state.shown());let y=0,prev=-1,low=0
- rows=LN.map((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},show=on.has(l.id);if(show){let[u,d]=reach(k,z);if(l.sy)d=Math.max(d+3.4,(eng.lines[k].ly??0)+1);y=prev<0?u+3.4:y+Math.max(low+u+1.6,8.5);if(prev===k-1&&l.id==='pianoL')y=Math.max(y,rows_y+(eng.tops[k]-eng.tops[k-1])/SP);prev=k;low=d;r.ty=y;rows_y=y}else r.ty=y;r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
+ rows=LN.map((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},show=on.has(l.id);if(show){let[u,d]=reach(k,z);if(l.sy)d=Math.max(d+3.4,(eng.lines[k].ly??0)+1);y=prev<0?u+3.4:y+Math.max(low+u+1.6,8.5);
+  // the two piano staves: as close as the notes allow, but exactly as engraved while a run crosses from one to the other
+  if(prev===k-1&&l.id==='pianoL'){const g=act?eng.gap:(eng.tops[k]-eng.tops[k-1])/SP;y=u>=g-5||low>=g-1?rows_y+g:Math.min(y,rows_y+g)}prev=k;low=d;r.ty=y;rows_y=y}else r.ty=y;r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
  rowsH=y+low+1.5
 }
 let rows_y=0
@@ -71,8 +84,8 @@ function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=stil
 
 /* ---------- the camera: one fixed point (time, row height) held at a place on the glass, and a size */
 // the picture's pitch range: the prelude's, stretched where a score goes higher or lower
-const ALL=LN.flatMap(l=>l.s.map(n=>n[3])),HI=Math.max(94,...ALL),LO=tint?Math.min(28,Math.min(...ALL)-5):28
-const least=()=>(W-16)/(XT-U0)*SP,most=()=>Math.min(46,W/9)
+const ALL=act?[24,96]:LN.flatMap(l=>l.s.map(n=>n[3])),HI=Math.max(94,...ALL),LO=tint?Math.min(28,Math.min(...ALL)-5):28
+const least=()=>(W-16)/(act?act.far:XT-U0)*SP,most=()=>Math.min(46,W/9)
 const spread=()=>{if(T<90)return 1;const a=Math.log(least()*1.35),b=Math.log(clamp((H-inset()-40)/rowsH,.8,2.4));return step(Math.log(cam.sp),a,Math.max(a+.7,b))} // 0 picture, 1 rows
 const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows[k].tv)f=Math.max(f,Math.abs(keyOf(l,b)))});return lerp(innerWidth<600?64:78,sp*(4+f*1.05),n)}
 const showNotes=(a,sp)=>state.look()===2||!eng?0:a*step(sp,2.2,3.8)
@@ -86,7 +99,7 @@ function view(){
 }
 const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-inset()-14-(m-LO)/(HI-LO)*(H-inset()-46)
 // pulled by hand: 0 everyone on one shared pitch scale, .5 the four families, 1 each player's own row
-const FAM=[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn va vc cb'],['Voices','alto ten boyS boyA tit'],['Piano','pianoR pianoL']],famOf=LN.map(l=>FAM.findIndex(f=>f[1].split(' ').includes(l.id.replace(/\d/,''))))
+const FAM=fams||[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn va vc cb'],['Voices','alto ten boyS boyA tit'],['Piano','pianoR pianoL']],famOf=LN.map(l=>FAM.findIndex(f=>{const w=f[1].split(' ');return w.includes(l.id)||w.includes(l.id.replace(/\d/,''))}))
 let bands=[]
 function band(){
  const on=FAM.map((_,i)=>i).filter(f=>rows.some((r,i)=>r.tv&&famOf[i]===f)),span=on.map(f=>{let a=99,b=0;LN.forEach((l,i)=>{if(rows[i].tv&&famOf[i]===f)for(const n of l.s){a=Math.min(a,n[3]);b=Math.max(b,n[3])}});return[a,b]}),sum=span.reduce((t,s)=>t+s[1]-s[0]+5,0),free=H-inset()-34-on.length*24;let y=30;bands=[]
@@ -107,7 +120,7 @@ function go(to,ms){
  fly={from,to,t0:performance.now(),ms};cam={...from};need()
 }
 const readable=()=>innerWidth<=760?7.4:9
-function whole(ms=0){go({t:T/2,ry:rowsH/2,sx:W/2,sy:H/2,sp:least()},ms)}
+function whole(ms=0){go({t:act?state.pos():T/2,ry:rowsH/2,sx:W/2,sy:H/2,sp:least()},ms)}
 /** Fly to a moment, close enough to read the lines on show. */
 function visit(t,ms=1500,sp){
  const n=rows.filter(r=>r.tv).length,fit=(H-34)/rowsH;sp??=n===rows.length?Math.max(.9,fit):clamp(fit,Math.min(4.6,readable()),readable())
@@ -141,7 +154,7 @@ function ribbon(l,r,t0,t1,upto){
  c.stroke()
 }
 function draw(){
- view();const {sp,k,a,n,PL,ox,oy}=v,q=Math.min(2,devicePixelRatio||1),key=[sp,ox,oy,W,H,q,!!eng,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join(''),state.ver()].join()
+ view();const {sp,k,a,n,PL,ox,oy}=v,q=Math.min(2,devicePixelRatio||1),key=[sp,ox,oy,W,H,q,!!eng,gen,state.look(),state.shown().length,state.shown()[0],pull,...rows.map(r=>r.v+r.y+r.lift*7),state.front().join(''),state.ver()].join()
  // the still part is painted once and kept while the camera rests
  c=back;const fresh=key!==kept;kept=key;if(fresh&&(base.width!==cv.width||base.height!==cv.height)){base.width=cv.width;base.height=cv.height}
  if(fresh)paintScore(q)
@@ -228,7 +241,7 @@ function names(seen,b0,b1,barX,t0){
    // names above the staff once there is room, beside the row before that
    c.globalAlpha=o*r.v*v.apart*dim;c.font=`600 ${n>.5||sp>5?14:11}px ${sans}`;c.fillStyle=colour(l.id);c.textAlign='left';const ny=lerp(y+2*sp+4,y-Math.max(10,sp*2.1),n);if(ny-lastY<11)continue;lastY=ny;c.lineWidth=4;c.strokeStyle=PAPER;c.lineJoin='round';c.strokeText(l.name,5,ny);c.fillText(l.name,5,ny)}}
  // family names while the strands are half apart
- const fo=a*step(pull,.22,.45)*(1-step(pull,.58,.8));if(fo>.01){c.font=`600 14px ${sans}`;c.textAlign='left';bands.forEach((b,f)=>{if(!b)return;c.globalAlpha=fo;c.fillStyle=['#17728a','#c27a0a',INK,RED,'#6b559c',INK][f];c.lineWidth=4;c.strokeStyle=PAPER;c.strokeText(FAM[f][0],8,b.top+15);c.fillText(FAM[f][0],8,b.top+15)})}
+ const fo=a*step(pull,.22,.45)*(1-step(pull,.58,.8));if(fo>.01){c.font=`600 14px ${sans}`;c.textAlign='left';bands.forEach((b,f)=>{if(!b)return;c.globalAlpha=fo;c.fillStyle=['#17728a','#c27a0a',INK,RED,'#6b559c',INK][f%6];c.lineWidth=4;c.strokeStyle=PAPER;c.strokeText(FAM[f][0],8,b.top+15);c.fillText(FAM[f][0],8,b.top+15)})}
  // ruler
  c.globalAlpha=.94;c.fillStyle=PAPER;if(a>.05){c.globalAlpha=.94*a;c.fillRect(0,0,W,26)}
  const w=barX(b0+1)-barX(b0),avg=(barX(Math.min(B.length,b1+1))-barX(b0))/(b1+1-b0),by=[1,2,5,10,20].find(s=>s*Math.min(w>0?avg:1e9,avg)>38)||20;c.textAlign='left'
@@ -293,6 +306,6 @@ function setPull(p,now){pullT=clamp(p,0,1);if(now)pull=pullT;held=performance.no
 function measure(){if(!cv?.isConnected)return;const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(w<120)return/* a passing 16 px layout would divide by zero */;if(cam&&W&&w!==W){const at0=cam.sp<=least()*1.02;cam.sx*=w/W;cam.sy*=h/H;W=w;H=h;if(at0)cam.sp=least();cam.sp=clamp(cam.sp,least(),most())}W=w;H=h;if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}}
 /** Bring the moment into view without changing the size. */
 function reveal(t,ms=350){if(!cam||!W)return;view();const x=xAt(t);if(x<v.PL||x>W-30)go({...cam,t,sx:Math.max(W*.3,v.PL+20)},ms);need()}
-return{inner,go,attach,load,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
+return{inner,go,attach,load,feed,gauge,need,pull:setPull,get pulled(){return pullT},rowOf:i=>rows[i].y+rows[i].lift,arrange:()=>{arrange();need()},visit,whole,zoom:f=>{held=performance.now()+1200;zoom(f,Math.max(W*.4,60),H/2,420)},reveal,resize:()=>{measure();need()},
  get follow(){return held},free(){held=0},get window(){if(!cam||!W)return[0,T];view();return[Math.max(0,timeAt(v.a>.5?v.PL:0)),timeAt(W)]},get close(){return cam?Math.log(cam.sp/least())/Math.log(most()/least()):0},get info(){return{...v,cam,W,H,rowsH,eng:!!eng}}}
 }

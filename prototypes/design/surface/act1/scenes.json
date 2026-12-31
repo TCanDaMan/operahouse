@@ -1,0 +1,17 @@
+{"id":"act1","name":"Act I","sub":"Parsifal. The whole act, with voices, words and piano",
+ "scenes":[
+ {"from":["prelude","act1-p007"],"name":"Prelude","sub":"Orchestra alone","about":"prelude","checked":true,"moments":[[1,"Opening tune"],[20,"In C minor"],[39,"Grail"],[44,"Faith"],[78,"Tune in pieces"]]},
+ {"from":["act1-p008"],"name":"Morning in the forest","bars":280},
+ {"from":["act1-p022"],"name":"Gurnemanz’s story","bars":348},
+ {"from":["act1-p040"],"name":"The swan","bars":330},
+ {"from":["act1-p056"],"name":"The walk to the Grail castle","bars":184,"moments":[[3,"Setting out"],[34,"The scene changes"],[85,"In the castle"],[97,"Knights"],[133,"Youths"],[158,"Boys"],[175,"Titurel"]]},
+ {"from":["act1-p068"],"name":"Amfortas’s lament","bars":184,"moments":[[1,"Titurel and Amfortas"],[26,"The lament"],[149,"The prophecy"],[161,"Titurel again"]]},
+ {"from":["grail"],"name":"The Grail is uncovered","checked":true,"about":"grail","bars":135,"moments":[[1,"Altos, tenors"],[20,"Boys"],[30,"Light"],[36,"Titurel"],[54,"Bread and wine"],[71,"Youths"],[88,"Knights"],[124,"All together"]]},
+ {"from":["act1-p089"],"name":"Everyone leaves","bars":92,"moments":[[1,"The knights go"],[62,"Gurnemanz and Parsifal"],[80,"A voice from above"]]}],
+ "groups":[
+ ["gur","Gurnemanz","g1","gur"],["kun","Kundry","g2","kun"],["amf","Amfortas","g3","amf"],["pars","Parsifal","g4","pars"],["tit","Titurel","g5","tit"],
+ ["kna","Squires","g6","kn1 kn2 kn3 kn4 knSA knT kna1 kna2 kna3 kna4 kna5 kna6 kna7 kna8"],["rit","Knights","g7","rit1 rit2 rit3 ritT ritB rit1T rit1B rit2T rit2B riT1 riT2 riB1 riB2 rT1 rT2 rB1 rB2 rB3 alT1 alT2 alB"],
+ ["jun","Youths","g8","alto ten1 jalt jten1 jten1b jten2 jten2b youth jT"],["kin","Boys","g9","boyS boyA boyU ksop1 ksop2 ksop3 kalt kS kA"],
+ ["oben","From above","g8","chS chA chT1 chT2 alt sH1 sH2 sH3 mS1 mS2 mA1 mA2"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
+ "same":{"par":"pars"},
+ "names":{"gur":"Gurnemanz","kun":"Kundry","pars":"Parsifal","knSA":"Squires, high","knT":"Squires, tenors","kna1":"Squires 1, tenor 1","kna2":"Squires 1, tenor 2","kna3":"Squires 1, tenor 3","kna4":"Squires 1, tenor 4","kna5":"Squires 2, tenor 1","kna6":"Squires 2, tenor 2","kna7":"Squires 2, tenor 3","kna8":"Squires 2, tenor 4","alT1":"Everyone, tenors 1","alT2":"Everyone, tenors 2","alB":"Everyone, basses","rit1":"Knight 1","rit2":"Knight 2","kn1":"Squire 1","kn2":"Squire 2","kn3":"Squire 3","kn4":"Squire 4","ritT":"Knights, tenors","ritB":"Knights, basses","jalt":"Youths, altos","jten1":"Youths, tenors 1","jten1b":"Youths, tenors 1, lower","jten2":"Youths, tenors 2","jten2b":"Youths, tenors 2, lower","ksop1":"Boys, sopranos 1","ksop2":"Boys, sopranos 2","ksop3":"Boys, sopranos 3","kalt":"Boys, altos","tit":"Titurel","chS":"Above, sopranos","chA":"Above, altos","chT1":"Above, tenors 1","chT2":"Above, tenors 2","riT1":"Knights, tenors 1","riT2":"Knights, tenors 2","riB1":"Knights, basses 1","riB2":"Knights, basses 2","alt":"A voice from above","sH1":"Sopranos 1","sH2":"Sopranos 2","sH3":"Sopranos 3","mS1":"Low sopranos 1","mS2":"Low sopranos 2","mA1":"Altos, tenors 1","mA2":"Altos, tenors 2","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}
