@@ -1,0 +1,81 @@
+# printed wedges, by the note where they begin: < or >, players | bar:beat; expand.py puts them into the notes.
+< vn2 va | 3:1
+< fl1 fl2 ob1 ob2 ob3 cl1 cl2 cl3 hn1 hn2 hn3 bn1 vc vn2 | 4:4
+< bn2 bn3 vn2 va vc | 6:1
+< vn2 va vc | 7:1.25
+< vn1 | 8:3.5
+> bn1 bn2 bn3 vn1 vc cb | 9:1
+> vn2 va | 9:1.25
+< tb1 tb2 tb3 tu | 23:1
+< vn1 vn2 va vc cb | 38:4
+< vn1 | 48:2.5
+> vn1 | 49:1
+< ob1 ob2 cl1 cl2 hn1 bn1 bn2 | 62:2
+< bn3 | 62:3.5
+< vn1 | 62:2
+< vn2 | 62:3.5
+< va vc cb | 62:3
+< ob1 ob2 cl1 cl2 hn2 hn3 hn4 | 64:4
+< bn1 bn2 bn3 vc cb | 64:3
+< vn1 | 64:3.5
+< vn2 va | 64:2
+< vn1 vn2 va vc cb | 76:1
+> bn1 bn2 tp1 tp2 tb1 tb2 | 84:1
+< eh cl1 | 92:3
+> eh cl1 | 93:1
+< eh cl1 hn1 | 94:1.5
+> eh cl1 hn1 | 94:3
+< ob1 eh | 97:3.5 99:1.5
+> ob1 eh | 98:2 100:2.5
+< tp1 | 97:3.5
+< vn1 vn2 | 97:3 98:1
+> vn1 vn2 | 98:4
+< bn1 | 100:1 101:2
+> bn1 | 101:1
+< cl3 | 101:2
+< bcl | 103:4
+< bn3 | 104:4
+< vc | 103:2
+< cl1 | 105:1 106:1 107:1
+> cl1 | 107:3
+< bcl bn1 bn2 bn3 | 105:1 106:1 107:1 108:1
+< vn1 | 106:1 108:1.5
+> cl1 bcl bn3 vn2 va | 110:1
+< ob1 ob2 eh bn1 vn1 | 110:3.5
+< vn2 va | 110:3
+< vc | 109:3.5
+> vc | 110:2
+< ob3 eh vn1 | 112:3.5
+< ob1 ob2 cl1 cl2 cl3 | 113:4.25
+< cl3 bcl vc | 111:3.5
+> cl3 bcl vc | 112:1
+< vn2 va | 111:4 112:3
+> vn2 va | 112:1
+< vc cb | 113:4.5
+< cl1 cl2 cl3 | 114:3.5
+< bn1 bn2 bn3 | 114:3.75
+< ob3 | 116:3
+< vn1 va | 116:4.25
+< ob1 | 119:2.333
+> ob1 ob3 eh bn1 | 119:3.5
+< ob3 | 119:2.5
+< eh bn1 bn3 bcl | 119:2
+> bn3 | 119:3
+> bcl | 119:4
+< cl1 cl2 cl3 hn2 | 122:1
+< vc cb | 120:1 120:3 121:1 121:3
+< vc | 122:3 123:3
+< cb | 123:1 123:3
+< ob1 ob2 eh hn3 hn4 bn1 | 124:3
+> eh cl2 cl3 hn3 hn4 bn1 bn2 vn1 vn2 va | 126:3
+< vn1 vc cb | 128:3
+< vn2 va | 128:1 138:1 141:1
+< fl1 fl2 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 bn1 | 141:2
+< vn1 | 141:1 144:1.5 144:3.5 145:1.5
+< cl1 | 146:1.5
+> cl1 | 146:3
+< timp vc cb | 160:1
+< vc | 174:2 177:2
+> vc | 175:3 178:3
+< bcl | 183:1
+> bcl | 184:1

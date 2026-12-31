@@ -7,3 +7,4 @@
 # ? 99 violins 1, upper half: the second note is printed as a filled quarter where the bar needs a half; entered as a half.
 # Bar 95: the oboes, horns 3 and 4 and bassoons have a tie printed after their last half note, but no note follows on the next page; entered without the tie.
 # ? 115 cellos, basses: D flat and G flat as printed; the vocal score's piano has D and G.
+# Slurs, printed wedges, cresc. and dim. of all 184 bars entered 2026-12-31 by one reader, not second-read.

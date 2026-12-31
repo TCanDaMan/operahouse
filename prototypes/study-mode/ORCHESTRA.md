@@ -105,7 +105,7 @@ Second reading of act1-p040, all 330 bars, by another thread (2026-12-31): 12 wr
 Second reading of act1-p056, all 184 bars, by another thread (2026-12-31, 48 pages): 4 wrong. Bars 45 and 67 (cellos), 69-70 (bass clarinet, one held note). Corrected. Slurs (588), printed wedges, cresc. and dim. entered afterwards by one reader, not second-read.
 
 Wedges and swells: a printed wedge goes into the notes as `!<` or `!>` at the note where it begins; the words "cresc." and "dim." go into the marks file as `words`, also inside a held note. Anything that plays the score should read both. In act1-p056 the wedges are listed in work/act1-p056/hairpins.txt and its expand.py puts them into the notes; copy that for other stretches.
-Second reading of act1-p068, all 184 bars, by another thread (2026-12-31, 36 pages): 2 wrong. Bar 116 (violas, last note an octave higher) and 117 (bassoon 2, one sixteenth note). Corrected. Slurs not typed yet.
+Second reading of act1-p068, all 184 bars, by another thread (2026-12-31, 36 pages): 2 wrong. Bar 116 (violas, last note an octave higher) and 117 (bassoon 2, one sixteenth note). Corrected. Slurs, wedges, cresc. and dim. entered afterwards for all bars, one reader, not second-read.
 Second reading of act2-p163, all 230 bars, by another thread (2026-12-31): 3 wrong. Bar 104 (violins 2, G sharp), 133 (violas, G sharp and E) and 187 (violas, lower half, D). Corrected. Slurs not typed yet.
 
 Second reading of act2-p094, all 426 bars, by another thread (2026-12-31): 11 wrong in 5 places. Bars 50-55 (bassoons 1 and 2 left out of a page), 9-10 (contrabassoon: tied F, not E), 145 (violins 1, G sharp), 282 (violas, a run one step off), 381-382 (bassoon 2 doubled bassoon 1's G). Corrected. Slurs not typed yet.
