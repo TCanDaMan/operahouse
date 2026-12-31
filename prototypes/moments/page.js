@@ -111,7 +111,7 @@ ${t ? `<div class="band"><button class="play" aria-label="Play">${PLAY}</button>
   }
 }
 $('#one').onclick = ev => { const d = ev.target.closest('[data-do]')?.dataset.do; if (!d) return; if (d === 'back') return back(); const l = shown.some(e => e.id === here) ? shown : ALL, i = l.findIndex(e => e.id === here), n = l[(i + +d + l.length) % l.length]; last = n.id; location.replace('#' + n.id); show(n.id, true) }
-const back = () => { const y = scrollY; history.replaceState(null, '', location.pathname + location.search); show(null); scrollTo(0, y) }
+const back = () => { const y = scrollY; show(null); try { history.replaceState(null, '', location.pathname + location.search) } catch { location.hash = '' } scrollTo(0, y) }
 addEventListener('keydown', ev => { if ($('#one').hidden) return; if (ev.key === 'Escape') back(); if (ev.key === 'ArrowRight') $('#one [data-do="1"]').click(); if (ev.key === 'ArrowLeft') $('#one [data-do="-1"]').click(); if (ev.key === 'Tab') { const f = [...$('#one').querySelectorAll('button,a')], a = document.activeElement; if (ev.shiftKey && (a === f[0] || a.id === 'oneName')) { ev.preventDefault(); f.at(-1).focus() } else if (!ev.shiftKey && a === f.at(-1)) { ev.preventDefault(); f[0].focus() } } })
 addEventListener('hashchange', () => show(location.hash.slice(1)))
 
