@@ -1,6 +1,6 @@
 # Parsifal, Act II, act2-p175 (after "Amfortas! Die Wunde!": Parsifal's vision, Kundry's plea and her curse, to "Auf Ewigkeit wär'st du verdammt mit"), 265 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200b, archive.org parsifaleinbhnen02wagn, images 233 (from its second bar) to 290 (first four bars).
-# Typed 2026-12-31 by one reader; not second-read yet. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Typed 2026-12-31 by one reader; all 265 bars second-read by another thread the same day, 7 wrong, corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # The solo violin of bars 84-97 ("Eine Viol. allein") is vn1.a; the other first violins are vn1.b.
 # Horn 4 in the old bass clef (bars 233-236) is entered an octave higher than printed, to sound right.
 # Flute 3 plays the piccolo in bar 168; entered as it sounds, an octave higher than printed.
