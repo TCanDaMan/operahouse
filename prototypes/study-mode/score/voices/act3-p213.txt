@@ -352,15 +352,13 @@ V par 290 | 0+3:F#3=Freund!
 
 # bar 1: Db4 (upper) and Eb2 (lower) are tied from the last bar of p. 212
 M 1 0 U1 slur 1 3.5
-M 1 0 U1 tenuto
-M 1 1.5 U1 tenuto
-M 1 3.5 U1 tenuto
 U1 1 | 0+1:Gb4 1+1:Eb4 2+1.5:Ebb4 3.5+.5:Db4
 D1 1 | 0+1:~Db4
 S1 1 | 0+1:Db3,Gb3,Bbb3 1+3:r
 T1 1 | 0+1:~Eb2
 # bars 6-7: the curve from B4 to A#4 is a slur, printed like the ties next to it
 M 6 0 U1 slur 7 0
+# bar 1: the dashes above the upper staff belong to a "dim." begun on p. 212, they are not tenuto marks
 # bars 2-7: a small extra staff above the piano holds the strings' C#4
 L1 2 | 0+4:r
 M 2 0 G1 (Vl. Br. Celli m. Dämpf.)
@@ -368,14 +366,13 @@ M 2 0 G1 dim.
 G1 2 | 0+4:C#4
 U1 2 | 0+4:Db4
 G1 3 | 0+4:~C#4
-M 3 0 U1 tenuto
 M 3 0 L p
 M 3 0 L (Pk.)
-M 3 0 T1 tenuto-3.5
 U1 3 | 0+4:~Db4
 T1 3 | 0+1:Bb1,Bb2 1+1:r 2+1:Bb1,Bb2 3+.5:r 3.5+.5:Bb1,Bb2
 G1 4 | 0+4:~C#4
 M 4 0 U (Hr.)
+M 3 0 T1 tenuto-3.5
 M 4 0 U p
 M 4 0 T1 tenuto
 M 4 3.5 L p
@@ -1323,7 +1320,7 @@ M 99 2 U dim.
 M 99 0 D1 slur 99 1
 M 99 2 D1 slur 99 3.75
 M 99 2 L dim.
-M 99 2 S1 slur 99 3.75
+M 99 2 L1 slur 99 3.75
 U1 99 | 0+1:F5 1+.75:F4,^F5 1.75+.25:G4,G5 2+1.5:Ab4,Ab5 3.5+.5:G4,G5
 D1 99 | 0+2:C5 2+1:Db5 3+.75:C5 3.75+.25:B4
 S1 99 | 0+3.5:r 3.5+.25:C4 3.75+.25:B3
@@ -1679,7 +1676,7 @@ D1 140 | 0+2:G3 2+2:F#3
 S1 140 | 0+2:~C#3 2+2:C3
 T1 140 | 0+2:E2 2+2:Eb2
 M 141 2 U pp
-M 141 3 U1 slur 142 0
+M 141 0 U1 slur 142 0
 M 141 0 D1 slur 141 2
 U1 141 | 0+1:~Bb3 1+1:A3 2+.5:~A3 2.5+1:G3 3.5+.5:F#3
 D1 141 | 0+2:F3 2+1.5:D4 3.5+.5:r
@@ -2676,7 +2673,7 @@ R1 273 | 0+3:r
 M 274 0 U pp
 M 274 2 U (Hr.)
 M 274 2 U dolce
-M 274 2 I1 slur 274 2.75
+M 274 2 D1 slur 274 2.75
 U1 274 | 0+1:r 1+2:C4
 I1 274 | 0+2.75:r 2.75+.25:F4,Ab4
 D1 274 | 0+1:r 1+1:Ab3 2+1:Ab3

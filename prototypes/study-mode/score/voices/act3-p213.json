@@ -10,6 +10,26 @@
   "bars": [],
   "differences": []
  },
+ "own_check": {
+  "by": "the first reader, so not an independent error rate",
+  "bars": [
+   22,
+   24,
+   34,
+   35,
+   36,
+   52,
+   96,
+   97,
+   159,
+   162,
+   165,
+   204
+  ],
+  "note_differences": 0,
+  "corrected_earlier": "bar 200, left hand tremolo: Eb3, first typed F3; bar 1, dashes of a dim. taken for tenuto",
+  "words": "whole text read against the pages once more: no differences"
+ },
  "statements": [
   {
    "passage": "Gurnemanz recognises Parsifal and the spear",
