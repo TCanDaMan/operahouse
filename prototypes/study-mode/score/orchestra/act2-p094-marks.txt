@@ -1,1 +1,5 @@
 tempo 1 Heftig, doch nie übereilt.
+tempo 61 Langsam.
+tempo 85 Lebhaft.
+tempo 124 Allmählich langsamer werdend.
+tempo 132 Bedeutend langsamer.

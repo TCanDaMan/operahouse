@@ -34,9 +34,9 @@ bn1@132 | !pp b3/1~ | b3/1
 bn2@132 | !pp gb3/1~ | gb3/1
 bn12@134 | <e4,c4>/1 | <fb4,db4>/1 | <e4,c4>/1 | <d=4,cb4>/1 | <db4,b3>/1 | <b=3,g3>/1
 bn3@135 | !pp b3/1 | a=3/1 | ab3/1 | g3/1 | !pp db3/1
-tb12@140 | !pp <e=4,c4>/1~
-tb3@140 | !pp g3/1~
-tu@140 | !pp c3/1~
+tb12@140 | !pp <e=4,c4>/1
+tb3@140 | !pp g3/1
+tu@140 | !pp c3/1
 vn1@134 | !p b5/4. gb5/8 e5/4t c5 a=4 | ab4/4. fb4/8 db4/4. b3/8 | a=3/4. c4/8 e4/4. f4/8 | gb4/4. d=4/8 cb4/4. a3/8 | g3/4. b3/8 db4/4. e4/8 | e=4/4. g4/8 a#4/4. b=4/8 | c5/4. b=4/8 bb4/4. g4/8
 vn2.a@134 | !pp e4:trem/1 | fb4:trem/1 | g4:trem/2. gb4:trem/4 | gb4:trem/2. f4:trem/4 | f4:trem/2. fb4:trem/4 | e=4:trem/1 | e=4:trem/1
 vn2.b@134 | !pp c4:trem/1 | db4:trem/1 | e4:trem/1 | d=4:trem/1 | db4:trem/1 | b=3:trem/1 | c4:trem/1
@@ -44,3 +44,4 @@ va.a@134 | !pp gb3:trem/1 | b3:trem/1 | c4:trem/1 | cb4:trem/1 | b3:trem/1 | g3:
 va.b@134 | !pp e3:trem/1 | a3:trem/2. g=3:trem/4 | a=3:trem/1 | ab3:trem/1 | g3:trem/1 | c#3:trem/1 | c=3:trem/1
 vc@134 | !pp e3/4 r4 r2 | - | - | - | - | !pp db3/4 r4 r2 | c3/4 r4 r2
 cb@134 | !pp e3/4 r4 r2
+tp123 in F@140 | !pp <b4,g4,d4>/1
