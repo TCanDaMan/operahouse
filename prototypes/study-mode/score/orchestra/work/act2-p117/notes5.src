@@ -1,0 +1,38 @@
+hn1 in F@63 | !p (c5 d5 d5 eb5) eb5/4~ | eb5/8 r8 r4 r4 | !p (c5 eb5 eb5 g5) g5/4~ | g5/8 r8 r4 r4 | !p (bb4 bb4 bb4 c5) c5/4~ | c5/8 r8 r4 r4 | !p (d5 bb4 bb4 c5) c5/4~ | c5/8 r8 r4 r4
+hn2 in F@63 | !p (f4 f4 f4 g4) g4/4~ | g4/8 r8 r4 r4 | !p (eb4 f4 f4 c5) c5/4~ | c5/8 r8 r4 r4
+hn3 in F@63 | !p (a4 bb4 bb4 bb4) bb4/4~ | bb4/8 r8 r4 r4 | !p (a4 a4 a4 eb5) eb5/4~ | eb5/8 r8 r4 r4
+hn4 in F@63 | !p (c4 bb3 bb3 eb4) eb4/4~ | eb4/8 r8 r4 r4 | !p (f3 c4 c4 a3) a3/4~ | a3/8 r8 r4 r4
+hn2 in C@73 | !p g3/2.~ | g3/2.
+hn3 in Es@77 | !p c4/2.~ | c4/2.~ | c4/2.~ | c4/2~ c4/8 r8
+hn4 in Es@77 | !p c3/2.~ | c3/2.~ | c3/2.~ | c3/2~ c3/8 r8
+hn3 in F@84 | r4 !p d5/2~ | d5/4 d5/2~ | d5/4 d5/2~ | d5/2~ d5/8 r8 | - | - | r4 !p eb5/2~ | eb5/2.~ | eb5/2~ eb5/8 r8
+hn1 in F@88 | r4 !p eb5/2~ | eb5/2~ eb5/8 r8 | r4 !p eb5/2~ | eb5/2.~ | eb5/2~ eb5/8 r8
+vn1@63 | (f4 g4 g4 ab4) ab4/4~ | !p ab4/4 g4/4. f4/8 | !p (f4 ab4 ab4 c5) c5/4~ | c5/4 bb4/4. ab4/8 | !p (g4 c5 c5 eb5) eb5/4~ | eb5/4 d5/4. c5/8 | !p (b=4 c5 c5 eb5) eb5/4~ | !p eb5/4 d5/4. c#5/8 | e=5/4. d5/8 T(b=4 g4 e=4) | eb4/8 r8 d4/8 r8 f#4/8 r8 | r4 !p d4/4 g4/4~ | (g4 ab4) eb4/8 r8 d4/8 r8 | T(c6 db6 c6 bb5 g5 c6 ab5 f5 g5) | T(c5 eb5 db5) c5/4~ T(c5 bb4 ab4) | g4/2 ab4:tr/4 | T(e=4 f4 g4 ab4 g4 f4) e4/4t f4/8t | g4/2. | r4 !p T(ab5 bb5 ab5 g=5 eb6 g5) | T(gb5 eb5 ab5) f5/4~ T(f5 db5 g5) | f5/4. eb5/8 ab4/8 r8 | r4 !p T(f5 gb5 f5 e=5 f5 e5) | T(eb5 fb5 eb5 d5 eb5 d5 db5 c5 d5) | T(e=5 g5 a=4 eb5 g5 a4 e=5 f5 e5) | T(eb5 fb5 eb5 d5 eb5 d5 db5 c5 d5) | T(e=5 g5 a=4 bb4 b=4 c5 c#5 d5 e5) | !p T(e=5 f5 e5 eb5 fb5 eb5 d5 c#5 d5) | T(f5 ab5 bb4 fb5 ab5 bb4 f=5 gb5 f5) | !p T(e=5 f5 e5 eb5 fb5 eb5 d5 c#5 d5) | T(f5 ab5 bb4 e=5 ab5 bb4 f5 ab5 bb4) | T(e=5 ab5 bb4 f5 ab5 bb4 e5 ab5 bb4)
+vn2@63 | (d4 eb4 eb4 c4) c4/4~ | !p c4/4 cb4/4~ T(cb4 bb3 ab3) | !p (ab3 d4 d4 f4) f4/4~ | f4/2. | !p (eb4 g3 g3 f4) f4/4~ | f4/4 f#4/2 | !p (g4 eb4 eb4 f=4) f4/4~ | f4/2 f#4/4 | g4/2. | a=3/8 r8 bb3/8 r8 c4/8 r8 | r4 T(g5 ab5 g5 f5 d5 g5) | T(eb5 c5 d5) g4/4~ T(g4 a=4 b=4) | c5/4 g4/8 r8 r4 | - | T(eb5 g5 f5 eb5 f5 eb5 d=5 c6 d5) | T(db5 bb4 eb5) c5/4~ T(c5 ab4 d5) | c5/4. bb4/8 ab4/8 g4/8 | ab4/2 g=4/4 | gb4/4 ab4/4 g4/4t eb4/8t | T(gb4 f4 g4) bb4/8t ab4/4t ab4/4t g4/8t | f4/2 gb4/4 | g=4:tr/2. | c#4/4 c=4/4 c#4/4 | g4:tr/2. | T(c#4 e=4 d4 c4 d4 d#4 e4 f4 g4) | !p ab4/8 ab4/4 ab4/4 ab4/8 | d4/4 db4/4 d=4/4~ | !p d4/4 eb4/4 (e=4 f4) | d4/4 c#4/4 d4/4 | c#4/4 d4/4 c4/4
+va@63 | bb3/8. <bb3,eb3>/16 <bb3,eb3>/8. <eb4,ab3>/16 <eb4,ab3>/4~ | !p <eb4,ab3>/2. | !p d4/8. <bb3,f3>/16 <bb3,f3>/8. ab3/16 ab3/4~ | ab3/2~ T(ab3 bb3 b=3) | !p (c4 eb4 eb4 c4) c4/4~ | c4/2 T(c4 c#4 d4) | !p <d4,g3>/8. ab3/16 ab3/8. cb4/16 cb4/4~ | cb4/4 c=4/2 | <d4,b=3>/2. | <c4,g3>/8 r8 g3/8 r8 a=3/8 r8 | r4 !p b=3/4 g3/4~ | (g3 ab3) c4/8 r8 b=3/8 r8 | c4/4 g4/4 (d4 eb4) | f4/4~ T(f4 bb4 ab4) (g4 f4) | r4 !p (db4 eb4) f4/4 | T(g3 ab3 bb3 c4 bb3 ab3 g3 c4 bb3) | T(db4 a=3 bb3) (eb4 db4) c4/8 db4/8 | eb4/4 (gb3 ab3) bb3/4 | T(a=3 bb3 c4 db4 c4 bb3) a3/4t bb3/8t | c4:tr/2 (bb3 c4) | db4/4~ db4/8 db4/4 db4/8~ | db4/4 d=4/4 (eb4 e=4) | g4:tr/2. | c#4/4 d4/4 (eb4 e=4) | g4:tr/2 T(e=4 d4 c#4) | !p d4/4 eb4/4 (e=4 f4) | ab4/8 ab4/4 ab4/4 ab4/8~ | !p ab4/8 ab4/4 eb4/8 (e=4 f4) | d4/4 c#4/4 d4/4 | c#4/4 d4/4 c4/4
+vc@63 | (bb2 eb2 eb2 ab2) ab2/4~ | ab2/2. | !p bb2/8. f2/16 f2/8. <d3,d2>/16 <d3,d2>/4~ | <d3,d2>/2. | !p <eb3,eb2>/8. c3/16 (c3 ab2) ab2/4~ | ab2/2. | !p <g3,g2>/8. c3/16 (c3 ab2) ab2/4~ | ab2/2 a=2/4 | b=2/2. | c3/8 r8 d3/8 r8 d3/8 r8 | r4 !p f3/4 b=2/4 | c3/8 d3/16t eb3/16t f3/16t g3/4 f3/4 | eb3/4 e=3/4 (f3 g3) | ab3:tr/2. | r4 !p eb3/2~ | eb3/2.~ | eb3/2. | eb3/2. | ab2/2.~ | ab2/2. | ab3/2 a=3/4 | bb3/2. | a=3/2. | bb3/2. | a=3/2~ a3/8 r8 | !p b=3/2. | bb3/2. | !p b=3/2. | bb3/2. | bb3/2.
+cb@64 | !p ab3/8 r8 r4 r4 | - | !p d3/8 r8 r4 r4 | - | ab3/8 r8 r4 r4 | - | - | - | - | !p g3/2.~ | g3/2. | c4/2.~ | c4/4 db4/4 d=4/4 | eb4/4~ eb4/8 r8 r4
+cb@83 | !p ab3/8 r8 r4 r4
+cb@94 | r4 r4 !f g4/4 | g3/2.
+vc@93 | g3/2. | g3/2. | !mf g3/2 a3/32 b3/32 c4/32 d4/32 e4/32 f4/32 g4/32 a4/32
+ob1@69 | !p (b=4 c5 c5 eb5) eb5/4~ | eb5/8 r8 r4 r4
+ob1@75 | !p T(c6 db6 c6 bb5 g5 c6 ab5 f5 g5) | T(c5 eb5 db5) c5/4~ T(c5 bb4 ab4) | g4/4 r4 r4 | - | - | r4 !p ab5/4 g=5/4 | gb5/4 f5/4~ T(f5 db5 g5) | f5/4. eb5/8 db5/8 eb5/8 | f5/4~ f5/8 r8 r4 | - | r4 !p eb5/4 e=5/4 | eb5/4 d5/4 c#5/4 | e=5/4. g5/16 e5/16 T(g5 bb5 e5) | - | - | e=5/4 eb5/4 d5/4 | f5/4 e=5/4 f5/4 | e=5/4 f5/4 e5/4 | f5/4 e5/4 f5/4 | e5/4 f5/4 e5/4 | !mf f5:tr/2.
+ob2@94 | r4 f5/4 e5/4 | !mf d5:tr/2.
+eh@93 | f#5/4 f=5/4 f#5/4 | f=5/4 f#5/4 f=5/4 | !mf d5/2.~
+fl1@87 | r4 !p T(g5 e=6 e=5 bb5 g6 g5) | - | - | - | - | - | a5:tr/4 a5:tr/4 a5:tr/4 | a5:tr/4 a5:tr/4 a5:tr/4 | !mf bb5:tr/2.
+fl2@93 | r4 r4 a5:tr/4 | a5:tr/4 a5:tr/4 a5:tr/4 | !mf bb5:tr/2.
+cl1 in B@67 | !p (a4 d5 d5 f5) f5/4~ | f5/8 r8 r4 r4 | - | - | - | - | r4 T(a5 b5 a5 g5 e5 a5) | T(f5 d5 e5) a4/4~ T(a4 b=4 c#5) | d5/4 r4 r4 | - | !p T(f5 a5 g5 f5 g5 f5 e=5 b5 e5) | T(eb5 c5 f5) d5/4~ T(d5 b4 e5) | d5/4. c5/8 b4/8 c5/8 | d5/2 eb5/4 | d5/4~ d5/4 b4/8 r8 | - | r4 !p g5/4 f#5/4 | f=5/4 e5/4 d#5/4 | f#5/4 f=5/4 f#5/4 | f=5/4 e5/4 d#5/4 | f#5/4. f5/16 a5/16 T(f5 a5 d#5) | - | !p g5/4 f#5/4 g5/4 | f#5/8 r8 r4 r4 | r4 f#5/4 g5/4 | f#5/4 g5/4 f5/4 | g5/4 f#5/4 g5/4 | f#5/4 g5/4 f5/4 | !mf g5:tr/2.
+cl2 in B@93 | c#5/4 c=5/4 c#5/4 | c=5/4 c#5/4 c=5/4 | !mf e5:tr/2.
+bn2@67 | !p (c4 g3 g3 c4) c4/4~ | c4/8 r8 r4 r4 | !p (g3 ab3 ab3 cb4) cb4/4~ | cb4/8 r8 r4 r4
+bn3@67 | !p (eb3 c3 c3 ab3) ab3/4~ | ab3/8 r8 r4 r4 | !p (g2 c3 c3 ab2) ab2/4~ | ab2/8 r8 r4 r4 | - | - | - | - | !p c3/2.~ | c3/4 db3/4 d=3/4 | eb3/4 r4 r4
+bn2@81 | r4 !p ab2/2~ | ab2/2.~ | ab2/4 ab3/4 a=3/4 | bb3/4~ bb3/8 r8 r4 | - | - | - | r4 !p b=3/2 | bb3/2~ bb3/8 r8 | r4 !p b=3/2 | bb3/2.~ | bb3/2~ bb3/8 r8 | d4/4 c#4/4 d4/4 | c#4/4 d4/4 c4/4 | !mf d4/2.
+bn1@93 | f4/4 e4/4 f4/4 | e4/4 f4/4 e4/4 | !mf f4/2.
+bn3@93 | g3/2.~ | g3/2. | !mf g2/2.
+tp1 in F@95 | !mf f4/2.~
+hn2 in F@93 | d4/2.~ | d4/2. | !mf f4/2.~
+hn1 in F@95 | !mf c5/2.
+hn3 in F@95 | !mf a4/2.
+hn4 in F@95 | !mf d4/2.
+vn1@93 | T(f5 a5 b=4 e5 a5 bb4 f5 a5 b=4) | T(e5 a5 bb4 f5 a5 b=4 e5 a5 bb4) | !mf T(bb5 a5 g5 f5 e5 d5) c5/16 e5/16 g5/16 b5/16
+vn2@93 | T(b=4 d4 f4 bb4 c#4 e4 b=4 d4 f4) | T(bb4 c#4 e4 b=4 d4 f4) bb4/8t c4/8t e4/32t g4/32t b4/16t | !mf T(f5 e5 d5 c5 bb4 a4) g4/16 b4/16 d5/16 f5/16
+va@93 | T(d4 b=4 d4 c#4 bb4 c4 d4 b=4 d4) | T(c#4 bb4 c4 d4 b=4 d4) c#4/8t bb4/8t g4/16t e4/16t | !mf T(d5 c=5 bb4 a4 g4 f4) e4/16 g4/16 b4/16 d5/16
