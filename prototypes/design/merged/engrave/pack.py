@@ -16,6 +16,7 @@ for st in mei.iter(M + 'staff'):
 for e in mei.iter():
     if e.get(ID) and e.get(ID) not in staff:
         if e.get('startid'): staff[e.get(ID)] = staff[e.get('startid')[1:]]
+        elif e.tag == M + 'arpeg' and e.get('plist'): staff[e.get(ID)] = staff[e.get('plist').split()[0][1:]]
         elif (e.get('staff') or '').isdigit(): staff[e.get(ID)] = int(e.get('staff')) - 1
 at = {i: ev['qstamp'] for ev in tm for i in ev.get('on', [])}
 N = len(SC['lines']); G = {}; glyphs = []; paths = {p.get('id').split('-')[0]: p.get('d') for p in svg.iter(S + 'path') if p.get('id')}
@@ -27,6 +28,7 @@ L = [dict(h={}, g=[], l=[], b=[], s=[], p=[], d=[], t=[]) for _ in range(N)]; to
 tempo = {t[1] for t in SC['tempo'] if t[1]}
 STEP = 'cdefgab'; pitch = {n.get(ID): int(n.get('oct')) * 7 + STEP.index(n.get('pname')) for n in mei.iter(M + 'note')}
 high = {n.get(ID): int(n.get('oct.ges')) * 7 + STEP.index(n.get('pname')) for n in mei.iter(M + 'note') if n.get('oct.ges')}  # under an 8va line: as it sounds
+rolled = {k.get(ID) for a in mei.iter(M + 'arpeg') for p in (a.get('plist') or a.get('startid') or '').split() for e in mei.iter(M + 'chord', M + 'note') if e.get(ID) == p[1:] for k in e.iter(M + 'note')}
 ms = [g for g in svg.iter(S + 'g') if cls(g) == 'measure']
 for g in ms[0]:
     if cls(g) == 'staff': top[staff[g.get('id')]] = min(nums(p.get('d'))[1] for p in g.findall(S + 'path'))
@@ -38,6 +40,8 @@ def draw(e, i, note=None, kind=''):
     if c == 'verse': return  # sung words: the viewer draws those itself
     if c in ('clef', 'keySig', 'meterSig') : kind = c
     if c == 'note': note = e.get('id')
+    if c == 'arpeg':  # the wavy line of a rolled chord: Verovio lays it flat and turns it, we draw it upright
+        a = [nums(u.get('transform'))[:2] for u in e.iter(S + 'use')]; x, y = a[0]; end = y - (a[-1][0] - x) - 142; n = max(2, round((y - end) / 71)); o['p'].append([r(v) for k in range(n + 1) for v in (x + (-32 if k % 2 else 32) - 40, y + (end - y) * k / n - y0)]); return
     if e.tag == S + 'use':
         x, y = nums(e.get('transform'))[:2]; v = [gl(e), r(x), r(y - y0)]
         if cls(e.getparent()) == 'notehead': heads.append((i, note, v))
@@ -70,14 +74,15 @@ for m in ms:
 start = [b[4] for b in SC['bars']]; miss = 0; X = {}
 for i, l in enumerate(SC['lines']):
     pool = {}
-    for j, n in enumerate(l['n']): pool.setdefault((round((start[n[0] - 1] + n[1]) * 24), n[4]), []).append(j)
+    for j, n in enumerate(l['n']): pool.setdefault((round((start[n[0] - 1] + n[1]) * 48), n[4]), []).append(j)
     h = [None] * len(l['n'])
     for k, nid, v in heads:
         if k != i: continue
-        t = round(at.get(nid, -9) * 24); js = next((pool[t + d, pitch[nid]] for d in (0, 1, -1) if pool.get((t + d, pitch[nid]))), None)
-        if not js and nid in high: js = next((pool[t + d, high[nid]] for d in (0, 1, -1) if pool.get((t + d, high[nid]))), None)
+        t = round(at.get(nid, -9) * 48); near = lambda st, ds: next((pool[t + d, st] for d in ds if pool.get((t + d, st))), None)
+        js = nid in high and near(high[nid], (0, 1, -1, 2, -2)) or near(pitch[nid], (0, 1, -1, 2, -2))
+        if not js and nid in rolled: js = near(pitch[nid], range(0, -18, -1))  # Verovio staggers the notes of a rolled chord
         if not js:  # a tremolo between two notes: the second is printed halfway along
-            js = next((a for (q, st), a in pool.items() if a and st == pitch[nid] and l['n'][a[0]][7] & 8 and q <= t < q + l['n'][a[0]][2] * 24), None)
+            js = next((a for (q, st), a in pool.items() if a and st == pitch[nid] and l['n'][a[0]][7] & 8 and q <= t < q + l['n'][a[0]][2] * 48), None)
             if js: h[js.pop(0)] = v; continue
         if not js: miss += 1; L[i]['g'].append(v); continue
         j = js.pop(0); h[j] = v; q = start[l['n'][j][0] - 1] + l['n'][j][1]; X[round(q, 3)] = min(X.get(round(q, 3), 1e9), v[1])

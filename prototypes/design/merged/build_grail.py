@@ -1,10 +1,11 @@
-"""The Grail scene of Act I, bars 1-40, for the viewer: python3 build_grail.py parsifal-grail-voices.json parsifal-grail-whole.musicxml OUT_DIR
+"""The Grail scene of Act I, bars 1-70, for the viewer: python3 build_grail.py parsifal-grail-voices.json parsifal-grail-whole.musicxml OUT_DIR
 Writes grail-data.js here; OUT_DIR/score.js is the note file engrave/pack.py matches against, OUT_DIR/score.musicxml the file to engrave."""
 import json, sys, pathlib
 from lxml import etree as E
 d = json.load(open(sys.argv[1])); X = E.parse(sys.argv[2]); O = pathlib.Path(sys.argv[3]); here = pathlib.Path(__file__).parent; O.mkdir(exist_ok=True)
 dia = lambda p: int(p[-1]) * 7 + 'CDEFGAB'.index(p[0]); r = lambda x: round(x, 3)
-VOW = {'Oh,': 'o', 'hei': 'aI', 'li': 'I', 'Won': 'O', 'ne,': '@', 'wie': 'i', 'hell': 'E', 'grüsst': 'y', 'uns': 'U', 'heu': 'OI', 'te': '@', 'der': 'e', 'Herr!': 'E', 'Neh': 'e', 'neh': 'e', 'met': 'E', 'hin': 'I', 'mei': 'aI', 'nen': '@', 'Leib,': 'aI', 'mein': 'aI', "mein'": 'aI', 'Blut': 'u', 'Blut,': 'u', 'um': 'U', "uns'": 'U', 'rer': '@', 'Lie': 'i', 'be': '@', 'Wil': 'I', 'len!': '@', 'auf': 'aU', 'dass': 'a', 'ihr': 'i', 'ge': '@', 'denkt!': 'E'}
+VOW = {'Oh,': 'o', 'hei': 'aI', 'li': 'I', 'Won': 'O', 'ne,': '@', 'wie': 'i', 'hell': 'E', 'grüsst': 'y', 'uns': 'U', 'heu': 'OI', 'te': '@', 'der': 'e', 'Herr!': 'E', 'Neh': 'e', 'neh': 'e', 'met': 'E', 'hin': 'I', 'mei': 'aI', 'nen': '@', 'Leib,': 'aI', 'mein': 'aI', "mein'": 'aI', 'Blut': 'u', 'Blut,': 'u', 'um': 'U', "uns'": 'U', 'rer': '@', 'Lie': 'i', 'be': '@', 'Wil': 'I', 'len!': '@', 'auf': 'aU', 'dass': 'a', 'ihr': 'i', 'ge': '@', 'denkt!': 'E',
+       'Wein': 'aI', 'und': 'U', 'Brod': 'o', 'des': 'E', 'letz': 'E', 'ten': '@', 'Mah': 'a', 'les': '@', 'les,': '@', 'wan': 'a', "delt'": '@', 'einst': 'aI', 'Herr': 'E', 'Gra': 'a', 'durch': 'U', 'Mit': 'I', "leid's": 'aI', 'bes': '@', 'macht,': 'a', 'in': 'I', 'das': 'a', 'er': 'e', 'ver': '@', 'goss,': 'O', 'den': 'e', 'dar': 'a', "bracht'.": 'a'}
 bars = sorted(d['bars'], key=lambda b: b['bar']); assert [b['bar'] for b in bars] == list(range(1, len(bars) + 1))
 S = 0; B = []
 for b in bars: B.append([*b['time'], b['keyFifths'], b['quarterBpm'], S]); S += b['time'][0]
@@ -50,7 +51,7 @@ for n in piano:
         print('tie without a start', n['id'])
     held[k] = n
 voices = [l for l in d['lines'] if l['kind'] == 'voice']
-order = [(l['id'], {'boyS': 'Boy sopranos', 'boyA': 'Boy altos', 'ten1': 'Tenors'}.get(l['id'], l['name']), l['notes'], (i, 1), STM.index(l['passage'])) for i, l in enumerate(voices)]
+order = [(l['id'], {'boyS': 'Boy sopranos', 'boyA': 'Boy altos', 'boyU': 'All the boys', 'ten1': 'Tenors'}.get(l['id'], l['name']), l['notes'], (i, 1), STM.index(l['passage'])) for i, l in enumerate(voices)]
 order += [(i, nm, [n for n in piano if n['staff'] == s], (len(voices), s), None) for i, nm, s in (('pianoR', 'Piano, right', 1), ('pianoL', 'Piano, left', 2))]
 lines = []
 for id_, name, src, key, st in order:
