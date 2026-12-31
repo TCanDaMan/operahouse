@@ -1,12 +1,13 @@
 #!/bin/bash
 # Takes the newest typed scenes and makes the acts again: refresh.sh WORK_DIR VEROVIO_DIR
 # VEROVIO_DIR holds ../../merged/engrave/engrave.cjs with Verovio installed beside it. Needs the singers' branch. Result: WORK_DIR/out/act1, act2, act3
+READY="act3-p229"  # full orchestras that have had their second reading; the others stay on piano until they are added here
 set -e; here=$(cd "$(dirname "$0")" && pwd); W=$1; V=$2; mkdir -p "$W/e"; cd "$here"; git fetch -q origin claude/project-thread-a82u3a; rm -rf "$W/sm"; mkdir -p "$W/sm"
 git -C "$(git rev-parse --show-toplevel)" archive FETCH_HEAD prototypes/study-mode | tar -x -C "$W/sm" --strip-components=2
 for s in $(python3 -c "import json;print(*[f for a in (1,2,3) for s in json.load(open(f'act{a}.json'))['scenes'] for f in s['from'] if f.startswith('act')])"); do
  [ -f "$W/sm/score/voices/$s.txt" ] && [ -f "$W/sm/data/parsifal-$s.json" ] || { echo "not typed yet: $s"; continue; }
  mkdir -p "$W/sm/musicxml" "$W/sm/midi/stretches"; (cd "$W/sm" && python3 build_stretch.py "$s"); x=$W/sm/musicxml/parsifal-$s.musicxml
- o=; if [ -f "$W/sm/score/orchestra/$s.txt" ]; then o=$W/o/$s; rm -rf "$o"; mkdir -p "$o"; python3 orchestra.py "$W/sm" "$s" "$o"; x=$o/joined.musicxml; fi  # the full orchestra, where it has been entered
+ o=; if [ -f "$W/sm/score/orchestra/$s.txt" ] && [[ " $READY " == *" $s "* ]]; then o=$W/o/$s; rm -rf "$o"; mkdir -p "$o"; python3 orchestra.py "$W/sm" "$s" "$o"; x=$o/joined.musicxml; fi  # the full orchestra, where it has been entered
  sum=$(md5sum < "$x"); if [ "$(cat "$W/e/$s/sum" 2>/dev/null)" != "$sum" ]; then rm -rf "$W/e/$s"; mkdir -p "$W/e/$s"; (cd "$V" && node engrave.cjs "$x" "$W/e/$s" 2> "$W/e/$s/log"); echo "$sum" > "$W/e/$s/sum"; fi
  rm -f "$W/e/$s/orch.json"; [ -z "$o" ] || cp "$o/orch.json" "$W/e/$s/"
 done
