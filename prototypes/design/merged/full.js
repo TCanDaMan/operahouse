@@ -164,18 +164,61 @@ function tAt(e){
  const w=layout.rows.find(v=>y<v.bottom+4)||layout.rows.at(-1);let a=w.t0,b=w.t1;for(let i=0;i<22;i++){const m=(a+b)/2;xOf(w.s,w.xs,m)<x?a=m:b=m}return a
 }
 function touch(){
- const el=$('fstaff');let down=false,last='';const hit=e=>{const t=tAt(e)+.03,ns=lines().map(id=>[byId[id],byId[id].s.findLast(n=>n.at<=t&&n.at+n[8]>t)]).filter(v=>v[1]),k=ns.map(v=>v[0].id+v[1].i).join();if(!k||k===last)return;last=k;const d=wake();ns.forEach(([l,n])=>voice(l.id,n[3],ctx.currentTime+.02,.5,d,.8));lightUp(ns.map(([l,n])=>l.id+':'+n.i))}
+ const el=$('fstaff');let down=false,last='';const hit=e=>{const t=tAt(e)+.03,ns=lines().map(id=>[byId[id],byId[id].s.findLast(n=>n.at<=t&&n.at+n[8]>t)]).filter(v=>v[1]),k=ns.map(v=>v[0].id+v[1].i).join();if(!k||k===last)return;last=k;if(!rec)wake();ns.forEach(([l,n])=>pluck(l.id,n[3]));lightUp(ns.map(([l,n])=>l.id+':'+n.i))}
  el.onpointerdown=e=>{if(on)stop();down=true;last='';pos=Math.max(0,tAt(e));sweepF();hit(e)};el.onpointermove=e=>{if(down){pos=Math.max(0,tAt(e));sweepF();hit(e)}};el.onpointerup=el.onpointerleave=el.onpointercancel=()=>{down=false;bits()}
 }
 const lightUp=ids=>{const s=new Set(ids);document.querySelectorAll('#fstaff [data-f]').forEach(n=>n.classList.toggle('sounding',s.has(n.dataset.f)))}
 
-/* ---------- sound */
+/* ---------- sound: recorded instruments (sound/, made by build_site.py); the simple synth below is the stand-in when they are missing */
+let actx,rec=null,getting=null,noRec=false,loading='',tok=0
+const hear=()=>{const m=lines();return mix===0?LN.map(l=>l.id):mix===1?m:LN.map(l=>l.id).filter(id=>!m.includes(id))}
+function studyData(){
+ const MK=[[4,'^'],[8,'trem'],[16,'tr'],[32,'pizz']]
+ return{bars:B.map((b,i)=>({bar:i+1,time:[barLen(i),4],start:b[4],quarterBpm:b[3]})),
+  lines:LN.map(l=>({id:l.id,notes:l.n.map(n=>({bar:n[0],beat:n[1],midi:n[3],sounds:n[8],dyn:n[9],dynEnd:n[10]??n[9],tied:!!(n[7]&2),marks:MK.filter(m=>n[7]&m[0]).map(m=>m[1])}))}))}
+}
+// Call from a tap, so that the browser lets the sound out.
+function recorded(){
+ actx??=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'});actx.resume()
+ return getting??=import('./sound/sound.js').then(m=>{
+  rec=new m.StudySound(studyData(),'sound/samples/',actx);rec.voicing=m.VOICES
+  rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));const b=barAt(pos);if(b<win[0]||b>win[1])page(b);sweepF()}
+  rec.onEnd=()=>{stop();pos=0;page(0);bits()}
+  return rec
+ }).catch(e=>{getting=null;throw e})
+}
+let floor=0
+function start(){
+ halt();const my=++tok;on=true;floor=pos;loading='Loading';bits()
+ recorded().then(async r=>{
+  r.sound=piano?'piano':'orchestra'
+  await r.load((a,b)=>{if(my===tok){loading=`Loading ${Math.round(a/b*100)}%`;bits()}})
+  if(my!==tok)return
+  if(!r.orch.has(piano?'piano':'violins'))throw Error('no samples')
+  const i=barAt(pos);await r.play(i+1,B.length,{lines:hear(),speed:slow?.65:1,from:{bar:i+1,beat:pos-B[i][4]}})
+  if(my!==tok){if(!on)r.halt();return}
+  loading='';noRec=false;said();bits()
+ }).catch(e=>{if(my!==tok)return;console.warn('recorded instruments unavailable',e);loading='';on=false;noRec=true;said();synth()})
+}
+const credit=()=>noRec?'The recorded instruments did not load, so these are simple stand-in sounds. Press play to try again.':'Orchestra: Versilian Studios Chamber Orchestra 2. The oboe stands in for the English horn, the bassoon for the contrabassoon. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.'
+const said=()=>{const c=$('fcred');if(c)c.innerHTML=credit()}
+/** Sound a touched note with the recorded instrument once it is here; the synth answers until then. */
+function pluck(id,m){
+ const want=piano?'piano':rec?.voicing[id][0]
+ if(rec?.orch.has(want)){
+  const o={instrument:want,midi:m,at:actx.currentTime+.01,duration:piano?1.2:.6,velocity:.6}
+  if(piano)o.out=rec.keys??=rec.orch.bus({gain:1,reverb:.16});else{if(!rec.on.has(id))rec.setLines(LN.map(l=>l.id));o.out=rec.bus(id).input}
+  rec.orch.note(o);return
+ }
+ recorded().then(r=>r.orch.load([piano?'piano':r.voicing[id][0]])).catch(()=>{})
+ const d=session||wake();voice(id,m,ctx.currentTime+.02,.5,d,.8)
+}
 const VO={fl:{h:[0,1,.28,.08,.03],lp:4200,g:.17,det:[0],a:.09},ob:{h:[0,.5,.75,1,.6,.4,.2,.1],lp:3300,g:.11,det:[0],a:.07},eh:{h:[0,.7,1,.8,.4,.25,.1],lp:2300,g:.12,det:[0],a:.08},hn:{h:[0,1,.7,.4,.2,.1,.05],lp:1100,g:.17,det:[-2,2],a:.11},tp:{h:[0,.7,1,.9,.7,.5,.35,.2,.1],lp:2600,g:.11,det:[-2,2],a:.07},tb:{h:[0,.8,1,.8,.6,.35,.2,.1],lp:1300,g:.15,det:[-3,3],a:.1},tu:{h:[0,1,.6,.3,.12],lp:700,g:.24,det:[0],a:.12},timp:{h:[0,1,.35,.2,.08],lp:420,g:.3,det:[-4,4],a:.03}}
 function voice(id,m,t,d,dest,v){
  if(piano)return note('piano',m,t,Math.max(.25,d),dest,v*.9)
  const k=id.replace(/\d/,'');if(!V[k])V[k]=VO[k]||(k==='cbn'?V.bn:k==='cb'?V.vc:k==='va'?V.vn:V.br);note(k,m,t,d,dest,v)
 }
-function start(){
+function synth(){
  halt();const dest=wake(),mine=new Set(lines()),rate=slow?.65:1
  const ls=LN.filter(l=>mix===0||mix===1===mine.has(l.id));queue=ls.flatMap(l=>l.s.filter(n=>n.at+n[8]>pos+.01).map(n=>[Math.max(n.at,pos),l,n])).sort((a,b)=>a[0]-b[0])
  if(piano){const seen=new Set();queue=queue.filter(([t,,n])=>{const k=t.toFixed(2)+n[3];return !seen.has(k)&&seen.add(k)})}
@@ -191,7 +234,7 @@ function start(){
  }
  tick();bits()
 }
-function stop(){const was=on;on=false;cancelAnimationFrame(raf);if(was){halt();bits()}}
+function stop(){const was=on;on=false;tok++;loading='';rec?.halt();cancelAnimationFrame(raf);if(was){halt();bits()}}
 function seek(t){const w=on;if(w)stop();pos=Math.max(0,Math.min(T-.01,t));const b=barAt(pos);if(b<win[0]||b>win[1])page(b);sweepF();bits();if(w)start()}
 function page(b){win=[Math.max(0,b),0];draw()}
 
@@ -208,7 +251,7 @@ function sweepF(){
 }
 function bits(){
  const t=$('fplay');if(t){t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')}
- const p=$('fbar');if(p)p.textContent='Bar '+(barAt(pos)+1);lastBar=barAt(pos)
+ const p=$('fbar');if(p)p.textContent=loading||'Bar '+(barAt(pos)+1);lastBar=barAt(pos)
 }
 function parts(){const s=SEC.find(s=>sel.has(s.id));return sel.size===1&&s.lines.length>1?tabs(['All',...s.lines.map((_,i)=>s.id==='tb'&&i===2?'Bass':String(i+1))],one,'fone','Which player'):''}
 function nextIn(){const ls=lines();let t=Infinity;for(const id of ls){const l=byId[id];if(l.s.some(n=>n.at<=pos+.01&&n.at+n[8]>pos+.01))return null;const n=l.s.find(n=>n.at>pos);if(n)t=Math.min(t,n.at)}return t===Infinity?null:t}
@@ -220,24 +263,26 @@ function html(){
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
  <div class="fmix">${tabs(['Everyone','Just mine','Without mine'],mix,'fmix','Who to hear')}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button><button class="pill line" data-do="fnext">Next entrance</button></div>
  <div class="pit" role="group" aria-label="The orchestra. Choose whose part to see.">${ROWS.map(([a,b])=>`<div>${SEC.slice(a,b).map(s=>`<button data-do="fsec:${s.id}" aria-pressed="${sel.has(s.id)}" style="--c:${COL[s.f]}"><i>${'<b></b>'.repeat(s.lines.length)}</i>${s.name}</button>`).join('')}</div>`).join('')}</div>
- <p class="hint">Seats light up as they play. Tap one to see that part, or <button class="link" data-do="fmulti" aria-pressed="${multi}">${multi?'go back to one at a time':'compare several'}</button>.</p></div>`
+ <p class="hint">Seats light up as they play. Tap one to see that part, or <button class="link" data-do="fmulti" aria-pressed="${multi}">${multi?'go back to one at a time':'compare several'}</button>.</p><p class="fcred" id="fcred">${credit()}</p></div>`
 }
 let multi=false
 function after(){if(view==='full'){bits();draw();touch()}wire()}
 function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}view='full';pos=B[bar-1][4];win=[bar-1,0];render();scrollTo(0,0);$('app').focus({preventScroll:true})}
 function act(cmd,arg){
- const i=+arg,redo=()=>{const y=scrollY;render();scrollTo(0,y);document.querySelector(`[data-do="${cmd}${arg===undefined?'':':'+arg}"]`)?.focus({preventScroll:true})},again=f=>{const w=on;if(w)stop();f();redo();if(w)start()}
+ const i=+arg,redo=()=>{const y=scrollY;render();scrollTo(0,y);document.querySelector(`[data-do="${cmd}${arg===undefined?'':':'+arg}"]`)?.focus({preventScroll:true})},again=f=>{const w=on;if(w)stop();f();redo();if(w)start()},
+  // with recorded sound these change while the music keeps going
+  live=f=>{if(!on||!rec?.playing)return again(f);f();redo();rec.setLines(hear());const v=slow?.65:1;if(v!==rec.speed)rec.setSpeed(v)}
  switch(cmd){
   case 'full':open(i||1);break
   case 'fsit':open(1,arg);break
   case 'fplay':on?stop():start();break
   case 'fpage':{const n=win[1]-win[0]+1;if(i>0)seek(B[Math.min(B.length-1,win[1]+1)][4]);else{const w=on;if(w)stop();page(Math.max(0,win[0]-n));pos=B[win[0]][4];sweepF();bits();if(w)start()}break}
-  case 'fslow':again(()=>slow=!slow);break
-  case 'fmix':again(()=>mix=i);break
+  case 'fslow':live(()=>slow=!slow);break
+  case 'fmix':live(()=>mix=i);break
   case 'fpiano':again(()=>piano=!piano);break
-  case 'fone':again(()=>one=i);break
+  case 'fone':live(()=>one=i);break
   case 'fmulti':multi=!multi;if(!multi)sel=new Set([[...sel][0]]);redo();break
-  case 'fsec':again(()=>{one=0;if(multi){if(sel.has(arg)&&sel.size>1)sel.delete(arg);else sel.add(arg)}else sel=new Set([arg])});break
+  case 'fsec':live(()=>{one=0;if(multi){if(sel.has(arg)&&sel.size>1)sel.delete(arg);else sel.add(arg)}else sel=new Set([arg])});break
   case 'fnext':{const t=nextIn();let q=t;if(q===null){q=Infinity;for(const id of lines()){const l=byId[id];let end=pos;for(const n of l.s)if(n.at>end+1.9){q=Math.min(q,n.at);break}else if(n.at+n[8]>end)end=n.at+n[8]}}if(q<T)seek(B[barAt(q)][4]);break}
   default:return false}
  return true
