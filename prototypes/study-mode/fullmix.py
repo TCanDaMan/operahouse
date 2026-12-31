@@ -1,7 +1,7 @@
 """The whole prelude from the separately exported lines.  python3 fullmix.py <lines dir> <brass trial dir> <strings and winds dir> out.mp3 [folder for one file per line]
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
-import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z
+import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K
 from multiprocessing import Pool
 from mix import SR, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
@@ -45,6 +45,8 @@ def part(a):
     p,ld,bd,td,out=a; n=int(END*SR); y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p)); k=fam(p)
     if k in PIECE['ride']:
         b,g=np.array(PIECE['ride'][k],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
+    g=K.gain(p)
+    if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,117)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
     y=(y+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','96k',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)

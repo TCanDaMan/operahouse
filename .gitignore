@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .firecrawl/
 prototypes/study-mode/soundboard/clips/
+prototypes/study-mode/hornboard/clips/

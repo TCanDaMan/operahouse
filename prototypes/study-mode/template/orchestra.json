@@ -49,6 +49,15 @@
    "level": -1.5
   }
  },
+ "carry": {
+  "about": "horns carry over the strings, also at the same marking (Tyler, 2026-12-31); carry.py. lift: [marking 0 to 1, dB]; without_strings: the share of the lift where no strings play",
+  "lift": {
+   "hn": [[0.2, 6], [0.36, 9], [0.6, 7], [0.76, 4.5], [0.92, 2.5]]
+  },
+  "unison": -3,
+  "tremolo": -5,
+  "without_strings": 0.4
+ },
  "families": {
   "fl": {
    "name": "Flutes",

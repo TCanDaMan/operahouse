@@ -9,14 +9,19 @@ export const VOICES = {
   ob1: ['oboe', .1, .5], ob2: ['oboe', .15, .45], ob3: ['oboe', .2, .45], eh: ['oboe', .25, .55], // English horn: oboe stands in
   cl1: ['clarinet', -.2, .6], cl2: ['clarinet', -.15, .55], cl3: ['clarinet', -.1, .55],
   bn1: ['bassoon', .15, .55], bn2: ['bassoon', .2, .5], bn3: ['bassoon', .25, .5], cbn: ['bassoon', .3, .55],
-  hn1: ['horn', -.45, .6], hn2: ['horn', -.4, .55], hn3: ['horn', -.35, .55], hn4: ['horn', -.3, .55],
+  hn1: ['horn', -.45, 1.05], hn2: ['horn', -.4, .98], hn3: ['horn', -.35, 1.05], hn4: ['horn', -.3, .98], // 5 dB over where they were
   tp1: ['trumpet', .3, .55], tp2: ['trumpet', .35, .45], tp3: ['trumpet', .4, .45],
   tb1: ['trombone', .4, .5], tb2: ['trombone', .45, .5], tb3: ['trombone', .5, .55], tu: ['tuba', .55, .6],
   timp: ['timpani', 0, .6],
-  vn1: ['violins', -.6, .95], vn2: ['violins', -.3, .85], va: ['violas', .2, .9], vc: ['celli', .45, .95], cb: ['basses', .65, .9],
+  vn1: ['violins', -.6, .76], vn2: ['violins', -.3, .68], va: ['violas', .2, .72], vc: ['celli', .45, .76], cb: ['basses', .65, .72], // 2 dB under where they were
 };
 const SPECIAL = { tr: { timpani: 'timpaniRoll' }, pizz: { celli: 'celliPizz', basses: 'celliPizz', violins: 'violinsPizz' } };
 const loud = d => .28 + .64 * d; // marked level (0..1) to sampler velocity
+// Horns carry over the strings, also at the same marking (Tyler, 2026-12-31): on top of the level above, dB added to a soft horn,
+// and taken from a string player who has the very same notes as a horn.
+const HORN = [[.36, 1], [.76, 0]], UNISON = -1.5;
+const lift = d => { let k = 0; while (k < HORN.length - 2 && d > HORN[k + 1][0]) k++; const [a, b] = HORN[k], [c, e] = HORN[k + 1]; return b + (e - b) * Math.max(0, Math.min(1, (d - a) / (c - a))); };
+const isHorn = l => /^hn\d/.test(l), isString = l => /^(vn|va|vc|cb)/.test(l);
 
 export class StudySound {
   /** data: the parsed note file. base: folder of the samples. ctx: only for offline rendering. */
@@ -46,8 +51,8 @@ export class StudySound {
     if (this.buses[k]) return this.buses[k];
     const v = VOICES[line], b = this.orch.bus({ gain: 1.6 * v[2] * this.level(line), reverb: .34, pan: v[1] }); let input = b.input;
     if (trem) { // bowed tremolo: a fast, slightly uneven flutter in level
-      const g = this.ctx.createGain(); g.gain.value = .72; g.connect(b.input); input = g;
-      for (const [f, d] of [[11.3 + Math.random(), .22], [7.1 + Math.random(), .08]]) { const o = this.ctx.createOscillator(), a = this.ctx.createGain(); o.frequency.value = f; a.gain.value = d; o.connect(a).connect(g.gain); o.start(); }
+      const g = this.ctx.createGain(); g.gain.value = .55; g.connect(b.input); input = g;
+      for (const [f, d] of [[11.3 + Math.random(), .17], [7.1 + Math.random(), .06]]) { const o = this.ctx.createOscillator(), a = this.ctx.createGain(); o.frequency.value = f; a.gain.value = d; o.connect(a).connect(g.gain); o.start(); }
     }
     return this.buses[k] = { b, input, line };
   }
@@ -113,8 +118,14 @@ export class StudySound {
     }
     instrument = VOICES[n.line][0]; const trem = n.marks.includes('trem');
     for (const m of n.marks) instrument = SPECIAL[m]?.[instrument] || instrument;
-    out = this.bus(n.line, trem);
-    const x = this.orch.note({ instrument, midi, at, duration: Math.max(.09, len), velocity: Math.min(1, v + (n.marks.includes('^') ? .06 : 0)), velocityEnd: w, out: out.input }); if (x) this.voices.push(x);
+    out = this.bus(n.line, trem); const db = isHorn(n.line) ? null : isString(n.line) && this.withHorn(n) ? UNISON : 0;
+    const at2 = (x, d) => x * 10 ** ((db ?? lift(d)) / 40); // a sampler velocity counts twice in dB
+    const x = this.orch.note({ instrument, midi, at, duration: Math.max(.09, len), velocity: at2(Math.min(1, v + (n.marks.includes('^') ? .06 : 0)), n.v + (n.w - n.v) * f), velocityEnd: at2(w, n.w), out: out.input }); if (x) this.voices.push(x);
+  }
+  /** Does a horn that is heard play the same pitch for most of this note? */
+  withHorn(n) {
+    for (let i = Math.max(0, this.i - 200), m; (m = this.notes[i]) && m.a < n.z; i++) if (m.midi === n.midi && isHorn(m.line) && this.level(m.line) && Math.min(m.z, n.z) - Math.max(m.a, n.a) > (n.z - n.a) / 2) return true;
+    return false;
   }
   frame() { if (!this.playing) return; const p = this.pos(); this.onPosition?.({ ...this.at(p), sec: p }); this.raf = requestAnimationFrame(() => this.frame()); }
 }
