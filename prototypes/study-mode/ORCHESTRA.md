@@ -202,6 +202,8 @@ Second reading of act2-p147, all 125 bars, by another thread (2026-12-31, 37 ima
 
 Rehearsal numbers: 269 at bar 7; 270 at 23; 271 at 34; 272 at 43; 273 at 56; 274 at 67; 275 not noted; 276 at 92; 277 at 105; 278 at 128; 279 at 141; 280 at 150; 281 at 165; 282 at 172; 283 at 183.
 
+Second reading of act3-p240, all 191 bars, by another thread (2026-12-31, about 60 images): 0 wrong notes, 2 missing ties entered: bar 46 (trombone 2, C flat) and bar 166 (violins 2, last B flat into bar 167). Looked at enlarged and kept as typed: 13 beat 4 (horn 4, sounding E), 80 (cellos and basses, last note B natural), 104 beat 3.5 (G sharp), 134 (basses), 171 (bassoons), 187 (the flutes' last two notes are both printed B flat, a misprint: the oboes, clarinets and bassoons beside them have B, B flat). Slurs, wedges and words not second-read.
+
 
 ## Pages of act3-p251 (vol. 3, image = bars)
 
