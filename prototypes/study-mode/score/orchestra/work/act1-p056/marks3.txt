@@ -1,0 +1,80 @@
+# crescendo and diminuendo printed as words
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 tb1 tu vn1 vc | 53:4 dim.
+words tb2 tb3 | 53:3 dim.
+words bn2 bn3 vn2 va | 54:1 dim.
+words timp | 55:3 dim.
+words vn2 | 59:3 poco cresc.
+words va vc cb | 59:4 cresc.
+words vn1 | 60:1 cresc.
+words vn2 | 61:3 più cresc.
+words timp | 65:4 cresc.
+words timp | 66:2 dim.
+words fl1 fl2 fl3 cl3 vc cb | 69:4 dim.
+words ob3 tp1 tp2 | 69:3 dim.
+words ob1 ob2 eh cl1 cl2 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn tb1 tb2 tb3 tu vn1 vn2 va | 70:1 dim.
+words stb1 stb2 | 71:3 dim.
+words drum | 71:1 dim.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 | 73:2 cresc.
+words bcl bn3 cbn vc cb | 73:4 cresc.
+words vn2 va | 74:2 cresc.
+words vn1 | 75:2 cresc.
+words tp2 tb1 tb2 | 75:4 cresc.
+words tp1 tb3 | 76:2 cresc.
+words tp3 tu | 76:3 cresc.
+words timp | 76:3 cresc.
+words fl1 fl2 fl3 ob1 ob2 vn1 | 77:4.5 dim.
+words ob3 eh cl1 cl2 cl3 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn tp1 tp2 tp3 tb1 tb2 tb3 tu vn2 vc cb | 77:4 dim.
+words drum | 79:1 dim.
+words stp stb1 stb2 | 80:1 dim.
+words vc cb | 88:2 poco cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn tp1 tp2 tp3 tb1 tb2 tb3 tu | 89:3 cresc.
+words vn1 vn2 va | 89:2 cresc.
+words tb1 tb2 tb3 tu | 92:1 dim.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 vn1 vn2 va | 93:1 dim.
+words timp2 | 93:4 dim.
+words timp1 | 94:2 dim.
+words bcl | 93:2 dim.
+words hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn | 93:1 dim.
+words tp1 tp2 tp3 | 92:1 dim.
+words vc cb | 93:4 dim.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn | 110:4 poco cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn | 115:1 cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn | 119:1 cresc.
+words timp2 | 116:3 cresc.
+words timp1 | 120:3 cresc.
+words ob1 ob2 ob3 eh cl1 cl2 cl3 bcl hn1 hn2 | 121:1 dim.
+words hn3 hn4 bn1 tp3 tb2 tu vn1 vn2 va vc cb | 122:3 dim.
+words tp1 tb1 | 122:1 dim.
+words fl1 fl2 ob1 ob2 ob3 eh cl1 cl2 | 124:3 cresc.
+words fl3 cl3 hn1 hn2 | 125:4 cresc.
+words bcl hn3 hn4 bn1 bn2 bn3 | 125:1 cresc.
+words vn1 vn2 | 123:4 cresc.
+words va | 123:3 cresc.
+words vc cb | 123:4.5 cresc.
+words fl1 fl2 fl3 ob1 ob2 ob3 eh cl1 cl2 cl3 bcl hn1 hn2 hn3 hn4 bn1 bn2 bn3 cbn tp1 tp2 tp3 tb1 tb2 tb3 tu timp1 vn1 | 134:1 dim.
+words vn1 vn2 va | 139:4.5 poco cresc.
+words vc cb | 140:2 cresc.
+words bn1 | 140:3.5 poco cresc.
+words bn2 bn3 | 141:1.5 cresc.
+words ob1 ob2 ob3 cl1 cl2 cl3 bn1 bn2 bn3 | 143:1 dim.
+words vn1 vn2 va | 148:1.5 cresc.
+words vc cb | 148:2 cresc.
+words vn1 vn2 va | 149:3.5 dim.
+words vn1 vn2 | 152:4.5 cresc.
+words va | 152:4 cresc.
+words vc cb | 152:3 cresc.
+words vn1 vn2 va | 153:4.67 dim.
+words fl1 ob1 ob2 cl1 | 157:3 cresc.
+words cl1 bn1 | 33:1 poco cresc.
+words cl1 bn1 | 34:3 dim.
+words vn1 vn2 va | 33:1 poco cresc.
+words ob1 ob2 ob3 eh cl1 cl2 cl3 hn1 hn2 hn3 hn4 bn1 vn2 va | 37:1 poco cresc.
+words bn2 bn3 | 37:2 poco cresc.
+words fl1 fl2 cbn | 38:4 cresc.
+words vn1 | 39:1 cresc.
+words fl1 fl2 ob1 ob2 hn2 hn4 bn1 bn2 bn3 cbn tb2 tb3 vn1 vn2 va vc cb | 45:3 dim.
+words ob3 eh cl1 | 45:4 dim.
+words cl2 cl3 hn3 | 45:2 dim.
+words hn1 | 45:1 dim.
+words tp1 tb1 | 46:1 dim.
+words tu | 46:3 dim.

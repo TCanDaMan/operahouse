@@ -1,10 +1,16 @@
 # Parsifal, Act I, act1-p056 (the walk to the Grail castle; the hall; the choirs; Titurel's first questions), 184 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, from image 202 (printed page 195).
 # Typed 2026-12-31 by one reader; second-read completely by another thread the same day: 4 of 184 bars wrong (45, 67, 69, 70), corrected.
-# Images 202-249 (printed pages 195-242); image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Images 202-249 (printed pages 195-242); image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch.
+# Slurs, printed wedges (!< !>) and the words cresc. and dim. (in the marks file) were entered 2026-12-31 by one reader and are not second-read. The wedges are kept in work/act1-p056/hairpins.txt.
 # On the stage: stp = 6 trumpets in F, stb1 and stb2 = 6 trombones (upper staff in the tenor clef, lower staff in the bass clef), drum = side drum (Ruehrtrommel), bell1 and bell2 = the Grail bells. A footnote allows the trumpets and trombones to be strengthened by military instruments.
 # Bar 82 has a fermata in every part. A footnote says the bells' bar is to be repeated four times or more; it is entered once, as in the vocal score.
 # Horn 4 in the old bass clef (bar 172) is entered an octave higher than printed, to sound right.
-# Not in the data (no way to write them): grace notes, in bars 53, 64, 67, 120, 126 (violins 1 or 2), 78 (violins 2, violas), 123, 125 (violas), 128 (clarinet 3).
+# Not in the data (no way to write them): grace notes, listed here in written pitch. "after" = the two small notes that end the trill on that beat.
+#   18 violins 2 before the last quarter's a#5: g#5 f#5 e#5 f#5. 34 violins 2 after beat 2: f4 g4. 39 flutes 1-2 and violins 1 after beat 3: f5 g5.
+#   40 violas (lower line) after beat 3: g3 ab3. 41 oboes 1-2, violins 2 (upper line) after beat 3: d=5 eb5; clarinet 1: e=5 f5. 42 bassoon 1 after beat 4: a=3 bb3; violas (lower line) after beat 3: a=3 bb3.
+#   43 oboe 3 after beat 3: e=5 f5; clarinets 2-3: f#5 g5; violas upper line e=5 f5, lower line a=3 b=3. 44 violins 2 (upper line) after the trill: d=5 eb5; cellos after beat 2: g3 ab3. 45 violas after beat 1: c4 d=4. 46 violas after beat 1: b3 c4.
+#   53 violins 1 after beat 4: d##5 e#5. 61 violins 2 after beat 3: f4 g4. 64 violins 2 before beat 2: eb4 c5; after beat 4: e=5 f#5. 66 violins 2 before beat 1: f4 c5. 67 violins 1 before beat 4: a=4; after beat 4: g#5 a=5. 68 violas after beat 4: d=5 eb5.
+#   78 violins 2 before beat 3: e=5 f5; violas after beat 4: e=3 f3. 120 violins 1 before beat 4: e=4 c#5. 123 violas after beat 3: a3 b3. 125 violas after beat 2: b3 c#4. 126 violins 1 after the trill: a5 b5. 128 clarinet 3 after beat 3: f#5 g5.
 # Bars 135-137: the bass clarinet is printed with two sharps, but the notes only make sense with one flat; entered so. Bar 154: violins and violas still have three flats in front, but E major is meant; entered so.
 # Our key signatures follow the vocal score; the winds are printed with three flats again from bar 153.

@@ -62,7 +62,7 @@ tb1@66 | r8 !f c4/8 f4/2~ f4/8t eb4/8t d4/8t~
 tb2@66 | !f f3/2 g3/2
 tb3@66 | !f f3/2 g2/2
 tu@66 | !f f2/2 g2/2
-timp@65 | r2 !p c3/2:tr | !f c3/2:tr !p c3/8 r8 r4
+timp@65 | r2 !p !< c3/2:tr | !f !> c3/2:tr !p c3/8 r8 r4
 vn1@63 | !f a5/2. g#5/8 r8 | e=4/16 f#4/32 g#4 a4 b=4 c5 d5 eb5/4~ eb5/16. c5/32 g5/16. eb5/32 a5/16. f#5/32 c6/16. c5/32 | bb4/8 r8 f4/8t gb4/8t g=4/8t !f bb4/4 c5/32 db5 eb5 e=5 f5 g5 ab5 bb5 | !ff <c6,c5>/2. <b=5,b=4>/4:^~
 vn2@63 | !f f4/16 e=4/32 f4 g4 a4 b=4 c#5 d5/4~ d5/16. b=4/32 f5/16. d5/32 g#5/16. e=5/32 b=5/16. d5/32 | b=4/8 c5/8 g5/2 f#5/4:tr | a5/8 g5~ !f g5/8t gb5/8t f5/8t~ f5/8t e=5/8t db5/8t bb4/8t ab4/8t g4/8t | !ff ab5/2. g5/4:^~
 va@63 | r8 !f <a4,a3>/8 <d5,d4>/2~ <d5,d4>/8t <c5,c4>/8t <b=4,b=3>/8t | <b=4,b=3>/8 <c5,c4>/4 <c5,c4>/4 <eb4,c4>/8~ <eb4,c4>/8t <d4,bb3>/8t <c4,a3>/8t | <d4,bb3>/4 !f <db4,db4>/4~ <db4,db4>/8 <g3,g3>/8 <db4,db4>/8t <c4,c4>/8t <bb3,bb3>/8t | !ff f3/16 g3/32 ab3 bb3 c4 d4 e=4 f4/4~ f4/16. d4/32 ab4/16. f4/32 b=4/8 r8
