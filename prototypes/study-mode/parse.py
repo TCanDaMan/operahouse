@@ -123,6 +123,7 @@ def load():
                 if b not in bars: continue
                 L=6 if six and bars[b]['beats']==4 else bars[b]['beats']
                 ev,st=bar_events(txt.strip(),L,st,f'bar {b} {head.strip()}')
+                if len({TR.get(fam(i),(0,0,0)) for i in ids})>1: problems.append(f'bar {b} {head.strip()}: mixes transpositions')
                 f=fam(ids[0]); t=TR.get(f,(0,0,0)); semis,steps=CROOK.get((f,crook),t[:2])
                 fif=None if t[2] is None else bars[b]['fifths']+t[2]
                 key=alters(fif); acc={}; held=heldn

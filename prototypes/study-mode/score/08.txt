@@ -27,4 +27,5 @@ tp3@111 | !pp eb4/2 eb4/4. c4/8 | c4/4~ c8 r8 r2
 vn2a@112 | !p a4/2 b4/8 c5 d5 e5 | !< e5/1 | !> f5/2. g5/4 | !pp a5/4~ a8 r8 r2
 vn2b@112 | !p d4/2 d4/8 e4 f4 g4 | !< a4/1 | !> f4/2. g4/4 | !pp a4/4~ a8 r8 r2
 va@112 | !p <d4,f4>/2 <b3,d4> | !< <a3,c4>/1 | !> <d4,b4>/1 | !pp <a3,c5>/4~ .8 r8 r2
-vc cb @114 | !p a3:pizz/4 r4 r2
+vc @114 | !p a3:pizz/4 r4 r2
+cb @114 | !p a3:pizz/4 r4 r2
