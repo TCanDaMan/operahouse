@@ -12,11 +12,21 @@ Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; 
 if J.get('phrased'): X.H.shape=lambda y,p,keep=():y                     # the players already breathe with the phrase
 def file(d,i):
     f=glob.glob(f'{d}/{i:02d}[!0-9]*'); assert len(f)==1,f'{d}: {len(f)} files for track {i}'; return X.seg(f[0],0,X.END).astype(np.float32)
+def alone(y,p,f):
+    """Studio Strings stop short of the highest notes, so there the section plays by itself: make up for the missing half"""
+    top=f.get('studio_top')
+    if not top: return y
+    g=np.zeros(len(y),np.float32)
+    for a,z,k,*_ in K.notes(p):
+        if k>top: g[max(0,int((a-.05)*X.SR)):int((z+.6)*X.SR)]=f['alone']
+    if not g.any(): return y
+    n=int(.12*X.SR); c=np.cumsum(np.pad(g.astype(np.float64),(n//2+1,n-n//2),'edge')); g=(c[n:]-c[:-n])[:len(y)]/n
+    return y*(10**(g/20)).astype(np.float32)[:,None]
 def lines(ld,sd,_,want=None):
     for i,(p,_n,_g,div,how) in enumerate(FULL):
         if want and p!=want: continue
         f=X.T[M.fam(p)]; y=file(ld,i+1)
-        if f['sound']=='blend' and not how: y=(y+file(sd,STR[p+div])*X.dB(f.get('match',0)))*X.dB(-3)
+        if f['sound']=='blend' and not how: y=(y+alone(file(sd,STR[p+div])*X.dB(f.get('match',0)),p,f))*X.dB(-3)
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
 if __name__=='__main__':
