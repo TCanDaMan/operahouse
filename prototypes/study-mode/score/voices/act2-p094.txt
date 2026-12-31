@@ -470,7 +470,7 @@ L1 102 | 0+2:C#2,C#3 2+2:B3,D4,E#4,G#4
 
 S 99 1 103 106
 R1 103 | 0+2*8:B4&E#5,G#4 2+2*8:G#4&D5,E#4
-# ? bar 103 L1: the lowest note of the first chord, G3, has no sharp in print; G#3 entered, as in the right hand and the chord before
+# bar 103 L1: the lowest note of the first chord, G3, has no sharp in print; G#3 entered, as in the right hand and the chord before. FULL SCORE p. 148: G sharp (second violins), as entered
 L1 103 | 0+2:G#3,B3,D4,E#4 2+2:E#3,G#3,B3,D4
 V kli 104 | 0+1:r 1+1:G3=Her- 2+2:C#4=auf!
 R1 104 | 0+1%:A#4&D5,E4,A#4&D5,E4 1+1%:A#4&C#5,E4,A#4&C#5,E4 2+1%:E4&A#4,C#4,E4&A#4,C#4 3+1%:E4&G4,A#3,E4&G4,A#3
@@ -516,7 +516,7 @@ A1 114 | 0+4%:Eb3/Eb4\Eb3/Eb4\Eb3/Eb4\D3/D4\Db3/Db4\Db3/Db4\Db3/Db4\Bb2/Bb3
 
 S 99 4 115 118
 V kli 115 | 0+3:r 3+.5:Bb3=und 3.5+.5:Bb3=was
-# ? bar 115: the lower B2 (4th pair) has no flat in print, the upper B3 has one; B flat entered for both
+# bar 115: the lower B2 (4th pair) has no flat in print, the upper B3 has one; B flat entered for both. FULL SCORE p. 149: B flat (violas, cellos), as entered
 A1 115 | 0+4%:G2/G3\G2/G3\G2/G3\Bb2/Bb3\C#3/C#4\C#3/C#4\C#3/C#4\D3/D4
 V kli 116 | 0+2:C#4=noch? 2+2:r
 A1 116 | 0+4%:Eb3/Eb4\Eb3/Eb4\Eb3/Eb4\D3/D4\C#3/C#4\C3/C4\B2/B3\Bb2/Bb3
@@ -583,7 +583,7 @@ R1 136 | 0+3:C5,Eb5,^G5 3+1:C5,Eb5,Gb5
 D1 136 | 0+1.5:\A3 1.5+.5:/C4 2+1.5:Eb4 3.5+.5:G4
 L1 136 | 0+.5:Eb3 .5+3.5:r
 S1 136 | 0+.5:r .5+1.5*12:Eb2,Eb3 2+2*16:Eb2,Eb3
-# ? bar 137 R1: top note G, tied over from G flat, has no flat in print; G flat entered
+# bar 137 R1: top note G, tied over from G flat, has no flat in print; G flat entered. FULL SCORE p. 150: G flat (clarinet, flute), as entered
 R1 137 | 0+3:Cb5,D5,^Gb5 3+1:Cb5,D5,F5
 D1 137 | 0+1.5:Gb4 1.5+.5:D4 2+1.5:Cb4 3.5+.5:\Ab3
 L1 137 | 0+4:F3,Ab3,Cb4
@@ -685,14 +685,14 @@ S1 159 | 0+4:Eb2
 V kli 160 | 0+1.5:F3=Mei- 1.5+.5:Db4=ster 2+1:F3=du 3+.5:G3=mir 3.5+.25:r 3.75+.25:G3=ge-
 R1 160 | 0+4:Bb3,Db4
 D1 160 | 0+3:F3 3+1:G3 3.75+g:F3,G3
-# ? bars 160-161: a line joins the low E flat of bar 159 to the plain E of bar 160, and the E flat there to the plain E of bar 161; read as slurs with E natural, but they could be ties
-L1 160 | 0+2:E2 2+2:Eb2
+# bars 160-161: a line joins the low E flat of bar 159 to the plain E of bar 160, and the E flat there to the plain E of bar 161; read as slurs with E natural, but they could be ties. FULL SCORE p. 152: the cellos tie E flat from bar 158 into bar 160, and the basses hold E flat through bar 160 into bar 161: ties, with E flat both times. Corrected
+L1 160 | 0+2:~Eb2 2+2:Eb2
 V kli 161 | 0+.5:Bb3=fan- .5+.5:Ab3=gen 1+.75:r 1.75+.25:D4=ha- 2+.5:F3=ha! 2.5+1:r 3.5+.5:F3=den
 R1 161 | 0+1:D4 1+1%:~D4,Eb4,E4 2+1:F4 3+1%:~F4,F#4,G4
 D1 161 | 0+2:Ab3 2+2:B3
 U1 161 | 0+4:Ab3
 L1 161 | 0+2:B2 2+2:D3
-S1 161 | 0+4:E2
+S1 161 | 0+4:~Eb2
 
 S 102 2 162 166
 V kli 162 | 0+1.5:F3=rei- 1.5+.5:E3=nen 2+1:D#3=Hü- 3+.5:A3=ter 3.5+.25:r 3.75+.25:G#3=des
@@ -746,7 +746,7 @@ V kun 174 | 0+2:r 2+.5:C4=Ach! 2.5+.5:r 3+.5:B4=Jam- 3.5+.5:B3=mer!
 R1 174 | 0+1:r 1+2:C4 3+.5:B3 3.5+.5:r
 D1 174 | 0+3.5:F3 3.5+.5:F#3
 L1 174 | 0+4:G2,C#3
-# ? bar 175 kun: the print has a quarter rest, quarter, eighth, eighth rest and a half rest, one beat too many; the last rest entered as a quarter
+# bar 175 kun: the print has a quarter rest, quarter, eighth, eighth rest and a half rest, one beat too many; the last rest entered as a quarter. FULL SCORE p. 153: quarter rest, quarter, tied eighth, eighth rest, quarter rest, as entered
 V kun 175 | 0+1:r 1+1:F4=Schlaf.... 2+.5:F4=~ 2.5+1.5:r
 R1 175 | 0+1:r 1+2:F4 3+.5:E4 3.5+.5:r
 D1 175 | 0+4:G3
@@ -957,13 +957,13 @@ D1 219 | 0+.75:C#4 .75+.25:B#3 1+3:r
 L1 219 | 0+1:F#3,A3 1+1%:A3,F#3,E3,D#3 2+.75:D#3 2.75+.25:D3 3+1%:C#3,B#2,A2,G#2
 S1 219 | 0+2:D#3 2+2:r
 V kun 220 | 0+.5:r .5+.5:B4=Aus 1+1:B4=wel- 2+.5:r 2.5+.5:D#5=cher 3+.5:E#4=Macht? 3.5+.5:r
-# ? bar 220 L1: the upper E4 of the repeated chords has no sharp in print; E#4 entered, as the right hand has just before
+# bar 220 L1: the upper E4 of the repeated chords has no sharp in print; E#4 entered, as the right hand has just before. FULL SCORE p. 155: E sharp; the singer has it too. As entered
 R1 220 | 0+1:r 1+1:D#5 2+1%:~D#5,D5,C#5,B#4 3+1%:B4,G#4,F#4,E#4,E4,D#4
 D1 220 | 0+1%:r,E#4,E#4 1+3:r
 L1 220 | 0+1%:r,G#3&B3,G#3&B3 1+1%:G#3&B3&E#4,G#3&B3&E#4,G#3&B3&E#4 2+1%:G#3&B3&E#4,G#3&B3&E#4,G#3&B3&E#4 3+1%:G#3&B3&E#4,G#3&B3,G#3&B3
 S1 220 | 0+1/3:G#2 1/3+11/3:r
 V kli 221 | 0+.5:r .5+.5:C4=Ha! 1+.75:r 1.75+.25:B3=weil 2+.5:Bb3=ein- 2.5+.25:Bb3=zig 2.75+.25:A3=an 3+.5:Ab3=mir 3.5+.25:G3=dei- 3.75+.25:F#3=ne
-# ? bar 221 R1: C4 in the repeated chords after the clef change has no natural in print; natural kept from beat 2
+# bar 221 R1: C4 in the repeated chords after the clef change has no natural in print; natural kept from beat 2. FULL SCORE p. 156: C natural (second violins), as entered
 R1 221 | 0+1:D4 1+1%:~D4,C#4,C4,B3 2+1%:r,C4&D4,C4&D4 3+1%:C4&D4,C4&D4,C4&D4
 D1 221 | 0+1%:r,C4,C4 1+1:r 2+.75:Bb3 2.75+.25:\A3 3+.5:Ab3 3.5+.25:G3 3.75+.25:F#3
 # bar 221 I1: F sharp is printed as a quarter under the first of the repeated chords, a third of a beat after the beat
@@ -982,7 +982,7 @@ R1 223 | 0+1%:r,F#4&C5&D5,F#4&C5&D5 1+1%:F#4&C5&D5,F#4&C5&D5,F#4&C5&D5 2+1%:F#4&
 L1 223 | 0+3:D4 2.75+g:C4,D4 3+1%:D4,D#4,E4,F4,F#4,G4
 V kun 224 | 0+.5:r .5+1:Ab4=Bist 1.5+.5:G4=du 2+1:F5=keusch? 3+1:r
 R1 224 | 0+1%:C5&D5,C5&D5,C5&D5 1+1%:C5&D5,C5&D5,C5&D5 2+1:G4,Bb4,C#5,F5 3+.5%:^G4&^Bb4&^C#5&^F5,E5,C#5 3.5+.5%:Bb4,G4,E4,Eb4
-# ? bar 224 L1: no bass clef is printed before the chord on beat 2 (the staff has been in treble clef since bar 222); read in bass clef, as the harmony needs
+# bar 224 L1: no bass clef is printed before the chord on beat 2 (the staff has been in treble clef since bar 222); read in bass clef, as the harmony needs. FULL SCORE p. 156: E3 (cellos, bass clarinet, bassoons), as entered
 L1 224 | 0+1.5:Ab4 1.5+.5:G4 2+1:E3,Bb3,C#4 3+.5:~E3,Bb3,C#4 3.5+.5:r
 
 S 106 1 225 229
@@ -1035,7 +1035,7 @@ L1 236 | 0+.5:~F#2 .5+.5%:E3,G3,A#3,B3 1+1:r 2+2:F#2
 
 S 106 4 237 240
 R1 237 | 0+1:~F#4,A#4 1+1:F4,A4 2+.5:~F4,A4 2.5+1:E4,G#4 3.5+.5:Eb4,G4
-# ? bar 237 D1: C4 is printed as a plain quarter, but the voice then lacks an eighth; entered dotted
+# bar 237 D1: C4 is printed as a plain quarter, but the voice then lacks an eighth; entered dotted. FULL SCORE p. 157: C4 dotted (cellos, bassoons, violas), as entered
 D1 237 | 0+1.5:C4 1.5+.5:B3 2+1.5:~B3 3.5+.5:A#3
 L1 237 | 0+2:G2 2+1:G#2 3+1:A#2
 V kli 238 | 0+1:r 1+2:D4=Furcht- 3+.75:C#4=ba- 3.75+.25:C#4=re
@@ -1092,8 +1092,8 @@ V kli 250 | 0+3:B3=Teu- 3+1:D4=fel's
 R1 250 | 0+.5:r .5+.5%:B3,C4,C#4,D4 1+2:Eb4 3+1:D4
 D1 250 | 0+2:r 2+2%:B3,F3,B3,F3,B3,F3,B3,F3
 L1 250 | 0+1:r 1+1*4:F3,B3 2+2:r
-# ? bar 250 S1: the first G2 has no sign, the second a sharp; both entered as G sharp (key signature)
-S1 250 | 0+2:G#2 2+2:G#2
+# bar 250 S1: the first G2 has no sign, the second a sharp; both entered as G sharp (key signature). FULL SCORE p. 158: basses and bassoons have G natural in the first half, G sharp in the second. Corrected
+S1 250 | 0+2:G2 2+2:G#2
 V kli 251 | 0+2:E3=Braut? 2+.5:E3=~ 2.5+1.5:r
 R1 251 | 0+1:~D4 1+1:D4 2+.75:~D4 2.75+.25:C#4 3+1%:Bb3,\G#3,E3,Eb3
 L1 251 | 0+2*8:E3,Bb3 2+.5:E3,^Bb3 2.5+1.5:r

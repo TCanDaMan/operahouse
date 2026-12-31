@@ -23,7 +23,7 @@ Each one changes the meaning. "Ours" is what the draft says now; every other rea
 | Act III, knights | der in Gottes Hut Gott selbst einst beschirmte | Titurel shielded God | God shielded Titurel (Corder, Glyn) |
 | Act III, last words | Erlösung dem Erlöser | Redemption to the Redeemer | Left open on purpose: who is redeemed? |
 
-Settled by the full score (Schott, about 1910): "bar jeder Wehr", bare of all defence (the vocal score has "baar jeder Gefahr"); "da die entsündigte Natur", since nature, cleansed of sin (vocal score: "da sie").
+Settled by the full score (Schott, about 1910): "bar jeder Wehr", bare of all defence (the vocal score has "baar jeder Gefahr"); "da die entsündigte Natur", since nature, cleansed of sin (vocal score: "da sie"); "Herr der Huld", Lord of grace (vocal score: "Hulden").
 
 Two choices of wording for the same expert:
 - **Frevler, Frevlerin**: "evildoer" everywhere. The word means one who commits an outrage against something holy, and English has no exact match.

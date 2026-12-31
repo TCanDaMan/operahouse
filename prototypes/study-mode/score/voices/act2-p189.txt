@@ -542,7 +542,7 @@ M 55 3 M1 tenuto
 V par 55 | 0+1:E4=höch- 1+1:Eb4=sten 2+1:Eb4=Hei- 3+1:D4=les
 U1 55 | 0+.5:~E5,G#5 .5+.5:r 1+1:C5,Eb5,G5 2+.5:~C5,Eb5,G5 2.5+.5:r 3+1:D5,F#5
 S1 55 | 0+2:A2 2+2:Bb2
-# ? bar 55 M1 at 1.5: the print has a flat at the height of the upper note, G4; the right hand has G natural in the same chord and bars 54 and 56 are parallel, so the flat is probably meant for the E below; G4 is kept
+# bar 55 M1 at 1.5: the print has a flat at the height of the upper note, G4; the right hand has G natural in the same chord and bars 54 and 56 are parallel, so the flat is probably meant for the E below; G4 is kept. FULL SCORE p. 260: G natural (second violins); the flat belongs to the E (violas). As entered
 M1 55 | 0+.5:r .5+1:A3,C4 1.5+.5:Eb4,G4 2+1:/Eb4,G4 3+.5:\D4,F#4 3.5+.5:r
 M 56 0 S1 tenuto
 M 56 .5 M1 slur 56 1.5
@@ -1282,7 +1282,7 @@ M 139 3.5 R1 stacc-3.75
 M 139 11/3 S1 stacc
 M 139 3.9 U !
 V kun 139 | 0+2:r 2+.5:C#5=ha, 2.5+.25:r 2.75+.25:D5=mir 3+.75:D5=giebt 3.75+.25:F5=er
-# ? bar 139 R1 beat 3: no natural is printed before the A, so by rule it is A sharp; A natural entered, because the same figure a third higher in bar 140 has C natural there and the next A has a new sharp
+# bar 139 R1 beat 3: no natural is printed before the A, so by rule it is A sharp; A natural entered, because the same figure a third higher in bar 140 has C natural there and the next A has a new sharp. FULL SCORE p. 265: G sharp, A, A sharp in the second violins, the last sharp printed new, so A natural, as entered
 R1 139 | 0+.75:A#3 .75+.25:C4 1+.75:C4 1.75+.25:G#3,C#4 2+.75:A3,C#4 2.75+.25:A#3,D4 3+1%:F4,G#4,B4,D5
 D1 139 | 3+.5:B3
 L1 139 | 0+.75:C#3,E3,G3 .75+.25:C3,E3,G3 1+.75:C3,E3,G3 1.75+.25:B2,E#3 2+.75:B2,E#3 2.75+.25:Bb2,F#3 3+.5:E#3 3.5+.5:r
@@ -1795,7 +1795,7 @@ M 186 2.9 U !
 M 186 2.9 L !
 M 186 1 R1 slur 187 0
 V kun 186 | 0+1:A5=fin- 1+.5:B4=den: 1.5+1:r 2.5+.5:D5=denn
-# ? bar 186, upper staff: the octave B is printed as a dotted half on beat 2, too long for the bar; entered as a half note (in bar 188 the same note fills the whole bar)
+# bar 186, upper staff: the octave B is printed as a dotted half on beat 2, too long for the bar; entered as a half note (in bar 188 the same note fills the whole bar). FULL SCORE p. 268: clarinet, horns and bassoons hold the B from the first beat as a dotted half; the piano comes in on beat 2. Length as entered
 R1 186 | 0+.5:A5,D6,F6,A6 .5+.5:r 1+2:B3,B4
 L1 186 | 0+3%:B1,B2,D2,D3,E2,E3,F2,F3,G#2,G#3,A2,A3
 M 187 0 U >
@@ -1886,7 +1886,7 @@ M 195 2 L1 accent
 M 195 2.5 L1 accent
 V kun 195 | 0+2:F#4=dir: 2+1:r
 R1 195 | 0+1*6:F#4,F#5 1+1*6:F#4,F#5 2+1*6:F#4,F#5
-# ? bar 195, lower staff: the A at 1.5 is printed without a lower octave, unlike the two notes after it
+# bar 195, lower staff: the A at 1.5 is printed without a lower octave, unlike the two notes after it. FULL SCORE p. 270: the basses play F sharp, A, B sharp, C sharp at the pitch of the piano's lowest notes, so nothing is missing below, as entered
 L1 195 | 0+1.5:F#3 1.5+.5:A3 2+.5:B#2,B#3 2.5+.5:C#3,C#4
 M 196 0 U p
 M 196 0 L p
@@ -1909,7 +1909,7 @@ M 198 2 L1 accent
 M 198 2.5 L1 accent
 V kun 198 | 0+2:Gb5=Ir- 2+1:Gb4=re!
 R1 198 | 0+2*12:Db5&Gb5&Bb5,Bb4 2+1*6:Db5&Gb5&Bb5,Bb4
-# ? bar 198, lower staff: the first octave is printed as a plain quarter note; a dot is needed to fill the bar, as in bar 197
+# bar 198, lower staff: the first octave is printed as a plain quarter note; a dot is needed to fill the bar, as in bar 197. FULL SCORE p. 270: dotted quarter, printed in cellos and basses, as entered
 L1 198 | 0+1.5:Gb2,Gb3 1.5+.5:Bb2,Bb3 2+.5:C2,C3 2.5+.5:Db2,Db3
 M 199 0 U (Hob.)
 M 199 0 L fp
@@ -2064,7 +2064,7 @@ M 218 0 L1 slur 218 3.5
 M 218 1.5 U <
 M 218 3.5 U !
 R1 218 | 0+2*12:G6,G5 2+1*6:G6,G5 3+.5:G6 3.5+.5:C5,E5,G5
-# ? bar 218, upper staff: the last chord has no natural before C, while the lower staff and the next bar do; entered as C natural
+# bar 218, upper staff: the last chord has no natural before C, while the lower staff and the next bar do; entered as C natural. FULL SCORE p. 272: C natural, printed in the third flute, as entered
 L1 218 | 0+3.5:E4,G4,B4,E5 3.5+.5:C4,E4,G4
 M 219 0 U >
 M 219 1 U p

@@ -393,7 +393,7 @@ R1 23 | 0+1/3:E5 1/3+1/3:G5 2/3+1/3:A4 1+1/3:Eb5 4/3+1/3:Fb5 5/3+1/3:Eb5 2+1/3:D
 L1 23 | 0+.5:G4 .5+.5:r 1+1:C#4 2+1:D4 3+.75:Eb4 3.75+.25:E4
 L2 23 | 0+.5:A3,C#4 .5+.5:r 1+3:Bb3,G4
 # ---- page 121, system 1
-# ? bar 24 II. sopranos of the second choir, beat 3: the print has A sharp, the same place in the first choir and the piano have A natural: entered as A natural
+# bar 24 II. sopranos of the second choir, beat 3: the print has A sharp, the same place in the first choir and the piano have A natural: entered as A natural. FULL SCORE p. 175: A natural, printed in both choirs, as entered
 M 24 1 c1a 1e Hälfte
 M 24 1 c2a 1e Hälfte
 M 24 0 U poco cresc.
@@ -610,7 +610,7 @@ I1 31 | 0+.5:C#5 .5+.5:r 1+1:r 2+2:r
 L1 31 | 0+.5:A4 .5+.5:r 1+1:G4 2+1:G#4 3+.75:A4 3.75+.25:Bb4
 L2 31 | 0+.5:F#4 .5+.5:r 1+3:E4,C#5
 # ---- page 123, system 1
-# ? bar 32 3rd sopranos of the first choir, first note: printed D without a flat, all others and the piano have D flat: entered as D flat
+# bar 32 3rd sopranos of the first choir, first note: printed D without a flat, all others and the piano have D flat: entered as D flat. FULL SCORE p. 177: D flat, printed, as entered
 M 32 1 c2a Alle
 M 32 0 U crescendo
 M 32 0 R1 accent
@@ -1308,7 +1308,7 @@ R1 55 | 0+1/3:C#5,F#5,A5 1/3+1/3:G#5,B5 2/3+1/3:F#5,A5 1+1/3:G#5,B5 4/3+1/3:F#5,
 L1 55 | 0+2:r 2+1/3:C#5 7/3+1/3:D5' 8/3+1/3:C#5 3+1/3:D5' 10/3+1/3:C#5 11/3+1/3:D5'
 L2 55 | 0+1/3:F#4 1/3+1/3:E#4 2/3+1/3:F#4 1+1/3:E#4 4/3+1/3:F#4 5/3+1/3:E#4 2+1/3:F#4 7/3+1/3:E#4 8/3+1/3:F#4 3+1/3:E#4 10/3+1/3:F#4 11/3+1/3:E#4
 # ---- page 129, system 1
-# ? bar 56 E in the left hand's triplets, bars 56 and 57: printed without a sharp, though bars 55 and 58 have one and the choir sings E sharp: entered as E sharp
+# bar 56 E in the left hand's triplets, bars 56 and 57: printed without a sharp, though bars 55 and 58 have one and the choir sings E sharp: entered as E sharp. FULL SCORE p. 181: E sharp, printed in the cellos in both bars, as entered
 M 56 0 R1 wedge-8/3
 M 56 0 L2 wedge-8/3
 M 56 3 L2 wedge
@@ -1423,7 +1423,7 @@ V c2b 60 | 0+1:r 1+1:Eb5=Ha! 2+.5:Eb5=~ 2.5+.5:r
 V c2c 60 | 0+1:r 1+1:C5=Ha! 2+.5:C5=~ 2.5+.5:r
 R1 60 | 0+3:Eb4,G4,C5
 L1 60 | 0+3~2:Bb1,Bb2
-# ? bar 61 left hand's run: printed as four sixteenths, a triplet of sixteenths and an eighth, which is half a beat too long: the first four are entered as thirty-seconds
+# ? bar 61 left hand's run: printed as four sixteenths, a triplet of sixteenths and an eighth, which is half a beat too long: the first four are entered as thirty-seconds. FULL SCORE p. 182: the violins have a different run here, two sixteenths and a triplet of sixteenths, so it does not settle the piano's; left as entered
 M 61 1.5 R1 wedge-2.5
 M 61 0 L1 ^
 M 61 0 L1 slur 61 1
@@ -2036,7 +2036,7 @@ R1 86 | 0+1/3:Eb5 1/3+1/3:F5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:D
 L1 86 | 0+1:C#4 1+1:D4 2+.75:Eb4 2.75+.25:E4
 L2 86 | 0+3:Bb3,G4
 # ---- page 132, system 1
-# ? bar 87 left hand, last beat: D printed without a natural after the D sharp of beat 2; entered as D natural
+# bar 87 left hand, last beat: D printed without a natural after the D sharp of beat 2; entered as D natural. FULL SCORE p. 184: D natural (violas E, D, C sharp), as entered
 M 87 0 R1 slur 87 2/3
 M 87 1 R1 stacc-8/3
 M 87 1 U <
@@ -2141,7 +2141,7 @@ R1 90 | 0+1/3:E5 1/3+1/3:F5 2/3+1/3:E5 1+1/3:Eb5 4/3+1/3:Fb5 5/3+1/3:Eb5 2+1/3:D
 L1 90 | 0+1:D4 1+1:Eb4 2+.75:E4 2.75+.25:F4
 L2 90 | 0+3:Cb4,Ab4
 # ---- page 132, system 2
-# ? bar 91 choirs, bars 91 to 93: four notes on two staves without saying who sings which: entered as 1st sopranos divided on the upper two, 2nd and 3rd sopranos on the lower two
+# ? bar 91 choirs, bars 91 to 93: four notes on two staves without saying who sings which: entered as 1st sopranos divided on the upper two, 2nd and 3rd sopranos on the lower two. FULL SCORE p. 184: the same: both choirs together on two staves, two notes on each, no names. Still not said who sings which; the soloists are as entered
 M 91 2 c1a Chor 1. u. 2. (Zusammen.)
 M 91 0 U cresc. (Hb.)
 M 91 0 R1 slur 91 2

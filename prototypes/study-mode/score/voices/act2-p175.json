@@ -713,8 +713,8 @@
     "par"
    ],
    "singers": "Parsifal (tenor)",
-   "german": "Erlöser! Heiland! Herr der Hulden!",
-   "english": "Redeemer! Saviour! Lord of graces!",
+   "german": "Erlöser! Heiland! Herr der Huld!",
+   "english": "Redeemer! Saviour! Lord of grace!",
    "words": [
     [
      "Erlöser!",
@@ -729,8 +729,8 @@
      "lord"
     ],
     [
-     "der Hulden",
-     "of graces, of favours"
+     "der Huld",
+     "of grace, of favour"
     ]
    ],
    "older": {
@@ -2059,7 +2059,7 @@
   },
   "huld": {
    "flag": "loaded word",
-   "text": "Huld is an old, courtly word for the favour or grace that a lord shows to someone who serves him. Here it stands in the plural: Lord of graces. Kundry answers by calling herself Huldin."
+   "text": "Huld is an old, courtly word for the favour or grace that a lord shows to someone who serves him. Kundry answers by calling herself Huldin."
   },
   "buessen": {
    "flag": "loaded word",
@@ -2079,7 +2079,7 @@
   },
   "huldin": {
    "flag": "wordplay",
-   "text": "hold and Huldin belong to Huld, grace or favour. Parsifal has just called on the Herr der Hulden, and Kundry turns the word to herself: Huldin is an old, courtly word for a gracious or lovely lady."
+   "text": "hold and Huldin belong to Huld, grace or favour. Parsifal has just called on the Herr der Huld, and Kundry turns the word to herself: Huldin is an old, courtly word for a gracious or lovely lady."
   },
   "ihm": {
    "flag": "easy to miss",
@@ -2191,7 +2191,7 @@
   },
   "poem-hulden": {
    "flag": "sung text differs",
-   "text": "The printed poem has Herr der Huld, \"Lord of grace\", in the singular, to rhyme with Schuld."
+   "text": "The full score (p. 240) and the printed poem both have Herr der Huld, \"Lord of grace\", which rhymes with Schuld. The vocal score prints Herr der Hulden, \"Lord of graces\". We follow the full score."
   },
   "poem-solche": {
    "flag": "sung text differs",
