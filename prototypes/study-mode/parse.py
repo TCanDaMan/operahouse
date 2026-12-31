@@ -10,7 +10,7 @@ STEP='cdefgab'; SEMI=dict(c=0,d=2,e=4,f=5,g=7,a=9,b=11)
 FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
 TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(0,0,0),bcl=(-2,-1,2),bell=(0,0,None))
-CROOK={('hn','E'):(-8,-5),('hn','B'):(-14,-8),('hn','H'):(-13,-8),('hn','D'):(-10,-6),('tp','E'):(4,2),('tp','Es'):(3,2),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
+CROOK={('hn','E'):(-8,-5),('hn','B'):(-14,-8),('hn','H'):(-13,-8),('hn','D'):(-10,-6),('hn','Es'):(-9,-5),('tp','E'):(4,2),('tp','Es'):(3,2),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
 DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
 def fam(p): return re.match(r'[a-z]+',p).group() if p[:2] not in('vn','va','vc') else p[:2]

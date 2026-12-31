@@ -1,0 +1,11 @@
+# Parsifal, Act I, act1-p022 (Gurnemanz tells the squires of Titurel, Klingsor and the spear), 348 bars: the orchestra.
+# Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, images 82-145 (printed pages 75-138). Bar 1 here = bar 394 of the act.
+# Typed 2026-12-31 by one reader; second reading by another thread still to come.
+# Written pitch, except: horns in the old bass clef (e.g. bars 266-276) are entered an octave higher than printed, to sound right.
+# The contrabassoon is printed at its sounding pitch.
+# Slurs are not entered yet. In bars 1-224 a printed fp or sfp may stand here as sf.
+# Not in the data (no way to write them): grace notes, in bars 28-32 (string trills), 57 and 125 (violins), 144 (violins 2), 167 (violas), 252 (violins 1), 274-275 (flute 1, violins 1), 278 and 280-281 (cellos).
+# Bar 5: the violas have one eighth rest too many in the print.
+# Bar 96: "Cl. 1 u. 2" is probably a misprint for 2 and 3.
+# Bars 220-229: the B flat clarinets change to a signature of their own; notes entered as printed.
+# ? bar 257: horn 4 has a printed B without a flat (sounds E); piano and harmony have E flat, so a flat is probably missing.

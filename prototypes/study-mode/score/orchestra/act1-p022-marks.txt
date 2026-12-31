@@ -1,0 +1,128 @@
+tempo 1 Zurückhaltend.
+tempo 3 Etwas langsamer. Ruhig.
+tempo 36 Zurückhaltend.
+tempo 38 Mässig.
+tempo 43 nicht schleppen.
+tempo 50 Belebend.
+tempo 57 Früheres Zeitmaass. (Etwas belebt.)
+tempo 74 Etwas langsamer.
+tempo 84 Etwas belebend.
+tempo 87 Noch mehr beschleunigen.
+tempo 91 Zurückhaltend.
+tempo 94 Wieder langsamer.
+tempo 98 rallent.
+tempo 101 Etwas belebter.
+tempo 106 Noch einmal so langsam.
+tempo 111 Immer noch breiter.
+tempo 137 Schneller.
+tempo 147 Zurückhaltend.
+tempo 150 Zurückhaltend.
+tempo 153 Mässig.
+tempo 164 rallent.
+tempo 166 Mässig.
+tempo 181 Feierlich.
+tempo 254 Lebhafter.
+tempo 256 Wieder mehr gedehnt.
+tempo 267 Merklich belebend.
+tempo 269:2 Wieder etwas mässiger.
+tempo 279 Belebend.
+tempo 281 Zurückhaltend.
+tempo 282 Langsamer werdend.
+tempo 287 Ruhig.
+tempo 293 Etwas belebter.
+tempo 305 Belebend.
+tempo 307 Lebhaft.
+tempo 308 Zurückhaltend.
+tempo 308:3 rallent.
+tempo 310 Langsam.
+tempo 311 Lebhafter.
+tempo 315 Zurückhaltend.
+tempo 316 (rallent.)
+tempo 317 Langsamer.
+words va | 12 Bogen
+words vc | 14 Bogen
+words vn2 | 15 Bogen
+words vc cb | 17 pizz.
+words vn1 | 17 Bogen
+words bcl | 39 ausdrucksvoll
+words bcl | 43 sehr ausdrucksvoll
+words va | 74 mit Dämpfer
+words vn2 va | 80 mit Dämpfer
+words vn1 | 86 ohne Dämpfer
+words vn2 | 94 ausdrucksvoll
+words vn1 | 118 ausdrucksvoll
+words va vc | 124 pizz.
+words va vc | 125 Bogen
+words vn1 vn2 | 125 mit Dämpfern
+words vc cb | 127 pizz.
+words hn1 hn2 hn3 hn4 | 127 gestopft
+words vc | 128 Bogen
+words hn1 hn2 hn3 hn4 | 131 gestopft
+words vn2 | 131 mit Dämpfer
+words hn1 hn2 hn3 hn4 | 133 gestopft
+words vn2 | 133 ohne Dämpfer
+words hn1 hn2 hn3 hn4 | 135 offen
+words vn2 | 135 ohne Dämpfer
+words hn1 vn1 | 140 ausdrucksvoll
+words cb | 144 pizz.
+words cb | 145 Bogen
+words hn3 | 148 gestopft
+words cb | 150 pizz.
+words hn1 vn1 | 150 ausdrucksvoll
+words vn1 vn2 va vc | 152 pizz.
+words vn1 vn2 va vc | 153 Bogen
+words cb | 153 pizz.
+words cb | 154 Bogen
+words cl1 | 160 ausdrucksvoll
+words vn2 va | 161 pizz.
+words bcl | 161 ausdrucksvoll
+words vn2 va | 162 Bogen
+words cb | 166 pizz.
+words timp | 175 schwer
+words bcl | 188 ausdrucksvoll
+words eh va | 193 ausdrucksvoll
+words vn1 | 202 ausdrucksvoll
+words tp1 | 203 ausdrucksvoll
+words cb | 206 pizz.
+words cb | 209 pizz.
+words vn1 vn2 va vc | 209 mit Dämpfer
+words cb | 213 pizz.
+words vn1 vn2 va vc | 214 pizz.
+words tp1 tp2 | 216 zart
+words vn1 va vc | 217 Bogen
+words vn1 va vc | 217 ohne Dämpfer
+words vn2 | 218 Bogen
+words vn2 | 218 ohne Dämpfer
+words vn1 vc | 219 immer gleichmässig p
+words vc cb | 232 pizz.
+words vc cb | 234 pizz.
+words vc | 235 Bogen
+words vn2 | 242 mit Dämpfer
+words bn1 | 244 ausdrucksvoll
+words vn2 | 253 ohne Dämpfer
+words hn4 | 257 gestopft
+words hn4 | 262 gestopft
+words vc | 266 Bogen
+words va | 267 Bogen
+words vn1 vn2 | 268 Bogen
+words cb | 268 pizz.
+words cl1 hn1 hn2 vc | 269 weich
+words cb | 269:2 Bogen
+words cl1 hn3 vc | 272 weich
+words vn1 vn2 va vc | 273 weich
+words cl1 | 274 zart
+words vn1 vn2 va vc | 277 weich
+words hn1 hn2 | 280 gestopft
+words vn1 vn2 cb | 281 pizz.
+words cb | 287 Bogen
+words vc | 310 pizz.
+words hn3 | 310 ausdrucksvoll
+words vc | 311 Bogen
+words ob3 | 330 ausdrucksvoll
+words ob3 | 336 zart
+words vn2 va vc | 340 pizz.
+words hn1 hn2 hn3 hn4 | 340 gedämpft
+words vn1 vn2 va | 341 mit Dämpfer
+fermata fl1 fl2 cl1 cl2 | 348:1
+fermata vn1 vn2 va | 348:3
+words fl1 | 348 (Lange!)
