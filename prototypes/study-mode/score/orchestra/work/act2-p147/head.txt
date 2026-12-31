@@ -1,0 +1,12 @@
+# Parsifal, Act II, act2-p147 (Flowermaidens, last part, to Kundry's call and Parsifal's answer): 125 bars, the orchestra.
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 155 to 191 (page table in ORCHESTRA.md).
+# Typed 2026-12-31 by one reader, with slurs, wedges and words; not yet second-read. Written pitch.
+# Clarinets and English horn in bars 115-117 are printed with flats: every accidental is written out here.
+# Grace notes, which the format cannot hold, by the note they stand before or after (written pitch):
+# flute 1, oboes 1 and 2, bars 1-4: d#5 e5 f#5 after the trill on e5; d#5 e5, e5 f#5, f#5 g#5 after the trilled quarters.
+# harp: 6 g#5 a5; 7 f##5 g#5; 8 f#5 g5.
+# violins 1: 9 and 11 f#5 g5 a5; 12 f#5 g5, g#5 a5, a5 b5; 38 b#4 c#5; 40 c#5 d5; 62 after beats 1, 2, 3: e5 f5, d#5 e5, c##5 d#5; 63 c#5 d#5 after the trill.
+# violins 2: 38 f#4 g4 a4; 40 f##4 g#4 a=4.
+# cellos: 47 c3 d3; 48 d=4 eb4; 49 c3 d3; 50 bb2 c3; 51 and 52 a=3 bb3; 53 c4 db4; 54 d=3 eb3.
+# ? violins 1, two small notes before bar 13 (about ab4 eb5).
+# ? 114 violins 2: G sharp is printed on the second eighth of the last group; the piano has G natural.

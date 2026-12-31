@@ -1,0 +1,23 @@
+bn12@74 | cb4/8 ab3/8 cb4/8 ab3/8 cb4/8 ab3/8 | cb4/8 ab3/8 cb4/8 ab3/8 cb4/8 ab3/8 | !f f3/2.~ | f3/2.~ | f3/2~ f3/8 r8
+vc@74 | cb4/8 ab3/8 cb4/8 ab3/8 cb4/8 ab3/8 | cb4/8 ab3/8 cb4/8 ab3/8 cb4/8 ab3/8 | !f f3/2.:trem | f3/2.:trem | f3/2:trem f3/8 r8
+cb@76 | !f f3/2.~ | f3/2.~ | f3/2~ f3/8 r8
+bn3@76 | !f f2/2.~ | f2/2.~ | f2/2~ f2/8 r8
+vn1@74 | db5/8 ebb5/8 db5/8 ebb5/8 db5/8 ebb5/8 | db5/8 ebb5/8 db5/8 ebb5/8 db5/8 ebb5/8 | !f <eb5,ab4,cb4>/8 r8 r4 r4 | r4 r4 r8 !f eb4/16t f4/16t g4/16t | ab4/16 ab4/16 cb5/16 cb5/16 eb5/16 eb5/16 ab5/16 ab5/16 cb6/16 cb6/16 eb6/16 eb6/16
+vn2@74 | ab4/8 cb5/8 ab4/8 cb5/8 ab4/8 cb5/8 | ab4/8 cb5/8 ab4/8 cb5/8 ab4/8 cb5/8 | !f <ab4,cb4>/2.:trem | <ab4,cb4>/2.:trem | <ab4,cb4>/2.:trem
+va@74 | f4/8 gb4/8 f4/8 gb4/8 f4/8 gb4/8 | f4/8 gb4/8 f4/8 gb4/8 f4/8 gb4/8 | !f <eb4,ab3>/2.:trem | <eb4,ab3>/2.:trem | <eb4,ab3>/2.:trem
+fl1@76 | !f eb5/8. eb5/16 ab5/4~ ab5/8 r8 | r4 cb6/8t ab5/8t cb6/8t eb6/4~ | eb6/8 r8 r4 eb6/8t cb6/8t eb6/8t
+fl2@77 | r4 !f ab5/8t eb5/8t ab5/8t cb6/4~ | cb6/8 r8 r4 cb6/8t ab5/8t cb6/8t
+fl3@77 | r4 !f eb5/8t cb5/8t eb5/8t ab5/4~ | ab5/8 r8 r4 ab5/8t eb5/8t ab5/8t
+ob1@76 | !f eb5/8. eb5/16 ab5/4~ ab5/8 r8 | r4 cb5/8t ab4/8t cb5/8t eb5/4~ | eb5/2 eb5/8t cb5/8t eb5/8t
+ob2@76 | !f cb5/8. cb5/16 eb5/4~ eb5/8 r8 | r4 cb5/8t ab4/8t cb5/8t eb5/4~ | eb5/2 eb5/8t cb5/8t eb5/8t
+ob3@76 | !f ab4/8. ab4/16 cb5/4~ cb5/8 r8 | r4 ab4/8t eb4/8t ab4/8t cb5/4~ | cb5/2 cb5/8t ab4/8t cb5/8t
+eh@76 | !f bb4/8. bb4/16 eb5/4~ eb5/8 r8 | r4 bb4/8t gb4/8t bb4/8t eb5/4~ | eb5/2 eb5/8t bb4/8t eb5/8t
+cl1 in B@76 | !f f5/8. f5/16 bb5/4~ bb5/8 r8 | r4 db5/8t bb4/8t db5/8t f5/4~ | f5/8 r8 r4 f5/8t db5/8t f5/8t
+cl2 in B@76 | !f db5/8. db5/16 f5/4~ f5/8 r8 | r4 bb4/8t f4/8t bb4/8t db5/4~ | db5/8 r8 r4 db5/8t bb4/8t db5/8t
+cl3 in B@76 | !f bb4/8. bb4/16 db5/4~ db5/8 r8 | r4 f4/8t db4/8t f4/8t bb4/4~ | bb4/8 r8 r4 bb4/8t f4/8t bb4/8t
+tp2 in F@76 | !f bb3/8. bb3/16 eb4/4~ eb4/8 r8
+tp3 in F@78 | r4 r4 bb3/8t gb3/8t bb3/8t
+hn1 in F@76 | !f bb4/8. bb4/16 eb5/2~ | eb5/2.~ | eb5/2 bb4/8t eb5/8t bb4/8t
+hn2 in F@76 | !f gb4/8. gb4/16 gb4/2~ | gb4/2.~ | gb4/2 eb4/8t gb4/8t eb4/8t
+hn3 in F@76 | !f eb4/8. eb4/16 bb4/2~ | bb4/2.~ | bb4/2 gb4/8t bb4/8t gb4/8t
+hn4 in F@76 | !f c4/2.~ | c4/2.~ | c4/2~ c4/8 r8

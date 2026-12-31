@@ -1,0 +1,53 @@
+fl1@13 | !p c6/2.~ | K(c6 c6 db6) | !f K(b=5 b5 c6) | K(bb5 bb5 c6) | a=5/2~ a5/8 Y(a5 bb5 c6) | !p bb5/8 r8 r4 r4 | -
+fl2, fl3@13 | !p E(c5 eb5 eb5 c5 c5 ab4) | E(ab4 c5 c5 eb5) T(eb5 ab5 c6) | !f K(b=5 b5 c6) | K(bb5 bb5 c6) | !p a=5/4~ a5/8 r8 r4 | - | -
+ob1@13 | !p c6/2.~ | K(c6 c6 db6) | !f K(b=5 b5 c6) | bb5/4~ bb5/8 r8 r4
+ob2@13 | !p c5/2. | eb5/2. | !f d=5/2. | db5/2. | c5/2. | db5/2. | -
+ob3@13 | !p c5/2.~ | c5/2. | !f Q(cb5 bb4 ab4) | bb4/2. | a=4/2. | bb4/2. | -
+eh@13 | - | eb5/2. | !f Q(gb5 f5 eb5) | d5/2. | db5/2. | !p c5/2. | bb4/2.
+cl1 in B@13 | !p d5/4. bb4/8 E(bb4 f4) | E(d4 f4 bb4 d5 f5 bb5) | !f db6/4~ db6/8 r8 r4
+cl2 in B@13 | !p E(d5 bb4 f4 d4) T(bb3 d4 f4) | Q(bb4 d5 f5) | !f e=5/2. | eb5/2. | f5/2. | !p eb5/2. | d5/2.
+cl3 in B@13 | !p f4/2.~ | Q(f4 bb4 d5) | !f Q(db5 c5 bb4) | c5/2. | b=4/2. | !p c5/2. | b=4/2.
+tp1 in F@13 | !pp eb4/2.~ | !< eb4/2.~ | !> eb4/4~ eb4/8 r8 r4
+hn1 in F@13 | !pp bb4/2.~ | bb4/2. | !f eb5/2. | d5/2. | db5/2. | !p c5/4~ c5/8 r8 r4 | db5/2.
+hn2 in F@13 | !pp g4/2. | eb4/2. | !f Q(gb4 f4 eb4) | f4/2. | db4/2. | !p c4/2. | db4/2.
+hn3 in F@13 | !pp g4/2.~ | g4/2. | !f a=4/2. | ab4/2. | g4/2. | !p ab4/2. | -
+hn4 in F@13 | !pp g3/2. | bb3/2. | !f eb3/2.~ | eb3/2.~ | eb3/2.~ | !p eb3/2.~ | eb3/2.~
+bn1@13 | !p c4/2.~ | c4/2. | !f fb3/2. | f=3/2. | a=3/2. | !p bb3/2. | c4/2.
+bn2@13 | !p eb3/2.~ | eb3/2. | !f fb3/2. | f=3/2. | gb3/2. | !p f3/2. | gb3/2.
+bn3@13 | !p ab2/2.~ | ab2/2.~ | !f ab2/2.~ | ab2/2.~ | ab2/2.~ | !p ab2/2.~ | ab2/2.~
+hp@13 | !p E(ab2 eb3 ab3 c4) T(eb4 ab4 c5) | E(c3 eb3) T(ab3 c4 eb4) S(ab4 c5) Y(eb5 ab5 c6) | !f <b=5,ab5,cb5,d=4>/8 r8 r4 r4
+vn1@13 | !p c6/2.~ | K(c6 c6 db6) | !f K(b=5 b5 c6) | K(bb5 bb5 c6) | a=5/2~ a5/8 !p Y(a5 bb5 c6) | bb5/2~ !< bb5/8 Y(bb5 c6 bb5) | !> a=5/2~ a5/8 !p Y(a5 bb5 c6)
+vn2.a@13 | !p c5%eb5*12 | c5%eb5*12 | !f d=5%b=4*12 | bb4%db5*12 | c5%a=4*12 | !p bb4%db5*12 | c5%a=4*12
+vn2.b@13 | !p eb5%c5*12 | eb5%c5*12 | !f b=4%d=5*12 | db5%bb4*12 | a=4%c5*12 | !p db5%bb4*12 | a=4%c5*12
+va.a@13 | !p c4%eb4*12 | c4%eb4*12 | !f d=4%b=3*12 | bb3%db4*12 | c4%eb4*12 | !p db4%bb3*12 | eb4%c4*12
+va.b@13 | !p ab3%c4*12 | ab3%c4*12 | !f fb3%ab3*12 | f=3%bb3*12 | gb3%a=3*12 | !p f3%bb3*12 | gb3%a=3*12
+vc@13 | !p Q(eb3 c4 ab3) | eb3/4 E(eb4 c4 ab3 eb3) | !f E(fb3 d=4 d4 cb4 ab3 fb3) | Q(f=3 bb3 db4) | Q(gb3 eb4 c4) | !p Q(f3 bb3 db4) | Q(gb3 eb4 c4)
+cb@13 | !p <ab2,ab3>/2.~ | <ab2,ab3>/2. | !f <ab2,ab3>/2.~ | <ab2,ab3>/2. | ab3/2.~ | !p ab3/2.~ | ab3/2.~
+ob2@20 | - | r4 r4 eb5/4~ | eb5/2. | !f f5/2.~ | f5/2 db5/4 | !p db5/2 bb4/4 | ab4/2 gb4/4
+ob3@20 | - | r4 r4 c5/4~ | c5/2. | !f db5/2.~ | db5/2 ab4/4 | !p bb4/2 g4/4 | f4/2 gb4/4
+eh@20 | c5/2. | db5/2.~ | db5/2. | !f f5/2.~ | f5/2 c5/4 | !p Q(eb5 d5) r4 | -
+fl1, ob1@23 | !f c6/2.~ | Q(c6 bb5 f5) | !p Q(ab5 g5 e=5) | Q(g5 f5 c5)
+fl2@23 | !f c6/2.~ | Q(c6 bb5 f5) | !p Q(ab5 g5 e=5) | g5/4 f5/8 r8 r4
+cl1 in B@20 | - | r4 r4 b=5/4~ | b=5/4 c6/4:^ d6/4:^ | !f d6/2.~ | Q(d6 c6 g5) | !p Q(bb5 a5 f#5) | Q(a5 g5 d5)
+cl2 in B@20 | eb5/2. | d5/2.~ | d5/4 f5/2 | !f g5/2.~ | g5/2 eb5/4 | !p eb5/2 c5/4 | bb4/2 ab4/4
+cl3 in B@20 | c5/2. | b=4/2.~ | b=4/4 c5/4:^ d5/4:^ | !f eb5/2.~ | eb5/2 bb4/4 | !p c5/2 a4/4 | g4/2 ab4/4
+tp1 in F@23 | !mf f4/2.~ | f4/8 r8 r4 r4
+tp2 in F@23 | !mf d4/2.~ | d4/8 r8 r4 r4
+hn1 in F@20 | c5/2. | bb4/2. | db5/2. | !f d=5/2.~ | Q(d5 eb5 f5) | !p f4/2 g4/4 | ab4/2 bb4/4
+hn2 in F@20 | c4/2. | db4/2.~ | db4/2. | !f d=4/2.~ | Q(d4 eb4 f4) | !p f3/2 g3/4 | ab3/2 bb3/4
+hn3 in F@23 | !f c5/2.~ | c5/4 r4 r4
+hn4 in F@20 | eb3/2.~ | eb3/2.~ | eb3/4 r4 r4 | !f ab4/2.~ | ab4/4 r4 r4
+hn4 in Es@25 | !p c3/2.~ | c3/2.~
+bn1@20 | db4/2. | c4/2.~ | c4/2. | !f db4/2.~ | db4/2. | !p db4/2 bb3/4 | ab3/2 c4/4
+bn2@20 | f3/2. | gb3/2.~ | gb3/2. | !f g=3/2.~ | Q(g3 ab3 bb3) | !p bb3/2 g3/4 | f3/2 gb3/4
+bn3@20 | ab2/2.~ | ab2/2.~ | ab2/4 r4 r4 | !f eb2/2.~ | eb2/2.~ | !p eb2/2.~ | eb2/2.~
+hp@23 | !f S(eb2 bb2 eb3 g3) S(bb3 db4) Y(f4 bb4 db5) S(f5 bb4) Y(db5 f5 c6)
+vn1@20 | bb5/2~ bb5/8 !< Y(bb5 c6 bb5) | a=5/2.~ | a=5/4 bb5/4:^ c6/4:^ | !f c6/2.~ | Q(c6 bb5 f5) | !p ab5/4 g5/8 r8 r4 | -
+vn2.a@20 | bb4%db5*12 | c5%a=4*12 | c5%eb5*12
+vn2.b@20 | db5%bb4*12 | a=4%c5*12 | a=4%c5*12
+vn2@23 | !f S(g=3 bb3 db4 f4 bb4 db5 f5) c6/16~ c6/16 c6/8 c6/16~ | c6/8 r8 r4 r4 | - | -
+va.a@20 | db4%f4*12 | c4%eb4*12 | c4%eb4*12
+va.b@20 | f3%bb3*12 | gb3%a=3*12 | gb3%eb3*12
+va@23 | !f S(g=3 bb3 db4 f4 db4 f4 bb4) <db5,f4>/16~ <db5,f4>/16 <db5,f4>/8 <db5,f4>/16~ | <db5,f4>/8 r8 r4 r4 | - | -
+vc@20 | Q(f3 bb3 db4) | Q(gb3 c4 eb4) | E(gb3 c4 c4 eb4 eb4 gb4) | !f g=3/8 Q(g3 g3) g3/8~ | Q(g3 ab3 bb3) | !p bb2/2 c3/4 | db3/2 eb3/4
+cb@20 | ab3/2.~ | !< ab3/2.~ | ab3/4 r4 r4 | !f eb3/2.~ | eb3/2.~ | !p eb3/4 r4 r4 | -
