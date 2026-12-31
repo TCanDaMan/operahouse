@@ -2,7 +2,7 @@
 Reads score/orchestra/NAME.txt (and NAME-marks.txt) of the singers' branch, in the prelude's format. It may cover the whole stretch or a run of bars in it.
 Writes OUT_DIR/orch.json (the lines as in ../../merged/score-data.js, with the first and last bar that have them) and OUT_DIR/joined.musicxml,
 the voices, the piano and the orchestra in one score, so that Verovio gives every bar one width for all of them."""
-import copy, json, pathlib, re, subprocess, sys
+import copy, functools, json, pathlib, re, subprocess, sys
 from fractions import Fraction as F
 from lxml import etree as E
 ST, NAME, OUT = pathlib.Path(sys.argv[1]).resolve(), sys.argv[2], pathlib.Path(sys.argv[3]).resolve(); here = pathlib.Path(__file__).resolve().parent
@@ -17,7 +17,7 @@ def whole():
     b, c = load(); own.update(b); full = {}
     if any(k[0] == 'timp1' for k in c): assert not any(k[0] == 'timp1' and ('timp', *k[1:]) in c for k in c); c = {('timp' if k[0] == 'timp1' else k[0], *k[1:]): v for k, v in c.items()}  # the first of two players has one name in all scenes
     for x in D['bars']:
-        q = dict(beats=x['time'][0] * 4 // x['time'][1], fifths=x['keyFifths']); full[x['bar']] = q
+        q = dict(beats=F(x['time'][0] * 4, x['time'][1]), fifths=x['keyFifths']); full[x['bar']] = q
         if x['bar'] in b and b[x['bar']] != q: print(f"{NAME} bar {x['bar']}: the orchestra has {b[x['bar']]}, the voices {q}"); assert b[x['bar']]['beats'] == q['beats']; full[x['bar']] = b[x['bar']]
     for k in c:  # a drum has no pitch: its notes stand on the middle line
         if k[0] == 'drum': c[k] = ([e if e[0] != 'n' else (*e[:4], [('d', 0, 3, '')], *e[5:]) for e in c[k][0]], *c[k][1:])
@@ -31,6 +31,23 @@ import build, musicxml
 musicxml.DIV = 1440; musicxml.TYPE.update({v + 'q': v + 'q' for v in ('8', '16', '32')}, **{'64': '64th'})
 # triplets inside a longer triplet are written as nine in the time of four, as in the prelude, because Verovio loses its place in a tuplet within a tuplet. Crooks stay as printed.
 parse.CROOK = type('Crooks', (dict,), {'__contains__': lambda s, k: False})(parse.CROOK)
+# 9/8 bars are four and a half quarters long, a number that json does not take, and their eighths are beamed in threes
+json.dump = functools.partial(json.dump, default=float); groups = musicxml.groups
+def threes(ev, sc, L):
+    if L != F(9, 2): return groups(ev, sc, L)
+    third = lambda e: (*e[:1], e[1] / F(3, 2), *e[2:]); tup = groups(ev, sc, L)[0]; return tup, groups([third(e) for e in ev], sc, L)[1]
+musicxml.groups = threes
+def wide(m):  # a player in 3/4 while the bar is in 9/8: two in the time of three, where the exporter only knows three in the time of two. With triplets inside, the lengths are plain 9/8 ones
+    for n in m.findall('note'):
+        t = n.find('time-modification')
+        if t is None: continue
+        v = {'whole': 4, 'half': 2, 'quarter': 1, 'eighth': F(1, 2), '16th': F(1, 4), '32nd': F(1, 8), '64th': F(1, 16)}[n.findtext('type')]; r = F(int(n.findtext('duration')), musicxml.DIV) / (v * (2 - F(1, 2 ** len(n.findall('dot')))))
+        if r < 1: continue
+        assert r in (1, F(3, 2)), r
+        if r == 1: n.remove(t); [y.remove(q) for y in n.findall('notations') for q in y.findall('tuplet')]; continue
+        t.find('actual-notes').text = '2'; t.find('normal-notes').text = '3'
+        for q in n.iter('tuplet-actual'): q.find('tuplet-number').text = '2'
+        for q in n.iter('tuplet-normal'): q.find('tuplet-number').text = '3'
 def tails(m):  # the quick notes that end a trill (64ths): the exporter leaves them unbeamed
     run = []
     for n in m.findall('note') + [None]:
@@ -85,7 +102,7 @@ for p, name, _ in build.NAMES:
     s = E.SubElement(pl, 'score-part', id=p); E.SubElement(s, 'part-name').text = name
     musicxml.part(root, p, True); P = root[-1]; ms = P.findall('measure'); assert len(ms) == len(time) == len(D['bars']); way = next(l['hands'] for l in j['lines'] if l['id'] == p); last = None
     for i, m in enumerate(ms):
-        five(m); tails(m)
+        five(m); tails(m); wide(m)
         for x in m.iter('mfp'): x.tag = 'other-dynamics'; x.text = 'mfp'
         for a in m.findall('attributes'):
             for k in a.findall('key'): a.remove(k)
@@ -96,5 +113,7 @@ for p, name, _ in build.NAMES:
             a = m.find('attributes'); a = a if a is not None else m.makeelement('attributes', {}); m.insert(0, a) if a.getparent() is None else None
             k = E.Element('key'); E.SubElement(k, 'fifths').text = str(key); a.insert(1 if a.find('divisions') is not None else 0, k); last = key
         for q in m.findall('sound'): m.remove(q)
+for d in list(root.iter('direction')):  # notes the typist left for the reader ("kun: 3/4 over 9/8") are not in the print
+    if re.fullmatch(r'[a-z0-9, ]+: \d/\d (over|with) .*', ''.join(d.itertext()).strip()): d.getparent().remove(d)
 X.write(str(OUT / 'joined.musicxml'), xml_declaration=True, encoding='UTF-8')
 print(NAME, 'orchestra', len(j['lines']), 'lines, bars', min(own), 'to', max(own), 'of', len(D['bars']), '; problems', parse.problems)
