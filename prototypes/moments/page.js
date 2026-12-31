@@ -116,7 +116,8 @@ addEventListener('keydown', ev => { if ($('#one').hidden) return; if (ev.key ===
 addEventListener('hashchange', () => show(location.hash.slice(1)))
 
 // ---------------------------------------------------------------- the story
-$('#stops').innerHTML = STORY.map(s => `<article class="stop"><div class="pic grain">${scene(s.id)}</div><h3>${esc(s.when)}<small>${esc(s.where)}</small></h3><p>${esc(s.text)}</p>${s.src.map((u, i) => `<a href="${esc(u)}">Source${s.src.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</article>`).join('')
+document.querySelectorAll('[data-words]').forEach(p => { p.textContent = WORDS.can[p.dataset.words] })
+$('#stops').innerHTML = STORY.map(s => `<article class="stop"><div class="pic grain">${scene(s.id)}</div><h3>${esc(s.when)}<small>${esc(s.where)}</small></h3><p>${esc(WORDS.story[s.id])}</p>${s.src.map((u, i) => `<a href="${esc(u)}">Source${s.src.length > 1 ? ' ' + (i + 1) : ''}</a>`).join('')}</article>`).join('')
 const slide = d => { const w = $('.stop').offsetWidth + 18; $('#stops').scrollBy({ left: d * w, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) }
 $('.arrows').onclick = ev => { const b = ev.target.closest('button'); if (b) slide(+b.dataset.by) }
 $('#stops').onkeydown = ev => { if (ev.key === 'ArrowRight') { ev.preventDefault(); slide(1) } if (ev.key === 'ArrowLeft') { ev.preventDefault(); slide(-1) } }
@@ -154,7 +155,7 @@ fetch('moments.json').then(r => r.json()).then(list => {
   ALL = list.map((e, i) => ({ ...e, i, text: plain([e.name, ...e.aka, e.work, e.workEn, e.composer, e.words, ...e.seen.map(s => s.title + ' ' + s.what)].join(' ')) })).sort((a, b) => rank(a.id) - rank(b.id) || a.i - b.i)
   wall(); duet()
   const t = ALL.filter(e => e.tune), k = t.filter(e => e.tune.checked).length
-  $('#credits').textContent = `${ALL.length} passages. ${t.length} have a tune: ${k} read from a score, ${t.length - k} from memory. The marks inside an act or movement are placed by eye. All pictures are drawn in code. The sound is the free tiny-orchestra sample set, and instruments play the sung lines.`
+  $('#credits').textContent = `${ALL.length} passages. ${t.length} have a tune: ${k} read from a score, ${t.length - k} from memory. The marks inside an act or movement are placed by eye. All pictures are drawn in code. The words are written by Gemini Neon and checked against the sources. The sound is the free tiny-orchestra sample set, and instruments play the sung lines.`
   show(location.hash.slice(1))
 }).catch(e => { console.error(e); $('#none').hidden = false; $('#none').textContent = 'The list could not load. Reload the page to try again.' })
 }

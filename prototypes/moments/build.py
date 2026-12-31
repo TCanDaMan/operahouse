@@ -4,7 +4,7 @@ The package is npm tiny-orchestra 0.2.0 (CC0), unpacked: `npm pack tiny-orchestr
 import base64, json, pathlib, shutil, sys
 here, out, pkg = pathlib.Path(__file__).parent, pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 (out / 'audio/samples').mkdir(parents=True, exist_ok=True)
-for f in ('index.html', 'scenes.js', 'story.js', 'page.js', 'moments.json'): shutil.copy(here / f, out / f)
+for f in ('index.html', 'scenes.js', 'story.js', 'words.js', 'page.js', 'moments.json'): shutil.copy(here / f, out / f)
 for f in (pkg / 'dist').glob('*.js'):
     if f.name not in ('node.js', 'midi.js', 'wav.js') or f.name in (pkg / 'dist/index.js').read_text(): shutil.copy(f, out / 'audio' / f.name)
 used = {'timpaniRoll'}  # the timpani ask for it

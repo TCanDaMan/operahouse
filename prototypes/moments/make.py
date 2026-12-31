@@ -4,6 +4,7 @@
 A tune is text: "D5/.5 r/1 C5/1/3 |" = pitch / length in quarter notes; | marks a bar line and every bar is added up.
 Every film, programme or event needs a source that was read. Tunes with an empty `checked` are from memory."""
 import json, re, sys
+from tunes2 import TUNES
 from fractions import Fraction as F
 W = 'https://en.wikipedia.org/wiki/'
 ENO = 'https://www.eno.org/discover-opera/10-famous-opera-songs-in-movies/'
@@ -50,6 +51,7 @@ def tune(bpm, text, by, checked='', bar=None, under=()):
 
 def add(id, name, composer, work, year, kind, where, place, about, seen, workEn='', aka=(), lang='', words='', means='', sung=(), lead=(), speed='walking', meter='', mood=(), t=None, open=None, more=''):
     """place = (what the work is divided into, how many, which one, roughly how far through it 0-1), or None"""
+    if id in TUNES: t = tune(**TUNES[id])
     e = dict(id=id, name=name, aka=list(aka), kind=kind, work=work, workEn=workEn, composer=composer, year=year, lang=lang, where=where,
              place=dict(zip(('unit', 'of', 'n', 'spot'), place)) if place else None,
              words=words, means=means, sung=list(sung), lead=list(lead), speed=speed, meter=meter, mood=list(mood), about=about, more=more, seen=[])
@@ -70,7 +72,7 @@ add('wagner-walkure-ride', 'Ride of the Valkyries', WGN, 'Die Walküre', 1870, O
      ('The Blues Brothers', 1980, 'film', 'The chase led by the leader of the neo-Nazis.', EBERT),
      ('8½', 1963, 'film', 'Heard in Fellini’s film.', W+'Ride_of_the_Valkyries')],
     workEn='The Valkyrie', aka=['Kill the wabbit', 'Flight of the Valkyries', 'Walkürenritt', 'the helicopter music'], lang='de', words='Hojotoho! Heiaha!', means='War cries. They mean nothing but noise.', sung=['women'], lead=['brass'], speed='fast', meter='9/8', mood=['triumphant', 'scary', 'grand'],
-    t=tune(132, 'F#3/.5 | B3/.75 F#3/.25 B3/.5 D4/1.5 B3/1.5 | D4/.75 B3/.25 D4/.5 F#4/1.5 D4/1.5 | F#4/.75 D4/.25 F#4/.5 A4/1.5 A3/1.5 | D4/.75 A3/.25 D4/.5 F#4/3', 'horn', bar=F(9,2),
+    t=tune(132, 'F#3/.5 | B3/.75 F#3/.25 B3/.5 D4/1.5 B3/1.5 | D4/.75 B3/.25 D4/.5 F#4/1.5 D4/1.5 | F#4/.75 D4/.25 F#4/.5 A4/1.5 A3/1.5 | D4/.75 A3/.25 D4/.5 F#4/3', 'horn', 'https://archive.org/details/diewalkre00wagn_3', bar=F(9,2),
       under=[('trombone', 'r/.5 | B2/4.5 | B2/4.5 | D3/4.5 | D3/4.5')]))
 add('puccini-turandot-nessun-dorma', 'Nessun dorma', PUC, 'Turandot', 1926, OPERA, 'Act III, near the start, Calaf alone', ('Act', 3, 3, .1),
     'A princess has ordered that nobody in Peking may sleep until someone finds out the stranger’s name. If they fail by dawn, she must marry him. He stands in the dark, sure that he will win.',
@@ -125,7 +127,7 @@ add('rossini-tell-finale', 'William Tell, the gallop', ROS, 'Guillaume Tell', 18
      ('Bugs Bunny Rides Again', 1948, 'cartoon', 'A chase on horseback.', FLOSS),
      ('The Band Concert', 1935, 'cartoon', 'Mickey Mouse conducts it through a tornado.', W+'William_Tell_Overture')],
     workEn='William Tell', aka=['Lone Ranger theme', 'the horse racing music'], lead=['trumpet', 'brass', 'strings'], speed='fast', meter='2/4', mood=['triumphant', 'happy'],
-    t=tune(152, 'B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 B4/.5 B4/.25 B4/.25 | E5/.5 F#5/.5 G#5/.5 B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 E5/.5 G#5/.25 G#5/.25 | F#5/.5 D#5/.5 B4/.5 B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 B4/.5 B4/.25 B4/.25 | E5/.5 F#5/.5 G#5/.5 E5/.25 G#5/.25 | B5/1.25 A5/.25 G#5/.25 F#5/.25 | E5/.5 G#5/.5 E5/.5', 'trumpet', bar=2,
+    t=tune(152, 'B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 B4/.5 B4/.25 B4/.25 | E5/.5 F#5/.5 G#5/.5 B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 E5/.5 G#5/.25 G#5/.25 | F#5/.5 D#5/.5 B4/.5 B4/.25 B4/.25 | B4/.5 B4/.25 B4/.25 B4/.5 B4/.25 B4/.25 | E5/.5 F#5/.5 G#5/.5 E5/.25 G#5/.25 | B5/1.25 A5/.25 G#5/.25 F#5/.25 | E5/.5 G#5/.5 E5/.5', 'trumpet', 'https://archive.org/details/guglielmotellwil00ross_0', bar=2,
       under=[('horn', 'r/.5 | E3/.5 B3/.5 E3/.5 B3/.5 | E3/.5 B3/.5 E3/.5 B3/.5 | E3/.5 B3/.5 E3/.5 B3/.5 | B3/.5 F#3/.5 B3/.5 F#3/.5 | E3/.5 B3/.5 E3/.5 B3/.5 | E3/.5 B3/.5 E3/.5 B3/.5 | B3/.5 F#3/.5 B3/.5 F#3/.5 | E3/.5 B3/.5 E3/.5')]))
 add('rossini-barbiere-largo', 'Largo al factotum', ROS, 'Il barbiere di Siviglia', 1816, OPERA, 'Act I, Figaro’s entrance', ('Act', 2, 1, .15),
     'Figaro walks in and tells the whole street how busy, clever and wanted he is. Everybody is calling his name, and he does the calling himself.',
@@ -242,7 +244,7 @@ add('offenbach-orphee-cancan', 'The Can-can', 'Jacques Offenbach', 'Orphée aux 
     [('Moulin Rouge!', 2001, 'film', 'Turns up in the pitch for the show.', 'https://eno.org/?p=114086'),
      ('The Little Mermaid', 1989, 'cartoon', 'The chef chases Sebastian the crab around the kitchen.', 'https://eno.org/?p=114086')],
     workEn='Orpheus in the Underworld', aka=['Galop infernal', 'cancan'], lead=['strings', 'brass'], speed='fast', meter='2/4', mood=['happy', 'playful'],
-    t=tune(150, 'C5/2 | D5/.5 F5/.5 E5/.5 D5/.5 | G5/1 G5/1 | G5/.5 A5/.5 E5/.5 F5/.5 | D5/1 D5/1 | D5/.5 F5/.5 E5/.5 D5/.5 | C5/.5 C6/.5 B5/.5 A5/.5 | G5/.5 F5/.5 E5/.5 D5/.5 | C5/2', 'violins', bar=2,
+    t=tune(150, 'C5/2 | D5/.5 F5/.5 E5/.5 D5/.5 | G5/1 G5/1 | G5/.5 A5/.5 E5/.5 F5/.5 | D5/1 D5/1 | D5/.5 F5/.5 E5/.5 D5/.5 | C5/.5 C6/.5 B5/.5 A5/.5 | G5/.5 F5/.5 E5/.5 D5/.5 | C5/2', 'violins', 'https://archive.org/details/orpheauxenfers00offe', bar=2,
       under=[('celliPizz', 'C3/.5 G3/.5 C3/.5 G3/.5 | G2/.5 G3/.5 G2/.5 G3/.5 | C3/.5 G3/.5 C3/.5 G3/.5 | C3/.5 G3/.5 C3/.5 G3/.5 | G2/.5 G3/.5 G2/.5 G3/.5 | G2/.5 G3/.5 G2/.5 G3/.5 | C3/.5 G3/.5 C3/.5 G3/.5 | G2/.5 G3/.5 G2/.5 G3/.5 | C3/1')]))
 add('rimsky-bumblebee', 'Flight of the Bumblebee', 'Nikolai Rimsky-Korsakov', 'The Tale of Tsar Saltan', 1900, OPERA, 'Act III, between two scenes', ('Act', 4, 3, .3),
     'A swan turns a prince into a bee so that he can fly across the sea, spy on the father who threw him away, and sting his aunts.',
@@ -397,6 +399,23 @@ add('strauss-zarathustra', 'Sunrise', 'Richard Strauss', 'Also sprach Zarathustr
     t=tune(66, 'r/2 | C4/2 G4/2 | C5/3.75 E5/.25 | Eb5/4 | r/1 G2/.5 C3/.5 G2/.5 C3/.5 G2/.5 C3/.5', 'trumpet*', bar=4,
       under=[('trumpet', 'r/2 | C4/2 G4/2 | C5/3.75 E5/.25 | Eb5/4'), ('basses', 'C2/2 | C2/4 | C2/4 | C2/4 | C2/4'), ('trombone', 'r/2 | r/4 | r/3.75 G3/.25 | G3/4'), ('horn', 'r/2 | r/4 | r/3.75 C4/.25 | C4/4'),
              ('timpani', 'r/2 | r/4 | r/4 | r/4 | G2/.5 C3/.5 G2/.5 C3/.5 G2/.5 C3/.5 G2/.5 C3/.5')]))
+
+# ---------------------------------------------------------------- Neon's words, with our corrections on top
+neon, fixes = json.load(open('neon-output.json')), json.load(open('neon-fixes.json'))
+def curly(s):
+    s = re.sub(r'(^|[\s(\[])"', r'\1“', s).replace('"', '”')
+    return re.sub(r"(^|[\s(\[“])'", r'\1‘', s).replace("'", '’')
+def neons(part):
+    extra = set(fixes.get(part, {})) - set(neon[part])
+    if extra: sys.exit(f'fixes for unknown keys: {extra}')
+    return {k: curly(v) for k, v in {**neon[part], **fixes.get(part, {})}.items()}
+about, what = neons('about'), neons('seen')
+for e in out:
+    e['about'] = about.pop(e['id'])
+    e['more'] = ''  # Neon's text already holds it
+    for i, s in enumerate(e['seen']): s['what'] = what.pop(f"{e['id']}#{i}", s['what'])
+if about or what: sys.exit(f'texts without a place: {list(about) + list(what)}')
+open('words.js', 'w').write('/* Written by make.py from neon-output.json and neon-fixes.json. */\nconst WORDS = ' + json.dumps(dict(story=neons('story'), can=neons('try')), ensure_ascii=False, indent=1) + '\n')
 
 # ---------------------------------------------------------------- checks
 bad = []

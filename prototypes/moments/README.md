@@ -15,4 +15,6 @@ Not in the list because no source confirmed them: Mendelssohn's "Italian" in Bre
 ## The page
 
 `index.html`, `page.js` (wall, one moment, sound), `scenes.js` (every picture, drawn in code), `story.js` (why opera mattered, with sources). `python3 build.py OUT_DIR PACKAGE_DIR` puts the folder to publish together; the sounds are npm tiny-orchestra 0.2.0 (CC0). Published at the artifact named in project memory. A moment has its own address: `#bizet-carmen-habanera`.
-The words are Claude's first draft.
+The words are Neon's. `neon_prompt.py` writes the fact sheet (`NEON_PROMPT.md`), `neon-output.json` is the answer untouched, `neon-fixes.json` holds the lines corrected after checking them against the facts, and `make.py` puts them together (`moments.json`, `words.js`). Change wording in `neon-fixes.json`, not in `make.py`.
+
+`tunes2.py` holds the second round of tunes, read from printed scores on archive.org; page numbers are in the comments. Still silent, because no openly readable score turned up: La mamma morta, Song to the Moon, the Organ Symphony. Parsifal's opening links to the player. The Bumblebee is from memory.
