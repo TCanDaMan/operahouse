@@ -59,6 +59,14 @@ final class HandsTests: XCTestCase {
         open(0.4); at(0.6, 0.4).press(forDuration: 2.5); wait(0.5); XCTAssertFalse(playing, "a hold is not a tap")
         at(0.6, 0.4).tap(); wait(1); at(0.6, 0.4).press(forDuration: 2.5); wait(0.5); XCTAssert(playing); shot("after-hold")
     }
+    /// Built with PROBE, this leaves Documents/heard.caf and probe.txt to hold against the recordings.
+    func testPlayersInFront() {
+        open(0.45); at(0.6, 0.4).tap(); wait(3); XCTAssert(playing)
+        for name in ["Trumpets", "Horns"] where app.buttons[name].exists {
+            app.buttons[name].tap(); wait(12); XCTAssert(app.buttons[name].isSelected); app.buttons[name].tap(); wait(2)
+        }
+        at(0.6, 0.4).press(forDuration: 6); wait(2); XCTAssert(playing); shot("players-in-front")
+    }
     func testSeatsNamesAndDetails() {
         open(0.4)
         let horns = app.buttons["Horns"]

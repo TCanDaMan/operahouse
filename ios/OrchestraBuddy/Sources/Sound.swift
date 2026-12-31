@@ -67,6 +67,9 @@ final class Sound {
 
     func play(from second: Double, front: [String]) -> Bool {
         guard let f = file, wake() else { return false }
+        #if PROBE
+        record()
+        #endif
         silence()
         let rate = f.processingFormat.sampleRate, frame = AVAudioFramePosition(max(0, second) * rate), left = f.length - frame
         guard left > 0 else { return false }
@@ -78,6 +81,16 @@ final class Sound {
         return true
     }
     func stop() { silence(); playing = false }
+    #if PROBE
+    /// For measuring only: everything sent to the loudspeaker, in Documents/heard.caf, to hold against the recordings.
+    private var tape: AVAudioFile?
+    private func record() {
+        guard tape == nil else { return }
+        let m = engine.mainMixerNode, f = m.outputFormat(forBus: 0)
+        tape = try? AVAudioFile(forWriting: URL.documentsDirectory.appending(path: "heard.caf"), settings: f.settings)
+        m.installTap(onBus: 0, bufferSize: 4096, format: f) { [weak self] b, _ in try? self?.tape?.write(from: b) }
+    }
+    #endif
     private func silence() {
         main.stop()
         for (_, l) in leads { l.node.stop(); idle.append(l.node) }
@@ -106,9 +119,22 @@ final class Sound {
             guard left > 0 else { idle.append(node); continue }
             engine.disconnectNodeOutput(node); engine.connect(node, to: engine.mainMixerNode, format: f.processingFormat)
             node.volume = 0
-            node.scheduleSegment(f, startingFrame: frame, frameCount: AVAudioFrameCount(left), at: nil)
+            inPieces(f, on: node, from: frame)
             node.prepare(withFrameCount: 4096); node.play(at: host(t))
             leads[id] = Lead(node: node, file: f, gain: 0, target: 1)
+        }
+    }
+    /// Reading a line straight through, Apple's decoder silently skips packets it dislikes, and the line creeps ahead of the orchestra (up to a tenth of a second),
+    /// or goes silent for good. A jump always lands right. So the line is read in short pieces, each with its own place in time, from two readers in turn:
+    /// one reader alone would see nothing to jump over.
+    private func inPieces(_ f: AVAudioFile, on node: AVAudioPlayerNode, from first: AVAudioFramePosition) {
+        let rate = f.processingFormat.sampleRate, piece = AVAudioFramePosition(rate * 2)
+        let readers = [f, (try? AVAudioFile(forReading: f.url)) ?? f]
+        var at = first, turn = 0
+        while at < f.length {
+            let n = min(piece, f.length - at)
+            node.scheduleSegment(readers[turn], startingFrame: at, frameCount: AVAudioFrameCount(n), at: AVAudioTime(sampleTime: at - first, atRate: rate))
+            at += n; turn = 1 - turn
         }
     }
     /// Called every frame: loudness moves in small steps, never with a click.

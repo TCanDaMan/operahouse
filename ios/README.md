@@ -13,5 +13,6 @@ Not here yet: moving notes with the Pencil, slower playback, pulling the players
 ## Checking it
 
 - `OrchestraBuddyUITests` drives the page the way hands do and keeps screenshots: run the `OrchestraBuddy` scheme's tests on an iPad and an iPhone simulator. Pinching back out has to be done by hand.
-- Built with `SWIFT_ACTIVE_COMPILATION_CONDITIONS=PROBE`, the app writes one line a second to `Documents/probe.txt`: the place in the recording against the machine's clock, and the time each frame took.
+- Built with `SWIFT_ACTIVE_COMPILATION_CONDITIONS=PROBE`, the app writes one line a second to `Documents/probe.txt`: the place in the recording against the machine's clock, and the time each frame took. It also records what goes to the loudspeaker in `Documents/heard.caf`.
+- Lines are played in two-second pieces (`Sound.inPieces`): Apple's decoder drops packets from these files when it reads them straight through.
 - `screenshots/` shows how it looked on iPad Pro 13-inch and iPhone 18 Pro.

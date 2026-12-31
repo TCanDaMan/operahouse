@@ -94,8 +94,9 @@ final class ScoreSurface: UIView {
         guard end - lastLine >= 1, work.count > 1 else { return }
         lastLine = end; let w = work.sorted(), a = apart.sorted()
         func at(_ x: [Double], _ q: Double) -> Double { x.isEmpty ? 0 : x[Int(q * Double(x.count - 1))] }
-        let s = String(format: "clock %.3f heard %.3f shown %.3f playing %d wide %d sp %.2f frames %d work %.2f/%.2f/%.2f apart %.1f/%.1f/%.1f\n", end, player.sound.heard,
-                       player.score.seconds(player.pos), player.playing ? 1 : 0, player.wide ? 1 : 0, stage.cam.sp, w.count, at(w, 0.5), at(w, 0.95), w.last!, at(a, 0.5), at(a, 0.95), a.last ?? 0)
+        let s = String(format: "clock %.3f heard %.3f shown %.3f playing %d wide %d sp %.2f frames %d work %.2f/%.2f/%.2f apart %.1f/%.1f/%.1f front %@\n", end, player.sound.heard,
+                       player.score.seconds(player.pos), player.playing ? 1 : 0, player.wide ? 1 : 0, stage.cam.sp, w.count, at(w, 0.5), at(w, 0.95), w.last!, at(a, 0.5), at(a, 0.95), a.last ?? 0,
+                       player.front.isEmpty ? "-" : player.front.sorted().map { player.score.lines[$0].id }.joined(separator: ","))
         try? Self.paper?.write(contentsOf: Data(s.utf8)); work = []; apart = []
     }
     #endif
