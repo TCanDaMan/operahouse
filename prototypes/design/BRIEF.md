@@ -23,9 +23,9 @@ more to understand and learn underneath."
 2. Three depths on the same music: new here, curious, deep end.
 3. Tracks across an opera: going tonight (20 minutes of preparation), motifs, one instrument's chair,
    ideas and philosophy, stagings through the years.
-4. Play along: a musician picks their part, chooses a passage, and plays with a recording, the full
-   orchestra, the orchestra minus their part, or piano. tromboneexcerpts.org is the reference: many
-   recordings of one passage side by side.
+4. Play along, kept simple: a musician picks a part and a passage, sees that passage on the page, and
+   chooses which recording to play against. Nothing listens to them or scores them.
+   tromboneexcerpts.org is the reference: many recordings of one passage side by side.
 5. Opera houses: pick a performance near you, choose a seat, hear roughly how it sounds from there.
    A model of San Francisco's War Memorial Opera House exists. Das Rheingold opens there May 29, 2027.
 
@@ -53,3 +53,12 @@ widgets, not yet a product. Use its musical facts; do not copy its layout.
    from opening the app, into Parsifal, following the prelude's opening, changing zoom and depth,
    to play-along. Real interaction, not pictures of screens.
 3. `CRITIQUE.md`, under 300 words: the hardest honest critique of the six-bars page.
+
+## Newer direction, 2026-12-31 (wins over anything above that disagrees)
+
+- **More than e-learning.** The listener is highly visual and dislikes classrooms and lectures. No modules, quizzes, progress bars or course language. Test: do you understand something by seeing, hearing or handling it before you read a word? Words come last and stay short.
+- **Touchstones, in the listener's words.** Tod Machover's *Hyperscore*: "it was incredible". *Midisoft*: "seeing the score on the page and playing back was wonderful". They also built a casino game app, Ridotto, because they wanted to learn the games. Our reading: let people handle music as shapes, show the score moving as it sounds, and learn by making and playing. Borrow the feeling, not the screens.
+- **One landscape.** The whole opera is visible at once, then scenes, phrases, single bars. A motif can be followed as it moves between instruments and returns changed. Newcomers and experts share the same place; experts go deeper.
+- **Two modes on the same bar numbers.** *Study* comes first: our own rendered orchestra with every line separate, plus a good grand piano; loop, slow, solo, mute. *Listen*: a full recording plays in the listener's own app while our page follows. Switching keeps your bar.
+- **Listen is one tap.** A plain link opens the recording in Apple Music. The listener presses play there, comes back, and taps once at a moment we show ("tap at the top of the climb"). The page then runs from our own bar timings, with small earlier and later nudges. "Tap again to catch up" is always in reach, because pausing or skipping breaks the match. Never one button that starts both, and no microphone.
+- **Play along is low tech.** The passage on the page and a choice of recordings to play against. No scoring or live listening.
