@@ -2308,6 +2308,7 @@ V gur 228 | 0+4:r
 V par 228 | 0+.75:r .75+.25:C4=Und 1+.75:C4=einst 1.75+.25:C#4=am 2+.75:C#4=Wal- 2.75+.25:D4=des- 3+1/3:D4=sau- 10/3+1/3:B3=me 11/3+1/3:A3=vor-
 V kun 228 | 0+4:r
 R1 228 | 0+.75:G3 .75+.25:C4 1+.75:C4 1.75+.25:C#4 2+.75:A3,C#4 2.75+.25:Bb3,D4 3+.75:B3,D4 3.75+.25:F4
+# ? bar 228 L1: the print has only the sharp for F here, so D natural; the same figure in bar 227 has sharps for both D and F. D sharp entered as the likely note
 L1 228 | 0+.75:G2,D3,F3 .75+.25:G2,D#3,F#3 1+.75:D#3,F#3 1.75+.25:E3 2+1/3:G2,F3 7/3+1/3:G2,F3 8/3+1/3:G2,F3 3+1:G2,F3
 S1 228 | 0+1:r 1+1:G2 2+2:r
 # ---- page 51, system 1

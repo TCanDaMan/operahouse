@@ -685,6 +685,7 @@ S1 159 | 0+4:Eb2
 V kli 160 | 0+1.5:F3=Mei- 1.5+.5:Db4=ster 2+1:F3=du 3+.5:G3=mir 3.5+.25:r 3.75+.25:G3=ge-
 R1 160 | 0+4:Bb3,Db4
 D1 160 | 0+3:F3 3+1:G3 3.75+g:F3,G3
+# ? bars 160-161: a line joins the low E flat of bar 159 to the plain E of bar 160, and the E flat there to the plain E of bar 161; read as slurs with E natural, but they could be ties
 L1 160 | 0+2:E2 2+2:Eb2
 V kli 161 | 0+.5:Bb3=fan- .5+.5:Ab3=gen 1+.75:r 1.75+.25:D4=ha- 2+.5:F3=ha! 2.5+1:r 3.5+.5:F3=den
 R1 161 | 0+1:D4 1+1%:~D4,Eb4,E4 2+1:F4 3+1%:~F4,F#4,G4
@@ -1610,7 +1611,7 @@ L1 369 | 0+3%:Eb3&G3&Bb3&Eb4,D3&D4,C3&C4,Bb2&Bb3,G2&G3,Bb2&Bb3
 I1 370 | 0+3%:(C6),(C6),(Bb5),(Bb5),(Ab5),(Ab5),(G5),(G5),(F5),(F5),(G5),(G5)
 R1 370 | 0+3%:C5&Eb5&G5&C6,Bb4&D5&G5&Bb5,Ab4&Bb4&D5&Ab5,G4&Bb4&Eb5&G5,F4&C5&Eb5&F5,G4&Bb4&Eb5&G5
 L1 370 | 0+3%:Eb2&Eb3,E2&E3,F2&F3,G2&G3,Ab2&Ab3,G2&G3
-R1 371 | 0+.75:Ab4,C5,Eb5,Ab5 .75+.25:F4,Bb4,D5,F5 1+2%:Bb4&Eb5&Bb5,G4&Bb4&Eb5&G5,E4&G4&C5&Eb5,G4&C5&Eb5&G5
+R1 371 | 0+.75:Ab4,C5,Eb5,Ab5 .75+.25:F4,Bb4,D5,F5 1+2%:Bb4&Eb5&Bb5,G4&Bb4&Eb5&G5,Eb4&G4&C5&Eb5,G4&C5&Eb5&G5
 L1 371 | 0+.75:F2,F3 .75+.25:Ab2,Ab3 1+2%:G2&G3,Eb2&Eb3,C2&C3,A1&A2
 R1 372 | 0+.75:F4,Bb4,D5,F5 .75+.25:G4,Bb4,Eb5,G5 1+.75:G4,Bb4,Eb5,G5 1.75+.25:Ab4,C5,Eb5,Ab5 2+1:Ab4,C5,Eb5,Ab5
 L1 372 | 0+.75:Bb1,Bb2 .75+.25:Eb3,Bb3,Eb4 1+.75:Eb3,Bb3,Eb4 1.75+.25:Ab1,Eb2,Ab2 2+1:Ab1,Eb2,Ab2
