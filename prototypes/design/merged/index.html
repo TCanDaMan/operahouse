@@ -273,11 +273,11 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .fmap canvas{width:100%;height:100%;display:block}.fmap i{position:absolute;top:0;bottom:0;width:2px;background:var(--red);left:0;pointer-events:none}
 .fmap span{position:absolute;bottom:3px;font-size:13px;font-weight:600;padding-left:5px;border-left:1.5px solid #182e2b88;pointer-events:none;white-space:nowrap}
 .fwho h2{font-size:30px}.fwho .tabs button{padding:0 14px}
-.fbox{overflow-x:auto;scrollbar-width:none}.full+*{}
-#fstaff{display:block;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
-#fstaff text{font-family:"Noto Music","Apple Symbols","Segoe UI Symbol","DejaVu Sans",serif}
-#fstaff .num{font:600 12px "Helvetica Neue",Arial,sans-serif;fill:#53615a}#fstaff .who{font:600 14px "Helvetica Neue",Arial,sans-serif}#fstaff .dyn{font-family:var(--serif);font-style:italic;font-weight:700}#fstaff .meter{font-family:var(--serif);font-weight:700}
-#fstaff g.sounding{color:var(--red);fill:var(--red);stroke:none}#fstaff .fr{opacity:0}#fstaff .fr.sounding{opacity:1;fill:none}
+.fstage{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px var(--hair)}
+#fcv{display:block;width:100%;height:clamp(300px,calc(100dvh - 416px),760px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#fcv:active{cursor:grabbing}#fcv:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.fcaprow{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:46px}.fzoom{display:flex;gap:6px;flex:none}.fzoom .circle{width:44px;height:44px;background:#fffdf6;color:var(--ink);box-shadow:0 1px 5px #182e2b40;font-size:14px;font-weight:700}
+.pill.all{white-space:nowrap;flex:none}.fcap{margin:0;max-height:60px;overflow:hidden;font-size:15px;line-height:20px;color:var(--dim)}.fcap i{color:var(--ink)}
+.fmap.strip{height:48px;border-radius:10px;touch-action:none}.strip b{position:absolute;top:0;bottom:0;border-radius:7px;box-shadow:0 0 0 2px var(--ink),0 0 0 999px #fbf8f088;min-width:6px;pointer-events:none}
 .ftrans{display:flex;align-items:center;justify-content:center;gap:14px}.ftrans #fbar{flex:1;font-weight:600;color:var(--red)}.ftrans .fslow{flex:1;justify-content:flex-end}.fslow[aria-pressed=true]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
 #fplay{width:58px;height:58px;color:#fff}#fplay .i{width:25px;height:25px}
 .fmix{display:flex;flex-wrap:wrap;gap:8px}.fmix .tabs{flex:1 1 320px}.fmix .pill{min-height:52px}.fmix .pill[aria-pressed=true]{background:var(--ink);color:#fff}
@@ -286,7 +286,7 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .pit button{flex:1;flex-direction:column;gap:5px;font-size:14px;border-radius:12px;padding:8px 2px;min-height:56px;background:#3a302b;--on:0;white-space:nowrap}
 .pit button[aria-pressed=true]{background:#fffdf6;color:var(--ink);font-weight:700}
 .pit i{display:flex;gap:4px}.pit b{width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,#ffcf6b calc(var(--on)*100%),#75675c);box-shadow:0 0 calc(var(--on)*14px) calc(var(--on)*4px) #ffb84a}
-.fwords{font-size:15px;color:var(--dim);margin:0}.fwords i{color:var(--ink)}#fstaff .tempo{font:700 14px var(--serif)}.fcred{font-size:13px;color:var(--dim);max-width:70ch}.fcred a{min-height:0;min-width:0}.hint .link{display:inline;min-height:0;font-size:16px;text-decoration:underline}
+.fcred{font-size:13px;color:var(--dim);max-width:70ch}.fcred a{min-height:0;min-width:0}.hint .link{display:inline;min-height:0;font-size:16px;text-decoration:underline}
 @media(max-width:760px){.fmap{height:112px}.fmap span{font-size:11px;padding-left:3px}.pit{padding:12px 8px;border-radius:16px}.pit>div{gap:4px;max-width:100%!important}.pit button{font-size:12px}.fwho h2{font-size:26px}.fwho .tabs button{padding:0 10px}.full{gap:11px}.fmix .tabs button{font-size:13px}}
 </style>
 </head>
@@ -295,6 +295,7 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 <main id="app" class="wrap" tabindex="-1"></main>
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <script src="score-data.js"></script>
+<script src="stage.js"></script>
 <script src="full.js"></script>
 <script>
 'use strict'
