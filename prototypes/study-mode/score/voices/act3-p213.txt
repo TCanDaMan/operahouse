@@ -1182,8 +1182,8 @@ M 84 1.5 L p
 M 84 1.5 S1 tenuto
 M 84 2 L cresc.
 # bar 84, beat 3, upper staff: E5 has no flat in print, though the singer and the voice below both have Eb there; entered as printed. FULL SCORE p. 302: E flat; corrected
-# ? bar 84 U1, beat 2: D natural printed; clarinets and second violins were typed as D flat. For another look at the full score.
-U1 84 | 0+.75:r .75+.25:Db4 1+.75:D5 1.75+.25:G4 2+1.5:Eb5 3.5+.5:Ab4
+# FULL SCORE: bar 84 U1, beat 2: D flat, sign printed (clarinets 1 and 2, second violins, two readers); the vocal score prints a natural, although the same bar has D flat before it and in the voice. Entered as D flat.
+U1 84 | 0+.75:r .75+.25:Db4 1+.75:Db5 1.75+.25:G4 2+1.5:Eb5 3.5+.5:Ab4
 D1 84 | 0+1.5!:F4 1.5+.5:r 2+1:Eb4 3+1:r
 S1 84 | 0+1.5!:G3,Bb3 1.5+.5:E4 2+1:r 3+1:D4
 T1 84 | 0+2!:C2,C3 2+2:C3,Ab3

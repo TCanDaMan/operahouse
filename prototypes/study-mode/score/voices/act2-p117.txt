@@ -1773,7 +1773,7 @@ V c2c 75 | 0+3:r
 V par 75 | 0+3:r
 R1 75 | 0+1/3:C6 1/3+1/3:Db6 2/3+1/3:C6 1+1/3:Bb5 4/3+1/3:G5 5/3+1/3:C6 2+1/3:Ab5 7/3+1/3:F5 8/3+1/3:G5
 I1 75 | 0+3:C5
-# ? bar 75 L1, last note: E natural printed; the violas were typed as E flat. For another look at the full score.
+# FULL SCORE: bar 75 L1, last note: the violas have E with no sign, so E flat by the key; the vocal score prints E natural. Both are kept as printed.
 L1 75 | 0+1:Eb3 1+1:E3 2+.75:F3,D4 2.75+.25:G3,E4
 L2 75 | 0+3:C3
 M 76 2 L2 tr
@@ -1986,8 +1986,8 @@ V c2ab 84 | 0+3:r
 V c2b 84 | 0+3:r
 V c2c 84 | 0+3:r
 V par 84 | 0+3:r
-# ? bar 84 R1, F natural printed (and in bar 86, no sign); the first violins were typed as F flat in both bars. For another look at the full score.
-R1 84 | 0+1/3:Eb5 1/3+1/3:F5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:Db5 7/3+1/3:C5 8/3+1/3:Db5
+# FULL SCORE: bars 84 and 86 R1: F flat, sign printed in both bars (first violins, two readers); the vocal score prints F natural in bar 84 and no sign in bar 86. Entered as F flat.
+R1 84 | 0+1/3:Eb5 1/3+1/3:Fb5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:Db5 7/3+1/3:C5 8/3+1/3:Db5
 L1 84 | 0+1:Db4 1+1:D4 2+.75:Eb4 2.75+.25:E4
 L2 84 | 0+3:Bb3,G4
 # bar 85: left hand in bars 85, 89 and 91 to 94: the first and last note of each triplet also have stems down, so they are held on; only the triplets are entered
@@ -2036,7 +2036,7 @@ V c2ab 86 | 0+3:r
 V c2b 86 | 0+3:r
 V c2c 86 | 0+3:r
 V par 86 | 0+1:r 1+1:D4=Das 2+.75:Eb4=möcht' 2.75+.25:E4=ich
-R1 86 | 0+1/3:Eb5 1/3+1/3:F5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:Db5 7/3+1/3:C5 8/3+1/3:Db5
+R1 86 | 0+1/3:Eb5 1/3+1/3:Fb5 2/3+1/3:Eb5 1+1/3:D5 4/3+1/3:Eb5 5/3+1/3:D5 2+1/3:Db5 7/3+1/3:C5 8/3+1/3:Db5
 L1 86 | 0+1:C#4 1+1:D4 2+.75:Eb4 2.75+.25:E4
 L2 86 | 0+3:Bb3,G4
 # ---- page 132, system 1
