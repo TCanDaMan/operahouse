@@ -570,7 +570,7 @@ M 38 0 S1 slur 38 2.75
 # bar 39
 V par 39 | 0+1:E4=spie- 1+.5:A3=len, 1.5+1:r 2.5+.5:E4=ent-
 R1 39 | 0+.75:A4,C#5,E5 .75+.25:A4,E5 1+1:C#5,G5 2+1%:G#4&E5,G4&C#5,A4&E5
-L1 39 | 0+1%:E4,G4,B3 1+1:r 2+1:r
+L1 39 | 0+1%:E4,G4,A3 1+1:r 2+1:r
 M 39 0 U >
 M 39 .75 U !
 M 39 0 L >
@@ -936,9 +936,11 @@ M 66 2.5 L1 wedge
 V g1a 67 | 0+.5:r 0.5+.5:G5=Wir 1+.5:Bb5=ge- 1.5+.5:G5=ben 2+.5:F5=ihn 2.5+.5:Eb5=ver-
 V g1b 67 | 0+.5:r 0.5+.5:Db5=Wir 1+.5:Fb5=ge- 1.5+.5:Db5=ben 2+.5:Bb4=ihn 2.5+.5:Db5=ver-
 V g1c 67 | 0+.5:r 0.5+.5:Bb4=Wir 1+.5:Db5=ge- 1.5+.5:Bb4=ben 2+.5:Ab4=ihn 2.5+.5:G4=ver-
-V c1a 67 | 0+2:Fb5=_ 2+.5:Bb4=ren! 2.5+.5:r
-V c1b 67 | 0+2:Db5=_ 2+.5:Eb4=ren! 2.5+.5:r
+# bar 67: the first choir's E and C sharp are held over the change of key; the print respells them F flat and D flat
+V c1a 67 | 0+2:E5=~ 2+.5:Bb4=ren! 2.5+.5:r
+V c1b 67 | 0+2:C#5=~ 2+.5:Eb4=ren! 2.5+.5:r
 R1 67 | 0+.5:~C#5,E5,G#5 .5+2.5%:Bb4&Db5&G5,Db5&Fb5&Bb5,Bb4&Db5&G5,Ab4&Bb4&F5,G4&Db5&Eb5
+# ? bar 67, beat 1, lower staff: the sign before E3 is almost gone in the scan; a natural is likeliest (C sharp minor chord above), E flat if there is none
 L1 67 | 0+1:E3 1+1:r 2+.5:r 2.5+.5%:Eb3,F3,G3
 M 67 .5 R1 tenuto-2.5
 M 67 .5 U poco cresc.

@@ -3041,5 +3041,99 @@
    "german": "(Die Mädchen, von Verwunderung in Heiterkeit übergegangen, brechen jetzt in ein lustiges Gelächter aus. Während PARSIFAL immer näher zu den aufgeregten Gruppen tritt, entweichen unmerklich die Mädchen der ersten Gruppe und des ersten Chores hinter die Blumenhäge, um ihren Blumenschmuck zu vollenden.)",
    "english": "(The maidens, having passed from wonder to merriment, now break out into gay laughter. While Parsifal steps closer and closer to the excited groups, the maidens of the first group and of the first choir slip away unnoticed behind the flower hedges, to complete their adornment of flowers.)"
   }
- ]
+ ],
+ "second_reading": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "bars": [
+   8,
+   24,
+   30,
+   32,
+   37,
+   38,
+   39,
+   44,
+   47,
+   48,
+   51,
+   56,
+   57,
+   59,
+   60,
+   61,
+   69,
+   74,
+   79,
+   80,
+   81,
+   87,
+   90,
+   91,
+   92,
+   93
+  ],
+  "drawn_at_random": [
+   8,
+   30,
+   37,
+   38,
+   39,
+   44,
+   47,
+   48,
+   51,
+   59,
+   60,
+   69,
+   74,
+   79,
+   80,
+   81,
+   87,
+   90,
+   93
+  ],
+  "doubtful_added": [
+   24,
+   32,
+   56,
+   57,
+   61,
+   91,
+   92
+  ],
+  "result": "no wrong pitch or word in 26 bars; one wrong length (bar 81); a few wedges and one accent were missing in bars 56-58 and 92, now added",
+  "differences": [
+   {
+    "bar": 81,
+    "what": "left hand, beat 3: the lower A flat is printed as a quarter note of its own, it had been left out; corrected",
+    "right": "second"
+   },
+   {
+    "bar": 24,
+    "what": "2nd sopranos of the second choir: the print does have A sharp, the first reader's comment is right about it; A natural kept for the full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 32,
+    "what": "3rd sopranos of the first choir: D printed without a flat; D flat kept, full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 56,
+    "what": "E without a sharp in bars 56 and 57, but bars 55 and 58 print E sharp in the same figure; E sharp kept",
+    "right": "first"
+   },
+   {
+    "bar": 61,
+    "what": "left hand's run is half a beat too long as printed; the right hand's three eighths have no 3, so the first reader's timing fits; full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 87,
+    "what": "D after D sharp in the left hand, no natural printed; D natural kept, full score to settle",
+    "right": "first"
+   }
+  ]
+ }
 }

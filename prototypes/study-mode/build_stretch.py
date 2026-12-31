@@ -14,7 +14,7 @@ LEV={'ppp':.08,'pp':.18,'p':.32,'mp':.42,'mf':.55,'f':.74,'ff':.92,'fff':1.}
 TITLES={'act1-p007':'Parsifal, Act I: the last bars of the prelude, as the curtain opens','act1-p008':'Parsifal, Act I: the opening, to the squires and Kundry','act1-p022':"Parsifal, Act I: Gurnemanz's story",'act1-p040':'Parsifal, Act I: the swan','act1-p056':'Parsifal, Act I: the walk to the Grail castle',
   'act1-p068':"Parsifal, Act I: Titurel's demand and Amfortas's lament",'act1-p089':'Parsifal, Act I: the end of the Grail scene','act2-p163':"Parsifal, Act II: Kundry tells of Parsifal's mother",'act3-p229':'Parsifal, Act III: Good Friday',
   'act3-p202':'Parsifal, Act III: prelude, Kundry found, Parsifal arrives','act3-p240':'Parsifal, Act III: the funeral procession',
-  'act2-p175':'Parsifal, Act II: after the kiss','act2-p189':'Parsifal, Act II: the spear, to the end of the act','act2-p094':'Parsifal, Act II: Klingsor and Kundry','act3-p213':"Parsifal, Act III: Parsifal and Gurnemanz"}
+  'act2-p175':'Parsifal, Act II: after the kiss','act2-p189':'Parsifal, Act II: the spear, to the end of the act','act3-p251':'Parsifal, Act III: the spear returns, to the end of the opera','act2-p117':'Parsifal, Act II: the Flowermaidens, first part','act2-p147':'Parsifal, Act II: the Flowermaidens, third part, and Kundry\'s call','act2-p094':'Parsifal, Act II: Klingsor and Kundry','act3-p213':"Parsifal, Act III: Parsifal and Gurnemanz"}
 
 class Piece:
     def __init__(s,name):
@@ -29,7 +29,9 @@ class Piece:
     def key(s,b): k=[x for x in s.o['K'] if x<=b]; return s.o['K'][max(k)] if k else 0
     def meter(s,b): return s.sig[max(x for x in s.sig if x<=b)]
     def abs(s,b,q=0): return (s.start[b] if b in s.start else s.end)+F(q)
-    def bar(s,x): b=bisect.bisect_right([s.start[k] for k in range(s.a,s.z+2)],x)-1+s.a; b=min(b,s.z); return b,x-s.start[b]
+    def bar(s,x):
+        if not hasattr(s,'st'): s.st=[s.start[k] for k in range(s.a,s.z+2)]
+        b=bisect.bisect_right(s.st,x)-1+s.a; b=min(b,s.z); return b,x-s.start[b]
     # ---- speed
     def tempo(s):
         L=[(s.abs(r[0],F(str(r[1]))),r[2],len(r)>3) for r in json.load(open(HERE+'/score/voices/tempo.json')).get(s.name) or [[s.a,0,60]]]
@@ -232,6 +234,8 @@ def pieces(q,d,unit):   # a length that no single note can show, cut into tied n
     out=[]
     while d>0:
         room=unit-q%unit if q%unit else d
+        if q%unit and room<d and not plain(room) and ratio(room): out.append((q,room)); q+=room; d-=room; continue     # first finish the triplet
+        if d<=unit and ratio(d) and not plain(d): out.append((q,d)); break
         for c in sorted((t*f for t in TY for f in(F(1),F(3,2))),reverse=True):
             if c<=d and (c<=room or room==d): break
         else: raise ValueError(f'length {d}')
@@ -505,6 +509,10 @@ def xml(pc):
             if not wrote: v=Voice(pc,m,b,1); v.note(F(0),v.sz,None,'whole',0)
         accidentals(pc,pt)
     pt=sub(R,'part',id=f'P{len(ids)}'); C={1:staffclefs(pc,1),2:staffclefs(pc,2)}; vs=sorted({p.k for p in pc.P if p.k[0]!='G'})
+    high={}; onstaff=set()                 # per voice and bar: the notes; per staff and bar: is there anything
+    for n in pc.S:
+        b=pc.bar(n['x'])[0]; high.setdefault((n['k'],b),[]).append(midi(n['n']))
+        if n['k'][0]!='G': onstaff.add((n['st'],b))
     for b in range(pc.a,pc.z+1):
         m=sub(pt,'measure',number=b); head(m,b,[C[1][b],C[2][b]])
         if not pc.lines:
@@ -516,9 +524,9 @@ def xml(pc):
         wrote=False
         for st in(1,2):
             ks=[k for k in vs if (k[0] in 'RUMDI')==(st==1) and any(p.b==b and p.k==k for p in pc.P)]; EV={k:events(b,k) for k in ks}; sung=[k for k in ks if any(e['ps'] for e in EV[k])]
-            hi=lambda k:-sum(midi(n['n']) for n in pc.S if n['k']==k and pc.bar(n['x'])[0]==b)/max(1,sum(1 for n in pc.S if n['k']==k and pc.bar(n['x'])[0]==b))
+            hi=lambda k:-sum(high.get((k,b),[]))/max(1,len(high.get((k,b),[])))
             sung.sort(key=hi)
-            if not sung and not any(n['st']==st and pc.bar(n['x'])[0]==b and n['k'][0]!='G' for n in pc.S): sung=[None]
+            if not sung and (st,b) not in onstaff: sung=[None]
             for i,k in enumerate(sung):
                 if wrote: x=sub(m,'backup'); sub(x,'duration',round(pc.size(b)*DIV))
                 wrote=True; v=Voice(pc,m,b,(st-1)*4+min(i,3)+1,st,None if len(sung)<2 or k and k[0]=='A' else 'up' if i==0 else 'down')

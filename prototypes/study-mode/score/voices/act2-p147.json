@@ -10,9 +10,69 @@
  "older_checked": true,
  "poem_checked": true,
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "Transcribe Gurnemanz's story, pages 22 to 39",
+  "bars": [
+   5,
+   7,
+   17,
+   23,
+   27,
+   39,
+   44,
+   50,
+   57,
+   63,
+   64,
+   67,
+   72,
+   79,
+   83,
+   88,
+   89,
+   90,
+   92,
+   94,
+   99,
+   105,
+   108,
+   110,
+   113,
+   119,
+   121
+  ],
+  "differences": [
+   {
+    "bar": 39,
+    "what": "lower staff, third note: first B3, second A3 natural (second ledger line below the treble staff)",
+    "right": "second"
+   },
+   {
+    "bar": 67,
+    "what": "first choir, 1st and 2nd sopranos, beat 1: E to F flat and C sharp to D flat are ties across the change of key; first had them sung again",
+    "right": "second"
+   },
+   {
+    "bar": 23,
+    "what": "lower staff, G3 on beat 3 also held as a quarter note; missed by the second reader",
+    "right": "first"
+   },
+   {
+    "bar": 44,
+    "what": "E flat 4 of the middle voice: eighth, not quarter (its stem joins the right hand's beam); same in bar 50",
+    "right": "first"
+   },
+   {
+    "bar": 67,
+    "what": "lower staff, beat 1: E natural or E flat; the sign is almost gone in the scan",
+    "right": "open, marked for the full score"
+   },
+   {
+    "bar": 105,
+    "what": "upper note on beat 4: G natural, not G flat (the flat belongs to the E flat beside it)",
+    "right": "first"
+   }
+  ],
+  "doubtful_bars": "79: read the same, A without a flat, as printed; stays open for the full score. 105: read the same, the dotted rest is too long in print and F sharp 4 stands under B flat 4."
  },
  "statements": [
   {
