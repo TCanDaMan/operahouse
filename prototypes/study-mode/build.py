@@ -4,6 +4,7 @@ from fractions import Fraction as F
 import mido, parse
 from parse import DYN, HERE
 bars,cells,ns,mk=parse.notes()
+MARKS=parse.marks(bars,cells)
 assert not parse.problems, parse.problems
 NAMES=[('fl1','Flute 1',73),('fl2','Flute 2',73),('fl3','Flute 3',73),('ob1','Oboe 1',68),('ob2','Oboe 2',68),('ob3','Oboe 3',68),('eh','English horn',69),
 ('cl1','Clarinet 1',71),('cl2','Clarinet 2',71),('cl3','Clarinet 3',71),('bn1','Bassoon 1',70),('bn2','Bassoon 2',70),('bn3','Bassoon 3',70),('cbn','Contrabassoon',70),
@@ -78,6 +79,15 @@ for key in curves:
 f=lambda x:round(float(x),4)
 A={-2:'bb',-1:'b',0:'',1:'#',2:'x'}
 sp=lambda s:s[0].upper()+A[s[1]]+str(s[2])
+def slurs(p):
+    """slurs of a line, by the ids of the first and last note (the top one of a chord)"""
+    top={}
+    for n in ns:
+        if n['part']==p:
+            k=(n['div'],n['bar'],n['beat'])
+            if k not in top or top[k]['midi']<n['midi']: top[k]=n
+    out=[{'from':top[s['div'],s['bar'],s['beat']]['id'],'to':top[s['toDiv'],s['toBar'],s['toBeat']]['id']} for s in sorted((s for s in MARKS['slurs'] if s['part']==p),key=lambda s:(s['bar'],s['beat'],s['div']))]
+    return [dict(t) for t in dict.fromkeys(tuple(o.items()) for o in out)]
 def main():
     os.makedirs(HERE+'/data',exist_ok=True); os.makedirs(HERE+'/midi',exist_ok=True)
     lines=[]
@@ -97,9 +107,13 @@ def main():
             out.append(o)
         rests=[dict(bar=b,beat=f(e[1]*c[1]),value=e[3],**({'div':h} if h else {})) for (q,h,b),c in sorted(cells.items()) if q==p for e in c[0] if e[0]=='r']
         lines.append(dict(id=p,name=name,clef=CLEF.get(fam,'bass'),transpose=dict(semitones=tr[0],steps=tr[1]),keyShift=tr[2],notes=out,rests=rests,
+            slurs=slurs(p),words=[dict(bar=m['bar'],beat=f(m['beat']),text=m['text'],**({'div':m['div']} if m['div'] else {})) for m in MARKS['words'] if m['part']==p],
+            fermatas=[dict(bar=m['bar'],beat=f(m['beat'])) for m in MARKS['fermatas'] if m['part']==p],
+            clefs=[dict(bar=m['bar'],beat=f(m['beat']),clef=m['clef']) for m in MARKS['clefs'] if m['part']==p],
             dynamics=[dict(bar=m['bar'],beat=f(m['beat']),mark=m['mark'],**({'div':m['div']} if m['div'] else {})) for m in mk if m['part']==p]))
     json.dump(dict(title='Parsifal, Prelude to Act 1',source='Wiener Philharmonischer Verlag No. 70 (1923), archive.org/details/parsifalvorspiel00wagn',
-        bars=[dict(bar=b,time=[v['beats'],4],keyFifths=v['fifths'],quarterBpm=v['tempo'],start=f(t0[b])) for b,v in sorted(bars.items())],lines=lines),open(HERE+'/data/parsifal-prelude.json','w'),separators=(',',':'))
+        bars=[dict(bar=b,time=[v['beats'],4],keyFifths=v['fifths'],quarterBpm=v['tempo'],start=f(t0[b])) for b,v in sorted(bars.items())],
+        tempoWords=[dict(bar=m['bar'],beat=f(m['beat']),text=m['text'],**({'equal':list(m['equal'])} if m['equal'] else {})) for m in MARKS['tempo']],lines=lines),open(HERE+'/data/parsifal-prelude.json','w'),separators=(',',':'))
     midi()
 PPQ=960
 def meta():

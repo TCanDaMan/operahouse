@@ -99,7 +99,7 @@ def bar_events(text,length,st,where):
     return b[2],b[3]
 def load():
     bars={}; cells={}; sections=[]
-    for fn in sorted(glob.glob(HERE+'/score/*.txt')):
+    for fn in sorted(glob.glob(HERE+'/score/[0-9]*.txt')):
         sec=None
         for raw in open(fn):
             s='' if raw.startswith('#') else raw.strip()
@@ -158,6 +158,65 @@ def load():
                         if k in cells and any(x[0]=='n' for x in cells[k][0]) and any(x[0]=='n' for x in mine): problems.append(f'bar {b} {p}{h}: entered twice')
                         if k not in cells or any(x[0]=='n' for x in mine): cells[k]=(mine,F(bars[b]['beats'],L),semis,steps,L,fif,crook)
     return bars,cells
+def marks(bars,cells,problems=problems):
+    """score/marks.txt -> slurs, tempo words, playing words, fermatas, clefs. Every place is snapped to a real note."""
+    parts=sorted({k[0] for k in cells}); out=dict(slurs=[],tempo=[],words=[],fermatas=[],clefs=[])
+    def spot(p,h,b,x,which='n'):
+        """nearest note (or rest) of the line in bar b to beat x (0 = first beat): (div, beat)"""
+        c=[(hh,e[1]*cells[p,hh,b][1]) for hh in('','a','b') if (p,hh,b) in cells and (not h or hh in(h,'')) for e in cells[p,hh,b][0] if e[0] in which]
+        if not c: return None
+        if x in('first','last'): t=(min if x=='first' else max)(c,key=lambda q:q[1])[1]; return next(q for q in c if q[1]==t)
+        q=min(c,key=lambda q:abs(q[1]-x)); return q if abs(q[1]-x)<=F(1,3) else None
+    def at(s): b,_,x=s.partition(':'); return int(b),(F(x).limit_denominator(16)-1 if x else None)
+    for ln,raw in enumerate(open(HERE+'/score/marks.txt'),1):
+        raw=raw.split('#')[0].strip() if raw.startswith('#') else raw.strip()
+        if not raw: continue
+        kind,rest=raw.split(None,1); bad=lambda m:problems.append(f'marks.txt {ln}: {m}: {raw}')
+        if kind=='tempo':
+            where,text=rest.split(None,1); b,x=at(where); m=re.search(r'(\S+)=(\S+)$',text)
+            out['tempo'].append(dict(bar=b,beat=x or F(0),text=text[:m.start()].strip() if m else text,equal=(m[1],m[2]) if m else None)); continue
+        head,_,body=rest.partition('|'); ids=[q for i in head.split() for q in ([(p,'') for p in parts] if i=='all' else players(i))]
+        for p,h in ids:
+            if p not in parts: bad('no line '+p); continue
+            if kind=='slur':
+                for t in body.split():
+                    a,_,z=t.partition('-'); (b1,x1),(b2,x2)=at(a),at(z or a)
+                    s,e=spot(p,h,b1,'first' if x1 is None else x1),spot(p,h,b2,'last' if x2 is None else x2)
+                    if not s or not e: bad(f'{p}{h} {t} has no note there'); continue
+                    if (b2,e[1])<=(b1,s[1]): bad(f'{p}{h} {t} is empty'); continue
+                    if z and s[0]!=e[0] and (p,s[0],b2) in cells: e=spot(p,s[0],b2,e[1]) or e
+                    out['slurs'].append(dict(part=p,bar=b1,div=s[0],beat=s[1],toBar=b2,toDiv=e[0],toBeat=e[1]))
+            elif kind=='words':
+                w,text=body.strip().split(None,1); b,x=at(w); s=spot(p,h,b,x if x is not None else 'first','nr')
+                if not s and x is not None and has_bar(cells,p,b): bad(f'{p} has nothing there')
+                for one in text.split(';'): out['words'].append(dict(part=p,div=h,bar=b,beat=s[1] if s else x or F(0),text=one.strip()))
+            elif kind=='fermata':
+                b,x=at(body.strip()); s=spot(p,h,b,x or 0,'nr')
+                if x is None and any(q['part']==p and q['bar']==b for q in out['fermatas']): continue
+                if x is not None and not s: bad(f'{p} has nothing there')
+                out['fermatas'].append(dict(part=p,bar=b,beat=s[1] if s else F(0)))
+            elif kind=='clef':
+                t=body.split()
+                for w,c in zip(t[::2],t[1::2]): b,x=at(w); out['clefs'].append(dict(part=p,bar=b,beat=x or F(0),clef=c))
+            else: bad('unknown kind'); break
+    # the running figures: eight 32nds on a beat, one slur up and one down
+    own=list(out['slurs'])
+    for (p,h,b),(ev,sc,*_) in cells.items():
+        n=[e for e in ev if e[0]=='n']
+        for i in range(len(n)-7):
+            g=n[i:i+8]
+            if sc==1 and all(e[3]=='32' and e[1]==g[0][1]+F(k,8) for k,e in enumerate(g)) and g[0][1].denominator==1:
+                if any(q['part']==p and q['div']==h and (q['bar'],q['beat'])<=(b,g[7][1]) and (q['toBar'],q['toBeat'])>=(b,g[0][1]) for q in own): continue
+                for a in(0,4): out['slurs'].append(dict(part=p,bar=b,div=h,beat=g[a][1],toBar=b,toDiv=h,toBeat=g[a+3][1]))
+    # a line's slurs should not overlap except by sharing a note
+    for p in parts:
+        for h in('','a','b'):
+            l=sorted((s['bar'],s['beat'],s['toBar'],s['toBeat']) for s in out['slurs'] if s['part']==p and s['div']==h)
+            for q,r in zip(l,l[1:]):
+                if r[:2]<q[2:]: problems.append(f'marks.txt {p}{h}: slurs overlap, {q[0]}:{float(q[1])+1:g}-{q[2]}:{float(q[3])+1:g} and {r[0]}:{float(r[1])+1:g}')
+    out['clefs'].sort(key=lambda c:(c['part'],c['bar'],c['beat']))
+    return out
+has_bar=lambda cells,p,b:any((p,h,b) in cells and cells[p,h,b][0] for h in('','a','b'))
 def notes():
     bars,cells=load(); out=[]; marks=[]
     for (p,h,b),(ev,sc,semis,steps,L,fif,crook) in sorted(cells.items(),key=lambda x:(x[0][0],x[0][1],x[0][2])):
@@ -171,6 +230,7 @@ def notes():
     return bars,cells,out,marks
 if __name__=='__main__':
     bars,cells,ns,mk=notes()
+    M=marks(bars,cells); print({k:len(v) for k,v in M.items()})
     # ties
     idx={}
     for n in ns: idx.setdefault((n['part'],n['midi'],n['bar'],n['beat']),[]).append(n)

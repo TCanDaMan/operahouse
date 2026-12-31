@@ -1,5 +1,6 @@
 @bars 76-77 6/4
-fl1 ob1 | !p d5/2.~ d4 c5 b4 | !pp b4/2.~ b2 c5/4
+fl1 | !p d5/2.~ d4 c5 b4 | !pp b4/2.~ b2 c5/4
+ob1 | !p d5/2.~ d4 c5 b4 | !pp b4/2.~ b8 r8 r4 r4
 fl23 | !p d5/2.~ d4 c5 b4 | !pp b4/2.~ b4 r4 r4
 ob2 | !p d5/4~ d8 r8 r4 r2. | r1.
 ob3 | !p a4/2.~ a4 g=4/2~ | g2.~ g8 r8 r4 r4

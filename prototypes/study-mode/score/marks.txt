@@ -1,0 +1,210 @@
+# Slurs, tempo words, playing words, fermatas and clef changes, as printed.
+# Kept apart from the notes so either can be corrected alone. Read by parse.marks().
+#   slur <lines> | 20:2-21:3 24 ...   from bar:beat to bar:beat, in quarter notes of the bar (1 = first beat).
+#                                     No beat: first or last note of the bar. "24" alone: all of bar 24.
+#   tempo <bar:beat> <words>          words <lines> | bar:beat <words>
+#   fermata <lines or all> | bar:beat clef <lines> | bar:beat <clef> ...
+# Slurs that only cover a tie are left out. The ^ figures carry two slurs of four notes each.
+
+clef bn1 | 1 tenor 32 bass 41:3 tenor 51 bass
+clef bn23 | 1 bass 27 tenor 32 bass
+clef tb12 | 1 tenor
+clef vc | 1 tenor 15 bass 20 tenor 35:2 bass
+clef va | 1 alto 9:3 treble 11 alto 28:3 treble 32 alto
+
+# pages 1-3
+tempo 1 Sehr langsam
+words vn1 vn2 vc | 1 mit Dämpfer ; sehr ausdrucksvoll
+tempo 6 3q=2q
+slur eh | 2:2-5:1
+slur cl1 bn1 vn1 vn2 vc | 1:2-5
+slur fl1 | 6-7 8 9 10 11 12 13 14 15 16:3.333-19
+slur fl2 | 7 8 9 10 11 12 13 14 15 16:2.667-19
+slur fl3 | 7 8 9 10 11 12 13 14 15 16-19
+slur cl23 | 6-7 8 9 10 11 12 13 14 15 16-17
+slur bn1 | 6-8:1 11-13:3 14-16:3
+slur bn23 | 6-8:1 14-16:3
+slur hn24 | 6-8:1
+slur hn3 | 6-8:3
+slur hn1 | 8:3-10 11-13:3
+slur vc | 8:3-10 11-12 13-14:1 14:2-15
+# pages 4-9
+slur va | 16:3-16:3.875 16:4-16
+words ob123 | 9:2 sehr ausdrucksvoll
+words tp1 | 9:2 sehr zart
+words vn1b vn2b | 9:2 ausdrucksvoll
+slur ob123 | 9:2-10 11-12:3 12:3-13
+slur tp1 | 9:2-10 11-13
+slur vn1b vn2b | 9:2-10 11-12:1 12:1.5-12:2.5 12:3-13
+slur cl1 | 9 10 11 12 13 14 15 16-19
+slur eh | 11 12
+fermata fl123 cl1 | 19:3.667
+fermata all | 19
+words vn1 vn2 vc | 20:2 ausdrucksvoll
+slur vn1 vn2 | 20:2-21:3 21:3.5-23:3 24-25:1
+slur vc | 20:2-21:3 21:3.5-23:3 24
+slur bn1 | 20:2-21:3 22:3-23:3 24 25-27:1
+slur cl1 | 20:2-23:3 24
+slur eh | 20:4.5-23:3 24-25:1
+slur ob23 | 21:3.5-22:2
+# pages 10-13
+tempo 25 Wie vorher h.=h
+slur fl1 | 25-27 28 29 30 31 32 33-34:3
+slur fl23 | 26-27 28 29 30 31 32 33-34:2.5 34:3-35:1
+slur cl23 | 25-27 28 29 30 31 32 33-35:1
+slur cl1 | 28 29 30 31 32 33-34:1
+slur bn23 | 25:3-27:1
+slur hn2 hn3 | 25:3-27:3
+slur hn4 | 25:3-27:1
+slur hn1 | 27:3-29
+slur vc | 27:3-28:3 29 30-32:3
+words ob123 | 28:2 sehr ausdrucksvoll
+words tp1 | 28:2 sehr zart
+words vn1b vn2b | 28:2 ausdrucksvoll
+slur ob123 vn1b vn2b | 28:2-30:2.75 30:3-31:2.75 31:3-32
+slur tp1 | 28:2-30:2.75 30:3-32
+slur eh bn1 | 29 30-32:3
+slur hn23 | 29:3-30:1
+slur hn4 | 29 30-32:3
+# pages 14-18
+slur va | 35:3-35:3.375 35:3.5-35
+slur hn123 | 31:3-32:3 33:2-34:4
+slur vc | 33:2-36:1
+words vn1b | 34:3 Dämpfer weg
+words vn2 | 35:3 Dämpfer weg
+words va vc cb | 36:3 Dämpfer weg
+slur fl1 | 35:3.5-38
+slur fl23 cl23 | 35:1.5-38
+slur cl1 | 35:3.5-36
+fermata fl123 cl23 | 38:3.667
+fermata all | 38
+slur tp1 | 39-41:1
+slur tp3 | 39:3-41:1
+slur tb12 | 39-41:1
+slur fl123 eh cl123 bn123 hn4 | 41:3-43
+tempo 44 3q=2q
+# pages 18-20
+words bn123 cbn hn1234 tb123 tu | 51 sehr gehalten
+tempo 54 Etwas zurückhaltend
+slur cl123 hn1 tp2 | 54:5.5-54:6.5
+slur bn12 | 54:5-54:6.5
+fermata all | 55
+fermata timp | 55:3
+slur vn1 vn2 vc va | 56
+slur vn1 vn2 | 57
+slur va vc | 57-58
+slur fl1 ob1 cl1 | 59:4.333-63
+slur fl23 ob23 eh cl23 hn1 | 60-63
+slur vn1 | 62:6-66:1
+slur vn2 | 63-65:3
+slur va vc | 63-65
+# pages 22-25
+tempo 69 Sehr gehalten
+slur bn1 hn2 | 71:8-72:5
+slur bn2 hn34 tb23 tu cb | 71:8-72:4
+slur bn3 tb1 vn1 vc | 71:8-73:1
+slur tp2 | 71:8-72:6.5
+words fl123 ob12 | 72:6 sehr getragen
+slur fl1 | 72:6-77:6
+slur fl23 ob1 | 72:6-77:4
+slur ob2 | 72:6-76:1
+slur ob3 | 73-77:4
+slur eh bn2 hn4 | 73-76:4
+slur cl1 cl3 bn1 | 73-77:6
+slur cl2 | 73-77:1
+slur bn3 | 73:4-76:4
+clef bn1 | 73 tenor
+clef bn23 | 84:3 tenor
+clef vc | 85 tenor
+tempo 78 2q=3q
+words eh cl2 bn1 | 80:2 ausdrucksvoll
+slur eh cl2 bn1 | 80:2-82:3 83:3-84:1
+words vn1 vn2 | 82 get.
+slur ob23 | 83:1.5-83:3
+slur hn1 | 83:1.5-83:4
+words fl123 ob1 cl13 bn23 | 84:3 ten.
+words vc | 85:2 ausdrucksvoll
+slur hn3 | 85:2-86 87-87:3 88:1.5-89:1
+slur vc | 85:2-87:3 88:1.5-89
+slur hn1 | 86:3.5-87:3 88:1.5-89
+# pages 26-28
+clef bn23 | 89 bass
+slur ob1 | 88:1.5-89 92:3.5-93:3
+words fl123 cl123 bn123 | 89:3 ten.
+words va | 90:2 ausdrucksvoll
+slur ob23 eh cl3 va | 90:2-91 92
+slur cl2 | 91:3.5-92:3
+slur cl1 | 92:3.5-93:3
+slur fl123 | 93-93:3
+slur ob2 | 93:3.5-95:1
+slur ob3 | 93:3.5-94:2
+slur eh va | 93:3.5-94:3 95:1.5-97
+slur cl2 | 93:3.5-94:2 94:4-96:1 96:4-98:1
+slur cl3 | 93:3.5-94:1 94:4-97:2
+slur bn1 | 94:4-96:1 96-97
+slur bn2 | 94:4-97:2
+slur bn3 | 95:3-96:3 96:3-97:3
+words va | 95:3 ausdrucksvoll
+words cb | 95:3 weich
+words cb | 96 ausdrucksvoll
+slur cb | 95:3-96:3 97-97:3
+slur ob2 | 96:3.5-98:2
+slur vc | 96:3.5-97 98-98:2
+slur hn3 | 96:4-97
+slur hn4 | 96:4-97:2
+slur hn1 | 97-98
+slur tb3 | 97:3-99:2
+clef vc | 98:4 bass
+words vn1a | 98:1.5 ausdrucksvoll
+slur cl2 | 98:2.5-99:3
+slur bn23 va | 98:3-98
+slur tp1 | 98:3-99
+slur fl123 ob123 eh cl1 | 98:4.5-99
+slur vn1a | 98:4.5-99:2.875 99:3-99
+# pages 29-30
+tempo 99 Etwas gedehnt
+slur cl3 bn1 hn34 | 99
+slur bn23 | 99-99:2.75 99:3-99 100-100:2.75
+slur va | 99-99:2 99:3-99 100-100:2.75
+slur vn2b | 99:3-99
+slur tb12 | 99:3-100:1
+slur tu | 99:2-100:1 100:3-101:2 102-103:3
+slur hn1 | 99:3-100:4
+slur hn2 | 99:3-100:3
+slur vc cb | 99:4-100:2 100:3-100:4 101-101:2 101:3-101:4 102-105:1
+slur fl123 | 100-100:3
+slur vn1a | 100-100:3 100:3.5-100:4.5
+slur vn1b | 100:3.5-100:4.5
+slur ob123 eh cl1 hn3 | 100
+slur hn4 | 100-100:4
+slur cl2 | 100-102 103-105:1
+slur cl3 | 100-102 103-105:1
+slur bn1 | 100-102 103-105:1
+slur bn2 | 100:3.5-102 103-105:1
+slur bn3 | 100:3.5-102 103-104:1
+slur tb1 tb2 | 100:3-103:1
+slur tb3 | 100-102:1 102:3-102
+slur fl123 ob123 eh cl1 hn3 vn1 | 101:1.5-101:3 101:3.5-101:4.5
+slur eh cl1 | 102:1.5-103:1
+slur hn3 | 102:1.5-103
+slur vn1 | 102:1.5-102 103-104:2.5 104:3-105
+clef bn1 | 103 bass
+slur cl1 | 103-104
+# pages 31-32
+slur cl1 | 106:2-109:3 109:3.5-111:1 113-114:2
+slur bn23 | 106-109:3 109:3.5-110 111-112:3
+slur tb12 | 106-109:3
+slur ob1 | 107:2-110:1 111-112:1 113-116:1
+slur cl2 | 107-109:3 109:3.5-111:1 111-112:3
+slur cl3 bn1 | 109:3.5-111:1
+slur fl1 | 108:2-111:1 112-114:2
+slur fl23 | 109:3.5-111:1
+slur vn1 | 109-110 113:3-114:2
+slur ob3 tp123 tb123 | 111-112:1
+slur ob2 | 112-113:1
+slur eh | 111-113:1
+slur hn1 | 112-113 114
+slur hn234 tu | 112-113:1
+slur vn2a vn2b va | 112-113:1 114-115:1
+fermata ob1 vn1 | 116:3
+fermata all | 116

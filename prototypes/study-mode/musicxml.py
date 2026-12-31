@@ -6,7 +6,7 @@ read one tuplet inside another, and writes the E-crook horn and trumpet bars
 for F instruments, since it ignores a change of transposition. They sound the same.
 
 Written pitch with <transpose>, so transposing instruments look as printed.
-Editorial, not from the print: beams, tenor clefs, where a hairpin ends when no
+Editorial, not from the print: beams, where a hairpin ends when no
 dynamic follows it, and the tempo numbers used for playback.
 """
 import os
@@ -30,17 +30,38 @@ def voices(p,b):
     c={h:cells[p,h,b] for h in('','a','b') if (p,h,b) in cells}; live=[h for h in c if has(c[h][0])]
     if not live: return []
     return [(h,c[h]) for h in live]
-# clefs: only instruments that really use the tenor clef -----------------
 def clefs(p):
-    f=parse.fam(p); base=build.CLEF.get(f,'bass'); out={}; cur=base
+    """printed clef changes: (clef at the start of each bar, changes inside a bar)"""
+    cur=build.CLEF.get(parse.fam(p),'bass'); at={}; mid={}
+    ch=[c for c in build.MARKS['clefs'] if c['part']==p]
     for b in sorted(bars):
-        hs=[7*o+STEP.index(l) for h,c in voices(p,b) for e in c[0] if e[0]=='n' for l,al,o,a in e[4]]
-        if f in('bn','vc','tb') and hs:
-            m=sum(hs)/len(hs)
-            if cur=='bass' and m>30 and min(hs)>=24: cur='tenor'
-            elif cur=='tenor' and (m<27 or min(hs)<22): cur='bass'
-        out[b]=cur
+        for c in ch:
+            if c['bar']==b and c['beat']==0: cur=c['clef']
+        at[b]=cur
+        for c in ch:
+            if c['bar']==b and c['beat']>0: mid.setdefault(b,[]).append((c['beat'],c['clef'])); cur=c['clef']
+    return at,mid
+def slurs(p):
+    """{(bar, div, beat): [(type, number)]}; a number is reused once its slur has ended"""
+    ev=[]
+    for i,s in enumerate(s for s in build.MARKS['slurs'] if s['part']==p):
+        ev+=[(t0[s['toBar']]+s['toBeat'],0,i,(s['toBar'],s['toDiv'],s['toBeat'])),(t0[s['bar']]+s['beat'],1,i,(s['bar'],s['div'],s['beat']))]
+    # the lower half of a divided line has its own numbers, as voices are written one after the other
+    num={}; busy={}; out={}
+    for t,start,i,k in sorted(ev):
+        if start: num[i]=next(n for n in((4,5,6) if k[1]=='b' else (1,2,3)) if busy.get(n,-1)<t); busy[num[i]]=float('inf')
+        else: busy[num[i]]=t
+        out.setdefault(k,[]).append(('start' if start else 'stop',num[i]))
     return out
+EQ={'3q':('half',1),'2q':('half',0),'h.':('half',1),'h':('half',0)}   # "3 quarters = 2 quarters" in the print
+def clef(m,name): c=sub(m,'clef'); sub(c,'sign',CLEFS[name][0]); sub(c,'line',CLEFS[name][1])
+def tempo_words(m,t):
+    if t['text']: sub(sub(sub(m,'direction',placement='above'),'direction-type'),'words',t['text'],font_weight='bold')
+    if t['equal']:
+        q=sub(sub(sub(m,'direction',placement='above'),'direction-type'),'metronome',parentheses='yes')
+        for e in t['equal']:
+            sub(q,'beat-unit',EQ[e][0])
+            if EQ[e][1]: sub(q,'beat-unit-dot')
 CLEFS=dict(treble=('G',2),bass=('F',4),alto=('C',3),tenor=('C',4))
 def hairpins(p,h):
     """marks of this half, with an end for every hairpin: [(time, kind)]"""
@@ -53,7 +74,7 @@ def hairpins(p,h):
             out.append((min(nx,t0[b]+bars[b]['beats']) if nx>t0[b]+2*bars[b]['beats'] else nx,'stop'))
     return sorted(out,key=lambda x:(x[0],x[1]!='stop'))
 def direction(m,kind,num,voice):
-    d=sub(m,'direction',placement='above' if kind in('pizz.','arco') else 'below'); t=sub(d,'direction-type')
+    d=sub(m,'direction',placement='below' if kind in DYN or kind in('<','>','stop') else 'above'); t=sub(d,'direction-type')
     if kind in DYN: sub(sub(t,'dynamics'),kind)
     elif kind in('<','>','stop'): sub(t,'wedge',type={'<':'crescendo','>':'diminuendo','stop':'stop'}[kind],number=num)
     else: sub(t,'words',kind)
@@ -106,7 +127,7 @@ def in_f(hd,f,semis,steps):
 def dur(x):
     x*=DIV; assert x.denominator==1,x; return int(x)
 def part(root,p,flat):
-    P=sub(root,'part',id=p); f=parse.fam(p); cl=clefs(p); marks={h:hairpins(p,h) for h in('','a','b')}
+    P=sub(root,'part',id=p); f=parse.fam(p); cl,midclef=clefs(p); SL=slurs(p); marks={h:hairpins(p,h) for h in('','a','b')}
     lastkey=lastclef=lasttime=lasttr=lastbpm=None; pizz=False
     stops=set()          # (time, written pitch) where a tie arrives
     for h in('','a','b'):
@@ -127,7 +148,7 @@ def part(root,p,flat):
             if b==1: sub(A,'divisions',DIV)
             if key!=lastkey: sub(sub(A,'key'),'fifths',key)
             if beats!=lasttime: t=sub(A,'time'); sub(t,'beats',beats); sub(t,'beat-type',4)
-            if cl[b]!=lastclef: c=sub(A,'clef'); sub(c,'sign',CLEFS[cl[b]][0]); sub(c,'line',CLEFS[cl[b]][1])
+            if cl[b]!=lastclef: clef(A,cl[b])
             if tr!=lasttr and (tr!=(0,0) or lasttr):
                 t=sub(A,'transpose'); s,d=tr
                 if s==-12: sub(t,'diatonic',0); sub(t,'chromatic',0); sub(t,'octave-change',-1)
@@ -135,6 +156,9 @@ def part(root,p,flat):
                 if crook or lasttr:
                     if f in('hn','tp') and lasttr and lasttr!=tr: direction(M,'in '+(crook or 'F'),1,1)
             lastkey,lasttime,lastclef,lasttr=key,beats,cl[b],tr
+        if p in('fl1','vn1'):
+            for t in build.MARKS['tempo']:
+                if t['bar']==b: tempo_words(M,t)
         if p=='fl1' and (lastbpm is None or abs(bars[b]['tempo']-lastbpm)>=3):
             lastbpm=round(bars[b]['tempo']); sub(M,'sound',tempo=lastbpm)
         for vi,(h,(ev,sc,semis,steps,L,fif,crook)) in enumerate(vs or [('',([],F(1),0,0,beats,0,None))]):
@@ -146,11 +170,20 @@ def part(root,p,flat):
             for hh in ('','a','b'):
                 if hh==h or (vi==0 and hh not in live):
                     here+=[(t-t0[b],k,'_ab'.index(hh or '_')+1) for t,k in marks[hh] if t0[b]<=t<t0[b]+beats or (b==max(bars) and t==t0[b]+beats)]
-            here.sort(key=lambda x:(x[0],x[1]!='stop'))
+            here+=[(w['beat'],w['text'],0) for w in build.MARKS['words'] if w['part']==p and w['bar']==b and (w['div']==h or (vi==0 and w['div'] not in live))]
+            if vi==0: here+=[(x,('clef',c),0) for x,c in midclef.get(b,[])]
+            ferm={x['beat'] for x in build.MARKS['fermatas'] if x['part']==p and x['bar']==b}
+            here.sort(key=lambda x:(x[0],x[1]!='stop',isinstance(x[1],tuple)))
             def flush(upto):
-                while here and here[0][0]<=upto: direction(M,*here.pop(0)[1:],v)
+                while here and here[0][0]<=upto:
+                    x=here.pop(0)
+                    if isinstance(x[1],tuple): clef(sub(M,'attributes'),x[1][1])
+                    else: direction(M,x[1],x[2],v)
+            if midclef.get(b): lastclef=midclef[b][-1][1]
             if not notes:
-                flush(F(beats)); n=sub(M,'note'); sub(n,'rest',measure='yes'); sub(n,'duration',dur(F(beats))); sub(n,'voice',v); continue
+                flush(F(beats)); n=sub(M,'note'); sub(n,'rest',measure='yes'); sub(n,'duration',dur(F(beats))); sub(n,'voice',v)
+                if ferm: sub(sub(n,'notations'),'fermata',type='upright')
+                continue
             tup,beam=groups(notes,sc,L); nine=flatten(notes,sc) if flat else [None]*len(notes)
             for i,e in enumerate(notes):
                 flush(e[1]*sc)
@@ -173,7 +206,9 @@ def part(root,p,flat):
                     if stop: sub(n,'tie',type='stop')
                     if go: sub(n,'tie',type='start')
                     sub(n,'voice',v)
-                    if not hd and full: continue
+                    if not hd and full:
+                        if ferm: sub(sub(n,'notations'),'fermata',type='upright')
+                        continue
                     val=nine[i] or e[3]; core=val.rstrip('t.'); sub(n,'type',TYPE[core])
                     for _ in range(val.count('.')): sub(n,'dot')
                     if hd and W[3]: sub(n,'accidental',{'x':'double-sharp','=':'natural','b':'flat','#':'sharp','bb':'flat-flat'}[W[3]])
@@ -187,6 +222,8 @@ def part(root,p,flat):
                     N=E.Element('notations')
                     if stop: sub(N,'tied',type='stop')
                     if go: sub(N,'tied',type='start')
+                    if k==0 and hd:
+                        for w,z in SL.get((b,h,e[1]*sc),[]): sub(N,'slur',type=w,number=z)
                     if k==0:
                         inner,outer=tup[i]
                         if nine[i]: inner=None
@@ -204,6 +241,7 @@ def part(root,p,flat):
                             if 'tr' in e[6]: sub(sub(N,'ornaments'),'trill-mark')
                             if 'trem' in e[6]: sub(sub(N,'ornaments'),'tremolo',3,type='single')
                             if '^' in e[6]: sub(sub(N,'articulations'),'accent')
+                    if k==0 and e[1]*sc in ferm: sub(N,'fermata',type='upright')
                     if len(N): n.append(N)
             flush(F(beats))
 hd_ok=lambda hs:hs[0] is not None
