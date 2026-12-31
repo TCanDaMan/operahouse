@@ -6,9 +6,70 @@
  "older_checked": false,
  "poem_checked": false,
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "Transcribe Gurnemanz's story, pages 22 to 39",
+  "bars": [
+   13,
+   14,
+   15,
+   41,
+   46,
+   66,
+   81,
+   93,
+   95,
+   98,
+   103,
+   113,
+   124,
+   143,
+   154,
+   160,
+   180,
+   187,
+   189,
+   194,
+   206,
+   210,
+   226,
+   258,
+   259,
+   266,
+   269,
+   275,
+   280,
+   281,
+   309,
+   315,
+   316
+  ],
+  "differences": [
+   {
+    "bar": 81,
+    "what": "upper staff, last beat, lower note: first B natural, second B flat (the flat of beat 2 still holds)",
+    "right": "second"
+   },
+   {
+    "bar": 93,
+    "what": "lower staff, second half, tremolo: first B flat 1 and D flat 3, 24 notes; second D flat 2 and D flat 3, 12 notes (a 12 is printed)",
+    "right": "second"
+   },
+   {
+    "bar": 275,
+    "what": "upper staff, lowest note: first A flat, second A natural (tied from the A flat of bar 274)",
+    "right": "first"
+   },
+   {
+    "bar": 280,
+    "what": "upper staff, beat 1: first A sharp, second A natural (tied from the A sharp of bar 279)",
+    "right": "first"
+   },
+   {
+    "bar": 309,
+    "what": "last note of the lower staff's run: first F sharp, second E",
+    "right": "first"
+   }
+  ],
+  "outside_the_sample": "Bars 84, 191, 201, 208 and 209 looked at because of clashing accidentals: entered as printed; bars 84 and 201 marked for the full score."
  },
  "own_check": {
   "by": "the first reader, so not an independent error rate",
