@@ -100,6 +100,7 @@ In act1-p089 type `score/orchestra/work/act1-p089/notes.src` (a note without a l
 Second reading of act1-p007 and act1-p008, all 283 bars, by another thread (2026-12-31): 3 wrong. Bar 113 lacked the cello's pizzicato D2, and bars 216-217 had a contrabass line that is not printed (only the cello plays). Corrected.
 Second reading of act1-p022, all 348 bars, by another thread (2026-12-31, about 15 minutes for 64 pages): 1 wrong note (bar 19, violins 1, C natural, not C sharp). 42 loudness signs in 9 bars corrected from sf to fp or sfp. Slurs and written words not second-read (slurs are not typed yet).
 Second reading of grail-nehmet-hin (135 bars) and act1-p089 (92 bars), every bar, by another thread (2026-12-31, read at 2f99599): 0 wrong bars. Slurs, tempo and written words not second-read.
+Second reading of act1-p040, all 330 bars, by another thread (2026-12-31): 12 wrong. Wrong notes: 52 (horn 1), 61 (violas), 95 and 97 (bassoon 3), 165-166 (cellos), 293 (bassoon 1 and cellos, A as in the vocal score, no longer doubtful). Left out: 177 (horns 3 and 4), 205-206 (contrabass). Lengths and ties: 176 (cellos), 255 (violins 2). Corrected. Slurs not typed yet.
 
 ## Pages of act1-p022 (vol. 1, image = bars)
 82 = act1-p008's last 2, then 1-2; 83 = 3-6; 84 = 7-11; 85 = 12-18; 86 = 19-21; 87 = 22-28; 88 = 29-31; 89 = 32-34; 90 = 35-43; 91 = 44-52; 92 = 53-58; 93 = 59-67; 94 = 68-75; 95 = 76-81; 96 = 82-87; 97 = 88-90; 98 = 91-100; 99 = 101-107;

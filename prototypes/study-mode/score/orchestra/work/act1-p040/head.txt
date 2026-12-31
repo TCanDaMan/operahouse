@@ -1,6 +1,6 @@
 # Parsifal, Act I, act1-p040 (the swan; Gurnemanz questions Parsifal; Kundry's news), 330 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, from image 146 (printed page 139).
-# Typed 2026-12-31 by one reader; second reading by another thread still to come.
+# Typed 2026-12-31 by one reader; completely second-read by another thread the same day (12 bars corrected).
 # Images 146-202 (printed pages 139-195). Written pitch, except: horn 4 in the old bass clef (bars 50-51, 71-73, 113-115, 151-155) is entered an octave higher than printed, to sound right.
 # The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # Strokes through eighths and quarters that mean sixteenths are written out (e.g. bars 261, 269-274, 290-293).
@@ -8,5 +8,4 @@
 # In the D major stretches the B flat clarinets are printed with 2 sharps or none instead of 4; notes entered as printed, with naturals added.
 # Bar 69: violins 1 printed as a dotted quarter, entered as a dotted half. Bar 178: violins 2 have a stray dot in the print.
 # ? bar 225: clarinets 1 and 2, last note, printed F sharp (sounds E); the oboes have E flat.
-# ? bar 293: bassoon 1 and cellos have a clear B (as violas and others); the vocal score's piano has A.
 # ? bar 325: bass clarinet (in A), second note printed G (sounds E); the vocal score has E flat, so a flat may be missing.
