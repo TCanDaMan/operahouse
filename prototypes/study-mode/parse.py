@@ -119,6 +119,7 @@ def load():
             six='[6/4]' in head; three='[3/4]' in head; head=head.replace('[6/4]','').replace('[3/4]','') # another metre than the bar's: 6/4 in 4/4, 3/4 in 9/8
             cr=re.search(r'in ([A-Z]s?)\b',head); crook=cr[1] if cr else None; head=re.sub(r'in [A-Z]s?\b','',head)
             ids=head.split()
+            if crook and any((fam(i),crook) not in CROOK and (fam(i),crook) not in (('hn','F'),('tp','F'),('cl','B'),('bcl','B')) for i in ids): problems.append(f'{os.path.basename(fn)} {head} in {crook}: this transposition is not in CROOK, so it would sound wrong')
             if start+len(c)-2>sec[1]: problems.append(f'{os.path.basename(fn)} {head}: runs past bar {sec[1]}')
             st=dict(dur='4',prev=None,last=None,tie=False); heldn={}
             for i,txt in enumerate(c[1:]):
