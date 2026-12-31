@@ -1065,5 +1065,20 @@
   ],
   "doubtful": "Bar 61, beat 4, left hand: D flat by the rule, D natural would be the more usual turn. Compare with the full score.",
   "not_compared": "slurs, accents, dots and hairpins"
+ },
+ "marks": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "what": "slurs, dots, wedges, accents, dashes, hairpin ends and rolled chords added for all 184 bars",
+  "second_reading": "not done",
+  "notes_changed": [
+   {
+    "bar": 65,
+    "what": "left hand, beat 2: Bb3 is tied over, not struck again"
+   },
+   {
+    "bar": 67,
+    "what": "right hand, beat 2: Eb5 in the chord is tied over, not struck again"
+   }
+  ]
  }
 }
