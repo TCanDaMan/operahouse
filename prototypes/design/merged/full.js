@@ -261,7 +261,7 @@ function html(){
 }
 let boxes=0
 function after(){
- if(here()){lastWin='';stage.load();stage.attach($('fcv'));grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(!here())return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
+ if(here()){lastWin='';const tb=document.querySelector('.fsong .tabs [aria-pressed=true]');if(tb)tb.parentElement.scrollLeft=tb.offsetLeft-tb.parentElement.offsetLeft-60;stage.load();stage.attach($('fcv'));grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(!here())return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
 }
 function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}told='';if(FULL!==self){FULL.stop();FULL=self}if(cfg.parts){auto=false;part(segAt(bar),true)}view='full';pos=B[bar-1][4];render();scrollTo(0,0);$('app').focus({preventScroll:true});stage.arrange();stage.whole();clearTimeout(open.t);open.t=setTimeout(()=>{if(here())stage.visit(pos,2200)},650)}
 function act(cmd,arg){
