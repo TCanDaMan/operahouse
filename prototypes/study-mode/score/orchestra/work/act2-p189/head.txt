@@ -1,6 +1,6 @@
 # Parsifal, Act II, act2-p189 (Parsifal refuses Kundry, her curse, the spear, to the end of the act), 259 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200b, archive.org parsifaleinbhnen02wagn, images 290 (from its fifth bar) to 343.
-# Typed 2026-12-31 by one reader; second-read by another thread on 2026-12-31, all 259 bars: 2 wrong (126-127, the four horns left out), corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
+# Typed 2026-12-31 by one reader; second-read by another thread on 2026-12-31, all 259 bars: 2 wrong (126-127, the four horns left out), corrected. Image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs, wedges and words typed afterwards, one reader; that pass added missing ties in bars 129 (bassoons 2 and 3) and 196 (oboe 3, English horn).
 # The violas of bars 221-227 are printed on two staves: va.a and va.b. "thunder" is the thunder machine on the stage (bars 224-227).
 # The harp's glissando of bar 213 has 21 notes in two beats: entered as 6 thirty-seconds and 15 triplet thirty-seconds; the right hand is hp, the left hand hp.b.
 # Not in the data (no way to write them): grace notes before bar 61 beat 2 (violins 1, D natural B flat) and before bars 159 and 206 beat 2 (violins, D D); the endings of trills in bars 69-76 (strings), 77 (winds), 79-83 (cellos, violins 1), 142-143 (violins 2).
