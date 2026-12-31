@@ -1317,6 +1317,14 @@ L2 55 | 0+1/3:F#4 1/3+1/3:E#4 2/3+1/3:F#4 1+1/3:E#4 4/3+1/3:F#4 5/3+1/3:E#4 2+1/
 # ? bar 56 E in the left hand's triplets, bars 56 and 57: printed without a sharp, though bars 55 and 58 have one and the choir sings E sharp: entered as E sharp
 M 56 0 R1 wedge-8/3
 M 56 0 L2 wedge-8/3
+M 56 3 L2 wedge
+M 56 11/3 L2 wedge
+M 57 1/3 L2 wedge
+M 57 1 L2 wedge
+M 57 5/3 L2 wedge
+M 57 7/3 L2 wedge
+M 57 3 L2 wedge
+M 57 11/3 L2 wedge
 V g1b 56 | 0+4:F#5=wünscht
 V g1c 56 | 0+4:C#5=~
 V g2b 56 | 0+4:F#5=wünscht
@@ -1352,6 +1360,10 @@ R1 57 | 0+1/3:F#5,A5 1/3+1/3:G#5,B5 2/3+1/3:F#5,A5 1+1/3:G#5,B5 4/3+1/3:F#5,A5 5
 L1 57 | 0+1/3:C#5 1/3+1/3:D5' 2/3+1/3:C#5 1+1/3:D5' 4/3+1/3:C#5 5/3+1/3:D5' 2+1/3:C#5 7/3+1/3:D5' 8/3+1/3:C#5 3+1/3:D5' 10/3+1/3:C#5 11/3+1/3:D5'
 L2 57 | 0+1/3:F#4 1/3+1/3:E#4 2/3+1/3:F#4 1+1/3:E#4 4/3+1/3:F#4 5/3+1/3:E#4 2+1/3:F#4 7/3+1/3:E#4 8/3+1/3:F#4 3+1/3:E#4 10/3+1/3:F#4 11/3+1/3:E#4
 M 58 3 R1 wedge-11/3
+M 58 1/3 L2 wedge
+M 58 1 L2 wedge
+M 58 5/3 L2 wedge
+M 58 7/3 L2 wedge
 M 58 3 L2 wedge
 M 58 10/3 L2 wedge
 M 58 11/3 L2 slur 59 0
@@ -1910,7 +1922,7 @@ V par 81 | 0+1/3:A3=nenn' 1/3+1/3:Bb3=ich 2/3+1/3:C4=euch 1+1:Db4=schön, 2+.5:D
 R1 81 | 0+1/3:Gb5 1/3+1/3:Eb5 2/3+1/3:Ab5 1+1:F5 2+1/3:~F5 7/3+1/3:D5 8/3+1/3:Gb5
 I1 81 | 0+1:Gb4 1+1:Ab4 2+2/3:Gb4 8/3+1/3:Eb4
 L1 81 | 0+1/3:A3 1/3+1/3:Bb3 2/3+1/3:C4 1+1/3:Db4 4/3+1/3:C4 5/3+1/3:Bb3 2+2/3:Ab3 8/3+1/3:Bb3
-L2 81 | 0+2:Ab2 2+1:r
+L2 81 | 0+2:Ab2 2+1:Ab3
 # ---- page 131, system 3
 M 82 0 L1 tr
 M 82 0 R1 slur 82 2.5
@@ -2168,6 +2180,7 @@ R1 91 | 0+1:F5 1+1:E5 2+1:F5
 I1 91 | 0+3:Bb4
 L1 91 | 0+1/3:D4 1/3+1/3:Ab4 2/3+1/3:Bb3 1+1/3:C#4 4/3+1/3:Ab4 5/3+1/3:Bb3 2+1/3:D4 7/3+1/3:Ab4 8/3+1/3:Bb3
 M 92 0 R1 slur 92 2
+M 92 0 I1 accent
 M 92 0 L1 accent
 M 92 1 L1 accent
 M 92 2 L1 accent
