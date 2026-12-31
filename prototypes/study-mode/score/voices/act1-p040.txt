@@ -114,7 +114,7 @@ T 267 3/4
 T 273 4/4
 K 1 -2
 K 63 -4
-K 86 5
+K 86 4
 K 108 -2
 K 192 5
 K 212 2
@@ -246,7 +246,7 @@ V alT1 15 | 0+1:F4=we- 1+.5:D4=he! 1.5+1.5:r
 V alT2 15 | 0+1:D4=we- 1+.5:Ab3=he! 1.5+1.5:r
 V alB 15 | 0+1:Ab3=we- 1+.5:F3=he! 1.5+1.5:r
 R1 15 | 0+1:~C5 1+.5:~C5 1.5+.25:B4 1.75+.25:r 2+.5:r 2.5+.5:Eb5
-D1 15 | 0+1:~D4,F4,Ab4 1+.5:~D4,F4,Ab4 1.5+1:r 2.5+.5:F4,Ab4,Bb4
+D1 15 | 0+1:~D4,F4,Ab4 1+.5:~D4,F4,Ab4 1.5+1:r 2.5+.5:F4,Ab4,B4
 L1 15 | 0+1%:D2,D3,D2,D3 1+.5:D2 1.5+.5:r 2+1:B3
 V ritT 16 | 0+3:r
 V ritB 16 | 0+3:r
@@ -255,7 +255,7 @@ V alT1 16 | 0+2:F4=We- 2+.5:Eb4=he! 2.5+.5:r
 V alT2 16 | 0+2:B3=We- 2+.5:C4=he! 2.5+.5:r
 V alB 16 | 0+2:Ab3=We- 2+.5:A3=he! 2.5+.5:r
 R1 16 | 0+1:~Eb5 1+.5:~Eb5 1.5+.25:D5 1.75+.25:r 2+.5:r 2.5+.5:G4,C5,G5
-D1 16 | 0+1:~F4,Ab4,Bb4 1+.5:~F4,Ab4,Bb4 1.5+.5:r 2+1:r
+D1 16 | 0+1:~F4,Ab4,B4 1+.5:~F4,Ab4,B4 1.5+.5:r 2+1:r
 L1 16 | 0+1%:G1,G2,G1,G2 1+.5:G1 1.5+.5:r 2+1:A3,C4,Eb4
 V ritT 17 | 0+3:r
 V ritB 17 | 0+3:r
@@ -824,12 +824,12 @@ R1 90 | 0+3:E4,G#4,C#5
 A1 90 | 0+1%:x,G#3,C#4 1+1%:/E4,G#4,C#5 2+1%:/E5,G#5,C#6
 L1 90 | 0+3:C#3,E3
 S1 90 | 0+1:r 1+2:^G#3,^C#4
-V gur 91 | 0+2:A#3=flog 2+.5:A#3=~ 2.5+.5:B3=der
+V gur 91 | 0+2:A3=flog 2+.5:A3=~ 2.5+.5:B3=der
 V par 91 | 0+3:r
-R1 91 | 0+2:A#4,C#5,E5 2+.5:E5,E6 2.5+.5:E4,G#4,B4
-U1 91 | 0+1:r 1+1%:E5,A#5,C#6 2+1:r
-A1 91 | 0+1%:x,A#3,C#4 1+1%:/E4,A#4,C#5 2+1:r
-L1 91 | 0+2:A#2,C#3,E3 2+.5:~A#2,C#3,E3 2.5+.5:E3,G#3,B3
+R1 91 | 0+2:A4,C#5,E5 2+.5:E5,E6 2.5+.5:E4,G#4,B4
+U1 91 | 0+1:r 1+1%:E5,A5,C#6 2+1:r
+A1 91 | 0+1%:x,A3,C#4 1+1%:/E4,A4,C#5 2+1:r
+L1 91 | 0+2:A2,C#3,E3 2+.5:~A2,C#3,E3 2.5+.5:E3,G#3,B3
 # ---- page 45, system 1
 M 92 1 U tr (Viol. mit Dämpf.)
 M 92 1 L pp
@@ -1006,8 +1006,8 @@ M 113 0 U dim.
 M 113 0 L dim.
 V gur 113 | 0+3:r
 V par 113 | 0+3:r
-R1 113 | 0+1:D4 1+1.5:Db4 2.5+.5:C4
-D1 113 | 0+1:F3,Bb3 1+1:E3,Bb3 2+1:Eb3,A3
+R1 113 | 0+1:~D4 1+1.5:Db4 2.5+.5:C4
+D1 113 | 0+1:F3,Bb3 1+1:E3,^Bb3 2+1:Eb3,A3
 L1 113 | 0+3~3:F1,F2
 # ---- page 45, system 5
 W 114 0 Wieder mässig.
@@ -1162,6 +1162,7 @@ V gur 138 | 0+3:r
 V par 138 | 0+3:r
 R1 138 | 0+.5:~G4 .5+.5:F#4 1+1.5:F4 2.5+.5:E4
 D1 138 | 0+1:A3 1+1:G#3 2+1:G3,C#4
+I1 138 | 0+2:D4 2+1:r
 L1 138 | 0+1*6:A1,A2 1+1*6:A1,A2 2+1*8:A1,A2
 W 139 0 Mässig.
 M 139 0 U p
@@ -1198,8 +1199,8 @@ M 144 1 U (Hörn.)
 M 144 1.5 U cresc.
 V gur 144 | 0+.5:Ab3=~ .5+.5:r 1+.75:r 1.75+.25:Db4=er- 2+1:Db4=kennst
 V par 144 | 0+3:r
-R1 144 | 0+.75:Ab3,F4 .75+.25:Bb3,G4 1+2:F3,Bb3,Db4,G4
-D1 144 | 0+1:~F3,Db4 1+2:r
+R1 144 | 0+.75:~Ab3,F4 .75+.25:Bb3,G4 1+2:F3,Bb3,Db4,G4
+D1 144 | 0+1:^F3,Db4 1+2:r
 L1 144 | 0+2:Bb1,Bb2 2+.5:~Bb1,Bb2 2.5+.5:Ab2
 V gur 145 | 0+.75:Db4=~ .75+.25:C#3=du 1+.5:C#3=dei- 1.5+.5:C#3=ne 2+.5:D3=gros- 2.5+.5:E3=se
 V par 145 | 0+3:r
@@ -1739,7 +1740,7 @@ V par 224 | 0+4:r
 V kun 224 | 0+.75:F4=zog .75+.25:D5=sie 1+.5:F4=ihn 1.5+.5:E4=zum 2+1:Eb4=Tho- 3+.5:Bb4=ren: 3.5+.5:r
 R1 224 | 0+1:D5 1+1:G4 2+2:Bb4
 D1 224 | 0+1.5:F4 1.5+.5:E4 2+2:Eb4
-L1 224 | 0+2:G2,Bb3 2+1:~G2,G3 3+.25:Bb2 3.25+.25:A2 3.5+1/6:G2 11/3+1/6:F2 23/6+1/6:Eb2
+L1 224 | 0+2:G2,Bb3 2+1:^G2,G3 3+.25:Bb2 3.25+.25:A2 3.5+1/6:G2 11/3+1/6:F2 23/6+1/6:Eb2
 # ---- page 50, system 4
 W 225 0 Heftig.
 M 225 1 U f (Hob.)
@@ -1889,7 +1890,7 @@ V par 240 | 0+.5:C#4=Nacht, .5+.5:r 1+.5:D4=dann 1.5+.25:D4=wie- 1.75+.25:Bb3=de
 V kun 240 | 0+4:r
 R1 240 | 0+.75:C#4 .75+.25:D4 1+.75:D4 1.75+.25:Eb4 2+.75:Eb4 2.75+.25:E4 3+.75:E4 3.75+.25:Eb4,F4
 L1 240 | 0+.75:F#2,E3,G#3 .75+.25:F2,F3,A3 1+.75:F2,F3,A3 1.75+.25:Eb2,Eb3,G3,Bb3 2+.75:Eb2,Eb3,G3,Bb3 2.75+.25:Db2,Db3,G3,Bb3 3+.75:C2,C3,G3,Bb3 3.75+.25:Cb2,Cb3,A3
-# bar 241: the natural before the last chord of bars 241 and 242 is printed at the height of E; entered as cancelling the F sharp (E flat stays), because every other pair in the figure repeats its chord across the beat and the next bar opens with E flat, F. Check against the orchestral score.
+# ? bar 241 the natural before the last chord of bars 241 and 242 stands at the height of E; entered as E flat with F natural, because the next bar opens with E flat, F and A, as bar 240 leads into 241
 M 241 0 U sf
 M 241 0 L sf
 M 241 .75 U p
@@ -1966,7 +1967,7 @@ V par 249 | 0+2:r 2+.5:r 2.5+.5:D4=Die 3+.5:D4=mich 3.5+.5:D4=be-
 V kun 249 | 0+4:r
 R1 249 | 0+.75:G#3 .75+.25:F3,A3 1+.75:F3,A3 1.75+.25:F3,Bb3 2+.5:Bb3 2.5+.5:B3 3+.5:B3,D4 3.5+.5:G#3,F4
 D1 249 | 0+2:r 2+1:F3 3+1:r
-L1 249 | 0+.75:~C3,^D3,^F3 .75+.25:B2,D3 1+.75:B2,D3 1.75+.25:Bb2,D3 2+.5:Bb2 2.5+.5:A2 3+1/3:G#2 10/3+1/3:F2 11/3+1/3:D2
+L1 249 | 0+.75:^C3,D3,F3 .75+.25:B2,D3 1+.75:B2,D3 1.75+.25:Bb2,D3 2+.5:Bb2 2.5+.5:A2 3+1/3:G#2 10/3+1/3:F2 11/3+1/3:D2
 S1 249 | 0+2:r 2+1:D3 3+1:r
 M 250 0 U p
 M 250 0 L p
@@ -1992,7 +1993,7 @@ R1 251 | 0+4:D4,A4
 L1 251 | 0+4:B2,F3
 M 252 0 U più p
 V gur 252 | 0+4:r
-V par 252 | 0+1:r 1+1:Bb3=Wer 2+.5:~Bb3 2.5+.5:r 3+1:Bb3=ist
+V par 252 | 0+1:r 1+1:Bb3=Wer 2+.5:Bb3=~ 2.5+.5:r 3+1:Bb3=ist
 V kun 252 | 0+4:r
 R1 252 | 0+4:Db4,Bb4
 L1 252 | 0+4:Bb2,F3
@@ -2041,11 +2042,12 @@ R1 258 | 0+.5:r .5+.125:E4 .625+.125:D4 .75+.125:C#4 .875+.125:B3 1+1:A#3 2+.75:
 D1 258 | 0+1:A#3 1+1:r 2+2:r
 L1 258 | 0+1:~E3,G3 1+1:D3,E3,G3 2+.75:~D3,E3,G3 2.75+.25:C#3,E3 3+.75:C#3,E3 3.75+.25:C3,E3
 S1 258 | 0+.5:~F#2 .5+.5:r 1+1:r 2+2:r
+# ? bar 259 R1: the scan is smudged on beat 2; read as D4 E4, then C4 with G4 (the upper note could be A flat 4, and has a sign in front of it)
 M 259 2 U f (Hb.)
 V gur 259 | 0+4:r
 V par 259 | 0+4:r
 V kun 259 | 0+1:r 1+.5:r 1.5+.5:Bb4=Zu 2+1.5:D5=End' 3.5+.5:D5=ihr
-R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,F#4 4/3+1/3:C4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
+R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,E4 4/3+1/3:C4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
 D1 259 | 0+1:G3 1+1:r 2+2:r
 L1 259 | 0+.75:C3 .75+.25:B2 1+.5:Bb2 1.5+.5:G2 2+.5:E2 2.5+.5:r 3+1:r
 S1 259 | 0+1:E3 1+1:r 2+2:r
@@ -2055,10 +2057,11 @@ M 260 2 U f
 M 260 2 L f pizz.
 V gur 260 | 0+4:r
 V par 260 | 0+4:r
-V kun 260 | 0+1:F4=Gram: 1+.5:~F4 1.5+.5:r 2+.5:r 2.5+.25:A4=sei- 2.75+.25:A4=ne 3+1/3:A4=Mut- 10/3+1/3:A4=ter 11/3+1/3:A4=ist
+V kun 260 | 0+1:F4=Gram: 1+.5:F4=~ 1.5+.5:r 2+.5:r 2.5+.25:A4=sei- 2.75+.25:A4=ne 3+1/3:A4=Mut- 10/3+1/3:A4=ter 11/3+1/3:A4=ist
 R1 260 | 0+2:D4,F4 2+.5:A4 2.5+.5:r 3+1:r
 L1 260 | 0+2:G#3,B3 2+.5:A2,A3 2.5+.5:r 3+1:r
 # ---- page 53, system 1
+# ? bar 261 S1: the top note of the chord has no natural in print; entered as F natural, as in the right hand
 W 261 1 Schnell.
 M 261 1 U f (Vl.)
 M 261 1 L f
@@ -2235,14 +2238,14 @@ V kun 282 | 0+4:r
 R1 282 | 0+2:C4 2+1.5:Bb3 3.5+.5:A3
 D1 282 | 0+4:~F3
 L1 282 | 0+3:G#2 3+1:A2
-S1 282 | 0+4:~D2
+S1 282 | 0+4:D2
 M 283 3.5 U p (Horn.)
 V gur 283 | 0+.5:r .5+.5:F3=Es 1+.75:F3=sag- 1.75+.25:Ab3=te 2+1:D3=wahr; 3+1:r
 V par 283 | 0+4:r
 V kun 283 | 0+4:r
 R1 283 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Bb3
-D1 283 | 0+4:F3,Ab3
-L1 283 | 0+4:D2,Bb2
+D1 283 | 0+4:^F3,Ab3
+L1 283 | 0+4:^D2,Bb2
 M 284 0 L pp
 V gur 284 | 0+.5:r .5+.5:Bb2=denn 1+1:Gb3=nie 2+1:F3=lügt 3+.5:F3=Kun- 3.5+.5:Bb2=dry,_
 V par 284 | 0+4:r
@@ -2292,7 +2295,7 @@ R1 290 | 0+.75:E#3,B3,D4 .75+.25:E#4 1+.75:E#4 1.75+.25:F#4 2+.75:G4 2.75+.25:G#
 D1 290 | 0+.75:r .75+.25:B3 1+1:B3 2+1:~B3 3+1:D4,G#4
 L1 290 | 0+2:F#2 2+2~2:F2,D3
 S1 290 | 0+.75:r .75+.25:D3 1+1:D3 2+2:r
-# bar 291: on the last beat no natural is printed before G4 or E5 after the G sharp and E flat earlier in the bar; entered as printed (G sharp, E flat). The harmony (C sharp, G, B flat in the left hand) suggests G natural and E natural. Check against the orchestral score.
+# ? bar 291 on the last beat no natural is printed before G4 or E5 after the G sharp and E flat earlier in the bar; entered as printed (G sharp, E flat). The harmony (C sharp, G, B flat in the left hand) suggests G natural and E natural. Check against the orchestral score.
 V gur 291 | 0+4:r
 V kun 291 | 0+4:r
 R1 291 | 0+.75:G#4 .75+.25:A4 1+.5:Eb5 1.5+.5:D5 2+.75:A#4 2.75+.25:B4 3+.5:F5 3.5+.5:Eb5
@@ -2337,7 +2340,7 @@ R1 297 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Ab4
 L1 297 | 0+2:Ab3,C4 2+1.5:F3,Ab3 3.5+.5:F4
 M 298 0 U (Hob.)
 M 298 0 L (zart)
-V gur 298 | 0+1:r 1+1:Ab3=So 2+.5:~Ab3 2.5+.5:r 3+.5:Ab3=nach 3.5+.5:Ab3=des
+V gur 298 | 0+1:r 1+1:Ab3=So 2+.5:Ab3=~ 2.5+.5:r 3+.5:Ab3=nach 3.5+.5:Ab3=des
 V kun 298 | 0+4:r
 R1 298 | 0+4:Ab4
 D1 298 | 0+1:Ab4 1+1:G4 2+1:F4 3+1:Eb4
@@ -2390,7 +2393,7 @@ L1 304 | 0+2:~Db4 2+2:r
 S1 304 | 0+2:~Ab3 2+.5:~Ab3 2.5+.5:r 3+1:r
 # ---- page 55, system 1
 M 305 1 kun (duster.)
-V kun 305 | 0+1:r 1+1:G4=Nie 2+.5:~G4 2.5+.5:r 3+.5:G4=thu' 3.5+.5:G4=ich
+V kun 305 | 0+1:r 1+1:G4=Nie 2+.5:G4=~ 2.5+.5:r 3+.5:G4=thu' 3.5+.5:G4=ich
 R1 305 | 0+4:G3,^Bb3
 L1 305 | 0+4:r
 M 306 0 L p (Fag.)
@@ -2411,7 +2414,7 @@ L1 308 | 0+4:E2,Bb2,D3
 V kun 309 | 0+1.5:Eb4=Ru- 1.5+.5:D4=he 2+1.5:Db4=will 3.5+.5:Bb3=ich,
 R1 309 | 0+1.5:Eb4 1.5+.5:D4 2+1.5:Db4 3.5+.5:Bb3
 D1 309 | 0+4:G3
-L1 309 | 0+4:Eb2,Bb2,Eb3
+L1 309 | 0+4:Eb2,^Bb2,Eb3
 # bar 310: the lowest note is printed F flat (it sounds as the E natural of bar 308)
 M 310 0 U più p
 V kun 310 | 0+2:r 2+1:r 3+.5:r 3.5+.5:D4=nur
@@ -2443,7 +2446,7 @@ S1 314 | 0+2:Db3 2+2:B2
 V kun 315 | 0+2:r 2+1:r 3+.5:r 3.5+.5:F4=Oh,
 R1 315 | 0+1.5:D4 1.5+.5:Eb4 2+1.5:G4 3.5+.5:F4
 D1 315 | 0+4:Ab3
-L1 315 | 0+4:Eb2,Eb3
+L1 315 | 0+4:Eb2,^Eb3
 S1 315 | 0+2:~B2 2+2:C3
 W 316 2 (accel.)
 M 316 0 U cresc.
