@@ -92,7 +92,7 @@ const engine=(clock,files,bar)=>m=>{
 }
 // seconds of a scene at our speeds, for its length on the page
 const secs=()=>scenes.map(s=>{if(!s.ok)return s.about_bars*3.5;let v=0;for(let i=s.a-1;i<s.z;i++)v+=size(i)*60/B[i][3];return v})
-const api={A,orchAt,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,sings,T,barAt,join(h){host=h;near(h.core.pos)},
+const api={A,orchAt,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,reach:A.reach,sings,T,barAt,join(h){host=h;near(h.core.pos)},
  ready:t=>Promise.all([get(at(t)).wait]).then(()=>near(t)),
  // bar numbers run through the act as far as it is typed without a break, then start at 1 in every scene
  num:i=>{const s=scenes.findLast(s=>s.a-1<=i);return s.ok?i-s.a+1+s.first:null},
