@@ -6,9 +6,91 @@
  "older_checked": false,
  "poem_checked": false,
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "the act1-p056 thread",
+  "bars": [
+   2,
+   48,
+   54,
+   56,
+   57,
+   80,
+   81,
+   82,
+   95,
+   117,
+   124,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   162,
+   173,
+   189,
+   200,
+   201,
+   206,
+   216,
+   232
+  ],
+  "differences": [
+   {
+    "bar": 153,
+    "what": "beat 3, top note: D natural for D flat (no sign in the print; doubtful)",
+    "right": "second"
+   },
+   {
+    "bar": 2,
+    "what": "left hand D flat 3 is a quarter note, not longer",
+    "right": "first"
+   },
+   {
+    "bar": 81,
+    "what": "G4 with no visible flat; the first reader saw traces of a worn flat, and the voice has G flat (also bar 82)",
+    "right": "first"
+   },
+   {
+    "bar": 95,
+    "what": "bass clef in the upper staff overlooked (also bars 117, 124)",
+    "right": "first"
+   },
+   {
+    "bar": 139,
+    "what": "right hand F sharp 3 on beat 2 is a quarter note",
+    "right": "first"
+   },
+   {
+    "bar": 159,
+    "what": "E flat 3 is held for the whole bar",
+    "right": "first"
+   }
+  ],
+  "note": "24 bars drawn beforehand: 0 wrong. All of bars 130 to 158 read as well because of the key change at 130: 1 doubtful note changed (bar 153). Slur ends corrected in bars 18 and 36; the slurs in 38, 89, 112, 126 and 165 cross to the other hand as printed."
  },
  "statements": [
   {
