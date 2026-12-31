@@ -1,0 +1,59 @@
+tempo 2 Langsam und feierlich.
+tempo 132 Zurückhaltend.
+tempo 134 Voriges Zeitmaass.
+tempo 170 Immer noch langsamer werdend.
+tempo 174 Sehr langsam.
+words fl1 hn1 vn1 | 2:1 gut gehalten
+words tp1 tb1 | 44:1 ausdrucksvoll
+words tp1 tb1 | 66:1 ausdrucksvoll
+words tb23 tu | 66:1 sehr gehalten
+words va | 18:1 pizz.
+words va vc cb | 21:1 Bogen
+words vc | 16:1 pizz.
+words cb | 18:1 pizz.
+words cb | 24:1 pizz.
+words cb | 25:1 Bogen
+words vc cb | 28:1 pizz.
+words vc cb | 29:1 Bogen
+words cb | 56:1 pizz.
+words cb | 57:1 Bogen
+words vc | 56:1 stacc.
+words vn2 | 56:1 ausdrucksvoll
+words vn1 | 59:1 ausdrucksvoll
+words vn2 va | 8:1 pizz.
+words timp | 68:1 molto cresc.
+words bcl | 91:1 gut gehalten
+words timp1 timp2 vc cb | 91:1 schwer
+words bell1 bell2 | 91:1 sehr stark
+words bell1 bell2 | 83:1 abnehmend
+words bell1 bell2 | 95:1 abnehmend
+words vn1 vn2 va | 88:1 poco cresc.
+words vn1 vn2 va | 90:1 molto cresc.
+words ob1 eh cl1 bcl hn1 bn1 | 101:1 gut gehalten
+words bn3 cbn | 101:1 kurz
+words bn3 cbn | 109:1 kurz
+words cb | 101:1 pizz.
+words cb | 105:1 Bogen
+words cb | 109:1 pizz.
+words cb | 113:1 Bogen
+words fl1 bcl | 109:1 gehalten
+words vn1 vn2 va vc cb | 114:1 poco cresc.
+words vn1 vn2 va vc cb | 118:1 cresc.
+words bn1 tp1 tp3 tb1 tb2 vn1 vn2 | 121:1 ausdrucksvoll
+words tp1 tp2 tb1 | 129:1 stark auszuhalten
+words fl1 ob1 cl1 tb1 vn1 | 132:1 ausdrucksvoll
+words vn1 | 132:1 sehr zurückhaltend
+words vc | 134:3 pizz.
+words vc | 139:1 Bogen
+words va | 134:1 geth.
+words hn1 hn2 hn3 | 138:1 gestopft
+words hn1 hn3 | 143:1 offen
+words hn3 | 143:1 weich
+words vc | 143:3 pizz.
+words vc | 147:1 Bogen
+words tp1 tp2 tb1 tb23 | 156:1 weich
+words vn1 vn2 va vc | 170:1 mit Dämpfer
+words hn2 | 171:1 weich
+words vn1 | 63:1 sehr ausdrucksvoll
+fermata all | 82
+fermata all | 174

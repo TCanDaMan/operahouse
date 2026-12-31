@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); OUT = f'{HERE}/score/orchestr
 rd = lambda f: open(f'{W}/{f}').read()
 SEC = [tuple(map(int, l.split())) for l in rd('sections.txt').split('\n') if l.strip()]
 REST = {9:'r2. r2. r2.', 2:'r2', 3:'r2.', 4:'r1', 6:'r1.',}
-ORD = 'fl ob eh cl bcl hn bn cbn tp tb tu timp bell hp vn va vc cb'.split()
+ORD = 'fl ob eh cl bcl hn bn cbn tp tb tu timp bell hp stp stb drum vn va vc cb'.split()
 out = {s: [] for s in SEC}; seen = {}
 for f in sorted(glob.glob(f'{W}/notes*.txt')):
     for n, l in enumerate(open(f), 1):
