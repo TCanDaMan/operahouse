@@ -67,7 +67,8 @@ import SwiftUI
     func tick(now: Double, dt: Double) {
         if playing {
             let s = sound.heard
-            if s >= score.lastSecond { stop(); pos = score.total } else { pos = score.time(seconds: s) }
+            // the notes are over before the hall is: the last chord rings out
+            if s >= max(score.lastSecond, sound.length) { stop(); pos = score.total } else { pos = score.time(seconds: s) }
             sound.settle(dt)
         }
         regroup()
