@@ -1,10 +1,14 @@
-"""Every chord of prelude.txt against the notes that sound: chord notes missing, bass, and what else is there. python3 check.py parsifal-prelude.json"""
+"""Every chord of prelude.txt against the notes that sound: chord notes missing, bass, and what else is there. python3 check.py parsifal-prelude.json; for a scene of the opera: python3 check.py STUDY_DATA walk.txt act1-p056"""
 import json,sys
 from chord import *;from table import table
-d=json.load(open(sys.argv[1]));B={b['bar']:b for b in d['bars']};E=[]
-for l in d['lines']:
-    for n in l['notes']:s=B[n['bar']]['start']+n['beat'];E.append((s,s+n['len'],n['midi'],n['pitch'][:-1]))
-keys,ch=table();T=B[116]['start']+4;at=[B[b]['start']+t-1 for b,t,*_ in ch]+[T];bad=0
+if len(sys.argv)>2:
+    import opera,pathlib;opera.D=pathlib.Path(sys.argv[1]);times,N=opera.stretch(sys.argv[3]);st=[0.]
+    for x in times:st.append(st[-1]+x[0]*4/x[1])
+    E=[(st[b-1]+q,st[b-1]+q+l,m,p) for b,q,l,m,p,_ in N if m and l>0 and b<=len(times)];S=lambda b:st[b-1];T=st[-1];keys,ch=table(sys.argv[2])
+else:
+    d=json.load(open(sys.argv[1]));B={b['bar']:b for b in d['bars']};S=lambda b:B[b]['start'];T=S(116)+4;keys,ch=table()
+    E=[(S(n['bar'])+n['beat'],S(n['bar'])+n['beat']+n['len'],n['midi'],n['pitch'][:-1]) for l in d['lines'] for n in l['notes']]
+at=[S(b)+t-1 for b,t,*_ in ch]+[T];bad=0
 for i,(b,t,c,r) in enumerate(ch):
     a,z=at[i],at[i+1];on={}
     for s,e,m,p in E:
