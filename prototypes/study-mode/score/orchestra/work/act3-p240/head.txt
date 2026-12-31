@@ -1,0 +1,14 @@
+# Parsifal, Act III, act3-p240 (funeral procession, Titurel's burial, Amfortas): 191 bars, the orchestra.
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen03wagn, images 148 to 195 (page table in ORCHESTRA.md).
+# Typed 2026-12-31 by one reader, with slurs, wedges and words; not yet second-read. Written pitch. Wedges longer than a bar are not all in.
+# Slurs that run on past bar 191 (English horn, clarinets 2 and 3) are ended on its last note: they go on in act3-p251.
+# Grace notes, which the format cannot hold, by the note they stand before or after (written pitch):
+# cellos, before beat 2: 15 b3 c4 d4; 16 d#4 e4 f#4; 17 b3 c4 d4; 18 d#4 e4 f#4; 19 f#4 g4 a4; 20 e4 f4 g4; 21 d#4 e4 f#4; 22 c4 d4 e4.
+# violas: 38 g#3 a3 after the trill. violins 2: 62 g=3 ab3 bb3 after the trill.
+# ? 13 beat 4: horn 4 has B; the piano has E flat.
+# ? 29 double basses, upper part: first note G natural, then unison.
+# ? 63 trombone 2, second half: F3.
+# ? 80 last note of cellos and basses: B with a natural sign; the violins and the vocal score have B flat.
+# ? 105 the four horns stand on one staff: numbered here from the top note down, which is a guess.
+# ? 187 flutes: the two last notes are both printed B flat; the oboes have B natural, B flat, so the first is typed as B natural.
+# ? 190 first half: the piano has F with A and C, the orchestra has E, A, C (English horn E, basses A).
