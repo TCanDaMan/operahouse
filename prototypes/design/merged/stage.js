@@ -253,7 +253,7 @@ function names(seen,b0,b1,barX,t0){
   const bar=state.bar(Math.max(0,timeAt(PL+4)));let lastY=-99
   for(const [l,r,i] of seen){if(r.v<.3||v.apart<.02)continue;const y=oy+(r.y+r.lift)*sp,dim=Math.max(.45,r.o)
    if(n>.01){c.globalAlpha=o*n*r.v;c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,sp*.11);c.beginPath();for(let j=0;j<5;j++){c.moveTo(0,y+j*sp);c.lineTo(PL+2,y+j*sp)}c.stroke()
-    const cf=clefAt(l,bar+1,Math.max(0,timeAt(PL+4)-B[bar][4])),K={treble:['E050',3,0],bass:['E062',1,-2],alto:['E05C',2,-1],tenor:['E05C',1,1],treble8:['E052',3,0]}[cf];put(G(K[0]),sp*.5,y+K[1]*sp,sp)
+    const cf=clefAt(l,bar+1,Math.max(0,timeAt(PL+4)-B[bar][4])),K={treble:['E050',3,0],bass:['E062',1,-2],alto:['E05C',2,-1],tenor:['E05C',1,1],treble8:['E052',3,0]}[cf];if(K)put(G(K[0]),sp*.5,y+K[1]*sp,sp);else{c.fillStyle=INK;c.fillRect(sp*1.1,y+sp,sp*.45,sp*2);c.fillRect(sp*1.95,y+sp,sp*.45,sp*2)}
     const f=keyOf(l,bar);for(let j=0;j<Math.abs(f);j++){let h=(f<0?[4,7,3,6,2,5,1]:[8,5,9,6,3,7,4])[j]+K[2];if(h>9)h-=7;put(G(f<0?'E260':'E262'),sp*(3.5+j*1.02),y+(8-h)*sp/2,sp)}}
    // names above the staff once there is room, beside the row before that
    c.globalAlpha=o*r.v*v.apart*dim;c.font=`600 ${n>.5||sp>5?14:11}px ${sans}`;c.fillStyle=colour(l.id);c.textAlign='left';const ny=lerp(y+2*sp+4,y-Math.max(10,sp*2.1),n);if(ny-lastY<11)continue;lastY=ny;c.lineWidth=4;c.strokeStyle=PAPER;c.lineJoin='round';c.strokeText(l.name,5,ny);c.fillText(l.name,5,ny)}}
