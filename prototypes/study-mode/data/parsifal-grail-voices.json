@@ -2,7 +2,7 @@
  "section": "act1-grail-nehmet-hin",
  "title": "Parsifal, Act I: the uncovering of the Grail, \"Nehmet hin\"",
  "source": "Vocal score, Rubinstein, Schott 1882, pp. 78-81, archive.org/details/parsifaleinbhn00wage",
- "barNote": "Bars count from \"Sehr langsam\". Bars 7-19 (orchestra alone) are not entered. preludeBar is the prelude bar with the same tune.",
+ "barNote": "Bars count from \"Sehr langsam\". Bars 7-19 (passage \"link\") are the orchestra alone, nobody sings. preludeBar is the prelude bar with the same tune.",
  "bars": [
   {
    "bar": 1,
@@ -135,6 +135,149 @@
    "keyFifths": -4,
    "quarterBpm": 42,
    "preludeBar": 25
+  },
+  {
+   "bar": 7,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 7
+  },
+  {
+   "bar": 8,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 8
+  },
+  {
+   "bar": 9,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 9
+  },
+  {
+   "bar": 10,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 10
+  },
+  {
+   "bar": 11,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 11
+  },
+  {
+   "bar": 12,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 12
+  },
+  {
+   "bar": 13,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 13
+  },
+  {
+   "bar": 14,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 14
+  },
+  {
+   "bar": 15,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 15
+  },
+  {
+   "bar": 16,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 16
+  },
+  {
+   "bar": 17,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 17
+  },
+  {
+   "bar": 18,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 18
+  },
+  {
+   "bar": 19,
+   "passage": "link",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 19
   }
  ],
  "tempoWords": [
@@ -1291,8 +1434,8 @@
      "passage": "first",
      "beat": 0.0,
      "len": 4.0,
-     "midi": 43,
-     "pitch": "G2",
+     "midi": 48,
+     "pitch": "C3",
      "id": "b3.pianoR.1"
     },
     {
@@ -1300,8 +1443,8 @@
      "passage": "first",
      "beat": 0.0,
      "len": 4.0,
-     "midi": 48,
-     "pitch": "C3",
+     "midi": 43,
+     "pitch": "G2",
      "id": "b3.pianoR.2"
     },
     {
@@ -1327,8 +1470,8 @@
      "passage": "first",
      "beat": 2.0,
      "len": 1.0,
-     "midi": 39,
-     "pitch": "Eb2",
+     "midi": 44,
+     "pitch": "Ab2",
      "marks": [
       "trem"
      ],
@@ -1339,8 +1482,8 @@
      "passage": "first",
      "beat": 2.0,
      "len": 1.0,
-     "midi": 44,
-     "pitch": "Ab2",
+     "midi": 39,
+     "pitch": "Eb2",
      "marks": [
       "trem"
      ],
@@ -1351,8 +1494,8 @@
      "passage": "first",
      "beat": 3.0,
      "len": 1.0,
-     "midi": 39,
-     "pitch": "Eb2",
+     "midi": 43,
+     "pitch": "G2",
      "marks": [
       "trem"
      ],
@@ -1363,8 +1506,8 @@
      "passage": "first",
      "beat": 3.0,
      "len": 1.0,
-     "midi": 43,
-     "pitch": "G2",
+     "midi": 39,
+     "pitch": "Eb2",
      "marks": [
       "trem"
      ],
@@ -1495,6 +1638,3250 @@
      "midi": 56,
      "pitch": "Ab3",
      "id": "b6.pianoR.14"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoR.1"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoR.2"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.3"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.4"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.5"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoR.6"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoR.7"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoR.8"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.3333,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.9"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.4167,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.10"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b7.pianoR.11"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.12"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.13"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoR.14"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.15"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.3333,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.16"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.4167,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b7.pianoR.17"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b7.pianoR.18"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b7.pianoR.19"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.20"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoR.21"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.22"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.3333,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b7.pianoR.23"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.4167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b7.pianoR.24"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b7.pianoR.25"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b7.pianoR.26"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b7.pianoR.27"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b7.pianoR.28"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoR.1"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoR.2"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.3"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.4"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.5"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoR.6"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoR.7"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoR.8"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.3333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.9"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.4167,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.10"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b8.pianoR.11"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.12"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.13"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoR.14"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.15"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.3333,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.16"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.4167,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b8.pianoR.17"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b8.pianoR.18"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b8.pianoR.19"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.20"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoR.21"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.22"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b8.pianoR.23"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b8.pianoR.24"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b8.pianoR.25"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.6,
+     "len": 0.1,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b8.pianoR.26"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.7,
+     "len": 0.1,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b8.pianoR.27"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.8,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b8.pianoR.28"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.1"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.2"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.3"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b9.pianoR.4"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.5"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.6"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.7"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.8"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.9"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.10"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b9.pianoR.11"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.12"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.13"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.14"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.15"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.16"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.17"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b9.pianoR.18"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.19"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.20"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.21"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.22"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.23"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.24"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b9.pianoR.25"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b9.pianoR.26"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b9.pianoR.27"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b9.pianoR.28"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b10.pianoR.1"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.2"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.3"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.1,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b10.pianoR.4"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.6,
+     "len": 0.1,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.5"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.7,
+     "len": 0.1,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.6"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.8,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b10.pianoR.7"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.0833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b10.pianoR.8"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoR.9"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b10.pianoR.10"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.11"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.12"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b10.pianoR.13"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.14"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.15"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b10.pianoR.16"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoR.17"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b10.pianoR.18"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.0833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b10.pianoR.19"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoR.20"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.0833,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b10.pianoR.21"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.3333,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.22"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.4167,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.23"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 101,
+     "pitch": "F7",
+     "id": "b10.pianoR.24"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.25"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.26"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b10.pianoR.27"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoR.28"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b10.pianoR.29"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoR.30"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b10.pianoR.31"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.32"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.33"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1,
+     "midi": 101,
+     "pitch": "F7",
+     "id": "b10.pianoR.34"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.6,
+     "len": 0.1,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b10.pianoR.35"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.7,
+     "len": 0.1,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b10.pianoR.36"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.8,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b10.pianoR.37"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 79,
+     "pitch": "G5",
+     "tune": true,
+     "id": "b11.pianoR.1"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.2"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.3"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.1,
+     "midi": 91,
+     "pitch": "G6",
+     "id": "b11.pianoR.4"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.6,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.5"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.7,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.6"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.8,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.7"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.1,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b11.pianoR.8"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.9"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.10"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.11"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.1,
+     "midi": 91,
+     "pitch": "G6",
+     "id": "b11.pianoR.12"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.6,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.13"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.7,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.14"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.8,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.15"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.16"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.17"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.18"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.1,
+     "midi": 91,
+     "pitch": "G6",
+     "id": "b11.pianoR.19"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.6,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.20"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.7,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.21"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.8,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.22"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b11.pianoR.23"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.24"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.25"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.26"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1,
+     "midi": 91,
+     "pitch": "G6",
+     "id": "b11.pianoR.27"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.6,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b11.pianoR.28"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.7,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b11.pianoR.29"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.8,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b11.pianoR.30"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b12.pianoR.1"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b12.pianoR.2"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.3"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b12.pianoR.4"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b12.pianoR.5"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 91,
+     "pitch": "G6",
+     "id": "b12.pianoR.6"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b12.pianoR.7"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b12.pianoR.8"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.9"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b12.pianoR.10"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b12.pianoR.11"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.1,
+     "len": 0.1,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b12.pianoR.12"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b12.pianoR.13"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.14"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b12.pianoR.15"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b12.pianoR.16"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.6,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b12.pianoR.17"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.7,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.18"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.8,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b12.pianoR.19"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b12.pianoR.20"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.21"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b12.pianoR.22"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b12.pianoR.23"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.6,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b12.pianoR.24"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.7,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.25"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.8,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b12.pianoR.26"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b12.pianoR.27"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b12.pianoR.28"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.29"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b12.pianoR.30"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b12.pianoR.31"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.6,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b12.pianoR.32"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.7,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b12.pianoR.33"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.8,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b12.pianoR.34"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.2,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b13.pianoR.1"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.3,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b13.pianoR.2"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.3"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b13.pianoR.4"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.6,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.5"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.7,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b13.pianoR.6"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.8,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b13.pianoR.7"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.9,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.8"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b13.pianoR.9"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b13.pianoR.10"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.11"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.1,
+     "midi": 89,
+     "pitch": "F6",
+     "id": "b13.pianoR.12"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.6,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.13"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.7,
+     "len": 0.1,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b13.pianoR.14"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.8,
+     "len": 0.1,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b13.pianoR.15"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.9,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.16"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.1,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.17"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b13.pianoR.18"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b13.pianoR.19"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.20"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b13.pianoR.21"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.22"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b13.pianoR.23"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b13.pianoR.24"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.25"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.26"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b13.pianoR.27"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b13.pianoR.28"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.29"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b13.pianoR.30"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.6,
+     "len": 0.1,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b13.pianoR.31"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.7,
+     "len": 0.1,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b13.pianoR.32"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.8,
+     "len": 0.1,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b13.pianoR.33"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b14.pianoR.1"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.3333,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.2"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.4167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b14.pianoR.3"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b14.pianoR.4"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b14.pianoR.5"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b14.pianoR.6"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.7"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoR.8"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.9"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b14.pianoR.10"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b14.pianoR.11"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.12"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoR.13"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoR.14"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoR.15"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b14.pianoR.16"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.17"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoR.18"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoR.19"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoR.20"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoR.21"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b14.pianoR.22"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoR.23"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoR.24"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoR.25"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.3,
+     "len": 0.1,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.1"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.4,
+     "len": 0.1,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b15.pianoR.2"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b15.pianoR.3"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.5833,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b15.pianoR.4"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.6667,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b15.pianoR.5"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.6"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.3,
+     "len": 0.1,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoR.7"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.4,
+     "len": 0.1,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.8"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b15.pianoR.9"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.5833,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b15.pianoR.10"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.6667,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.11"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoR.12"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoR.13"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoR.14"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b15.pianoR.15"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.16"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoR.17"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoR.18"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.3,
+     "len": 0.1,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoR.19"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.4,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoR.20"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b15.pianoR.21"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoR.22"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoR.23"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoR.24"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.375,
+     "len": 0.125,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b16.pianoR.1"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.125,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b16.pianoR.2"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.625,
+     "len": 0.125,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b16.pianoR.3"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.125,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b16.pianoR.4"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.875,
+     "len": 0.125,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b16.pianoR.5"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.125,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b16.pianoR.6"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.125,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b16.pianoR.7"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.625,
+     "len": 0.125,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b16.pianoR.8"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.125,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b16.pianoR.9"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.875,
+     "len": 0.125,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b16.pianoR.10"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.1667,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b16.pianoR.11"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.1667,
+     "len": 0.1667,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b16.pianoR.12"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.1667,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b16.pianoR.13"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.1667,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b16.pianoR.14"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.1667,
+     "len": 0.1667,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b16.pianoR.15"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.1667,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b16.pianoR.16"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.1667,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b16.pianoR.17"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "tied": true,
+     "id": "b17.pianoR.1"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.25,
+     "midi": 56,
+     "pitch": "Ab3",
+     "tied": true,
+     "id": "b17.pianoR.2"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.3"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b17.pianoR.4"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b17.pianoR.5"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.6"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.7"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b17.pianoR.8"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "tied": true,
+     "id": "b17.pianoR.9"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tied": true,
+     "id": "b17.pianoR.10"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "tied": true,
+     "id": "b17.pianoR.11"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b17.pianoR.12"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.13"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.14"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.15"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b17.pianoR.16"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b17.pianoR.17"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tied": true,
+     "id": "b17.pianoR.18"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "tied": true,
+     "id": "b17.pianoR.19"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 60,
+     "pitch": "C4",
+     "tied": true,
+     "id": "b17.pianoR.20"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.21"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.22"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b17.pianoR.23"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.25,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b17.pianoR.24"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.25"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.26"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.25,
+     "midi": 75,
+     "pitch": "Eb5",
+     "tied": true,
+     "id": "b17.pianoR.27"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "tied": true,
+     "id": "b17.pianoR.28"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tied": true,
+     "id": "b17.pianoR.29"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b17.pianoR.30"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b17.pianoR.31"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.32"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b17.pianoR.33"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b17.pianoR.34"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b17.pianoR.35"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.25,
+     "midi": 72,
+     "pitch": "C5",
+     "tied": true,
+     "id": "b18.pianoR.1"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tied": true,
+     "id": "b18.pianoR.2"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.25,
+     "midi": 63,
+     "pitch": "Eb4",
+     "tied": true,
+     "id": "b18.pianoR.3"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoR.4"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b18.pianoR.5"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b18.pianoR.6"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b18.pianoR.7"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoR.8"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b18.pianoR.9"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b18.pianoR.10"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b18.pianoR.11"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoR.12"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b18.pianoR.13"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b18.pianoR.14"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b18.pianoR.15"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 87,
+     "pitch": "Eb6",
+     "tied": true,
+     "id": "b18.pianoR.16"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 84,
+     "pitch": "C6",
+     "tied": true,
+     "id": "b18.pianoR.17"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.25,
+     "midi": 80,
+     "pitch": "Ab5",
+     "tied": true,
+     "id": "b18.pianoR.18"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b18.pianoR.19"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b18.pianoR.20"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.25,
+     "len": 0.5,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b18.pianoR.21"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.5,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b18.pianoR.22"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.5,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b18.pianoR.23"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.75,
+     "len": 0.5,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b18.pianoR.24"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b18.pianoR.25"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b18.pianoR.26"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.25,
+     "len": 0.5,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b18.pianoR.27"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b18.pianoR.28"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b18.pianoR.29"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b18.pianoR.30"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 99,
+     "pitch": "Eb7",
+     "tied": true,
+     "id": "b19.pianoR.1"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 96,
+     "pitch": "C7",
+     "tied": true,
+     "id": "b19.pianoR.2"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 92,
+     "pitch": "Ab6",
+     "tied": true,
+     "id": "b19.pianoR.3"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b19.pianoR.4"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b19.pianoR.5"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b19.pianoR.6"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 99,
+     "pitch": "Eb7",
+     "id": "b19.pianoR.7"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 96,
+     "pitch": "C7",
+     "id": "b19.pianoR.8"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 92,
+     "pitch": "Ab6",
+     "id": "b19.pianoR.9"
     },
     {
      "bar": 21,
@@ -1679,8 +5066,8 @@
      "passage": "first",
      "beat": 0.0,
      "len": 4.0,
-     "midi": 29,
-     "pitch": "F1",
+     "midi": 32,
+     "pitch": "Ab1",
      "marks": [
       "trem"
      ],
@@ -1691,12 +5078,24 @@
      "passage": "first",
      "beat": 0.0,
      "len": 4.0,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b1.pianoL.2"
+    },
+    {
+     "bar": 2,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
      "midi": 32,
      "pitch": "Ab1",
      "marks": [
       "trem"
      ],
-     "id": "b1.pianoL.2"
+     "id": "b2.pianoL.1"
     },
     {
      "bar": 2,
@@ -1708,31 +5107,7 @@
      "marks": [
       "trem"
      ],
-     "id": "b2.pianoL.1"
-    },
-    {
-     "bar": 2,
-     "passage": "first",
-     "beat": 0.0,
-     "len": 4.0,
-     "midi": 32,
-     "pitch": "Ab1",
-     "marks": [
-      "trem"
-     ],
      "id": "b2.pianoL.2"
-    },
-    {
-     "bar": 3,
-     "passage": "first",
-     "beat": 0.0,
-     "len": 4.0,
-     "midi": 27,
-     "pitch": "Eb1",
-     "marks": [
-      "trem"
-     ],
-     "id": "b3.pianoL.1"
     },
     {
      "bar": 3,
@@ -1744,7 +5119,31 @@
      "marks": [
       "trem"
      ],
+     "id": "b3.pianoL.1"
+    },
+    {
+     "bar": 3,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 27,
+     "pitch": "Eb1",
+     "marks": [
+      "trem"
+     ],
      "id": "b3.pianoL.2"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.1"
     },
     {
      "bar": 4,
@@ -1756,18 +5155,6 @@
      "marks": [
       "trem"
      ],
-     "id": "b4.pianoL.1"
-    },
-    {
-     "bar": 4,
-     "passage": "first",
-     "beat": 0.0,
-     "len": 2.0,
-     "midi": 41,
-     "pitch": "F2",
-     "marks": [
-      "trem"
-     ],
      "id": "b4.pianoL.2"
     },
     {
@@ -1775,8 +5162,8 @@
      "passage": "first",
      "beat": 2.0,
      "len": 2.0,
-     "midi": 37,
-     "pitch": "Db2",
+     "midi": 41,
+     "pitch": "F2",
      "marks": [
       "trem"
      ],
@@ -1787,12 +5174,24 @@
      "passage": "first",
      "beat": 2.0,
      "len": 2.0,
+     "midi": 37,
+     "pitch": "Db2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.4"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
      "midi": 41,
      "pitch": "F2",
      "marks": [
       "trem"
      ],
-     "id": "b4.pianoL.4"
+     "id": "b5.pianoL.1"
     },
     {
      "bar": 5,
@@ -1804,18 +5203,6 @@
      "marks": [
       "trem"
      ],
-     "id": "b5.pianoL.1"
-    },
-    {
-     "bar": 5,
-     "passage": "first",
-     "beat": 0.0,
-     "len": 2.0,
-     "midi": 41,
-     "pitch": "F2",
-     "marks": [
-      "trem"
-     ],
      "id": "b5.pianoL.2"
     },
     {
@@ -1823,8 +5210,8 @@
      "passage": "first",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 32,
-     "pitch": "Ab1",
+     "midi": 44,
+     "pitch": "Ab2",
      "marks": [
       "trem"
      ],
@@ -1835,8 +5222,8 @@
      "passage": "first",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 44,
-     "pitch": "Ab2",
+     "midi": 32,
+     "pitch": "Ab1",
      "marks": [
       "trem"
      ],
@@ -1933,16 +5320,1796 @@
      "id": "b6.pianoL.12"
     },
     {
-     "bar": 20,
-     "passage": "second",
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.0833,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b7.pianoL.1"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b7.pianoL.2"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b7.pianoL.3"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b7.pianoL.4"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b7.pianoL.5"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.0833,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b7.pianoL.6"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.0833,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b7.pianoL.7"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.1667,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoL.8"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoL.9"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b7.pianoL.10"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b7.pianoL.11"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.0833,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b7.pianoL.12"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.1667,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoL.13"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoL.14"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoL.15"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b7.pianoL.16"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.0833,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b7.pianoL.17"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.1667,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoL.18"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b7.pianoL.19"
+    },
+    {
+     "bar": 7,
+     "passage": "link",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b7.pianoL.20"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b8.pianoL.1"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b8.pianoL.2"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b8.pianoL.3"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b8.pianoL.4"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b8.pianoL.5"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b8.pianoL.6"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.0833,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b8.pianoL.7"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.1667,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoL.8"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoL.9"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b8.pianoL.10"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b8.pianoL.11"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.0833,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b8.pianoL.12"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.1667,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoL.13"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b8.pianoL.14"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoL.15"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b8.pianoL.16"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.0833,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoL.17"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b8.pianoL.18"
+    },
+    {
+     "bar": 8,
+     "passage": "link",
+     "beat": 3.9,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b8.pianoL.19"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b9.pianoL.1"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b9.pianoL.2"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.3"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.4"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b9.pianoL.5"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.1,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b9.pianoL.6"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tune": true,
+     "id": "b9.pianoL.7"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.1,
+     "len": 0.1,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.8"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.9"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b9.pianoL.10"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b9.pianoL.11"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tied": true,
+     "tune": true,
+     "id": "b9.pianoL.12"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.0833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b9.pianoL.13"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.14"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b9.pianoL.15"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.16"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b9.pianoL.17"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b9.pianoL.18"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.0833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b9.pianoL.19"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.20"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "tune": true,
+     "id": "b9.pianoL.21"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b9.pianoL.22"
+    },
+    {
+     "bar": 9,
+     "passage": "link",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b9.pianoL.23"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.75,
+     "midi": 75,
+     "pitch": "Eb5",
+     "tied": true,
+     "tune": true,
+     "id": "b10.pianoL.1"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b10.pianoL.2"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b10.pianoL.3"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 0.75,
+     "len": 0.25,
+     "midi": 77,
+     "pitch": "F5",
+     "tune": true,
+     "id": "b10.pianoL.4"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 77,
+     "pitch": "F5",
+     "tune": true,
+     "id": "b10.pianoL.5"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 77,
+     "pitch": "F5",
+     "tied": true,
+     "tune": true,
+     "id": "b10.pianoL.6"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b10.pianoL.7"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 79,
+     "pitch": "G5",
+     "tune": true,
+     "id": "b10.pianoL.8"
+    },
+    {
+     "bar": 10,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "tune": true,
+     "id": "b10.pianoL.9"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b11.pianoL.1"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 67,
+     "pitch": "G4",
+     "id": "b11.pianoL.2"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b11.pianoL.3"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b11.pianoL.4"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.75,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b11.pianoL.5"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 74,
+     "pitch": "D5",
+     "tune": true,
+     "id": "b11.pianoL.6"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "tune": true,
+     "id": "b11.pianoL.7"
+    },
+    {
+     "bar": 11,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b11.pianoL.8"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "tied": true,
+     "tune": true,
+     "id": "b12.pianoL.1"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 65,
+     "pitch": "F4",
+     "id": "b12.pianoL.2"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "tune": true,
+     "id": "b12.pianoL.3"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 70,
+     "pitch": "Bb4",
+     "tune": true,
+     "id": "b12.pianoL.4"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b12.pianoL.5"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "tune": true,
+     "id": "b12.pianoL.6"
+    },
+    {
+     "bar": 12,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "id": "b12.pianoL.7"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 73,
+     "pitch": "Db5",
+     "tied": true,
+     "tune": true,
+     "id": "b13.pianoL.1"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
      "beat": 0.0,
      "len": 2.0,
+     "midi": 58,
+     "pitch": "Bb3",
+     "id": "b13.pianoL.2"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b13.pianoL.3"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 70,
+     "pitch": "Bb4",
+     "tune": true,
+     "id": "b13.pianoL.4"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 1.5,
+     "midi": 70,
+     "pitch": "Bb4",
+     "tune": true,
+     "id": "b13.pianoL.5"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b13.pianoL.6"
+    },
+    {
+     "bar": 13,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "tune": true,
+     "id": "b13.pianoL.7"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.0833,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b14.pianoL.1"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.1667,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoL.2"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoL.3"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b14.pianoL.4"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoL.5"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.1,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b14.pianoL.6"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.1,
+     "len": 0.1,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoL.7"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoL.8"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b14.pianoL.9"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b14.pianoL.10"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b14.pianoL.11"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.1,
+     "len": 0.1,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b14.pianoL.12"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoL.13"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b14.pianoL.14"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b14.pianoL.15"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.1,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b14.pianoL.16"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b14.pianoL.17"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b14.pianoL.18"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b14.pianoL.19"
+    },
+    {
+     "bar": 14,
+     "passage": "link",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b14.pianoL.20"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.1,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b15.pianoL.1"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.1,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoL.2"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.2,
+     "len": 0.1,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoL.3"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.8333,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b15.pianoL.4"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 0.9167,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoL.5"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.1,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b15.pianoL.6"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.1,
+     "len": 0.1,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoL.7"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.2,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoL.8"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.8333,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b15.pianoL.9"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 1.9167,
+     "len": 0.0833,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b15.pianoL.10"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.1,
+     "midi": 36,
+     "pitch": "C2",
+     "id": "b15.pianoL.11"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.1,
+     "len": 0.1,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b15.pianoL.12"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoL.13"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b15.pianoL.14"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b15.pianoL.15"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.1,
      "midi": 32,
      "pitch": "Ab1",
-     "marks": [
-      "trem"
-     ],
-     "id": "b20.pianoL.1"
+     "id": "b15.pianoL.16"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.1,
+     "len": 0.1,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b15.pianoL.17"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.2,
+     "len": 0.1,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b15.pianoL.18"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b15.pianoL.19"
+    },
+    {
+     "bar": 15,
+     "passage": "link",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b15.pianoL.20"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.125,
+     "midi": 32,
+     "pitch": "Ab1",
+     "id": "b16.pianoL.1"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.125,
+     "len": 0.125,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b16.pianoL.2"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 0.25,
+     "len": 0.125,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b16.pianoL.3"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.125,
+     "len": 0.125,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b16.pianoL.4"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.25,
+     "len": 0.125,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b16.pianoL.5"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 1.375,
+     "len": 0.125,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b16.pianoL.6"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.3333,
+     "len": 0.1667,
+     "midi": 32,
+     "pitch": "Ab1",
+     "id": "b16.pianoL.7"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.1667,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b16.pianoL.8"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 2.6667,
+     "len": 0.1667,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b16.pianoL.9"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.3333,
+     "len": 0.1667,
+     "midi": 36,
+     "pitch": "C2",
+     "id": "b16.pianoL.10"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.1667,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b16.pianoL.11"
+    },
+    {
+     "bar": 16,
+     "passage": "link",
+     "beat": 3.6667,
+     "len": 0.1667,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b16.pianoL.12"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b17.pianoL.1"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b17.pianoL.2"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b17.pianoL.3"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b17.pianoL.4"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b17.pianoL.5"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b17.pianoL.6"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b17.pianoL.7"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b17.pianoL.8"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b17.pianoL.9"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b17.pianoL.10"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 32,
+     "pitch": "Ab1",
+     "id": "b17.pianoL.11"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b17.pianoL.12"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b17.pianoL.13"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b17.pianoL.14"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b17.pianoL.15"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b17.pianoL.16"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b17.pianoL.17"
+    },
+    {
+     "bar": 17,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b17.pianoL.18"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b18.pianoL.1"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b18.pianoL.2"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b18.pianoL.3"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b18.pianoL.4"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b18.pianoL.5"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b18.pianoL.6"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b18.pianoL.7"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b18.pianoL.8"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b18.pianoL.9"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b18.pianoL.10"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b18.pianoL.11"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b18.pianoL.12"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b18.pianoL.13"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b18.pianoL.14"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b18.pianoL.15"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoL.16"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b18.pianoL.17"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 2.5,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b18.pianoL.18"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b18.pianoL.19"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoL.20"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b18.pianoL.21"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b18.pianoL.22"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b18.pianoL.23"
+    },
+    {
+     "bar": 18,
+     "passage": "link",
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b18.pianoL.24"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b19.pianoL.1"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b19.pianoL.2"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b19.pianoL.3"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b19.pianoL.4"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b19.pianoL.5"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 1.0,
+     "len": 2.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b19.pianoL.6"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b19.pianoL.7"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b19.pianoL.8"
+    },
+    {
+     "bar": 19,
+     "passage": "link",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b19.pianoL.9"
     },
     {
      "bar": 20,
@@ -1954,19 +7121,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b20.pianoL.2"
+     "id": "b20.pianoL.1"
     },
     {
      "bar": 20,
      "passage": "second",
-     "beat": 2.0,
+     "beat": 0.0,
      "len": 2.0,
-     "midi": 31,
-     "pitch": "G1",
+     "midi": 32,
+     "pitch": "Ab1",
      "marks": [
       "trem"
      ],
-     "id": "b20.pianoL.3"
+     "id": "b20.pianoL.2"
     },
     {
      "bar": 20,
@@ -1978,19 +7145,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b20.pianoL.4"
+     "id": "b20.pianoL.3"
     },
     {
-     "bar": 21,
+     "bar": 20,
      "passage": "second",
-     "beat": 0.0,
+     "beat": 2.0,
      "len": 2.0,
-     "midi": 41,
-     "pitch": "F2",
+     "midi": 31,
+     "pitch": "G1",
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.1"
+     "id": "b20.pianoL.4"
     },
     {
      "bar": 21,
@@ -2002,19 +7169,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.2"
+     "id": "b21.pianoL.1"
     },
     {
      "bar": 21,
      "passage": "second",
-     "beat": 2.0,
-     "len": 1.0,
-     "midi": 38,
-     "pitch": "D2",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.3"
+     "id": "b21.pianoL.2"
     },
     {
      "bar": 21,
@@ -2026,19 +7193,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.4"
+     "id": "b21.pianoL.3"
     },
     {
      "bar": 21,
      "passage": "second",
-     "beat": 3.0,
+     "beat": 2.0,
      "len": 1.0,
-     "midi": 39,
-     "pitch": "Eb2",
+     "midi": 38,
+     "pitch": "D2",
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.5"
+     "id": "b21.pianoL.4"
     },
     {
      "bar": 21,
@@ -2050,19 +7217,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b21.pianoL.6"
+     "id": "b21.pianoL.5"
     },
     {
-     "bar": 22,
+     "bar": 21,
      "passage": "second",
-     "beat": 0.0,
-     "len": 3.0,
-     "midi": 40,
-     "pitch": "E2",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 39,
+     "pitch": "Eb2",
      "marks": [
       "trem"
      ],
-     "id": "b22.pianoL.1"
+     "id": "b21.pianoL.6"
     },
     {
      "bar": 22,
@@ -2074,19 +7241,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b22.pianoL.2"
+     "id": "b22.pianoL.1"
     },
     {
      "bar": 22,
      "passage": "second",
-     "beat": 3.0,
-     "len": 1.0,
-     "midi": 39,
-     "pitch": "Eb2",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 40,
+     "pitch": "E2",
      "marks": [
       "trem"
      ],
-     "id": "b22.pianoL.3"
+     "id": "b22.pianoL.2"
     },
     {
      "bar": 22,
@@ -2098,19 +7265,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b22.pianoL.4"
+     "id": "b22.pianoL.3"
     },
     {
-     "bar": 23,
+     "bar": 22,
      "passage": "second",
-     "beat": 0.0,
+     "beat": 3.0,
      "len": 1.0,
-     "midi": 38,
-     "pitch": "D2",
+     "midi": 39,
+     "pitch": "Eb2",
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.1"
+     "id": "b22.pianoL.4"
     },
     {
      "bar": 23,
@@ -2122,19 +7289,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.2"
+     "id": "b23.pianoL.1"
     },
     {
      "bar": 23,
      "passage": "second",
-     "beat": 1.0,
+     "beat": 0.0,
      "len": 1.0,
-     "midi": 36,
-     "pitch": "C2",
+     "midi": 38,
+     "pitch": "D2",
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.3"
+     "id": "b23.pianoL.2"
     },
     {
      "bar": 23,
@@ -2146,19 +7313,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.4"
+     "id": "b23.pianoL.3"
     },
     {
      "bar": 23,
      "passage": "second",
-     "beat": 2.0,
+     "beat": 1.0,
      "len": 1.0,
-     "midi": 32,
-     "pitch": "Ab1",
+     "midi": 36,
+     "pitch": "C2",
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.5"
+     "id": "b23.pianoL.4"
     },
     {
      "bar": 23,
@@ -2170,19 +7337,19 @@
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.6"
+     "id": "b23.pianoL.5"
     },
     {
      "bar": 23,
      "passage": "second",
-     "beat": 3.0,
-     "len": 0.75,
-     "midi": 31,
-     "pitch": "G1",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 32,
+     "pitch": "Ab1",
      "marks": [
       "trem"
      ],
-     "id": "b23.pianoL.7"
+     "id": "b23.pianoL.6"
     },
     {
      "bar": 23,
@@ -2194,6 +7361,18 @@
      "marks": [
       "trem"
      ],
+     "id": "b23.pianoL.7"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 31,
+     "pitch": "G1",
+     "marks": [
+      "trem"
+     ],
      "id": "b23.pianoL.8"
     },
     {
@@ -2201,8 +7380,8 @@
      "passage": "second",
      "beat": 3.75,
      "len": 0.25,
-     "midi": 29,
-     "pitch": "F1",
+     "midi": 41,
+     "pitch": "F2",
      "marks": [
       "trem"
      ],
@@ -2213,8 +7392,8 @@
      "passage": "second",
      "beat": 3.75,
      "len": 0.25,
-     "midi": 41,
-     "pitch": "F2",
+     "midi": 29,
+     "pitch": "F1",
      "marks": [
       "trem"
      ],
@@ -2225,8 +7404,8 @@
      "passage": "second",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 29,
-     "pitch": "F1",
+     "midi": 41,
+     "pitch": "F2",
      "marks": [
       "trem"
      ],
@@ -2237,8 +7416,8 @@
      "passage": "second",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 41,
-     "pitch": "F2",
+     "midi": 29,
+     "pitch": "F1",
      "marks": [
       "trem"
      ],
@@ -2258,8 +7437,8 @@
      "passage": "second",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 36,
-     "pitch": "C2",
+     "midi": 48,
+     "pitch": "C3",
      "marks": [
       "trem"
      ],
@@ -2270,8 +7449,8 @@
      "passage": "second",
      "beat": 0.0,
      "len": 2.0,
-     "midi": 48,
-     "pitch": "C3",
+     "midi": 36,
+     "pitch": "C2",
      "marks": [
       "trem"
      ],

@@ -2,13 +2,15 @@
 # Source for notes, words and piano: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406),
 # archive.org/details/parsifaleinbhn00wage, printed pages 78-81 (image n = page + 3). Read by eye from the scan.
 #
-# Bars are counted from "Sehr langsam" (page 78, last line, 4th bar) = 1. Bars 7-19 are the orchestra alone and are NOT entered yet.
+# Bars are counted from "Sehr langsam" (page 78, last line, 4th bar) = 1. Bars 7-19 are the orchestra alone.
 # These numbers match the prelude's own bar numbers for the same music (checked in voices.py). Act-long numbers are still to be made.
 #
 # Voices:  <line> <bar> | beat+length:note=syllable     beats count from 0
 #   pitch as it SOUNDS (tenor is printed an octave higher, plain treble clef)
 #   syllable-   the word goes on      =_  same syllable, new note      =~  tied, not sung again
 # Piano:   <hand><voice> <bar> | beat+length:notes      ~n after the length: tremolo between the two notes, n beams as printed
+#   hands: R, L; A = running figure crossing both staves; M = the tune; B = its bass.  ~ before the notes: tied from the note before
+#   r = a rest inside a running figure
 #   %: equal notes filling the length;  / hand changes left to right,  \ right to left
 P first 1 6
 V alto 1 | .5+1:Ab3=Neh- 1.5+.5:C4=met 2+1:C4=hin 3+.75:Eb4=mei- 3.75+.25:F4=nen
@@ -26,6 +28,34 @@ V boyS 23 | 0+.5:G4=~ .5+.5:C4=auf 1+.5:D4=dass 1.5+.5:Eb4=ihr 2+2:Eb4=mein'
 V boyS 24 | 0+.5:Eb4=~ .5+1:D4=_ 1.5+1:C4=_ 2.5+1:B3=_ 3.5+.5:C4=ge-
 V boyS 25 | 0+4:C4=denkt!
 C boyA boyS
+P link 7 19
+A1 7 | 0+.5%:Eb2,C3,Ab3/C4,Eb4,Ab4 .5+.5%:/C5,Ab4,Eb4,C4\Ab3,Eb3 1+.5%:Ab2,Eb3,C4/Eb4,Ab4,C5 1.5+.5%:/Eb5,C5,Ab4,Eb4\C4,Ab3 2+.5%:C3,Ab3,Eb4/Ab4,C5,Eb5 2.5+.5%:/Ab5,Eb5,C5,Ab4\Eb4,C4 3+.5%:Eb3,C4,Ab4/C5,Eb5,Ab5 3.5+.5%:/C6,Ab5,Eb5,C5\Ab4,Eb4
+# bar 8, last half beat: the print has 5 notes (no C6 before the last Eb5)
+A1 8 | 0+.5%:Ab3,Eb4,C5/Eb5,Ab5,C6 .5+.5%:/Eb6,C6,Ab5,Eb5\C5,Ab4 1+.5%:C4,Ab4,Eb5/Ab5,C6,Eb6 1.5+.5%:/Ab6,Eb6,C6,Ab5\Eb5,C5 2+.5%:Eb4,C5,Ab5/C6,Eb6,Ab6 2.5+.5%:/C7,Ab6,Eb6,C6\Ab5,Eb5 3+.5%:Ab4,Eb5,C6/Eb6,Ab6,C7 3.5+.5%:/Eb7,C7,Ab6,Eb6\Eb5
+A1 9 | 0+.5%:C5,Eb5,C6/Eb6,Ab6,C7 .5+.5%:/Eb7,C7,Ab6,Eb6\C6,Eb5 1+.5%:Eb5,C6/Eb6,Ab6,C7 1.5+.5%:/Eb7,C7,Ab6,Eb6\C6,Ab5 2+.5%:Eb5,Ab5,C6/Eb6,Ab6,C7 2.5+.5%:/Eb7,C7,Ab6,Eb6\C6,Ab5 3+.5%:Eb5,Ab5,C6/Eb6,Ab6,C7 3.5+.5%:/Eb7,C7,Ab6,Eb6\C6,Ab5
+M1 9 | 1+1:Ab4 2+.5:~Ab4 2.5+1:C5 3.5+.5:Eb5
+A1 10 | 0+.5%:r,Ab5,C6/Eb6,Ab6,C7 .5+.5%:/Eb7,C7,Ab6,Eb6,r 1+.5%:/r,Ab5,C6,Eb6,Ab6,C7 1.5+.5%:/Eb7,C7,Ab6,Eb6,C6,Ab5 2+.5%:/r,Ab5,C6,F6,Ab6,C7 2.5+.5%:/F7,C7,Ab6,F6,C6,Ab5 3+.5%:/r,C6,F6,Ab6,C7 3.5+.5%:/F7,C7,Ab6,F6,r
+M1 10 | 0+.75:~Eb5 .75+.25:F5 1+1:F5 2+.5:~F5 2.5+1:G5 3.5+.5:Ab5
+B1 10 | 2+2:Ab4
+A1 11 | 0+.5%:r,G4,C5,Eb5/C6,Eb6 .5+.5%:/G6,Eb6,C6,G5,r 1+.5%:/r,Eb5,G5,C6,Eb6 1.5+.5%:/G6,Eb6,C6,G5,r 2+.5%:/r,r,G5,C6,Eb6 2.5+.5%:/G6,Eb6,C6,G5,r 3+.5%:/r,Eb5,G5,C6,Eb6 3.5+.5%:/G6,Eb6,C6,G5,r
+M1 11 | 0+1:G5 1+.75:C5 1.75+.25:D5 2+2:Eb5
+B1 11 | 0+3:Eb4 3+1:C4
+A1 12 | 0+.5%:/r,C5,Eb5,Ab5,C6,Eb6 .5+.5%:/G6,Eb6,C6,Ab5,Eb5,C5 1+.5%:/r,C5,Eb5,Ab5,C6 1.5+.5%:/F6,C6,Ab5,Eb5,r 2+.5%:/r,r,F5,Ab5,Db6 2.5+.5%:/F6,Db6,Ab5,F5,r 3+.5%:/r,Db5,F5,Ab5,Db6 3.5+.5%:/F6,Db6,Ab5,F5,r
+M1 12 | 0+.5:~Eb5 .5+.5:Ab4 1+.5:Bb4 1.5+.5:C5 2+2:Db5
+B1 12 | 0+3:F4 3+1:Db4
+A1 13 | 0+.5%:/r,r,F5,Ab5,Db6 .5+.5%:/F6,Db6,Ab5,F5,Db5 1+.5%:/r,r,F5,Ab5,Db6 1.5+.5%:/F6,Db6,Ab5,F5,Db5 2+.5%:/r,Db5,Eb5,G5,Db6 2.5+.5%:/Eb6,Db6,G5,Eb5,Db5,r 3+.5%:/r,Db5,Eb5,G5,Db6 3.5+.5%:/Eb6,Db6,G5,Db5,r
+M1 13 | 0+.5:~Db5 .5+1:C5 1.5+.5:Bb4 2+1.5:Bb4 3.5+.5:C5
+B1 13 | 0+2:Bb3 2+2:Eb4
+A1 14 | 0+.5%:r,Ab3,Eb4,C5/Eb5,Ab5 .5+.5%:/Eb6,C6,Ab5,Eb5\C5,Eb4 1+.5%:Ab3,Eb4,Ab4/C5,Eb5 1.5+.5%:/C6,Ab5,Eb5,C5\Ab4,C4 2+.5%:Eb3,C4,Eb4/Ab4,C5 2.5+.5%:/Ab5,Eb5,C5,Ab4\Eb4,Ab3 3+.5%:C3,Ab3,C4/Eb4,Ab4 3.5+.5%:/Eb5,C5,Ab4,Eb4\C4,Eb3
+M1 14 | 0+4:C5
+A1 15 | 0+.5%:Ab2,Eb3,Ab3/C4,Eb4 .5+.5%:/C5,Ab4,Eb4,C4\Ab3,C3 1+.5%:Eb2,C3,Eb3/Ab3,C4 1.5+.5%:/Ab4,Eb4,C4,Ab3\Eb3,Ab2 2+.5%:C2,Ab2,C3/Eb3,Ab3 2.5+.5%:/Eb4,C4,Ab3,Eb3\C3,Eb2 3+.5%:Ab1,Eb2,Ab2/C3,Eb3 3.5+.5%:/C4,Ab3,Eb3,C3\Ab2,Eb2
+A1 16 | 0+.5%:Ab1,Eb2,Ab2/C3 .5+.5%:/Eb3,C4,Ab3,Eb3 1+.5%:/C3\Ab2,Eb3,Ab3 1.5+.5%:/C4,Eb4,C5,Ab4 2+.5%:/Eb4,C4\Ab1 2.5+.5%:Eb2,Ab2/C3 3+.5%:/Eb3,C4\C2 3.5+.5%:Ab2,Eb3/Ab3&Eb4
+R1 17 | 0+.25:~Ab3,Eb4 .25+.5:C4,Eb4,Ab4 .75+.25:Eb4,Ab4,C5 1+.25:~Eb4,Ab4,C5 1.25+.5:Ab4,C5,Eb5 1.75+.25:C4,Eb4,Ab4 2+.25:~C4,Eb4,Ab4 2.25+.5:Eb4,Ab4,C5 2.75+.25:Ab4,C5,Eb5 3+.25:~Ab4,C5,Eb5 3.25+.5:C5,Eb5,Ab5 3.75+.25:Eb4,Ab4,C5
+L1 17 | 0+.5:Eb2,C3,Eb3 .5+.5:Ab2,Eb3 1+.5:C3,Ab3 1.5+.5:Eb3 2+.5:Ab1,Eb2,Ab2 2.5+.5:C3,Eb3,Ab3 3+.5:Eb3,Ab3,C4 3.5+.5:Ab3
+R1 18 | 0+.25:~Eb4,Ab4,C5 .25+.5:Ab4,C5,Eb5 .75+.5:C5,Eb5,Ab5 1.25+.5:Eb5,Ab5,C6 1.75+.25:Ab5,C6,Eb6 2+.25:~Ab5,C6,Eb6 2.25+.5:C6,Eb6,Ab6 2.75+.5:Eb6,Ab6,C7 3.25+.5:Ab6,C7,Eb7 3.75+.25:Ab6,C7,Eb7
+L1 18 | 0+.5:Ab2,Eb3,Ab3 .5+.5:Eb3,Ab3,C4 1+.5:Ab3,C4,Eb4 1.5+.5:C4,Eb4,Ab4 2+.5:Eb4,Ab4,C5 2.5+.5:Ab4,C5,Eb5 3+.5:C5,Eb5,Ab5 3.5+.5:Eb5,Ab5,C6
+R1 19 | 0+1:~Ab6,C7,Eb7 1+2:Ab6,C7,Eb7 3+1:Ab6,C7,Eb7
+L1 19 | 0+1:Ab5,C6,Eb6 1+2:Ab5,C6,Eb6 3+1:Ab5,C6,Eb6
 R1 1 | 0+4:Ab2
 L1 1 | 0+4~3:F1,Ab1
 R1 2 | 0+4:Ab2

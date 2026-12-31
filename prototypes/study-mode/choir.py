@@ -55,16 +55,16 @@ def write(y,fn,title):
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title='+title,'-metadata','comment=Synthetic voices. Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0',fn],input=y.astype(np.float32).tobytes(),check=True)
     print(fn,round(len(y)/SR,1),'s; loudness per 4 s',[round(20*np.log10(np.sqrt((y[i:i+4*SR]**2).mean())+1e-9)) for i in range(0,len(y)-SR,4*SR)])
 if __name__=='__main__':
-    out=sys.argv[1]; V=[];PI=[]
-    for name,(l1,l2) in W.LINES.items():
-        A=track(name,l1,1,False,7); B=track(name,l2,2,name=='first',7)
-        v=np.stack([A*.75+B*.45,A*.45+B*.75],1); v=hall(v,4.2,.62)
-        # piano track alone
-        import mido; mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-{name}.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[3:]; mf.save('/tmp/pianoonly.mid'); p=RP.render('/tmp/pianoonly.mid')
-        n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); v/=np.sqrt((v[:20*SR]**2).mean()); p/=np.sqrt((p[:20*SR]**2).mean()); V.append(v); PI.append(p)
-    gap=np.zeros((int(.6*SR),2)); keep=[int(((z-a+1)*4*SPB+2.6)*SR) for n,a,z in W.pas]
-    for L in(V,PI):
-        for i in(0,1): L[i]=L[i][:keep[i]]; k=int(1.6*SR); L[i][-k:]*=np.linspace(1,0,k)[:,None]
-    write(np.vstack([V[0]+.42*PI[0],gap,V[1]+.42*PI[1]]),out+'/Nehmet hin - stand-in voices with piano.mp3','Parsifal, Nehmet hin, stand-in voices with piano')
-    write(np.vstack([PI[0],gap,PI[1]]),out+'/Nehmet hin - piano only.mp3','Parsifal, Nehmet hin, piano only')
-    write(np.vstack([V[0],gap,V[1]]),out+'/Nehmet hin - stand-in voices only.mp3','Parsifal, Nehmet hin, stand-in voices only')
+    import mido, multiprocessing as mp
+    out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int(((z-a+1)*4*SPB+3)*SR); v=np.zeros((N,2)); jobs=[]
+    for name,ls in W.LINES.items():
+        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,name=='first' and k==1,7))
+    with mp.Pool() as pool: tr=pool.starmap(track,jobs)
+    for (name,ln,k,_,_),y in zip(jobs,tr):
+        s=int((next(p[1] for p in W.pas if p[0]==name)-a)*4*SPB*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.75,.45) if k==1 else (.45,.75))
+    v=hall(v,4.2,.62)
+    mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); p=RP.render('/tmp/pianoonly.mid')
+    n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); q=int(20*SR); v/=np.sqrt((v[:q]**2).mean()); p/=np.sqrt((p[:q]**2).mean())
+    keep=int(((z-a+1)*4*SPB+2.6)*SR); k=int(1.6*SR); v,p=v[:keep],p[:keep]
+    for x in(v,p): x[-k:]*=np.linspace(1,0,k)[:,None]
+    for y,t in((v+.42*p,'stand-in voices with piano'),(p,'piano only'),(v,'stand-in voices only')): write(y,f'{out}/Nehmet hin - {t}.mp3','Parsifal, Nehmet hin, '+t)

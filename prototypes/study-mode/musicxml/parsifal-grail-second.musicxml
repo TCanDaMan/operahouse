@@ -1526,19 +1526,6 @@
     </measure>
     <measure number="25">
       <note>
-        <rest/>
-        <duration>960</duration>
-        <voice>1</voice>
-        <type>half</type>
-        <staff>1</staff>
-      </note>
-      <forward>
-        <duration>960</duration>
-      </forward>
-      <backup>
-        <duration>1920</duration>
-      </backup>
-      <note>
         <pitch>
           <step>C</step>
           <octave>2</octave>
@@ -1998,6 +1985,21 @@
           <tuplet type="stop" number="1" bracket="no" show-number="actual"/>
         </notations>
       </note>
+      <backup>
+        <duration>1920</duration>
+      </backup>
+      <note>
+        <rest/>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <staff>1</staff>
+      </note>
+      <forward>
+        <duration>960</duration>
+        <voice>1</voice>
+        <staff>1</staff>
+      </forward>
     </measure>
   </part>
 </score-partwise>
