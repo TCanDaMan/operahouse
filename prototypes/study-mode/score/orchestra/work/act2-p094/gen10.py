@@ -1,7 +1,7 @@
 """Bars 255-316; the repeated-note patterns are written by script."""
 def T(c,p,l): return p.replace('X',c)
-A='X/8t X X r8 X X X X X X/8 r8'           # flutes, bassoons 277
-B='X/8t X X X X r8 r8 X X X X X'            # 278, 280
+A='X/8t X X r8t X X X X X X/8 r8'           # flutes, bassoons 277
+B='X/8t X X X X r8t r8t X X X X X'            # 278, 280
 C='X/8t X X r8/8 X/8~ X/8t X X X X X'       # 279
 P='X/8t X X~ X X X X X X X/8 r8'            # 258-259
 Q='X/8t X X~ X X X X X X X/16 X/8 X/16~'    # 260
