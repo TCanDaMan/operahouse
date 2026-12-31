@@ -1,0 +1,63 @@
+tempo 14 Immer im Zeitmaass bewegt.
+tempo 61 Lebhaft.
+tempo 84 Breit.
+tempo 94 Lebhaft
+tempo 144 riten.
+tempo 145 a tempo
+tempo 149 Etwas dehnend.
+tempo 150 Zurückhaltend.
+tempo 155 Langsam.
+tempo 156 accel.
+tempo 157 a tempo
+tempo 195 Etwas breiter.
+tempo 202 acceler.
+tempo 213 Etwas zurückhaltend.
+tempo 226 Wieder ganz lebhaft.
+tempo 247 rallent.
+tempo 249 acceler.
+words cl1 | 3:1 ausdrucksvoll
+words vn2 vc cb | 3:1 pizz.
+words vn2 vc cb | 6:1 Bogen
+words hn1 hn2 | 33:3 gestopft
+words hn1 hn2 | 36:3 offen
+words ob1 eh bn1 | 41:1 dolce
+words eh | 79:2 marcato
+words cl2 cl3 | 81:2 marcato
+words ob1 ob2 cl2 cl3 | 83:2 marcato
+words cb | 69:1 pizz.
+words cb | 71:1 pizz.
+words cb | 77:2 Bogen
+words cl1 | 73:1 dolce
+words vn1 | 73:1 dolce
+words vn1 | 75:1 dolce
+words cl2 cl3 eh | 75:2 dolce
+words vc | 73:2 dolce
+words vn1 | 79:4 nicht zögern!
+words vn1 vn2 va vc cb | 86:1 pizz.
+words vn1 vn2 va vc cb | 88:1 Bogen
+words vn1 vn2 va vc cb | 90:2 pizz.
+words vn1 vn2 va vc cb | 94:1 Bogen
+words vn2 va vc | 138:2 pizz.
+words vn2 va vc | 139:1 Bogen
+words vn1 vn2 va vc | 139:1 staccato
+words cb | 140:1 pizz.
+words cb | 142:1 Bogen
+words ob1 | 148:2 espress.
+words ob1 | 154:1 ausdrucksvoll
+words va | 177:2 pizz.
+words va | 178:1.5 Bogen
+words vn2 | 178:1 pizz.
+words vn2 | 179:1 Bogen
+words vn1 | 199:1 geth.
+words vc cb | 200:1 pizz.
+words vc cb | 202:1 Bogen
+words tp1 tp2 tp3 | 217:1 zart
+words hp | 213:3 glissando
+words hn1 hn2 hn3 hn4 | 250:1 offen
+words ob1 | 246:3 zart
+words bn1 | 247:1 zart
+words fl1 ob1 cl1 | 253:3 espressivo
+words tp1 va vc | 252:3 ausdrucksvoll
+words vn1 vn2 cb | 256:1 pizz.
+words vn1 vn2 cb | 259:2 Bogen
+fermata all | 259

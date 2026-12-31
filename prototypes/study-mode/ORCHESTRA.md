@@ -157,6 +157,14 @@ The work folder's expand.py has its own shorthand: `n D` = dotted eighth and six
 
 Rehearsal numbers: 153 at bar 1; 154 at 21; 155 at 35; 156 at 59; 157 at 73; 158 at bar 2 of act2-p133.
 
+## Pages of act2-p189 (vol. 2, image = bars)
+
+290 (from its fifth bar) = 1; 291 = 2-5; 292 = 6-16; 293 = 17-26; 294 = 27-31; 295 = 32-35; 296 = 36-39; 297 = 40-45; 298 = 46-50; 299 = 51-55; 300 = 56-58; 301 = 59-62; 302 = 63-67; 303 = 68-72; 304 = 73-76; 305 = 77-79; 306 = 80-83; 307 = 84-89; 308 = 90-95; 309 = 96-100; 310 = 101-103; 311 = 104-107; 312 = 108-112; 313 = 113-116; 314 = 117-119; 315 = 120-125; 316 = 126-130; 317 = 131-139; 318 = 140-143; 319 = 144-148; 320 = 149-153; 321 = 154-158; 322 = 159-162; 323 = 163-166; 324 = 167-170; 325 = 171-175; 326 = 176-178; 327 = 179-186; 328 = 187-191; 329 = 192-196; 330 = 197-202; 331 = 203-206; 332 = 207-211; sideways pair 333/334 = 212-216; upright: 335 = 217-220; 336 = 221-225; sideways pair 337/338 = 226-231; upright: 339 = 232-237; 340 = 238-244; 341 = 245-249; 342 = 250-254; 343 = 255-259, the end of the act.
+
+Rehearsal numbers: 200 at bar 41; 201 at 61; 202 at 94; 203 at 106; 204 at 115; 205 at 122; 206 at 138; 207 at 159; 208 at 179; 209 at 195; 210 at 213; 211 at 226; 212 at 240.
+
+New here: the player `thunder` (thunder machine on the stage) and trumpets `in D`.
+
 ## Pages of act2-p133 (vol. 2, image = bars)
 
 Sideways pairs (odd image = winds, even image = singers, cellos and basses; the upper strings stand on either): 119/120 (last three bars) = 1-3; 121/122 = 4-10; 123/124 = 11-16; upright: 125 = 17-20; 126 = 21-23; 127 = 24-27; 128 = 28-31; sideways: 129/130 = 32-36; 131/132 = 37-43; upright: 133 = 44-50; 134 = 51-56; sideways to the end: 135/136 = 57-65; 137/138 = 66-73; 139/140 = 74-81; 141/142 = 82-89; 143/144 = 90-97; 145/146 = 98-105; 147/148 = 106-113; 149/150 = 114-121; 151/152 = 122-129; 153/154 = 130-136; 155/156 (first three bars) = 137-139, then act2-p147 with a new key.
