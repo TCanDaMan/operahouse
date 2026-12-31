@@ -5,7 +5,7 @@ import sys, os, re, json, glob, subprocess
 only=sys.argv.pop(sys.argv.index('--only')+1).split(',') if '--only' in sys.argv else None
 if only: sys.argv.remove('--only')
 import scene as S
-import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G
+import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G, join as L
 O=f'{S.HERE}/midi/scenes/{S.NAME}'; J=json.load(open(O+'.json')); FULL=P.order(); STR={r['part']+('b' if '(divided)' in r['name'] else ''):r['track'] for r in J['strings']}
 if [r['part'] for r in J['orchestra']]!=[x[0] for x in FULL]: sys.exit('the notes have changed since the MIDI was made: record the MIDI that belongs to them, or run scene.py again')
 Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; X.PIECE=json.load(open(own)) if os.path.exists(own) else {'ride':{}}
@@ -23,12 +23,19 @@ def alone(y,p,f):
     if not g.any(): return y
     n=int(.12*X.SR); c=np.cumsum(np.pad(g.astype(np.float64),(n//2+1,n-n//2),'edge')); g=(c[n:]-c[:-n])[:len(y)]/n
     return y*(10**(g/20)).astype(np.float32)[:,None]
+def clang(y):
+    """bells over a loud orchestra: more of their own strike and ring above 300 Hz, where ears and small speakers find them ("presence": [bar, dB] in the piece's file)"""
+    c=X.PIECE.get('presence')
+    if not c: return y
+    N=len(y); F=np.fft.rfftfreq(N,1/X.SR); w=F**2/(F**2+300**2); hi=np.stack([np.fft.irfft(np.fft.rfft(y[:,k])*w,N) for k in(0,1)],1).astype(np.float32); t=np.arange(0,N,480)
+    g=10**(np.interp(t/X.SR,[J['barStarts'][b-1] for b,_ in c],[d for _,d in c])/20)-1; return y+hi*np.interp(np.arange(N),t,g)[:,None].astype(np.float32)
 def lines(ld,sd,_,want=None):
     for i,(p,_n,_g,div,how) in enumerate(FULL):
         if want and p!=want: continue
-        f=X.T[M.fam(p)]; y=file(ld,i+1)
-        if f['sound']=='blend' and not how: y=(y+alone(file(sd,STR[p+div])*X.dB(f.get('match',0)),p,f))*X.dB(-3)
-        if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1))
+        f=X.T[M.fam(p)]; y=file(ld,i+1); long=p in P.SECTION and not how; sung=lambda y:L.join(y,Z.NOTES[i])[0]
+        if long: y=sung(y)                                     # strings: no holes between the bows
+        if f['sound']=='blend' and not how: y=(y+alone(sung(file(sd,STR[p+div]))*X.dB(f.get('match',0)),p,f))*X.dB(-3)
+        if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
 if __name__=='__main__':

@@ -1,7 +1,7 @@
 """The whole prelude from the separately exported lines.  python3 fullmix.py <lines dir> <brass trial dir> <strings and winds dir> out.mp3 [folder for one file per line]
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
-import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H
+import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L
 from multiprocessing import Pool
 from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
@@ -31,11 +31,13 @@ def low_bassoon(ld):
         A=int(.08*SR); R=int(.14*SR); v[:A]*=np.linspace(0,1,A)[:,None]; v[-R:]*=np.linspace(1,0,R)[:,None]; i=int(s*SR); out[i:i+L]+=v.astype(np.float32); print('contrabassoon',n['bar'],n['midi'],'from',p,pit)
     return out
 def lines(ld,bd,td,only=None):
+    skip=[(at(a,b),at(c,d)) for (a,b),(c,d) in PIECE.get('keep',())]
     for i,(p,div,how) in enumerate(LINES):
         if not p or only and p!=only: continue
         k=fam(p); snd=T[k]['sound'] if not how else 'now'; g1=lambda d,j:seg(glob.glob(f'{d}/{j:02d}*')[0],0,END).astype(np.float32); y=0
-        if snd!='section': y=g1(ld,i+1)
-        if snd!='now': y=y+(g1(bd,SECTIONS[p]) if p in SECTIONS else g1(td,NEW[p,div]))*dB(T[k].get('match',0))
+        sing=lambda y:L.join(y,Z.NOTES[i],skip)[0] if p in P.SECTION and not how else y     # strings: one long line
+        if snd!='section': y=sing(g1(ld,i+1))
+        if snd!='now': y=y+sing(g1(bd,SECTIONS[p]) if p in SECTIONS else g1(td,NEW[p,div]))*dB(T[k].get('match',0))
         if snd=='blend': y=y*dB(-3)
         if p=='cbn': y=low_bassoon(ld)
         if POLISH: y=Z.polish(y,i,p,how)

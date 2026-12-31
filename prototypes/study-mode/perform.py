@@ -145,17 +145,20 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 t=float(n['t']); e=min(t+float(n['sus']),hi); x=max(t,lo)-lo; r=ck.qpersec(x); on=x+late[t]*r
                 k=bisect.bisect_right(onsets,t+1e-6); nxt=onsets[k] if k<len(onsets) else None; follow=nxt is not None and abs(nxt-e)<1e-3
                 again=follow and (nxt,n['midi']) in pitches
-                running=p in SECTION and how=='' and follow and not again and e-t<.3*r      # arpeggios: played on the string, one note melting into the next
+                bowed=p in SECTION and how==''; short=e-t<.3*r
+                lone=bowed and short and (k<2 or t-onsets[k-2]>.35*r) and (k+1>=len(onsets) or onsets[k+1]-onsets[k]>.35*r)   # one short note between long ones (dotted rhythms): sung out, not a run
+                running=bowed and follow and not again and short      # arpeggios: played on the string, one note melting into the next
                 quick=e-t<.3*r                                                  # a third of a second: too fast for a joined note
                 if running: off=nxt-lo+late[nxt]*r+TOUCH['run_overlap']*r
-                elif again: off=nxt-lo+late[nxt]*r-.035*r                       # same pitch: a short lift so it speaks again
+                elif again: off=nxt-lo+late[nxt]*r-(TOUCH['string_lift'] if bowed else .035)*r   # same pitch: a short lift so it speaks again
+                elif bowed and follow: off=nxt-lo+late[nxt]*r+TOUCH['string_overlap']*r   # strings: one long line, slurred or not (join.py has Tyler's words)
                 elif follow and linked(t,nxt): off=nxt-lo+late[nxt]*r+(.075*r if not quick else -.004*r)  # under a slur: overlap into the next note
                 elif follow: off=e-lo+late[nxt]*r-min(.09*r,.18*(e-t))        # no slur: new bow or tongue
                 else: off=e-lo+rnd.uniform(-.02,.03)*r                        # before a rest or the end
                 s=inside(t); mid=s is not None and t>s[0]+1e-6
                 v=34+82*loud(t)-(9 if mid else 0)+(12 if '^' in n['marks'] else 0)+rnd.gauss(0,2.5)
                 if p in SECTION and not studio: L=loud(t); v=(92+26*min(1,max(0,(L-.35)/.3)) if e-t>r else 112)+rnd.gauss(0,2)   # orchestral strings: touch picks the tone layer and the bite, CC11 the loudness
-                if p in SECTION and how=='' and e-t<.3*r: v=TOUCH['run_studio' if studio else 'run_section']+14*(loud(t)-.35)+3*math.sin(math.pi*((t%1)))+rnd.gauss(0,3)
+                if bowed and short and not lone: v=TOUCH['run_studio' if studio else 'run_section']+14*(loud(t)-.35)+3*math.sin(math.pi*((t%1)))+rnd.gauss(0,3)
                 if p in PULSE and again: v=v*TOUCH['pulse']
                 if p[:2]=='tp': v=12+(v-12)*TOUCH['trumpet']
                 on=max(0,on); off=max(off,on+.04)
