@@ -27,7 +27,7 @@ def with_words():
     wedge+=[dict(part=p,div='',bar=b,beat=F(q),mark=m) for p,b,q,m in OWN.get('wedges',[])]
     return bars,cells,ns,mk+[w for w in wedge if (w['part'],w['bar'],w['beat']) not in full]
 parse.notes=with_words; import build as B; parse.notes=notes
-EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1')]
+EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1'),('hp','Harp','bell2')]
 for p,n,after in EXTRA:
     if p not in [x[0] for x in B.NAMES]: B.NAMES.insert([x[0] for x in B.NAMES].index(after)+1,(p,n,0))
 here={n['part'] for n in B.snd}; missing=here-{x[0] for x in B.NAMES}
@@ -87,12 +87,13 @@ plucked()
 for n in B.snd:
     if n['part'][:4]=='bell': n['sus']=max(n['sus'],F(3))            # bells ring on
     if n['part']=='drum': n['midi']=38
+    if n['part']=='hp': n['sus']=max(n['sus'],F(4))                    # harp strings ring on
 LAST=max(BARS); change=[b for b in sorted(BARS) if b==1 or BARS[b]['time']!=BARS[b-1]['time'] or BARS[b]['keyFifths']!=BARS[b-1]['keyFifths']]
 def tempo(b,x):
     """the scene's own speeds, going over smoothly inside a bar that is much slower than the one before"""
     return BARS[b]['quarterBpm']
 B.tempo=tempo; sys.path.insert(0,HERE); import perform as P
-P.DRUMS|={'timp2','drum','bell1','bell2'}; P.SPEAK['timp2']=.004; P.SECTIONS[:]=change+[LAST+1]
+P.DRUMS|={'timp2','drum','bell1','bell2','hp'}; P.SPEAK['timp2']=.004; P.SECTIONS[:]=change+[LAST+1]
 def lean(name,b,x):
     """four-bar breathing, and a little room before each new section"""
     f=1+.03*math.sin(2*math.pi*((b-1+x)%4)/4-.6); z=next(s for s in P.SECTIONS if s>b)

@@ -1,0 +1,31 @@
+{
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2026-12-31. ride: balance moves [bar, dB].",
+ "ride": {},
+ "grace": [
+  {"parts": "vc", "bar": 35, "when": "before", "notes": "g#3 f#3", "beat": 4},
+  {"parts": "va", "bar": 36, "when": "before", "notes": "c#3 d#3", "beat": 1},
+  {"parts": "vc", "bar": 44, "when": "before", "notes": "e2 f2", "beat": 4},
+  {"parts": "vc", "bar": 53, "when": "before", "notes": "f3", "beat": 4.3333333},
+  {"parts": "va", "bar": 91, "when": "after", "notes": "e3 f3", "beat": 3},
+  {"parts": "va", "bar": 91, "when": "after", "notes": "c#3 d3", "beat": 3},
+  {"parts": "va", "bar": 92, "when": "after", "notes": "e3 f3", "beat": 3},
+  {"parts": "va", "bar": 92, "when": "after", "notes": "c#3 d3", "beat": 3},
+  {"parts": "vc", "bar": 96, "when": "after", "notes": "e#2 f#2"},
+  {"parts": "vc", "bar": 97, "when": "after", "notes": "e#2 f#2"},
+  {"parts": "cb", "bar": 98, "when": "before", "notes": "e#3", "beat": 1},
+  {"parts": "cb", "bar": 98, "when": "before", "notes": "e#3", "beat": 3},
+  {"parts": "cb", "bar": 99, "when": "before", "notes": "e#3", "beat": 1},
+  {"parts": "vc", "bar": 99, "when": "after", "notes": "d##2 e#2 f#2"},
+  {"parts": "cb", "bar": 101, "when": "before", "notes": "f#3", "beat": 2},
+  {"parts": "cb", "bar": 101, "when": "before", "notes": "f#2", "beat": 2},
+  {"parts": "cb", "bar": 101, "when": "before", "notes": "f#3", "beat": 4},
+  {"parts": "cb", "bar": 101, "when": "before", "notes": "f#2", "beat": 4},
+  {"parts": "cb", "bar": 102, "when": "before", "notes": "f#3", "beat": 2},
+  {"parts": "cb", "bar": 102, "when": "before", "notes": "f#2", "beat": 2},
+  {"parts": "cb", "bar": 102, "when": "before", "notes": "f#3", "beat": 4},
+  {"parts": "cb", "bar": 102, "when": "before", "notes": "f#2", "beat": 4},
+  {"parts": "vc", "bar": 158, "when": "before", "notes": "d2 eb2 f2 eb2", "beat": 5},
+  {"parts": "vn2", "bar": 232, "when": "after", "notes": "a#3 b3"},
+  {"parts": "vc", "bar": 274, "when": "after", "notes": "f3 gb3"}
+ ]
+}

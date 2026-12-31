@@ -23,7 +23,7 @@
   "marking_db": [[0.12, -61], [0.22, -54], [0.36, -46], [0.48, -42], [0.6, -39], [0.76, -35], [0.92, -33]],
   "downbeat": 0.8, "accent_breath": 1.5, "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
   "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
-  "drums": ["timp", "drum", "bell"], "roll_out": 9, "no_lean": ["cb"]
+  "drums": ["timp", "drum", "bell", "hp"], "roll_out": 9, "no_lean": ["cb"]
  },
  "polish": {
   "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",
@@ -77,6 +77,7 @@
   "stb": {"name": "Stage trombones (six in unison)", "sound": "section", "patches": {"section": "Trombones"}, "players": 2, "picked": "Claude, waits for Tyler", "seat": 16, "hall": 4, "direct": -7, "gain": 1, "place": "behind the scene: mostly hall, little direct sound", "control": "CC11 is loudness and tone; CC1 stays at 0"},
   "drum": {"name": "Side drum on stage", "sound": "section", "patches": {"section": "snare of an orchestral drum kit"}, "check": "patch name, and the key that plays the snare (written as 38)", "players": 1, "picked": "Claude, waits for Tyler", "seat": 24, "hall": 4, "direct": -6, "gain": -6, "control": "touch is loudness; the roll is written as about 13 strokes a second"},
   "bell": {"name": "Grail bells", "sound": "now", "patches": {"now": "Tubular Bells"}, "checked": "2026-12-31: Tubular Bells sounds down to E2", "players": 2, "picked": "Claude, waits for Tyler", "seat": 104, "hall": 2, "direct": -6, "gain": -4, "place": "high up in the dome: far away, long hall", "control": "touch is loudness; notes ring on"},
+  "hp": {"name": "Harp", "sound": "now", "patches": {"now": "Harp"}, "players": 1, "picked": "Claude, waits for Tyler", "seat": 40, "hall": -4, "gain": 0, "control": "touch is loudness; strings ring on"},
   "fl": {
    "name": "Flutes",
    "sound": "now",
