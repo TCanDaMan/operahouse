@@ -1,4 +1,6 @@
 {
+ "keep": [[[99, 0], [102, 2]]],
+ "keep_about": "phrase.py leaves these bars as they were: Tyler loves them (2026-12-31)",
  "about": "Balance moves that belong to this piece only: [bar, dB], joined by straight lines.",
  "ride": {
   "tp": [

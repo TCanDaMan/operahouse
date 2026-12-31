@@ -9,11 +9,7 @@ import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as 
 O=f'{S.HERE}/midi/scenes/{S.NAME}'; J=json.load(open(O+'.json')); FULL=P.order(); STR={r['part']+('b' if '(divided)' in r['name'] else ''):r['track'] for r in J['strings']}
 if [r['part'] for r in J['orchestra']]!=[x[0] for x in FULL]: sys.exit('the notes have changed since the MIDI was made: record the MIDI that belongs to them, or run scene.py again')
 Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; X.PIECE=json.load(open(own)) if os.path.exists(own) else {'ride':{}}
-def notes(p):
-    """as in carry.py, from the scene's own notes"""
-    for n in B.snd:
-        if n['part']==p: k=(p,n['div']); a,z=(float(np.interp(float(q),M._q,M._s)) for q in(n['t'],n['t']+n['sus'])); yield a,z,n['midi'],B.level(k,n['t']),B.level(k,n['t']+n['sus']-S.F(1,64)),n['marks']
-K.notes=notes
+if J.get('phrased'): X.H.shape=lambda y,p,keep=():y                     # the players already breathe with the phrase
 def file(d,i):
     f=glob.glob(f'{d}/{i:02d}[!0-9]*'); assert len(f)==1,f'{d}: {len(f)} files for track {i}'; return X.seg(f[0],0,X.END).astype(np.float32)
 def lines(ld,sd,_,want=None):

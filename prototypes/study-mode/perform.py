@@ -45,6 +45,7 @@ PULSE={'fl1','fl2','fl3','cl1','cl2','cl3'}
 SECTION={'vn1','vn2','va','vc','cb'}
 # seconds each group speaks early (-) or late (+): basses and low winds speak slowly, so they start a hair sooner
 SPEAK=dict(cb=-.018,vc=-.010,cbn=-.018,tu=-.015,bn1=-.004,bn2=-.004,bn3=-.004,timp=.004)
+SHAPE=None                                            # set by scene.py; the prelude was recorded before phrase.py and gets the same shapes in the mix
 DRUMS={'timp'}      # rolls written out stroke by stroke; scene.py adds the second timpani and the side drum
 STUDIO={'tp1','tp2','tp3','tb1','tb2','tb3','vn1','vn2','va','vc','cb'}
 SEAT={k:v['seat'] for k,v in TEMPLATE['families'].items()}   # 64 is the middle; the numbers live in template/orchestra.json
@@ -122,9 +123,10 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 v=L*(1+1.35*g)
                 if v>.72: v=.72+.27*math.tanh((v-.72)/.36)                                # room above ff, so its peaks still move
                 return max(.05,v)
-            q=lo; prev=None
+            q=lo; prev=None; phrased=SHAPE(p) if SHAPE else None
             while q<hi:
                 v=loud(q)
+                if phrased: v=phrased(q,v)                                            # phrase.py: falls drawn in, a breath out at the end
                 if p[:2]=='tp':                                                       # trumpets speak from soft, as they do from the back of a hall
                     i=bisect.bisect_right(onsets,q+1e-6); d=(q-onsets[i-1])/ck.qpersec(max(0,q-lo)) if i else 9
                     v*=1-(1-TOUCH['trumpet_start'])*(1 if not(i>1 and linked(onsets[i-2],onsets[i-1])) else .4)*(1-smooth(min(1,d/TOUCH['trumpet_bloom'])))

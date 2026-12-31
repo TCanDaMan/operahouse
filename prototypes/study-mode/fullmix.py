@@ -1,14 +1,14 @@
 """The whole prelude from the separately exported lines.  python3 fullmix.py <lines dir> <brass trial dir> <strings and winds dir> out.mp3 [folder for one file per line]
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
-import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K
+import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H
 from multiprocessing import Pool
 from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
 SECTIONS={'tp1':5,'tp2':6,'tp3':7,'tb1':8,'tb2':9,'tb3':10,'hn1':1,'hn2':2,'hn3':3,'hn4':4}     # file numbers of the orchestral players
 NEW={('fl1',''):1,('fl2',''):2,('fl3',''):3,('cl1',''):4,('cl2',''):5,('cl3',''):6,('vn1',''):7,('vn1','b'):8,('vn2',''):9,('vn2','b'):10,('va',''):11,('va','b'):12,('vc',''):13,('vc','b'):14,('cb',''):15,('timp',''):16}
 PIECE=json.load(open(P.HERE+'/template/parsifal-prelude.json'))
-END=at(LAST+1)+3; POLISH=True
+END=at(LAST+1)+5; POLISH=True
 def convolve(x,ir):
     """overlap-add, one channel"""
     n=len(ir); N=2**18; h=N-n+1; H=np.fft.rfft(ir,N); y=np.zeros(len(x)+N,np.float32)
@@ -42,14 +42,14 @@ def lines(ld,bd,td,only=None):
         yield p,div,how,y*dB(GAIN[k])
 def part(a):
     """one player or section: played, polished, seated and heard in the hall -> its own file, and a raw copy for the sum"""
-    p,ld,bd,td,out=a; n=int(END*SR); y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p)); k=fam(p)
+    p,ld,bd,td,out=a; n=int(END*SR); y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p)); k=fam(p); y=H.shape(F.fades(y,p),p,PIECE.get('keep',()))      # held notes die away together, lines breathe
     if k in PIECE['ride']:
         b,g=np.array(PIECE['ride'][k],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
     g=K.gain(p)
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
-    if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','96k',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
+    if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','112k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=3):
     if out: os.makedirs(out,exist_ok=True)
@@ -69,6 +69,6 @@ def report(fams):
     for k,e in fams.items(): print(f'{k:5}',' '.join(f'{max(-99,x):4.0f}' for x in e))
 if __name__=='__main__':
     out=sys.argv[4]; y,f=mix(*sys.argv[1:4],sys.argv[5] if len(sys.argv)>5 else None); report(f); T0=P.TEMPLATE['master']
-    print('peak before limiting',round(20*np.log10(abs(y).max()),1),'dB'); y=limit(y,T0['peak']); y=y*min(1,.95/abs(y).max()); a=int(3*SR); y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
+    print('peak before limiting',round(20*np.log10(abs(y).max()),1),'dB'); y=limit(y,T0['peak']); y=y*min(1,.95/abs(y).max()); a=int(2*SR); y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
     print('L-R',round(rms(y[:,0])-rms(y[:,1]),2),'LUFS',lufs(y),'peak',round(float(abs(y).max()),2),'seconds',round(len(y)/SR))
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title=Parsifal Prelude','-metadata','artist=Study recording, computer orchestra',out],input=y.astype(np.float32).tobytes(),check=True)

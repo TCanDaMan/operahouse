@@ -12,6 +12,19 @@
   "trumpet_start": 0.45,
   "trumpet_bloom": 0.16
  },
+ "fades": {
+  "about": "fades.py; Tyler, 2026-12-31: natural diminuendos, players stop together, no single brass note jumps out. hold: share of the note before it starts to fade. per_mark: dB for a drop of 1.0 in marking (ff .92 to p .36 = .56). release: seconds of the last taper. below/edge: a trombone note marked softer than this with this much sound above 2 kHz is the blaring sample",
+  "drop": 0.19, "at_least": 1.8, "hold": 0.3, "per_mark": 27, "release": 0.55, "even_over": 0.5,
+  "cut": 0.78, "carry_tone": ["hn", "tp", "tb", "tu"], "soft_tone": 900, "darken": 0.75,
+  "brassy": {"families": ["tb"], "below": 0.85, "edge": -20, "tone": 900}
+ },
+ "phrase": {
+  "about": "phrase.py; Tyler, 2026-12-31: a breath exhaling, not loud sound made soft; model = prelude bars 99-102. step/steep: a fall of this many dB at more than this many dB a second is drawn in; draw_in: seconds it starts sooner (and .7 of that later) for an 8 dB fall; lean: dB toward the top of a slur; exhale: dB for the last sound before a rest, more for longer ones; last_chord: dB and seconds for the very last chord of a piece, which sinks into the hall; round: how much of the rounder tone is mixed in when 12 dB softer",
+  "marking_db": [[0.12, -61], [0.22, -54], [0.36, -46], [0.48, -42], [0.6, -39], [0.76, -35], [0.92, -33]],
+  "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
+  "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
+  "leave": ["timp"], "no_lean": ["cb"]
+ },
  "polish": {
   "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",
   "trumpets": {

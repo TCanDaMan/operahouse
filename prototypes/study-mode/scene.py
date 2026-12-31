@@ -106,6 +106,12 @@ def order():
         out+=[(p,label,40,'',how) for mark,how in(('trem','tremolo'),('pizz','pizzicato')) if any(mark in n['marks'] for n in mine)]
     return out
 P.LOW=P.split_chords(); P.order=order
+import mix as M, carry as K, phrase as H
+def played(p):
+    """as in carry.py, from the scene's own notes"""
+    for n in B.snd:
+        if n['part']==p: k=(p,n['div']); a,z=H.sec(n['t']),H.sec(n['t']+n['sus']); yield a,z,n['midi'],B.level(k,n['t']),B.level(k,n['t']+n['sus']-F(1,64)),n['marks']
+K.notes=played; P.SHAPE=H.player
 if __name__=='__main__':
     os.makedirs(HERE+'/midi/scenes',exist_ok=True); STR={'vn1','vn2','va','vc','cb'}; o=f'{HERE}/midi/scenes/{NAME}'; full=order()
     P.run(NAME,1,LAST,STUDIO=STR,out=o+'-orchestra.mid')
@@ -133,5 +139,5 @@ if __name__=='__main__':
     ck=P.Clock(NAME,1,LAST); q,s=zip(*ck.pts); at=lambda x:next(b+(c-b)*(x-a)/(d-a) if d>a else b for (a,b),(d,c) in zip(ck.pts,ck.pts[1:]) if x<=d)
     T=P.TEMPLATE['families']; fam=lambda p:p if p in T else p.rstrip('0123456789')
     row=lambda i,x,kind:dict(track=i,part=x[0],name=x[1]+(' (divided)' if x[3] else '')+(f' ({x[4]})' if x[4] else ''),patch=('Studio Strings, '+x[4]) if x[4] else T[fam(x[0])]['patches'].get(kind) or next(iter(T[fam(x[0])]['patches'].values())),seat=P.seat(x[0]),**({'check':T[fam(x[0])]['check']} if 'check' in T[fam(x[0])] else {}))
-    json.dump(dict(scene=NAME,bars=LAST,seconds=round(ck.pts[-1][1],2),orchestra=[row(i+1,x,'section' if fam(x[0]) in('tp','tb') else 'now') for i,x in enumerate(full)],strings=[row(i+1,x,'section') for i,x in enumerate(second)],barStarts=[round(at(float(B.t0[b])),3) for b in range(1,LAST+1)]),open(o+'.json','w'),indent=1)
+    json.dump(dict(scene=NAME,phrased=True,bars=LAST,seconds=round(ck.pts[-1][1],2),orchestra=[row(i+1,x,'section' if fam(x[0]) in('tp','tb') else 'now') for i,x in enumerate(full)],strings=[row(i+1,x,'section') for i,x in enumerate(second)],barStarts=[round(at(float(B.t0[b])),3) for b in range(1,LAST+1)]),open(o+'.json','w'),indent=1)
     print(len(full),'tracks and',len(second),'string tracks')
