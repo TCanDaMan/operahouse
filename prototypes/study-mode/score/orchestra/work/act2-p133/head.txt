@@ -1,6 +1,6 @@
 # Parsifal, Act II, act2-p133: the Flowermaidens and Parsifal, middle part, 139 bars, the orchestra
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 119 ff. (page table in ORCHESTRA.md).
-# One reader, 2026-12-31, all 139 bars second-read by another thread, 2 wrong (5, 73), corrected. No slurs, no grace notes.
+# One reader, 2026-12-31, all 139 bars second-read by another thread, 2 wrong (5, 73), corrected. Slurs, swells and words by one reader, not second-read; no grace notes.
 # The triplet figure printed as dotted eighth, sixteenth, eighth is entered as eighth, 16th triplet, eighth triplet: the same lengths.
 # Two-note tremolos are written out as alternating 32nds.
 # Horns printed in the old bass clef are entered an octave higher: horn 4 (E flat) bars 66-68 and 74-81, horns 3 and 4 (E flat) bars 90-91.
