@@ -63,6 +63,23 @@ final class HandsTests: XCTestCase {
         // clearly sideways still moves
         let d = bar; drag(at(0.85, 0.4), at(0.15, 0.41)); wait(1); XCTAssert(playing); XCTAssertGreaterThan(bar, d)
     }
+    /// A flick sideways runs on by itself. Catching it with a drag up or down scrolls, and the music goes on.
+    func testCaughtFlickPlaysOn() {
+        open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let b = bar
+        at(0.85, 0.4).press(forDuration: 0.01, thenDragTo: at(0.2, 0.41), withVelocity: 2500, thenHoldForDuration: 0)
+        at(0.6, 0.55).press(forDuration: 0.01, thenDragTo: at(0.6, 0.3), withVelocity: 1500, thenHoldForDuration: 0)
+        wait(1); XCTAssertGreaterThan(bar, b); XCTAssert(playing, "the music goes on"); let c = bar; wait(6); XCTAssertGreaterThan(bar, c)
+    }
+    /// Two fingers on a trackpad follow the same rule. An iPad only: a phone has no pointer.
+    func testTrackpad() throws {
+        try XCTSkipUnless(XCUIDevice.shared.supportsPointerInteraction)
+        open(0.62); let b = bar; shot("trackpad-before")
+        score.scroll(byDeltaX: 0, deltaY: -250); wait(1.2); XCTAssertEqual(bar, b); shot("trackpad-down")
+        score.scroll(byDeltaX: 0, deltaY: 250); wait(1.2); XCTAssertEqual(bar, b)
+        app.buttons["Play"].tap(); wait(1); XCTAssert(playing); let c = bar
+        score.scroll(byDeltaX: -200, deltaY: -120); wait(0.3); XCTAssert(playing); XCTAssertLessThanOrEqual(abs(bar - c), 1, "a slanting scroll does not move the music")
+        let d = bar; score.scroll(byDeltaX: 500, deltaY: 10); wait(1); XCTAssert(playing); XCTAssertGreaterThan(bar, d + 1, "a sideways one does")
+    }
     func testPinch() {
         open(0.5); let b = bar
         score.pinch(withScale: 2.2, velocity: 2); wait(1); shot("pinched-in"); XCTAssert(app.buttons["Whole piece"].exists, "pinching in stays on the page"); XCTAssertLessThan(abs(bar - b), 3)
