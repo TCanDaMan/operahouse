@@ -1,7 +1,8 @@
 # Parsifal, Act III, act3-p251 (the spear, the healing of Amfortas, the uncovering of the Grail, the closing chorus): 122 bars, the orchestra.
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen03wagn, images 195 to 240 (page table in ORCHESTRA.md).
 # ? 24-26: the bass clarinet stands in the treble clef; typed at the bassoon's pitch.
-# ? 49: trombone 2 and violas, last eighth: C with a natural in both parts of the full score; the vocal score has C sharp.
+# ? 49: trombone 2 and violas, last eighth: C with a natural in both parts of the full score (second reading agrees); the vocal score has C sharp.
+# 67: A flat in clarinet 2, bassoon 2, horn 4, violas and cellos, printed in every part (second reading); the vocal score has A.
 # ? 75: contrabassoon A flat over the E flat of the other basses, as printed.
 # ? 83-85: bassoons 1 and 2 printed with a tenor clef that must be a misprint for the bass clef.
 # ? 104, 105, 116: winds and brass printed in 4/4 while harps and strings have 6/4; the bars are equally long.
@@ -273,7 +274,7 @@ tu@69 | !pp ab2/1~ | ab2/1~ | ab2/4~ ab2/8 r8 r2
 timp@69 | !pp ab2/1:tr | ab2/1:tr
 hp@69 | r8 !pp c4/16t ab3/16t eb3/16t eb4/16t c4/16t ab3/16t ab4/16t eb4/16t c4/16t c5/16t ab4/16t eb4/16t c4/16t ab3/16t eb3/16t eb4/16t c4/16t ab3/16t ab4/16t eb4/16t c4/16t | c5/16t ab4/16t eb4/16t c4/16t ab3/16t eb3/16t eb4/16t c4/16t ab3/16t ab4/16t eb4/16t c4/16t c5/16t ab4/16t c4/16t eb4/16t c4/16t ab3/16t ab4/16t eb4/16t c4/16t c5/16t ab4/16t eb4/16t
 hp1@71 | eb5/16t c5/16t ab4/16t eb4/16t c4/16t ab3/16t eb3/16 c3/16 ab2/16 c3/16 f2/8 r8 r4 | <db3,f3,db4,f4,ab4>/8 r8 r4 <bb2,f3,bb3,f4,bb4,db5>/8 r8 r4 | eb4/16t c4/16t ab3/16t eb3/16t c3/16t ab2/16t ab4/16t eb4/16t c4/16t ab3/16t eb3/16t c3/16t c5/16t ab4/16t eb4/16t c4/16t ab3/16t eb3/16t eb5/16t c5/16t ab4/16t eb4/16t c4/16t ab3/16t | !< ab5/16t f5/16t c5/16t ab4/16t f4/16t c4/16t ab5/16t f5/16t c5/16t ab4/16t f4/16t c4/16t c6/16t ab5/16t f5/16t c5/16t ab4/16t f4/16t c6/16t ab5/16t f5/16t c5/16t ab4/16t f4/16t
-hp2@71 | ab2/16 c3/16 eb3/16t ab3/16t c4/16t eb4/16t ab4/16t c5/16t eb5/8 f2/16t ab2/16t c3/16t f3/16t ab3/16t c4/16t f4/16t ab4/16t c5/16t f5/8 | db2/16t ab2/16t db3/16t f3/16t ab3/16t db4/16t f4/16t ab4/16t db5/16t f5/16t ab5/16t db5/16t <db4,bb5>/16t db5/16t bb5/16t <eb4,eb5>/16t c6/16t eb5/16t <f4,db6>/16t f5/16t db6/16t <g4,g5>/16t eb6/16t g5/16t | r2 !p <ab2,eb3,ab3,c4>/8 r8 r4 | <f2,f3,ab3,c4,f4>/8 r8 r4 <f3,ab3,c4,f4,ab4>/8 r8 r4
+hp2@71 | ab2/16 c3/16 eb3/16t ab3/16t c4/16t eb4/16t ab4/16t c5/16t eb5/8 f2/16t ab2/16t c3/16t f3/16t ab3/16t c4/16t f4/16t ab4/16t c5/16t f5/8 | db2/16t ab2/16t db3/16t f3/16t ab3/16t db4/16t f4/16t ab4/16t db5/16t f5/16t ab5/16t db5/16t <db4,bb4,bb5>/16t db5/16t bb5/16t <eb4,c5,eb5>/16t c6/16t eb5/16t <f4,db5,db6>/16t f5/16t db6/16t <g4,eb5,g5>/16t eb6/16t g5/16t | r2 !p <ab2,eb3,ab3,c4>/8 r8 r4 | <f2,f3,ab3,c4,f4>/8 r8 r4 <f3,ab3,c4,f4,ab4>/8 r8 r4
 vn1@74 | r2 !p c6/2
 vn2@74 | r2 !p f5/2
 va@74 | r2 !p ab4/2
@@ -349,7 +350,7 @@ tu@79 | !pp eb3/2 !< b=2/4.. g2/16
 tu@80 | !> g2/2 !pp eb2/4~ eb2/8 r8
 hp1@79 | eb5/16t bb4/16t g4/16t eb4/16t bb3/16t g3/16t eb3/16t bb2/16t g2/16t bb2/16t eb3/16t g3/16t r2
 hp1@80 | <g2,g3,b=3,g4,d=5>/8 r8 r4 <eb3,gb3,c4,gb4,eb5>/8 <ab4,f5>/8 <bb4,gb5>/8 <c5,ab5>/8 | <db3,ab3,db4>/8 f4/16t db4/16t ab3/16t db3/16t f3/16t ab3/16t db4/16t f4/16t ab4/16t r8 ab4/16t f4/16t db4/16t f3/16t ab3/16t db4/16t f4/16t ab4/16t db5/16t | r8 f5/16t db5/16t bb4/16t f4/16t db4/16t bb3/16t f3/16t bb3/16t db4/16t f4/16t bb4/16t db5/16t bb4/16t db5/16t f5/16t db5/16t f5/16t bb5/16t f5/16t bb5/16t db6/16t
-hp2@79 | eb3/16t g3/16t bb3/16t eb4/16t g4/16t bb4/16t eb5/8 r8 g=2/16t b=2/16t d=3/16t b=3/16t d=4/16t f#4/16t b=4/16t d=5/16t f#5/16t b=5/16t f#5/16t d=5/16t
+hp2@79 | eb3/16t g3/16t bb3/16t eb4/16t g4/16t bb4/16t eb5/8 r8 b=2/16t d=3/16t f#3/16t b=3/16t d=4/16t f#4/16t b=4/16t d=5/16t f#5/16t b=5/16t f#5/16t d=5/16t
 hp2@80 | g2/16t b=2/16t d=3/16t g3/16t b=3/16t d=4/16t g4/16t b=4/16t d=5/16t g5/16t b=5/16t d=6/16t eb5/16t eb6/16t eb5/16t eb6/16t eb5/16t eb6/16t eb5/16t eb6/16t eb5/16t ab5/16t ab6/16t ab5/16t | ab4/16t f4/16t db4/16t r8 r4 <db3,f3,ab3,db5>/16t ab4/16t f4/16t r8 r4 | <bb2,db3,f3,bb3,f5>/16t db5/16t bb4/16t r8 r4 <f3,bb3,db4,f4,bb4,db5>/8 r8 <bb3,db4,f4,bb4,db5,f5>/8 r8
 vn1@81 | r2 !p ab4/2:tr | db5/2:tr f5/2:tr
 vn2@81 | r2 r4 !p db4/4 | f4/4 !< bb4/4 db5/4 bb4/4
@@ -538,10 +539,10 @@ cl2 in B [4/4]@106 | !p g5/2~ g5/8 r8 r4
 cl3 in B [4/4]@106 | !p eb5/2~ eb5/8 r8 r4
 bcl in B [4/4]@106 | !p eb3/1 | c=3/1
 hn1 in F [4/4]@106 | !p eb5/2.~ eb5/8 r8
-hn2 in F [4/4]@106 | !p ab4/1 | bb4/8 r8 r4 r2
+hn2 in F [4/4]@106 | !p ab4/1 | c5/8 r8 r4 r2
 hn3 in F [4/4]@106 | !p c5/2.~ c5/8 r8
 hn4 in F [4/4]@106 | !p eb4/2 c4/2 | f4/2.~ f4/8 r8
-bn1 [4/4]@106 | !p f3/1~ | f3/2 ab3/4~ ab3/8 r8
+bn1 [4/4]@106 | !p f3/1~ | f3/2 bb3/4~ bb3/8 r8
 bn2 [4/4]@106 | !p db3/1~ | db3/2 bb2/4~ bb2/8 r8
 bn3 [4/4]@106 | !p db3/1 | bb2/2.~ bb2/8 r8
 cbn [4/4]@106 | !p db2/1 | bb1/2.~ bb1/8 r8
