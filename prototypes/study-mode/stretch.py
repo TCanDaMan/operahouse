@@ -7,13 +7,13 @@ def midi(s):
     m=re.fullmatch(r"([A-G])(##|#|bb|b)?(-?\d)",s.strip("^'()"))
     if not m: raise ValueError('bad note '+s)
     return 12*(int(m[3])+1)+PC[m[1]]+ACC[m[2]]
-class Tok:   # one piano entry: bar, beat, length, voice, chords in order (lists of names), mode, tied, rolled, cross (changes staff)
+class Tok:   # one piano entry: bar, beat, length, voice, chords in order (lists of names), mode, tied, rolled, cross (changes staff), st: the staff of every note, 1 upper, 2 lower
     def __init__(s,**k): s.__dict__.update(k)
     def notes(s):   # (onset, length, [(name, tied)])
         n=len(s.ch)
         for i,c in enumerate(s.ch): yield s.q+(s.d/n*i if s.seq else 0),(s.d/n if s.seq else s.d),[(x.strip("^'()"),s.tied and i==0 or x[0]=='^') for x in c]
 def load(path):
-    o=dict(T={1:F(4)},K={},W=[],M=[],N={},S=[],V={},P=[],grace=[],bad=[]); bad=o['bad']; same=[]
+    at={}; o=dict(T={1:F(4)},K={},W=[],M=[],N={},S=[],V={},P=[],grace=[],bad=[]); bad=o['bad']; same=[]
     for no,l in enumerate(open(path),1):
         l=l.rstrip('\n')
         if not l.strip() or l[0]=='#': continue
@@ -37,11 +37,13 @@ def load(path):
                     if p!='r': midi(p)
                     o['V'].setdefault(h[1],[]).append((int(h[2]),q,d,p,w)); continue
                 mode,b=m[3] or '',m[5]; tied=b.lstrip('/\\')[:1]=='~'; cross=bool(re.search(r'[/\\]',b))
-                it=[x.split('&') for x in re.split(r'[,/\\]',b.replace('~','')) if x]
-                it=[[x for x in c if x not in('r','x')] for c in it]          # a rest inside a run keeps its place
+                it=[]; st=[]; w=(k,int(h[1])); at.setdefault(w,1 if k[0] in 'RUMDI' else 2)
+                for sep,x in re.findall(r'([,/\\]*)([^,/\\]+)',b.replace('~','')):
+                    at[w]=1 if '/' in sep else 2 if '\\' in sep else at[w]      # which staff the voice is on now
+                    c=[y for y in x.split('&') if y not in('r','x')]; it.append(c); st.append([1 if y.endswith("'") else at[w] for y in c])   # a rest inside a run keeps its place
                 [midi(x) for c in it for x in c]; seq=mode[:1] in('%','*') and bool(mode)
-                if mode[:1]=='*': it=it*(int(mode[1:])//2) if len(it)==2 else it*(int(mode[1:]))
-                o['P'].append(Tok(b=int(h[1]),q=q,d=d,k=k,mode=mode,seq=seq,ch=it if seq or mode[:1]=='~' else [sum(it,[])] if it else [],tied=tied,roll=bool(m[4]),cross=cross))
+                if mode[:1]=='*': z=int(mode[1:]); it=[it[i%len(it)] for i in range(z)]; st=[st[i%len(st)] for i in range(z)]
+                o['P'].append(Tok(b=int(h[1]),q=q,d=d,k=k,mode=mode,seq=seq,ch=it if seq or mode[:1]=='~' else [sum(it,[])],st=st if seq or mode[:1]=='~' else [sum(st,[])],tied=tied,roll=bool(m[4]),cross=cross))
             except ValueError as e: bad.append(f'line {no}: {e}')
     for a,b in same: o['V'][a]=list(o['V'][b])
     o['size']=lambda b:o['T'][max(x for x in o['T'] if x<=b)]
