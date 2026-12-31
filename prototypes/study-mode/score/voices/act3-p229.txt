@@ -1118,7 +1118,8 @@ M 186 1 L dolce
 M 188 0 U (Hb.)
 S 237 1 189 196
 V gur 189 | 0+1:A3=stirbt, 1+2:r
-V gur 190 | 0+1:r 1+1:F#3=da 2+.5:F#3=sie 2.5+.5:F#3=ent-
+# bar 190: the vocal score prints "da sie"; FULL SCORE p. 332 has "da die", as in the 1877 poem and Glyn; corrected
+V gur 190 | 0+1:r 1+1:F#3=da 2+.5:F#3=die 2.5+.5:F#3=ent-
 V gur 191 | 0+1.5:B3=sün- 1.5+.5:B3=dig- 2+.5:B3=te 2.5+.5:B3=Na-
 V gur 192 | 0+3:D4=tur
 V gur 193 | 0+1.5:G3=heut' 1.5+.5:A3=_ 2+.5:B3=ih- 2.5+.5:C#4=ren

@@ -1139,8 +1139,8 @@
     "gur"
    ],
    "singers": "Gurnemanz (bass)",
-   "german": "Kränke nicht den Herrn, der heute baar jeder Gefahr sein heilig Blut der sündigen Welt zur Sühne bot!",
-   "english": "Do not wrong the Lord, who today, bare of every danger, offered his holy blood to the sinful world as atonement!",
+   "german": "Kränke nicht den Herrn, der heute bar jeder Wehr sein heilig Blut der sündigen Welt zur Sühne bot!",
+   "english": "Do not wrong the Lord, who today, bare of all defence, offered his holy blood to the sinful world as atonement!",
    "words": [
     [
      "Kränke nicht",
@@ -1155,12 +1155,12 @@
      "who today"
     ],
     [
-     "baar",
+     "bar",
      "bare of, without"
     ],
     [
-     "jeder Gefahr",
-     "any danger"
+     "jeder Wehr",
+     "any defence"
     ],
     [
      "sein heilig Blut",
@@ -1290,7 +1290,7 @@
   },
   "baar-wehr": {
    "flag": "check the print",
-   "text": "baar jeder Gefahr is \"bare of every danger\", which is hard to make sense of here. Wehr, \"defence\", would fit better: the Lord who gave his blood unarmed. The vocal score clearly prints Gefahr. The printed poem of 1877 does have Wehr. Not yet compared with the full score."
+   "text": "Wehr is defence, and also a weapon: the Lord gave his blood unarmed. The full score (p. 292) and the printed poem of 1877 both have bar jeder Wehr. The vocal score prints baar jeder Gefahr, \"bare of every danger\", which makes little sense here and is taken as a misprint."
   },
   "suehne-bot": {
    "flag": "grammar",
@@ -1322,7 +1322,7 @@
   },
   "poem-30": {
    "flag": "sung text differs",
-   "text": "The printed poem has bar jeder Wehr, \"without any weapon or defence\"; the score has baar jeder Gefahr, literally \"free of any danger\", which hardly fits a man giving up his life. Corder (\"bare of defence\") and Forman (\"lone and naked\") translated the poem's word. Our line keeps to the score; a German scholar should judge whether Gefahr is a misprint."
+   "text": "The printed poem has bar jeder Wehr, \"without any weapon or defence\", and so has the full score; only the vocal score has baar jeder Gefahr. Corder (\"bare of defence\") and Forman (\"lone and naked\") translated Wehr too. We follow the full score."
   }
  },
  "stage": [
@@ -1461,8 +1461,8 @@
   {
    "bar": 232,
    "beat": 0,
-   "german": "(PARSIFAL erhebt sich nach einem abermaligen Schweigen, stösst den Speer vor sich in den Boden, legt Schild und Speer davor nieder, öffnet den Helm, nimmt ihn vom Haupte und legt ihn zu den anderen Waffen, worauf er dann zu stummem Gebete vor ...",
-   "english": "(After another silence Parsifal gets up, thrusts the spear into the ground before him, lays shield and spear down in front of it, opens the helmet, takes it from his head and lays it with the other weapons, and then, in silent prayer, ... (the direction goes on on page 213)"
+   "german": "(PARSIFAL erhebt sich nach einem abermaligen Schweigen, stösst den Speer vor sich in den Boden, legt Schild und Schwert davor nieder, öffnet den Helm, nimmt ihn vom Haupte und legt ihn zu den anderen Waffen, worauf er dann zu stummem Gebete vor ...",
+   "english": "(After another silence Parsifal gets up, thrusts the spear into the ground before him, lays shield and sword down in front of it, opens the helmet, takes it from his head and lays it with the other weapons, and then, in silent prayer, ... (the direction goes on on page 213)"
   }
  ]
 }
