@@ -194,7 +194,7 @@ function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sc
 // a scene with the full orchestra: singers in front of you on stage, the orchestra below them, each row as in the pit
 const HOUSE=['tp tb tu hn timp','fl ob eh cl bn cbn','vn1 vn2 va vc cb hp']
 function house(g){
- const pit=HOUSE.join(' ').split(' '),up=g.filter(s=>!pit.includes(s[0])),k=up.length>6?Math.ceil(up.length/2):6,sections=[],rows=[],row=r=>{if(r.length)rows.push([sections.length,sections.length+r.length]);sections.push(...r)}
+ const pit=HOUSE.join(' ').split(' '),up=g.filter(s=>!pit.includes(s[0])),k=up.length>6||up.map(s=>s[1]).join('').length>50&&up.length>4?Math.ceil(up.length/2):6,sections=[],rows=[],row=r=>{if(r.length)rows.push([sections.length,sections.length+r.length]);sections.push(...r)}
  for(let i=0;i<up.length;i+=k)row(up.slice(i,i+k));for(const h of HOUSE)row(h.split(' ').flatMap(id=>g.filter(s=>s[0]===id)));return{sections,rows}}
 
 let whereNow=''
