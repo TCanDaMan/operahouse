@@ -16,11 +16,11 @@ hn4 in F@96 | !f ab4/2 !sf gb4/2 | ab4/4 !sf gb4/2. | f4/2 e4/2 | eb4/2 c4/4 a3/
 bn1@96 | !f e#4/2 !sf e4/2 | e#4/4 !sf e4/2. | g#4/2 f#4/2 | f=4/2 db4/4 c4/8. b=3/16 | !p d4/2~ d4/8 r8 r4 | !p d#4/1~
 bn2@96 | !f c#4/2 !sf b3/2 | c#4/4 !sf b3/2. | e=4/2 c=4/2 | d4/2 f=3/4~ f3/8. g3/16 | !p ab3/2~ ab3/8 r8 r4 | !p f#3/1~
 bn3@96 | !f c#4/2 !sf b3/2 | c#4/4 !sf b3/2. | a#3/2 a=3/2 | ab3/2 f=3/4 d3/4 | !p bb2/2~ bb2/8 r8 r4 | !p b=2/1
-tb1@96 | !f ab4/2.~ ab4/8 r8 | - | - | - | - | !pp d#4/1~
+tb1@96 | !f !> ab4/2.~ ab4/8 r8 | - | - | - | - | !pp d#4/1~
 tb2@101 | !pp f3/1~
 tb3@101 | !pp b2/1
 timp@101 | !pp b2/1:tr
-tp1 in F@98 | r2 r8 !f e4/8 f#4/8 g4/8 | !mf g4/4 c4/8. d4/16 eb4/4. d4/8~ | !p d4/8 r8 r4 r2
+tp1 in F@98 | r2 r8 !f !< e4/8 f#4/8 g4/8 | !mf g4/4 c4/8. d4/16 eb4/4. !> d4/8~ | !p d4/8 r8 r4 r2
 tp1 in E@101 | !pp d5/1~
 tp2 in E@101 | !pp d4/1~
 vn1.a@98 | r2 r8 !f a4/8 b4/8 c5/8 | c5/4 f=4/8. g4/16 ab4/4. g4/8~ | g4/4 gb4/2~ gb4/8 f=4/8 | d4/8 eb4/4 r8 r2
