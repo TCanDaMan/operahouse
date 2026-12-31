@@ -11,7 +11,7 @@ const barLen=i=>B[i][0]*4/B[i][1],barAt=t=>{let i=B.findLastIndex(b=>b[4]<=t+1e-
 let auto=!!cfg.parts,seg=0;const segAt=b=>cfg.parts.findLastIndex(p=>p.from<=b)
 let sel=new Set(auto?cfg.parts[0].show:cfg.start||[]),one=0,mix=0,piano=false,slow=false,pos=0,on=false,raf=0,queue=[],qi=0,t0=0,p0=0
 // nobody chosen means everybody
-const lines=()=>sel.size?SEC.filter(s=>sel.has(s.id)).flatMap(s=>sel.size===1&&one?[s.lines[one-1]]:s.lines).filter(Boolean):LN.map(l=>l.id)
+const lines=()=>cfg.show?cfg.show():sel.size?SEC.filter(s=>sel.has(s.id)).flatMap(s=>sel.size===1&&one?[s.lines[one-1]]:s.lines).filter(Boolean):LN.map(l=>l.id)
 const title=()=>{if(auto)return cfg.parts[seg].title;const s=SEC.filter(s=>sel.has(s.id));return !s.length?cfg.all||'The whole orchestra':s.length>2?s.length+' sections':s.map(s=>s.name).join(' and ')}
 
 /* ---------- time: beats to seconds, following each bar's own tempo */
@@ -72,7 +72,7 @@ function standIns(m){
 function recorded(){
  actx??=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'});actx.resume()
  return getting??=import('./sound/sound.js').then(m=>{
-  if(cfg.sound)Object.assign(m.VOICES,cfg.sound);rec=new m.StudySound(studyData(),'sound/samples/',actx);orchestra?rec.orch=orchestra:orchestra=rec.orch;if(voices.size)standIns(m);rec.level=id=>rec.on.has(id)?weight(id):0
+  if(cfg.sound)Object.assign(m.VOICES,cfg.sound);rec=new (cfg.engine?cfg.engine(m):m.StudySound)(studyData(),'sound/samples/',actx);orchestra?rec.orch=orchestra:orchestra=rec.orch;if(voices.size)standIns(m);rec.level=id=>rec.on.has(id)?(rec.taped?.()?(front.includes(id)?1.3:0):weight(id)):0
   // singers go to the stand-in choir; the piano has one set of keys, so softer players simply strike more gently
   const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)):1;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES;showBends()
   rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));sweepF()}
@@ -87,7 +87,7 @@ function start(){
   r.sound=piano?'piano':'orchestra'
   await r.load((a,b)=>{if(my===tok){loading=`Loading ${Math.round(a/b*100)}%`;bits()}})
   if(my!==tok)return
-  if(!r.orch.has(piano||voices.size?'piano':'violins'))throw Error('no samples')
+  if(!r.taped?.()&&!r.orch.has(piano||voices.size?'piano':'violins'))throw Error('no samples')
   const i=barAt(pos);await r.play(i+1,B.length,{lines:hear(),speed:slow?.65:1,from:{bar:i+1,beat:pos-B[i][4]}})
   if(my!==tok){if(!on)r.halt();return}
   loading='';noRec=false;said();bits()
@@ -197,7 +197,7 @@ let told='',front=[],lastBar=-1,lastWin=''
 const lift=l=>{front=front.includes(l.id)?front.filter(x=>x!==l.id):[...front,l.id];balance();told=front.length?front.map(id=>byId[id].name).join(' and ')+' in front, everyone else softer. Tap the name to put '+(front.length>1?'one':'it')+' back.':'';stage.need();cap();cfg.scene?.need()}
 const stage=Stage({...cfg.stage,first,B,LN,T,colour:col,clefAt,keyOf,tempo:SCORE.tempo,places:PLACES,state:{
  shown:lines,look:()=>look,pos:()=>pos,on:()=>on&&!loading,bar:barAt,
- pause(){if(on)stop()},done:bits,nudge:s=>seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+s))][4]),
+ pause(){if(on)stop()},done:bits,...cfg.state,nudge:s=>seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+s))][4]),
  front:()=>front,lift,
  pulled:gripAt,bending:()=>bending,pick:()=>pick,ver:()=>ver,wordOn:()=>word,word:w=>sayWord(w),bend:bendNote,key:bendKey,
  solo(l){const s=secOf(l.id);act('fsec',s.id)},
@@ -242,6 +242,7 @@ function sceneHead(){
 }
 function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
 function bits(){
+ cfg.tell?.()
  document.querySelectorAll('.full [data-do="fplay"]').forEach(t=>{t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')})
  const p=$('fbar');if(p)p.textContent=loading||'Bar '+(barAt(pos)+first);lastBar=barAt(pos)
 }
@@ -298,30 +299,33 @@ function act(cmd,arg){
   default:return false}
  return true
 }
-const self={html,after,act,open,stop,bendNote,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
+const core={SCORE,B,LN,T,byId,col,barAt,first,voices,paint,pluck,credit,start,stop,seek,title,meaning,NAMES,get pos(){return pos},set pos(t){pos=Math.max(0,Math.min(T-.01,t));sweepF()},get loading(){return loading},get rec(){return rec},get noRec(){return noRec},warm:recorded,get front(){return front},set front(ids){front=ids;balance();stage.need()},get piano(){return piano},set piano(v){piano=v},get slow(){return slow},set slow(v){slow=v}}
+const self={core,html,after,act,open,stop,bendNote,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
 return self
 }
 const PIT_SEATS=[['timp','Timpani','t','timp'],['tp','Trumpets','b','tp1 tp2 tp3'],['tb','Trombones','b','tb1 tb2 tb3'],['tu','Tuba','b','tu'],
  ['hn','Horns','b','hn1 hn2 hn3 hn4'],['cl','Clarinets','w','cl1 cl2 cl3'],['bn','Bassoons','w','bn1 bn2 bn3'],['cbn','Contra','w','cbn'],
  ['fl','Flutes','w','fl1 fl2 fl3'],['ob','Oboes','w','ob1 ob2 ob3'],['eh','Eng. horn','w','eh'],
  ['vn1','Violins 1','s','vn1'],['vn2','Violins 2','s','vn2'],['va','Violas','s','va'],['vc','Cellos','s','vc'],['cb','Basses','s','cb']]
-const PRELUDE=makeScore({score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Tune'],[20,'Shadow'],[39,'Grail'],[44,'Faith'],[78,'Hope?']],start:['vn1','vc']})
+const PRELUDE_CFG={score:SCORE,sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]],about:ABOUT.prelude,places:[[1,'Tune'],[20,'Shadow'],[39,'Grail'],[44,'Faith'],[78,'Hope?']],start:['vn1','vc']},PRELUDE=globalThis.SURFACE?null:makeScore(PRELUDE_CFG)
 let FULL=PRELUDE
 /** The uncovering of the Grail, Act I, bars 1 to 70. Made when first opened. The page shows whoever is singing. */
 const GLOW=[[0,'#efe6ee'],[.343,'#e8e2ee'],[.406,'#f0dfe0'],[.423,'#f9d9b4'],[.48,'#efb9a6'],[.514,'#e6dbe8'],[.571,'#dfd9ea'],[.643,'#f3ead2'],[1,'#f6ecd4']]
-let SUNG=null;const sungScore=()=>SUNG??=makeScore({score:GRAIL,
+const GRAIL_CFG={score:GRAIL,
  sections:[['alto','Altos','v','alto'],['ten1','Tenors','v','ten1'],['boyS','Boy sopranos','v','boyS'],['boyA','Boy altos','v','boyA'],['tit','Titurel','v','tit'],['boyU','All the boys','v','boyU'],['piano','Piano','t','pianoR pianoL']],rows:[[0,2],[2,4],[4,6],[6,7]],about:ABOUT.grail,
  head:['The Grail is uncovered','Act I. Hidden voices sing the tune that opened the prelude, the Grail lights up, and Titurel sings. Then the bread and wine are shared.'],
  parts:[{from:1,tab:'Altos, tenors',show:['alto','ten1','piano'],title:'Altos, tenors and piano',text:0},{from:7,show:['piano'],title:'The orchestra alone, on piano'},{from:20,tab:'The boys',show:['boyS','boyA','piano'],title:'The boys and piano',text:1},{from:26,to:30,tab:'The light',show:['piano'],title:'The orchestra alone, on piano'},{from:36,tab:'Titurel',show:['tit','piano'],title:'Titurel and piano',text:2},{from:41,tab:'Daylight',show:['piano'],title:'The orchestra alone, on piano'},{from:54,tab:'Bread and wine',show:['boyU','piano'],title:'The boys and piano',text:3}],
  stage:{engraving:'engraving-grail.json',left:1594,wide:140875,wash:GLOW},wash:GLOW,all:'Voices and piano',places:[[1,'Altos, tenors'],[20,'Boys'],[30,'Light'],[36,'Titurel'],[54,'Bread and wine']],
  kind:{alto:'women',ten1:'men',boyS:'boys',boyA:'boys',tit:'solo',boyU:'boys'},sound:{alto:['choir',-.3,2.4],ten1:['choir',.3,2.4],boyS:['choir',-.3,2.4],boyA:['choir',.3,2.4],tit:['choir',0,2.4],boyU:['choir',0,2.4],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
- credit:'The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the 1882 piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})
+ credit:'The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the 1882 piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'}
+let SUNG=null;const sungScore=()=>SUNG??=makeScore(GRAIL_CFG)
 
 /** The Flower Maidens' waltz, Act II, 24 bars, under a drawn garden that moves with it (garden.js). */
-let WALTZ=null;const gardenScore=()=>WALTZ??=makeScore({score:GARDEN,alone:true,scene:Garden,
+const WALTZ_CFG={score:GARDEN,alone:true,scene:Garden,
  sections:[['f1','Flower 1','s','f1'],['f2','Flower 2','b','f2'],['f3','Flower 3','w','f3'],['c1','Chorus, high','v','c1'],['c2','Chorus, middle','v','c2'],['c3','Chorus, low','v','c3'],['piano','Piano','t','pianoR pianoL']],rows:[[0,3],[3,6],[6,7]],
  head:['Klingsor’s garden','Act II. The Flower Maidens try to charm Parsifal with a waltz. Each one opens while she sings. Tap one to bring her voice forward.'],
  parts:[{from:1,show:['f1','f2','f3','c1','piano'],title:'Flower Maidens and piano',text:0}],
  stage:{engraving:'engraving-garden.json',left:1041,wide:13818,wash:[[0,'#fae3c0'],[.5,'#f6cdb4'],[1,'#efb9b0']]},wash:[[0,'#fae3c0'],[.5,'#f6cdb4'],[1,'#efb9b0']],all:'All the voices and piano',
  kind:{f1:'women',f2:'women',f3:'women',c1:'women',c2:'women',c3:'women'},sound:{f1:['choir',-.45,2.6],f2:['choir',.45,2.6],f3:['choir',0,2.6],c1:['choir',-.25,1.5],c2:['choir',.25,1.5],c3:['choir',0,1.5],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
- credit:'These are 24 bars of the waltz, entered by hand from the 1882 vocal score. The speed is our choice: the score says only “Leicht bewegt”, lightly moving. The end of the garden is drawn without its music, which is not in the app yet. The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})
+ credit:'These are 24 bars of the waltz, entered by hand from the 1882 vocal score. The speed is our choice: the score says only “Leicht bewegt”, lightly moving. The end of the garden is drawn without its music, which is not in the app yet. The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'}
+let WALTZ=null;const gardenScore=()=>WALTZ??=makeScore(WALTZ_CFG)

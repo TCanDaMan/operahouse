@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Orchestra Buddy</title>
+<meta name="claude:search" content="A full-screen music surface for iPad and phone. The score of Wagner's Parsifal prelude, the Grail scene and the Flower Maidens' waltz fills the screen: tap to play, drag to move through time, pinch from the whole piece to one note, and hold a line to bring that instrument forward.">
+<style>
+:root{--paper:#fbf8f0;--ink:#182e2b;--dim:#4c5a54;--red:#be3b21;--serif:Baskerville,"Times New Roman",serif;--foot:172px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;position:fixed;inset:0;width:100%}
+body{color:var(--ink);background:var(--paper);font:17px/1.45 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;min-width:44px;min-height:44px;cursor:pointer;touch-action:manipulation}
+h1,h2,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.03em;line-height:1.05}
+:focus-visible{outline:3px solid #195ea3;outline-offset:2px}
+#music{position:absolute;inset:0;display:flex;flex-direction:column}
+#gcv{display:none;width:100%;height:46%;flex:none;touch-action:none}#music.scene #gcv{display:block}
+#hold{position:relative;flex:1;overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline-offset:-4px}
+#knob{position:absolute;left:0;bottom:calc(var(--foot) - 4px);width:64px;height:64px;margin-left:-32px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 3px 14px #5a1a0a44;will-change:transform}
+#knob svg{width:26px;height:26px;fill:currentColor}#knob::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--red);opacity:.22;transform:scale(calc(1 + var(--loud,0)*.75));z-index:-1}
+#knob.wait svg{animation:wait 1s infinite alternate}@keyframes wait{to{opacity:.25}}
+#top{position:absolute;left:14px;top:calc(34px + env(safe-area-inset-top,0px));display:flex;gap:8px;align-items:center}
+#back{display:flex;align-items:center;gap:6px;padding:0 16px 0 10px;border-radius:22px;background:#fffdf6e8;box-shadow:0 1px 6px #182e2b2b;font-weight:500;font-size:16px}
+#back svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#who{position:absolute;left:0;top:0;pointer-events:none;font:400 34px/1 var(--serif);letter-spacing:-.02em;color:#fff;padding:9px 16px 11px;border-radius:14px;opacity:0;transition:opacity .16s;white-space:nowrap;will-change:transform}
+#who.on{opacity:1}
+.ring{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;border:3px solid;pointer-events:none;animation:ring .7s ease-out forwards}@keyframes ring{to{transform:scale(4.6);opacity:0}}
+#foot{position:absolute;left:0;right:0;bottom:0;min-height:var(--foot);max-height:78%;padding:38px clamp(18px,4vw,52px) calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(#fbf8f000,var(--paper) 34px);display:flex;flex-direction:column;transition:min-height .3s}
+#foot.open{background:var(--paper);box-shadow:0 -6px 30px #182e2b26;border-radius:24px 24px 0 0;overflow:auto;padding-top:20px}
+#say{display:grid;grid-template-columns:auto minmax(0,1fr) 44px;gap:4px 26px;align-items:start;text-align:left;width:100%;cursor:pointer}
+#say h2{font-size:30px;max-width:9em}#say small{display:block;font:400 14px/1.3 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:var(--dim);margin-top:5px}
+#say p{font-size:18px;line-height:1.42;max-width:66ch}
+#say.words h2{max-width:none;font-size:34px;line-height:1.22;letter-spacing:-.01em;color:#8b8f86}#say.words h2 b{font-weight:400;color:var(--ink)}#say.words h2 b.now{color:var(--red)}#say.words{grid-template-columns:minmax(0,1fr) 44px}#say.words p{grid-row:2}#say.words .more{grid-column:2;grid-row:1/3}
+.more{width:44px;height:44px;border-radius:50%;background:#182e2b10;display:grid;place-items:center}.more svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}#foot.open .more svg{transform:rotate(180deg)}
+#hint{position:absolute;left:50%;bottom:calc(var(--foot) + 72px);transform:translate(-50%,8px);background:var(--ink);color:#fffaf0;border-radius:16px;padding:12px 18px;font-size:18px;opacity:0;transition:.35s;pointer-events:none;text-align:center;width:max-content;max-width:min(88vw,460px)}#hint.on{opacity:1;transform:translate(-50%,0)}
+#extra{display:none;padding-top:20px}#foot.open #extra{display:block}
+.pick{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 18px}.pick>div{display:flex;background:#182e2b0f;border-radius:14px;padding:4px}.pick button{padding:0 16px;border-radius:11px;font-size:16px;white-space:nowrap}.pick button[aria-pressed=true]{background:var(--ink);color:#fffaf0}
+#extra dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 18px;margin:0 0 18px;font-size:16px;max-width:72ch}#extra dt{font-weight:600}#extra dd{margin:0}
+#extra .fine{font-size:14px;color:var(--dim);max-width:80ch;margin-bottom:10px}#extra a{color:inherit}
+#mean button{min-height:44px;font:400 23px/1.2 var(--serif);padding:0 5px;border-bottom:2px solid #6b559c55}#mean button[aria-pressed=true]{border-color:#6b559c;color:#6b559c}#mean p{margin:8px 0 18px;min-height:1.5em}
+#shelf,#door{position:absolute;inset:0;background:var(--paper);display:flex;flex-direction:column;z-index:5;transition:opacity .35s}#shelf[hidden],#door[hidden]{display:none}
+#shelf{padding:calc(22px + env(safe-area-inset-top,0px)) clamp(16px,3.4vw,44px) calc(20px + env(safe-area-inset-bottom,0px));gap:14px}#shelf>h1{font-size:clamp(34px,4.6vw,54px)}#shelf>p{color:var(--dim)}
+.strip{position:relative;flex:1;min-height:0;border-radius:20px;overflow:hidden;text-align:left;box-shadow:0 2px 0 #182e2b1c}.strip canvas{position:absolute;inset:0;width:100%;height:100%}
+.strip span{position:absolute;left:0;bottom:0;padding:12px 20px 14px;background:#fffdf6ee;border-radius:0 16px 0 0;font-size:15px;color:var(--dim)}.strip b{display:block;font:400 30px/1.1 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+#door{align-items:center;justify-content:center;padding:24px;overflow:auto}#door>div{width:min(1040px,100%);margin:auto}#door h1{font-size:clamp(42px,6.6vw,84px);letter-spacing:-.05em}#door p{font-size:19px;margin:12px 0 26px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.ways button{text-align:left;background:#fffdf6;border-radius:18px;padding:18px 20px 20px;box-shadow:0 2px 14px #182e2b1f}.ways svg{width:100%;height:auto;max-height:130px;display:block}.ways b{display:block;font:400 30px/1.1 var(--serif);letter-spacing:-.03em;margin-top:8px}
+@media(max-width:760px){:root{--foot:216px}#foot{padding-top:42px}#say{grid-template-columns:minmax(0,1fr) 44px;gap:6px 12px}#say h2{font-size:25px;max-width:none;grid-column:1}#say h2 small{display:inline;margin-left:8px;font-size:13px}#say p{font-size:16px;grid-column:1/3;grid-row:2}#say .more{grid-column:2;grid-row:1}#say.words h2{font-size:25px}#say.words .more{grid-row:1}#say.words p{grid-column:1/3}
+ #who{font-size:27px}#knob{width:58px;height:58px;margin-left:-29px}.ways{grid-template-columns:1fr;gap:12px}.ways button{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;padding:12px 16px}.ways b{font-size:26px;margin:0}#door p{font-size:17px;margin:10px 0 18px}.strip b{font-size:25px}#hint{font-size:17px}#gcv{height:40%}}
+@media(max-height:480px){:root{--foot:120px}#say p{font-size:15px}#say h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="music"><canvas id="gcv" role="img" aria-label="Klingsor’s garden, drawn. The Flower Maidens dance around Parsifal."></canvas>
+<div id="hold"><canvas id="cv" tabindex="0" role="application"></canvas><button id="knob" aria-label="Play"></button><div id="hint" role="status"></div></div>
+<div id="who" aria-hidden="true"></div>
+<div id="top"><button id="back"></button></div>
+<section id="foot" aria-label="What is happening"><div id="say" role="button" tabindex="0" aria-expanded="false" aria-controls="extra"></div><div id="extra"></div></section></main>
+<div id="shelf" hidden></div><div id="door" hidden></div>
+<script>
+const NAME='Orchestra Buddy' // the working title lives here and in the title tag only
+const SURFACE=true;globalThis.SURFACE=true
+function mini(k){
+ const y=62,st=[-4,-2,0,1,2,3,2],X=i=>24+i*27,Y=s=>y-s*5
+ let o='';if(k<2){for(let l=0;l<5;l++)o+='<path d="M0 '+(y-l*10)+'H214" stroke="#63746c"/>'}
+ if(k){let d='M'+X(0)+' '+Y(st[0]);st.slice(1).forEach((s,i)=>d+='C'+(X(i)+13)+' '+Y(st[i])+' '+(X(i)+14)+' '+Y(s)+' '+X(i+1)+' '+Y(s))
+  o+=k===2?[0,1,2,3].map(i=>'<path transform="translate(0 '+(i*6-9)+')" d="'+d+'" fill="none" stroke="'+['#cf8512','#be3b21','#17728a','#6b559c'][i]+'" stroke-width="5" stroke-linecap="round" opacity=".8"/>').join(''):'<path d="'+d+'" fill="none" stroke="#be3b21" stroke-width="19" stroke-linecap="round" opacity=".32"/>'}
+ if(k<2)o+=st.map((s,i)=>(s<-1?'<path d="M'+(X(i)-10)+' '+(y+10)+'h20'+(s<-3?'m-20 10h20':'')+'" stroke="#182e2b"/>':'')+'<ellipse cx="'+X(i)+'" cy="'+Y(s)+'" rx="6" ry="4.3" transform="rotate(-20 '+X(i)+' '+Y(s)+')"/><path d="M'+(X(i)+5.5)+' '+Y(s)+'v-28" stroke="#182e2b" stroke-width="1.5"/>').join('')
+ return '<svg viewBox="0 0 214 96" aria-hidden="true" fill="#182e2b">'+o+'</svg>'
+}
+</script>
+<script src="score-data.js"></script><script src="about.js"></script><script src="grail-data.js"></script><script src="garden-data.js"></script><script src="tape-data.js"></script>
+<script src="choir.js"></script><script src="stage.js"></script><script src="garden.js"></script><script src="surface.js"></script>
+</body>
+</html>
