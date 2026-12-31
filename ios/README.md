@@ -9,3 +9,9 @@ The Parsifal prelude alone, as a native app, to compare with the web player in `
 - The shown name is in `project.yml` (`CFBundleDisplayName`) and `Player.appName`. The ID `app.orchestrabuddy.ios` is permanent.
 
 Not here yet: moving notes with the Pencil, slower playback, pulling the players apart.
+
+## Checking it
+
+- `OrchestraBuddyUITests` drives the page the way hands do and keeps screenshots: run the `OrchestraBuddy` scheme's tests on an iPad and an iPhone simulator. Pinching back out has to be done by hand.
+- Built with `SWIFT_ACTIVE_COMPILATION_CONDITIONS=PROBE`, the app writes one line a second to `Documents/probe.txt`: the place in the recording against the machine's clock, and the time each frame took.
+- `screenshots/` shows how it looked on iPad Pro 13-inch and iPhone 18 Pro.

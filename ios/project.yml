@@ -36,3 +36,18 @@ targets:
         LSApplicationCategoryType: public.app-category.music
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+  OrchestraBuddyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [OrchestraBuddyUITests]
+    dependencies: [{ target: OrchestraBuddy }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.orchestrabuddy.ios.uitests
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  OrchestraBuddy:
+    build: { targets: { OrchestraBuddy: all, OrchestraBuddyUITests: [test] } }
+    test: { config: Release, targets: [OrchestraBuddyUITests] }
+    archive: { config: Release }

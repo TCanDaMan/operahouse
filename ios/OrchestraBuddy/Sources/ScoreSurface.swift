@@ -25,7 +25,7 @@ final class ScoreSurface: UIView {
         tag_.textColor = .white; tag_.textAlignment = .center; tag_.layer.cornerRadius = 14; tag_.clipsToBounds = true; tag_.alpha = 0
         tag_.font = UIFont(name: "Baskerville", size: 34)
         addSubview(tag_)
-        isAccessibilityElement = true; accessibilityLabel = "\(player.score.work), \(player.score.title)"
+        isAccessibilityElement = true; accessibilityIdentifier = "score"; accessibilityLabel = "\(player.score.work), \(player.score.title)"
         accessibilityTraits = [.adjustable, .startsMediaSession]
         accessibilityHint = "Double tap to play or stop. Swipe up or down to move by a bar."
         let wheel = UIPanGestureRecognizer(target: self, action: #selector(wheel(_:)))
@@ -51,9 +51,9 @@ final class ScoreSurface: UIView {
         metal.contentsScale = q; metal.drawableSize = CGSize(width: bounds.width * q, height: bounds.height * q)
         arrange()
     }
-    func room(top: Double, foot: Double) {
-        guard top != stage.safeTop || foot != stage.foot else { return }
-        stage.safeTop = top; stage.foot = foot; stage.arrange(now: true); arrange()
+    func room(top: Double, foot: Double, side: Double) {
+        guard top != stage.safeTop || foot != stage.foot || side != stage.side else { return }
+        stage.safeTop = top; stage.foot = foot; stage.side = side; stage.arrange(now: true); arrange()
     }
     private func arrange() {
         stage.still = UIAccessibility.isReduceMotionEnabled
@@ -65,6 +65,9 @@ final class ScoreSurface: UIView {
     private func frame(_ l: CADisplayLink) {
         let now = l.targetTimestamp, dt = min(0.05, max(0.001, now - last)); last = now
         guard let painter, bounds.width > 0, window != nil else { return }
+        #if PROBE
+        let began = CACurrentMediaTime(); defer { probe(began, now) }
+        #endif
         wanted = false
         glide(now, dt)
         player.tick(now: now, dt: dt)
@@ -75,6 +78,27 @@ final class ScoreSurface: UIView {
         player.drawn(now: now)
         if !more, !wanted, !player.playing, coast == nil { l.isPaused = true }
     }
+
+    #if PROBE
+    /// For measuring only, built in with SWIFT_ACTIVE_COMPILATION_CONDITIONS=PROBE: one line a second in Documents/probe.txt with the machine's clock,
+    /// the place in the recording, how long the work for a frame took and how far apart the frames were, in milliseconds.
+    private static let paper: FileHandle? = {
+        let u = URL.documentsDirectory.appending(path: "probe.txt"); FileManager.default.createFile(atPath: u.path, contents: nil)
+        return try? FileHandle(forWritingTo: u)
+    }()
+    private var work: [Double] = [], apart: [Double] = [], lastBegan = 0.0, lastLine = 0.0
+    private func probe(_ began: Double, _ due: Double) {
+        let end = CACurrentMediaTime(); work.append((end - began) * 1000)
+        if lastBegan > 0, began - lastBegan < 0.5 { apart.append((began - lastBegan) * 1000) }
+        lastBegan = began
+        guard end - lastLine >= 1, work.count > 1 else { return }
+        lastLine = end; let w = work.sorted(), a = apart.sorted()
+        func at(_ x: [Double], _ q: Double) -> Double { x.isEmpty ? 0 : x[Int(q * Double(x.count - 1))] }
+        let s = String(format: "clock %.3f heard %.3f shown %.3f playing %d wide %d sp %.2f frames %d work %.2f/%.2f/%.2f apart %.1f/%.1f/%.1f\n", end, player.sound.heard,
+                       player.score.seconds(player.pos), player.playing ? 1 : 0, player.wide ? 1 : 0, stage.cam.sp, w.count, at(w, 0.5), at(w, 0.95), w.last!, at(a, 0.5), at(a, 0.95), a.last ?? 0)
+        try? Self.paper?.write(contentsOf: Data(s.utf8)); work = []; apart = []
+    }
+    #endif
 
     // MARK: hands
 
@@ -116,7 +140,7 @@ final class ScoreSurface: UIView {
             guard fingers.count > 1 else { return }
             let two = Array(fingers.keys.prefix(2))
             let a0 = before[two[0]]!.p, b0 = before[two[1]]!.p, a1 = fingers[two[0]]!.p, b1 = fingers[two[1]]!.p
-            let f = hypot(a1.x - b1.x, a1.y - b1.y) / max(24, hypot(a0.x - b0.x, a0.y - b0.y)), y0 = (a0.y + b0.y) / 2, y1 = (a1.y + b1.y) / 2
+            let f = max(24, hypot(a1.x - b1.x, a1.y - b1.y)) / max(24, hypot(a0.x - b0.x, a0.y - b0.y)), y0 = (a0.y + b0.y) / 2, y1 = (a1.y + b1.y) / 2
             stage.settleView(); stage.auto = false; stage.size(by: f, around: y0); if !player.wide { stage.cam.sy += y1 - y0 }
             player.pinched()
         case .wait:
@@ -257,9 +281,9 @@ final class ScoreSurface: UIView {
 }
 
 struct ScoreView: UIViewRepresentable {
-    let player: Player, top: Double, foot: Double
+    let player: Player, top: Double, foot: Double, side: Double
     func makeUIView(context: Context) -> ScoreSurface {
-        let v = ScoreSurface(player: player); v.room(top: top, foot: foot); DispatchQueue.main.async { v.becomeFirstResponder() }; return v
+        let v = ScoreSurface(player: player); v.room(top: top, foot: foot, side: side); DispatchQueue.main.async { v.becomeFirstResponder() }; return v
     }
-    func updateUIView(_ v: ScoreSurface, context: Context) { v.room(top: top, foot: foot) }
+    func updateUIView(_ v: ScoreSurface, context: Context) { v.room(top: top, foot: foot, side: side) }
 }

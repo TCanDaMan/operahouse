@@ -1,0 +1,87 @@
+import XCTest
+
+/// Drives the page the way hands do. Needs the recordings in OrchestraBuddy/Audio (any version will do).
+final class HandsTests: XCTestCase {
+    let app = XCUIApplication()
+    var score: XCUIElement { app.descendants(matching: .any)["score"] }
+    var bar: Int { Int((score.value as? String ?? "").filter(\.isNumber)) ?? -1 }
+    var playing: Bool { app.buttons["Stop"].exists }
+
+    override func setUp() {
+        continueAfterFailure = true
+        XCUIDevice.shared.orientation = .portrait
+        app.launchArguments = ["-playing-now", "NO", "-look", "1", "-depth", "0"]
+        app.launch()
+        XCTAssert(score.waitForExistence(timeout: 20)); wait(1)
+        // the simulator can lose the very first touch of a run: spend one on the empty foot of the panel
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.45, dy: 0.985)).tap()
+    }
+    func at(_ x: Double, _ y: Double) -> XCUICoordinate { score.coordinate(withNormalizedOffset: CGVector(dx: x, dy: y)) }
+    func drag(_ a: XCUICoordinate, _ b: XCUICoordinate) { a.press(forDuration: 0.02, thenDragTo: b, withVelocity: 700, thenHoldForDuration: 0.15) }
+    func wait(_ s: Double) { Thread.sleep(forTimeInterval: s) }
+    func shot(_ name: String) {
+        let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
+    }
+    /// From the whole piece to the page, at a place across it, and stopped there.
+    func open(_ x: Double) { at(x, 0.4).tap(); wait(2.4); if !app.buttons["Whole piece"].exists { shot("not-opened") }; XCTAssert(app.buttons["Whole piece"].exists, "a tap opens the page"); if playing { at(0.6, 0.4).tap() }; wait(0.6) }
+
+    func testTapPlaysAndStops() {
+        shot("whole")
+        XCTAssertFalse(playing)
+        at(0.4, 0.4).tap(); wait(3); XCTAssert(playing); shot("playing")
+        at(0.6, 0.4).tap(); wait(0.6); XCTAssertFalse(playing)
+        let b = bar; wait(1.5); XCTAssertEqual(bar, b, "it moves while stopped"); shot("stopped")
+        app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
+        app.buttons["Stop"].tap(); wait(0.5); XCTAssertFalse(playing)
+        app.buttons["Whole piece"].tap(); wait(1.8); XCTAssertFalse(app.buttons["Whole piece"].exists)
+    }
+    func testTapRightAfterLaunch() {
+        for _ in 0..<3 { app.terminate(); app.launch(); at(0.4, 0.4).tap(); wait(2.5); XCTAssert(playing, "the first tap is heard") }
+    }
+    func testAcrossMovesThroughTime() {
+        open(0.4); let b = bar
+        drag(at(0.8, 0.4), at(0.2, 0.42)); wait(1.5); let on = bar; XCTAssertGreaterThan(on, b)
+        drag(at(0.3, 0.4), at(0.9, 0.38)); wait(1.5); XCTAssertLessThan(bar, on)
+        // while it plays, it goes on playing from the new place
+        at(0.6, 0.4).tap(); wait(1); drag(at(0.8, 0.4), at(0.3, 0.4)); wait(2); XCTAssert(playing)
+    }
+    func testUpAndDownKeepsThePlace() {
+        open(0.62); let b = bar; shot("before-scroll")
+        drag(at(0.6, 0.55), at(0.62, 0.2)); wait(1.2); XCTAssertEqual(bar, b); shot("scrolled-down")
+        drag(at(0.6, 0.2), at(0.6, 0.6)); wait(1.2); XCTAssertEqual(bar, b); shot("scrolled-up")
+    }
+    func testPinch() {
+        open(0.5); let b = bar
+        score.pinch(withScale: 2.2, velocity: 2); wait(1); shot("pinched-in"); XCTAssert(app.buttons["Whole piece"].exists, "pinching in stays on the page"); XCTAssertLessThan(abs(bar - b), 3)
+        // XCTest closes its fingers from too small a distance to pinch back out: do that by hand
+    }
+    func testHoldALine() {
+        open(0.4); at(0.6, 0.4).press(forDuration: 2.5); wait(0.5); XCTAssertFalse(playing, "a hold is not a tap")
+        at(0.6, 0.4).tap(); wait(1); at(0.6, 0.4).press(forDuration: 2.5); wait(0.5); XCTAssert(playing); shot("after-hold")
+    }
+    func testSeatsNamesAndDetails() {
+        open(0.4)
+        let horns = app.buttons["Horns"]
+        if horns.exists {
+            horns.tap(); wait(0.8); XCTAssert(horns.isSelected); shot("horns-in-front"); horns.tap(); wait(0.6); XCTAssertFalse(horns.isSelected)
+        }
+        app.buttons["Playing now"].exists ? app.buttons["Playing now"].tap() : app.buttons["Now"].tap()
+        wait(2.2); shot("playing-now")
+        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Bars '")).firstMatch.tap(); wait(1.2); shot("details")
+        XCTAssert(app.buttons["Done"].exists); app.buttons["Ribbons"].firstMatch.tap(); wait(0.5); app.buttons["Done"].tap(); wait(1.5); shot("ribbons")
+    }
+    func testStopsAtTheEnd() {
+        open(0.5)
+        let strip = app.descendants(matching: .any)["Place in the piece"]
+        // it can be touched 7 points beyond its ends
+        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.005 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertEqual(bar, 116)
+        app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
+        XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
+        app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
+    }
+    func testLandscape() {
+        XCUIDevice.shared.orientation = .landscapeLeft; wait(1.5); shot("landscape-whole")
+        at(0.62, 0.4).tap(); wait(3.5); shot("landscape-playing")
+        XCUIDevice.shared.orientation = .portrait; wait(1.5); XCTAssert(playing); shot("back-to-portrait")
+    }
+}

@@ -33,6 +33,8 @@ final class Stage {
     var glowUntil = 0.0
     /// The bar at the top (clock and battery) and the panel below, which the music keeps clear of.
     var safeTop = 0.0, foot = 202.0
+    /// The camera cut-out beside a phone held sideways.
+    var side = 0.0
 
     private(set) var W = 0.0, H = 0.0
     private(set) var rows: [Row]
@@ -60,7 +62,7 @@ final class Stage {
     private var inset: Double { foot + 56 }
     private var bottom: Double { H - inset }
     private var fixed: Bool { every && !wide }
-    var least: Double { (W - 16) / (score.end - left) * unit }
+    var least: Double { (W - 16 - 2 * side) / (score.end - left) * unit }
     var most: Double { min(46, W / 9) }
     private var small: Double { phone ? 1.45 : 1.7 }
     private var readable: Double { phone ? 7.4 : 9 }
@@ -89,7 +91,9 @@ final class Stage {
         let bars = fixed || passage.isEmpty ? 0..<score.bars.count : passage, key = [p, k, bars.lowerBound, bars.upperBound]
         if let g = gaps[key] { return g }
         let v = bars.map { (p < 0 ? 0 : score.lines[p].marksDown[$0]) + (k < 0 ? 0 : score.lines[k].marksUp[$0]) }.sorted()
-        let g = max(Double(v[Int(0.965 * Double(v.count - 1))]) / 2 + 0.8, 3.4)
+        // the notes themselves never give way
+        let notes = bars.map { (p < 0 ? 0 : score.lines[p].notesDown[$0]) + (k < 0 ? 0 : score.lines[k].notesUp[$0]) }.max() ?? 0
+        let g = max(Double(v[Int(0.965 * Double(v.count - 1))]) / 2 + 0.8, Double(notes) / 2 + 0.4, 3.4)
         gaps[key] = g; return g
     }
     /// Is there room for a mark of line k at this height? Words give way first, to a neighbour's notes or marks; loudness only to a neighbour's notes.
@@ -139,7 +143,7 @@ final class Stage {
     private func column(_ p: Painter?) -> Double {
         guard W > 700 else { return 0 }
         if names == 0, let p { names = (score.lines.map { p.width($0.name, .sans, 14) }.max() ?? 0) + 20 }
-        return names
+        return names + side
     }
     private weak var painter: Painter?
     private func headWidth(_ n: Double) -> Double {
@@ -150,8 +154,8 @@ final class Stage {
     private func ux(_ t: Double, _ a: Double) -> Double { lerp(left + t / score.total * (score.end - left), score.x(t), a) }
     func settleView() {
         let sp = cam.sp, k = sp / unit, a = spread, room = anchor * a
-        let n = look == .ribbons ? 0 : a * step(sp, 2.9, 3.4), pl = lerp(8, headWidth(n) + 10, a), u = ux(cam.t, a)
-        let ox = clamp2(cam.sx - u * k, W - 8 - score.end * k - room, pl - left * k + room); cam.sx = ox + u * k
+        let n = look == .ribbons ? 0 : a * step(sp, 2.9, 3.4), pl = lerp(8 + side, headWidth(n) + 10, a), u = ux(cam.t, a)
+        let ox = clamp2(cam.sx - u * k, W - 8 - lerp(side, 0, a) - score.end * k - room, pl - left * k + room); cam.sx = ox + u * k
         let h = rowsH * sp, L = bottom
         var oy = cam.sy - cam.ry * sp
         oy = h <= L - head ? head + (L - head - h) / 2 : clamp(oy, L - h, head)
@@ -446,7 +450,7 @@ final class Stage {
                     case "treble8": ("E052", 3, 0)
                     default: ("E050", 3, 0)
                     }
-                    if let g = score.glyph(sign) { p.glyph(g, gut + sp * 0.5, y + at * sp, sp, .ink) }
+                    if let g = score.glyph(sign) { p.glyph(g, max(gut + sp * 0.5, 5), y + at * sp, sp, .ink) }
                     let f = score.key(l, bar: bar)
                     if f != 0, let g = score.glyph(f < 0 ? "E260" : "E262") {
                         for j in 0..<min(7, abs(f)) {
@@ -458,13 +462,13 @@ final class Stage {
                 // names have a column of their own where there is room, and stand above the staff where there is not
                 p.alpha = o * r.show * max(0.45, s.o)
                 let ny = gut > 0 ? y + 2 * sp + 5 : lerp(y + 2 * sp + 4, y - max(5, sp * 1.1), n)
-                p.rect(0, y, 3, 4 * sp, colour[s.i])
+                p.rect(side, y, 3, 4 * sp, colour[s.i])
                 if ny - lastY < 11 { continue }
-                lastY = ny; p.text(l.name, .sans, n > 0.5 || sp > 5 ? 14 : 11, 8, ny.rounded(), colour[s.i], halo: true)
+                lastY = ny; p.text(l.name, .sans, n > 0.5 || sp > 5 ? 14 : 11, side + 8, ny.rounded(), colour[s.i], halo: true)
             }
         }
         // the ruler: tempo words and bar numbers
-        p.alpha = 0.94 * a; if a > 0.05 { p.rect(0, 0, W, ruler, .paper) }
+        p.alpha = a; if a > 0.05 { p.rect(0, 0, W, ruler, .paper) }
         let base = safeTop + 17, w = barX(b0 + 1) - barX(b0), avg = (barX(min(score.bars.count, b1 + 1)) - barX(b0)) / Double(b1 + 1 - b0)
         let by = [1, 2, 5, 10, 20].first { Double($0) * min(w > 0 ? avg : 1e9, avg) > 38 } ?? 20
         var said: [(Double, Double)] = []
@@ -485,10 +489,12 @@ final class Stage {
             p.text("\(no)", .sans, 12, x, base, .quiet)
         }
         if a < 0.75 {
-            p.alpha = 1 - a / 0.75; var ends: [Double] = []; let size = phone ? 12.0 : 14.0
-            for s in score.places {
-                let x = barX(s.bar - 1), j = ends.firstIndex { $0 <= x - 6 } ?? ends.count, e = x + 5 + p.width(s.name, .sans, size)
-                if j < ends.count { ends[j] = e } else { ends.append(e) }
+            p.alpha = 1 - a / 0.75; let size = phone ? 12.0 : 14.0
+            // from the right: a name that would touch later ones stands above them, so no upright runs through a name
+            var placed: [(x: Double, j: Int)] = []
+            for s in score.places.reversed() {
+                let x = barX(s.bar - 1), e = x + 11 + p.width(s.name, .sans, size), j = placed.filter { $0.x < e }.map { $0.j + 1 }.max() ?? 0
+                placed.append((x, j))
                 let y = bottom - 8 - Double(j) * 18
                 p.rect(x, y - 12, 1.5, 14 + Double(j) * 18, .ink); p.text(s.name, .sans, size, x + 5, y, .ink)
             }

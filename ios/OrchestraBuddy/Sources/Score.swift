@@ -73,7 +73,8 @@ final class Score {
         let clefs: [(bar: Int, beat: Double, name: String)]
         let shift: Int?
         /// How far the engraving reaches above and below the staff in each bar, in half staff spaces: notes alone, and with words and loudness marks.
-        let notesUp, marksUp, notesDown, marksDown: [Int]
+        fileprivate(set) var notesUp: [Int]
+        let marksUp, notesDown, marksDown: [Int]
         var heads: [Head] = []
         var notes: [Note] = []
         var longest = 0.0
@@ -142,6 +143,10 @@ final class Score {
                 let to = place[Int(n[6])]
                 line.notes[place[i]].next = to
                 if to >= 0 { line.notes[to].joined = true }
+            }
+            // fermatas (E4C0) and trills (E566) stand taller than the reach counts them
+            for m in line.marks where ["E4C0", "E566"].contains(glyphs[m.glyph].name) && m.y < 80 {
+                let b = max(0, seek(bars, m.x + 0.5) { $0.x } - 1); line.notesUp[b] = max(line.notesUp[b], Int(((60 - m.y) / 20).rounded(.up)))
             }
             line.longest = line.notes.map(\.len).max() ?? 0
         }

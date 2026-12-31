@@ -6,18 +6,18 @@ struct ContentView: View {
 
     var body: some View {
         GeometryReader { g in
-            let top = g.safeAreaInsets.top, under = g.safeAreaInsets.bottom, w = g.size.width, h = g.size.height + top + under
+            let top = g.safeAreaInsets.top, under = g.safeAreaInsets.bottom, side = max(g.safeAreaInsets.leading, g.safeAreaInsets.trailing), w = g.size.width, h = g.size.height + top + under
             let low = h < 500, phone = min(w, h) <= 500 || w <= 760, foot = (low ? 84 : 202) + under
             ZStack(alignment: .topLeading) {
-                ScoreView(player: player, top: top, foot: foot)
-                Tools(player: player, phone: phone).padding(.horizontal, 14).padding(.top, top + 34)
+                ScoreView(player: player, top: top, foot: foot, side: side)
+                Tools(player: player, phone: phone).padding(.horizontal, 14 + side).padding(.top, top + 34)
                 Away(player: player, lines: player.above, up: true, phone: phone)
-                    .frame(maxWidth: .infinity, alignment: .trailing).padding(.trailing, 14).padding(.top, top + 88)
+                    .frame(maxWidth: .infinity, alignment: .trailing).padding(.trailing, 14 + side).padding(.top, top + 88)
                 VStack(spacing: 0) {
                     Spacer(minLength: 0)
-                    Away(player: player, lines: player.below, up: false, phone: phone).frame(maxWidth: .infinity, alignment: .trailing).padding(14)
-                    if !player.wide { Strip(player: player).frame(height: 30).padding(.horizontal, phone ? 14 : 32).transition(.opacity) }
-                    Foot(player: player, details: $details, seats: !phone, low: low).padding(.bottom, under).frame(height: foot).background(Color.paper)
+                    Away(player: player, lines: player.below, up: false, phone: phone).frame(maxWidth: .infinity, alignment: .trailing).padding(14).padding(.trailing, side)
+                    if !player.wide { Strip(player: player).frame(height: 30).padding(.horizontal, (phone ? 14 : 32) + side).transition(.opacity) }
+                    Foot(player: player, details: $details, seats: !phone, low: low).padding(.horizontal, side).padding(.bottom, under).frame(height: foot).background(Color.paper)
                 }
                 Knob(player: player).position(x: player.knobX, y: h - foot - 15)
                 Hint(player: player).frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom).padding(.bottom, foot + 66)
@@ -208,7 +208,7 @@ private struct Details: View {
                     }
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
                     if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
-                    row("Players") { Seats(player: player).frame(maxWidth: 430) }
+                    row("Players", slides: false) { Seats(player: player).frame(maxWidth: 430) }
                     Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 18, verticalSpacing: 8) {
                         help("Tap", "Play or stop")
                         help("Drag left or right", "Move through the music")
@@ -229,8 +229,8 @@ private struct Details: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
         }.presentationDetents([.medium, .large]).presentationBackgroundInteraction(.enabled(upThrough: .medium)).preferredColorScheme(.light)
     }
-    private func row(_ title: String, @ViewBuilder _ content: () -> some View) -> some View {
-        VStack(alignment: .leading, spacing: 8) { Text(title).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.dim); ScrollView(.horizontal, showsIndicators: false) { content() } }
+    private func row(_ title: String, slides: Bool = true, @ViewBuilder _ content: () -> some View) -> some View {
+        VStack(alignment: .leading, spacing: 8) { Text(title).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.dim); if slides { ScrollView(.horizontal, showsIndicators: false) { content() } } else { content() } }
     }
     private func help(_ a: String, _ b: String) -> some View { GridRow { Text(a).fontWeight(.semibold); Text(b) } }
 }
