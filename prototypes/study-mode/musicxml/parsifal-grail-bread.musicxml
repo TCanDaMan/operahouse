@@ -485,6 +485,12 @@
           <wedge type="crescendo"/>
         </direction-type>
       </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1344</offset>
+      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -495,6 +501,9 @@
         <voice>1</voice>
         <type>half</type>
         <dot/>
+        <notations>
+          <slur type="start" number="1"/>
+        </notations>
         <lyric number="1">
           <syllabic>begin</syllabic>
           <text>Lie</text>
@@ -508,6 +517,9 @@
         <duration>480</duration>
         <voice>1</voice>
         <type>quarter</type>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
         <lyric number="1">
           <syllabic>middle</syllabic>
           <text>bes</text>
@@ -515,11 +527,6 @@
       </note>
     </measure>
     <measure number="64">
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -803,11 +810,23 @@
       </attributes>
       <direction placement="above">
         <direction-type>
+          <words font-style="italic">(Holzbl.)</words>
+        </direction-type>
+        <staff>1</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
           <dynamics>
             <pp/>
           </dynamics>
         </direction-type>
         <staff>1</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words font-style="italic">(Fag.)</words>
+        </direction-type>
+        <staff>2</staff>
       </direction>
       <note>
         <pitch>
@@ -826,6 +845,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="actual"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -1444,6 +1464,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="actual"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -1505,6 +1526,9 @@
         <voice>6</voice>
         <type>half</type>
         <staff>2</staff>
+        <notations>
+          <slur type="start" number="2"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1536,6 +1560,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -2065,6 +2090,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -2140,6 +2166,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -2670,6 +2697,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -2747,6 +2775,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -3354,6 +3383,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -3427,6 +3457,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="3"/>
         </notations>
       </note>
       <note>
@@ -3513,6 +3544,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="3"/>
         </notations>
       </note>
       <forward>
@@ -3553,6 +3585,9 @@
         <voice>6</voice>
         <type>quarter</type>
         <staff>2</staff>
+        <notations>
+          <slur type="stop" number="2"/>
+        </notations>
       </note>
     </measure>
     <measure number="58">
@@ -3580,6 +3615,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -4017,6 +4053,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -4062,6 +4099,9 @@
         <voice>6</voice>
         <type>half</type>
         <staff>2</staff>
+        <notations>
+          <slur type="start" number="2"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -4093,6 +4133,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -4727,6 +4768,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -4802,6 +4844,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -5333,6 +5376,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -5409,6 +5453,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -5939,6 +5984,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -5992,6 +6038,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="3"/>
         </notations>
       </note>
       <note>
@@ -6178,6 +6225,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="3"/>
         </notations>
       </note>
       <backup>
@@ -6202,6 +6250,9 @@
         <voice>6</voice>
         <type>half</type>
         <staff>2</staff>
+        <notations>
+          <slur type="stop" number="2"/>
+        </notations>
       </note>
     </measure>
     <measure number="62">
@@ -6221,6 +6272,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -6743,6 +6795,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -6789,6 +6842,9 @@
         <voice>6</voice>
         <type>half</type>
         <staff>2</staff>
+        <notations>
+          <slur type="start" number="2"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -6819,6 +6875,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -7516,6 +7573,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -7604,14 +7662,6 @@
     <measure number="64">
       <direction placement="above">
         <direction-type>
-          <dynamics>
-            <pp/>
-          </dynamics>
-        </direction-type>
-        <staff>2</staff>
-      </direction>
-      <direction placement="above">
-        <direction-type>
           <wedge type="crescendo"/>
         </direction-type>
         <staff>1</staff>
@@ -7622,6 +7672,34 @@
         </direction-type>
         <offset>1872</offset>
         <staff>1</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words font-style="italic">(Hrn.)</words>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <pp/>
+          </dynamics>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+        <offset>144</offset>
+        <staff>2</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1728</offset>
+        <staff>2</staff>
       </direction>
       <note>
         <pitch>
@@ -7639,6 +7717,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -7783,6 +7862,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="3"/>
         </notations>
       </note>
       <note>
@@ -8119,6 +8199,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -8164,6 +8245,9 @@
         <voice>2</voice>
         <type>quarter</type>
         <staff>1</staff>
+        <notations>
+          <slur type="start" number="3"/>
+        </notations>
       </note>
       <forward>
         <duration>1440</duration>
@@ -8189,6 +8273,9 @@
         <type>quarter</type>
         <accidental>sharp</accidental>
         <staff>2</staff>
+        <notations>
+          <slur type="start" number="4"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8211,6 +8298,9 @@
         <voice>5</voice>
         <type>quarter</type>
         <staff>2</staff>
+        <notations>
+          <slur type="stop" number="4"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -8258,17 +8348,30 @@
       </direction>
       <direction placement="above">
         <direction-type>
-          <words font-style="italic" font-weight="normal">(zart.)</words>
+          <wedge type="stop"/>
         </direction-type>
-        <offset>480</offset>
+        <offset>1872</offset>
+        <staff>1</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
         <staff>2</staff>
       </direction>
       <direction placement="above">
         <direction-type>
           <wedge type="stop"/>
         </direction-type>
-        <offset>1680</offset>
-        <staff>1</staff>
+        <offset>1776</offset>
+        <staff>2</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words font-style="italic">(zart.)</words>
+        </direction-type>
+        <offset>240</offset>
+        <staff>2</staff>
       </direction>
       <note>
         <pitch>
@@ -8286,6 +8389,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -8741,6 +8845,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -8770,6 +8875,9 @@
         <voice>5</voice>
         <type>quarter</type>
         <staff>2</staff>
+        <notations>
+          <slur type="start" number="3"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -8830,6 +8938,7 @@
         <staff>2</staff>
         <notations>
           <tied type="start"/>
+          <slur type="stop" number="3"/>
         </notations>
       </note>
       <backup>
@@ -8884,6 +8993,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -9251,6 +9361,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -9284,6 +9395,7 @@
         <staff>2</staff>
         <notations>
           <tied type="stop"/>
+          <slur type="start" number="3"/>
         </notations>
       </note>
       <note>
@@ -9307,6 +9419,9 @@
         <voice>5</voice>
         <type>quarter</type>
         <staff>2</staff>
+        <notations>
+          <slur type="stop" number="3"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -9359,6 +9474,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -9816,6 +9932,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -9876,6 +9993,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -10945,6 +11063,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>
@@ -10976,6 +11095,9 @@
         <voice>6</voice>
         <type>whole</type>
         <staff>2</staff>
+        <notations>
+          <slur type="stop" number="2"/>
+        </notations>
       </note>
     </measure>
     <measure number="70">
@@ -10993,6 +11115,20 @@
         <offset>1872</offset>
         <staff>1</staff>
       </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+        <offset>480</offset>
+        <staff>2</staff>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1680</offset>
+        <staff>2</staff>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -11009,6 +11145,7 @@
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" number="1" bracket="no" show-number="none"/>
+          <slur type="start" number="1"/>
         </notations>
       </note>
       <note>
@@ -11546,6 +11683,7 @@
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" number="1" bracket="no" show-number="none"/>
+          <slur type="stop" number="1"/>
         </notations>
       </note>
       <note>

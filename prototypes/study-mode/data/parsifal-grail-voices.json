@@ -1522,6 +1522,3650 @@
    "text": "Langsam."
   }
  ],
+ "marks": [
+  {
+   "bar": 7,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 7 47/12"
+  },
+  {
+   "bar": 8,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 8 3.9"
+  },
+  {
+   "bar": 9,
+   "beat": 1.0,
+   "on": "M1",
+   "text": "p"
+  },
+  {
+   "bar": 9,
+   "beat": 1.0,
+   "on": "M1",
+   "text": "slur 9 7/2"
+  },
+  {
+   "bar": 9,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 10,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "slur 10 3/4"
+  },
+  {
+   "bar": 10,
+   "beat": 2.0,
+   "on": "M1",
+   "text": "slur 11 0"
+  },
+  {
+   "bar": 10,
+   "beat": 2.0,
+   "on": "B1",
+   "text": "slur 12 0"
+  },
+  {
+   "bar": 11,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "f"
+  },
+  {
+   "bar": 11,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "slur 11 2"
+  },
+  {
+   "bar": 12,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "p"
+  },
+  {
+   "bar": 12,
+   "beat": 0.0,
+   "on": "B1",
+   "text": "slur 13 2"
+  },
+  {
+   "bar": 12,
+   "beat": 1.25,
+   "on": "M1",
+   "text": "<"
+  },
+  {
+   "bar": 12,
+   "beat": 2.0,
+   "on": "M1",
+   "text": "!"
+  },
+  {
+   "bar": 12,
+   "beat": 2.2,
+   "on": "M1",
+   "text": ">"
+  },
+  {
+   "bar": 12,
+   "beat": 3.7,
+   "on": "M1",
+   "text": "!"
+  },
+  {
+   "bar": 13,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "slur 13 7/2"
+  },
+  {
+   "bar": 13,
+   "beat": 2.0,
+   "on": "M1",
+   "text": "p"
+  },
+  {
+   "bar": 14,
+   "beat": 0.1,
+   "on": "A1",
+   "text": "slur 14 47/12"
+  },
+  {
+   "bar": 14,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 14,
+   "beat": 1.0,
+   "on": "A1",
+   "text": "accent"
+  },
+  {
+   "bar": 14,
+   "beat": 2.0,
+   "on": "A1",
+   "text": "accent"
+  },
+  {
+   "bar": 14,
+   "beat": 3.0,
+   "on": "A1",
+   "text": "accent"
+  },
+  {
+   "bar": 15,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 16 23/6"
+  },
+  {
+   "bar": 17,
+   "beat": 0.0,
+   "on": "L1",
+   "text": "slur 17 3/2"
+  },
+  {
+   "bar": 17,
+   "beat": 2.0,
+   "on": "L1",
+   "text": "slur 17 7/2"
+  },
+  {
+   "bar": 17,
+   "beat": 0.0,
+   "on": "R1",
+   "text": "slur 18 7/4"
+  },
+  {
+   "bar": 18,
+   "beat": 0.0,
+   "on": "L1",
+   "text": "slur 19 0"
+  },
+  {
+   "bar": 19,
+   "beat": 1.0,
+   "on": "U",
+   "text": "ppp"
+  },
+  {
+   "bar": 19,
+   "beat": 3.0,
+   "on": "R1",
+   "text": "fermata"
+  },
+  {
+   "bar": 19,
+   "beat": 3.0,
+   "on": "L1",
+   "text": "fermata"
+  },
+  {
+   "bar": 1,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 1,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 1,
+   "beat": 0.5,
+   "on": "alto",
+   "text": "<"
+  },
+  {
+   "bar": 1,
+   "beat": 0.5,
+   "on": "ten1",
+   "text": "<"
+  },
+  {
+   "bar": 2,
+   "beat": 3.9,
+   "on": "alto",
+   "text": "!"
+  },
+  {
+   "bar": 2,
+   "beat": 3.8,
+   "on": "ten1",
+   "text": "!"
+  },
+  {
+   "bar": 3,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 3,
+   "beat": 0.0,
+   "on": "alto",
+   "text": ">"
+  },
+  {
+   "bar": 3,
+   "beat": 0.0,
+   "on": "ten1",
+   "text": ">"
+  },
+  {
+   "bar": 4,
+   "beat": 1.8,
+   "on": "alto",
+   "text": "!"
+  },
+  {
+   "bar": 4,
+   "beat": 1.8,
+   "on": "ten1",
+   "text": "!"
+  },
+  {
+   "bar": 4,
+   "beat": 2.0,
+   "on": "alto",
+   "text": "p"
+  },
+  {
+   "bar": 4,
+   "beat": 2.0,
+   "on": "alto",
+   "text": "slur 5 1/2"
+  },
+  {
+   "bar": 4,
+   "beat": 2.0,
+   "on": "ten1",
+   "text": "p"
+  },
+  {
+   "bar": 4,
+   "beat": 2.0,
+   "on": "ten1",
+   "text": "slur 5 1/2"
+  },
+  {
+   "bar": 5,
+   "beat": 2.0,
+   "on": "alto",
+   "text": "slur 5 7/2"
+  },
+  {
+   "bar": 5,
+   "beat": 2.0,
+   "on": "ten1",
+   "text": "slur 5 7/2"
+  },
+  {
+   "bar": 5,
+   "beat": 0.0,
+   "on": "L1",
+   "text": "slur 5 2"
+  },
+  {
+   "bar": 5,
+   "beat": 2.0,
+   "on": "R1",
+   "text": "slur 5 3"
+  },
+  {
+   "bar": 6,
+   "beat": 2.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 20,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 20,
+   "beat": 0.5,
+   "on": "boyS",
+   "text": "p"
+  },
+  {
+   "bar": 20,
+   "beat": 0.5,
+   "on": "boyA",
+   "text": "p"
+  },
+  {
+   "bar": 20,
+   "beat": 0.75,
+   "on": "boyS",
+   "text": "<"
+  },
+  {
+   "bar": 20,
+   "beat": 3.9,
+   "on": "boyS",
+   "text": "!"
+  },
+  {
+   "bar": 20,
+   "beat": 0.75,
+   "on": "boyA",
+   "text": "<"
+  },
+  {
+   "bar": 20,
+   "beat": 3.9,
+   "on": "boyA",
+   "text": "!"
+  },
+  {
+   "bar": 21,
+   "beat": 0.0,
+   "on": "boyS",
+   "text": "<"
+  },
+  {
+   "bar": 21,
+   "beat": 3.9,
+   "on": "boyS",
+   "text": "!"
+  },
+  {
+   "bar": 21,
+   "beat": 0.0,
+   "on": "boyA",
+   "text": "<"
+  },
+  {
+   "bar": 21,
+   "beat": 3.9,
+   "on": "boyA",
+   "text": "!"
+  },
+  {
+   "bar": 21,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 21,
+   "beat": 0.0,
+   "on": "R1",
+   "text": "slur 22 0"
+  },
+  {
+   "bar": 22,
+   "beat": 0.0,
+   "on": "boyS",
+   "text": "f"
+  },
+  {
+   "bar": 22,
+   "beat": 0.0,
+   "on": "boyA",
+   "text": "f"
+  },
+  {
+   "bar": 22,
+   "beat": 0.5,
+   "on": "boyS",
+   "text": ">"
+  },
+  {
+   "bar": 22,
+   "beat": 3.9,
+   "on": "boyS",
+   "text": "!"
+  },
+  {
+   "bar": 22,
+   "beat": 0.5,
+   "on": "boyA",
+   "text": ">"
+  },
+  {
+   "bar": 22,
+   "beat": 3.9,
+   "on": "boyA",
+   "text": "!"
+  },
+  {
+   "bar": 23,
+   "beat": 2.0,
+   "on": "boyS",
+   "text": "p"
+  },
+  {
+   "bar": 23,
+   "beat": 2.0,
+   "on": "boyA",
+   "text": "p"
+  },
+  {
+   "bar": 23,
+   "beat": 2.2,
+   "on": "boyS",
+   "text": "<"
+  },
+  {
+   "bar": 23,
+   "beat": 2.2,
+   "on": "boyA",
+   "text": "<"
+  },
+  {
+   "bar": 23,
+   "beat": 2.0,
+   "on": "boyS",
+   "text": "slur 24 5/2"
+  },
+  {
+   "bar": 23,
+   "beat": 2.0,
+   "on": "boyA",
+   "text": "slur 24 5/2"
+  },
+  {
+   "bar": 23,
+   "beat": 0.0,
+   "on": "R1",
+   "text": "slur 24 2"
+  },
+  {
+   "bar": 24,
+   "beat": 1.9,
+   "on": "boyS",
+   "text": "!"
+  },
+  {
+   "bar": 24,
+   "beat": 1.9,
+   "on": "boyA",
+   "text": "!"
+  },
+  {
+   "bar": 24,
+   "beat": 2.0,
+   "on": "boyS",
+   "text": ">"
+  },
+  {
+   "bar": 24,
+   "beat": 3.9,
+   "on": "boyS",
+   "text": "!"
+  },
+  {
+   "bar": 24,
+   "beat": 2.0,
+   "on": "boyA",
+   "text": ">"
+  },
+  {
+   "bar": 24,
+   "beat": 3.9,
+   "on": "boyA",
+   "text": "!"
+  },
+  {
+   "bar": 25,
+   "beat": 0.0,
+   "on": "boyS",
+   "text": "p"
+  },
+  {
+   "bar": 25,
+   "beat": 0.0,
+   "on": "boyA",
+   "text": "p"
+  },
+  {
+   "bar": 25,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 25,
+   "beat": 0.0,
+   "on": "L1",
+   "text": "slur 26 47/12"
+  },
+  {
+   "bar": 27,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 27 47/12"
+  },
+  {
+   "bar": 28,
+   "beat": 1.0,
+   "on": "M1",
+   "text": "p"
+  },
+  {
+   "bar": 28,
+   "beat": 2.0,
+   "on": "M1",
+   "text": "slur 28 7/2"
+  },
+  {
+   "bar": 29,
+   "beat": 0.8333,
+   "on": "A1",
+   "text": "slur 29 6/5"
+  },
+  {
+   "bar": 29,
+   "beat": 1.75,
+   "on": "A1",
+   "text": "slur 29 2"
+  },
+  {
+   "bar": 29,
+   "beat": 2.0833,
+   "on": "A1",
+   "text": "slur 29 9/4"
+  },
+  {
+   "bar": 29,
+   "beat": 2.3333,
+   "on": "A1",
+   "text": "slur 29 5/2"
+  },
+  {
+   "bar": 29,
+   "beat": 2.6,
+   "on": "A1",
+   "text": "slur 29 14/5"
+  },
+  {
+   "bar": 29,
+   "beat": 3.0833,
+   "on": "A1",
+   "text": "slur 29 13/4"
+  },
+  {
+   "bar": 29,
+   "beat": 3.3333,
+   "on": "A1",
+   "text": "slur 29 7/2"
+  },
+  {
+   "bar": 29,
+   "beat": 3.6,
+   "on": "A1",
+   "text": "slur 29 19/5"
+  },
+  {
+   "bar": 30,
+   "beat": 0.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 30,
+   "beat": 0.0,
+   "on": "M1",
+   "text": "slur 30 1"
+  },
+  {
+   "bar": 30,
+   "beat": 1.0,
+   "on": "M1",
+   "text": "slur 30 2"
+  },
+  {
+   "bar": 30,
+   "beat": 0.1,
+   "on": "A1",
+   "text": "slur 30 3/10"
+  },
+  {
+   "bar": 30,
+   "beat": 3.0,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 30,
+   "beat": 3.95,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 30,
+   "beat": 3.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 31,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "^"
+  },
+  {
+   "bar": 31,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "^"
+  },
+  {
+   "bar": 31,
+   "beat": 0.5,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 31,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 31,
+   "beat": 1.5,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 31,
+   "beat": 2.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 31,
+   "beat": 2.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 31,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "slur 31 7/2"
+  },
+  {
+   "bar": 31,
+   "beat": 2.0,
+   "on": "D1",
+   "text": "slur 31 3"
+  },
+  {
+   "bar": 32,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 32 7/2"
+  },
+  {
+   "bar": 32,
+   "beat": 0.6,
+   "on": "U",
+   "text": ">"
+  },
+  {
+   "bar": 32,
+   "beat": 1.5,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 32,
+   "beat": 0.2,
+   "on": "L",
+   "text": ">"
+  },
+  {
+   "bar": 32,
+   "beat": 1.9,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 32,
+   "beat": 2.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 32,
+   "beat": 2.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 32,
+   "beat": 2.5,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 32,
+   "beat": 3.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 32,
+   "beat": 3.5,
+   "on": "D1",
+   "text": "^"
+  },
+  {
+   "bar": 32,
+   "beat": 2.5,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 32,
+   "beat": 3.9,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 32,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "slur 33 0"
+  },
+  {
+   "bar": 33,
+   "beat": 0.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 33,
+   "beat": 0.0,
+   "on": "D1",
+   "text": "sf"
+  },
+  {
+   "bar": 33,
+   "beat": 0.0,
+   "on": "L",
+   "text": "sf"
+  },
+  {
+   "bar": 33,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 33 1"
+  },
+  {
+   "bar": 33,
+   "beat": 1.5,
+   "on": "D1",
+   "text": "^"
+  },
+  {
+   "bar": 33,
+   "beat": 2.5,
+   "on": "D1",
+   "text": "^"
+  },
+  {
+   "bar": 33,
+   "beat": 1.0,
+   "on": "L",
+   "text": ">"
+  },
+  {
+   "bar": 33,
+   "beat": 3.1,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 34,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 34,
+   "beat": 0.5,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 34,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 34,
+   "beat": 1.5,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 34,
+   "beat": 0.5,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 34,
+   "beat": 1.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 34,
+   "beat": 2.0,
+   "on": "U",
+   "text": "sf"
+  },
+  {
+   "bar": 34,
+   "beat": 3.0,
+   "on": "U",
+   "text": "più f"
+  },
+  {
+   "bar": 34,
+   "beat": 2.0,
+   "on": "I1",
+   "text": "slur 34 7/2"
+  },
+  {
+   "bar": 34,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 34,
+   "beat": 0.1,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 34,
+   "beat": 1.7,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 34,
+   "beat": 2.0,
+   "on": "L",
+   "text": "cresc."
+  },
+  {
+   "bar": 35,
+   "beat": 0.0,
+   "on": "L",
+   "text": "più f"
+  },
+  {
+   "bar": 35,
+   "beat": 0.5,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 35,
+   "beat": 0.5,
+   "on": "D1",
+   "text": "slur 35 5/6"
+  },
+  {
+   "bar": 35,
+   "beat": 1.0,
+   "on": "D1",
+   "text": "slur 35 3/2"
+  },
+  {
+   "bar": 35,
+   "beat": 1.5,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 35,
+   "beat": 2.5,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 35,
+   "beat": 2.5,
+   "on": "U1",
+   "text": "slur 35 3"
+  },
+  {
+   "bar": 35,
+   "beat": 3.5,
+   "on": "U1",
+   "text": "slur 35 63/16"
+  },
+  {
+   "bar": 36,
+   "beat": 0.0,
+   "on": "U",
+   "text": "dim."
+  },
+  {
+   "bar": 36,
+   "beat": 0.0,
+   "on": "L",
+   "text": "dim."
+  },
+  {
+   "bar": 36,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 36 7/4"
+  },
+  {
+   "bar": 36,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "slur 36 5/2"
+  },
+  {
+   "bar": 36,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "slur 36 11/3"
+  },
+  {
+   "bar": 36,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 36 3"
+  },
+  {
+   "bar": 37,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 37 11/3"
+  },
+  {
+   "bar": 37,
+   "beat": 1.0,
+   "on": "D1",
+   "text": "slur 37 5/3"
+  },
+  {
+   "bar": 37,
+   "beat": 2.0,
+   "on": "D1",
+   "text": "slur 37 3"
+  },
+  {
+   "bar": 37,
+   "beat": 3.0,
+   "on": "U",
+   "text": "più p"
+  },
+  {
+   "bar": 37,
+   "beat": 3.0,
+   "on": "S1",
+   "text": "slur 37 11/3"
+  },
+  {
+   "bar": 37,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 37 3"
+  },
+  {
+   "bar": 37,
+   "beat": 3.0,
+   "on": "L",
+   "text": "più p"
+  },
+  {
+   "bar": 38,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 38 15/4"
+  },
+  {
+   "bar": 38,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 38 3"
+  },
+  {
+   "bar": 39,
+   "beat": 0.0,
+   "on": "U",
+   "text": "(Vl.) pp"
+  },
+  {
+   "bar": 39,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 39,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 40 7/2"
+  },
+  {
+   "bar": 40,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 40 1"
+  },
+  {
+   "bar": 40,
+   "beat": 2.5,
+   "on": "S1",
+   "text": "slur 40 3"
+  },
+  {
+   "bar": 41,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 41 2"
+  },
+  {
+   "bar": 41,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 41,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 41 2"
+  },
+  {
+   "bar": 41,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 41,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 41 11/6"
+  },
+  {
+   "bar": 41,
+   "beat": 0.5,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 41,
+   "beat": 1.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 42,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 42 2"
+  },
+  {
+   "bar": 42,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 42,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 42 2"
+  },
+  {
+   "bar": 42,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 42,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 42 11/6"
+  },
+  {
+   "bar": 42,
+   "beat": 0.5,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 42,
+   "beat": 1.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 43,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 43 3"
+  },
+  {
+   "bar": 43,
+   "beat": 1.0,
+   "on": "U",
+   "text": "dim."
+  },
+  {
+   "bar": 44,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 44,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 44 2"
+  },
+  {
+   "bar": 44,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 44,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 44 2"
+  },
+  {
+   "bar": 44,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 44,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 44 11/6"
+  },
+  {
+   "bar": 44,
+   "beat": 0.5,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 44,
+   "beat": 1.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 45,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 45,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 45 7/2"
+  },
+  {
+   "bar": 45,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 45 11/6"
+  },
+  {
+   "bar": 45,
+   "beat": 2.0,
+   "on": "U",
+   "text": "più p"
+  },
+  {
+   "bar": 45,
+   "beat": 2.0,
+   "on": "S1",
+   "text": "slur 45 3"
+  },
+  {
+   "bar": 46,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 46,
+   "beat": 1.0,
+   "on": "L",
+   "text": "p (etwas markirt.) (Bässe.)"
+  },
+  {
+   "bar": 48,
+   "beat": 0.0,
+   "on": "U",
+   "text": "immer möglichst piano"
+  },
+  {
+   "bar": 49,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 49 47/12"
+  },
+  {
+   "bar": 50,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 50 31/8"
+  },
+  {
+   "bar": 51,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 51 31/8"
+  },
+  {
+   "bar": 52,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 52 31/8"
+  },
+  {
+   "bar": 52,
+   "beat": 0.0,
+   "on": "U",
+   "text": "più p"
+  },
+  {
+   "bar": 53,
+   "beat": 0.0,
+   "on": "A1",
+   "text": "slur 53 31/8"
+  },
+  {
+   "bar": 53,
+   "beat": 1.0,
+   "on": "L",
+   "text": "più p"
+  },
+  {
+   "bar": 54,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 54 11/3"
+  },
+  {
+   "bar": 54,
+   "beat": 0.0,
+   "on": "U",
+   "text": "(Holzbl.) pp"
+  },
+  {
+   "bar": 54,
+   "beat": 0.0,
+   "on": "L",
+   "text": "(Fag.)"
+  },
+  {
+   "bar": 54,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 57 3"
+  },
+  {
+   "bar": 54,
+   "beat": 2.5,
+   "on": "boyU",
+   "text": "slur 54 7/2"
+  },
+  {
+   "bar": 55,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 55 11/3"
+  },
+  {
+   "bar": 56,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 56 11/3"
+  },
+  {
+   "bar": 56,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "slur 56 3"
+  },
+  {
+   "bar": 57,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 57 11/3"
+  },
+  {
+   "bar": 57,
+   "beat": 1.0,
+   "on": "S1",
+   "text": "slur 57 8/3"
+  },
+  {
+   "bar": 58,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 58 11/3"
+  },
+  {
+   "bar": 58,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 58,
+   "beat": 1.0,
+   "on": "boyU",
+   "text": "slur 58 5/2"
+  },
+  {
+   "bar": 58,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 61 2"
+  },
+  {
+   "bar": 59,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 59 11/3"
+  },
+  {
+   "bar": 60,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 60 11/3"
+  },
+  {
+   "bar": 60,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "slur 60 3"
+  },
+  {
+   "bar": 61,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 61 11/3"
+  },
+  {
+   "bar": 61,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 61 11/3"
+  },
+  {
+   "bar": 62,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 62 11/3"
+  },
+  {
+   "bar": 62,
+   "beat": 2.5,
+   "on": "boyU",
+   "text": "slur 62 7/2"
+  },
+  {
+   "bar": 62,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 69 0"
+  },
+  {
+   "bar": 63,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 63 11/3"
+  },
+  {
+   "bar": 63,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "slur 63 3"
+  },
+  {
+   "bar": 63,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "<"
+  },
+  {
+   "bar": 63,
+   "beat": 2.8,
+   "on": "boyU",
+   "text": "!"
+  },
+  {
+   "bar": 64,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 64 11/3"
+  },
+  {
+   "bar": 64,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "accent"
+  },
+  {
+   "bar": 64,
+   "beat": 0.0,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 64,
+   "beat": 3.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 64,
+   "beat": 0.0,
+   "on": "D1",
+   "text": "slur 64 1"
+  },
+  {
+   "bar": 64,
+   "beat": 0.0,
+   "on": "L",
+   "text": "(Hrn.) pp"
+  },
+  {
+   "bar": 64,
+   "beat": 1.0,
+   "on": "S1",
+   "text": "slur 64 3"
+  },
+  {
+   "bar": 64,
+   "beat": 0.3,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 64,
+   "beat": 3.6,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 65,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 65 11/3"
+  },
+  {
+   "bar": 65,
+   "beat": 0.0,
+   "on": "U",
+   "text": ">"
+  },
+  {
+   "bar": 65,
+   "beat": 3.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 65,
+   "beat": 0.0,
+   "on": "L",
+   "text": ">"
+  },
+  {
+   "bar": 65,
+   "beat": 3.7,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 65,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 65 3"
+  },
+  {
+   "bar": 65,
+   "beat": 0.5,
+   "on": "L",
+   "text": "(zart.)"
+  },
+  {
+   "bar": 66,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 66 11/3"
+  },
+  {
+   "bar": 66,
+   "beat": 0.0,
+   "on": "U",
+   "text": "pp"
+  },
+  {
+   "bar": 66,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 66 3"
+  },
+  {
+   "bar": 67,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 67 11/3"
+  },
+  {
+   "bar": 67,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 68,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 69 11/3"
+  },
+  {
+   "bar": 69,
+   "beat": 0.0,
+   "on": "boyU",
+   "text": "slur 69 1"
+  },
+  {
+   "bar": 70,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 70 11/3"
+  },
+  {
+   "bar": 70,
+   "beat": 1.0,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 70,
+   "beat": 3.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 70,
+   "beat": 1.0,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 70,
+   "beat": 3.5,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 71,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 71 11/3"
+  },
+  {
+   "bar": 71,
+   "beat": 0.0,
+   "on": "U",
+   "text": "(Vl.) pp"
+  },
+  {
+   "bar": 71,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 71,
+   "beat": 2.5,
+   "on": "youth",
+   "text": "slur 71 7/2"
+  },
+  {
+   "bar": 71,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 74 3"
+  },
+  {
+   "bar": 72,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 73 11/3"
+  },
+  {
+   "bar": 73,
+   "beat": 0.0,
+   "on": "youth",
+   "text": "slur 73 3"
+  },
+  {
+   "bar": 74,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 74 11/3"
+  },
+  {
+   "bar": 74,
+   "beat": 0.7,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 74,
+   "beat": 3.0,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 75,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 75 11/3"
+  },
+  {
+   "bar": 75,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 75,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 75,
+   "beat": 1.0,
+   "on": "youth",
+   "text": "slur 75 5/2"
+  },
+  {
+   "bar": 75,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 78 2"
+  },
+  {
+   "bar": 76,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 76 11/3"
+  },
+  {
+   "bar": 77,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 77 11/3"
+  },
+  {
+   "bar": 77,
+   "beat": 0.0,
+   "on": "youth",
+   "text": "slur 77 3"
+  },
+  {
+   "bar": 78,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 78 11/3"
+  },
+  {
+   "bar": 78,
+   "beat": 1.0,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 78,
+   "beat": 3.7,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 78,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 78 11/3"
+  },
+  {
+   "bar": 78,
+   "beat": 2.0,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 78,
+   "beat": 3.9,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 79,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 79 11/3"
+  },
+  {
+   "bar": 79,
+   "beat": 0.0,
+   "on": "U",
+   "text": ">"
+  },
+  {
+   "bar": 79,
+   "beat": 3.9,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 79,
+   "beat": 0.0,
+   "on": "L",
+   "text": ">"
+  },
+  {
+   "bar": 79,
+   "beat": 3.9,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 79,
+   "beat": 2.5,
+   "on": "youth",
+   "text": "slur 79 7/2"
+  },
+  {
+   "bar": 79,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 81 3"
+  },
+  {
+   "bar": 80,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 80 11/3"
+  },
+  {
+   "bar": 80,
+   "beat": 0.0,
+   "on": "youth",
+   "text": "<"
+  },
+  {
+   "bar": 80,
+   "beat": 2.9,
+   "on": "youth",
+   "text": "!"
+  },
+  {
+   "bar": 80,
+   "beat": 2.0,
+   "on": "U",
+   "text": "<"
+  },
+  {
+   "bar": 80,
+   "beat": 1.3,
+   "on": "L",
+   "text": "<"
+  },
+  {
+   "bar": 81,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 81 11/3"
+  },
+  {
+   "bar": 81,
+   "beat": 2.8,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 81,
+   "beat": 2.5,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 81,
+   "beat": 3.0,
+   "on": "U",
+   "text": "dim."
+  },
+  {
+   "bar": 81,
+   "beat": 3.0,
+   "on": "L",
+   "text": "dim."
+  },
+  {
+   "bar": 82,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 82 11/3"
+  },
+  {
+   "bar": 82,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 82,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 82,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 85 2"
+  },
+  {
+   "bar": 83,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 83 11/3"
+  },
+  {
+   "bar": 83,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 84,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 85 11/3"
+  },
+  {
+   "bar": 86,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 86 11/3"
+  },
+  {
+   "bar": 86,
+   "beat": 0.0,
+   "on": "U",
+   "text": "più p"
+  },
+  {
+   "bar": 86,
+   "beat": 0.0,
+   "on": "L",
+   "text": "più p"
+  },
+  {
+   "bar": 86,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 86 2"
+  },
+  {
+   "bar": 86,
+   "beat": 0.0,
+   "on": "youth",
+   "text": "slur 86 5/2"
+  },
+  {
+   "bar": 87,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 87 11/3"
+  },
+  {
+   "bar": 87,
+   "beat": 1.0,
+   "on": "U",
+   "text": "cresc."
+  },
+  {
+   "bar": 87,
+   "beat": 1.0,
+   "on": "L",
+   "text": "(Bässe.) cresc."
+  },
+  {
+   "bar": 87,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 87,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 87,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 87,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 88,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 88,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 88,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 88,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 88,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "tr"
+  },
+  {
+   "bar": 88,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Tromp.) f"
+  },
+  {
+   "bar": 88,
+   "beat": 3.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 88,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "^"
+  },
+  {
+   "bar": 89,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 89,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Hr.) p"
+  },
+  {
+   "bar": 89,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 89,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 89,
+   "beat": 1.0,
+   "on": "L",
+   "text": "(Bässe.) p"
+  },
+  {
+   "bar": 89,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 89,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 89,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 90,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 90,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Pos.) p"
+  },
+  {
+   "bar": 90,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 90,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 90,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 90,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 90,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 90,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 91,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 91,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 91 2"
+  },
+  {
+   "bar": 91,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 91 2"
+  },
+  {
+   "bar": 92,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 92,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 92,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 92,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 92,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 92,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 92,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 92 1"
+  },
+  {
+   "bar": 92,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 92 1"
+  },
+  {
+   "bar": 93,
+   "beat": 3.0,
+   "on": "U",
+   "text": "crescendo"
+  },
+  {
+   "bar": 93,
+   "beat": 3.0,
+   "on": "L",
+   "text": "poco cresc."
+  },
+  {
+   "bar": 93,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 93,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 93,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 93,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 93,
+   "beat": 2.5,
+   "on": "rit1T",
+   "text": "slur 93 7/2"
+  },
+  {
+   "bar": 93,
+   "beat": 2.5,
+   "on": "rit1B",
+   "text": "slur 93 7/2"
+  },
+  {
+   "bar": 94,
+   "beat": 3.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 94,
+   "beat": 3.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 94,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 94,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 94,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 94,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 94,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 94,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 94,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 94,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 94 2"
+  },
+  {
+   "bar": 94,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 94 2"
+  },
+  {
+   "bar": 95,
+   "beat": 1.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 95,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 95,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 95,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 95,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 95,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 96,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 96,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 96,
+   "beat": 3.0,
+   "on": "D1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 96,
+   "beat": 3.3333,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 96,
+   "beat": 3.6667,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 97,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 97,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 97,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 97,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 97,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 97,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "stacc"
+  },
+  {
+   "bar": 97,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 98,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 98,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 98,
+   "beat": 3.0,
+   "on": "S1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 98,
+   "beat": 3.75,
+   "on": "S1",
+   "text": "stacc"
+  },
+  {
+   "bar": 98,
+   "beat": 3.0,
+   "on": "L",
+   "text": "(Hr.)"
+  },
+  {
+   "bar": 99,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 101,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 101,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 101,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "stacc"
+  },
+  {
+   "bar": 101,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 101 1"
+  },
+  {
+   "bar": 101,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 101 1"
+  },
+  {
+   "bar": 102,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 103 0"
+  },
+  {
+   "bar": 102,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 103 0"
+  },
+  {
+   "bar": 102,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 102,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 102,
+   "beat": 1.0,
+   "on": "L",
+   "text": "crescendo"
+  },
+  {
+   "bar": 102,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 102,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 102,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 102,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 103,
+   "beat": 1.0,
+   "on": "rit1T",
+   "text": "slur 103 3"
+  },
+  {
+   "bar": 103,
+   "beat": 1.0,
+   "on": "rit1B",
+   "text": "slur 103 3"
+  },
+  {
+   "bar": 103,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Pos.) f"
+  },
+  {
+   "bar": 103,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 103,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 103,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 103,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 104,
+   "beat": 1.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 104,
+   "beat": 0.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 104,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 104,
+   "beat": 3.75,
+   "on": "D1",
+   "text": "wedge"
+  },
+  {
+   "bar": 104,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 104,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 104,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 104,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 104,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 104,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 105,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 105,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 105,
+   "beat": 1.0,
+   "on": "L",
+   "text": "(Bässe u. Fagotte.)"
+  },
+  {
+   "bar": 106,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 107,
+   "beat": 0.0,
+   "on": "rit2T",
+   "text": "slur 107 2"
+  },
+  {
+   "bar": 107,
+   "beat": 0.0,
+   "on": "rit2B",
+   "text": "slur 107 2"
+  },
+  {
+   "bar": 108,
+   "beat": 0.0,
+   "on": "rit2T",
+   "text": "slur 108 1"
+  },
+  {
+   "bar": 108,
+   "beat": 0.0,
+   "on": "rit2B",
+   "text": "slur 108 1"
+  },
+  {
+   "bar": 108,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 109,
+   "beat": 2.5,
+   "on": "rit2T",
+   "text": "slur 109 7/2"
+  },
+  {
+   "bar": 109,
+   "beat": 2.5,
+   "on": "rit2B",
+   "text": "slur 109 7/2"
+  },
+  {
+   "bar": 109,
+   "beat": 0.0,
+   "on": "U",
+   "text": "cresc."
+  },
+  {
+   "bar": 109,
+   "beat": 0.0,
+   "on": "L",
+   "text": "cresc."
+  },
+  {
+   "bar": 109,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 109,
+   "beat": 3.75,
+   "on": "D1",
+   "text": "wedge"
+  },
+  {
+   "bar": 109,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 109,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 0.0,
+   "on": "rit2T",
+   "text": "slur 110 1"
+  },
+  {
+   "bar": 110,
+   "beat": 0.0,
+   "on": "rit2B",
+   "text": "slur 110 1"
+  },
+  {
+   "bar": 110,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 110,
+   "beat": 0.75,
+   "on": "D1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 1.75,
+   "on": "D1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 110,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 1.0,
+   "on": "U",
+   "text": "(Hb.) f"
+  },
+  {
+   "bar": 111,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Pos.)"
+  },
+  {
+   "bar": 111,
+   "beat": 0.0,
+   "on": "L",
+   "text": "f"
+  },
+  {
+   "bar": 111,
+   "beat": 1.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 111,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 111,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 111,
+   "beat": 3.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 111,
+   "beat": 3.75,
+   "on": "D1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 111,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 2.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 3.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 3.3333,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 3.6667,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 112,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 112,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 113,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 113,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 113,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 113,
+   "beat": 1.0,
+   "on": "L",
+   "text": "(r. H.)"
+  },
+  {
+   "bar": 116,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 116,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 117,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 117,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 117,
+   "beat": 2.5,
+   "on": "U",
+   "text": "poco cresc."
+  },
+  {
+   "bar": 117,
+   "beat": 1.0,
+   "on": "L",
+   "text": "cresc."
+  },
+  {
+   "bar": 117,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 117,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 117,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 117 1"
+  },
+  {
+   "bar": 117,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 117 1"
+  },
+  {
+   "bar": 117,
+   "beat": 0.0,
+   "on": "rit2T",
+   "text": "slur 117 1"
+  },
+  {
+   "bar": 117,
+   "beat": 0.0,
+   "on": "rit2B",
+   "text": "slur 117 1"
+  },
+  {
+   "bar": 118,
+   "beat": 0.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 118,
+   "beat": 1.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 118,
+   "beat": 2.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 118,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 118,
+   "beat": 0.0,
+   "on": "rit1T",
+   "text": "slur 119 0"
+  },
+  {
+   "bar": 118,
+   "beat": 0.0,
+   "on": "rit1B",
+   "text": "slur 119 0"
+  },
+  {
+   "bar": 118,
+   "beat": 0.0,
+   "on": "rit2T",
+   "text": "slur 119 0"
+  },
+  {
+   "bar": 118,
+   "beat": 0.0,
+   "on": "rit2B",
+   "text": "slur 119 0"
+  },
+  {
+   "bar": 119,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 119,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "tenuto"
+  },
+  {
+   "bar": 119,
+   "beat": 3.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 119,
+   "beat": 3.0,
+   "on": "L",
+   "text": "più f"
+  },
+  {
+   "bar": 119,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 120,
+   "beat": 1.0,
+   "on": "U",
+   "text": "cresc."
+  },
+  {
+   "bar": 120,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 120,
+   "beat": 1.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 120,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 120,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 120,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 120,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 120,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 120,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 1.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 121,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 121,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 122,
+   "beat": 1.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 122,
+   "beat": 1.75,
+   "on": "U1",
+   "text": "wedge"
+  },
+  {
+   "bar": 122,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 122,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 122,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 122,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 122,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 122,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 0.0,
+   "on": "U",
+   "text": "poco riten."
+  },
+  {
+   "bar": 123,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 2.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 2.5,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 3.0,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 3.5,
+   "on": "U1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 0.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 1.5,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 2.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 2.5,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 3.0,
+   "on": "D1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 1.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 2.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 3.0,
+   "on": "T1",
+   "text": "accent"
+  },
+  {
+   "bar": 123,
+   "beat": 3.75,
+   "on": "T1",
+   "text": "wedge"
+  },
+  {
+   "bar": 130,
+   "beat": 0.0,
+   "on": "kS",
+   "text": "p"
+  },
+  {
+   "bar": 130,
+   "beat": 0.0,
+   "on": "kS",
+   "text": "slur 131 1"
+  },
+  {
+   "bar": 128,
+   "beat": 0.0,
+   "on": "kA",
+   "text": "p"
+  },
+  {
+   "bar": 130,
+   "beat": 0.0,
+   "on": "kA",
+   "text": "slur 131 3"
+  },
+  {
+   "bar": 128,
+   "beat": 0.0,
+   "on": "jT",
+   "text": "p"
+  },
+  {
+   "bar": 130,
+   "beat": 0.0,
+   "on": "jT",
+   "text": "slur 131 2"
+  },
+  {
+   "bar": 128,
+   "beat": 0.0,
+   "on": "rT1",
+   "text": "slur 128 2"
+  },
+  {
+   "bar": 130,
+   "beat": 0.0,
+   "on": "rT1",
+   "text": "slur 131 0"
+  },
+  {
+   "bar": 128,
+   "beat": 0.0,
+   "on": "rT2",
+   "text": "slur 129 3"
+  },
+  {
+   "bar": 128,
+   "beat": 0.0,
+   "on": "rB1",
+   "text": "slur 129 3"
+  },
+  {
+   "bar": 124,
+   "beat": 0.0,
+   "on": "U",
+   "text": "f"
+  },
+  {
+   "bar": 124,
+   "beat": 0.0,
+   "on": "L",
+   "text": "(Pos. u. B. Tuba.) f"
+  },
+  {
+   "bar": 124,
+   "beat": 2.5,
+   "on": "U",
+   "text": "dim."
+  },
+  {
+   "bar": 124,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 125 0"
+  },
+  {
+   "bar": 125,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 126 0"
+  },
+  {
+   "bar": 125,
+   "beat": 0.0,
+   "on": "D1",
+   "text": "slur 126 0"
+  },
+  {
+   "bar": 125,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 126 0"
+  },
+  {
+   "bar": 125,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 126 0"
+  },
+  {
+   "bar": 125,
+   "beat": 0.0,
+   "on": "U",
+   "text": ">"
+  },
+  {
+   "bar": 125,
+   "beat": 3.0,
+   "on": "U",
+   "text": "!"
+  },
+  {
+   "bar": 125,
+   "beat": 0.3,
+   "on": "L",
+   "text": ">"
+  },
+  {
+   "bar": 125,
+   "beat": 3.9,
+   "on": "L",
+   "text": "!"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "U",
+   "text": "p"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "L",
+   "text": "p"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rT1",
+   "text": "p"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rT2",
+   "text": "p"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rT1",
+   "text": "slur 127 1"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rT2",
+   "text": "slur 127 1"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rB1",
+   "text": "slur 127 1"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rB2",
+   "text": "slur 127 2"
+  },
+  {
+   "bar": 126,
+   "beat": 0.0,
+   "on": "rB3",
+   "text": "slur 127 0"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "kS",
+   "text": "(verhallend)"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "kS",
+   "text": "slur 135 0"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "U",
+   "text": "(Hob. u. Clar.) pp"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 133 3"
+  },
+  {
+   "bar": 132,
+   "beat": 0.0,
+   "on": "T1",
+   "text": "slur 134 0"
+  },
+  {
+   "bar": 134,
+   "beat": 0.0,
+   "on": "U",
+   "text": "(Fl.) pp"
+  },
+  {
+   "bar": 134,
+   "beat": 0.0,
+   "on": "U1",
+   "text": "slur 135 3"
+  },
+  {
+   "bar": 135,
+   "beat": 3.0,
+   "on": "U",
+   "text": "(Vl.)"
+  },
+  {
+   "bar": 135,
+   "beat": 0.0,
+   "on": "L",
+   "text": "pp"
+  },
+  {
+   "bar": 135,
+   "beat": 0.0,
+   "on": "S1",
+   "text": "slur 135 2"
+  }
+ ],
  "stage": [
   {
    "bar": 30,
