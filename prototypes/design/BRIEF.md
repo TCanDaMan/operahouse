@@ -23,9 +23,9 @@ more to understand and learn underneath."
 2. Three depths on the same music: new here, curious, deep end.
 3. Tracks across an opera: going tonight (20 minutes of preparation), motifs, one instrument's chair,
    ideas and philosophy, stagings through the years.
-4. Play along: a musician picks their part, chooses a passage, and plays with a recording, the full
-   orchestra, the orchestra minus their part, or piano. tromboneexcerpts.org is the reference: many
-   recordings of one passage side by side.
+4. Play along, kept simple: a musician picks a part and a passage, sees that passage on the page, and
+   chooses which recording to play against. Nothing listens to them or scores them.
+   tromboneexcerpts.org is the reference: many recordings of one passage side by side.
 5. Opera houses: pick a performance near you, choose a seat, hear roughly how it sounds from there.
    A model of San Francisco's War Memorial Opera House exists. Das Rheingold opens there May 29, 2027.
 

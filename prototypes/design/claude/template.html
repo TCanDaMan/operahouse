@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Opera house companion</title>
+<meta name="claude:search" content="A clickable phone-first prototype of an opera study app. The screen is a cutaway opera house: swipe across to move through Parsifal, go down from the stage to the pit, the score and the archive to learn more. You can play the opening tune, take an instrument's chair and play along, or follow your own recording by tapping. Apricot, wine red, white and deep teal floors.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Grenze+Gotisch:wght@500&family=Noto+Music&family=Playfair+Display:ital,wght@1,600&family=Metamorphous&display=swap" rel="stylesheet">
+<style>
+:root{--stage:#f5a27e;--wine:#4a0d1f;--page:#fff;--arch:#0c3a40;--night:#26040e;--ink:#2a0710;--pale:#ffeee8;--hot:#ff6a48;--tune:#ff6a48;--grail:#8fd0ff;--faith:#ffd166}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--night);color:var(--pale);color-scheme:dark;font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow:hidden}
+button{font:500 16px/1.2 "Alegreya Sans",system-ui,sans-serif;color:inherit;background:none;border:1.5px solid currentColor;border-radius:999px;min-height:44px;padding:8px 16px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+#chair .row button[aria-pressed=true]{background:var(--pale);color:var(--ink);border-color:var(--pale)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h1,h2,p{margin:0}h1,h2{font-weight:800;line-height:1.08;text-wrap:balance}
+[hidden]{display:none!important}
+/* home */
+#home{height:100%;overflow-y:auto;padding:max(24px,4vh) max(5vw,16px) 32px}
+#home>div{max-width:1040px;margin:auto}
+#home h1{font-size:clamp(30px,5vw,44px)}
+#home p.lead{max-width:50ch;margin:10px 0 22px}
+#posters{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px}
+.poster{border:0;border-radius:6px;padding:0;text-align:left;display:block;position:relative;overflow:hidden;min-height:min(62vh,520px)}
+.poster svg{position:absolute;inset:0;width:100%;height:100%}
+.poster div{position:absolute;inset:auto 0 0;padding:18px}
+.poster:nth-child(2) b{font-size:clamp(24px,3vw,38px)}.poster b{display:block;font-weight:500;font-size:clamp(30px,4.4vw,56px);line-height:1}
+.poster span{display:block;margin-top:8px;font-size:16px;line-height:1.35}
+/* house */
+#house{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--night)}
+header b{font:500 27px/1 "Grenze Gotisch",serif;flex:1}
+header button{border:0;padding:8px 12px}
+#mid{position:relative;min-height:0}
+#floors{position:absolute;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+#floors::-webkit-scrollbar{display:none}
+.floor{min-height:100%;scroll-snap-align:start;position:relative;padding:20px 94px 26px max(5vw,18px);display:flex;flex-direction:column;justify-content:center}
+.floor>*{max-width:620px;position:relative}
+.floor h2{font-size:clamp(28px,5.6vw,46px)}.floor p{margin-top:10px;max-width:52ch;font-size:18px}
+.where{font-weight:700;margin:0 0 6px!important;font-size:15px!important}
+#f0{background:var(--stage);color:var(--ink);justify-content:flex-end}
+#f0>svg{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+#f0>div{background:rgba(255,238,232,.93);padding:16px 18px;border-radius:6px}
+#f1{background:var(--wine)}#f2{background:var(--page);color:var(--ink)}#f3{background:var(--arch)}
+.down{align-self:flex-start;margin-top:18px}
+#rail{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:70px;display:grid;gap:3px;z-index:3}
+#rail::before{content:"";height:26px;background:var(--night);clip-path:polygon(50% 0,100% 100%,0 100%)}
+#rail button{border:0;border-radius:3px;height:52px;padding:0;color:#fff;font-size:14px;font-weight:700;box-shadow:0 0 0 3px var(--night)}
+#rail button:nth-of-type(1){background:var(--stage);color:var(--ink)}#rail button:nth-of-type(2){background:#7a1c36}#rail button:nth-of-type(3){background:#fff;color:var(--ink)}#rail button:nth-of-type(4){background:#17616a}
+#rail button[aria-current=true]{box-shadow:0 0 0 3px var(--hot);transform:translateX(-6px)}
+/* orchestra */
+#pit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:16px}
+#pit button{border:0;border-radius:8px;padding:8px 2px;min-height:54px;font-size:14px;background:#5d1429;color:#e2b6bf}
+#pit i{display:flex;justify-content:center;gap:4px;margin-bottom:5px}#pit i::before,#pit i::after,#pit i u{content:"";width:8px;height:8px;border-radius:50%;background:#8b4a5b}
+#pit .lit{color:#fff;background:#8a2440}#pit .lit i::before,#pit .lit i::after,#pit .lit i u{background:#ffe2a8;box-shadow:0 0 9px 2px #ffb95e}
+#pit [aria-pressed=true]{outline:3px solid #ffe2a8;outline-offset:-3px}
+#pit:not([hidden])+#chair{margin-top:14px;border-top:2px solid #8a2440;padding-top:12px}#chair .staff{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.go{background:var(--hot)!important;border-color:var(--hot);color:var(--ink)!important;font-weight:800}
+.staff{display:block;width:100%;height:170px;margin-top:10px}
+.n{fill:currentColor;stroke:currentColor}.n.on{fill:#d3300d;stroke:#d3300d}#f1 .n.on{fill:#ffd166;stroke:#ffd166}.n.dim{opacity:.3}
+/* line */
+#dock{background:var(--night);padding:8px 12px max(10px,env(safe-area-inset-bottom))}
+#dock>div{max-width:1100px;margin:auto}
+#now{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:0 2px 4px}
+#nowR{white-space:nowrap}#nowR i{display:inline-block;width:10px;height:10px;margin:0 5px 0 9px}
+#line{display:flex;gap:3px;height:52px;position:relative}
+#line button{border:0;border-radius:3px;padding:0 5px;min-height:0;background:#5a1a2c;color:#ffd9d0;font-size:14px;line-height:1.1;overflow:hidden;position:relative;flex-basis:0;min-width:26px}
+#line button span{display:block;overflow:hidden;text-overflow:ellipsis;}
+#line button[aria-current=true]{background:var(--pale);color:var(--ink);font-weight:700}
+#line em{position:absolute;left:0;right:0;bottom:0;height:7px;display:flex}#line em i{flex:1}
+#head{position:absolute;top:-4px;bottom:-4px;width:3px;background:#fff;pointer-events:none}
+#ctl{display:flex;gap:8px;margin-top:9px;align-items:center}#ctl .go{flex:1}#ctl button{padding:8px 13px}
+/* sheet */
+#sheet{position:fixed;inset:0;background:rgba(20,2,8,.66);z-index:9;display:grid;align-items:end;justify-items:center}
+#sheet>div{background:var(--pale);color:var(--ink);width:min(560px,100%);border-radius:14px 14px 0 0;padding:20px 18px 26px;max-height:88vh;overflow:auto}
+#sheet h2{font-size:26px;margin:0 0 6px}#sheet h3{margin:18px 0 0;font-size:17px}
+.opt{color:inherit;display:block;width:100%;text-align:left;border-radius:8px;margin-top:8px;padding:12px 14px;line-height:1.35}
+.opt b,.opt small{display:block;font-size:16px}.opt small{font-weight:400}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--pale)}#chair .opt[aria-pressed=true]{background:var(--pale);color:var(--ink)}
+#fig{height:100%;overflow:auto;background:#1d3557;color:#fff7ea;padding:24px max(5vw,18px)}
+#fig>div{max-width:640px;margin:auto}#fig h1{font:italic 600 clamp(36px,7vw,58px)/1.05 "Playfair Display",serif;margin:26px 0 12px}#fig p{margin-top:12px;font-size:18px}
+#fig q{display:block;quotes:none;font:italic 600 28px/1.25 "Playfair Display",serif;margin:20px 0 2px;color:#ffd9a8}
+@media(min-width:900px){.floor{padding-left:max(8vw,40px);padding-right:240px}#rail{right:40px;width:150px}#rail button{height:84px;font-size:18px}#rail::before{height:52px}#pit button{min-height:66px;font-size:16px}#sheet{align-items:center}#sheet>div{border-radius:14px}}
+@media(max-width:700px){#posters{grid-template-columns:1fr 1fr}.poster{min-height:200px}.poster:first-child{grid-column:1/-1;min-height:46vh}.poster:not(:first-child) b{font-size:26px}}
+@media(max-height:700px){.floor{justify-content:flex-start}#f0{justify-content:flex-end}}
+@media(prefers-reduced-motion:no-preference){#floors{scroll-behavior:smooth}#rail button{transition:transform .2s}}
+</style></head><body>
+<main id="home"><div><h1>Which opera are you in?</h1><p class="lead">Stay on the surface and follow the story, or go down a floor whenever something catches your ear.</p><div id="posters"></div></div></main>
+<main id="house" hidden>
+<header><button id="back">Operas</button><b>Parsifal</b><button id="sound">Sound</button></header>
+<div id="mid"><div id="floors">
+<section class="floor" id="f0" aria-label="Stage"><svg id="art" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div id="t0"></div></section>
+<section class="floor" id="f1" aria-label="Pit"><div id="t1"></div><div id="pit"></div><div id="chair"></div></section>
+<section class="floor" id="f2" aria-label="Score"><div id="t2"></div></section>
+<section class="floor" id="f3" aria-label="Archive"><div id="t3"></div></section>
+</div><nav id="rail" aria-label="Floors"></nav></div>
+<div id="dock"><div><div id="now"><span id="nowL"></span><span id="nowR"></span></div><div id="line" role="group" aria-label="Moments"></div>
+<div id="ctl"><button id="wide" aria-label="Wider view">Wider</button><button class="go" id="play">Play</button><button id="close">Closer</button></div></div></div>
+</main>
+<main id="fig" hidden><div><button id="figback">Operas</button><h1>Wait for the apology</h1>
+<p>Figaro runs fast. Schemes, disguises, someone in a cupboard. You will lose track, and so does everyone on stage. Hold on to one thing.</p>
+<p>In the last minutes, in a dark garden, the Count is caught trying to seduce a woman who turns out to be his own wife. The whole household is watching. Everything stops.</p>
+<q>Contessa, perdono.</q><p>Countess, forgive me. A powerful man on his knees, with a tune so plain it could be a hymn.</p>
+<q>Più docile io sono, e dico di sì.</q><p>I am kinder than you, and I say yes. She takes his melody and gives it back. Then the whole house picks it up, quietly.</p>
+<p>That is what the previous three hours were for. Now you will know it when it comes.</p><p style="opacity:.8">In the finished app this is one of five moments to know before you go, each with its music.</p></div></main>
+<div id="sheet" hidden><div role="dialog" aria-modal="true" aria-label="Sound"><h2>Where is the music coming from?</h2><div id="src"></div><h3>Listen from</h3><div id="seats"></div><div class="row"><button class="go" id="done">Done</button></div></div></div>
+<script>/*ROOM*/</script>
+<script>{
+const SEATS=/*SEATS*/;
+const $=i=>document.getElementById(i),C={tune:'var(--tune)',grail:'var(--grail)',faith:'var(--faith)'};
+const O={vn:'Violins',va:'Violas',vc:'Cellos',db:'Basses',fl:'Flutes',ob:'Oboes',cl:'Clarinets',bn:'Bassoons',hn:'Horns',tp:'Trumpets',tb:'Trombones',tu:'Tuba',ti:'Timpani',hp:'Harps'};
+// w = relative width, m = motifs heard, on = who plays, s/p/n/a = stage, pit, notes, archive [title, text]
+const TREE={opera:[
+{id:'prelude',k:'Prelude',where:'Before the curtain',w:13,art:'curtain',m:['tune','grail','faith'],on:['vn','vc','cl','bn','tp','hn','tb'],kids:'prelude',
+ s:['The curtain stays shut','For about thirteen minutes nobody sings. The orchestra is showing you the things it will need later, one at a time.'],
+ p:['Lit from behind','Debussy said this orchestra sounds as if it is lit from behind. Wagner gets that glow by letting different instruments share one line.'],
+ a:['With his hat and coat on','Wagner wrote the opening tune down in August 1877 just as he was leaving to meet his wife. Cosima put it in her diary.']},
+{id:'forest',k:'Forest',where:'Act 1',w:50,art:'forest',m:['tune','grail','faith'],on:['vn','va','vc','cl','hp','hn'],
+ s:['A boy shoots a swan','An old knight is telling the story of how his king was wounded. Then a swan falls from the sky, and in walks a boy who does not even know his own name.'],
+ p:['Two sightings of the harp','In all of Act 1 the harps play only twice: for morning in the forest, and for the swan.'],
+ a:['That swan flew in from another opera','The swan music comes from Lohengrin, which Wagner had finished more than thirty years earlier. Lohengrin is Parsifal’s son.']},
+{id:'hall',k:'Grail hall',where:'Act 1',w:45,art:'hall',m:['tune','grail','faith'],on:['vn','va','vc','db','tp','tb','hn'],
+ s:['The king who cannot heal','The knights need the Grail uncovered to stay alive. Each time he does it, King Amfortas’s wound opens again. The boy watches, says nothing, and is thrown out.'],
+ p:['A piano that thinks it is a bell','Real bells low enough would have been enormous, so Wagner had an instrument built instead: a frame like a piano’s, with four strings.'],
+ a:['The man who conducted it first','Hermann Levi led the 1882 premiere. He was Jewish, and Wagner objected to that. Levi was asked to convert and refused. It belongs in any honest story of this piece.']},
+{id:'castle',k:'Klingsor',where:'Act 2',w:20,art:'castle',m:['grail'],on:['vn','va','vc','db','cl','bn','hn'],
+ s:['The man who stole the spear','Klingsor wanted to be a Grail knight and was turned away. Now he has their spear, and he sends Kundry to ruin the boy as she ruined the king.'],
+ p:['Something is off with the Grail','Twenty bars in, you hear the Grail music again with its harmony bent. Same shape, wrong light.'],
+ a:['The year they emptied the stage','In 1951 Wagner’s grandson Wieland staged Parsifal at Bayreuth with almost nothing but light. Some people loved it and some were furious.']},
+{id:'garden',k:'The kiss',where:'Act 2',w:45,art:'garden',m:['tune'],on:['vn','va','vc','cl','ob','hp'],
+ s:['One kiss','Kundry tells him about his mother, then kisses him. He pulls away and cries out the king’s name. For the first time he feels someone else’s pain.'],
+ p:['Now the harps get busy','Act 2 is where the harps belong. At the end, one long sweep is the spear flying through the air.'],
+ a:['The book behind the kiss','Wagner read Schopenhauer in 1854 and never got over him. The idea that compassion is how we truly understand each other is the hinge of this scene.']},
+{id:'meadow',k:'Good Friday',where:'Act 3',w:45,art:'meadow',m:['tune','grail','faith'],on:['vn','va','vc','ob','cl','fl'],
+ s:['He comes back tired','Years have passed. A man in black armour arrives with the spear. The old knight recognises him, and the meadow seems to shine.'],
+ p:['No brass allowed','The meadow music sits with the woodwinds and strings. By one scholar’s count, brass alone never carries it.'],
+ a:['A Buddhist opera he never wrote','In 1856 Wagner sketched The Victors, from a story about the Buddha. He never composed it, but its ideas of compassion and rebirth ended up here.']},
+{id:'end',k:'Healing',where:'Act 3',w:28,art:'hall',m:['tune','grail','faith'],on:['vn','va','vc','fl','ob','cl','hp','tp','tb'],
+ s:['The wound closes','He touches the king’s wound with the spear that made it, and it heals. The last words are sung to the first tune you ever heard tonight.'],
+ p:['The harps return','They come back as the wound heals. Some conductors double them so you can hear them through the chorus.'],
+ a:['Christmas Eve, New York','Bayreuth tried to keep Parsifal to itself. In 1903 the Met staged it anyway, under Alfred Hertz, who later led the San Francisco Symphony.']}],
+prelude:[
+{id:'tune',k:'The tune',where:'Bars 1 to 6',w:6,art:'curtain',m:['tune'],on:['vn','vc','cl','bn'],kids:'tune',ex:'tune',
+ s:['One long line','No chords, no beat you can tap. Try humming it back. Most of this opera grows from these six bars.'],
+ p:['Four instruments, one voice','Violins, cellos, a clarinet and a bassoon play exactly the same notes. You cannot quite tell who is playing, and that is the idea.'],
+ n:['It never lands on the beat','Notes hang over three of the five bar lines. It starts in A-flat major, leans into C minor, and stops on C.'],
+ a:['The tune came first','Wagner had the melody before the words were settled, then changed the words to fit it.']},
+{id:'again',k:'Again',where:'Bars 7 to 19',w:13,art:'curtain',m:['tune'],on:['tp','ob','vn','va','fl','cl','hn','bn','tb'],
+ s:['The same tune, with the lights up','A trumpet has it now. Everything else shimmers underneath.'],
+ p:['Trombones, this is you','Trombones, horns and bassoons lay down soft low chords. Flutes and clarinets pulse. Violas and half the violins ripple. The trumpet floats on top.'],
+ a:['Then nothing','The music stops completely. One conductor counted six total silences in this prelude, and thinks they matter as much as the notes.']},
+{id:'shadow',k:'In shadow',where:'Bars 20 to 38',w:19,art:'curtain',m:['tune'],on:['vn','vc','cl','bn','tp','hn','tb'],
+ s:['Again, but darker','The whole thing repeats in a minor key. Nothing has happened on stage, and already something is wrong.'],
+ p:['Nearly the same players','The orchestration barely changes. The key does the work.'],
+ a:['Two tries','One scholar hears these as failed attempts: the tune reaches for something twice and does not get there.']},
+{id:'grail',k:'Grail',where:'Bars 39 to 43',w:9,art:'curtain',m:['grail'],on:['tp','hn','bn','tb'],ex:'grail',
+ s:['Steps going up','When you hear this climb, think: the Grail. It comes back more than any other idea in the opera.'],
+ p:['Brass, then woodwind','It starts with trumpet and passes across the orchestra. Later the strings answer.'],
+ n:['The Dresden Amen','Five notes up the scale to the top of an A-flat chord. The rhythm holds back, then runs.'],
+ a:['Borrowed from church','Wagner knew it as the Dresden Amen from his years working in that city. Mendelssohn used it in his Reformation symphony.']},
+{id:'faith',k:'Faith',where:'Bars 44 to 77',w:34,art:'curtain',m:['faith','grail'],on:['hn','tp','fl','ob','cl','bn','vn'],ex:'faith',
+ s:['Steps coming down','The Grail climbed. This answers by walking down, sure of itself. Wagner pictured a white dove descending.'],
+ p:['Passed around the room','Horns and trumpets first, then woodwinds, then strings. Same idea, different light each time.'],
+ n:['Four notes down','A-flat, G, F, E-flat, in six beats to the bar. The harmony shifts under each repeat.'],
+ a:['A note to a king','Wagner explained this prelude to King Ludwig in three words: love, faith, and hope with a question mark.']},
+{id:'hope',k:'Hope?',where:'Bar 78 on',w:36,art:'curtain',m:['tune'],on:['vn','va','vc','cl','bn','ti'],
+ s:['A question, left open','The first tune returns over trembling strings and starts to hurt. Then it thins out and simply waits. The curtain rises into the gap.'],
+ p:['Down to a thread','A soft drum roll, shivering strings. At the end only the first violins are climbing.'],
+ a:['It does not end','The prelude stops on a chord that wants to go somewhere. It gets its answer a few bars into Act 1.']}],
+tune:[
+{id:'climb',k:'The climb',where:'Bars 1 to 3',w:9,art:'curtain',m:['tune'],on:['vn','vc','cl','bn'],ex:'tune',r:[0,7],
+ s:['Looking up','Three notes of a warm, plain chord, then it keeps going a little further than you expect.'],p:['All four together','Nobody leads. Try taking one away.'],
+ n:['A-flat, C, E-flat, F, G','It brushes a high A-flat for half a beat, then the weight falls on G.'],a:['The last words','“Redemption to the redeemer”, the end of the opera, is sung to this shape.']},
+{id:'ache',k:'The ache',where:'Bars 2 to 4',w:8,art:'curtain',m:['tune'],on:['vn','vc','cl','bn'],ex:'tune',r:[5,10],
+ s:['Something slips','The tune drops, and for a second the light goes.'],p:['The sound swells here','This is the loudest point of the line, and then it recedes.'],
+ n:['One foreign note','The D-natural does not belong in A-flat major. It pulls you toward C minor.'],a:['The king is in here','Wagner told Cosima that Amfortas’s suffering was already contained in this melody.']},
+{id:'spear',k:'The spear',where:'Bars 4 to 6',w:9,art:'curtain',m:['tune'],on:['vn','vc','cl','bn'],ex:'tune',r:[11,18],
+ s:['Four steps, then a sigh','It rises evenly, then sinks and settles. A question asked quietly.'],p:['Fading out','Each instrument lets go softly. Then silence.'],
+ n:['The smallest sigh','D-flat to C: a half step down. One scholar treats it as the seed of all the opera’s music of suffering.'],a:['Wound and cure','This grows into the music of the spear. The thing that hurt the king is the only thing that can heal him.']}]};
+const FL=[['Stage','the story'],['Pit','who is playing'],['Score','the notes'],['Archive','the why']];
+let path=['opera'],at=0,floor=0,chair=null,src='ours',seat=0,part='with',speed=1;
+const list=()=>TREE[path.at(-1)],cur=()=>list()[at];
+
+/* scenery */
+const tree=(x,h,c)=>`<path d="M${x-5} 600L${x-3} ${600-h}h6L${x+5} 600z" fill="${c}"/><ellipse cx="${x}" cy="${600-h}" rx="${h*.17}" ry="${h*.3}" fill="${c}"/>`;
+const ART={
+curtain:()=>`<rect width="400" height="600" fill="#c8323c"/>`+Array.from({length:9},(_,i)=>`<path d="M${i*46-8} 0q12 300 -4 600h26q8-300 0-600z" fill="#9c1f31"/><path d="M${i*46+30} 0q8 300 0 600h5q6-300 0-600z" fill="#e8574f"/>`).join('')+`<path d="M0 0h400v54q-33 34-66 0-33 34-67 0-33 34-67 0-33 34-67 0-33 34-67 0-33 34-66 0z" fill="#6f1226"/><ellipse cx="200" cy="600" rx="290" ry="120" fill="#ffb07a" opacity=".55"/>`,
+forest:()=>`<rect width="400" height="600" fill="#ffd0a6"/><circle cx="285" cy="170" r="62" fill="#fff1dc"/><path d="M0 330q110-70 210-20t190-20v310H0z" fill="#e88f74"/><path d="M0 390h400v90H0z" fill="#fbe2cd"/>${[30,95,330,380].map((x,i)=>tree(x,330+i*22,'#8b3040')).join('')}${[-6,62,368].map((x,i)=>tree(x,440+i*12,'#4a1226')).join('')}<path d="M196 256q20-26 40-6 14-14 34-8-16 6-26 18-20 18-48-4z" fill="#fff"/>`,
+hall:()=>`<rect width="400" height="600" fill="#e98a68"/>${[0,1,2,3].map(i=>`<path d="M${i*34} 600V${220-i*-26}Q200 ${-60+i*88} ${400-i*34} ${220+i*26}V600z" fill="${['#8b2f45','#a94652','#cf6b5f','#ffc79a'][i]}"/>`).join('')}<circle cx="200" cy="330" r="46" fill="#fff0d9"/><path d="M182 312h36q0 26-14 30v16h10v6h-28v-6h10v-16q-14-4-14-30z" fill="#c8323c"/>`,
+castle:()=>`<rect width="400" height="600" fill="#a83a56"/><circle cx="110" cy="130" r="44" fill="#ffb07a"/><path d="M150 600V250h26v-50l22-46 22 46v80h38V150l26-60 26 60v450z" fill="#3a0a1f"/><path d="M0 430q90-60 190-10t210-30v210H0z" fill="#22040f"/><rect x="276" y="210" width="14" height="28" fill="#ffd166"/>`,
+garden:()=>`<rect width="400" height="600" fill="#f58d8d"/><path d="M0 360q100-60 200-10t200-20v270H0z" fill="#b23a5e"/>${Array.from({length:26},(_,i)=>{const x=(i*67)%400,y=300+(i*53)%240,r=12+(i*7)%16;return`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse rx="${r*.5}" ry="${r}" cy="${-r*.8}" transform="rotate(${a})" fill="${['#ffd9d0','#ff6a48','#fff1dc'][i%3]}"/>`).join('')}<circle r="${r*.35}" fill="#5a0f2c"/></g>`}).join('')}`,
+meadow:()=>`<rect width="400" height="600" fill="#ffe2bd"/><circle cx="200" cy="250" r="80" fill="#fff8ea"/><path d="M0 340q120-60 220-20t180-30v310H0z" fill="#d9a05b"/><path d="M0 420q140-50 400 0v180H0z" fill="#a9713c"/><path d="M262 360v-130" stroke="#3a0a1f" stroke-width="5"/><path d="M262 206l9 30h-18z" fill="#3a0a1f"/><path d="M234 372q-2-60 14-66 16 4 14 66z" fill="#3a0a1f"/><circle cx="248" cy="296" r="10" fill="#3a0a1f"/>`};
+
+/* notation: [beat,len,step,event,tie] */
+const N={tune:{len:22,bars:[4,8,12,16,20],p:[[1,1,-4,0,1],[2,.5,-4,0],[2.5,1,-2,1],[3.5,.5,0,2,1],[4,.75,0,2],[4.75,.25,1,3],[5,1,1,4,1],[6,.5,1,4],[6.5,1,2,5],[7.5,.5,3,6],[8,1,2,7],[9,.75,-2,8],[9.75,.25,-1,9],[10,2,0,10,1],[12,.5,0,10],[12.5,.5,-4,11],[13,.5,-3,12],[13.5,.5,-2,13],[14,2,-1,14,1],[16,.5,-1,14],[16.5,1,-2,15],[17.5,.5,-3,16,1],[18,1.5,-3,16],[19.5,.5,-2,17],[20,2,-2,18]],beams:[[4,5],[11,12],[14,15,16,17]],m:[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60],nat:9,bpm:42},
+grail:{len:12,bars:[4,8],p:[[0,2,0,0],[2,1.5,1,1],[3.5,.5,3,2],[4,2,3,3],[6,.5,4,4],[6.5,.5,5,5],[7,.5,6,6],[7.5,.5,7,7],[8,4,7,8]],beams:[[4,5,6,7]],m:[63,65,68,68,70,72,73,75,75],low:[[60,56],[60,56,53],[61,53,49],[61,53,49],[61,49,46],[63,49,46],[65,49,46],[67,49,46],[68,51,48,44]],bpm:50},
+faith:{len:10,bars:[1,7],p:[[0,1,0,0],[1,1,3,1],[2,1,2,2],[3,1,1,3],[4,2,0,4],[6,1,1,5],[7,3,2,6]],beams:[],m:[63,68,67,65,63,65,67],bpm:62}};
+for(const k in N)N[k].ev=N[k].m.map((m,i)=>{const q=N[k].p.filter(p=>p[3]===i);return{m,t:q[0][0],d:q.reduce((a,p)=>a+p[1],0)}});
+function staff(el,k,r){const W=el.clientWidth||600,two=N[k].len>14&&!r&&W<520;el.style.height=two?'300px':'170px';el.setAttribute('viewBox',`0 0 ${W} ${two?300:170}`);el.innerHTML=two?sys(W,k,p=>p[0]<12,98)+sys(W,k,p=>p[0]>=12,232):sys(W,k,p=>!r||p[3]>=r[0]&&p[3]<=r[1],98)}
+function sys(W,k,keep,y0){const S=N[k],P=S.p.filter(keep),g=6.5,o=[],L=70;
+ for(let l=0;l<5;l++)o.push(`<line x1="0" x2="${W}" y1="${y0-l*2*g}" y2="${y0-l*2*g}" stroke="currentColor" opacity=".35"/>`);
+ o.push(`<text x="2" y="${y0-2*g+5}" font-size="${g*7}" font-family="Noto Music" fill="currentColor">𝄞</text>`);[4,7,3,6].forEach((q,i)=>o.push(`<text x="${32+i*8}" y="${y0-q*g+5}" font-size="${g*3}" font-family="Noto Music,serif" fill="currentColor">♭</text>`));
+ let x=.5;const X=new Map(),B=[];P.forEach((p,i)=>{if(i&&S.bars.includes(p[0])){B.push(x-.1);x+=.45}if(p[3]===S.nat)x+=.45;X.set(p,x);x+=.5+Math.sqrt(p[1])*.6});
+ const f=v=>L+v*(W-L-6)/x,px=p=>f(X.get(p)),py=p=>y0-p[2]*g;
+ B.forEach(b=>o.push(`<line x1="${f(b)}" x2="${f(b)}" y1="${y0}" y2="${y0-8*g}" stroke="currentColor" opacity=".5"/>`));
+ P.forEach((p,i)=>{const cx=px(p),cy=py(p),dn=p[2]>=5,d=dn?1:-1,sx=cx+(dn?-1:1)*g*.95,q=[],beam=S.beams.map(b=>b.map(j=>S.p[j])).find(b=>b.includes(p)&&b.every(z=>P.includes(z)));
+  for(let l=-2;l>=p[2];l-=2)q.push(`<line x1="${cx-g*1.7}" x2="${cx+g*1.7}" y1="${y0-l*g}" y2="${y0-l*g}" stroke-width="1" opacity=".6"/>`);
+  q.push(`<ellipse cx="${cx}" cy="${cy}" rx="${g*1.15}" ry="${g*.8}" transform="rotate(-20 ${cx} ${cy})" ${p[1]>=2?'fill="none" stroke-width="2.2"':'stroke-width="0"'}/>`);
+  let top=cy+d*g*6;if(beam)top=(beam[0][2]>=5?Math.max(...beam.map(py)):Math.min(...beam.map(py)))-g*5;
+  const bx=beam?cx+g*.95:sx;if(p[1]<4)q.push(`<line x1="${bx}" x2="${bx}" y1="${cy}" y2="${top}" stroke-width="1.6"/>`);
+  if(!beam&&p[1]<1)q.push(`<path d="M${sx} ${top}q2 ${-d*8} 8 ${-d*13}q4 ${-d*5} 1 ${-d*10}q0 ${d*8}-9 ${d*12}z" stroke-width="0"/>`);
+  if(beam&&p!==beam.at(-1))q.push(`<rect x="${bx-.8}" y="${top}" width="${px(P[i+1])-cx+1.6}" height="4.5" stroke-width="0"/>`);if(beam&&p[1]===.25)q.push(`<rect x="${bx-9}" y="${top+7}" width="9" height="4" stroke-width="0"/>`);
+  if([.75,1.5,3].includes(p[1]))q.push(`<circle cx="${cx+g*2}" cy="${cy-g*.4}" r="2" stroke-width="0"/>`);
+  if(p[3]===S.nat)q.push(`<text x="${cx-g*3}" y="${cy+5}" font-size="${g*3}" font-family="Noto Music,serif" stroke-width="0">♮</text>`);
+  if(p[4]&&P[i+1])q.push(`<path d="M${cx} ${cy+g*1.7}Q${(cx+px(P[i+1]))/2} ${cy+g*3.2} ${px(P[i+1])} ${cy+g*1.7}" fill="none" stroke-width="1.5"/>`);
+  o.push(`<g class="n" data-e="${p[3]}">${q.join('')}</g>`)});
+ return o.join('')}
+
+/* views */
+const T=(m,k)=>`<p class="where">${m.where}</p><h2>${m[k][0]}</h2><p>${m[k][1]}</p>`;
+const DOWN=['Go down to the pit','See the notes','Ask why'];
+function paint(){const m=cur();
+ $('art').innerHTML=ART[m.art]();$('t0').innerHTML=T(m,'s');$('t1').innerHTML=T(m,'p');$('t3').innerHTML=T(m,'a');
+ $('t2').innerHTML=m.n?T(m,'n')+`<svg class="staff" role="img" aria-label="${m.k}, notation at sounding pitch"></svg>`:`<p class="where">${m.where}</p><h2>${m.kids?'Come closer to see notes':'No notes here yet'}</h2><p>${m.kids?'Notation makes sense a phrase at a time.':'This prototype has notation for the tune, the Grail and Faith, all in the prelude.'}</p><button class="down" data-go="${m.kids?'in':'tune'}">${m.kids?'Closer':'Take me to the tune'}</button>`;
+ [0,1,2].forEach(i=>{const d=$(i===1?'chair':'t'+i);if(i!==1)d.insertAdjacentHTML('beforeend',`<button class="down" data-floor="${i+1}">${DOWN[i]}</button>`)});
+ $('line').innerHTML=list().map((x,i)=>`<button data-i="${i}" style="flex-grow:${x.w}" aria-current="${i===at}" aria-label="${x.k}, ${x.where}"><span>${x.w/list().reduce((a,b)=>a+b.w,0)>.085||list().length<4?x.k:''}</span><em>${x.m.map(c=>`<i style="background:${C[c]}"></i>`).join('')}</em></button>`).join('')+'<div id="head" hidden></div>';
+ $('nowL').textContent=m.k+(path.length===1?', whole opera':path.length===2?', in the prelude':', in the tune');$('nowR').innerHTML=m.m.map(c=>`<i style="background:${C[c]}"></i>${{tune:'Tune',grail:'Grail',faith:'Faith'}[c]}`).join(' ');
+ $('wide').disabled=path.length===1;$('close').disabled=!m.kids;pit();staves();label()}
+function staves(){const m=cur();document.querySelectorAll('.staff').forEach(s=>m.ex&&staff(s,m.ex,m.r))}
+const HAS=['vn','vc','cl','bn'],SOLO={vn:'violin',vc:'cello',cl:'clarinet',bn:'bassoon'};
+function pit(){const m=cur();$('t1').hidden=$('pit').hidden=false;$('pit').innerHTML=Object.entries(O).map(([k,v])=>`<button data-c="${k}" class="${m.on.includes(k)?'lit':''}" aria-pressed="${chair===k}" aria-label="${v}, ${m.on.includes(k)?'playing':'resting'}"><i><u></u></i>${v}</button>`).join('');
+ const c=$('chair');if(!chair){c.innerHTML='<p style="margin:0">Lit chairs are playing. Tap one to sit in it.</p><button class="down" data-floor="2">See the notes</button>';return}
+ const can=m.ex==='tune'&&HAS.includes(chair);
+ $('t1').hidden=$('pit').hidden=can;
+ if(can)c.innerHTML=`<h2 style="font-size:24px">Your part, from the ${SOLO[chair]} chair</h2><svg class="staff" role="img" aria-label="Your part, at sounding pitch"></svg><div class="row" id="part" role="group" aria-label="Play against">${[['with','Whole orchestra'],['without',`Without the ${SOLO[chair]}`],['only',`Just the ${SOLO[chair]}`]].map(([k,v])=>`<button data-part="${k}" aria-pressed="${part===k}"><span>${v}</span></button>`).join('')}</div><div class="row"><button class="go" data-along>Play it</button><button data-slow aria-pressed="${speed<1}"><span>Slower</span></button><button data-leave>Leave the chair</button></div><p style="font-size:15px">Next to join this list: Hertz and the San Francisco Symphony, 1925, then more recordings and a piano version.</p>`;
+ else{const on=m.on.includes(chair),nx=nextFor(chair);c.innerHTML=`<h2 style="font-size:24px">${on?'You are playing':'You are counting rests'}</h2><p>${on?`${O[chair]} are busy here. Your part for this passage is not in the prototype yet.`:`${O[chair]} are silent here. Enjoy the view.`}</p><div class="row">${!on&&nx>=0?`<button class="go" data-next="${nx}">Skip to my next entry</button>`:''}<button data-leave>Leave the chair</button></div>`}
+ staves()}
+const nextFor=c=>list().findIndex((m,i)=>i>at&&m.on.includes(c));
+function go(i){stop();at=Math.max(0,Math.min(list().length-1,i));paint()}
+function closer(){const m=cur();if(!m.kids)return;stop();path.push(m.kids);at=0;paint()}
+function wider(){if(path.length<2)return;stop();const k=path.pop();at=list().findIndex(m=>m.kids===k);paint()}
+const toFloor=i=>$('floors').scrollTo({top:$('f'+i).offsetTop});
+$('rail').innerHTML=FL.map(([a,b],i)=>`<button data-floor="${i}" aria-label="${a}: ${b}">${a}</button>`).join('');
+function railOn(){const t=$('floors').scrollTop+$('floors').clientHeight/2;floor=[3,2,1,0].find(i=>$('f'+i).offsetTop<=t)??0;$('rail').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===floor))}
+$('floors').addEventListener('scroll',railOn);
+
+/* sound */
+let ctx,out,live=[],raf,irs={},playing=false;const hz=m=>440*2**((m-69)/12);
+function room(){const c=ctx.createConvolver();c.normalize=false;if(!irs[seat]){const r=RoomAudio.build(SEATS[seat],'pit',ctx.sampleRate),b=ctx.createBuffer(2,r.left.length,ctx.sampleRate);b.copyToChannel(r.left,0);b.copyToChannel(r.right,1);irs[seat]=b}c.buffer=irs[seat];c.connect(out);return c}
+const V={vn:{w:1,lp:1500,g:.16,det:[-7,0,6],a:.22},vc:{w:1,lp:900,g:.18,det:[-4,5],a:.25},cl:{h:[0,1,.04,.45,.03,.2,.02,.08],lp:2400,g:.2,det:[0],a:.1},bn:{h:[0,.55,1,.7,.35,.2,.1,.06],lp:1700,g:.16,det:[2],a:.1},br:{h:[0,.8,1,.8,.55,.35,.2,.1],lp:1500,g:.13,det:[-3,3],a:.12}};
+function note(v,m,t,d,dest,vol){const s=V[v],g=ctx.createGain(),f=ctx.createBiquadFilter(),q=s.g*vol/s.det.length**.5;f.frequency.value=s.lp;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(q,t+Math.min(s.a,d*.4));g.gain.setValueAtTime(q,t+d*.88);g.gain.linearRampToValueAtTime(0,t+d+.12);f.connect(g).connect(dest);
+ for(const c of s.det){const o=ctx.createOscillator();if(s.h)o.setPeriodicWave(ctx.createPeriodicWave(new Float32Array(s.h.length),new Float32Array(s.h)));else o.type='sawtooth';o.frequency.value=hz(m);o.detune.value=c;o.connect(f);o.start(t);o.stop(t+d+.2);live.push(o)}}
+function stop(){cancelAnimationFrame(raf);live.forEach(o=>{try{o.stop()}catch{}});live=[];playing=false;document.querySelectorAll('.n.on').forEach(n=>n.classList.remove('on'));if($('head'))$('head').hidden=true;label()}
+function label(){const m=cur(),b=$('play');nx=list()[at+1];b.disabled=!playing&&!nx&&!(src==='ours'&&m.ex);b.textContent=playing?'Stop':src==='ours'&&m.ex?'Play this':src==='ours'&&m.kids?'Step inside the prelude':!nx?'You are at the end':src==='mine'?`I hear it: ${nx.k}`:`Next: ${nx.k}`}
+function start(along){const m=cur();if(!m.ex)return;stop();if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();out.gain.value=.8;out.connect(ctx.createDynamicsCompressor()).connect(ctx.destination)}ctx.resume();
+ const S=N[m.ex],[lo,hi]=m.r||[0,S.ev.length-1],beat=60/S.bpm/(along?speed:1),b0=S.ev[lo].t,r=room(),lead=0,t0=ctx.currentTime+.15+lead;
+ const who=m.ex!=='tune'?['br']:!along||part==='with'?HAS:part==='only'?[chair]:HAS.filter(v=>v!==chair);
+ for(let i=lo;i<=hi;i++){const e=S.ev[i],t=t0+(e.t-b0)*beat,sw=m.ex==='tune'?.55+.45*Math.sin(Math.PI*Math.min(1,(e.t+1)/17)):1;for(const v of who){note(v,e.m,t,e.d*beat,r,sw);if(S.low)for(const l of S.low[i])note(v,l,t,e.d*beat,r,.7)}}
+ playing=true;label();const end=S.ev[hi].t+S.ev[hi].d-b0,seg=$('line').children[at];
+ (function tick(){const b=(ctx.currentTime-t0)/beat,h=$('head');if(b>=0){h.hidden=false;h.style.left=seg.offsetLeft+seg.offsetWidth*Math.min(1,b/end)+'px'}document.querySelectorAll('.n').forEach(n=>{const e=S.ev[n.dataset.e];n.classList.toggle('on',b+b0>=e.t&&b+b0<e.t+e.d)});if(b>end+.4){stop()}else raf=requestAnimationFrame(tick)})()}
+
+/* sheet */
+const SRC=[['ours','This app','A simple synthesiser for now. Later, recordings we have the right to play.'],['mine','Whatever you are already playing','Any app, any speaker. The app will listen and follow along. In this prototype you tap when the next moment arrives.'],['file','A recording you own','Add a file and it lines up with the score. Not in this prototype yet.'],['none','No music','Just read. Good for the train.']];
+function sheet(){$('src').innerHTML=SRC.map(([k,a,b])=>`<button class="opt" data-src="${k}" ${k==='file'?'disabled':''} aria-pressed="${src===k}"><b>${a}</b><small>${b}</small></button>`).join('');$('seats').innerHTML=SEATS.map((s,i)=>`<button class="opt" data-seat="${i}" aria-pressed="${seat===i}"><b>${s.name}</b><small>${s.note}</small></button>`).join('')}
+const show=k=>{stop();['home','house','fig'].forEach(i=>$(i).hidden=i!==k);if(k==='house'){paint();railOn()}};
+$('posters').innerHTML=[['house','hall','Parsifal','"Grenze Gotisch"','Start with the prelude. About 13 minutes, no singing, and it holds the whole opera.','#fff'],['soon','rhein','Das Rhein&shy;gold','Metamorphous','Opens in San Francisco May 29. Not in this prototype yet.','#fff'],['fig','night','Figaro','italic "Playfair Display"','Going tonight? Wait for the apology.','#fff']].map(([k,a,t,f,s,c])=>`<button class="poster" data-open="${k}" ${k==='soon'?'disabled style="opacity:1"':''}><svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${a==='rhein'?`<rect width="400" height="600" fill="#0c5a6b"/>${[0,1,2,3,4].map(i=>`<path d="M0 ${90+i*95}q50-40 100 0t100 0 100 0 100 0v600H0z" fill="${['#107080','#0e6172','#0b4c5d','#083c4c','#052c3a'][i]}"/>`).join('')}<path d="M200 190l44 60-44 70-44-70z" fill="#ffd166"/>`:a==='night'?`<rect width="400" height="600" fill="#1d3557"/><circle cx="290" cy="120" r="46" fill="#ffe9c9"/><path d="M0 330q60-60 120-10 50-60 110-6 60-50 170 0v290H0z" fill="#2f5d50"/><path d="M0 420q200-60 400 0v180H0z" fill="#17332e"/><path d="M168 470q-6-60 20-66 30 6 24 66zM226 470q0-34 16-40 24 6 30 40z" fill="#ffd9a8"/><circle cx="190" cy="392" r="12" fill="#ffd9a8"/><circle cx="240" cy="420" r="11" fill="#ffd9a8"/>`:ART[a]()}<path d="M0 330h400v270H0z" fill="${a==='rhein'?'#052c3a':a==='night'?'#0f1f36':'#5a1026'}" opacity=".82"/></svg><div style="color:${c}"><b style='font-family:${f.replace('italic ','')},serif;${f.startsWith('italic')?'font-style:italic':''}'>${t}</b><span>${s}</span></div></button>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.open)d.open!=='soon'&&show(d.open);else if(d.floor)toFloor(+d.floor);else if(d.i)go(+d.i);
+ else if(d.go==='in')closer();else if(d.go==='tune'){stop();path=['opera','prelude'];at=0;paint()}
+ else if(d.c){stop();chair=chair===d.c?null:d.c;pit();chair&&!$('pit').hidden?$('chair').scrollIntoView({block:'nearest'}):toFloor(1)}else if('leave'in d){stop();chair=null;pit()}
+ else if(d.part){stop();part=d.part;pit()}else if('slow'in d){stop();speed=speed<1?1:.75;pit()}
+ else if('along'in d)playing?stop():start(true);else if(d.next)go(+d.next);
+ else if(d.src){stop();src=d.src;sheet();label()}else if(d.seat){stop();seat=+d.seat;sheet()}});
+$('back').onclick=$('figback').onclick=()=>show('home');$('wide').onclick=wider;$('close').onclick=closer;
+$('sound').onclick=()=>{sheet();$('sheet').hidden=false;$('done').focus()};const shut=()=>{$('sheet').hidden=true;$('sound').focus()};$('done').onclick=shut;$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')shut()});
+$('play').onclick=()=>{const m=cur();playing?stop():src==='ours'&&m.ex?start(false):src==='ours'&&m.kids?closer():go(at+1)};
+/* pinch */
+const pts=new Map();let d0=0;const gap=()=>{const[a,b]=[...pts.values()];return Math.hypot(a[0]-b[0],a[1]-b[1])};
+$('dock').style.touchAction='none';$('dock').addEventListener('pointerdown',e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2)d0=gap()});addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2&&d0){const r=gap()/d0;if(r>1.4){d0=0;closer()}else if(r<.7){d0=0;wider()}}});for(const x of['pointerup','pointercancel'])addEventListener(x,e=>pts.delete(e.pointerId));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sheet').hidden)return shut();if($('house').hidden||!$('sheet').hidden)return;const k={ArrowRight:()=>go(at+1),ArrowLeft:()=>go(at-1),ArrowDown:()=>toFloor(Math.min(3,floor+1)),ArrowUp:()=>toFloor(Math.max(0,floor-1)),'+':closer,'=':closer,'-':wider}[e.key];if(k){e.preventDefault();k()}});
+const ro=new ResizeObserver(()=>{if(!$('house').hidden&&!playing)staves()});ro.observe($('mid'));
+}</script></body></html>
