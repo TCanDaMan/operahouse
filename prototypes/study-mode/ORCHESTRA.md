@@ -130,3 +130,9 @@ Stage players there: stp (6 trumpets in F), stb1 and stb2 (6 trombones), drum (s
 Rehearsal numbers: 175 at bar 22; 176 at 39; 177 at 85; 178 at 109; 179 at 130; 180 at 151; 181 at 162; 182 at 172; 183 at 198; 184 at 218; 185 at bar 1 of act2-p175.
 
 This stretch brought two additions to the format. A bar of 9/8 is written `4.5` in sections.txt. A player who is printed in 3/4 inside a 9/8 bar gets `[3/4]` in the line's head (`vc [3/4]@179 | ...`): the bar then adds up to 3 quarters and is stretched to the full 9/8. The work folder's expand.py adds shorthand for typing: `n D` = dotted eighth and sixteenth, `n*9` = nine eighths, `n*4/16`, and `a4%c5*6` = the two notes in turn as 32nds, six times (a printed two-note tremolo).
+
+## Pages of act2-p175 (vol. 2, image = bars)
+
+233 (from its second bar) = 1-3; 234 = 4-6; 235 = 7-11; 236 = 12-15; 237 = 16-18; 238 = 19-21; 239 = 22-25; 240 = 26-29; sideways pairs: 241/242 = 30-35; 243/244 = 36-40; 245/246 = 41-45; upright again: 247 = 46-48; 248 = 49-50; 249 = 51-55; 250 = 56-58; 251 = 59-64; 252 = 65-67; 253 = 68-71; 254 = 72-81; 255 = 82-84; 256 = 85-90; 257 = 91-94; 258 = 95-97; 259 = 98-99; 260 = 100-101; 261 = 102-105; 262 = 106-110; 263 = 111-115; 264 = 116-123; 265 = 124-128; 266 = 129-132; 267 = 133-137; 268 = 138-142; 269 = 143-152; 270 = 153-159; 271 = 160-164; 272 = 165-167; 273 = 168-171; 274 = 172-181; 275 = 182-187; 276 = 188-190; 277 = 191-195; 278 = 196-206; 279 = 207-209; 280 = 210-214; 281 = 215-217; 282 = 218-220; 283 = 221-223; 284 = 224-227; 285 = 228-233; 286 = 234-238; 287 = 239-243; 288 = 244-252; 289 = 253-261; 290 (first four bars) = 262-265, then act2-p189.
+
+Rehearsal numbers: 186 at bar 28; 187 at 38; 188 at 51; 189 at 66; 190 at 80; 191 at 98; 192 at 111; 193 at 127; 194 at 160; 195 at 177; 196 at 201; 197 at 213; 198 at 237; 199 at 260.
