@@ -194,7 +194,7 @@ S 202 5 19 22
 K 20 -3
 W 19 0 Noch langsamer werdend.
 W 20 0 Wieder wie zuvor.
-# ? bar 6: the natural is taken to belong to B3 (tied over from bar 5), not to A3. FULL SCORE p. 277: page missing from the scan (printed p. 277), still open
+# FULL SCORE: bar 6: the natural belongs to B3 (second violins B natural, violas A flat, signs printed).
 U1 6 | 0+3:Ab4 3+1:G4
 D1 6 | 0+3:Ab3,^B3 3+1:G3,C4
 L1 6 | 0+1:~D3 1+1:Eb3 2+2:E2
@@ -204,8 +204,8 @@ M 6 0 L slur 6 2
 M 6 1.5 L !
 M 6 2 L dim.
 M 6 3 U dim.
-# ? bar 14, beat 2, last note: no flat is printed before E4, though E natural came in beat 1; entered as E flat like bar 13. FULL SCORE p. 277: page missing from the scan (printed p. 277), still open
-# ? bar 15, beat 4, last chord of the tenor: only F4 is printed; bar 16 has D4 and F4. FULL SCORE p. 277: page missing from the scan (printed p. 277), still open
+# FULL SCORE: bar 14, beat 2, last note: E flat, sign printed (second violins).
+# FULL SCORE: bar 15, beat 4, last chord: F4 with D5 and B4 above it (violas, second violins), as printed here.
 U1 16 | 0+.25:r .25+.5:F4 .75+.25:G4 1+.25:r 1.25+.5:Eb4,Ab4 1.75+.25:E4,B4 2+.25:r 2.25+.5:F4,B4 2.75+.25:Ab4,D5 3+.25:r 3.25+.25:F5 3.5+.5%:~F5,G5,Ab5
 D1 16 | 0+3.25:x 3.25+.5:Ab4 3.75+.25:B4,D5
 S1 16 | 0+.25:x .25+.5:/B3,D4 .75+.25:\B3,D4 1+.25:x 1.25+.5:/B3 1.75+.25:\Ab3 2+.25:r 2.25+.5:Ab3 2.75+.25:B3 3+.25:r 3.25+.5:D4 3.75+.25:D4,F4
