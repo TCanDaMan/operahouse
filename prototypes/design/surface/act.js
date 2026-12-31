@@ -48,38 +48,43 @@ const TINT=[['#f9e8c4','#e7d3c4'],['#e3ead2','#f6e7bd'],['#f3e3bd','#ead0b4'],['
 const wash=scenes.flatMap(s=>[[s.t0/T,tint(s)[0]],[Math.min(1,s.t1/T-1e-6),tint(s)[1]]])
 /* ---------- sound: a recording where there is one (the prelude), the sampled players from there on */
 const SPECIAL={tr:{timpani:'timpaniRoll'},pizz:{celli:'celliPizz',basses:'celliPizz',violins:'violinsPizz'}} // as in sound.js
-const engine=(clock,files,bar)=>m=>{
- const cut=B[bar-1][4],tape=q=>{let a=1,b=clock.length-1;while(a<b){const k=a+b>>1;clock[k][0]<q?a=k+1:b=k}const p=clock[a-1],n=clock[a];return p[1]+(n[1]-p[1])*(q-p[0])/(n[0]-p[0])},cutS=tape(cut),sec=[];let s=cutS
- B.forEach((b,i)=>{if(b[4]<cut)sec.push(tape(b[4]));else{sec.push(s);s+=size(i)*60/b[3]}});const end=s,Base=Tape(clock,files)(m),Plain=m.StudySound.prototype
- const beat=v=>{if(v<cutS){let a=0,b=clock.length-1;while(a<b-1){const k=a+b>>1;clock[k][1]<=v?a=k:b=k}const p=clock[a],n=clock[b];return p[0]+(n[0]-p[0])*(v-p[1])/(n[1]-p[1])}let a=0,b=B.length-1;while(a<b){const k=a+b+1>>1;sec[k]<=v?a=k:b=k-1}return Math.min(T-.001,B[a][4]+(v-sec[a])*B[a][3]/60)}
+/* tapes: the recordings, in order: first and last bar, clock [quarter notes from its start, seconds], files for each sound. fade: it goes on beyond its last bar, so it is taken down there */
+const engine=tapes=>m=>{
+ const line=(c,v,i)=>{let a=1,b=c.length-1;while(a<b){const k=a+b>>1;c[k][i]<v?a=k+1:b=k}const p=c[a-1],n=c[a];return p[1-i]+(n[1-i]-p[1-i])*(v-p[i])/(n[i]-p[i])}
+ const sec=[],R=tapes.map(r=>({...r,q0:B[r.a-1][4],q1:B[r.z-1][4]+size(r.z-1)}));let s=0
+ B.forEach((b,i)=>{const r=R.find(r=>i+1>=r.a&&i<r.z);if(r&&i+1===r.a){r.t0=s;r.len=line(r.clock,r.q1-r.q0,0)}if(r){sec.push(r.t0+line(r.clock,b[4]-r.q0,0));s=r.t0+r.len}else{sec.push(s);s+=size(i)*60/b[3]}})
+ const end=s,Base=Tape([[0,0],[1,1]],{})(m),Plain=m.StudySound.prototype,atQ=q=>R.find(r=>q>=r.q0-1e-6&&q<r.q1-1e-6),atS=v=>R.find(r=>v>=r.t0&&v<r.t0+r.len)
+ const beat=v=>{const r=atS(v);if(r)return Math.min(r.q1-.001,r.q0+line(r.clock,v-r.t0,1));let a=0,b=B.length-1;while(a<b){const k=a+b+1>>1;sec[k]<=v?a=k:b=k-1}return Math.min(T-.001,B[a][4]+(v-sec[a])*B[a][3]/60)}
  return class extends Base{
   constructor(...a){super(...a);this.endSec=end;this.from=0}
-  sec(q){if(q<cut)return tape(q);if(q>=T)return end;const i=barAt(q);return sec[i]+(q-B[i][4])*60/B[i][3]}
+  sec(q){if(q>=T)return end;const r=atQ(q);if(r)return r.t0+line(r.clock,Math.max(0,q-r.q0),0);const i=barAt(q);return sec[i]+(q-B[i][4])*60/B[i][3]}
   bar(q){return this.bars[barAt(q)]}
   at(v){const q=beat(v),b=this.bars[barAt(q)];return{bar:b.n,beat:q-b.start}}
   aim(q){this.from=this.sec(q)}
-  usable(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
-  taped(id){const t=this.playing?this.pos():this.from;return this.usable()&&(id?plays(id)&&t<cutS-2:t<cutS)} // for one player: a little earlier, as notes are made ahead of time
-  cut(i){return i*20>=cutS?null:super.cut(i)}
-  needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
-  // the instruments that play between two moments, where the orchestra is in the notes
-  players(a,z){const o=new Set;for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&(plays(n.line)||sings.has(n.line))){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;if(i!=='piano')o.add(i)}return[...o]}
+  usable(r){return!!r&&this.speed===1&&!this.broken&&!!r.files[this.sound]&&!this.part}
+  tracks(){return R.filter(r=>r.files[this.sound]).map(r=>({t0:r.t0,len:r.len,url:r.files[this.sound],fade:r.fade}))}
+  // for one player: a little later and a little earlier, as notes are made ahead of time and ring on
+  taped(id){const t=this.playing?this.pos():this.from,r=atS(t);return this.usable(r)&&(!id||plays(id)&&t<r.t0+r.len-2&&(t>r.t0+3||!r.t0))}
+  needs(){return this.sound!=='piano'&&atS(this.from)&&!this.taped()?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
+  // the instruments that play between two moments, where the orchestra is in the notes and not in a recording
+  players(a,z){const o=new Set;for(const n of this.notes)if(n.a<z&&n.z>a&&(sings.has(n.line)||plays(n.line)&&!this.usable(atQ(n.t)))){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;if(i!=='piano')o.add(i)}return[...o]}
   // what comes later is fetched while the music plays
   ahead(){if(this.sound==='piano')return;const o=this.players(0,1/0);if(o.length)this.orch.load(o).catch(()=>{})}
-  load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();if(n[0]!=='piano')return this.orch.load(n,{onProgress:f});return n.length<2?this.pianoIn(f):this.orch.load(n.slice(1),{onProgress:f}).then(()=>this.pianoIn())}
+  load(f){if(this.taped()){this.pianoIn().catch(()=>{});const o=this.players(this.from-1,this.from+20);return o.length?this.orch.load(o,{onProgress:f}):Promise.resolve()}const n=this.needs();if(n[0]!=='piano')return this.orch.load(n,{onProgress:f});return n.length<2?this.pianoIn(f):this.orch.load(n.slice(1),{onProgress:f}).then(()=>this.pianoIn())}
   // ten short piano notes are here in a moment; the whole piano takes their place as soon as it has come
   async pianoIn(f){const o=this.orch;if(!o.has('piano')){await o.load(['pianoFirst'],{onProgress:f});if(!o.has('piano')&&o.has('pianoFirst'))o.ready.set('piano',o.ready.get('pianoFirst'))}const all=o.load(['piano']);if(!o.has('piano'))await all}
   async play(a,z,o={}){
    this.halt();if(o.speed)this.speed=o.speed;const b=this.bars[a-1],p=this.sec(b.start+(o.from?.beat||0));this.from=p
-   if(this.taped()){const c=this.cut(Math.floor(p/20));try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
+   if(this.taped()){const c=this.first(p);try{await c.ready}catch(e){console.warn('recording unavailable',e);this.broken=true}}
    await this.load(o.onProgress);if(this.taped())this.lit?.length&&this.all();if(o.lines)this.setLines(o.lines);this.loop=false;this.A=b.sec;this.Z=end+1.5;this.ctx.resume();this.playing=true;this.replan(p);this.frame();this.ahead()
   }
   all(){return this.orch.load([...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir'))]).catch(()=>{})}
   lean(){if(this.lit?.length&&this.playing&&this.taped()&&!this.orch.has('violins'))this.all().then(()=>this.playing&&super.lean());else super.lean()}
-  // where the recording ends, the sampled players of the same names come up
-  tick(){const on=this.taped('vn1');if(on!==this.under){this.under=on;for(const x of Object.values(this.buses||{}))x.b.fade(1.6*m.VOICES[x.line][2]*this.level(x.line),.06)}
-   super.tick();if(!this.playing)return;const w=this.when(cutS,0);for(const r of this.rolling)if(!r.end&&(r.c.i+1)*20>=cutS){r.end=1;const g=r.g.gain,t=Math.max(w,this.ctx.currentTime+.05);g.cancelScheduledValues(t);g.setTargetAtTime(0,t,.5);r.s.stop(t+3)}}
-  sing(n,...a){if(this.usable()&&plays(n.line)&&n.a<cutS-1e-6&&!this.lit?.includes(n.line))return
+  // where a recording ends, the sampled players of the same names come up
+  tick(){const on=this.taped('vn1');if(on!==this.under){this.under=on;for(const x of Object.values(this.buses||{}))x.b.fade(1.6*m.VOICES[x.line][2]*this.level(x.line),.06)}super.tick()}
+  sing(n,...a){const r=plays(n.line)&&!this.lit?.includes(n.line)&&atQ(n.t)
+   // a note tied over the end of a recording is held on by the samples
+   if(this.usable(r)&&a[0]<r.t0+r.len-1e-4){if(n.z<r.t0+r.len+.3)return;a[0]=r.t0+r.len}
    if(this.sound==='piano'||!n.marks.includes('fp')||a[0]!==n.a)return Plain.sing.call(this,n,...a)
    // fp: struck hard, soft at once
    const g=this.ctx.createGain(),at=Math.max(this.when(...a),this.ctx.currentTime)+.12;g.gain.setValueAtTime(1,at);g.gain.setTargetAtTime(.5,at,.12)

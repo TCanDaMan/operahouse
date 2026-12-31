@@ -14,6 +14,8 @@ It shares the viewer, notes and art in `../merged` and adds only what is here.
 From the project files `study-mode/Parsifal Prelude Orchestra v6.mp3` and `Piano v3.mp3`, for N = 0 to 34:
 start at N x 20 - 0.05 s (0 for the first), length 20.1 s (the last orchestra piece 8.3 s, up to where the sound ends; give -ss after -i), 128 kbit/s mp3, named `orch-N.mp3` and `piano-N.mp3`.
 
+Scenes of Act I recorded in Logic (project files `study-mode/scenes/*/mix.mp3`) are cut the same way, from bar 1 of the scene: `p007-0`, and `p056-0` to `p056-41`. Which bars they cover and their clocks: `ACT1_TAPES` in `tape-data.js`.
+
 ## Keep on the page
 Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of the piano version are our own arrangement.
 
