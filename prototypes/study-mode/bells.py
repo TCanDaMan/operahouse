@@ -1,5 +1,5 @@
 """Grail bells with weight.  Logic's Tubular Bells have next to nothing below three times the written pitch, so they sound light and high
-(Tyler, 2026-12-31: "a little too light ... they could be deeper").  Same notes, three deeper versions; the choice is "version" at "bell" in
+(Tyler, 2026-12-31: "a little too light ... they could be deeper").  Tyler compared them and picked 2 ("a bit more depth"). The choice is "version" at "bell" in
 template/orchestra.json: 1 as recorded, 2 more body, 3 an octave deeper, 4 deepest and darkest."""
 import subprocess, numpy as np, polish as Z
 SR=48000
