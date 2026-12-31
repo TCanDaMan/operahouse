@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 147-162 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 147-162 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "second_reading": {
   "by": "not done yet: needs another thread",
   "bars": [],
@@ -61,7 +65,10 @@
      "take me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Unto thy bosom take me!",
+    "forman": "O take me to thy bosom!"
+   },
    "notes": []
   },
   {
@@ -122,7 +129,10 @@
      "cool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thy hot brow, let me soothe it!",
+    "forman": "With my touch let me cool thy brow!"
+   },
    "notes": [
     "lass-dir"
    ]
@@ -153,7 +163,10 @@
      "feel"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Turn thy fair cheek that I smooth it!",
+    "forman": "Thy cheek let me smooth for thee now!"
+   },
    "notes": [
     "lass-dir"
    ]
@@ -184,7 +197,10 @@
      "kiss"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thy mouth give to my kisses!",
+    "forman": "Thy mouth let me close with my kisses!"
+   },
    "notes": [
     "lass-dir"
    ]
@@ -215,7 +231,10 @@
      "am I"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No, here! 'Tis I am the best.",
+    "forman": "No, me! The fairest am I."
+   },
    "notes": []
   },
   {
@@ -288,8 +307,13 @@
      "more sweetly"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "No, I! I am the sweeter.",
+    "forman": "No, I! My scent is the sweetest."
+   },
+   "notes": [
+    "poem-9"
+   ]
   },
   {
    "passage": "They quarrel over Parsifal",
@@ -400,7 +424,10 @@
      "from the narrow space"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ye wild crowd of beautiful flowers, If I am to play, ye must widen your bowers.",
+    "forman": "You wild sweet crush of flower and flesh, am I to play with you, loosen your mesh!"
+   },
    "notes": [
     "wild-hold",
     "hold",
@@ -425,9 +452,13 @@
      "do you squabble"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why quarrel?",
+    "forman": "Why scold us?"
+   },
    "notes": [
-    "zanken"
+    "zanken",
+    "poem-14"
    ]
   },
   {
@@ -448,8 +479,13 @@
      "you quarrel with each other"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "'Tis your riot.",
+    "forman": "You keep not peace."
+   },
+   "notes": [
+    "poem-14"
+   ]
   },
   {
    "passage": "They quarrel over Parsifal",
@@ -470,7 +506,10 @@
      "only over you"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "We quarrel for thee.",
+    "forman": "Our strife is for thee."
+   },
    "notes": [
     "zanken"
    ]
@@ -493,7 +532,10 @@
      "avoid (said to several)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Then quiet.",
+    "forman": "Then cease!"
+   },
    "notes": []
   },
   {
@@ -522,8 +564,13 @@
      "he wants me"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Back with you! See, he wants me.",
+    "forman": "Away from him! Me he has chosen."
+   },
+   "notes": [
+    "poem-18"
+   ]
   },
   {
    "passage": "They quarrel over Parsifal",
@@ -543,7 +590,10 @@
      "rather"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Me, rather!",
+    "forman": "Me rather!"
+   },
    "notes": []
   },
   {
@@ -564,7 +614,10 @@
      "me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No, me!",
+    "forman": "No, me!"
+   },
    "notes": []
   },
   {
@@ -610,7 +663,10 @@
      "from you"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou shunnest me?",
+    "forman": "Forbid'st thou me?"
+   },
    "notes": [
     "wehren"
    ]
@@ -629,8 +685,13 @@
      "you scare me away"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Flyest me?",
+    "forman": "Driv'st thou me back?"
+   },
+   "notes": [
+    "poem-23"
+   ]
   },
   {
    "passage": "They mock him",
@@ -648,9 +709,13 @@
      "you keep me off, refuse me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou shunnest me?",
+    "forman": "Forbid'st thou me?"
+   },
    "notes": [
-    "wehren"
+    "wehren",
+    "poem-23"
    ]
   },
   {
@@ -679,7 +744,10 @@
      "in front of women"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Art with women so wary?",
+    "forman": "Have women taught thee to fear them?"
+   },
    "notes": []
   },
   {
@@ -705,7 +773,10 @@
      "in front of women"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Art with women so wary?",
+    "forman": "Have women taught thee to fear them?"
+   },
    "notes": []
   },
   {
@@ -731,9 +802,13 @@
      "not to dare"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Of thy favour chary?",
+    "forman": "Thyself wilt thou trust not near them?"
+   },
    "notes": [
-    "getrauen"
+    "getrauen",
+    "poem-27"
    ]
   },
   {
@@ -763,7 +838,10 @@
      "and cold one"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The cold trembler! see how he cowers!",
+    "forman": "What keeps thee thus so sluggish and chilly?"
+   },
    "notes": [
     "schlimm",
     "zager"
@@ -841,7 +919,10 @@
      "the butterfly (it is wooed)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Wouldst see the butterfly wooed by the flowers?",
+    "forman": "Are butterflies wooed by the rose or the lily?"
+   },
    "notes": [
     "umbuhlen"
    ]
@@ -948,7 +1029,10 @@
      "to, from the fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Fool! we refuse him!",
+    "forman": "He will not awaken!"
+   },
    "notes": [
     "thor"
    ]
@@ -969,8 +1053,13 @@
      "we give him up as lost"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "I'm willing to lose him.",
+    "forman": "I leave him forsaken!"
+   },
+   "notes": [
+    "poem-36"
+   ]
   },
   {
    "passage": "They mock him",
@@ -1000,9 +1089,13 @@
      "chosen"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "We others will choose him.",
+    "forman": "By us to be taken!"
+   },
    "notes": [
-    "erkoren"
+    "erkoren",
+    "poem-37"
    ]
   },
   {
@@ -1028,7 +1121,10 @@
      "for us, to us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No, we!",
+    "forman": "No, us!"
+   },
    "notes": []
   },
   {
@@ -1214,7 +1310,10 @@
      "you do not catch me"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No more! You'll catch me not!",
+    "forman": "Give o'er! You catch me not!"
+   },
    "notes": [
     "fangt"
    ]
@@ -1233,7 +1332,10 @@
      "his name"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Parsifal!",
+    "forman": "Parsifal!"
+   },
    "notes": [
     "parsifal-name"
    ]
@@ -1252,7 +1354,10 @@
      "stay, linger"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "tarry!",
+    "forman": "Tarry!"
+   },
    "notes": [
     "weile"
    ]
@@ -1271,7 +1376,10 @@
      "his name"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Parsifal...?",
+    "forman": "Parsifal..?"
+   },
    "notes": [
     "parsifal-name"
    ]
@@ -1306,9 +1414,13 @@
      "the mother"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "So once, when dreaming, my mother called me.",
+    "forman": "So named me once in a dream my mother."
+   },
    "notes": [
-    "traeumend"
+    "traeumend",
+    "poem-49"
    ]
   },
   {
@@ -1329,7 +1441,10 @@
      "his name"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here bide thee, Parsifal!",
+    "forman": "Here linger, Parsifal!"
+   },
    "notes": [
     "weile"
    ]
@@ -1364,7 +1479,10 @@
      "together, at once"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where joy and gladness on thee shall fall.",
+    "forman": "With weal and bliss for thee comes my call."
+   },
    "notes": [
     "gruesset",
     "heil-wonne",
@@ -1409,7 +1527,10 @@
      "appointed, ordered"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ye frivolous wantons, leave him in peace: Flow'rs soon to be faded, He came not here for your delight!",
+    "forman": "You babe-hearted wooers, leave his side; fast-withering flowers, he was not for your pastime made!"
+   },
    "notes": [
     "buhlen",
     "welkend"
@@ -1445,7 +1566,10 @@
      "many a hero"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Go home, tend the wounded: Lonely awaits you many a knight.",
+    "forman": "Go home, see to the wounded: many a hero waits your aid."
+   },
    "notes": [
     "pfleget",
     "erharrt"
@@ -1469,7 +1593,10 @@
      "to leave"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thus to leave thee,",
+    "forman": "Hence we scatter heavy-hearted,"
+   },
    "notes": []
   },
   {
@@ -1491,7 +1618,10 @@
      "to avoid, to keep away from"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "thus to sever",
+    "forman": "Hence we scatter heavy-hearted,"
+   },
    "notes": []
   },
   {
@@ -1512,7 +1642,10 @@
      "how painful"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Alas! Alas,",
+    "forman": "with grief, with grief we flee!"
+   },
    "notes": []
   },
   {
@@ -1533,7 +1666,10 @@
      "woe"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Alas! Alas,",
+    "forman": "with grief, with grief we flee!"
+   },
    "notes": []
   },
   {
@@ -1558,7 +1694,10 @@
      "for the torment"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Alas! Alas, what pain!",
+    "forman": "with grief, with grief we flee!"
+   },
    "notes": []
   },
   {
@@ -1619,7 +1758,10 @@
      "to be"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "From all we'd gladly part for ever, With thee but to remain.",
+    "forman": "From all we freely could have parted, with him alone to be."
+   },
    "notes": [
     "alle-allein"
    ]
@@ -1648,7 +1790,10 @@
      "to be"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "With thee but to remain.",
+    "forman": "with him alone to be."
+   },
    "notes": []
   },
   {
@@ -1679,7 +1824,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Farewell! farewell! Thou fair one, thou proud one! Thou Fool!",
+    "forman": "Farewell! Farewell! Thou lurer! Thou spurner! Thou fool!"
+   },
    "notes": [
     "leb-wohl",
     "stolzer",
@@ -1709,7 +1857,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Farewell! thou proud one! Thou Fool!",
+    "forman": "Farewell! Thou spurner! Thou fool!"
+   },
    "notes": [
     "leb-wohl",
     "stolzer",
@@ -1742,7 +1893,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Farewell! farewell! Thou fair one, thou proud one! Thou Fool!",
+    "forman": "Farewell! Farewell! Thou lurer! Thou spurner! Thou fool!"
+   },
    "notes": [
     "leb-wohl",
     "stolzer",
@@ -1773,7 +1927,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Farewell! farewell! Thou fair one, thou proud one! Thou Fool!",
+    "forman": "Farewell! Farewell! Thou lurer! Thou spurner! Thou fool!"
+   },
    "notes": [
     "leb-wohl",
     "stolzer",
@@ -1806,7 +1963,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Farewell! farewell! Thou fair one, thou proud one! Thou Fool!",
+    "forman": "Farewell! Farewell! Thou lurer! Thou spurner! Thou fool!"
+   },
    "notes": [
     "leb-wohl",
     "stolzer",
@@ -1836,7 +1996,10 @@
      "you fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou fair one, thou proud one! Thou Fool!",
+    "forman": "Thou lurer! Thou spurner! Thou fool!"
+   },
    "notes": [
     "stolzer",
     "thor"
@@ -1859,7 +2022,10 @@
      "fool"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Fool!",
+    "forman": "fool!"
+   },
    "notes": [
     "thor"
    ]
@@ -1890,7 +2056,10 @@
      "dreamed"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Was all this nothing but a dream?",
+    "forman": "What happened was it all a dream?"
+   },
    "notes": [
     "nun-dreamed"
    ]
@@ -2008,6 +2177,38 @@
   "nun-dreamed": {
    "flag": "a choice",
    "text": "hab' ich nun geträumt: nun can be \"now\" or \"just now\". The line has no answer; Kundry stands before him when he looks round."
+  },
+  "poem-9": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Nein ich! Duft' ich doch süsser, \"No, I! For I smell sweeter\"; the score has Nein! Ich dufte süsser."
+  },
+  "poem-14": {
+   "flag": "sung text differs",
+   "text": "The printed poem has only Weil ihr streitet; the score adds euch. Same sense."
+  },
+  "poem-18": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Weiche du!, \"you, give way!\"; the score has Du lass' von ihm, \"you, leave him alone\"."
+  },
+  "poem-23": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Du wehrest mir? and Scheuchest mich? The score fills them out: Du wehrest mich von dir?, \"you keep me off from you?\", and Du scheuchest mich fort?, \"you scare me away?\""
+  },
+  "poem-27": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Magst nicht dich getrauen?; the score has Mag'st dich nicht getrauen? Same sense."
+  },
+  "poem-36": {
+   "flag": "sung text differs",
+   "text": "The printed poem gives this to one maiden alone: Ich geb' ihn verloren, \"I give him up\"; in the score it is \"we\"."
+  },
+  "poem-37": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Uns sei er erkoren!, \"let him be the one chosen for us\", as an answer from another group. The score adds doch, \"but still\"."
+  },
+  "poem-49": {
+   "flag": "compared",
+   "text": "The printed poem has the same words, with no commas to settle whether the mother or the son was dreaming. Corder and Forman both keep the question open."
   }
  },
  "stage": [

@@ -1,10 +1,14 @@
 {
  "status": "draft, not reviewed",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 189-201 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 189-201 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "poem_checked": false,
- "older_checked": false,
+ "poem_checked": true,
+ "older_checked": true,
  "second_reading": {
   "by": "Parsifal pages 213-228 thread (claude/project-thread-ixc6zj)",
   "bars": [
@@ -101,7 +105,11 @@
    "notes": [
     "joined",
     "sendung"
-   ]
+   ],
+   "older": {
+    "corder": "Eternally Should I be damned with thee, If for one hour I forgot my holy mission, Within thy arm's embracing!",
+    "forman": "For evermore would'st thou with me be lost, could I forget the work that I was sent for, an hour upon thy bosom!"
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -139,7 +147,11 @@
    ],
    "notes": [
     "heil"
-   ]
+   ],
+   "older": {
+    "corder": "To thy help also am I sent. If of thy cravings thou repent.",
+    "forman": "With weal for thee too I am here, from love-sting if thou keepest clear."
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -187,7 +199,11 @@
     "labe",
     "labung-object",
     "quell"
-   ]
+   ],
+   "older": {
+    "corder": "The solace, which shall end thy sorrow, Yields not that spring from which it flows:",
+    "forman": "The salves, whose touch will end thy pain, yields not the well from which it flows:"
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -238,8 +254,13 @@
    "notes": [
     "heil",
     "eh-nicht",
-    "spenden"
-   ]
+    "spenden",
+    "poem-3"
+   ],
+   "older": {
+    "corder": "Salvation canst thou never borrow. Till that same spring in thee shall close.",
+    "forman": "thy search for weal is waste and vain until that well to thee shall close;"
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -306,8 +327,13 @@
    "notes": [
     "ein-andres",
     "schmachten",
-    "ertoedten"
-   ]
+    "ertoedten",
+    "poem-4"
+   ],
+   "older": {
+    "corder": "Far other 'tis, far other, aye! For which I saw, with pitying eyes, That brotherhood distrest and pining, Their lives tormented and declining.",
+    "forman": "another is it, another, ah! for which I wildly saw them yearn, the brothers there, in pangs of dread who make their bodies sore and dead."
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -346,7 +372,11 @@
    "notes": [
     "quell",
     "heil"
-   ]
+   ],
+   "older": {
+    "corder": "But who with certain clearness knows The source whence true salvation flows?",
+    "forman": "But straight and plainly who can tell the only weal's unfailing well?"
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -376,7 +406,11 @@
    ],
    "notes": [
     "rettung-flucht"
-   ]
+   ],
+   "older": {
+    "corder": "Oh mis'ry! What a course is this!",
+    "forman": "Oh, sorrow! Flight of every stay!"
+   }
   },
   {
    "passage": "Parsifal's answer",
@@ -420,7 +454,11 @@
     "wahn",
     "sucht",
     "schmachten"
-   ]
+   ],
+   "older": {
+    "corder": "Oh wild hallucination! In such a search for sacred bliss Thus to desire the soul's damnation!",
+    "forman": "How world and dream benight us! Tow'rd highest weal the while we strongly pray, that thirst for hell's own fount should smite us!"
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -458,7 +496,11 @@
    ],
    "notes": [
     "welthellsichtig"
-   ]
+   ],
+   "older": {
+    "corder": "And was it my kiss This great knowledge conveyed thee?",
+    "forman": "My kiss if it was that the world to thy sight has unclouded,"
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -496,7 +538,11 @@
    ],
    "notes": [
     "gottheit"
-   ]
+   ],
+   "older": {
+    "corder": "If in my arms I might take thee, 'T would then a god surely make thee!",
+    "forman": "when locks thee my love's full-folding, a god will my arms be holding!"
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -564,8 +610,13 @@
     "erloesen",
     "amt",
     "fuer-sie",
-    "wunde"
-   ]
+    "wunde",
+    "poem-10"
+   ],
+   "older": {
+    "corder": "Redeem the world then, if 'tis thy aim: Stand as a god revealed; For this hour let me perish in flame, Leave aye the wound unhealed.",
+    "forman": "The world redeem if such thou must: to godhood if here thou grow, for that let me from heaven be thrust, and endless be my woe!"
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -596,7 +647,11 @@
    "notes": [
     "erloesen",
     "frevlerin"
-   ]
+   ],
+   "older": {
+    "corder": "Redemption, sinner, I offer e'en thee",
+    "forman": "Redemption, sinner, I bring to thee too."
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -638,8 +693,13 @@
    ],
    "notes": [
     "erloesen",
-    "gabst"
-   ]
+    "gabst",
+    "poem-12"
+   ],
+   "older": {
+    "corder": "Let me, divine one, but love thee; Redemption then should I see.",
+    "forman": "Thee let me love in thy godhood, redemption thou bringest me then."
+   }
   },
   {
    "passage": "Kundry's offer",
@@ -680,8 +740,13 @@
     ]
    ],
    "notes": [
-    "weg"
-   ]
+    "weg",
+    "poem-13"
+   ],
+   "older": {
+    "corder": "Love and Redemption thou shalt lack not, If the way To Amfortas thou wilt shew.",
+    "forman": "Love and redemption both thou winnest, show'st thou me to Amfortas hence the way."
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -709,7 +774,11 @@
      "find"
     ]
    ],
-   "notes": []
+   "notes": [],
+   "older": {
+    "corder": "Thou never shalt find it!",
+    "forman": "Never think thou to find him!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -765,7 +834,11 @@
     "verfallen",
     "schmachluestern",
     "lachen"
-   ]
+   ],
+   "older": {
+    "corder": "Let the doomed one perish for ever. The shame seeker, Joy-destitute, Whom I have laughed at, laughed at, laughed at! Ha ha!",
+    "forman": "Who is fallen, leave him unfriended, the woe-sufferer, shame-welcomer, whom once I laughed at, laughed at, laughed at! Ha ha!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -794,8 +867,13 @@
     ]
    ],
    "notes": [
-    "speer"
-   ]
+    "speer",
+    "poem-16"
+   ],
+   "older": {
+    "corder": "He fell by his own good spear?",
+    "forman": "When pricked him his proper spear!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -829,8 +907,13 @@
    ],
    "notes": [
     "wehr",
-    "durft"
-   ]
+    "durft",
+    "poem-17"
+   ],
+   "older": {
+    "corder": "Who dared raise against him the holy gear?",
+    "forman": "With holy lance to wound him who lacked the fear?"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -865,7 +948,11 @@
    "notes": [
     "er",
     "lachen"
-   ]
+   ],
+   "older": {
+    "corder": "He, he, Who puts my laughter to flight:",
+    "forman": "He, He, who smote once low the pride of my mocking spite,"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -900,7 +987,11 @@
    "notes": [
     "fluch",
     "er"
-   ]
+   ],
+   "older": {
+    "corder": "His curse, ha! doth lend me might:",
+    "forman": "his curse, ha! it gives me might;"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -943,7 +1034,11 @@
    "notes": [
     "wehr",
     "mitleid"
-   ]
+   ],
+   "older": {
+    "corder": "For thyself the Spear doth await If thou dost pity the sinner's fate!",
+    "forman": "on the spear I call to be also thy bane, who hallow'st the sinner with fellow-pain!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -965,7 +1060,11 @@
    ],
    "notes": [
     "wahn"
-   ]
+   ],
+   "older": {
+    "corder": "Ha! madness!",
+    "forman": "Ha! Madness!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -991,7 +1090,11 @@
    ],
    "notes": [
     "mitleid"
-   ]
+   ],
+   "older": {
+    "corder": "Pity! pity me, pray!",
+    "forman": "Suffer with me! With me!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -1047,7 +1150,11 @@
     "mein-dein",
     "geleit",
     "weg"
-   ]
+   ],
+   "older": {
+    "corder": "One single hour with me, One single hour with thee, Then, the wished-for Path thou shalt straightway see!",
+    "forman": "A single hour be mine, one hour let me be thine: and forth to guide thee shalt thou be shown a sign!"
+   }
   },
   {
    "passage": "Kundry's rage",
@@ -1073,7 +1180,11 @@
    ],
    "notes": [
     "vergeh"
-   ]
+   ],
+   "older": {
+    "corder": "Begone, detestable wretch!",
+    "forman": "Unblessed woman, begone!"
+   }
   },
   {
    "passage": "Kundry's curse",
@@ -1111,7 +1222,11 @@
    ],
    "notes": [
     "haltet"
-   ]
+   ],
+   "older": {
+    "corder": "Hither! Hither! Oh help! Seize on the caitiff! Oh help!",
+    "forman": "Hither! Hither! With help! Hands to withhold him! To me!"
+   }
   },
   {
    "passage": "Kundry's curse",
@@ -1150,7 +1265,11 @@
    "notes": [
     "wehr",
     "weg"
-   ]
+   ],
+   "older": {
+    "corder": "Ward all the ways there! Ward ev'ry passage!",
+    "forman": "Yield him no flight-way! Yield him no passage!"
+   }
   },
   {
    "passage": "Kundry's curse",
@@ -1208,7 +1327,11 @@
    ],
    "notes": [
     "weg"
-   ]
+   ],
+   "older": {
+    "corder": "For, fled'st thou from hence, and foundest All the ways of the world, The one that thou seek'st, That pathway ne'er shalt thou pass through!",
+    "forman": "And fled'st thou from here and foundest all the ways of the world, the way that thou seek'st should still be far from thee hidden!"
+   }
   },
   {
    "passage": "Kundry's curse",
@@ -1261,8 +1384,13 @@
     ]
    ],
    "notes": [
-    "verwuenschen"
-   ]
+    "verwuenschen",
+    "poem-28"
+   ],
+   "older": {
+    "corder": "All paths and courses, Which from me would part thee, Here I curse them to thee:",
+    "forman": "For path and passage, that hence may lead thee, so I curse them to thee:"
+   }
   },
   {
    "passage": "Kundry's curse",
@@ -1310,7 +1438,11 @@
     "irre",
     "weihen",
     "geleit"
-   ]
+   ],
+   "older": {
+    "corder": "Wander, wander, Thou whom I trust, Thee will I give as his guide!",
+    "forman": "Stray-foot! Stray-foot, so well to me known, I give thee to him for a guide!"
+   }
   },
   {
    "passage": "Klingsor and the spear",
@@ -1341,7 +1473,11 @@
    "notes": [
     "bannen",
     "wehr"
-   ]
+   ],
+   "older": {
+    "corder": "Halt there! I'll ban thee with befitting gear:",
+    "forman": "Hold! With the fitting tool I stay thee here:"
+   }
   },
   {
    "passage": "Klingsor and the spear",
@@ -1377,7 +1513,11 @@
     "thor",
     "meister",
     "speer"
-   ]
+   ],
+   "older": {
+    "corder": "The Fool shall perish by his Master's spear!",
+    "forman": "the fool I catch upon his master's spear!"
+   }
   },
   {
    "passage": "Klingsor and the spear",
@@ -1404,7 +1544,11 @@
    "notes": [
     "bannen",
     "zeichen"
-   ]
+   ],
+   "older": {
+    "corder": "This sign I make, and ban thy cursed magic:",
+    "forman": "Behold the sign with which thy spell I wilder."
+   }
   },
   {
    "passage": "Klingsor and the spear",
@@ -1463,8 +1607,13 @@
    "notes": [
     "wunde",
     "schliesse",
-    "quell"
-   ]
+    "quell",
+    "poem-33"
+   ],
+   "older": {
+    "corder": "As the wound shall be closed, Which thou with this once clovest, To wrack and to ruin Falls thy unreal display!",
+    "forman": "As the spear shall close the wound that with it thou madest, in darkness and ruin tumble thy treacherous show!"
+   }
   },
   {
    "passage": "Klingsor and the spear",
@@ -1497,8 +1646,13 @@
     ]
    ],
    "notes": [
-    "weisst"
-   ]
+    "weisst",
+    "poem-34"
+   ],
+   "older": {
+    "corder": "Thou know'st Where only we shall meet again!",
+    "forman": "Thou know'st where only thou wilt see me more!"
+   }
   }
  ],
  "notes": {
@@ -1681,6 +1835,46 @@
   "weisst": {
    "flag": "easy to miss",
    "text": "He does not say where. With the way to Amfortas in dispute, it is most likely the realm of the Grail; Kundry is found there in Act III."
+  },
+  "poem-3": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wenn jener Quell sich dir nicht schliesst, \"if that spring does not close for you\"; the score has eh', \"before\". With eh' the nicht is an extra negative that is not translated: \"until that spring closes\". Corder and Forman both have this sense."
+  },
+  "poem-4": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Ein andrer ist's, ein andrer, masculine, so it means another spring; the score has Ein And'res, \"another thing\". Forman translated the poem."
+  },
+  "poem-10": {
+   "flag": "sung text differs",
+   "text": "The printed poem has für sie lasse mich ewig verdammt; the score adds dann, \"then\"."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Erlösung gabst du dann mir, \"you then gave me redemption\"; the score adds auch, \"me too\". The poem prints gabst as a plain past too, but both older versions take it as what would follow."
+  },
+  "poem-13": {
+   "flag": "sung text differs",
+   "text": "The printed poem has soll dir lohnen, \"shall reward you\"; the score has werden, \"shall be yours\"."
+  },
+  "poem-16": {
+   "flag": "sung text differs",
+   "text": "The printed poem has a question mark, Ihn traf ja der eig'ne Speer?; the score has an exclamation mark."
+  },
+  "poem-17": {
+   "flag": "sung text differs",
+   "text": "The printed poem has mit heil'ger Wehr; the score has mit der heil'gen Wehr. Same sense."
+  },
+  "poem-28": {
+   "flag": "sung text differs",
+   "text": "The printed poem has die mir dich entführen, \"which carry you off from me\"; the score has die dich mir entführen. Same sense."
+  },
+  "poem-33": {
+   "flag": "sung text differs",
+   "text": "The printed poem has stürze die trügende Pracht, \"let the deceiving splendour fall\"; the score has stürz' er, \"let it, the spear, cast down\"."
+  },
+  "poem-34": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wo einzig du mich wiedersieh'st, \"where alone you will see me again\"; the score has wo du mich wieder finden kannst, \"where you can find me again\". Corder and Forman translated the poem, hence their \"only\"."
   }
  },
  "stage": [
