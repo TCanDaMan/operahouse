@@ -20,29 +20,18 @@ about = json.loads(subprocess.check_output(
     ["node", "-e", f"const s=require('fs').readFileSync({json.dumps(str(web / 'merged/about.js'))},'utf8');"
      "console.log(JSON.stringify(new Function(s+';return ABOUT')().prelude))"]))
 
-BOT = dict(treble8=23, treble=30, alto=24, tenor=22, bass=18)
-TOP = dict(treble=77, treble8=65, alto=67, tenor=64, bass=57)
 KIND = {**dict.fromkeys(["fl", "ob", "eh", "cl", "bn", "cbn"], "w"), **dict.fromkeys(["hn", "tp", "tb", "tu"], "b"),
         "timp": "t", **dict.fromkeys(["vn", "va", "vc", "cb"], "s")}
 B = score["bars"]
 T = B[-1][4] + B[-1][0] * 4 / B[-1][1]
 
-def clef_at(l, bar, beat):
-    c = l["clef"]
-    for b, q, name in l["cl"]:
-        if b < bar or (b == bar and q <= beat + .002):
-            c = name
-    return c
-
-def room(l, S):
-    m = sorted(n[3] for n in S)
-    fit = lambda x: max(1.2, min(5, x / 3.4 + 1.4))
-    q = lambda f: m[int(f * (len(m) - 1))]
-    top = TOP[l["clef"]]
-    return [fit(q(.98) - top), fit(top - 13 - q(.02))]
+# how far each line's engraving reaches above and below its staff, bar by bar: sky.js of the web player
+reach = json.loads(subprocess.check_output(
+    ["node", "-e", f"const S=require({json.dumps(str(web / 'merged/sky.js'))}),E=JSON.parse(require('fs').readFileSync({json.dumps(str(web / 'merged/engraving.json'))},'utf8'));"
+     f"E.bars[0]=965;console.log(JSON.stringify(E.lines.map(l=>{{const o=S.add(S.make({len(B)}),l,E.bars,E.glyphs);return[o.u0,o.u1,o.d0,o.d1].map(a=>[...a])}})))"]))
 
 lines = []
-for l, E in zip(score["lines"], eng["lines"]):
+for l, E, R in zip(score["lines"], eng["lines"], reach):
     assert len(l["n"]) == len(E["h"]), l["id"]
     notes, sounding = [], []
     for n, h in zip(l["n"], E["h"]):
@@ -72,7 +61,7 @@ for l, E in zip(score["lines"], eng["lines"]):
         assert b[0] == b[6] and b[2] == b[4]
         beams.append([b[0], (b[1] + b[7]) / 2, b[2], (b[3] + b[5]) / 2, abs(b[7] - b[1])])
     lines.append(dict(id=l["id"], name=l["name"], kind=kind, clef=l["clef"], clefs=[[c[0], c[1], c[2]] for c in l["cl"]],
-                      shift=l["shift"], room=room(l, [n for _, n, _ in sounding]), notes=notes,
+                      shift=l["shift"], reach=R, notes=notes,
                       glyphs=E["g"], strokes=E["l"], beams=beams, slurs=E["s"], hairpins=E["p"], dots=E["d"],
                       words=[dict(x=t[0], y=t[1], s=t[2]) for t in E["t"]]))
 
