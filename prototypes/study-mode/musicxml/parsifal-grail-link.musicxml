@@ -9016,9 +9016,13 @@
           <octave>3</octave>
         </pitch>
         <duration>240</duration>
+        <tie type="start"/>
         <voice>5</voice>
         <type>eighth</type>
         <staff>2</staff>
+        <notations>
+          <tied type="start"/>
+        </notations>
       </note>
     </measure>
     <measure number="18">
@@ -9053,9 +9057,13 @@
           <octave>3</octave>
         </pitch>
         <duration>240</duration>
+        <tie type="stop"/>
         <voice>5</voice>
         <type>eighth</type>
         <staff>2</staff>
+        <notations>
+          <tied type="stop"/>
+        </notations>
       </note>
       <note>
         <pitch>

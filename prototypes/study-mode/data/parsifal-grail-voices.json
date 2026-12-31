@@ -8372,6 +8372,7 @@
      "len": 4.0,
      "midi": 44,
      "pitch": "Ab2",
+     "tied": true,
      "id": "b2.pianoR.1"
     },
     {
@@ -8416,6 +8417,7 @@
      "len": 2.0,
      "midi": 44,
      "pitch": "Ab2",
+     "tied": true,
      "id": "b5.pianoR.1"
     },
     {
@@ -12619,6 +12621,7 @@
      "len": 2.0,
      "midi": 43,
      "pitch": "G2",
+     "tied": true,
      "id": "b23.pianoR.1"
     },
     {
@@ -41142,6 +41145,7 @@
      "len": 0.5,
      "midi": 51,
      "pitch": "Eb3",
+     "tied": true,
      "id": "b17.pianoL.1"
     },
     {
@@ -41340,6 +41344,7 @@
      "len": 0.5,
      "midi": 56,
      "pitch": "Ab3",
+     "tied": true,
      "id": "b18.pianoL.1"
     },
     {
