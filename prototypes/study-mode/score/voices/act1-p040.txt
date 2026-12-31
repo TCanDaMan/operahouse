@@ -2758,7 +2758,7 @@ R1 258 | 0+.5:r .5+.125:E4 .625+.125:D4 .75+.125:C#4 .875+.125:B3 1+1:A#3 2+.75:
 D1 258 | 0+1:A#3 1+1:r 2+2:r
 L1 258 | 0+1:~E3,G3 1+1:D3,E3,G3 2+.75:~D3,E3,G3 2.75+.25:C#3,E3 3+.75:C#3,E3 3.75+.25:C3,E3
 S1 258 | 0+.5:~F#2 .5+.5:r 1+1:r 2+2:r
-# ? bar 259 R1: the scan is smudged on beat 2; read as D4 E4, then C4 with G4 (the upper note could be A flat 4, and has a sign in front of it)
+# ? bar 259 R1: the scan is smudged on beat 2; read as D4 E4, then C#4 with G4 (the sharp on C just before still holds, no natural is printed) (the upper note could be A flat 4, and has a sign in front of it)
 M 259 2 U f (Hb.)
 M 259 0 R1 slur 259 .75
 M 259 1 R1 wedge-5/3
@@ -2768,7 +2768,7 @@ M 259 1 L1 wedge-2
 V gur 259 | 0+4:r
 V par 259 | 0+4:r
 V kun 259 | 0+1:r 1+.5:r 1.5+.5:Bb4=Zu 2+1.5:D5=End' 3.5+.5:D5=ihr
-R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,E4 4/3+1/3:C4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
+R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,E4 4/3+1/3:C#4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
 D1 259 | 0+1:G3 1+1:r 2+2:r
 L1 259 | 0+.75:C3 .75+.25:B2 1+.5:Bb2 1.5+.5:G2 2+.5:E2 2.5+.5:r 3+1:r
 S1 259 | 0+1:E3 1+1:r 2+2:r
@@ -2828,6 +2828,7 @@ V gur 263 | 0+4:r
 V par 263 | 0+4:r
 V kun 263 | 0+2:r 2+.5:r 2.5+.5:D5=Ich 3+.5:D5=ritt 3.5+.5:D5=vor-
 R1 263 | 0+1:r 1+1:F3,G#3 2+.75:~F3,G#3 2.75+.25:F3,A3 3+.75:F3,A3 3.75+.25:F3,Bb3
+# ? bar 263 L1: C#3 as printed (two sharps in the key); the same chord in bars 249 and 250 has C natural. Compare with the full score
 L1 263 | 0+.5:A3 .5+.5:r 1+1:C#3,D3 2+.75:~C#3,D3 2.75+.25:B2,D3 3+.75:B2,D3 3.75+.25:Bb2,D3
 M 264 1 U <
 M 264 1 L <
