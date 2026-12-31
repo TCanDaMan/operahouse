@@ -303,6 +303,7 @@ tb12@130 | !f <g#3~,f=3~>/2 <g3,f3>/8 r8 r4
 tb12@136 | !pp <a3~,f#3~>/2. <a3,f3>/8 r8
 tb3@129 | r4 !f a3/4 b3/4 c=4/4 | !f d3/2~ d3/8 r8 r4 | !p d3/1~ | !p d3/1~ | d3/1~ | !pp d3/1
 tb3@136 | !pp c#3/2.~ c3/8 r8
+tu@130 | !f d2/2~ d2/8 r8 r4 | !p d2/1~ | !p d2/1~ | d2/1~ | !pp d2/1
 timp@130 | !p d3/1:tr | d3/1:tr | !p d3/1:tr | d3/1:tr | !pp d3/1:tr
 timp@136 | !pp c#3/1:tr | c#3/1:tr | c#3/2.:tr !p c3/8 r8
 vn1@113 | r2 !f <b5,d5,f#4>/4 r4 | !f a#4/4 r4 r2 | r4 !f c#6/4~ c6/8. c=6/16 b5/16 g#5/16 e#5/16t d5/16t b4/16t | r4 !f c#6/4~ c6/8. c=6/16 b5/16 g#5/16 e#5/16t d5/16t b4/16t | r4 !f d#6/4~ d6/8. d=6/16 c#6/16 b5/16 g#5/16t e#5/16t d5/16t | r4 !f f#6/8. e#6/16 d6/16 b5/16 g#5/16t g=5/16t f#5/16t e#5/16t d5/16t b4/16t g#4/16t g=4/16t f#4/16t | !fp f=4/8. e4/16 d#4/8. c=5/16 b4/8. e5/16 d#5/8. f#5/16 | f=5/8 r8 r4 r4 r8. !p g5/16 | f#5/8. g5/16 f#5/8. g5/16 f#5/8. g5/16 f#5/8. f=5/16 | !fp e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t | !p g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t g5/8t | !fp e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t e5/8t | !p c#5/8t c#5/8t c#5/8t c#5/8t c#5/8t c#5/8t <e5,c#5>/8t <e5,c#5>/8t <e5,c#5>/8t <e5,c#5>/8t <e5,c#5>/8t <e5,c#5>/8t
@@ -320,7 +321,6 @@ vc@135 | !pp g#2/1 | !pp <c#3,c#2>/8 r8 r4 r2 | r1 | r4 !sf c#3/8 r8 r2 | !p c#3
 cb@113 | r2 !f f#2/4 r4 | !f f#3/4 r4 r2 | r4 !f b2/4 b3/8 r8 r4 | r4 !f b2/4 b3/8 r8 r4 | r4 !f d3/4 d4/8 r8 r4 | r4 !f e#3/2 g#3/8 r8 | !fp e=3/2.~ e3/8 r8 | !fp e3/2.~ e3/8 r8 | r1 | r1 | !fp f#4/2~ f4/8 r8 r4
 cb@126 | !p c#3/2. b2/4 | !fp bb2/4. a2/8 g2/4 f=2/4 | !f e2/2~ e2/8 r8 r4 | r4 !f a3/4~ a3/8 g3/8 f=3/8 e3/8 | d3/4~ d3/8 r8 r2
 cb@135 | !pp g#2/1 | r1 | r1 | r1 | r1 | !p e3/8 r8 r4 r2 | !p g=3/8 r8 r4 r2 | !f c#3/4 r4 r2 | !fp c#3/4 r4 r2 | c#3/4 r4 r2 | !pp f#3/1~ | f#3/2. f=3/4 | e3/1~ | e3/4 r4 r2 | r1 | r1 | r1 | r1 | r1 | r1 | r1 | r2 r8 b3/4 b3/8 | !f bb3/4 r4 r2 | r2 r4 !p a3/8 r8
-cbtuba@130 | !f d2/2~ d2/8 r8 r4 | !p d2/1~ | !p d2/1~ | d2/1~ | !pp d2/1
 @bars 159-205 3/4 key=-1
 fl1@159 | r4 !ff c=6/2~ | c6/8 r8 r4 r4
 fl1@166 | !f bb5/8 a5/4 g#5/4 g=5/8
@@ -546,6 +546,8 @@ tb12@250 | !ff <e4~,c4~>/1 | <e4,c4>/2 <d#4,b#3>/2 | <d=4~,b=3~>/1 | <d4,b3>/1 |
 tb2@226 | !ff a3/1~ | a3/2.~ a3/8 r8 | r1 | r1 | r4 !ff ab3/4 g3/4 f3/4 | a=3/4 !ff ab3/4 g3/4 f3/4 | a=3/4 !ff f=3/4 e3/4 d#3/4 | f#3/4 !ff f=3/4 e3/4 d#3/4 | f#3/4 r4 r2 | r4 c=4/4 b3/4 a#3/4 | d4/4 r4 r2 | r4 ab3/4 g=3/4 f#3/4 | f=3/1~ | f3/2 d3/4~ d3/8 r8
 tb3@226 | !ff e3/1~ | e3/2.~ e3/8 r8 | f2/2 f=2/2 | e2/2 eb2/2 | d2/1~ | d2/1~ | d2/4 r4 r2 | r1 | r4 !f d3/4 c#3/4 c=3/4 | eb3/4 c=3/4 b2/4 a#2/4 | d3/4 bb2/4 a=2/4 g#2/4 | c=3/4 ab2/4 g=2/4 f#2/4 | f=2/1~ | f2/4 r4 r2
 tb3@250 | !ff e3/1~ | e3/2 f3/2 | g#3/4~ g3/8 r8 r2 | r1 | f3/1~ | !sf f3/2.~ f3/8 r8 | !p f3/1~ | f3/4 r4 r2 | r1 | r4 !f b2/4 r2
+tu@226 | !ff f2/1~ | f2/1~ | f2/2 f=2/2 | e2/2 eb2/2 | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1 | f=2/1~ | f2/2 d2/2 | !p b1/4~ b1/8 r8 r2
+tu@250 | !ff f2/1~ | f2/1~ | f2/1~ | f2/1~ | f2/1~ | f2/8 r8 r4 r2 | !p b2/1~ | b2/4 r4 r2 | r1 | r4 !ff b1/4 r2
 timp@213 | !f d3/2.:tr !p d3/8 r8
 timp@226 | !ff f#2/1:tr | f#2/1:tr
 timp@230 | !f d3/1:tr | d3/1:tr | d3/1:tr | d3/1:tr | d3/1:tr | d3/1:tr | d3/1:tr | d3/1:tr | !f b2/4 r4 b2/4 r8 b2/16t b2/16t b2/16t | b2/4 r4 r4 b2/4 | !p b2/1:tr | b2/1:tr | b2/1:tr | !p b2/1:tr | b2/1:tr | b2/1:tr
@@ -579,5 +581,3 @@ cb@225 | r2 r4 !ff d3/16q c=3/16q b2/16q a2/16q g2/16q
 cb@226 | !ff f#2/1:trem | f2/8 r8 r4 r2 | !ff f3/8:trem a3/8:trem b#3/8:trem c4/8:trem d4/8:trem f=4/8:trem g#3/8:trem a3/8:trem | bb3/8:trem db4/8:trem e=3/8:trem f=3/8:trem f#3/8:trem a3/8:trem b#2/8:trem c3/8:trem | !ff d3/1~ | d3/1~ | d3/1~ | d3/1~ | d3/8 r8 r4 r2 | r4 c=4/4:trem b3/4:trem a#3/4:trem | d4/4:trem bb3/4:trem a=3/4:trem g#3/4:trem | c=4/4:trem ab3/4:trem g=3/4:trem f#3/4:trem | e#3/1:trem | e#3/2:trem d3/2:trem | b2/4 r4 r2
 cb@246 | !pp d=3/1~ | d3/1~ | d3/4 r4 r2
 cb@250 | !ff <f3,f2>/1:trem | <f3,f2>/1:trem | <f3,f2>/1:trem | <f3,f2>/1:trem | <f3,f2>/8 r8 r4 r2 | r1 | !p <b3,b2>/4 r4 r2 | r1 | r1 | r4 !ff b2/4 r2
-cbtuba@226 | !ff f2/1~ | f2/1~ | f2/2 f=2/2 | e2/2 eb2/2 | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1~ | d2/1 | f=2/1~ | f2/2 d2/2 | !p b1/4~ b1/8 r8 r2
-cbtuba@250 | !ff f2/1~ | f2/1~ | f2/1~ | f2/1~ | f2/1~ | f2/8 r8 r4 r2 | !p b2/1~ | b2/4 r4 r2 | r1 | r4 !ff b1/4 r2

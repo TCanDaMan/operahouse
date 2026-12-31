@@ -2,7 +2,7 @@
 Reads score/orchestra/<stretch>.txt (prelude format, see parse.py), checks sums and ties, and compares
 every moment with the voice and piano version, score/voices/<stretch>.txt.
 --diff lists each difference; --json writes data/orchestra-<stretch>.json."""
-import sys, json, os
+import sys, json, os, re
 from fractions import Fraction as F
 import parse, stretch
 HERE=parse.HERE; name=sys.argv[1]
@@ -16,8 +16,9 @@ for n in ns:
         b,e=n['bar'],n['beat']+n['len']
         if e>=bars[b]['beats']: b,e=b+1,F(0)
         if b in bars and (n['part'],b,e,n['midi']) not in at: parse.problems.append(f"bar {n['bar']} {n['part']}{n['div']}: tie from {n['written']} goes nowhere")
-for p in sorted({n['part'] for n in ns}):
-    if p[-2:].isdigit(): parse.problems.append(f'{p} is no player: write two players apart, "vn1 vn2", or both lines stay silent')
+PLAYER=re.compile(r'(fl|ob|cl|bn|tp|tb)[1-3]|hn[1-4]|tb4|vn[12]|(stb|bell|timp|hp)[12]?|eh|bcl|cbn|tu|stp|drum|thunder|va|vc|cb')
+for p in sorted({n['part'] for n in ns}): # a name the viewer does not know stays silent there
+    if not PLAYER.fullmatch(p): parse.problems.append(f'{p} is not one of our player names (two players: "vn1 vn2"; a really new player: add it to PLAYER in orchestra.py and tell the viewer thread)')
 print(len(ns),'notes',len(bars),'bars',len({n['part'] for n in ns}),'parts',{k:len(v) for k,v in M.items()})
 print('PROBLEMS',len(parse.problems)); print('\n'.join(parse.problems))
 print('CHOICES',len(parse.choices))
