@@ -1493,7 +1493,8 @@ V kun 62 | 0+1.5:E4=bang 1.5+1:Db5=_ 2.5+.5:B4=in
 U1 62 | 0+1:E4 1+.5:Db5 1.5+1:~Db5 2.5+.5:B4
 D1 62 | 0+1.5:C4 1.5+1.5:E4
 S1 62 | 0+1.5:G3 1.5+1:Bb3 2.5+.5:G3
-T1 62 | 0+1.5:B2 1.5+1.5:G2
+# bar 62 T1: the low B is tied over from the B flat of bar 61 (first typed as B natural). FULL SCORE: B flat, sign printed (cellos).
+T1 62 | 0+1.5:~Bb2 1.5+1.5:G2
 V kun 63 | 0+1:B4=Sor- 1+.5:C5=_ 1.5+.5:C5=gen, 2+.5:r 2.5+.5:F4=den
 U1 63 | 0+1:~B4 1+.5:C5 1.5+.5:~C5 2+.5:F5 2.5+.5:C#5
 D1 63 | 0+1.5:F4 1.5+1.5:Eb4
@@ -1656,6 +1657,7 @@ D1 99 | 0+1.5:B3 1.5+1.5:A#3 3+1.5:Db4
 S1 99 | 0+1.5:~C#3 1.5+1:~C#3 2.5+.5:D3 3+1.5:Eb3
 T1 99 | 0+1.5:E#2 1.5+1.5:F#2 3+1.5:G2
 V kun 100 | 0+1:r 1+.5:Fb4=wann 1.5+.5:Eb4=spät 2+.5:r 2.5+.5:B4=und 3+.5:B4=fern 3.5+.75:C5=du 4.25+.25:C5=ge-
+# ? bar 100 U1, F flat printed, with a natural before the flat; bassoon, clarinet, violins and violas were typed as F natural. For another look at the full score.
 U1 100 | 0+.5:~B4 .5+.5:C5 1+.5:Fb4 1.5+.5:Eb4 2+.5:Db5 2.5+.5:B4 3+.5:~B4 3.5+.5:C5 4+.5:Fb4
 D1 100 | 0+1.5:C4 1.5+1.5:Db4 3+1.5:C4
 S1 100 | 0+1:~Eb3 1+.5:Fb3 1.5+1.5:Eb3 3+1:~Eb3 4+.5:Fb3
@@ -1895,7 +1897,8 @@ R1 156 | 0+2:Cb4 2+.75:Eb4 2.75+.25:Eb5
 L1 156 | 0+1:r 1+1.5:Cb5,Eb5 2.5+.5:G4,Bb4
 V kun 157 | 0+1.5:Eb5=We- 1.5+.5:Cb5=he, 2+.5:Db5=das 2.5+.5:Eb5=dich
 R1 157 | 0+3:Eb5
-L1 157 | 0+3:A4,Cb5
+# bar 157 L1: A with no sign in print. FULL SCORE: A flat, sign printed (clarinet 2, second violins).
+L1 157 | 0+3:Ab4,Cb5
 V kun 158 | 0+2:Ab4=reu't, 2+.5:r 2.5+.5:A4=die
 U1 158 | 0+2:G#5 2+1:G5
 D1 158 | 0+3:C#5
@@ -2050,7 +2053,8 @@ D1 191 | 1.5+3:C4
 S1 191 | 0+1:Eb3 1+.5:G3 1.5+1.5:~G3 3+1.5:~G3
 T1 191 | 0+3:A2,Eb3 3+1.5:~A2,Eb3
 V kun 192 | 0+1.5:Ab4=beut 1.5+.5:Ab4=~ 2+1:r 3+1.5:Eb5=dir
-U1 192 | 0+1:Ab4 1+.5:A4 1.5+1.5:Bb4 3+.5:A4,Cb5 3.5+.5:r 4+.5:r
+# bar 192 U1: A of the last chord with no new sign in print. FULL SCORE: A flat, sign printed (second violins).
+U1 192 | 0+1:Ab4 1+.5:A4 1.5+1.5:Bb4 3+.5:Ab4,Cb5 3.5+.5:r 4+.5:r
 D1 192 | 0+3:D4,Ab4 3+.5:Eb4 3.5+.5:r 4+.5:r
 L1 192 | 0+3:F2,Bb2,F3 3+.5:~F2,Bb2,F3 3.5+.5:r 4+.5:r
 V kun 193 | 0+1.5:Gb4=heut' 1.5+.5:Gb4=~ 2+.5:r 2.5+.5:C5=als 3+1:Db5=Mut- 4+.5:G#4=ter-

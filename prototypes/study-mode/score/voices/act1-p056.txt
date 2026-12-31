@@ -636,7 +636,8 @@ U1 35 | 0+1:C4,F4,Ab4 1+1:Db4,F4,Bb4 2+1:r 3+.75:Db4,Gb4,Bb4,Db5 3.75+.25:Db4,Gb
 S1 35 | 0+1:r 1+.75:Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:Gb2,Gb3
 T1 35 | 0+.75:Db3 .75+.25:Db3 1+.75:Db3 1.75+.25:Db3 2+.75:Db3 2.75+.25:Db3 3+.75:Db3 3.75+.25:Db3
 U1 36 | 0+1:C4,F4,Ab4 1+1:Db4,F4,Bb4 2+1:r 3+.75:Db4,Bb4,Eb5 3.75+.25:Db4,Bb4,Eb5
-S1 36 | 0+1:r 1+.75:Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:G2,G3
+# bar 36 S1: last G with no flat in print. FULL SCORE: G flat, sign printed (bassoons, basses).
+S1 36 | 0+1:r 1+.75:Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:Gb2,Gb3
 T1 36 | 0+.75:Db3 .75+.25:Db3 1+.75:Db3 1.75+.25:Db3 2+.75:Db3 2.75+.25:Db3 3+.75:Db3 3.75+.25:Db3
 M 37 0 U p
 M 37 1 U poco cresc.
@@ -855,7 +856,8 @@ U1 57 | 0+1:~A3,C#4 1+2:Ab3,C4 3+1/3:B3 10/3+1/3%:C4,B3 11/3+1/3%:A#3,B3
 D1 57 | 0+.5:r .5+1.5:F3 2+1:r 3+1%:^Ab3,G3,F3
 M 57 2 L1 slur 57 11/3
 M 57 0 L1 slur 57 0.5
-L1 57 | 0+.5:E3 .5+1.5:r 2+1:^F3 3+1%:^F3,E3,D3
+# bar 57 L1: E of the last triplet with no new sign in print after the E natural of beat 1. FULL SCORE: E flat, sign printed (cellos).
+L1 57 | 0+.5:E3 .5+1.5:r 2+1:^F3 3+1%:^F3,Eb3,D3
 T1 57 | 0+2:D2 2+2:G2
 M 58 0 U1 slur 58 11/3
 M 58 0 D1 slur 58 3

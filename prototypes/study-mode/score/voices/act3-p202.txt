@@ -113,7 +113,8 @@ M 11 4 U !
 M 11 4 L !
 U1 12 | 0+3:F4 3+1:Ab4,Eb5
 D1 12 | 0+3:Ab3,Cb4 3+1:x
-S1 12 | 0+3:x 3+1:C4
+# bar 12 S1: C on beat 4 with no sign in print. FULL SCORE: C flat, sign printed (violas).
+S1 12 | 0+3:x 3+1:Cb4
 # bar 12 L1 beat 3: C with no flat in print. FULL SCORE: C flat, printed in violas and cellos (two readers); entered so.
 L1 12 | 0+2%:D2,F2,Ab2,Bb2 2+2%:Cb3,D3,F3,Gb3
 T1 12 | 0+2:D2 2+.5:~D2 2.5+1.5:x
@@ -227,7 +228,8 @@ M 16 2.25 L slur 16 2.75
 M 16 3.25 L slur 16 3.75
 U1 17 | 0+1%:Gb4,Ab4,A4,C5 1+1%:Gb4&^C5,A4&Eb5,^A4&F5,C5&Gb5 2+1%:G4,A4,Bb4,Db5 3+1%:G4&^Db5,^G4&Bb4&E5,^G4&^Bb4&F#5,Db5&G5
 D1 17 | 0+.5:Eb4 .5+.25:E4 .75+.25:F4 1+1:x 2+.5:E4 2.5+.25:F4 2.75+.25:Gb4 3+1:x
-S1 17 | 0+.75:C4 .75+.25:A3 1+.25:~A3 1.25+.25:C4 1.5+.5:/E4 2+.75:\Db4 2.75+.25:Bb3 3+.25:~Bb3 3.25+.5:Db4 3.75+.25:/E5
+# bar 17 S1: E with no new sign in print. FULL SCORE: E flat, sign printed (violas).
+S1 17 | 0+.75:C4 .75+.25:A3 1+.25:~A3 1.25+.25:C4 1.5+.5:/Eb4 2+.75:\Db4 2.75+.25:Bb3 3+.25:~Bb3 3.25+.5:Db4 3.75+.25:/E5
 L1 17 | 0+1%:A3,Ab3,Gb3,F3 1+1%:Fb3,Eb3,C3,A2 2+1%:Bb3,A3,G3,Gb3 3+1%:F3,E3,Db3,Bb2
 M 17 0 U p
 M 17 0 L p
@@ -249,9 +251,10 @@ M 17 3 L cresc.
 M 17 4 L !
 # bar 18: rolled chords across the upper staff on beats 1 and 3. The held C flat is entered with the length its tie implies.
 U1 18 | 0+.25:Bb5 .25+.25:Ab5 .5+.5%:~Ab5,G5,Gb5 1+.25:~Gb5 1.25+.25:F5 1.5+.5%:~F5,E5,F5 2+.25:Gb5 2.25+.25:F5 2.5+.5%:~F5,Fb5,Eb5 3+.25:~Eb5 3.25+.25:D5 3.5+.5%:Db5,C5,Cb5
-D1 18 | 0+1!:Cb5 1+.25:~Cb5 1.25+.25:Ab4 1.5+.5:x 2+.5!:Ab4,Cb5 2.5+.5:~Ab4 3+.25:~Ab4 3.25+.25:F4 3.5+.5:x
-S1 18 | 0+.5:/Eb4 .5+.25:Fb4 .75+.25:\Eb4 1+.5:D4 1.5+.5:/^Ab4,Cb5 2+.5:D4 2.5+.25:Db4 2.75+.25:\C4 3+.5:~C4 3.5+.5:/^F4,Ab4
-L1 18 | 0+1%:Ab2,Cb3,D3,F3 1+1%:Ab3,Cb4,Db4,D4 2+1%:F2,Ab2,Cb3,D3 3+1%:F3,Ab3,C4,D4
+# bar 18 D1: F on beat 4 has no sign of its own, so the flat of beat 1 holds: F flat (first typed as F). FULL SCORE: F flat (violas). C on beat 4 has no new sign after the C natural before it; FULL SCORE: C flat, sign printed (second violins, cellos).
+D1 18 | 0+1!:Cb5 1+.25:~Cb5 1.25+.25:Ab4 1.5+.5:x 2+.5!:Ab4,Cb5 2.5+.5:~Ab4 3+.25:~Ab4 3.25+.25:Fb4 3.5+.5:x
+S1 18 | 0+.5:/Eb4 .5+.25:Fb4 .75+.25:\Eb4 1+.5:D4 1.5+.5:/^Ab4,Cb5 2+.5:D4 2.5+.25:Db4 2.75+.25:\C4 3+.5:Cb4 3.5+.5:/^Fb4,Ab4
+L1 18 | 0+1%:Ab2,Cb3,D3,F3 1+1%:Ab3,Cb4,Db4,D4 2+1%:F2,Ab2,Cb3,D3 3+1%:F3,Ab3,Cb4,D4
 M 18 0 U dim.
 M 18 0 U (sehr zart.)
 M 18 0 U sempre legatiss.
@@ -329,7 +332,8 @@ N gur bass F2 F4 | Gurnemanz
 # bar 23, beats 3 and 4: an 8 over the upper staff, entered an octave higher
 # bar 23, beat 4, first chord: no natural before the lower E, though the left hand and the E above have it. Entered as natural. FULL SCORE p. 278: E natural and B natural, as entered. The second and fourth chords have A natural there (the vocal score leaves the signs out); corrected to A5, and A5 A6
 # bar 23, beat 4, third chord: B natural by the sign two chords earlier; Bb would fit the Eb in the bass better. FULL SCORE p. 278: B natural with the C#, as entered
-U1 23 | 0+.25:^C#5,^Bb5 .25+.5:Bb4,C#5,G5,Bb5 .75+.25:Bb4,C#5,E5,G5,Bb5 1+.25:~Bb4,C#5,E5,G5,Bb5 1.25+.5:B4,D5,F#5,B5 1.75+.125:B4,D5,B5 1.875+.125:D5,G5,D6 2+.25:~D5,G5,D6 2.25+.5:D5,G5,B5,D6 2.75+.25:D5,G5,B5,D6 3+.25:E5,^G5,^B5,^D6,E6 3.25+.25:F#5,A5,D6,F#6 3.5+.25:G5,B5,C#6,G6 3.75+.25:A5,C6,F6,A6
+# bar 23 U1: last chord: F has no sign of its own, so the sharp of the second chord holds: F sharp (first typed as F). FULL SCORE: F sharp (violas).
+U1 23 | 0+.25:^C#5,^Bb5 .25+.5:Bb4,C#5,G5,Bb5 .75+.25:Bb4,C#5,E5,G5,Bb5 1+.25:~Bb4,C#5,E5,G5,Bb5 1.25+.5:B4,D5,F#5,B5 1.75+.125:B4,D5,B5 1.875+.125:D5,G5,D6 2+.25:~D5,G5,D6 2.25+.5:D5,G5,B5,D6 2.75+.25:D5,G5,B5,D6 3+.25:E5,^G5,^B5,^D6,E6 3.25+.25:F#5,A5,D6,F#6 3.5+.25:G5,B5,C#6,G6 3.75+.25:A5,C6,F#6,A6
 S1 23 | 0+1.25:x 1.25+.5:D4,F#4 1.75+.125:D4,F#4 1.875+.125:G4,B4
 L1 23 | 0+.5:E3,G3,Bb3,E4 .5+.25:D#3,G3,Bb3,D#4 .75+.25:C#3,^G3,^Bb3,C#4 1+.5:B2,B3 1.5+.5:A2,A3 2+.5:G2,B2,D3,G3 2.5+.5:F#2,B2,F#3 3+.5:E2,E3 3.5+.375:Eb2,Eb3 3.875+.125:D2,D3
 M 23 1.75 U1 slur 23 1.875
@@ -892,7 +896,8 @@ M 65 0 D1 slur 65 2
 M 65 0 S1 slur 65 1.875
 M 65 2 S1 slur 65 3.875
 M 65 0 T1 accent
-U1 66 | 0+.75:C5 .75+.25:F#4,Eb5 1+.75:Bb4 1.75+.25:E4,Db5 2+.75:B3,E4,Ab4 2.75+.25:D4,B4 3+.75:Ab3,C4,F4 3.75+.25:B3,Ab4
+# bar 66 U1: E on beat 3 with no new sign in print. FULL SCORE: E flat, sign printed (second violins).
+U1 66 | 0+.75:C5 .75+.25:F#4,Eb5 1+.75:Bb4 1.75+.25:E4,Db5 2+.75:B3,Eb4,Ab4 2.75+.25:D4,B4 3+.75:Ab3,C4,F4 3.75+.25:B3,Ab4
 D1 66 | 0+.75:Eb4,G4 .75+.25:\C4 1+.75:/Db4,F4 1.75+.25:\Bb3 2+2:x
 L1 66 | 0+2:G3 2+1:F2,F3 3+1:D2,D3
 T1 66 | 0+.5:G2 .5+3.5:x
@@ -1199,6 +1204,7 @@ M 93 2 U dim.
 M 93 2 U >
 M 93 3.5 U !
 U1 94 | 0+2:r 2+1.5:A#3 3.5+.5:G#4
+# ? bar 94 D1, G natural printed; the cellos were typed as G sharp. For another look at the full score.
 D1 94 | 0+.5:/^G3 .5+.5:A#3 1+1%:\C#3,E3,G3,A#3 2+1:D4 3+1:/C#4
 L1 94 | 0+2:x 2+2:r
 M 94 0 D1 slur 94 .5
@@ -1468,7 +1474,8 @@ M 125 2 S1 slur 125 3.5
 V gur 126 | 0+1:Bb3=Dank, 1+.5:Bb3=~ 1.5+.5:r 2+.5:r 2.5+1:Gb3=dass 3.5+.5:F#3=dem
 U1 126 | 0+4:Gb4
 D1 126 | 0+1:Eb4,Gb4 1+1:F4 2+1:Eb4 3+1:Db4
-S1 126 | 0+1:x 1+1:Db4 2+1:C4 3+1:Bb3
+# bar 126 S1: C on beat 3 with no sign in print. FULL SCORE: C flat, sign printed (violas).
+S1 126 | 0+1:x 1+1:Db4 2+1:Cb4 3+1:Bb3
 M 126 0 U p
 M 126 0 U1 slur 127 0
 M 126 0 D1 slur 126 3

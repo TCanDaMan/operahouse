@@ -751,6 +751,7 @@ M 43 1.5 L !
 M 43 2 L >
 M 43 3 L !
 U1 43 | 0+1.5:Gb4 1.5+.5:F4 2+.75:Fb4 2.75+.25:Eb4 3+1:D4
+# ? bar 43 D1, last note: A natural by the sign of beat 1; second violins and violas were typed as A flat. For another look at the full score.
 D1 43 | 0+.5:A3 .5+.5:Bb3 1+.75:B3 1.75+.25:C4 2+1:Cb4 3+.5:Bb3 3.5+.5:A3
 S1 43 | 0+2:Eb3 2+.5:Fb3 2.5+.5:F3 3+1:~F3
 T1 43 | 0+1:Bb2 1+1:A2 2+1:Ab2 3+1:F2
@@ -1181,6 +1182,7 @@ M 84 1.5 L p
 M 84 1.5 S1 tenuto
 M 84 2 L cresc.
 # bar 84, beat 3, upper staff: E5 has no flat in print, though the singer and the voice below both have Eb there; entered as printed. FULL SCORE p. 302: E flat; corrected
+# ? bar 84 U1, beat 2: D natural printed; clarinets and second violins were typed as D flat. For another look at the full score.
 U1 84 | 0+.75:r .75+.25:Db4 1+.75:D5 1.75+.25:G4 2+1.5:Eb5 3.5+.5:Ab4
 D1 84 | 0+1.5!:F4 1.5+.5:r 2+1:Eb4 3+1:r
 S1 84 | 0+1.5!:G3,Bb3 1.5+.5:E4 2+1:r 3+1:D4
@@ -1700,7 +1702,8 @@ M 141 2 U pp
 M 141 0 U1 slur 142 0
 M 141 0 D1 slur 141 2
 U1 141 | 0+1:~Bb3 1+1:A3 2+.5:~A3 2.5+1:G3 3.5+.5:F#3
-D1 141 | 0+2:F3 2+1.5:D4 3.5+.5:r
+# bar 141 D1: F is tied over from the F sharp of bar 140 (first typed as F natural). FULL SCORE: F sharp (violas).
+D1 141 | 0+2:~F#3 2+1.5:D4 3.5+.5:r
 S1 141 | 0+3:~C3 3+.5:~C3 3.5+.5:r
 T1 141 | 0+3:D2 3+.5:~D2 3.5+.5:r
 M 142 0.5 U p
@@ -2253,6 +2256,7 @@ M 211 0 L dim.
 M 211 0 L1 slur 211 23/6
 M 211 1 U1 slur 215 0
 U1 211 | 0+1:~Cb6 1+1:Gb5 2+1.5:G5 3.5+.5:Ab5
+# ? bar 211 L1, beats 3 and 4: C flat by the sign of beat 1; the second violins were typed as C natural. For another look at the full score.
 L1 211 | 0+2*8:Ab4,Cb5 2+1*4:A4,Cb5 3+1*6:Bb4,Db5
 M 212 0 L1 slur 214 0
 U1 212 | 0+3:D5 3+1:F5
