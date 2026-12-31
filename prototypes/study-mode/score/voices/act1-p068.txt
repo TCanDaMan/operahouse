@@ -26,10 +26,8 @@ R1 1 | 0+4:r
 L1 1 | 0+4:r
 V tit 2 | 0+1:Ab3=lei- 1+1:G3=tet? 2+2:r
 R1 2 | 0+4:r
-# bar 2, beat 3: a short grace note Eb2 before the Eb3
-L1 2 | 0+2:r 2+1:Eb3 3+.5:r 3.5+.5%:Eb3,Eb2,Eb3
+L1 2 | 0+2:r 2+g:Eb2 2+1:Eb3 3+.5:r 3.5+.5%:Eb3,Eb2,Eb3
 M 2 2 L p
-M 2 2 L (grace note Eb2)
 R1 3 | 0+2~3:Eb3,Eb4 2+2:r
 L1 3 | 0+2:r 2+2~3:Eb3,Eb4
 M 3 0 U (Vl. Br.)
@@ -792,7 +790,7 @@ S 74 4 118 120
 K 120 0
 W 114 0 Gedehnt und breit.
 W 120 0 Wieder belebend.
-V amf 110 | 0+.5:G4=vor .5+.5:r 1+1:r 2+.5:r 2.5+1:C4=hier 3.5+.25:C4=durch 3.75+.25:C4=die
+V amf 110 | 0+.5:G4=vor, .5+.5:r 1+1:r 2+.5:r 2.5+1:C4=hier 3.5+.25:C4=durch 3.75+.25:C4=die
 R1 110 | 0+2~3:C5&Eb5&G5,A4 2+2~3:C5&Eb5,Gb5
 S1 110 | 0+2:x 2+.5:r 2.5+1:A4 3.5+.5:Bb4
 T1 110 | 0+1:A3 1+.75:Eb3 1.75+.25:F3 2+1:Gb3 3+.5:~Gb3 3.5+.5:r
