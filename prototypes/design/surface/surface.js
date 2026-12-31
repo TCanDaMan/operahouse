@@ -160,24 +160,37 @@ function page(show){
   b.onpointerdown=e=>{on=true;x0=e.clientX;y0=e.clientY;b.setPointerCapture(e.pointerId);see(e)};b.onpointermove=e=>{if(on)see(e)}
   b.onpointercancel=()=>{on=false;$('who').classList.remove('on')}
   b.onpointerup=e=>{if(!on)return;on=false;$('who').classList.remove('on');go(tm(e))};b.onclick=e=>{if(!e.detail)go(s.t0)}
-  const go=t=>{K.warm().then(()=>K.rec.pianoIn()).catch(()=>{});const from=b;enter(P,from,true);K.pos=t;P.act.ready(t).then(()=>{regroup();P.s.stage.need()}).catch(lost);dive(0);go_()}
+  const go=t=>{K.warm().then(()=>K.rec.pianoIn()).catch(()=>{});const from=b;enter(P,from,true);K.pos=t;landed=[P.id,t];P.act.ready(t).then(()=>{regroup();P.s.stage.need()}).catch(lost);dive(0);go_()}
  })
 }
 const lost=()=>hint('This part of the score did not load. Check the connection, then try again.',6000)
 // the strip under the score, and the seats, belong to the scene being played
 let sceneNow=-1
+/* ---------- where am I: the scene, the moment in it, who is on stage, and the tune that sounds, from where.js */
+function here(){
+ const K=P.s.core,bar=K.barAt(K.pos)+1,s=P.act.scenes[P.act.sceneAt(K.pos)],w=WHERE[P.id]?.[s.name]||{},b=bar-s.a+1,k=Object.keys(w.m||{}).map(Number).filter(x=>x<=b).pop(),m=s.moments.findLast(m=>m[0]<=bar),u=w.u||[]
+ return{s,b,title:m?.[1],who:w.m?.[k]?.[0]||'',now:m&&w.m?.[k]?.[1]||'',scene:w.t||'',tunes:u,tune:s.ok&&u.find(x=>x[0]<=b&&x[1]>=b)?.[2]||''}
+}
+// a tune as its own small drawing: how long and how high each note is
+const shape=(k,h=22)=>{const n=TUNES[k][2],T=Math.max(...n.map(x=>x[0]+x[1])),lo=Math.min(...n.map(x=>x[2])),hi=Math.max(...n.map(x=>x[2]));return`<svg viewBox="0 0 ${T*10} 40" width="${(T*h/3.4).toFixed(0)}" height="${h}" preserveAspectRatio="none" aria-hidden="true">${n.map(([t,d,p])=>`<rect x="${t*10}" y="${(34-(p-lo)/(hi-lo)*32).toFixed(1)}" width="${d*10-1.5}" height="5" rx="2"/>`).join('')}</svg>`}
+function jump(bar){const K=P.s.core,on=P.s.on||!!K.loading;if(on)P.s.stop();K.pos=K.B[bar-1][4]+.001;landed=[P.id,K.pos];P.act.ready(K.pos).then(()=>{regroup();P.s.stage.need()}).catch(lost);if(wide)dive(0);lastSaid='';say();if(on)go_()}
+// for the first seconds after arriving somewhere, the panel says where that is, then it follows the singers
+let landed=null;const landing=()=>landed&&landed[0]===P.id&&P.s.core.pos>=landed[1]-.5&&P.s.core.pos<landed[1]+9
 // the music stops where the notes are missing. It never runs on into the next part as if nothing were left out
 function stopGap(g){P.s.stop();hint(`${g.s.name} is not ready yet. `+(g.next?`Tap to go on with ${g.next.name}.`:'The act stops here for now.'),7000)}
 function strip(){const c=$('map').querySelector('canvas');P.act?P.act.picture(c,[P.act.scenes[sceneNow]],P.col):P.s.core.paint(c)}
 const span=()=>{const s=P.act&&P.act.scenes[sceneNow];return s?[s.t0,s.t1]:[0,P.s.core.T]}
-function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sceneNow=i;const s=P.act.scenes[i];$('where').innerHTML=`<span>${s.name}</span>`+(s.ok?s.read?'':' <b>Unchecked</b>':' <b>Not ready yet</b>');strip()
+function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sceneNow=i;const s=P.act.scenes[i];whereNow='';pill();strip()
  const g=P.all.sections.filter(g=>g[3].split(' ').some(l=>s.who.includes(l))).map(g=>[g[0],g[1],g[2],g[3].split(' ').filter(l=>s.who.includes(l)).join(' ')]),n=g.length,k=n>9?4:n>4?Math.ceil(n/2):4;P.seats=s.who.includes('vn1')?PIT_FULL:{sections:g,rows:Array.from({length:Math.ceil(n/k)},(_,r)=>[r*k,Math.min(n,r*k+k)])};pit()}
+
+let whereNow=''
+function pill(){const h=here(),k=h.s.a+h.tune;if(k===whereNow)return;whereNow=k;$('where').innerHTML=`<span>${h.s.name}</span>`+(h.s.ok?h.s.read?'':' <b>Unchecked</b>':' <b>Not ready yet</b>')+(h.tune?`<em>${shape(h.tune,18)}${TUNES[h.tune][0]}</em>`:'')}
 
 /* ---------- every drawn frame: the knob rides on the line, the words follow */
 function frame_(v){
  const K=P?.s.core;if(!K||!v)return;const x=v.ox+v.ux(K.pos)*v.k,kn=$('knob');kn.style.transform=`translateX(${Math.max(34,Math.min(innerWidth-34,x))}px)`
  if(P.s.on){regroup();let s=0;for(const l of K.LN){const n=l.s.findLast(n=>n.at<=K.pos);if(n&&n.at+n[8]>K.pos)s=Math.max(s,n[9])}kn.style.setProperty('--loud',s.toFixed(2))}else kn.style.setProperty('--loud',0)
- if(P.act){atScene();const g=P.s.on&&P.act.gap(K.pos);if(g&&K.pos>g.s.t0+1.5)stopGap(g)}const [t0,t1]=span();glow_();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
+ if(P.act){atScene();pill();const g=P.s.on&&P.act.gap(K.pos);if(g&&K.pos>g.s.t0+1.5)stopGap(g)}const [t0,t1]=span();glow_();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
 }
 /* ---------- the pit: every seat, lit while it sounds. Hold one with a thumb, or tap it to keep it in front */
 function pit(){
@@ -220,27 +233,30 @@ function part(T,W,i){
  const E=T.english.split(' '),x=cut(W,/[;:.!?]$/),y=cut(E,/[;:.!?]$/),k=x.findLastIndex(v=>v<=i);return[a,b,x.length===y.length&&k<x.length-1?E.slice(y[k],y[k+1]).join(' '):T.english]
 }
 function say(){
- const K=P.s.core,bar=K.barAt(K.pos)+K.first,no=b=>P.act?P.act.num(b-1):b,hole=P.act?.gap(K.pos),A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],q=phraseAt(K),T=q&&K.SCORE.text[q.t]
- const now=T?q.on.findLast(o=>o[0]<=K.pos+.01)?.[1]:null,key=[P.id,i,T?q.t:'',now,depth,wide&&!P.act,open_,P.act?dirAt(bar)?.[0]:'',hole?.s.name].join('|');if(key===lastSaid)return;const fresh=lastSaid.split('|').slice(0,3).join()!==key.split('|').slice(0,3).join();lastSaid=key
+ const K=P.s.core,bar=K.barAt(K.pos)+K.first,no=b=>P.act?P.act.num(b-1):b,hole=P.act?.gap(K.pos),A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],land=!!P.act&&!!landing(),q=land?null:phraseAt(K),T=q&&K.SCORE.text[q.t]
+ const now=T?q.on.findLast(o=>o[0]<=K.pos+.01)?.[1]:null,key=[P.id,i,T?q.t:'',now,depth,wide&&!P.act,open_,P.act?dirAt(bar)?.[0]:'',P.act?here().tune:'',land,hole?.s.name].join('|');if(key===lastSaid)return;const fresh=lastSaid.split('|').slice(0,3).join()!==key.split('|').slice(0,3).join();lastSaid=key
  const el=$('say'),more=`<span class="more">${UP}</span>`;el.className=T&&!wide&&!hole?'words'+(T.german.length>85?' long':'')+(T.german.length>135?' longer':''):''
  if(T&&!wide&&!hole){const W=T.german.split(' '),[g0,g1,en]=part(T,W,T.ids.findLastIndex(w=>w===now));el.innerHTML=`<h2 lang="de">${g0?'… ':''}${W.slice(g0,g1).map((w,j)=>`<b${T.ids[j+g0]===now?' class="now"':''}>${w}</b>`).join(' ')}${g1<W.length?' …':''}</h2>${more}<p>${en}</p>`}
  else if(hole)el.innerHTML=`<h2>${hole.s.name}</h2>${more}<p>Not ready yet. The notes of this part are still being typed.${hole.next?` Tap the music to go on with ${hole.next.name}.`:''}</p>`
  else if(wide&&!P.act)el.innerHTML=`<h2>${P.name}</h2>${more}<p>${P.sub}</p>`
- else if(p&&!p[2]){const d=dirAt(bar);el.innerHTML=`<h2>${p[1]} <small>From bar ${no(p[0])}</small></h2>${more}<p>${d?'On stage: '+d[1].replace(/^\(|\)$/g,''):''}</p>`}
+ else if(p&&!p[2]){const h=here(),d=dirAt(bar);el.innerHTML=`<h2>${p[1]} <small>From bar ${no(p[0])}</small></h2>${more}<p>${h.now||h.scene||(d?'On stage: '+d[1].replace(/^\(|\)$/g,''):'')}</p>`}
  else if(p){const end=(A[i+1]?.[0]??K.B.length+K.first)-1;el.innerHTML=`<h2>${p[1]} <small>Bars ${no(p[0])} to ${no(end)}</small></h2>${more}<p>${p[2+depth]}</p>`}
  else el.innerHTML=`<h2>${P.name}</h2>${more}<p>${P.sub}</p>`
  if(fresh&&open_)extra()
 }
 function extra(){
  const K=P.s.core,q=phraseAt(K),T=q&&K.SCORE.text[q.t],bar=K.barAt(K.pos)+K.first,A=P.about||[],p=A.findLast(p=>p[0]<=bar),set=(k,names,at)=>`<div role="group">${names.map((n,i)=>`<button data-set="${k}:${i}" aria-pressed="${i===at}">${n}</button>`).join('')}</div>`
- $('extra').innerHTML=(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p&&p[2]?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')
+ const h=P.act&&here(),row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'',uses=h?[...new Set(h.tunes.map(t=>t[2]))]:[]
+ const place=h&&h.s.ok?`<section id="place"><h3>${h.s.name}</h3>${h.scene?`<p>${h.scene}</p>`:''}<dl>${row('On stage',h.who)}${row('Now',T?h.now||h.title:'')}${row('Tune now',h.tune&&`${shape(h.tune)} <b>${TUNES[h.tune][0]}</b> ${TUNES[h.tune][1]}`)}</dl>${uses.length?`<p class="cap">Tunes in this scene. Tap a bar to go there.</p><div class="tunes">${uses.map(k=>`<div${k===h.tune?' class="on"':''}>${shape(k)}<b>${TUNES[k][0]}</b><span>${h.tunes.filter(t=>t[2]===k).map(t=>`<button data-go="${h.s.a+t[0]-1}" aria-label="${TUNES[k][0]}, bar ${P.act.num(h.s.a+t[0]-2)}">${P.act.num(h.s.a+t[0]-2)}</button>`).join('')}</span></div>`).join('')}</div>`:''}</section>`:''
+ $('extra').innerHTML=(opened==='where'?place:'')+(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p&&p[2]?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')+(opened==='where'?'':place)
  +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&K.byId.vn1?.n.length?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
  <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
  ${T?'<p class="fine">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>':''}${P.act&&P.act.scenes[sceneNow].ok&&!P.act.scenes[sceneNow].read?'<p class="fine">Unchecked: the notes and words of this scene were typed from the printed score but not yet read a second time.</p>':''}<p class="fine">${K.credit()}</p>`
 }
 let picked=null;const meaning_=()=>{if(picked===null)return'Tap a word to see what it means.';const w=P.s.core.SCORE.text[picked/100|0]?.words[picked%100];if(!w)return'Tap a word to see what it means.';if(!w[1])return`<i lang="de">${w[0]}</i>`;return`<i lang="de">${w[0]}</i>: ${w[1]}`}
 function word(w){picked=w;hint(meaning_().replace(/<[^>]+>/g,''),4200)}
-function sheet(o){open_=o;$('foot').classList.toggle('open',o);$('say').setAttribute('aria-expanded',o);if(o)extra();else $('foot').scrollTop=0;lastSaid='';say();P.s.stage.need()}
+let opened='';
+function sheet(o,by=''){open_=o;opened=by;$('foot').classList.toggle('open',o);$('say').setAttribute('aria-expanded',o);if(o)extra();$('foot').scrollTop=0;$('where').setAttribute('aria-expanded',o);lastSaid='';say();P.s.stage.need()}
 const shut=()=>open_&&sheet(false)
 
 /* ---------- one hint at a time, each until it has been done once */
@@ -254,8 +270,8 @@ function nudge(){const h=HINTS.find(h=>!done.has(h[0]));if(!h||!$('shelf').hidde
 function size(){const f=$('foot');footH=f.classList.contains('open')?footH:f.offsetHeight||202}
 function boot(){
  pieces=PIECES();pieces.forEach(p=>p.s=null);size()
- pitHands();$('knob').onclick=toggle;$('back').onclick=back;$('say').onclick=()=>sheet(!open_);$('say').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sheet(!open_)}}
- $('extra').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.word){picked=+b.dataset.word;extra();return}const [k,i]=b.dataset.set.split(':'),K=P.s.core,on=P.s.on;if(k==='depth'){depth=+i;mem.set('depth',i)}else if(k==='look'){look=+i;mem.set('look',i)}else{if(on)P.s.stop();K[k]=!!+i;if(on)K.start()}lastSaid='';say();extra();P.s.stage.need()}
+ pitHands();$('knob').onclick=toggle;$('back').onclick=back;$('where').onclick=()=>open_?sheet(false):sheet(true,'where');$('say').onclick=()=>sheet(!open_);$('say').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sheet(!open_)}}
+ $('extra').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go){jump(+b.dataset.go);return}if(b.dataset.word){picked=+b.dataset.word;extra();return}const [k,i]=b.dataset.set.split(':'),K=P.s.core,on=P.s.on;if(k==='depth'){depth=+i;mem.set('depth',i)}else if(k==='look'){look=+i;mem.set('look',i)}else{if(on)P.s.stop();K[k]=!!+i;if(on)K.start()}lastSaid='';say();extra();P.s.stage.need()}
  addEventListener('resize',()=>{size();P?.s.stage.resize();if(P&&(!P.act||sceneNow>=0))strip();if(!$('shelf').hidden)shelf(true);else if(!$('page').hidden)page(true)});new ResizeObserver(()=>P?.s.stage.resize()).observe($('hold'))
  addEventListener('keydown',e=>{if(e.key==='Escape')back()});for(const t of['gesturestart','gesturechange','contextmenu','dblclick'])document.addEventListener(t,e=>e.preventDefault(),{passive:false})
  $('gcv').onclick=null;depth=+(mem.get('depth')||0);const l=mem.get('look'),first=pieces.find(p=>p.id===mem.get('piece'))||pieces[0]
