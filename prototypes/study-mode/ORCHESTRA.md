@@ -172,3 +172,9 @@ Sideways pairs (odd image = winds, even image = singers, cellos and basses; the 
 Rehearsal numbers: 158 at bar 2; 159 at 14; 160 at 30; 161 at 46; 162 at 62; 163 between 66 and 91, not noted; 164 at 92; 165 at 116; 166 at 136.
 
 The work folder's expand.py adds to that of act2-p117: `Q( )` quarters, `E( )` eighths, `S( )` sixteenths, `W( )` 32nds, `T( )` eighth triplets, `Y( )` sixteenth triplets, `x%y*n` = the two notes in turn as 32nds, n times.
+
+## Pages of act3-p202 (vol. 3, image = bars)
+
+8 = 1-11; 9 = 12-20; 10 = 21-23; 11 = 24-25; 12 = 26-29; 13 = 30-33; 14 = 34-36; 15 = 37-40; 16 = 41-50; 17 = 51-58; 18 = 59-64; 19 = 65-70; 20 = 71-78; 21 = 79-88; 22 = 89-98; 23 = 99-104; 24 = 105-108; 25 = 109-119; 26 = 120-129; 27 = 130-139; 28 = 140-146; 29 = 147-154; 30 = 155-162; 31 = 163-171; 32 = 172-178; 33 = 179-190; 34 = 191-201; 35 = 202-208; 36 = 209-215; 37 = 216-223; 38 = 224-230; 39 = 231-236; 40 = 237-239, then act3-p213. All upright. Bar 1 is a one-beat pick-up.
+
+Rehearsal numbers: 213 at bar 1; 214 at 13; 215 at 25; 216 at 39; 217 at 49; 218 at 61; 219 at 69; 220 at 86; 221 at 108; 222 at 130; 223 at 147; 224 at 159; 225 at 170; 226 at 187; 227 at 208; 228 at 231.
