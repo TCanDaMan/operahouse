@@ -26,3 +26,139 @@ L2 54 | 0+2:Eb3 2+.5:Eb3 2.5+.5:F3
 R1 55 | 0+4:Eb4
 R2 55 | 0+4:Eb3,Gb3,Bb3
 L1 55 | 0+4~:Eb2,Eb1
+# Figures, 12 notes to a beat (32nd triplets), the top on the 7th.
+#   W bar beat lowest chord     the full figure, always built the same way on the notes of the chord
+#   F bar beat first notes...   any other figure, from place <first> of 0..11; a tune note stands in the gaps
+R1 6 | 0+4:C4
+F 6 2 d Ab1 Eb2 C3 Eb3 Ab3 Eb4 C4 Ab3 Eb3 C3 Ab2
+W 6 3 C2 Ab,C,Eb
+W 7 0 Eb2 Ab,C,Eb
+W 7 1 Ab2 Ab,C,Eb
+W 7 2 C3 Ab,C,Eb
+W 7 3 Eb3 Ab,C,Eb
+W 8 0 Ab3 Ab,C,Eb
+W 8 1 C4 Ab,C,Eb
+W 8 2 Eb4 Ab,C,Eb
+W 8 3 Ab4 Ab,C,Eb
+T1 9 | 1+1.5:Ab4 2.5+1:C5 3.5+1.25:Eb5
+F 9 0 0 C5 Eb5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6 C6 Eb5
+F 9 1 1 Eb5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6 C6 Ab5
+F 9 2 0 Eb5 Ab5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6 C6 Ab5
+F 9 3 0 Eb5 Ab5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6 C6 Ab5
+T1 10 | .75+.25:F5 1+1.5:F5 2.5+1:G5 3.5+.5:Ab5
+L1 10 | 2+2:Ab4
+F 10 0 1 Ab5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6
+F 10 1 1 Ab5 C6 Eb6 Ab6 C7 Eb7 C7 Ab6 Eb6 C6 Ab5
+F 10 2 1 Ab5 C6 F6 Ab6 C7 F7 C7 Ab6 F6 C6 Ab5
+F 10 3 2 C6 F6 Ab6 C7 F7 C7 Ab6 F6
+T1 11 | 0+1:G5 1+.75:C5 1.75+.25:D5 2+2.5:Eb5
+L1 11 | 0+3:Eb4 3+1:C4
+F 11 0 1 G4 C5 Eb5 C6 Eb6 G6 Eb6 C6 G5
+F 11 1 2 Eb5 G5 C6 Eb6 G6 Eb6 C6 G5
+F 11 2 3 G5 C6 Eb6 G6 Eb6 C6 G5
+F 11 3 2 Eb5 G5 C6 Eb6 G6 Eb6 C6 G5
+#   first = d: the way up is a duplet and a triplet (as marked in bar 6), so eleven notes fill the beat
+#   E bar beat step notes...    any other run, one note (or chord a,b) every step; . is a rest
+T1 12 | 0+.5:Eb5 .5+.5:Ab4 1+.5:Bb4 1.5+.5:C5 2+2.5:Db5
+L1 12 | 0+3:F4 3+1:Db4
+F 12 0 1 C5 Eb5 Ab5 C6 Eb6 G6 Eb6 C6 Ab5 Eb5 C5
+F 12 1 2 C5 Eb5 Ab5 C6 F6 C6 Ab5 Eb5
+F 12 2 3 F5 Ab5 Db6 F6 Db6 Ab5 F5
+F 12 3 2 Db5 F5 Ab5 Db6 F6 Db6 Ab5 F5
+T1 13 | .5+1:C5 1.5+.5:Bb4 2+1.5:Bb4 3.5+.5:C5
+L1 13 | 0+2:Bb3 2+2:Eb4
+F 13 0 3 F5 Ab5 Db6 F6 Db6 Ab5 F5 Db5
+F 13 1 3 F5 Ab5 Db6 F6 Db6 Ab5 F5 Db5
+F 13 2 2 Db5 Eb5 G5 Db6 Eb6 Db6 G5 Eb5 Db5
+F 13 3 2 Db5 Eb5 G5 Db6 Eb6 Db6 G5 Db5
+R1 14 | 0+4:C5
+F 14 0 1 Ab3 Eb4 C5 Eb5 Ab5 Eb6 C6 Ab5 Eb5 C5 Eb4
+F 14 1 d Ab3 Eb4 Ab4 C5 Eb5 C6 Ab5 Eb5 C5 Ab4 C4
+F 14 2 d Eb3 C4 Eb4 Ab4 C5 Ab5 Eb5 C5 Ab4 Eb4 Ab3
+F 14 3 d C3 Ab3 C4 Eb4 Ab4 Eb5 C5 Ab4 Eb4 C4 Eb3
+F 15 0 d Ab2 Eb3 Ab3 C4 Eb4 C5 Ab4 Eb4 C4 Ab3 C3
+F 15 1 d Eb2 C3 Eb3 Ab3 C4 Ab4 Eb4 C4 Ab3 Eb3 Ab2
+F 15 2 d C2 Ab2 C3 Eb3 Ab3 Eb4 C4 Ab3 Eb3 C3 Eb2
+F 15 3 d Ab1 Eb2 Ab2 C3 Eb3 C4 Ab3 Eb3 C3 Ab2 Eb2
+E 16 0 1/8 Ab1 Eb2 Ab2 C3 Eb3 C4 Ab3 Eb3 C3 Ab2 Eb3 Ab3 C4 Eb4 C5 Ab4
+E 16 2 1/6 Eb4 C4 Ab1 Eb2 Ab2 C3 Eb3 C4 C2 Ab2
+L1 16 | 3.667+.833:Eb3
+R1 16 | 3.833+.417:Ab3,Eb4
+R1 17 | .25+.5:C4,Eb4,Ab4 .75+.5:Eb4,Ab4,C5 1.25+.5:Ab4,C5,Eb5 1.75+.5:C4,Eb4,Ab4 2.25+.5:Eb4,Ab4,C5 2.75+.5:Ab4,C5,Eb5 3.25+.5:C5,Eb5,Ab5 3.75+.5:Eb4,Ab4,C5
+L1 17 | 0+.5:Eb2,C3 .5+.5:Ab2,Eb3 1+.5:C3,Ab3 1.5+.5:Eb3 2+.5:Ab1,Eb2,Ab2 2.5+.5:C3,Eb3,Ab3 3+.5:Eb3,Ab3,C4 3.5+.5:Ab3
+R1 18 | .25+.5:Ab4,C5,Eb5 .75+.5:C5,Eb5,Ab5 1.25+.5:Eb5,Ab5,C6 1.75+.5:Ab5,C6,Eb6 2.25+.5:C6,Eb6,Ab6 2.75+.5:Eb6,Ab6,C7 3.25+.5:Ab6,C7,Eb7 3.75+1.25:Ab6,C7,Eb7
+L1 18 | 0+.5:Ab2,Eb3,Ab3 .5+.5:Eb3,Ab3,C4 1+.5:Ab3,C4,Eb4 1.5+.5:C4,Eb4,Ab4 2+.5:Eb4,Ab4,C5 2.5+.5:Ab4,C5,Eb5 3+.5:C5,Eb5,Ab5 3.5+.5:Eb5,Ab5,C6
+R1 19 | 1+2:Ab6,C7,Eb7 3+1:Ab6,C7,Eb7
+L1 19 | 0+1:Ab5,C6,Eb6 1+2:Ab5,C6,Eb6 3+1:Ab5,C6,Eb6
+R1 20 | 1+1.5:C4 2.5+1:Eb4 3.5+1.25:G4
+R1 21 | .75+.25:Ab4 1+1.5:Ab4 2.5+1:B4 3.5+.5:C5
+R1 22 | 0+1:B4 1+.75:E4 1.75+.25:F#4 2+2.5:G4
+R1 23 | .5+.5:C4 1+.75:D4 1.75+.25:Eb4 2+2.5:Eb4
+R1 24 | .5+1:D4 1.5+1:C4 2.5+1.25:B3 3.75+.25:C4
+R1 25 | 0+4:C4
+F 25 2 d C2 G2 C3 Eb3 G3 Eb4 C4 G3 Eb3 C3 G2
+F 25 3 0 C2 G2 Eb3 G3 C4 Eb4 G4 Eb4 C4 G3 Eb3 C3
+W 26 0 Eb2 C,Eb,G
+W 26 1 G2 C,Eb,G
+W 26 2 C3 C,Eb,G
+W 26 3 Eb3 C,Eb,G
+W 27 0 G3 C,Eb,G
+W 27 1 C4 C,Eb,G
+F 27 2 0 Eb4 C5 Eb5 G5 C6 Eb6 G6 Eb6 C6 G5 Eb5 C5
+W 27 3 Eb4 C,Eb,G
+F 28 0 0 G4 Eb5 G5 C6 Eb6 G6 C7 G6 Eb6 C6 G5 Eb5
+T1 28 | 1+1.5:C5 2.5+1:Eb5 3.5+1.25:G5
+L1 28 | 2+2:C5
+F 28 1 1 G5 C6 Eb6 G6 C7 Eb7 C7 G6 Eb6 C6 G5
+F 28 2 2 C6 Eb6 G6 C7 Eb7 C7 G6 Eb6 C6
+F 28 3 1 G5 C6 Eb6 G6 C7 Eb7 C7 G6 Eb6 C6
+#   first = e: the way up is a triplet and a duplet; . inside a figure is a rest (often because the tune sounds there)
+T1 29 | .75+.25:Ab5 1+1.5:Ab5 2.5+1:B5 3.5+.5:C6
+L1 29 | 0+2:D4 2+1:D4 3+1:Eb4
+F 29 0 1 Ab4 C5 F5 C6 F6 Ab6 F6 C6 . F5 C5
+F 29 1 e Ab4 C5 F5 C6 F6 Ab6 F6 C6 F5 C5 Ab4
+F 29 2 1 Ab4 B4 F5 Ab6 F6 . F5 B4 Ab4
+F 29 3 1 Ab4 B4 F5 Ab6 F6 . F5 C5 Ab4
+T1 30 | 0+1:B5 1+.75:E5 1.75+.25:F#5 2+2.5:G5
+L1 30 | 0+2:E4 2+1:E4 3+1:Eb4
+F 30 0 1 G4 B4 E5 G5 E6 G6 E6 G5 E6 G6
+F 30 1 3 G5 B5 E6 G6 E6 B5 . B5 E6
+F 30 2 e . G4 B4 E5 B5 G6 B5 G5 B5 G6
+F 30 3 e . G4 C5 Eb5 C6 G6 C6 G5 C6 G6
+T1 31 | .5+.5:C5 1+.75:D5 1.75+.25:Eb5 2+2.5:Eb5
+L1 31 | 0+1:D4 1+1:C4 2+1:Bb3 3+.75:Ab3 3.75+.25:G3
+F 31 0 e . Eb4 G4 C6 Eb6 G6 Eb6 C6 Eb6 G6
+F 31 1 1 Eb4 G4 C5 G5 C6 Eb6 C6 G5 . G5 C6
+F 31 2 1 C4 Eb4 G4 G5 C6 Eb6 C6 G5 Eb5 G5 C6
+F 31 3 1 C4 Eb4 Ab4 Ab5 C6 Eb6 C6 Ab5 Eb5 Ab5 C6
+T1 32 | .5+1:D5 1.5+1:C5 2.5+1.25:B4 3.75+.25:C5
+L1 32 | 0+2:F3 2+2:G3
+F 32 0 1 C4 F4 Ab4 F5 Ab5 C6 Ab5 F5 Ab5 C6
+F 32 1 1 C4 F4 Ab4 F5 Ab5 C6 Ab5 F5 Ab5 C6
+F 32 2 1 D4 F4 G4 F5 Ab5 D6 Ab5 F5 D5 F5 G5
+F 32 3 e . G4 D5 F5 G5 D6 G5 F5 D5 F5 G5
+# bars 33-36 are bars 14-17 again, a step of the chord higher (checked note by note against the page)
+R1 33 | 0+4:Eb5
+F 33 0 1 C4 G4 Eb5 G5 C6 G6 Eb6 C6 G5 Eb5 G4
+F 33 1 d C4 G4 C5 Eb5 G5 Eb6 C6 G5 Eb5 C5 Eb4
+F 33 2 d G3 Eb4 G4 C5 Eb5 C6 G5 Eb5 C5 G4 C4
+F 33 3 d Eb3 C4 Eb4 G4 C5 G5 Eb5 C5 G4 Eb4 G3
+F 34 0 d C3 G3 C4 Eb4 G4 Eb5 C5 G4 Eb4 C4 Eb3
+F 34 1 d G2 Eb3 G3 C4 Eb4 C5 G4 Eb4 C4 G3 C3
+F 34 2 d Eb2 C3 Eb3 G3 C4 G4 Eb4 C4 G3 Eb3 G2
+F 34 3 d C2 G2 C3 Eb3 G3 Eb4 C4 G3 Eb3 C3 G2
+E 35 0 1/8 C2 G2 C3 Eb3 G3 Eb4 C4 G3 Eb3 C3 G3 C4 Eb4 G4 Eb5 C5
+E 35 2 1/6 G4 Eb4 C2 G2 C3 Eb3 G3 Eb4 Eb2 C3
+L1 35 | 3.667+.833:G3
+R1 35 | 3.833+.417:C4,G4
+R1 36 | .25+.5:Eb4,G4,C5 .75+.5:G4,C5,Eb5 1.25+.5:C5,Eb5,G5 1.75+.5:Eb4,G4,C5 2.25+.5:G4,C5,Eb5 2.75+.5:C5,Eb5,G5 3.25+.5:Eb5,G5,C6 3.75+.5:G4,C5,Eb5
+L1 36 | 0+.5:G2,Eb3 .5+.5:C3,G3 1+.5:Eb3,C4 1.5+.5:G3 2+.5:C2,G2,C3 2.5+.5:Eb3,G3,C4 3+.5:G3,C4,Eb4 3.5+.5:C4
+R1 37 | .25+.5:C5,Eb5,G5 .75+.5:Eb5,G5,C6 1.25+.5:G5,C6,Eb6 1.75+.5:C6,Eb6,G6 2.25+.5:Eb6,G6,C7 2.75+.5:G6,C7,Eb7 3.25+.5:Eb6,C7,Eb7 3.75+1.25:Eb6,C7,Eb7
+L1 37 | 0+.5:C2,G2,C3 .5+.5:G3,C4,Eb4 1+.5:C4,Eb4,G4 1.5+.5:Eb4,G4,C5 2+.5:G4,C5,Eb5 2.5+.5:Eb4,G4,C5 3+.5:C4,Eb4,G4 3.5+.5:G4,C5,Eb5
+R1 38 | 1+2:Eb6,C7,Eb7 3+1:Eb6,C7,Eb7
+L1 38 | 0+1:C5,Eb5,G5 1+2:C5,Eb5,G5 3+1:C5,Eb5,G5
+R1 39 | 0+2:Eb4 2+1.5:C4,F4 3.5+.5:Db4,Ab4
+R1 40 | 0+2:Db4,Ab4 2+.5:Db4,Bb4 2.5+.5:Eb4,C5 3+.5:F4,Db5 3.5+.5:G4,Eb5
+R1 41 | 0+2:C4,Ab4,Eb5 2+4:Ab4,C5,Eb5
+R1 42 | 2+.5:F5 2.5+.5:Bb4,G5 3+.5:C5,Ab5 3.5+.5:D5,Bb5
+R1 43 | 0+4:G4,Eb5,Bb5
