@@ -110,7 +110,7 @@ Second reading of act2-p163, all 230 bars, by another thread (2026-12-31): 3 wro
 
 Second reading of act2-p094, all 426 bars, by another thread (2026-12-31): 11 wrong in 5 places. Bars 50-55 (bassoons 1 and 2 left out of a page), 9-10 (contrabassoon: tied F, not E), 145 (violins 1, G sharp), 282 (violas, a run one step off), 381-382 (bassoon 2 doubled bassoon 1's G). Corrected. 874 slurs, swells, words and tempo typed by one reader, not second-read; swells inside one held note (bars 344-345, 409, 411) are left out.
 
-Second reading of act2-p117, all 95 bars, by another thread (2026-12-31): 1 wrong. Bar 81 (clarinet 1: D is one beat, not two). Corrected. The D flats of bars 81 (oboe 1, violins 1), 82 (oboe 1) and 83 (violas) are printed. Slurs not typed yet.
+Second reading of act2-p117, all 95 bars, by another thread (2026-12-31): 1 wrong. Bar 81 (clarinet 1: D is one beat, not two). Corrected. The D flats of bars 81 (oboe 1, violins 1), 82 (oboe 1) and 83 (violas) are printed. Bar 53 (bassoon 2: a rest, not C sharp) was found and corrected in the slurs pass. 272 slurs, swells and words typed by one reader, not second-read; the slur of violins 1 from bar 79 into the rest of bar 80 is left out.
 
 Second reading of act2-p133, all 139 bars, by another thread (2026-12-31): 2 wrong. Bar 5 (flutes 2 and 3, oboe 3, English horn, clarinet 3: dotted rhythm) and 73 (basses, length). Corrected. Slurs not typed yet.
 
