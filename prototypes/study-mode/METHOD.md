@@ -42,8 +42,13 @@ These are not in the project files, and the cloud container cannot open archive.
 3. Type the notes. Write what is printed. If the print looks wrong, enter the likely note and say so in a `#` comment above the bar.
 4. Run `python3 check_stretch.py score/voices/<stretch>.txt`. Fix faults. Look at each "look" item again on the scan:
    a sung note outside the piano chord is often right (passing note), but it is where reading errors show up.
-5. Second reading: take one bar in ten, chosen before looking, and read it again from the scan without looking at your file.
-   Record bars reread and differences in `second_reading` in the JSON. More than 1 difference in 10 bars: reread the whole stretch.
+5. Second reading, by a DIFFERENT thread, never the one that typed the notes. The first thread commits, pushes and says it is ready; the coordinator picks a reader.
+   The reader:
+   - runs `python3 check_stretch.py score/voices/<stretch>.txt --draw`, which draws one bar in ten and says where each is printed. Opens nothing else of the first thread's work;
+   - types those bars from the scan, voices and piano, into `score/voices/<stretch>-reread.txt` in the same format (no S lines or text file needed; `T`, `K` and `N` lines may be left out);
+   - runs `python3 check_stretch.py score/voices/<stretch>.txt --against score/voices/<stretch>-reread.txt`, and looks at every difference on the scan;
+   - writes in the JSON `"second_reading": {"by": "<thread title>", "bars": [...], "differences": [{"bar":..,"what":"..","right":"first|second"}]}` and corrects the stretch file.
+   Count only the differences where the first reader was wrong. More than 1 such bar in 10: the whole stretch is read again.
 6. Text file, commit, push, report.
 
 ## Notes file
@@ -66,9 +71,20 @@ These are not in the project files, and the cloud container cannot open archive.
 - Two lines singing the same: `C ten1 alto`.
 - Piano voices: `R` right, `L` left; `U`, `I`, `D`, `S`, `T` for further voices on the upper (U, D, I) and lower (S, T) staff; `M` tune and `B` its bass; `A` a run crossing both staves. A digit follows, usually 1.
 - Lengths can be followed by: `%` equal notes filling the length (`0+1%:C4,E4,G4,C5`, chords inside with `&`); `*6` two items alternating, six in all; `@3` the chord struck 3 times; `~3` tremolo with 3 beams.
-- `/` the run crosses to the upper staff, `\` to the lower. `'` after a note of a chord: printed on the upper staff. `~` before the notes: tied from before.
+- `/` the run crosses to the upper staff, `\` to the lower. `'` after a note of a chord: printed on the upper staff. `~` before the notes: the whole chord is tied from before.
+- `^` before one note of a chord: only that note is tied from before (`0+4:^C4,E4,^C5`). The checker looks for the note it is tied to.
+- Small notes (grace notes, the two notes that end a trill): `3+g:G#3,F#3` stands just before beat 3 and takes no time of its own.
+  Before the next bar, use the bar's length as the beat (`4+g:...` in 4/4). Works in voice lines too, without a syllable.
+- Rolled chord: `!` after the length, `0+2!:C3,G3,E4`. Written low to high.
+- A piano voice that changes staff inside a bar: `/` before the first note on the upper staff, `\` before the first one back on the lower
+  (`T1 5 | 0+1:C3 1+1:/G4 2+2:\E3`). It then counts as filling both staves in that bar.
+- Rests inside a run are fine: `.5+.5%:r,E3,F3,G3`.
+- Fermata: `M 12 3 U fermata`, on U, L or a singer. Trill: `M 12 3 U1 tr`, on the voice that has it, with the upper note if a sign is printed (`tr Bb3`).
+- `G1`: bells or other stage instruments printed on a staff of their own, at sounding pitch.
+- A singer whose staff the print leaves out for some bars: write nothing for those bars. The checker takes them as rests and lists them, so that you can see that none was forgotten.
 
-`score/voices/grail-nehmet-hin.txt` is a worked example (it is older: no written rests, no S, T, K, W or M lines).
+`score/voices/act1-p089.txt` is a worked example. (`grail-nehmet-hin.txt` is older: no written rests, no S, T, K, W or M lines.)
+`stretch.py` reads these files for the checker and for the score and sound builders.
 
 ## Text file
     {"status":"draft, not reviewed", "sources":{...}, "second_reading":{"bars":[...],"differences":[...]},
@@ -103,12 +119,12 @@ Bar counts are ROUGH, from a program that counts bar lines on the scan. On 5 pag
 | stretch | pages | bars, roughly | what |
 |---|---|---|---|
 | (prelude) | 2-7 | 116 | orchestra done; Rubinstein's piano: 10 bars done |
-| act1-p008 | 8-21 | 245 | Gurnemanz wakes the squires; Kundry; Amfortas is carried in |
+| act1-p008 | 8-21 | 280 (counted) | Gurnemanz wakes the squires; Kundry; Amfortas is carried in |
 | act1-p022 | 22-39 | 309 | Gurnemanz's long story, to "der reine Thor" |
 | act1-p040 | 40-55 | 279 | the swan, Parsifal questioned, Kundry's news |
 | act1-p056 | 56-67 | 155 | walk to the Grail castle; knights, youths and boys enter (choirs) |
 | act1-p068 | 68-78 | 170 | Titurel's demand, Amfortas's lament; ends on p. 78 before "Sehr langsam" |
-| act1-grail | 78-93 | about 190 | the Grail scene: "Add singers" thread, done to bar 135 (p. 89, the double bar), working on |
+| act1-grail | 78-93 | 227 | the Grail scene, "Add singers" thread: first reading done. Bars 1-135 in grail-nehmet-hin.txt, 136-227 in act1-p089.txt |
 | act2-p094 | 94-116 | 387 | Klingsor and Kundry |
 | act2-p117 | 117-132 | 91 | Flowermaidens 1, up to 12 voices: the hardest reading |
 | act2-p133 | 133-146 | 111 | Flowermaidens 2 |
