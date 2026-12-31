@@ -1,6 +1,6 @@
 # Parsifal, Act I, act1-p056 (the walk to the Grail castle; the hall; the choirs; Titurel's first questions), 184 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, from image 202 (printed page 195).
-# Typed 2026-12-31 by one reader; not second-read yet.
+# Typed 2026-12-31 by one reader; second-read completely by another thread the same day: 4 of 184 bars wrong (45, 67, 69, 70), corrected.
 # Images 202-249 (printed pages 195-242); image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # On the stage: stp = 6 trumpets in F, stb1 and stb2 = 6 trombones (upper staff in the tenor clef, lower staff in the bass clef), drum = side drum (Ruehrtrommel), bell1 and bell2 = the Grail bells. A footnote allows the trumpets and trombones to be strengthened by military instruments.
 # Bar 82 has a fermata in every part. A footnote says the bells' bar is to be repeated four times or more; it is entered once, as in the vocal score.
@@ -207,7 +207,7 @@ va.a@39 | db5/8. ab4/16 f4/8 db4 bb3 r8 bb4/4 | !mf c5/4 db5/4 d=5/4. c5/16 bb4/
 va.b@38 | bb3/4 c4 db4 c4/8. ab4/16
 va.b@39 | db5/8. ab4/16 f4/8 db4 bb3 r8 db4/4 | !mf c4/8 r8 r4 ab3/2:tr | g3/4 ab3/4 a=3/4. g3/16 f3/16 | !f a=3/8 bb3/4. bb3/2:tr | a=3/4 bb3/4 b=3/2:tr | !f c4/8 r8 eb3/8 f3/16t g3/16t ab3/16t bb3/8 c4 d=4 eb4
 vc@35 | r4 !p bb3/8. bb3/16 f3/4 gb3/4 | r4 bb3/8. bb3/16 f3/4 gb3/4 | r4 ab3/8. ab3/16 eb3/4 f3/4 | gb3/4 f3/8. f3/16 bb2/4 ab2/4
-vc@39 | db3/4~ db3/8 r8 bb2/4~ bb2/8 r8 | !mf f2/4~ f2/8 r8 r2 | r4 eb3/4~ eb3/8 f3 g3 a=3~ | !f a=3/8 bb3/4 r8 r2 | r4 !f f3/4~ f3/8 g3 a=3 b=3 | !f c4/8 r8 ab3/4:tr eb3/4~ eb3/8 r8 | !f g2/4. c3/16t d=3/16t eb3/16t f3/8 g3 ab3 bb3 | f2/4~ f2/16. g2/32 ab2/32 bb2 c3 db3 eb3/8 f3 g3 ab3 | !p d=2/8 r8 r4 r2
+vc@39 | db3/4~ db3/8 r8 bb2/4~ bb2/8 r8 | !mf f2/4~ f2/8 r8 r2 | r4 eb3/4~ eb3/8 f3 g3 a=3~ | !f a=3/8 bb3/4 r8 r2 | r4 !f f3/4~ f3/8 g3 a=3 b=3 | !f c4/8 r8 ab3/4:tr eb3/4~ eb3/8 r8 | !f bb2/4. c3/16t d=3/16t eb3/16t f3/8 g3 ab3 bb3 | f2/4~ f2/16. g2/32 ab2/32 bb2 c3 db3 eb3/8 f3 g3 ab3 | !p d=2/8 r8 r4 r2
 vc@48 | !f ab2/4~ ab2/16t bb2/16t c3/16t db3/16t eb3/16t f3/16t f3/8 eb3 db3 c3 | bb2/4~ bb2/16t g2/16t ab2/16t bb2/16t c3/16t db3/16t eb3/8 db3 c3 bb2 | ab2/4~ ab2/16t bb2/16t c3/16t db3/16t eb3/16t f3/16t bb2/4~ bb2/16t c3/16t db3/16t eb3/16t f3/16t gb3/16t | c3/4~ c3/16t db3/16t eb3/16t f3/16t gb3/16t f3/16t eb3/16t f3/16t gb3/16t ab3/16t gb3/16t ab3/16t bb3/16t ab3/16t bb3/16t c4/16t bb3/16t c4/16t
 vc@52 | r8 !f ab3/8 db4/2~ db4/8t cb4/8t bb3/8t~ | bb3/8 cb4/8~ cb4/2~ cb4/8 r8
 cb@35 | r4 !p bb3/8. bb3/16 f3/4 gb3/4 | r4 bb3/8. bb3/16 f3/4 gb3/4 | r4 ab3/8. ab3/16 eb3/4 f3/4 | gb3/4 f3/8. f3/16 bb2/4 ab2/4
@@ -307,7 +307,7 @@ cl2@71 | r4 !p a4/8. a4/16 a4/4 a4/4
 cl3@66 | !ff d5/2. c#5/4~ | c#5/4 c=5/2:^ b=4/8t c5/8t d5/8t | g5/4 !f gb5/2 f5/8 eb5/8 | !ff db5/2.~ db5/8 r8
 cl3@71 | r4 !p c5/8. c5/16 f4/4 f4/4
 cl3@72 | r4 !p d5/8. d5/16 f4/4 f4/4 | r4 bb4/8. bb4/16 bb4/4 bb4/4 | r4 bb4/8. bb4/16 bb4/4 bb4/4 | r4 c5/8. c5/16 c5/4 c5/8. c5/16 | d5/4 d5/8. d5/16 e5/8 f#5/8 g=5/8 a5/8 | !ff a5/8 g5/4.~ g5/2~ | g5/8 r8 r4 r2
-bcl@67 | r2 r4 !f g3/4~ | g3/8. a3/16 !f bb3/8t b=3/8t c4/8t c4/4~ c4/8t db4/8t eb4/8t | !ff ab3/1~ | ab3/2.~ ab3/8 r8
+bcl@67 | r2 r4 !f g3/4~ | g3/8. a3/16 !f bb3/8t b=3/8t c4/8t c4/4~ c4/8t db4/8t eb4/8t | !ff gb3/1~ | gb3/2.~ gb3/8 r8
 bcl@73 | r2 r4 !p bb3/8. bb3/16 | f3/4 g3/4 r4 g3/8. g3/16 | d3/4 e=3/8. e=3/16 f3/4 d3/8. d3/16 | g3/4 e=3/8. e=3/16 a3/4 d3/4 | !ff eb3/1~ | eb3/2.~ eb3/8 r8
 hn1 in F@66 | !ff g5/2. f#5/4~ | f#5/4 f=5/2 e5/4 | g5/8 f5~ !f f5/8t fb5/8t eb5/8t~ eb5/8 d5/4 f5/8 | !ff eb5/1~ | eb5/2~ eb5/8 r8 r4
 hn1 in F@71 | r4 !p bb4/8. bb4/16 bb4/4 bb4/4
@@ -372,7 +372,7 @@ va@66 | !ff f3/16 g3/32 ab3 bb3 c4 d4 e=4 f4/4~ f4/16. d4/32 ab4/16. f4/32 b=4/8
 va@67 | g3/16 a=3/32 b=3 c4 d4 eb4 f4 gb4/4~ gb4/16. eb4/32 bb4/16. gb4/32 eb5/8 f3/8~ | f3/8. g3/16 ab3/8t a=3/8t bb3/8t~ !f bb3/8 r8 eb5/4:tr | !ff bb5/8 ab5/4 gb5/4 fb5/4 eb5/8 | db5/4 cb5/8 r8 r2 | r1
 va@73 | r4 !p ab4/8. ab4/16 eb4/4 f4/4 | r4 ab4/8. ab4/16 eb4/4 f4/4 | r4 ab3/8. ab3/16 bb3/4 bb4/8. bb3/16 | c4/4 <f#4,a=3>/8. <f#4,a=3>/16 d4/8 e=4/8 f=4/8 g4/8 | !ff f3/1:tr | f3/1:tr
 vc@66 | !ff f3/16 g3/32 ab3 bb3 c4 d4 e=4 f4/4~ f4/16. d4/32 ab4/16. f4/32 b=4/8 r8
-vc@67 | g3/16 a=3/32 b=3 c4 d4 eb4 f4 gb4/4~ gb4/16. eb4/32 bb4/16. gb4/32 eb5/8 f3/8~ | f3/8. g3/16 ab3/8t a=3/8t bb3/8t~ !f bb3/4~ bb3/8t cb4/8t db4/8t | !ff fb2/1:trem | fb2/1:trem | r2 r4 !p eb4/8. eb4/16
+vc@67 | g3/16 a=3/32 b=3 c4 d4 eb4 f4 gb4/4~ gb4/16. eb4/32 bb4/16. gb4/32 c5/8 f3/8~ | f3/8. g3/16 ab3/8t a=3/8t bb3/8t~ !f bb3/4~ bb3/8t cb4/8t db4/8t | !ff fb2/1:trem | fb2/1:trem | r2 r4 !p eb4/8. eb4/16
 vc@72 | bb3/4 c4/4 r4 c4/8. c4/16 | g3/4 ab3/4 r4 ab3/8. ab3/16 | eb3/4 f3/4 r4 f3/8. f3/16 | c3/4 d=3/8. d=3/16 eb3/4 c3/8. c3/16 | f3/4 d=3/8. d=3/16 g3/4 c3/4 | !ff <db3,db2>/1:trem | <db3,db2>/1:trem
 cb@66 | !ff <f3,f2>/2 <g3,g2>/2
 cb@67 | <c4,c3>/2 <f3,f2>/2 | <bb3,bb2>/4 <db3,db3>/4 !f <eb3,eb3>/2 | !ff <fb3,fb2>/1:trem | <fb3,fb2>/1:trem | r2 r4 !p eb4/8. eb4/16

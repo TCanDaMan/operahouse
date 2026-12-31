@@ -1,6 +1,6 @@
 # Parsifal, Act I, act1-p056 (the walk to the Grail castle; the hall; the choirs; Titurel's first questions), 184 bars: the orchestra.
 # Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, from image 202 (printed page 195).
-# Typed 2026-12-31 by one reader; not second-read yet.
+# Typed 2026-12-31 by one reader; second-read completely by another thread the same day: 4 of 184 bars wrong (45, 67, 69, 70), corrected.
 # Images 202-249 (printed pages 195-242); image table in ORCHESTRA.md. Written pitch. The contrabassoon is printed at its sounding pitch. Slurs are not entered yet.
 # On the stage: stp = 6 trumpets in F, stb1 and stb2 = 6 trombones (upper staff in the tenor clef, lower staff in the bass clef), drum = side drum (Ruehrtrommel), bell1 and bell2 = the Grail bells. A footnote allows the trumpets and trombones to be strengthened by military instruments.
 # Bar 82 has a fermata in every part. A footnote says the bells' bar is to be repeated four times or more; it is entered once, as in the vocal score.
