@@ -193,3 +193,5 @@ Second reading of act3-p202, all 239 bars, by another thread (2026-12-31): 1 wro
 Sideways pairs unless marked: 155/156 (from the new key) = 1-4; 157/158 = 5-12; 159/160 = 13-19; 161/162 = 20-26; 163/164 = 27-34; 165/166 = 35-41; 167/168 = 42-47; 169/170 = 48-53; 171/172 = 54-58; 173/174 = 59-64; 175/176 = 65-68; 177/178 = 69-73; 179/180 = 74-78; upright: 181 = 79-85; 182 = 86-96; 183 = 97-104; 184 = 105-110; sideways: 185/186 = 111-114; 187/188 = 115-117; 189/190 = 118-120; upright: 191 = 121-125, then act2-p163.
 
 Rehearsal numbers: 167 at bar 13; 168 at 34; 169 at 43; 170 at 57; 171 at 79; 172 at 97; 173 at 111; 174 at 121. On sideways pages the two halves of the viewer overlap: count barlines on one half only.
+
+Second reading of act2-p147, all 125 bars, by another thread (2026-12-31, 37 images): 0 wrong bars. Looked at enlarged: bar 23 (violas, first note G natural), 104 (violas) and 114 (violins 2, beat 2.5: the sharp before G is printed). Slurs, wedges, tempo and written words not second-read.
