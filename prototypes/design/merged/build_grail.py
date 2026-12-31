@@ -1,4 +1,4 @@
-"""The Grail scene of Act I, bars 1-70, for the viewer: python3 build_grail.py parsifal-grail-voices.json parsifal-grail-whole.musicxml OUT_DIR
+"""The Grail scene of Act I, bars 1-135, for the viewer: python3 build_grail.py parsifal-grail-voices.json parsifal-grail-whole.musicxml OUT_DIR vowels.json
 Writes grail-data.js here; OUT_DIR/score.js is the note file engrave/pack.py matches against, OUT_DIR/score.musicxml the file to engrave."""
 import json, sys, pathlib
 from lxml import etree as E
@@ -6,6 +6,7 @@ d = json.load(open(sys.argv[1])); X = E.parse(sys.argv[2]); O = pathlib.Path(sys
 dia = lambda p: int(p[-1]) * 7 + 'CDEFGAB'.index(p[0]); r = lambda x: round(x, 3)
 VOW = {'Oh,': 'o', 'hei': 'aI', 'li': 'I', 'Won': 'O', 'ne,': '@', 'wie': 'i', 'hell': 'E', 'grüsst': 'y', 'uns': 'U', 'heu': 'OI', 'te': '@', 'der': 'e', 'Herr!': 'E', 'Neh': 'e', 'neh': 'e', 'met': 'E', 'hin': 'I', 'mei': 'aI', 'nen': '@', 'Leib,': 'aI', 'mein': 'aI', "mein'": 'aI', 'Blut': 'u', 'Blut,': 'u', 'um': 'U', "uns'": 'U', 'rer': '@', 'Lie': 'i', 'be': '@', 'Wil': 'I', 'len!': '@', 'auf': 'aU', 'dass': 'a', 'ihr': 'i', 'ge': '@', 'denkt!': 'E',
        'Wein': 'aI', 'und': 'U', 'Brod': 'o', 'des': 'E', 'letz': 'E', 'ten': '@', 'Mah': 'a', 'les': '@', 'les,': '@', 'wan': 'a', "delt'": '@', 'einst': 'aI', 'Herr': 'E', 'Gra': 'a', 'durch': 'U', 'Mit': 'I', "leid's": 'aI', 'bes': '@', 'macht,': 'a', 'in': 'I', 'das': 'a', 'er': 'e', 'ver': '@', 'goss,': 'O', 'den': 'e', 'dar': 'a', "bracht'.": 'a'}
+VOW.update(json.load(open(sys.argv[4])))
 bars = sorted(d['bars'], key=lambda b: b['bar']); assert [b['bar'] for b in bars] == list(range(1, len(bars) + 1))
 S = 0; B = []
 for b in bars: B.append([*b['time'], b['keyFifths'], b['quarterBpm'], S]); S += b['time'][0]
@@ -40,7 +41,6 @@ for p in parts:
         x = b.find('attributes')
         if x is not None and x.find('clef') is not None and b.index(x) < 2: a.append(x)
 X.write(str(O / 'score.musicxml'), encoding='utf-8', xml_declaration=True)
-STM = [s['passage'] for s in d['text']['statements']]
 piano = sorted((n for l in d['lines'] if l['kind'] == 'piano' for n in l['notes']), key=lambda n: (start(n), n['midi']))
 held = {}  # tied piano notes: the first one sounds for all of them
 for n in piano:
@@ -50,8 +50,10 @@ for n in piano:
         if h: h['snd'] += n['len']; n['snd'] = 0; continue
         print('tie without a start', n['id'])
     held[k] = n
+NAMES = {'boyS': 'Boy sopranos', 'boyA': 'Boy altos', 'boyU': 'All the boys', 'ten1': 'Tenors', 'youth': 'Youths', 'jT': 'Youths, tenors', 'kS': 'Boy sopranos', 'kA': 'Boy altos',
+         'rit1T': 'Knights 1, tenors', 'rit1B': 'Knights 1, basses', 'rit2T': 'Knights 2, tenors', 'rit2B': 'Knights 2, basses'}
 voices = [l for l in d['lines'] if l['kind'] == 'voice']
-order = [(l['id'], {'boyS': 'Boy sopranos', 'boyA': 'Boy altos', 'boyU': 'All the boys', 'ten1': 'Tenors'}.get(l['id'], l['name']), l['notes'], (i, 1), STM.index(l['passage'])) for i, l in enumerate(voices)]
+order = [(l['id'], NAMES.get(l['id'], l['name']), l['notes'], (i, 1), True) for i, l in enumerate(voices)]
 order += [(i, nm, [n for n in piano if n['staff'] == s], (len(voices), s), None) for i, nm, s in (('pianoR', 'Piano, right', 1), ('pianoL', 'Piano, left', 2))]
 lines = []
 for id_, name, src, key, st in order:
@@ -61,12 +63,13 @@ for id_, name, src, key, st in order:
         while st is not None and not n.get('tied') and j < len(src) and src[j].get('tied'): snd += src[j]['len']; j += 1
         f = (0 if snd else 2) | (1 if snd > n['len'] + .01 else 0) | (8 if 'trem' in n.get('marks', []) else 0) | ((128 if n['voice'] == 'A' else 256) if st is None else 0)
         dy = n['dyn'] if st is not None else loud(start(n)); ns.append([n['bar'], r(n['beat']), r(n['len']), n['midi'], dia(n['pitch']), 0, '', f, r(snd), dy] + ([n['dynEnd']] if n.get('dynEnd', dy) != dy else []))
-        if 'syllable' in n: sy[i] = [n['syllable'], int(n['wordGoesOn']), st * 100 + n['word'], VOW[n['syllable']]]
+        if 'syllable' in n: sy[i] = [n['syllable'], int(n['wordGoesOn']), n['statement'] * 100 + n['word'], VOW[n['syllable']]]
         elif n.get('melisma'): me.append(i)
     c = clefs[key]; lines.append(dict(id=id_, name=name, clef=c[0][2], shift=0, tr=[[0, 0]], n=ns, r=[], d=[], sl=[], w=[], fm=[], cl=[[b, r(t), k] for b, t, k in c[1:]], **({'sy': sy, 'me': me} if sy else {})))
 s = dict(bars=B, lines=lines, tempo=[[1, 'Sehr langsam.', None]], first=1, prelude=max(b['bar'] for b in bars if b['preludeBar']), stage=d['stage'],
          text=[{**{k: q[k] for k in ('german', 'english', 'words', 'older')}, 'notes': [d['text']['notes'][k] for k in q['notes']]} for q in d['text']['statements']])
 for i, q in enumerate(s['text']):  # every printed word knows its meaning
-    l = next(l for l in lines if any(v[2] // 100 == i for v in l.get('sy', {}).values())); q['ids'] = [v[2] for v in l['sy'].values() if not v[1]]; assert len(q['ids']) == len(q['german'].split(' ')), q
+    who = d['text']['statements'][i].get('lines')  # some singers have only part of the words
+    l = next(l for l in lines if any(v[2] // 100 == i for v in l.get('sy', {}).values()) and (not who or who.get(l['id'], 1) is None)); q['ids'] = [v[2] for v in l['sy'].values() if not v[1] and v[2] // 100 == i]; assert len(q['ids']) == len(q['german'].split(' ')), q
 (O / 'score.js').write_text('const SCORE=' + json.dumps(s, ensure_ascii=False)); (here / 'grail-data.js').write_text('const GRAIL=' + json.dumps(s, separators=(',', ':'), ensure_ascii=False))
 print([(l['id'], len(l['n']), l['clef'], l['cl']) for l in lines])
