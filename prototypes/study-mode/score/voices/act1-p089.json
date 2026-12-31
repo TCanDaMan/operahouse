@@ -368,7 +368,49 @@
  ],
  "second_reading": {
   "by": "Transcribe Parsifal opening and Klingsor scene",
-  "bars": [7, 19, 36, 51, 67, 68, 72, 84, 85, 86],
+  "bars": [
+   7,
+   19,
+   36,
+   51,
+   67,
+   68,
+   72,
+   84,
+   85,
+   86
+  ],
   "differences": []
+ },
+ "marks": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "what": "slurs, dots, wedges, accents, dashes and hairpins added for all 92 bars",
+  "second_reading": "not done",
+  "notes_changed": [
+   {
+    "bar": 19,
+    "what": "Eb4 held over from bar 18, not struck again"
+   },
+   {
+    "bar": 20,
+    "what": "first Eb4 held over from bar 19"
+   },
+   {
+    "bar": 27,
+    "what": "first Ab4 held over from bar 26"
+   },
+   {
+    "bar": 31,
+    "what": "beat 4: F#5 and A4 held over (printed before as Gb5 and Bbb4)"
+   },
+   {
+    "bar": 36,
+    "what": "Ab3 held over from bar 35"
+   },
+   {
+    "bar": 84,
+    "what": "G3 and E3 held over from bar 83"
+   }
+  ]
  }
 }
