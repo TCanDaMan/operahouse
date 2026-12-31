@@ -8,8 +8,8 @@ import SwiftUI
             Group {
                 if let player { ContentView(player: player) } else { Text("The music could not be opened.").font(.title2) }
             }.preferredColorScheme(.light)
-            #if DEBUG
-            .onAppear { unplug() }
+            #if DEBUG || PROBE
+            .onAppear { rehearse() }
             #endif
             #if PROBE
             .onAppear { player?.probe() }
@@ -18,14 +18,16 @@ import SwiftUI
     }
 }
 
-#if DEBUG
-/// For the tests: launched with `-unplug-after 12`, the app is told after that many seconds that the headphones are gone.
-private func unplug() {
-    let s = UserDefaults.standard.double(forKey: "unplug-after"); guard s > 0 else { return }
-    DispatchQueue.main.asyncAfter(deadline: .now() + s) {
-        NotificationCenter.default.post(name: AVAudioSession.routeChangeNotification, object: nil,
-                                        userInfo: [AVAudioSessionRouteChangeReasonKey: AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue])
+#if DEBUG || PROBE
+/// For the tests: launched with `-unplug-after 12`, the app is told after that many seconds that the headphones are gone;
+/// with `-reset-after 12`, that the system's audio service was started anew.
+private func rehearse() {
+    func after(_ key: String, _ name: Notification.Name, _ info: [AnyHashable: Any]? = nil) {
+        let s = UserDefaults.standard.double(forKey: key); guard s > 0 else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + s) { NotificationCenter.default.post(name: name, object: nil, userInfo: info) }
     }
+    after("unplug-after", AVAudioSession.routeChangeNotification, [AVAudioSessionRouteChangeReasonKey: AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue])
+    after("reset-after", AVAudioSession.mediaServicesWereResetNotification)
 }
 #endif
 

@@ -133,17 +133,23 @@ final class HandsTests: XCTestCase {
         XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
     }
-    func again(unplugAfter s: Int) { app.terminate(); app.launchArguments += ["-unplug-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
+    func again(_ what: String, after s: Int) { app.terminate(); app.launchArguments += ["-\(what)-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
     /// Headphones pulled out while a finger moves the music: letting go must not start it through the loudspeaker.
     func testUnpluggedWhileDragging() {
-        again(unplugAfter: 16); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing)
+        again("unplug", after: 16); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing)
         at(0.8, 0.4).press(forDuration: 0.02, thenDragTo: at(0.3, 0.4), withVelocity: 700, thenHoldForDuration: 16)
         wait(1.5); XCTAssertFalse(playing, "it stays silent")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing, "and plays again when asked")
     }
+    /// The system's audio service started anew while the music plays: it stops, keeps its place, and plays again when asked. Only our side of it: the service itself goes on.
+    func testSoundServiceStartedAnew() {
+        again("reset", after: 16); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let b = bar
+        XCTAssert(app.buttons["Play"].waitForExistence(timeout: 20), "it stops"); let c = bar; XCTAssertGreaterThanOrEqual(c, b); wait(1); XCTAssertEqual(bar, c, "and keeps its place")
+        app.buttons["Play"].tap(); wait(6); XCTAssert(playing, "and plays again when asked"); XCTAssertGreaterThan(bar, c)
+    }
     /// Stopped while the app is in the background, where no frames are drawn: the place is where the sound was.
     func testStoppedInTheBackground() {
-        again(unplugAfter: 40); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let b = bar
+        again("unplug", after: 40); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let b = bar
         XCUIDevice.shared.press(.home); wait(42); app.activate(); wait(1)
         XCTAssertFalse(playing); XCTAssertGreaterThan(bar, b + 1, "the music heard in the background counts"); shot("after-background")
     }

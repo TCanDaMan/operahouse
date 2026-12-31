@@ -101,12 +101,12 @@ import SwiftUI
     }
 
     #if PROBE
-    /// For measuring only: launched with `-probe-from 620`, it plays by itself from there, with `-probe-line cl1` in front, or with `-probe-piano YES` the piano version.
+    /// For measuring only: launched with `-probe-from 620`, it plays by itself from there, with `-probe-line cl1` (or `hn1,tb1`) in front, or with `-probe-piano YES` the piano version.
     func probe() {
         guard kept.object(forKey: "probe-from") != nil else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [self] in
             piano = kept.bool(forKey: "probe-piano"); pos = score.time(seconds: kept.double(forKey: "probe-from")); dive()
-            if let id = kept.string(forKey: "probe-line"), let i = score.lines.firstIndex(where: { $0.id == id }) { pin([i]) }
+            if let ids = kept.string(forKey: "probe-line")?.split(separator: ",").map(String.init) { pin(score.lines.indices.filter { ids.contains(score.lines[$0].id) }) }
             start()
         }
     }
