@@ -102,14 +102,14 @@ export function align(x, score, shifts = [0, -1, 1]) {
 }
 
 // Live. Feed it one frame (a 'fine' result) per HOP; it keeps a belief about where we are.
-export class Follower {
-  constructor(score) { Object.assign(this, model(score)); this.cur = new Float64Array(this.P * T); this.nxt = new Float64Array(this.P * T); this.reset(); }
-  reset() { this.cur.fill(0); this.out = 1; this.seen = []; this.cents = 0; this.peak = 1e-4; this.lag = N / 2 / SR; this.done = 0; }
+class One {
+  constructor(score, shift) { this.shift = shift * 100; Object.assign(this, model(score)); this.cur = new Float64Array(this.P * T); this.nxt = new Float64Array(this.P * T); this.reset(); }
+  reset() { this.cur.fill(0); this.out = 1; this.seen = []; this.cents = 0; this.peak = 1e-4; this.lag = N / 2 / SR; this.fit = 0; }
   push(f) {
     const { P, tpl, cur, nxt } = this;
     this.peak = Math.max(this.peak * 0.9995, f[120]); const quiet = f[120] < this.peak * 0.03;
     if (!quiet) { this.seen.push(f); if (this.seen.length > 150) this.seen.shift(); if (this.seen.length > 8) this.cents = tuning(this.seen); }
-    const ch = chroma(f, this.cents), like = tpl.map(t => Math.exp(score1(t, ch, quiet)));
+    const ch = chroma(f, this.cents + this.shift), like = tpl.map(t => Math.exp(score1(t, ch, quiet)));
     nxt.fill(0); let sum = 0, gone = 0;
     for (let t = 0; t < T; t++) {
       const step = BPMS[t] / 60 * DT * RES, lo = Math.floor(step), fr = step - lo;
@@ -121,7 +121,7 @@ export class Follower {
     }
     for (let t = 0; t < T; t++) for (let p = 0; p < P; p++) sum += nxt[t * P + p] *= like[p];
     this.out = this.out * 0.979 + gone + 1e-6; const z = sum + this.out;
-    this.out /= z; const pos = new Float64Array(P); let tempo = 0;
+    this.out /= z; this.fit = (this.fit || 0) * 0.998 + Math.log(z); const pos = new Float64Array(P); let tempo = 0;
     for (let t = 0; t < T; t++) for (let p = 0; p < P; p++) { const v = nxt[t * P + p] /= z; pos[p] += v; tempo += v * BPMS[t]; }
     this.cur = nxt; this.nxt = cur;
     const inside = 1 - this.out; let c = 0, med = 0; while (med < P && (c += pos[med]) < inside / 2) med++;
@@ -129,4 +129,11 @@ export class Follower {
     const bpm = tempo / (inside || 1);
     return { beat: this.start + med / RES + bpm / 60 * this.lag, bpm, sure: near };              // sure: chance we are within a beat
   }
+}
+// Old discs can play more than half a semitone off, so three pitches are followed at once and the best-fitting one answers.
+export class Follower {
+  constructor(score) { this.all = [0, -1, 1].map(s => new One(score, s)); }
+  reset() { this.all.forEach(o => o.reset()); }
+  get peak() { return this.all[0].peak; }
+  push(f) { const r = this.all.map(o => o.push(f)); let b = 0; this.all.forEach((o, i) => { if (o.fit > this.all[b].fit + (b ? 0 : 1)) b = i; }); return { ...r[b], shift: this.all[b].shift }; }
 }

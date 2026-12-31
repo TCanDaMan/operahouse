@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Parsifal play-along test</title>
-<meta name="claude:search" content="A working test of listening and playing along with two short passages from Wagner's Parsifal. The notes light up as the music plays, you can switch between versions, loop one bar, slow down, mute the low brass line, sync by one tap when the music is in your headphones, or let the page follow by microphone. Dark wine-red page with a large music staff.">
+<meta name="claude:search" content="A working test of listening and playing along with two short passages from Wagner's Parsifal, including a real 1925 San Francisco Symphony recording. The notes light up as the music plays, you can switch between versions, loop one bar, slow down, mute the low brass line, sync by one tap when the music is in your headphones, or let the page follow by microphone. Dark wine-red page with a large music staff.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500&family=Noto+Music&display=swap" rel="stylesheet">
 <style>
@@ -42,11 +42,11 @@ ul{padding-left:1.1em;margin:.5em 0}li{margin:.35em 0}
 <svg class="staff" id="s2" role="img" aria-label="The opening tune, following along"></svg>
 <div class="cols" style="margin-top:16px">
 <div><h3>One tap, for headphones</h3>
-<p>Start the stand-in recording. It behaves like another app: the page gets nothing from it. Tap once when the tune reaches its highest note, the seventh, marked with an arrow.</p>
-<div class="row"><button class="go" id="other">Start the stand-in</button><button id="tap" disabled>Tap now</button><button id="back" disabled aria-label="Nudge the page back">− ¼ s</button><button id="fwd" disabled aria-label="Nudge the page forward">+ ¼ s</button></div>
+<p>Start the 1925 disc. Here it behaves like another app: the page gets nothing from it. Tap once when the tune reaches its highest note, the seventh, marked with an arrow.</p>
+<div class="row"><button class="go" id="other">Start the 1925 disc</button><button id="tap" disabled>Tap now</button><button id="back" disabled aria-label="Nudge the page back">− ¼ s</button><button id="fwd" disabled aria-label="Nudge the page forward">+ ¼ s</button></div>
 <p class="stat" id="tapsay" aria-live="polite"></p></div>
 <div><h3>Listening by microphone</h3>
-<p>Play this page’s own versions out loud on a second device and hold this one nearby. The sound is worked out in your browser and is not saved or sent.</p>
+<p>Play any version from this page out loud on a second device and hold this one nearby. The sound is worked out in your browser and is not saved or sent.</p>
 <div class="row"><button class="go" id="mic">Start listening</button><label class="file">Use a recording I have<input type="file" id="file" accept="audio/*"></label></div>
 <p class="stat" id="micsay" aria-live="polite"></p></div>
 </div></div></div>
@@ -56,9 +56,10 @@ ul{padding-left:1.1em;margin:.5em 0}li{margin:.35em 0}
 <ul id="recs"></ul>
 <p class="small">Prelude lengths are the ones Apple lists.</p></div>
 <div><h2>What is solid and what is not</h2>
-<p>The three performances of the tune are ours, made from real single-instrument samples with invented speeds. They are not famous recordings. The “old disc” has added hiss and runs through a narrow filter.</p>
+<p>“San Francisco, 1925” is the San Francisco Symphony under Alfred Hertz, recorded on January 24, 1925 (Victor 6498). Our program found the bars by itself. Checked against where each new pitch appears in the sound, the note changes land within about a tenth of a second. Where bar 6 ends is an estimate. The transfer plays about two thirds of a semitone sharp of modern pitch, so an instrument tuned to 440 will clash with it.</p>
+<p>The other three performances are ours, made from real single-instrument samples with invented speeds. “Old disc” is one of ours with hiss added.</p>
 <p>The notes come from <a href="https://www.monsalvat.no/prelact1.htm">Derrick Everett’s Parsifal study</a> and have not been checked against the full score. The Grail passage is a reduction, shared out between trumpet, horn, trombone and tuba by us. The low line is not Wagner’s printed bass trombone part.</p>
-<p class="small">Orchestra samples: VSCO 2 Community Edition, public domain. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, edited.</p></div>
+<p class="small">1925 disc: <a href="https://adp.library.ucsb.edu/">Discography of American Historical Recordings</a>, UC Santa Barbara Library. Orchestra samples: VSCO 2 Community Edition, public domain. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, edited.</p></div>
 </div></div></div>
 
 <script type="module">
@@ -108,10 +109,10 @@ const inv=(a,t)=>{if(t<a[0])return null;let i=a.findIndex(v=>v>t);return i<0?a.l
 // ---- sound: every version is a file plus a list of seconds, one per half beat
 let ctx;const AC=()=>{ctx??=new(window.AudioContext||window.webkitAudioContext)();ctx.resume();return ctx};
 const bufs={},load=f=>bufs[f]??=fetch(`audio/${f}.mp3`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>AC().decodeAudioData(b)).catch(e=>{delete bufs[f];throw e});
-const V={broad:'Slow and broad',moving:'Moving along',disc:'Old disc'},T={...TIMES};
-let pass='tune',ver='broad',snd='orch',speed=50,mine=true,clef='treble',looping=false,bar=0,own=null,cur=null,turn=0;
+const V={sf:'San Francisco, 1925',broad:'Slow and broad',moving:'Moving along',disc:'Old disc'},T={...TIMES};
+let pass='tune',ver='sf',snd='orch',speed=50,mine=true,clef='treble',looping=false,bar=0,own=null,cur=null,turn=0;
 const P=()=>PASS[pass],times=()=>pass==='tune'?T[ver]:Array.from({length:25},(_,i)=>.05+i*30/speed);
-const files=()=>pass==='grail'?[`grail-${speed}-${snd}-high`,`grail-${speed}-${snd}-low`]:[`tune-${ver}-${snd}`];
+const files=()=>pass==='grail'?[`grail-${speed}-${snd}-high`,`grail-${speed}-${snd}-low`]:[`tune-${ver}-${ver==='sf'?'orch':snd}`];
 const now=()=>cur?cur.at+(ctx.currentTime-cur.t0):0,beat=()=>{const b=cur&&inv(times(),now());return b==null?null:b/2};
 function stop(){turn++;if(cur){cur.src.forEach(s=>{try{s.onended=null;s.stop()}catch{}});cur=null}$('play').textContent='Play';paint()}
 async function play(from,lead=0){stop();const me=turn;AC();$('play').textContent='Loading…';let b;
@@ -129,11 +130,11 @@ const LONG=()=>Math.max(...Object.values(T).map(t=>t[48]-t[0]));
 const chip=(k,v,on)=>`<button data-k="${k}" aria-pressed="${!!on}">${v}</button>`;
 function render(){
  $('pass').innerHTML=Object.entries(PASS).map(([k,p])=>chip(k,p.name,k===pass)).join('');
- $('opts').innerHTML=(ver==='own'&&pass==='tune'?'':chip('orch','Orchestra',snd==='orch')+chip('piano','Piano',snd==='piano'))+(pass==='grail'?chip('mine',mine?'Low line on':'Low line off: it’s yours',mine)+chip('slow','Slower',speed===36):chip('bass','Bass clef, octave down',clef==='bass'));
+ $('opts').innerHTML=((ver==='own'||ver==='sf')&&pass==='tune'?'':chip('orch','Orchestra',snd==='orch')+chip('piano','Piano',snd==='piano'))+(pass==='grail'?chip('mine',mine?'Low line on':'Low line off: it’s yours',mine)+chip('slow','Slower',speed===36):chip('bass','Bass clef, octave down',clef==='bass'));
  $('loop').setAttribute('aria-pressed',looping);
  $('hint').textContent=looping?`Looping bar ${P().first+bar}. Tap another bar on the staff to move the loop.`:pass==='grail'?'Four clicks, then in. Turn the low line off and play it yourself.':'Tap a bar to start there. Switch version while it plays and you keep your place.';
  staff($('s1'),P(),{hit:1,clef:pass==='tune'?clef:'bass',down:pass==='tune'&&clef==='bass'?12:0});
- $('lanes').innerHTML=pass==='tune'?`<p class="small" style="margin-top:18px">Longer blocks mean a slower bar. The number at the end is seconds for all six.</p>`+Object.keys(T).map(k=>{const t=T[k];return`<div class="lane" data-v="${k}"><button data-ver="${k}" aria-pressed="${k===ver}">${V[k]}</button><div class="bars">${[0,1,2,3,4,5].map(i=>`<button data-ver="${k}" data-b="${i}" aria-label="${V[k]}, bar ${i+1}" style="width:${100*(t[i*8+8]-t[i*8])/LONG()}%">${i+1}</button>`).join('')}<i hidden></i></div><span>${Math.round(t[48]-t[0])} s</span></div>`}).join(''):'';paint()}
+ $('lanes').innerHTML=pass==='tune'?`<p class="small" style="margin-top:18px">Longer blocks mean a slower bar. The number at the end is seconds for all six. The top row is a real orchestra. The three below it are ours, and also come with piano.</p>`+Object.keys(T).map(k=>{const t=T[k];return`<div class="lane" data-v="${k}"><button data-ver="${k}" aria-pressed="${k===ver}">${V[k]}</button><div class="bars">${[0,1,2,3,4,5].map(i=>`<button data-ver="${k}" data-b="${i}" aria-label="${V[k]}, bar ${i+1}" style="width:${100*(t[i*8+8]-t[i*8])/LONG()}%">${i+1}</button>`).join('')}<i hidden></i></div><span>${Math.round(t[48]-t[0])} s</span></div>`}).join(''):'';paint()}
 const start=()=>play(pass==='tune'?Math.max(0,T[ver][0]-.4):0,pass==='grail'&&!looping?240/speed:0);
 $('play').onclick=()=>cur||$('play').textContent!=='Play'?stop():(quiet(),start());
 $('loop').onclick=()=>{const b=beat();if(b!=null)bar=Math.min(P().bars-1,Math.floor(b/4));looping=!looping;const was=cur;stop();render();if(was)start()};
@@ -144,11 +145,11 @@ $('lanes').onclick=e=>{const d=e.target.dataset;if(!d.ver)return;quiet();const b
 $('s1').onclick=e=>{const n=e.target.dataset?.bar;if(n==null)return;quiet();bar=+n;if(looping){render();start()}else play(interp(times(),bar*8))};
 
 // ---- one tap: only the tap time and the list of seconds are used to move the page
-let sim=null,off=null,raf2;const HI=6,simV='moving';
-function endSim(){cancelAnimationFrame(raf2);if(sim){sim.s.onended=null;try{sim.s.stop()}catch{}}sim=null;off=null;$('other').textContent='Start the stand-in';['tap','back','fwd'].forEach(i=>$(i).disabled=true);light($('s2'),PASS.tune,null)}
+let sim=null,off=null,raf2;const HI=6,simV='sf';
+function endSim(){cancelAnimationFrame(raf2);if(sim){sim.s.onended=null;try{sim.s.stop()}catch{}}sim=null;off=null;$('other').textContent='Start the 1925 disc';['tap','back','fwd'].forEach(i=>$(i).disabled=true);light($('s2'),PASS.tune,null)}
 function quiet(){endSim();stopMic();}
-$('other').onclick=async()=>{if(sim)return endSim(),$('tapsay').textContent='';stop();quiet();AC();$('other').textContent='Loading…';let b;try{b=await load(`tune-${simV}-orch`)}catch{$('other').textContent='Start the stand-in';$('tapsay').textContent='The audio did not load. Try again.';return}
- const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);const t0=ctx.currentTime+.1;s.start(t0);s.onended=endSim;sim={s,t0};$('other').textContent='Stop';$('tap').disabled=false;$('tapsay').textContent='Listen for the top of the climb.'};
+$('other').onclick=async()=>{if(sim)return endSim(),$('tapsay').textContent='';stop();quiet();AC();$('other').textContent='Loading…';let b;try{b=await load(`tune-${simV}-orch`)}catch{$('other').textContent='Start the 1925 disc';$('tapsay').textContent='The audio did not load. Try again.';return}
+ const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);const t0=ctx.currentTime+.1;s.start(t0);s.onended=endSim;sim={s,t0};$('other').textContent='Stop';$('tap').disabled=false;$('tapsay').textContent='The tune starts after about four seconds of hiss. The top of the climb comes about fifteen seconds later.'};
 const verdict=()=>{const e=off-sim.t0;return Math.abs(e)<.05?'The page is within a twentieth of a second of the music.':`The page is ${Math.abs(e).toFixed(2)} seconds ${e>0?'behind':'ahead'}.`};
 $('tap').onclick=()=>{off=ctx.currentTime-(ctx.outputLatency||0)-interp(T[simV],TUNE[HI][0]*2);$('tapsay').textContent=verdict()+' Tap again on the same note, or nudge.';$('back').disabled=$('fwd').disabled=false;cancelAnimationFrame(raf2);const f=()=>{if(!sim)return;const b=inv(T[simV],ctx.currentTime-off);light($('s2'),PASS.tune,b==null?null:b/2);raf2=requestAnimationFrame(f)};f()};
 $('back').onclick=()=>{off+=.25;$('tapsay').textContent=verdict()};$('fwd').onclick=()=>{off-=.25;$('tapsay').textContent=verdict()};
@@ -169,9 +170,9 @@ $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)r
   const a=align(x,tuneScore);if(a.match<.7){$('micsay').textContent='I could not find the opening tune in the first four minutes of that file.';return}
   const at=tuneScore.map(n=>[n.t,a.time(n.t)]),L=at.at(-1),per=(L[1]-at[0][1])/(L[0]-at[0][0]);at.unshift([0,Math.max(0,at[0][1]-per)]);at.push([24,L[1]+per*4]);
   T.own=Array.from({length:49},(_,i)=>{const b=i/2,j=Math.max(1,at.findIndex(q=>q[0]>=b)),[b0,t0]=at[j-1],[b1,t1]=at[j];return t0+(b-b0)/(b1-b0)*(t1-t0)});own=d;V.own='Your recording';ver='own';pass='tune';render();
-  $('micsay').textContent='Found it. Your recording is now a fourth row at the top.';$('lanes').scrollIntoView({block:'center'})}catch{$('micsay').textContent='That file could not be read as audio.'}};
+  $('micsay').textContent='Found it. Your recording is now the last row, up at the top of the page.';$('lanes').scrollIntoView({block:'center'})}catch{$('micsay').textContent='That file could not be read as audio.'}};
 
-$('recs').innerHTML=[['https://music.apple.com/song/1669284418','Hans Knappertsbusch, Bayreuth 1962','12:00'],['https://classical.music.apple.com/us/album/918305225','Reginald Goodall, Covent Garden 1971, live','14:06'],['https://music.apple.com/us/song/1591286022','Wilhelm Furtwängler, Berlin Philharmonic','14:10'],['https://classical.music.apple.com/us/album/1215664103','Roger Norrington, London Classical Players (on a Wagner collection)','10:53']].map(([u,n,d])=>`<li><a href="${u}">${n}</a>, ${d}</li>`).join('');
+$('recs').innerHTML=[['https://music.apple.com/us/album/1452514661','Hans Knappertsbusch, Bayreuth 1962','about 12 minutes'],['https://classical.music.apple.com/us/album/918305225','Reginald Goodall, Covent Garden 1971, live','14:06'],['https://music.apple.com/us/song/1591286022','Wilhelm Furtwängler, Berlin Philharmonic','14:10'],['https://classical.music.apple.com/us/album/1215664103','Roger Norrington, London Classical Players (on a Wagner collection)','10:53']].map(([u,n,d])=>`<li><a href="${u}">${n}</a>, ${d}</li>`).join('');
 const draw2=()=>staff($('s2'),PASS.tune,{mark:W1.findIndex(w=>w[4]===HI)});
 render();draw2();let lw=innerWidth;const ro=new ResizeObserver(()=>{if(innerWidth!==lw){lw=innerWidth;render();draw2()}});ro.observe(document.body);
 </script></body></html>
