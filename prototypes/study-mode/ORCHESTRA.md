@@ -46,6 +46,8 @@ Format: see the top of `parse.py`, and act3-p229.txt as an example. In short:
 - The key signature applies, so type a sign only where one is printed. A tie into a section with a new key needs its sign again.
 - Names: fl ob eh cl bcl hn bn cbn tp tb tu timp bell hp vn1 vn2 va vc cb, with numbers for the players. Divided strings: `vc.a`, `vc.b`.
 - **Transposition**: write "in A", "in E", "in F" as printed at that place; it changes within a scene. Known ones are in `TR` and `CROOK` in parse.py. Add a missing one there and test it on one bar.
+- `q` after a length is a quintuplet, `32q`. `in B` for a horn is low B flat, `in H` low B natural. A harp is `hp`.
+- **Contrabassoon**: printed at its sounding pitch in this score (it runs in unison with the tuba, and goes down to F1), so parse.py no longer moves it down an octave. Changed 2026-12-31: older data files must be rebuilt.
 - **Old bass-clef horns**: notes for horn in the bass clef are printed an octave too low. Enter them an octave higher, and list the bars at the top of the file.
 - A harp, or any player the viewer has not had yet: tell the thread that makes the viewer early.
 
@@ -71,7 +73,7 @@ Marks look like `slur cl1 | 165:1-166:2 176:3-177:3.75` (bar:beat to bar:beat, b
 - act3-p229: 7,460 notes, 998 slurs. Its own reader looked again at 11 bars drawn at random: 2 were wrong (183, clarinets; 218, violas) and are corrected.
 - **Second reading by another thread, complete**: all 270 bars, every player's notes, lengths, accidentals and ties against the print. 2 bars were wrong, both viola
   (about 13 minutes for the reading; 154, G sharp typed as G flat; 172, B typed as A in the last chord). Corrected. Slurs and words were only glanced at, so they have no error rate.
-- Not in the data: a tie on one note only of a repeated chord (violin 2, bars 167 to 169). The format ties whole chords.
+- A tie on one note only of a chord: put `~` on that note, `<f4,d4~>/8`. (act3-p229, violin 2, bars 167 to 169, was typed before this existed and lacks them.)
 - That reader first passed bar 183 as correct. A check by the same reader is worth little.
 - Pace: about 45 to 50 minutes for 51 pages and 270 bars, with slurs, words and checks. One heavy page of Act I (6 bars, 31 players, 512 notes; sideways) took about 2 minutes for the notes alone.
 - The heaviest pages, the harp and long divided string passages are not timed properly yet.
@@ -82,3 +84,8 @@ Marks look like `slur cl1 | 165:1-166:2 176:3-177:3.75` (bar:beat to bar:beat, b
 138 = 209-222; 139 = 223-233; 140 = 234-240; 141 = 241-244; 142 = 245-247; 143 = 248-253; 144 = 254-257; 145 = 258-261; 146 = 262-265; 147 = 266-268;
 148 = 269-270, then act3-p240. Rehearsal numbers: 259 at bar 116, 260 at 133, 261 at 147, 262 at 158, 263 at 180, 264 at 194, 265 at 212, 266 at 230, 267 at 242, 268 at 254.
 Vol. 1, images 315-316 = Grail scene, bars 116-121 (`grail-nehmet-hin.txt`, the timed page).
+
+## Pages of act1-p007 and act1-p008 (vol. 1, image = bars of act1-p008)
+39 = act1-p007 (its three bars are the last three); 40 = 1-8; 41 = 9-17; 42 = 18-28; 43 = 29-36; 44 = 37-42; 45 = 43-48; 46 = 49-54; 47 = 55-62; 48 = 63-71; 49 = 72-81; 50 = 82-87; 51 = 88-89; 52 = 90-92;
+53 = 93-95; 54 = 96-98; 55 = 99-101; 56 = 102-105; 57 = 106-114; 58 = 115-125; 59 = 126-132; 60 = 133-135; 61 = 136-145; 62 = 146-154; 63 = 155-161; 64 = 162-164; 65 = 165-168; 66 = 169-172; 67 = 173-181;
+68 = 182-189; 69 = 190-198; 70 = 199-208; 71 = 209-219; 72 = 220-227; 73 = 228-235; 74 = 236-243; 75 = 244-247; 76 = 248-255; 77 = 256-262; 78 = 263-266; 79 = 267-269; 80 = 270-272; 81 = 273-278; 82 = 279-280, then act1-p022.

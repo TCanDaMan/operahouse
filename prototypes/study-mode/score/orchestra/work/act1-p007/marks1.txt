@@ -1,0 +1,4 @@
+slur fl1 fl2 fl3 cl1 cl2 cl3 bn1 | 1:1-3:1
+slur ob1 ob2 | 1:3.5-3:1
+slur vn1 | 1:1-3:1
+words fl1 fl2 fl3 cl1 cl2 cl3 bn1 | 1 più p

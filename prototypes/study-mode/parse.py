@@ -9,8 +9,8 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 STEP='cdefgab'; SEMI=dict(c=0,d=2,e=4,f=5,g=7,a=9,b=11)
 FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
-TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(-12,-7,0),bcl=(-2,-1,2),bell=(0,0,None))
-CROOK={('hn','E'):(-8,-5),('hn','D'):(-10,-6),('tp','E'):(4,2),('tp','Es'):(3,2),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
+TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(0,0,0),bcl=(-2,-1,2),bell=(0,0,None))
+CROOK={('hn','E'):(-8,-5),('hn','B'):(-14,-8),('hn','H'):(-13,-8),('hn','D'):(-10,-6),('tp','E'):(4,2),('tp','Es'):(3,2),('cl','A'):(-3,-2),('bcl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3,('bcl','A'):-3}
 DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
 def fam(p): return re.match(r'[a-z]+',p).group() if p[:2] not in('vn','va','vc') else p[:2]
@@ -23,12 +23,14 @@ def players(tok):
 DUR=r'(?:1|2|4|8|16|32)(?:t|\.)?'
 def dur(s):
     b=F(4,int(re.match(r'\d+',s).group()))
-    return b*F(7,4) if s.endswith('..') else b*F(3,2) if s.endswith('.') else b*F(2,3) if s.endswith('t') else b
+    return b*F(7,4) if s.endswith('..') else b*F(3,2) if s.endswith('.') else b*F(2,3) if s.endswith('t') else b*F(4,5) if s.endswith('q') else b
 NOTE=re.compile(r'^([a-g])(=|bb|b|##|#)?(\d+(?:t|\.\.?)?)?$')
 def split(tok):
     """core, explicit duration, tie, marks"""
+    part=[] # "<f3~,b3>": only f3 is tied
+    if tok.startswith('<') and '~' in tok[:tok.index('>')]: part=['~'+x[0]+x.strip('~')[-1] for x in tok[1:tok.index('>')].split(',') if '~' in x]; a=tok.index('>'); tok=tok[:a].replace('~','')+tok[a:]
     tie='~' in tok; tok=tok.replace('~','')
-    marks=re.findall(r':([a-z]+|\^)',tok); tok=re.sub(r':([a-z]+|\^)','',tok)
+    marks=re.findall(r':([a-z]+|\^)',tok); tok=re.sub(r':([a-z]+|\^)','',tok)+''; marks+=part
     ex=None
     if '/' in tok: tok,ex=tok.rsplit('/',1)
     return tok,ex,tie,marks
@@ -141,8 +143,8 @@ def load():
                         if (l,o) not in acc and any(v!=al for v in other): choices.append((f'bar {b} {head.strip()}','accidental in another octave',f'{l}{o}'))
                         ns.append((l,al,o,a))
                     res.append(e[:4]+(ns,)+e[5:])
-                    first=first and e[5]; lastn=(ns,e[5])
-                if lastn and lastn[1]: heldn={(l,o):al for l,al,o,a in lastn[0]}
+                    lastn=(ns,e[5] or any(x[0]=='~' for x in e[6])); first=first and lastn[1]
+                if lastn and lastn[1]: heldn={(l,o):al for l,al,o,a in lastn[0]} # a partly tied chord keeps all its signs
                 else: heldn={}
 
                 for pid in ids:
@@ -227,7 +229,7 @@ def notes():
                 for l,al,o,a in e[4]:
                     m=12*(o+1)+SEMI[l]+al+semis
                     si=STEP.index(l)+7*o+steps; sl,so=STEP[si%7],si//7; sal=m-12*(so+1)-SEMI[sl]
-                    out.append(dict(part=p,div=h,bar=b,beat=e[1]*sc,len=e[2]*sc,midi=m,sound=(sl,sal,so),written=(l,al,o),acc=a,value=e[3],tie=e[5],marks=e[6],of=L))
+                    out.append(dict(part=p,div=h,bar=b,beat=e[1]*sc,len=e[2]*sc,midi=m,sound=(sl,sal,so),written=(l,al,o),acc=a,value=e[3],tie=e[5] or f'~{l}{o}' in e[6],marks=[x for x in e[6] if x[0]!='~'],of=L))
     return bars,cells,out,marks
 if __name__=='__main__':
     bars,cells,ns,mk=notes()

@@ -1,0 +1,3 @@
+# The last three bars of the prelude as the opera has them (act bars 111-113): full orchestra, act1-p007.
+# Written pitch as printed. Read with: python3 orchestra.py act1-p007
+# Source: Schott study score, plate 27200a, page 32, archive.org/details/parsifaleinbhnen01wagn (image 39).

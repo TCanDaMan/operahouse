@@ -1,0 +1,13 @@
+# Parsifal, Act I, act1-p008 (Gurnemanz wakes the squires, Kundry, Amfortas), 280 bars: the orchestra.
+# Source: 1906 Schott study score, plate 27200a, archive.org parsifaleinbhnen01wagn, images 40-82 (printed pages 33-75). Bar 1 here = bar 114 of the act.
+# Typed 2026-12-31 by one reader; second reading by another thread still to come.
+# Written pitch, except: horns in the old bass clef (horns 3 and 4 in bars 87-90, 2 and 4 in 159-170, 4 in 236-239, 3 and 4 in 260-263) are entered an octave higher than printed, to sound right.
+# "hn in B" = low B flat, "hn in H" = low B natural. The contrabassoon is printed at its sounding pitch.
+# tb1-tb4 and tp1-tp2 in the first bars are the players on the stage ("auf der Bühne").
+# Not in the data (no way to write them): grace notes, in bars 35, 36, 44, 53, 91-92 and 96-97 (trill endings), 100-102, 158 (cellos), 232 (violins 2), 274 (cellos).
+# Slurs are entered for bars 133-280 only.
+# Bar 139: horns 1 and 2 have one quarter rest too many in the print; the chord is on the last quarter.
+# Bars 258-265: the bass clarinet's key signature is printed as one flat; that must be one sharp (it doubles the cellos and oboe).
+# ? bar 9 beat 4: clarinet 2 sounds D flat; the voices and piano file has D natural.
+# ? bar 225 beat 3: clarinet 2 has a printed flat (sounds D); the voices and piano file has E flat.
+# ? bars 202-204: trombones 2 and 3 repeat a note under a slur, entered as slurs, not ties.
