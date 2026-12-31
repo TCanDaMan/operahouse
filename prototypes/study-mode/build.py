@@ -89,7 +89,9 @@ def main():
             if n['acc']: o['acc']=n['acc']
             if n['tie']: o['tie']=True
             if n['id'] in joined: o['tied']=True
-            else: o['sounds']=f(n['sus'])
+            else:
+                o['sounds']=f(n['sus']); z=round(level((p,n['div']),n['t']+n['sus']-F(1,64)),2)
+                if z!=o['dyn']: o['dynEnd']=z
             if n['marks']: o['marks']=n['marks']
             if n['of']==6 and bars[n['bar']]['beats']==4: o['in64']=True
             out.append(o)

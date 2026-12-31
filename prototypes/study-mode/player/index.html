@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Parsifal prelude sound test</title>
+<meta name="claude:search" content="A practice player for the Parsifal prelude by Wagner. Choose any bars, loop them, slow them down, and hear the full orchestra, a grand piano, or any single instrument line alone. Notes are drawn as coloured bands on a white page, one colour per instrument family.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eef0f3);--soft:light-dark(#5a6070,#a3a9b8);--line:light-dark(#d9dce3,#2b303b);--go:light-dark(#0b4f8a,#8cc4f5);--on:light-dark(#fff,#0f1217);
+--wood:light-dark(#177a6c,#4fc7b3);--horn:light-dark(#a86400,#f0ae4a);--brass:light-dark(#c1121f,#ff7a78);--drum:light-dark(#555c6b,#aab1c0);--str:light-dark(#0b4f8a,#79b4ec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:20px 16px 48px}h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px}p{margin:0 0 14px;max-width:66ch;color:var(--soft)}h2{font-size:20px;margin:28px 0 8px}
+canvas{display:block;width:100%;touch-action:none}#roll{height:min(46vh,420px);border-block:1px solid var(--line)}#map{height:52px;margin-top:8px;cursor:ew-resize}
+button,input{font:inherit;color:inherit}button{min-height:44px;padding:0 14px;border:1px solid var(--line);background:none;border-radius:6px;cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}#play{background:var(--go);color:var(--on);border-color:var(--go);min-width:120px;font-weight:700}
+input[type=number]{width:72px;height:44px;border:1px solid var(--line);border-radius:6px;background:none;padding:0 8px}input[type=range]{width:150px;height:44px;accent-color:var(--go)}label{display:flex;gap:8px;align-items:center}
+#lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px}.ln{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line);padding:4px 0}.ln i{width:10px;height:22px;border-radius:2px}.ln span{flex:1}.ln.off span{color:var(--soft);text-decoration:line-through}.ln button{padding:0 10px}
+small{font-size:14px;color:var(--soft)}
+</style></head><body><main>
+<h1>Parsifal, the prelude</h1><p id="msg" aria-live="polite">Loading the notes…</p>
+<canvas id="roll" role="img" aria-label="Notes of the chosen bars"></canvas>
+<canvas id="map" role="img" aria-label="The whole prelude. Drag to choose bars."></canvas>
+<div class="row"><button id="play" disabled>Play</button><label>Bars <input id="from" type="number" min="1" max="116" value="1"></label><label>to <input id="to" type="number" min="1" max="116" value="6"></label><button id="loop" aria-pressed="true">Loop</button><label>Speed <input id="speed" type="range" min="25" max="125" step="5" value="100"><output id="sp">100%</output></label></div>
+<div class="row" id="snd"><button data-s="orchestra" aria-pressed="true">Orchestra</button><button data-s="piano" aria-pressed="false">Grand piano</button></div>
+<h2>Places to start</h2><div class="row" id="pre" style="margin-top:0"></div>
+<h2>Lines</h2><div class="row" style="margin:0 0 6px"><button id="all">Hear everyone</button></div><div id="lines"></div>
+<h2>About these sounds</h2><p><small>The sounds here are free stand-ins until the Logic ones are ready. An oboe stands in for the English horn. Orchestra samples: VSCO 2 Community Edition (public domain). Piano: Salamander Grand Piano by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Notes entered from the 1923 Wiener Philharmonischer Verlag score.</small></p>
+</main>
+<script type="module">
+import { StudySound } from './sound.js';
+const $ = i => document.getElementById(i), fam = l => /^hn/.test(l) ? 'horn' : /^(tp|tb|tu)/.test(l) ? 'brass' : l === 'timp' ? 'drum' : /^(v|cb$)/.test(l) ? 'str' : 'wood';
+const PRE = [['Opening melody', 1, 6], ['Melody over shimmering strings', 9, 14], ['Grail theme (Dresden Amen)', 39, 43], ['Faith theme in the brass', 44, 50], ['Tremolo and drums', 78, 88], ['The climb', 89, 99], ['Ending', 106, 116]];
+const data = await (await fetch('parsifal-prelude.json')).json(), s = window.study = new StudySound(data);
+let from = 1, to = 6, loop = true, muted = new Set(), solo = new Set(), here = null, resume = null;
+const audible = () => data.lines.map(l => l.id).filter(i => solo.size ? solo.has(i) : !muted.has(i));
+const css = v => { const e = document.createElement('i'); e.style.color = `var(--${v})`; document.body.append(e); const c = getComputedStyle(e).color; e.remove(); return c; };
+let C = {}; const colours = () => { for (const k of ['wood', 'horn', 'brass', 'drum', 'str', 'ink', 'line', 'soft', 'go']) C[k] = css(k); };
+function fit(c) { const d = devicePixelRatio || 1, w = c.clientWidth, h = c.clientHeight; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h]; }
+const LO = 26, HI = 101; let still = null;
+function paint(c, A, Z, labels) {
+  const [g, w, h] = fit(c), x = t => (t - A) / (Z - A) * w, y = m => h - 6 - (m - LO) / (HI - LO) * (h - (labels ? 26 : 8)), on = new Set(audible());
+  if (labels) { g.font = '14px Literata, Georgia, serif'; let last = -99; for (const b of s.bars) if (b.sec >= A - .001 && b.sec < Z) { const X = x(b.sec); g.fillStyle = C.line; g.fillRect(X, 0, 1, h); if (X - last > 30) { g.fillStyle = C.soft; g.fillText(b.n, X + 4, 14); last = X; } } }
+  for (const pass of [0, 1]) for (const n of s.notes) if (n.z > A && n.a < Z && on.has(n.line) == !!pass) { g.globalAlpha = pass ? .35 + .6 * n.v : .08; g.fillStyle = C[fam(n.line)]; const X = x(n.a), H = labels ? 4 + 3 * n.v : 1.5; g.fillRect(X, y(n.midi) - H / 2, Math.max(1.5, x(n.z) - X - (labels ? 1 : 0)), H); }
+  g.globalAlpha = 1; return [g, w, h, x];
+}
+function draw() {
+  const A = s.bars[from - 1].sec, z = s.bars[to - 1], Z = z.sec + z.time[0] * z.spb; paint($('roll'), A, Z, true); still = document.createElement('canvas'); still.width = $('roll').width; still.height = $('roll').height; still.getContext('2d').drawImage($('roll'), 0, 0);
+  const [g, , h, x] = paint($('map'), 0, s.endSec); g.strokeStyle = C.go; g.lineWidth = 2; g.strokeRect(x(A) + 1, 1, Math.max(4, x(Z) - x(A) - 2), h - 2); head();
+}
+function head() { if (!still) return; const c = $('roll'), g = c.getContext('2d'), d = devicePixelRatio || 1; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.drawImage(still, 0, 0); if (here == null) return; const A = s.bars[from - 1].sec, z = s.bars[to - 1], Z = z.sec + z.time[0] * z.spb; g.fillStyle = C.ink; g.fillRect((here - A) / (Z - A) * c.width, 0, 2 * d, c.height); }
+const say = t => $('msg').textContent = t, rest = () => say(`Bars ${from} to ${to}. Drag along the small strip to choose others.`);
+async function play(at) { $('play').textContent = 'Pause'; $('play').dataset.on = 1; let slow = setTimeout(() => say('Loading the instruments…'), 300);
+  await s.play(from, to, { loop, lines: audible(), speed: +$('speed').value / 100, from: at, onProgress: (a, b) => { if (a < b) say(`Loading the instruments, ${a} of ${b}`); } }); clearTimeout(slow); rest(); }
+function pause() { resume = s.stop(); $('play').textContent = 'Play'; delete $('play').dataset.on; }
+function pick(a, b, go) { a = Math.max(1, Math.min(116, a | 0 || 1)); b = Math.max(1, Math.min(116, b | 0 || 1)); if (a > b) [a, b] = [b, a]; from = a; to = b; $('from').value = a; $('to').value = b; resume = here = null; draw(); rest(); if (go || $('play').dataset.on) play(); }
+s.onPosition = p => { here = p.sec; head(); }; s.onEnd = () => { here = resume = null; $('play').textContent = 'Play'; delete $('play').dataset.on; head(); };
+$('play').onclick = () => $('play').dataset.on ? pause() : play(resume);
+$('from').onchange = $('to').onchange = () => pick(+$('from').value, +$('to').value);
+$('loop').onclick = e => { loop = !loop; e.target.setAttribute('aria-pressed', loop); if ($('play').dataset.on) { pause(); play(resume); } };
+$('speed').oninput = e => $('sp').textContent = e.target.value + '%'; $('speed').onchange = e => s.setSpeed(e.target.value / 100);
+$('snd').onclick = async e => { const k = e.target.dataset.s; if (!k) return; for (const b of $('snd').children) b.setAttribute('aria-pressed', b === e.target); await s.setSound(k, (a, b) => { if (a < b) say(`Loading, ${a} of ${b}`); }); rest(); };
+$('pre').append(...PRE.map(([t, a, b]) => { const e = document.createElement('button'); e.textContent = t; e.onclick = () => pick(a, b, true); return e; }));
+function change() { const on = new Set(audible()); for (const r of $('lines').children) { const i = r.dataset.i; r.classList.toggle('off', !on.has(i)); const [a, b] = r.querySelectorAll('button'); a.setAttribute('aria-pressed', solo.has(i)); b.setAttribute('aria-pressed', muted.has(i)); } s.setLines([...on]); draw(); }
+$('lines').append(...data.lines.map(l => { const r = document.createElement('div'); r.className = 'ln'; r.dataset.i = l.id; const i = document.createElement('i'), n = document.createElement('span'); i.style.background = `var(--${fam(l.id)})`; n.textContent = l.name; r.append(i, n, ...[['Solo', solo], ['Mute', muted]].map(([t, set]) => { const b = document.createElement('button'); b.textContent = t; b.setAttribute('aria-label', `${t} ${l.name}`); b.onclick = () => { set.has(l.id) ? set.delete(l.id) : set.add(l.id); change(); }; return b; })); return r; }));
+$('all').onclick = () => { solo.clear(); muted.clear(); change(); };
+{ let a = 0; const m = $('map'), bar = e => s.at(Math.max(0, Math.min(.9999, (e.clientX - m.getBoundingClientRect().left) / m.clientWidth)) * s.endSec).bar; let was = false;
+  m.onpointerdown = e => { m.setPointerCapture(e.pointerId); was = !!$('play').dataset.on; if (was) pause(); a = bar(e); pick(a, a); }; m.onpointermove = e => { if (a) pick(a, bar(e)); }; m.onpointerup = m.onpointercancel = () => { if (a && was) play(); a = 0; }; }
+const ro = new ResizeObserver(() => { colours(); draw(); }); ro.observe($('roll')); new MutationObserver(() => { colours(); draw(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { colours(); draw(); });
+colours(); change(); rest(); $('play').disabled = false;
+</script></body></html>
