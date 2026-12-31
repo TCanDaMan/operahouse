@@ -1,0 +1,28 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "older_checked": false,
+ "poem_checked": false,
+ "sources": {
+  "sung": "No singing here. Vocal score, Schott, Mainz 1882, p. 7"
+ },
+ "statements": [],
+ "notes": {},
+ "stage": [
+  {
+   "bar": 3,
+   "german": "Der Vorhang öffnet sich vor der Bühne.",
+   "english": "The curtain in front of the stage opens."
+  }
+ ],
+ "second_reading": {
+  "by": "Transcribe the swan scene, Act I",
+  "bars": [
+   1,
+   2,
+   3
+  ],
+  "differences": [],
+  "how": "file and scan side by side",
+  "remark": "Bar 2, beat 1, left hand: Eb5 and G5 are printed as a quarter, the file ends them with the dotted eighth above; a length only, no wrong note."
+ }
+}

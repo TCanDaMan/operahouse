@@ -3,7 +3,7 @@
 # archive.org/details/parsifaleinbhn00wage, printed pages 68-78. Read by eye from the scan in the project files.
 # Bar 1 is the first bar of p. 68. The last bar here is the one before "Sehr langsam" on p. 78, which is bar 1 of the Grail scene.
 # Format: METHOD.md. In the piano, ^ before a note of a chord = only that note is tied from before.
-# Not entered: slurs, staccato dots and most pedal signs. Tenuto dashes may be missing here and there.
+# Not entered: most pedal signs, and slurs that only show a tie.
 N tit bass Ab2 Eb4 | Titurel
 N amf bass Ab2 G4 | Amfortas
 S 68 1 1 5
@@ -150,7 +150,7 @@ V tit 22 | 0+2:r 2+1:r 3+1:Ab3=Ent-
 R1 22 | 0+3.5:Eb3,Ab3 3.5+.5:Ab3,Cb4
 L1 22 | 0+3.5:Ab2,Cb3 3.5+.5:Fb2,Fb3
 V tit 23 | 0+2:Ab3=hül- 2+.5:Ab3=let 2.5+.5:r 3+.5:r 3.5+.5:Ab3=den
-# bar 23, upper staff: the print has no flat before the C4. Entered as Cb4: same chord as the end of bar 22 (E major, spelled Fb),
+# ? bar 23, upper staff: the print has no flat before the C4. Entered as Cb4: same chord as the end of bar 22 (E major, spelled Fb),
 # and the same passage in bars 14-15 holds its chord over the bar line. To be compared with the full score.
 U1 23 | 0+3:Cb4 3+1:Db4
 D1 23 | 0+4:Ab3
@@ -726,7 +726,7 @@ M 105 .5 L <
 M 105 2 L !
 M 105 2 L p
 V amf 106 | 0+.75:G3=Welt .75+.25:G3=der 1+1.5:Bb3=Sün- 2.5+.5:G3=den- 3+.5:G3=sucht 3.5+.25:r 3.75+.25:Eb3=mit
-# bar 106, second-last note of the tune: the print has no natural after the C#4 of beat 2. Entered as C4: the bar repeats bar 105 a tone higher,
+# ? bar 106, second-last note of the tune: the print has no natural after the C#4 of beat 2. Entered as C4: the bar repeats bar 105 a tone higher,
 # where the same note is a whole tone above the last one. To be compared with the full score.
 D1 106 | 0+2:G3 2+2:G3,Eb4
 I1 106 | 0+.5:G3 .5+.5:Bb3 1+.5:C#4 1.5+.5:D4 2+.5:Eb4 2.5+.5:D4 3+.5:C4 3.5+.5:Bb3
@@ -865,7 +865,7 @@ M 114 .5 U p
 M 114 0 L f
 M 114 1 L p
 V amf 115 | 0+1.5:Cb4=Wun- 1.5+.5:Ab3=de 2+1:Bbb3=stach, 3+.5:r 3.5+.5:A3=aus
-# bar 115, upper staff: a dot printed before the chord of beat 2 seems to be a slip; the bar adds up without it
+# ? bar 115, upper staff: a dot printed before the chord of beat 2 seems to be a slip; the bar adds up without it
 U1 115 | 0+.5:Bb4 .5+.5:Ab4 1+.75:Gb4 1.75+.25:F4 2+.5:F4 2.5+.5:Gb4 3+1/3:~Gb4 10/3+1/3:F4 11/3+1/3:Fb4
 D1 115 | 0+1:Cb4,Eb4 1+.5:Ebb4 1.5+.25:Db4 1.75+.25:Cb4 2+.5:Ab3,Cb4 2.5+.5:Bbb3 3+1:C4
 I1 115 | 0+1:x 1+1:Ab3 2+2:x
@@ -874,7 +874,7 @@ M 115 0 U (ausdrucksvoll)
 M 115 1 L più p
 M 115 2 U dim.
 V amf 116 | 0+.5:A3=der .5+.5:A3=mit 1+.75:B3=blut'- 1.75+.25:C4=gen 2+1:C4=Thrä- 3+.5:D#3=nen 3.5+.5:r
-# bar 116: the Eb4 of beat 1 is joined by a tie to the D#4 (same key on the piano). The B4 at the end has no natural in the print: entered as B, like the B3 before it
+# ? bar 116: the Eb4 of beat 1 is joined by a tie to the D#4 (same key on the piano). The B4 at the end has no natural in the print: entered as B, like the B3 before it
 U1 116 | 0+1:Eb4 1+2:D#4 3+.25:~D#4 3.25+.25:D#5 3.5+.5%:E5,F#5,G5,A5
 D1 116 | 0+3:F#3,A3 3+.25:~F#3,A3 3.25+.75:x
 L1 116 | 0+3~4:B1,B2 3+.25:B1 3.25+.5:B3 3.75+.25:B4
@@ -1146,7 +1146,7 @@ M 142 2 L dim.
 V amf 143 | 0+1:C#4=Er- 1+.5:C4=be, 1.5+.5:r 2+.5:r 2.5+1:C4=schlies- 3.5+.25:B3=se 3.75+.25:B3=die
 U1 143 | 0+1:~C#5 1+2:C5 3+.5:~C5 3.5+.5:B4
 D1 143 | 0+2:E4 2+1:D#4 3+1:D4
-# bar 143, second note of the lower staff: the print has G#3, sounding the same note twice in a row. Entered as E3, the octave of the
+# ? bar 143, second note of the lower staff: the print has G#3, sounding the same note twice in a row. Entered as E3, the octave of the
 # bass note, as in the same figure in bar 139 (G#1, G#2, F#3, G#2 ...). To be compared with the full score.
 L1 143 | 0+1%:E2,E3,G#3,E3,G#3,E3,G#3,E3 1+1*8:G#3,E3 2+2~3:G#3,E3
 V amf 144 | 0+1.5:G#3=Wun- 1.5+.5:A3=de, 2+2:r
@@ -1173,6 +1173,7 @@ U1 146 | 0+2:Bb4 2+.5:A4 2.5+1:Ab4 3.5+.5:F#4
 D1 146 | 0+.5:r .5+.5:Bb3 1+.5:C4 1.5+.5:D4 2+1:Eb4 3+1:C4
 L1 146 | 0+2:G1,D2,G2 2+1:C2,G2,C3 3+1:D2,D3
 M 146 0 U p
+M 146 0.5 U p
 M 146 0 L p
 M 146 0 L (Bässe)
 V amf 147 | 0+1.5:F#3=ster- 1.5+.5:G3=be, 2+2:r
@@ -1236,14 +1237,14 @@ V chT1 152 | 0+3:Bb3=rei- 3+1:Bb3=ne
 V chT2 152 | 0+3:G3=rei- 3+1:G3=ne
 R1 152 | 0+4:r
 L1 152 | 0+4:r
-# bar 153, sopranos: a dot printed after the last rest seems to be a slip
+# ? bar 153, sopranos: a dot printed after the last rest seems to be a slip
 V chS 153 | 0+3:Bb4=Thor: 3+.5:Bb4=~ 3.5+.5:r
 V chA 153 | 0+3:Eb4=Thor: 3+.5:Eb4=~ 3.5+.5:r
 V chT1 153 | 0+3:Bb3=Thor: 3+.5:Bb3=~ 3.5+.5:r
 V chT2 153 | 0+3:G3=Thor: 3+.5:G3=~ 3.5+.5:r
 R1 153 | 0+4:r
 L1 153 | 0+4:r
-# bar 154: after "sein" the sopranos have a comma, the altos what looks like a full stop. Entered as a comma for both; the sentence goes on
+# ? bar 154: after "sein" the sopranos have a comma, the altos what looks like a full stop. Entered as a comma for both; the sentence goes on
 V chS 154 | 0+1.5:A4=har- 1.5+.5:D4=re 2+1:D4=sein, 3+.5:D4=~ 3.5+.5:r
 V chA 154 | 0+1.5:A4=har- 1.5+.5:D4=re 2+1:D4=sein, 3+.5:D4=~ 3.5+.5:r
 V chT1 154 | 0+4:r
@@ -1393,7 +1394,7 @@ M 178 0 L (C-Bässe)
 R1 179 | 0+4:Cb4
 L1 179 | 0+2~3:Cb2,Cb3 2+2~3:Ab1,Ab2
 M 179 3 U !
-# bar 180: the Cb4 of bar 179 is joined by a tie to this B3 (the same key on the piano)
+# ? bar 180: the Cb4 of bar 179 is joined by a tie to this B3 (the same key on the piano)
 R1 180 | 0+1:B3 1+1:E3 2+1.5:F#3 3.5+.5:G3
 L1 180 | 0+4~3:G1,G2
 M 180 0 U più p
@@ -1569,3 +1570,337 @@ V amf 23 | 0+4:r
 V amf 24 | 0+4:r
 V amf 25 | 0+4:r
 V amf 27 | 0+4:r
+
+# Slurs, dots, wedges and dashes of the piano part, added in a pass of their own.
+M 2 3.5 L1 stacc-23/6
+M 4 .5 S1 wedge
+M 4 3 S1 slur 4 11/3
+M 4 3 L <
+M 4 4 L !
+M 5 3 S1 slur 5 11/3
+M 5 3 U1 slur 5 11/3
+M 6 0 R1 slur 6 1.5
+M 6 3 R1 tenuto
+M 6 0 S1 slur 6 1.5
+M 6 .25 L >
+M 6 1.5 L !
+M 6 2 S1 accent
+M 6 2.5 S1 accent
+M 6 3 S1 accent
+M 6 3.5 S1 accent
+M 6 2 S1 slur 6 2.25
+M 6 2.5 S1 slur 6 2.75
+M 6 3 S1 slur 6 3.25
+M 6 3.5 S1 slur 6 3.75
+M 7 0 L1 slur 7 .25
+M 7 .5 L1 slur 7 .75
+M 7 1 L1 slur 7 1.25
+M 7 1.5 L1 slur 7 1.75
+M 7 2.5 L1 slur 7 2.75
+M 7 3 L1 slur 7 3.25
+M 7 3.5 L1 slur 7 3.75
+M 7 2.5 R1 tenuto
+M 8 0 L1 slur 8 .25
+M 8 .5 L1 slur 8 .75
+M 8 1 L1 slur 8 1.25
+M 8 1.5 L1 slur 8 1.75
+M 8 2 L1 stacc
+M 9 0 R1 slur 9 2.5
+M 9 0 L1 slur 9 2
+M 9 2 L1 stacc
+M 11 1 R1 slur 11 3
+M 11 1 L1 slur 12 0
+M 13 0 R1 slur 14 3.5
+M 13 0 L1 slur 14 3.5
+M 21 0 R1 slur 22 3.5
+M 21 0 L1 slur 22 3.5
+M 23 0 U1 slur 23 3
+M 24 .5 L1 slur 24 1
+M 24 2.5 L1 wedge-3.5
+M 25 .5 U1 slur 25 1
+M 25 3 L1 wedge
+M 25 2.25 U1 stacc
+M 25 3 U1 stacc
+M 25 3.5 U1 stacc
+M 26 0 L1 slur 26 2
+M 26 2 D1 wedge
+M 26 2.75 U1 wedge-3.75
+M 27 0 A1 slur 27 1
+M 27 1.25 A1 wedge-1.75
+M 28 2 R1 slur 28 2.5
+M 31 0 R1 stacc-1.75
+M 32 1.75 R1 slur 32 2
+M 32 0 R1 stacc-1.5
+M 35 1 S1 slur 35 2
+M 35 2 S1 wedge
+M 35 2.75 U1 wedge-3.75
+M 36 .75 R1 wedge
+M 36 1 R1 wedge
+M 38 3 R1 slur 39 0
+M 42 4/3 U1 wedge
+M 42 2.5 U1 tenuto
+M 42 3.5 U1 tenuto
+M 43 .75 L1 wedge-1.75
+M 43 2.75 L1 wedge
+M 44 1.5 U1 tenuto
+M 44 2.5 U1 tenuto
+M 44 3.5 U1 tenuto
+M 44 1.5 S1 wedge
+M 45 0 D1 wedge
+M 45 .5 D1 tenuto
+M 45 1.5 D1 tenuto
+M 45 2.5 D1 tenuto
+M 45 .75 L1 wedge-1.75
+M 45 2.75 L1 wedge-3.5
+M 46 0 U1 slur 47 0
+M 46 4/3 D1 wedge-5/3
+M 46 2.5 D1 tenuto
+M 46 2.25 L1 wedge-11/3
+M 48 2 L1 tenuto
+M 48 3 L1 tenuto
+M 48 2.5 U1 tenuto
+M 48 3.5 U1 wedge
+M 49 0 U1 slur 50 1
+M 49 4/3 S1 wedge-5/3
+M 49 2 S1 tenuto
+M 49 0 T1 slur 49 2
+M 50 0 T1 slur 51 0
+M 50 2 S1 slur 50 3
+M 50 3 U1 slur 51 3
+M 52 0 U1 slur 52 3.5
+M 53 0 T1 slur 54 0
+M 54 0 A1 stacc-3.75
+M 55 0 A1 stacc-3.75
+M 55 0 T1 slur 55 2
+M 56 0 R1 stacc-3.75
+M 56 0 S1 slur 56 3
+M 56 0 T1 tenuto
+M 56 2 T1 tenuto
+M 57 0 R1 stacc
+M 57 1 R1 slur 57 3.75
+M 57 2 S1 stacc-3.75
+M 58 0 U1 slur 58 3.5
+M 58 0 L1 stacc-2
+M 59 .5 T1 tenuto
+M 59 1.5 T1 wedge
+M 59 2 T1 wedge-11/3
+M 60 2 R1 wedge-11/3
+M 60 0 L1 tenuto
+M 60 1 L1 tenuto
+M 60 2 L1 tenuto
+M 60 3 L1 tenuto
+M 61 .5 U1 wedge
+M 61 0 T1 slur 61 1/3
+M 61 1/3 S1 wedge-2/3
+M 61 2 T1 slur 61 7/3
+M 61 7/3 S1 wedge-8/3
+M 62 0 T1 slur 62 1/3
+M 62 1/3 S1 wedge-2/3
+M 62 2 T1 slur 62 7/3
+M 62 7/3 S1 wedge-8/3
+M 62 3 D1 slur 62 11/3
+M 62 3.5 U1 slur 62 3.9
+M 63 .5 D1 wedge
+M 63 3 D1 slur 63 11/3
+M 63 0 T1 slur 63 1/3
+M 63 1/3 S1 wedge-2/3
+M 63 2 T1 slur 63 7/3
+M 63 7/3 S1 wedge-8/3
+M 64 0 T1 slur 64 1/3
+M 64 1/3 S1 wedge-2/3
+M 64 2 T1 slur 64 7/3
+M 64 7/3 S1 wedge-8/3
+M 64 3 D1 slur 64 11/3
+M 64 3 S1 slur 64 11/3
+M 65 0 T1 ^
+M 65 2 T1 ^
+M 65 3.5 S1 wedge
+M 65 1 U1 slur 65 3
+M 65 3.25 U1 stacc-3.75
+M 67 .5 R1 slur 67 3
+M 67 4/3 R1 stacc-5/3
+M 68 .5 R1 slur 68 3
+M 68 4/3 R1 stacc-5/3
+M 69 0 R1 slur 70 0
+M 69 .5 S1 slur 69 3
+M 69 4/3 S1 stacc-5/3
+M 69 0 T1 slur 70 0
+M 70 0 U1 slur 70 3.5
+M 70 0 D1 slur 70 3.5
+M 71 .5 D1 slur 71 3
+M 71 0 L1 slur 72 0
+M 72 .5 R1 slur 72 3
+M 73 .5 R1 slur 73 3
+M 73 0 L1 slur 74 0
+M 74 .5 R1 slur 74 3
+M 75 .5 R1 slur 75 3
+M 75 0 L1 slur 76 2
+M 76 0 R1 stacc
+M 76 .5 R1 stacc
+M 76 1 R1 stacc
+M 76 1.5 R1 stacc
+M 76 2 R1 stacc
+M 76 2.5 R1 stacc
+M 76 3 R1 stacc
+M 76 3.5 R1 stacc
+M 77 .5 R1 slur 77 3
+M 77 .5 S1 slur 77 3
+M 78 .5 R1 slur 78 3
+M 78 .5 S1 slur 78 3
+M 79 .5 R1 slur 79 3
+M 79 .5 S1 slur 79 3
+M 80 1 R1 slur 81 1
+M 80 .5 S1 slur 80 1
+M 80 3 S1 slur 80 11/3
+M 81 3 U1 slur 81 11/3
+M 81 3 D1 slur 82 0
+M 81 2 T1 slur 82 0
+M 82 0 U1 slur 82 2
+M 82 2 I1 slur 82 3.75
+M 82 0 D1 slur 82 3
+M 82 1 L1 slur 82 2
+M 82 3 L1 slur 83 0
+M 83 0 U1 slur 83 3.5
+M 83 1 D1 slur 83 2
+M 83 2 D1 slur 83 3.5
+M 86 0 U1 slur 86 3.5
+M 86 0 L1 slur 86 3.5
+M 87 0 L1 slur 89 1
+M 88 0 R1 slur 88 3.5
+M 89 0 U1 slur 89 3.5
+M 90 1 D1 slur 90 23/12
+M 90 0 L1 slur 90 11/12
+M 91 1 L1 slur 91 3.5
+M 92 0 L1 slur 92 .75
+M 92 2.5 L1 slur 93 2
+M 94 .5 L1 slur 95 0
+M 97 0 L1 slur 97 .75
+M 97 2.5 L1 slur 98 2
+M 98 3 T1 slur 99 0
+M 99 .5 S1 slur 99 2
+M 99 3 T1 slur 100 0
+M 100 0 S1 slur 100 1.5
+M 100 2 S1 slur 100 3.75
+M 101 1 R1 slur 102 0
+M 103 1 L1 slur 103 11/3
+M 104 0 L1 slur 104 11/3
+M 105 0 I1 slur 105 3.5
+M 105 0 L1 slur 105 11/6
+M 106 0 I1 slur 106 3.5
+M 106 0 T1 slur 106 11/6
+M 107 0 U1 slur 107 11/3
+M 108 0 U1 slur 108 11/3
+M 108 0 T1 slur 108 2
+M 109 0 U1 slur 109 5/3
+M 109 2 U1 slur 109 3.75
+M 109 2.5 T1 slur 109 3.5
+M 110 0 T1 slur 110 2
+M 110 2.5 S1 slur 110 3.5
+M 111 0 S1 slur 111 2
+M 111 2.5 T1 slur 111 3.5
+M 112 0 T1 slur 112 1.75
+M 112 2.5 S1 slur 112 3.5
+M 113 0 L1 slur 113 2
+M 113 2.5 D1 wedge
+M 113 3 D1 wedge-3.75
+M 113 3 U1 slur 113 3.75
+M 113 3.5 L1 slur 113 3.75
+M 114 .5 U slur 114 1.75
+M 114 2 D1 slur 114 2.25
+M 114 2 U1 slur 114 2.5
+M 114 3 U1 slur 114 11/3
+M 114 3 D1 slur 114 47/12
+M 115 0 U1 slur 115 1.75
+M 115 1 D1 slur 115 1.75
+M 115 2 U1 slur 115 2.5
+M 115 3 U1 slur 115 11/3
+M 115 3 L1 slur 115 47/12
+M 116 0 U1 slur 116 1
+M 116 3.25 U1 slur 116 3.75
+M 116 3.25 L1 slur 116 3.75
+M 117 1 U1 slur 117 5/3
+M 117 2.5 U1 slur 117 3.5
+M 117 2 D1 slur 117 2.25
+M 117 3 D1 slur 117 3.75
+M 118 0 U1 slur 118 1.75
+M 118 0 D1 slur 118 1.75
+M 118 2 U1 slur 118 3.75
+M 118 2 D1 slur 118 3.75
+M 119 0 U1 slur 119 5/3
+M 119 2.5 U1 slur 119 3.75
+M 119 0 S1 slur 119 5/3
+M 119 0 T1 slur 119 2
+M 119 2.5 S1 slur 119 11/3
+M 120 0 T1 slur 120 1.5
+M 120 2 S1 slur 120 3.5
+M 120 2 T1 slur 120 3.5
+M 121 0 U1 slur 121 3.75
+M 121 0 L1 slur 121 1.5
+M 121 .25 L <
+M 121 1.5 L !
+M 121 2 L1 slur 121 3.5
+M 121 2.25 L <
+M 121 3.5 L !
+M 122 0 U1 slur 122 3.5
+M 122 0 S1 slur 122 1.5
+M 122 2 S1 slur 122 11/3
+M 123 0 U1 slur 123 3.75
+M 123 0 T1 slur 123 1.5
+M 123 2 T1 slur 123 3.5
+M 124 0 U1 slur 124 3.5
+M 124 0 L1 slur 124 1.5
+M 125 0 U1 slur 125 3.5
+M 125 3.5 L1 slur 125 23/6
+M 126 0 U1 slur 126 .75
+M 128 1.5 L1 slur 128 11/6
+M 133 0 U1 slur 133 3
+M 133 0 S1 slur 133 1
+M 133 0 T1 wedge
+M 136 0 U1 slur 136 3
+M 136 0 S1 slur 136 1
+M 137 3.5 L1 slur 137 3.75
+M 138 0 D1 stacc
+M 138 .5 D1 stacc
+M 138 1 D1 stacc
+M 138 1.5 D1 stacc
+M 138 2 D1 stacc
+M 138 2.5 D1 stacc
+M 138 3 D1 stacc
+M 138 3.5 D1 stacc
+M 138 3 L1 stacc-3.75
+M 139 3 U1 slur 140 3.5
+M 141 0 D1 slur 141 1.5
+M 141 2.5 D1 tenuto
+M 142 2 S1 slur 143 0
+M 142 3 U1 slur 143 3.5
+M 144 .5 U1 slur 144 1.5
+M 144 2.5 U1 slur 144 3.5
+M 144 2 D1 slur 145 0
+M 145 .5 U1 slur 146 0
+M 145 0 I1 slur 145 3
+M 146 0 U1 slur 146 3.5
+M 146 .5 D1 slur 146 3
+M 146 0 L1 slur 147 0
+M 147 .5 U1 slur 147 1.5
+M 147 2.5 U1 slur 147 3.5
+M 147 0 D1 slur 147 3
+M 147 0 L1 slur 147 3
+M 148 1 R1 slur 149 2
+M 148 0 L1 slur 149 3
+M 157 0 L1 slur 158 0
+M 158 0 U1 slur 158 3.5
+M 158 0 L1 slur 159 3
+M 159 0 U1 slur 159 3.5
+M 160 0 U1 slur 160 3
+M 161 0 R1 slur 161 3.5
+M 161 0 L1 slur 161 3.5
+M 162 0 R1 slur 162 3.5
+M 162 2 S1 slur 163 0
+M 163 0 R1 slur 164 0
+M 167 0 R1 slur 168 3
+M 168 1 R1 slur 168 3
+M 170 1 R1 slur 173 1
+M 174 1 R1 slur 176 3
+M 177 1 R1 slur 180 3.5
+M 181 0 R1 slur 182 3.5
+M 183 0 R1 slur 184 2
