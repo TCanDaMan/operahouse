@@ -1,0 +1,57 @@
+< tb1 tb2 tb3 tu | 176:3
+> tb1 tb2 tb3 tu | 177:1
+< bcl vc | 189:3
+> bcl | 190:1
+< vn1 vn2 bcl vc | 191:1
+> vn1 vn2 vc | 192:1
+> bcl | 192:2
+< eh va | 194:2 197:2
+> eh | 195:1
+< ob1 ob2 cl1 cl2 hn1 hn2 bn1 bn2 | 199:1 200:1
+> ob1 ob2 cl1 cl2 hn1 hn2 bn1 bn2 | 199:3
+> ob2 cl2 hn1 hn2 bn1 bn2 | 200:3
+> tp1 | 199:3.5 200:3.5
+< vn1 vn2 | 200:3
+< vn1 | 200:2
+> vn2 va vc | 201:1
+< ob1 ob2 cl1 cl2 hn1 hn2 bn1 bn2 bn3 vn2 va vc | 202:1
+< tp1 tb1 tb2 vn1 | 202:2
+> ob2 cl2 hn1 hn2 bn1 bn2 bn3 tb1 tb2 vn2 va vc | 203:1
+> tp1 vn1 | 203:3
+> tb1 tb2 | 204:2
+< vn1 | 204:1
+> vn1 | 204:3
+< timp | 214:1 226:1
+< tb1 tb2 tb3 tu | 216:1
+< tp3 | 216:3
+< cl3 bn1 bn2 bn3 hn4 va vc | 257:1 259:1
+< cb | 257:1
+< cl3 bn1 bn2 bn3 tb1 tb2 tb3 tu | 265:1
+< cb | 265:4
+< bn1 bn2 bn3 tb1 tb2 tb3 tu | 267:1
+< va | 267:1.5
+> va | 268:1
+> vn1 vn2 va | 268:2.5
+< cl3 | 242:2.5 244:1 246:1 249:1
+< bn1 | 242:1 244:3 246:1 249:1
+< bn2 bn3 bcl va vc | 242:1 244:1 246:1 249:1
+< vn2 | 242:2.5 244:3 246:3 249:1
+> cl3 bn1 bn2 bn3 bcl vn2 va vc | 245:1 247:1
+< vn1 | 273:2.5
+> vn1 | 274:1
+< cl3 bn1 bn2 bn3 bcl vn2 va cb | 299:1
+< tp3 vc | 299:2
+> tp3 tb1 tb2 tb3 tu vn1 | 300:1
+< hn3 | 309:3.5
+> hn3 | 310:1
+> eh | 315:3
+< vn1 vn2 va | 314:3
+> vn1 vn2 va vc cb | 315:1
+< eh | 318:1
+< cl1 cl2 bn1 bn2 bn3 | 318:3
+> eh cl1 cl2 bn1 bn2 bn3 | 319:1
+< cl2 | 320:2.5
+> cl2 hn1 vc | 321:1
+< hn1 | 320:4.5
+< vc | 320:3
+< ob3 eh | 331:1.75
