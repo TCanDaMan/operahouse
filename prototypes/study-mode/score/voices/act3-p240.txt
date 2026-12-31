@@ -1816,6 +1816,7 @@ M 162 0.5 S1 slur 162 2.5
 M 162 2 U dim.
 W 163 1 (Clar.)
 M 164 0 U1 slur 164 3.5
+# bar 164 S1: this slur is printed from the left hand up to the right-hand chord of bar 165, so no note of S1 starts where it ends
 M 164 0 S1 slur 165 0
 M 164 0 L p
 W 164 0 (Bl.)
