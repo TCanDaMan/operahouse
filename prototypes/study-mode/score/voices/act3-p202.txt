@@ -1,0 +1,319 @@
+# Act III, prelude; Gurnemanz finds Kundry; the armed stranger comes.
+# Source for notes, words and piano: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406),
+# archive.org/details/parsifaleinbhn00wage, printed pages 202-212. Read by eye from the scan in the project files.
+# Bar 1 is the pick-up to the prelude, one beat long.
+# Format: METHOD.md. Marks used here beside those in METHOD.md:
+#   M 3 2 U slur to 4 1.5   = slur from bar 3 beat 2 to the note at bar 4 beat 1.5
+#   M 3 2 U dots to 3.5     = staccato dots on every note of that staff from beat 2 to beat 3.5; dot = one note only
+# Pedal signs are not entered.
+S 202 1 1 6
+S 202 2 7 12
+S 202 3 13 15
+T 1 1/4
+T 2 4/4
+K 1 -5
+W 1 0 Sehr langsam.
+R1 1 | 0+1:Bb3
+L1 1 | 0+1:r
+M 1 0 U pp
+M 1 0 U (Saiten.)
+M 1 0 U (ausdrucksvoll.)
+M 1 0 U slur to 3 0
+U1 2 | 0+3:F4 3+1:Bb4
+D1 2 | 0+2:r 2+2:Bb3
+L1 2 | 0+1:r 1+1:Db3 2+2:Gb2
+M 2 1 L pp
+M 2 1 L slur to 3 2
+U1 3 | 0+3:E4 3+1:F4
+D1 3 | 0+4:~Bb3
+L1 3 | 0+1:~Gb2 1+1:G2 2+2:Db3
+M 3 3 U slur to 4 3.5
+U1 4 | 0+1.5:Bb3 1.5+.5:C4 2+.5:Eb4 2.5+1:Db4 3.5+.5:C4
+I1 4 | 0+4:Bb3
+D1 4 | 0+2:E3 2+2:Eb3
+L1 4 | 0+1:~Db3 1+1:G2 2+1:Gb2 3+1:F2
+M 4 0 U <
+M 4 3.5 U !
+M 4 0 U slur to 4 2
+M 4 0 L slur to 4 3
+M 4 3 L <
+U1 5 | 0+3:C4 3+1:B3
+D1 5 | 0+1.5:Bb3 1.5+.5:A3 2+2:Ab3
+I1 5 | 0+2:~Eb3 2+2:x
+L1 5 | 0+1:~F2 1+1:Gb2 2+2:D3,F3
+M 5 0 U p
+M 5 0 U slur to 6 0
+M 5 0 U slur to 5 2
+M 5 0 L slur to 5 2
+M 5 2 L cresc.
+M 5 3 U <
+U1 7 | 0+1:~G4 1+1:F#4 2+.5:~F#4 2.5+1:E4 3.5+.5:D4
+D1 7 | 0+2:~C4 2+1:B3 3+1:A#3
+S1 7 | 0+1.5:E3 1.5+.5:D3 2+2:C#3
+T1 7 | 0+4:F#2
+M 7 0 U >
+M 7 0 L >
+M 7 0 U slur to 7 3.5
+M 7 0 U slur to 7 3
+M 7 0 L slur to 7 2
+M 7 3.5 U !
+M 7 3.5 L !
+U1 8 | 0+3:D4 3+1:C#4
+D1 8 | 0+4:Bb3
+# bar 8: the F#3 of the tenor voice is printed on the upper staff
+S1 8 | 0+1.5:E3 1.5+.5:/F#3 2+2:\G3
+T1 8 | 0+1:~F#2 1+1:G2 2+2:E3
+M 8 0 U p
+M 8 0 L p
+M 8 0 U slur to 9 0
+M 8 0 L slur to 8 1.5
+M 8 1.5 L slur to 8 2
+M 8 0 L slur to 8 2
+M 8 2 U <
+M 8 4 U !
+U1 9 | 0+3:Bb4 3+1:A4
+D1 9 | 0+3:Bb3,C#4 3+.75:A3,D4 3.75+.25:C#4
+L1 9 | 0+1:~E3 1+1:F3 2+2:F#2
+M 9 0 U >
+M 9 1 U !
+M 9 1 U dim.
+M 9 0 L <
+M 9 1.5 L !
+M 9 2 L dim.
+M 9 0 L slur to 9 2
+M 9 3 U slur to 10 3.5
+M 9 3 U slur to 9 3.75
+U1 10 | 0+1:~A4 1+1:Ab4 2+.5:~Ab4 2.5+1:G4 3.5+.5:Gb4
+D1 10 | 0+2:C4 2+2:B3
+S1 10 | 0+1.5:F3 1.5+.5:Eb3 2+2:D3
+T1 10 | 0+3:G2 3+1:Ab2
+M 10 0 U p
+M 10 0 L p
+M 10 0 U slur to 10 2
+M 10 0 L slur to 10 2
+M 10 0 L slur to 11 0
+M 10 2.5 U <
+M 10 2.5 L <
+M 10 3 U cresc.
+M 10 3 L cresc.
+M 10 4 U !
+M 10 4 L !
+U1 11 | 0+3:Gb4 3+1:Cb5
+D1 11 | 0+3:Ab3,Cb4 3+1:x
+L1 11 | 0+2%:D2,F2,Ab2,Bb2 2+2%:Cb3,Ab2,F2,Eb2
+S1 11 | 0+2:x 2+2:Cb3
+B1 11 | 0+2.5:x 2.5+1.5:Ab2
+T1 11 | 0+4:D2
+M 11 0 U fp
+M 11 0 L fp
+M 11 0 U slur to 11 3
+M 11 2 U <
+M 11 2 L <
+M 11 3 U cresc.
+M 11 3 L cresc.
+M 11 4 U !
+M 11 4 L !
+U1 12 | 0+3:F4 3+1:Ab4,Eb5
+D1 12 | 0+3:Ab3,Cb4 3+1:x
+S1 12 | 0+3:x 3+1:C4
+L1 12 | 0+2%:D2,F2,Ab2,Bb2 2+2%:C3,D3,F3,Gb3
+T1 12 | 0+2:D2 2+.5:~D2 2.5+1.5:x
+M 12 0 U fp
+M 12 0 L fp
+M 12 0 U slur to 12 3
+M 12 0 L slur to 12 1.5
+M 12 2 L slur to 12 3.5
+M 12 1.5 U <
+M 12 2 L <
+M 12 3 U cresc.
+M 12 3 L cresc.
+M 12 4 U !
+M 12 4 L !
+U1 13 | 0+.25:r .25+.5:E4 .75+.25:F#4 1+.25:r 1.25+.5:G4 1.75+.25:Eb4,Bb4 2+.25:r 2.25+.5:E4,Bb4 2.75+.25:G4,C#5 3+.25:r 3.25+.25:E5 3.5+.5%:~E5,F#5,G5
+D1 13 | 0+3.25:x 3.25+.5:G4 3.75+.25:Bb4
+S1 13 | 0+.25:x .25+.5:/Bb3,Db4 .75+.25:\Bb3,Db4 1+.25:x 1.25+.5:/Bb3,D4 1.75+.25:\G3 2+.25:r 2.25+.5:G3 2.75+.25:Bb3 3+.25:r 3.25+.5:C#4 3.75+.25:C#4,E4
+L1 13 | 0+2%:G3,F#3,E3,Eb3 2+2%:D3,C#3,Bb2,G2
+M 13 0 U p
+M 13 0 L p
+M 13 1 U <
+M 13 4 U !
+M 13 1 L <
+M 13 3.5 L !
+M 13 0 L slur to 13 3.5
+M 13 0.25 U slur to 13 0.75
+M 13 0.25 L slur to 13 0.75
+M 13 1.25 U slur to 13 1.75
+M 13 1.25 L slur to 13 1.75
+M 13 2.25 U slur to 13 2.75
+M 13 2.25 L slur to 13 2.75
+M 13 3.25 U slur to 13 3.75
+M 13 3.25 L slur to 13 3.75
+M 13 3.25 D1 slur to 13 3.75
+U1 14 | 0+.25:r .25+.5:E4 .75+.25:F#4 1+.25:r 1.25+.5:G4 1.75+.25:Eb4,Bb4 2+.25:r 2.25+.5:E4,Bb4 2.75+.25:G4,C#5 3+.25:r 3.25+.25:E5 3.5+.5%:~E5,F#5,G5
+D1 14 | 0+3.25:x 3.25+.5:G4 3.75+.25:Bb4
+S1 14 | 0+.25:x .25+.5:/Bb3,Db4 .75+.25:\Bb3,Db4 1+.25:x 1.25+.5:/Bb3,D4 1.75+.25:\G3 2+.25:r 2.25+.5:G3 2.75+.25:Bb3 3+.25:r 3.25+.5:C#4 3.75+.25:C#4,E4
+L1 14 | 0+2%:G3,F#3,E3,Eb3 2+2%:D3,C#3,Bb2,G2
+M 14 0 U p
+M 14 0 L p
+M 14 0.5 U <
+M 14 4 U !
+M 14 1 L <
+M 14 3.5 L !
+M 14 0 L slur to 14 3.5
+M 14 0.25 U slur to 14 0.75
+M 14 0.25 L slur to 14 0.75
+M 14 1.25 U slur to 14 1.75
+M 14 1.25 L slur to 14 1.75
+M 14 2.25 U slur to 14 2.75
+M 14 2.25 L slur to 14 2.75
+M 14 3.25 U slur to 14 3.75
+M 14 3.25 L slur to 14 3.75
+M 14 3.25 D1 slur to 14 3.75
+U1 15 | 0+.25:r .25+.5:F4 .75+.25:G4 1+.25:r 1.25+.5:Eb4,Ab4 1.75+.25:E4,B4 2+.25:r 2.25+.5:F4,B4 2.75+.25:Ab4,D5 3+.25:r 3.25+.25:F5 3.5+.5%:~F5,G5,Ab5
+D1 15 | 0+3.25:x 3.25+.5:Ab4 3.75+.25:B4,D5
+S1 15 | 0+.25:x .25+.5:/B3,D4 .75+.25:\B3,D4 1+.25:x 1.25+.5:/B3 1.75+.25:\Ab3 2+.25:r 2.25+.5:Ab3 2.75+.25:B3 3+.25:r 3.25+.5:D4 3.75+.25:F4
+L1 15 | 0+2%:Ab3,G3,F3,E3 2+2%:Eb3,D3,B2,Ab2
+M 15 0 U p
+M 15 0 L p
+M 15 0.75 U <
+M 15 4 U !
+M 15 0.5 L <
+M 15 3.5 L !
+M 15 0 L slur to 15 3.5
+M 15 0.25 U slur to 15 0.75
+M 15 0.25 L slur to 15 0.75
+M 15 1.25 U slur to 15 1.75
+M 15 1.25 L slur to 15 1.75
+M 15 2.25 U slur to 15 2.75
+M 15 2.25 L slur to 15 2.75
+M 15 3.25 U slur to 15 3.75
+M 15 3.25 L slur to 15 3.75
+M 15 3.25 D1 slur to 15 3.75
+S 202 4 16 18
+S 202 5 19 22
+K 20 -3
+W 19 0 Noch langsamer werdend.
+W 20 0 Wieder wie zuvor.
+# bar 6: the natural is taken to belong to B3 (tied over from bar 5), not to A3
+U1 6 | 0+3:Ab4 3+1:G4
+D1 6 | 0+3:Ab3,^B3 3+1:G3,C4
+L1 6 | 0+1:~D3 1+1:Eb3 2+2:E2
+M 6 .5 U !
+M 6 0 U slur to 6 3
+M 6 0 L slur to 6 2
+M 6 1.5 L !
+M 6 2 L dim.
+M 6 3 U dim.
+# bar 14, beat 2, last note: no flat is printed before E4, though E natural came in beat 1; entered as E flat like bar 13
+# bar 15, beat 4, last chord of the tenor: only F4 is printed; bar 16 has D4 and F4
+U1 16 | 0+.25:r .25+.5:F4 .75+.25:G4 1+.25:r 1.25+.5:Eb4,Ab4 1.75+.25:E4,B4 2+.25:r 2.25+.5:F4,B4 2.75+.25:Ab4,D5 3+.25:r 3.25+.25:F5 3.5+.5%:~F5,G5,Ab5
+D1 16 | 0+3.25:x 3.25+.5:Ab4 3.75+.25:B4,D5
+S1 16 | 0+.25:x .25+.5:/B3,D4 .75+.25:\B3,D4 1+.25:x 1.25+.5:/B3 1.75+.25:\Ab3 2+.25:r 2.25+.5:Ab3 2.75+.25:B3 3+.25:r 3.25+.5:D4 3.75+.25:D4,F4
+L1 16 | 0+2%:Ab3,G3,F3,E3 2+2%:Eb3,D3,B2,Ab2
+M 16 0 U p
+M 16 0 L p
+M 16 .75 U <
+M 16 4 U !
+M 16 .75 L <
+M 16 3.5 L !
+M 16 0 L slur to 16 3.5
+M 16 0.25 U slur to 16 0.75
+M 16 1.25 U slur to 16 1.75
+M 16 2.25 U slur to 16 2.75
+M 16 3.25 U slur to 16 3.75
+M 16 3.25 D1 slur to 16 3.75
+M 16 0.25 L slur to 16 0.75
+M 16 1.25 L slur to 16 1.75
+M 16 2.25 L slur to 16 2.75
+M 16 3.25 L slur to 16 3.75
+U1 17 | 0+1%:Gb4,Ab4,A4,C5 1+1%:~Gb4&C5,A4&Eb5,A4&F5,C5&Gb5 2+1%:G4,A4,Bb4,Db5 3+1%:~G4&Db5,G4&Bb4&E5,G4&Bb4&F#5,Db5&G5
+D1 17 | 0+.5:Eb4 .5+.25:E4 .75+.25:F4 1+1:x 2+.5:E4 2.5+.25:F4 2.75+.25:Gb4 3+1:x
+S1 17 | 0+.75:C4 .75+.25:A3 1+.25:~A3 1.25+.25:C4 1.5+.5:/E4 2+.75:\Db4 2.75+.25:Bb3 3+.25:~Bb3 3.25+.5:Db4 3.75+.25:/E5
+L1 17 | 0+1%:A3,Ab3,Gb3,F3 1+1%:Fb3,Eb3,C3,A2 2+1%:Bb3,A3,G3,Gb3 3+1%:F3,E3,Db3,Bb2
+M 17 0 U p
+M 17 0 L p
+M 17 0 U slur to 17 1.75
+M 17 0 D1 slur to 17 1
+M 17 0 S1 slur to 17 .75
+M 17 1 S1 slur to 17 1.5
+M 17 0 L slur to 17 1.75
+M 17 2 U slur to 17 3.75
+M 17 2 D1 slur to 17 3
+M 17 2 S1 slur to 17 2.75
+M 17 3 S1 slur to 17 3.75
+M 17 2 L slur to 17 3.75
+M 17 2 U <
+M 17 3 U cresc.
+M 17 4 U !
+M 17 2 L <
+M 17 3 L cresc.
+M 17 4 L !
+# bar 18: rolled chords across the upper staff on beats 1 and 3. The held C flat is entered with the length its tie implies.
+U1 18 | 0+.25:Bb5 .25+.25:Ab5 .5+.5%:~Ab5,G5,Gb5 1+.25:~Gb5 1.25+.25:F5 1.5+.5%:~F5,E5,F5 2+.25:Gb5 2.25+.25:F5 2.5+.5%:~F5,Fb5,Eb5 3+.25:~Eb5 3.25+.25:D5 3.5+.5%:Db5,C5,Cb5
+D1 18 | 0+1!:Cb5 1+.25:~Cb5 1.25+.25:Ab4 1.5+.5:x 2+.5!:Ab4,Cb5 2.5+.5:~Ab4 3+.25:~Ab4 3.25+.25:F4 3.5+.5:x
+S1 18 | 0+.5:/Eb4 .5+.25:Fb4 .75+.25:\Eb4 1+.5:D4 1.5+.5:/^Ab4,Cb5 2+.5:D4 2.5+.25:Db4 2.75+.25:\C4 3+.5:~C4 3.5+.5:/^F4,Ab4
+L1 18 | 0+1%:Ab2,Cb3,D3,F3 1+1%:Ab3,Cb4,Db4,D4 2+1%:F2,Ab2,Cb3,D3 3+1%:F3,Ab3,C4,D4
+M 18 0 U dim.
+M 18 0 U (sehr zart.)
+M 18 0 U sempre legatiss.
+M 18 0 L dim.
+M 18 0 U slur to 18 1.75
+M 18 2 U slur to 18 3.75
+M 18 0 S1 slur to 18 1
+M 18 2 S1 slur to 18 3
+M 18 0 L slur to 18 1.75
+M 18 2 L slur to 18 3.75
+U1 19 | 0+1.5:Cb5 1.5+.5:Fb5 2+1.5:Bb4 3.5+.5:B4
+I1 19 | 0+2:E4,G4 2+1:F4 3+.5:F#4 3.5+.5:G4
+D1 19 | 0+2:x 2+2:Db4
+L1 19 | 0+.5:r .5+.5:Db4 1+1:G3 2+.5:~G3 2.5+.5:Bb3 3+1:E3
+M 19 0 U più p
+M 19 .5 L più p
+M 19 2 U (ermattend.)
+M 19 0 U slur to 19 3.5
+M 19 0 I1 slur to 19 2
+M 19 2 I1 slur to 19 3.5
+M 19 .5 L slur to 19 1
+M 19 2.5 L slur to 19 3
+U1 20 | 0+1.5:E4 1.5+.5:F#4 2+.25:~F#4 2.25+.5:G4 2.75+.25:Eb4,Bb4 3+.25:~Eb4,Bb4 3.25+.75%:C#5,D#5,E5
+I1 20 | 0+3.25:x 3.25+.5:E4 3.75+.25:G4
+D1 20 | 0+2:Bb3,Db4 2+.25:~Bb3,Db4 2.25+.5:Bb3,D4 2.75+.25:G3 3+.25:~G3 3.25+.5:\G3 3.75+.25:Bb3
+L1 20 | 0+.5:r .5+1.5%:Db3,G2,F#2 2+2%:E2,Eb2,D2,C#2
+M 20 0 U p
+M 20 .5 L p
+M 20 0 U slur to 20 3.75
+M 20 3.25 I1 slur to 20 3.75
+M 20 2 D1 slur to 20 3.75
+M 20 .5 L slur to 20 3.5
+M 20 1.5 U <
+M 20 4 U !
+M 20 2 L <
+M 20 3.5 L !
+U1 21 | 0+1.5:G4 1.5+.5:A4 2+.25:~A4 2.25+.5:Bb4 2.75+.25:Gb4,Db5 3+.25:~Gb4,Db5 3.25+.75%:Eb5,F5,Gb5
+I1 21 | 0+3.25:x 3.25+.5:A4 3.75+.25:A4
+D1 21 | 0+2:Db4,E4 2+.25:~Db4,E4 2.25+.5:Db4,F4 2.75+.25:Bb3 3+.25:~Bb3 3.25+.5:\C4 3.75+.25:C4
+L1 21 | 0+.5:r .5+1.5%:E3,Bb2,A2 2+2%:G2,Gb2,F2,Eb2
+M 21 0 U poco cresc.
+M 21 0 U slur to 21 3.75
+M 21 2 D1 slur to 21 3.75
+M 21 .5 L slur to 21 3.5
+U1 22 | 0+1.5:A4 1.5+.5:B4 2+1%:C5,Ab4&Eb5 3+1%:~Ab4&F5,Bb4&G5,C5&Ab5,D5&Bb5
+D1 22 | 0+2:Eb4,F#4 2+.5:Eb4,G4 2.5+.5:\C3 3+.5:~C3 3.5+.5:Ab3
+L1 22 | 0+.5:r .5+1.5%:F#3,C3,B2 2+1.5%:A2,Ab2,G2 3.5+.375:F2 3.875+.125:E2
+M 22 0 U più cresc.
+M 22 .5 L slur to 22 1
+M 22 1.5 U ^
+M 22 2 U ^
+M 22 2.5 U ^
+M 22 3 U ^
+M 22 3.25 U ^
+M 22 3.5 U ^
+M 22 3.75 U ^
+M 22 2 D1 ^
+M 22 2.5 D1 ^
+M 22 3.5 D1 ^
+M 22 1.5 L ^
+M 22 2 L ^
+M 22 2.5 L ^
+M 22 3 L ^
+M 22 3.5 L ^
