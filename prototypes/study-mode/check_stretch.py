@@ -108,9 +108,28 @@ def main(path,loose):
             elif sy[-1]!=count[pg] and pg!=S[-1][0] or sy[0]!=1 and pg!=S[0][0] or sy[-1]>count[pg]: bad.append(f'page {pg}: typed lines {sy[0]}-{sy[-1]}, the page has {count[pg]}')
     elif not loose: bad.append('no S lines (page, system, first bar, last bar)')
     print(f'{os.path.basename(path)}: bars {bars[0]}-{bars[-1]}, {len(P)} piano entries, '+', '.join(f'{k} {sum(n[3]!="r" for n in v)} notes' for k,v in V.items()))
+    if '--ties' in sys.argv: look+=ties(o,start)
     for x in look: print('  look:',x)
     for x in bad: print('  FAULT:',x)
     print('faults:',len(bad),' to look at again on the scan:',len(look)); return bool(bad)
+def ties(o,start):
+    """notes struck again at the very moment the same note ends, over a bar line or on a beat, with nothing in the file that says so: often a tie was missed.
+    Left out: runs, repeated chords, notes with a dot, wedge, dash or accent, chords where the typist already marked single notes, and places where the same note is repeated evenly."""
+    end={}; out=[]
+    sign={(b,q) for b,q,t,w in o['M'] if re.search(r'(?<!\S)(accent|\^|stacc|wedge|tenuto|sf|sfz|fp|sfp)',w)}
+    L=sorted((p for p in o['P'] if not p.seq and p.mode[:1]!='~'),key=lambda p:(p.b,p.q))
+    for p in L: end.setdefault((start[p.b]+p.q+p.d,o_side(p)),[]).append(p)
+    for p in L:
+        ns=p.ch[0]
+        if p.mode or p.tied or not ns or p.q.denominator>2 or any(x[0]=='^' for x in ns) or (p.b,p.q) in sign: continue
+        for z in end.get((start[p.b]+p.q,o_side(p)),[]):
+            if z.mode or z.k!=p.k: continue
+            same=[x.strip("^'()") for x in ns if midi(x) in {midi(y) for y in z.ch[0]}]
+            if not same or z.d==p.d and p.d<=1 and z.b==p.b: continue
+            if len(same)<len(ns) and len(same)<len(z.ch[0]) and z.b==p.b: continue
+            out.append(f'bar {p.b} beat {float(p.q)+1:g} {p.k}: {",".join(same)} struck again as the same note ends ({z.k}, {"over the bar line" if z.b!=p.b else "in the bar"}); is there a tie?'); break
+    return out
+def o_side(p): return p.k[0] in UPPER
 def draw(path):
     o=load(path); bars=sorted({p.b for p in o['P']}); pick=sorted(random.sample(bars,-(-len(bars)//10)))
     for b in pick:

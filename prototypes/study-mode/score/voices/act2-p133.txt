@@ -115,7 +115,7 @@ N c2c treble Cb4 Bb5 | Second choir, 3rd sopranos
 N c2cb treble Cb4 Bb5 | Second choir, 3rd sopranos, lower part where they divide
 N par tenor C3 A4 | Parsifal
 # bar 121 c2b: the A flat is printed as a plain half note without its dot; entered dotted
-# ? bar 1 T1/S1: C3 is tied from the last bar of page 132 (stretch act2-p117)
+# bar 1 S1: the arc at the start of page 133 is the end of the slur from the run at the end of page 132 (B flat, G, E, then C), not a tie
 # bar 23 R1: the first trilled B flat has no dot in the print, entered dotted so that the bar adds up
 # ? bar 128 S1, bar 129: the print has no flat before the G3 of the left hand (bars 128 and 129); entered as G flat, like the G flats around it (voices, cellos)
 # ? bar 134 D1: upper note read as E natural 4 (it sits on the bottom line); an engraving slip for D natural 4 is possible, compare with the full score
@@ -887,7 +887,7 @@ M 139 27/10 U !
 M 139 27/10 L !
 # bar 1
 R1 1 | 0+1%:E5&G5&D6,Eb5&C6,D5&Bb5 1+1%:C5&A5,Bb4&G5,A4&F5 2+1%:G4&E5,F4&D5,E4&G4&C5
-S1 1 | 0+1:~C3 1+.5:r 1.5+.5%:C2,C3 2+1:C4
+S1 1 | 0+1:C3 1+.5:r 1.5+.5%:C2,C3 2+1:C4
 T1 1 | 0+.5:r .5+.5%:G3,Bb3,E4 1+1:G4 2+1:r
 # bar 2
 L1 2 | 0+3:C4 3+g:B3,C4,D4
