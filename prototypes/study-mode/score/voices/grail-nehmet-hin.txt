@@ -1,0 +1,50 @@
+# Act I, the uncovering of the Grail: the two sung statements of "Nehmet hin".
+# Source for notes, words and piano: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406),
+# archive.org/details/parsifaleinbhn00wage, printed pages 78-81 (image n = page + 3). Read by eye from the scan.
+#
+# Bars are counted from "Sehr langsam" (page 78, last line, 4th bar) = 1. Bars 7-19 are the orchestra alone and are NOT entered yet.
+# These numbers match the prelude's own bar numbers for the same music (checked in voices.py). Act-long numbers are still to be made.
+#
+# Voices:  <line> <bar> | beat+length:note=syllable     beats count from 0
+#   pitch as it SOUNDS (tenor is printed an octave higher, plain treble clef)
+#   syllable-   the word goes on      =_  same syllable, new note      =~  tied, not sung again
+# Piano:   <hand><voice> <bar> | beat+length:notes      ~n after the length: tremolo between the two notes, n beams as printed
+#   %: equal notes filling the length;  / hand changes left to right,  \ right to left
+P first 1 6
+V alto 1 | .5+1:Ab3=Neh- 1.5+.5:C4=met 2+1:C4=hin 3+.75:Eb4=mei- 3.75+.25:F4=nen
+V alto 2 | 0+2:F4=Leib, 2.5+1:G4=neh- 3.5+.5:Ab4=met
+V alto 3 | 0+1:G4=hin 1+.75:C4=mein 1.75+.25:D4=_ 2+2:Eb4=Blut
+V alto 4 | 0+.5:Eb4=~ .5+.5:Ab3=um 1+.5:Bb3=uns'- 1.5+.5:C4=rer 2+2:Db4=Lie-
+V alto 5 | 0+.5:Db4=~ .5+1:C4=_ 1.5+.5:Bb3=be 2+1.5:Bb3=Wil- 3.5+.5:C4=_
+V alto 6 | 0+1:C4=len!
+C ten1 alto
+P second 20 25
+V boyS 20 | .5+1:C4=Neh- 1.5+.5:Eb4=met 2+1:Eb4=hin 3+.75:G4=mein 3.75+.25:Ab4=_
+V boyS 21 | 0+2:Ab4=Blut, 2.5+1:B4=neh- 3.5+.5:C5=met
+V boyS 22 | 0+1:B4=hin 1+.75:E4=mei- 1.75+.25:F#4=nen 2+2:G4=Leib,
+V boyS 23 | 0+.5:G4=~ .5+.5:C4=auf 1+.5:D4=dass 1.5+.5:Eb4=ihr 2+2:Eb4=mein'
+V boyS 24 | 0+.5:Eb4=~ .5+1:D4=_ 1.5+1:C4=_ 2.5+1:B3=_ 3.5+.5:C4=ge-
+V boyS 25 | 0+4:C4=denkt!
+C boyA boyS
+R1 1 | 0+4:Ab2
+L1 1 | 0+4~3:F1,Ab1
+R1 2 | 0+4:Ab2
+L1 2 | 0+4~3:F1,Ab1
+R1 3 | 0+4:G2,C3
+L1 3 | 0+4~3:Eb1,Eb2
+R1 4 | 0+4:Ab2
+L1 4 | 0+2~3:F1,F2 2+2~3:Db2,F2
+R1 5 | 0+2:Ab2 2+1~3:Eb2,Ab2 3+1~3:Eb2,G2
+L1 5 | 0+2~3:Db2,F2
+L1 6 | 0+2~3:Ab1,Ab2 2+.5%:Ab1,Eb2,C3/Eb3,Ab3,C4 2.5+.5%:Eb4,C4,Ab3,Eb3\C3,Ab2 3+.5%:C2,Ab2,Eb3/Ab3,C4,Eb4 3.5+.5%:Ab4,Eb4,C4,Ab3\Eb3,C3
+L1 20 | 0+2~4:Ab1,Ab2 2+2~4:G1,G2
+R1 21 | 0+4:Ab2
+L1 21 | 0+2~4:F2,F3 2+1~4:D2,D3 3+1~4:Eb2,Eb3
+R1 22 | 0+4:G2
+L1 22 | 0+3~4:E2,E3 3+1~4:Eb2,Eb3
+R1 23 | 0+2:G2 2+2:C3
+L1 23 | 0+1~4:D2,D3 1+1~4:C2,C3 2+1~4:Ab1,Ab2 3+.75~4:G1,G2 3.75+.25~4:F1,F2
+R1 24 | 0+2:Ab2 2+2:G2
+L1 24 | 0+2~4:F1,F2 2+2:G1
+# bar 25, third beat: the print really has 11 notes, not 12 (no C before the top Eb)
+L1 25 | 0+2~4:C2,C3 2+.5%:C2,G2,C3/Eb3,G3 2.5+.5%:Eb4,C4,G3,Eb3\C3,G2 3+.5%:C2,G2,Eb3/G3,C4,Eb4 3.5+.5%:G4,Eb4,C4,G3\Eb3,C3

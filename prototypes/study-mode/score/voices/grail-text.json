@@ -1,0 +1,32 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-81 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)"
+ },
+ "poem": ["Nehmet hin mein Blut", "um unsrer Liebe Willen!", "Nehmet hin meinen Leib", "auf dass ihr mein' gedenkt!"],
+ "statements": [
+  {"passage": "first", "singers": "Altos and first tenors, voices from above (Stimmen aus der Höhe)",
+   "german": "Nehmet hin meinen Leib, nehmet hin mein Blut um uns'rer Liebe Willen!",
+   "english": "Take my body, take my blood, for the sake of our love!",
+   "words": [["Nehmet hin","take, accept (said to several people)"],["meinen Leib","my body"],["nehmet hin","take, accept"],["mein Blut","my blood"],["um … Willen","for the sake of"],["uns'rer","our, of our"],["Liebe","love"]],
+   "older": {"forman": "for sake of love between us", "corder": "Thus be our love remembered", "glyn": "so be our love betoken'd"},
+   "notes": ["unsrer-liebe","no-eat-drink","leib","poem-vs-sung"]},
+  {"passage": "second", "singers": "Boys, sopranos and altos, from above (Knaben aus der Höhe)",
+   "german": "Nehmet hin mein Blut, nehmet hin meinen Leib, auf dass ihr mein' gedenkt!",
+   "english": "Take my blood, take my body, so that you remember me!",
+   "words": [["Nehmet hin","take, accept (said to several people)"],["mein Blut","my blood"],["nehmet hin","take, accept"],["meinen Leib","my body"],["auf dass","so that (old, Bible-like)"],["ihr","you (several people)"],["mein'","of me (NOT \"my\")"],["gedenkt","remember, keep in mind"]],
+   "older": {"forman": "and so forget me never", "corder": "Do this and think of me", "glyn": "hereby remember Me"},
+   "notes": ["mein-genitive","no-eat-drink","leib","poem-vs-sung"]}
+ ],
+ "notes": {
+  "unsrer-liebe": {"flag": "disputed", "text": "The German only says \"for the sake of our love\". It does not say whose love for whom. Forman chooses \"love between us\"; Corder and Glyn turn it into a love that is remembered or shown by a sign, which the German does not say."},
+  "mein-genitive": {"flag": "easy to get wrong", "text": "mein' looks like \"my\" but is a shortened old \"meiner\", \"of me\", which gedenken requires. All three older versions agree on the sense."},
+  "no-eat-drink": {"flag": "older versions add", "text": "Corder and Forman add eating and drinking. Wagner wrote only nehmet hin, \"take\". Glyn also keeps to \"take\"."},
+  "leib": {"flag": "loaded word", "text": "Leib is the word for the body in the German Communion words, not the everyday Körper."},
+  "poem-vs-sung": {"flag": "sung text differs", "text": "The printed poem has one verse, for boys only: blood for love's sake, then body for remembrance. In the score each statement names both, body first and then blood first, and altos with tenors sing the first."}
+ }
+}

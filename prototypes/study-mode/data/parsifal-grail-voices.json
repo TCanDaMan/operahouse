@@ -1,0 +1,2511 @@
+{
+ "section": "act1-grail-nehmet-hin",
+ "title": "Parsifal, Act I: the uncovering of the Grail, \"Nehmet hin\"",
+ "source": "Vocal score, Rubinstein, Schott 1882, pp. 78-81, archive.org/details/parsifaleinbhn00wage",
+ "barNote": "Bars count from \"Sehr langsam\". Bars 7-19 (orchestra alone) are not entered. preludeBar is the prelude bar with the same tune.",
+ "bars": [
+  {
+   "bar": 1,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 1
+  },
+  {
+   "bar": 2,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 2
+  },
+  {
+   "bar": 3,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 3
+  },
+  {
+   "bar": 4,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 4
+  },
+  {
+   "bar": 5,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 5
+  },
+  {
+   "bar": 6,
+   "passage": "first",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 6
+  },
+  {
+   "bar": 20,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 20
+  },
+  {
+   "bar": 21,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 21
+  },
+  {
+   "bar": 22,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 22
+  },
+  {
+   "bar": 23,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 23
+  },
+  {
+   "bar": 24,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 24
+  },
+  {
+   "bar": 25,
+   "passage": "second",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 42,
+   "preludeBar": 25
+  }
+ ],
+ "tempoWords": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "text": "Sehr langsam"
+  }
+ ],
+ "lines": [
+  {
+   "id": "alto",
+   "name": "Altos",
+   "kind": "voice",
+   "passage": "first",
+   "clef": "treble",
+   "notes": [
+    {
+     "id": "b1.alto.1",
+     "bar": 1,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.31,
+     "dynEnd": 0.34,
+     "syllable": "Neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b1.alto.2",
+     "bar": 1,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.34,
+     "dynEnd": 0.35,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b1.alto.3",
+     "bar": 1,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.35,
+     "dynEnd": 0.38,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b1.alto.4",
+     "bar": 1,
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "syllable": "mei",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b1.alto.5",
+     "bar": 1,
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "nen",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b2.alto.1",
+     "bar": 2,
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.4,
+     "dynEnd": 0.45,
+     "syllable": "Leib,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b2.alto.2",
+     "bar": 2,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.46,
+     "dynEnd": 0.49,
+     "syllable": "neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b2.alto.3",
+     "bar": 2,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.49,
+     "dynEnd": 0.5,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.alto.1",
+     "bar": 3,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.5,
+     "dynEnd": 0.5,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.alto.2",
+     "bar": 3,
+     "beat": 1.0,
+     "len": 0.75,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.5,
+     "dynEnd": 0.47,
+     "syllable": "mein",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.alto.3",
+     "bar": 3,
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.47,
+     "dynEnd": 0.46,
+     "melisma": true
+    },
+    {
+     "id": "b3.alto.4",
+     "bar": 3,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.46,
+     "dynEnd": 0.38,
+     "syllable": "Blut",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.alto.1",
+     "bar": 4,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.38,
+     "dynEnd": 0.36,
+     "tied": true
+    },
+    {
+     "id": "b4.alto.2",
+     "bar": 4,
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.36,
+     "dynEnd": 0.34,
+     "syllable": "um",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.alto.3",
+     "bar": 4,
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.34,
+     "dynEnd": 0.32,
+     "syllable": "uns'",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b4.alto.4",
+     "bar": 4,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.32,
+     "dynEnd": 0.3,
+     "syllable": "rer",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.alto.5",
+     "bar": 4,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.3,
+     "dynEnd": 0.29,
+     "syllable": "Lie",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b5.alto.1",
+     "bar": 5,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.29,
+     "dynEnd": 0.28,
+     "tied": true
+    },
+    {
+     "id": "b5.alto.2",
+     "bar": 5,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.28,
+     "dynEnd": 0.28,
+     "melisma": true
+    },
+    {
+     "id": "b5.alto.3",
+     "bar": 5,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.28,
+     "dynEnd": 0.27,
+     "syllable": "be",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b5.alto.4",
+     "bar": 5,
+     "beat": 2.0,
+     "len": 1.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.27,
+     "dynEnd": 0.26,
+     "syllable": "Wil",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b5.alto.5",
+     "bar": 5,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.26,
+     "dynEnd": 0.26,
+     "melisma": true
+    },
+    {
+     "id": "b6.alto.1",
+     "bar": 6,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.26,
+     "dynEnd": 0.25,
+     "syllable": "len!",
+     "wordGoesOn": false
+    }
+   ]
+  },
+  {
+   "id": "ten1",
+   "name": "Tenors 1",
+   "kind": "voice",
+   "passage": "first",
+   "clef": "treble8",
+   "notes": [
+    {
+     "id": "b1.ten1.1",
+     "bar": 1,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.31,
+     "dynEnd": 0.34,
+     "syllable": "Neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b1.ten1.2",
+     "bar": 1,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.34,
+     "dynEnd": 0.35,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b1.ten1.3",
+     "bar": 1,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.35,
+     "dynEnd": 0.38,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b1.ten1.4",
+     "bar": 1,
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "syllable": "mei",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b1.ten1.5",
+     "bar": 1,
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "nen",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b2.ten1.1",
+     "bar": 2,
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.4,
+     "dynEnd": 0.45,
+     "syllable": "Leib,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b2.ten1.2",
+     "bar": 2,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.46,
+     "dynEnd": 0.49,
+     "syllable": "neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b2.ten1.3",
+     "bar": 2,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.49,
+     "dynEnd": 0.5,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.ten1.1",
+     "bar": 3,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.5,
+     "dynEnd": 0.5,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.ten1.2",
+     "bar": 3,
+     "beat": 1.0,
+     "len": 0.75,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.5,
+     "dynEnd": 0.47,
+     "syllable": "mein",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b3.ten1.3",
+     "bar": 3,
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.47,
+     "dynEnd": 0.46,
+     "melisma": true
+    },
+    {
+     "id": "b3.ten1.4",
+     "bar": 3,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.46,
+     "dynEnd": 0.38,
+     "syllable": "Blut",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.ten1.1",
+     "bar": 4,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.38,
+     "dynEnd": 0.36,
+     "tied": true
+    },
+    {
+     "id": "b4.ten1.2",
+     "bar": 4,
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.36,
+     "dynEnd": 0.34,
+     "syllable": "um",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.ten1.3",
+     "bar": 4,
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.34,
+     "dynEnd": 0.32,
+     "syllable": "uns'",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b4.ten1.4",
+     "bar": 4,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.32,
+     "dynEnd": 0.3,
+     "syllable": "rer",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b4.ten1.5",
+     "bar": 4,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.3,
+     "dynEnd": 0.29,
+     "syllable": "Lie",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b5.ten1.1",
+     "bar": 5,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.29,
+     "dynEnd": 0.28,
+     "tied": true
+    },
+    {
+     "id": "b5.ten1.2",
+     "bar": 5,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.28,
+     "dynEnd": 0.28,
+     "melisma": true
+    },
+    {
+     "id": "b5.ten1.3",
+     "bar": 5,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.28,
+     "dynEnd": 0.27,
+     "syllable": "be",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b5.ten1.4",
+     "bar": 5,
+     "beat": 2.0,
+     "len": 1.5,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.27,
+     "dynEnd": 0.26,
+     "syllable": "Wil",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b5.ten1.5",
+     "bar": 5,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.26,
+     "dynEnd": 0.26,
+     "melisma": true
+    },
+    {
+     "id": "b6.ten1.1",
+     "bar": 6,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.26,
+     "dynEnd": 0.25,
+     "syllable": "len!",
+     "wordGoesOn": false
+    }
+   ]
+  },
+  {
+   "id": "boyS",
+   "name": "Boys, sopranos",
+   "kind": "voice",
+   "passage": "second",
+   "clef": "treble",
+   "notes": [
+    {
+     "id": "b20.boyS.1",
+     "bar": 20,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.37,
+     "dynEnd": 0.41,
+     "syllable": "Neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b20.boyS.2",
+     "bar": 20,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.41,
+     "dynEnd": 0.43,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyS.3",
+     "bar": 20,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.43,
+     "dynEnd": 0.46,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyS.4",
+     "bar": 20,
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.46,
+     "dynEnd": 0.49,
+     "syllable": "mein",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyS.5",
+     "bar": 20,
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.49,
+     "dynEnd": 0.5,
+     "melisma": true
+    },
+    {
+     "id": "b21.boyS.1",
+     "bar": 21,
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.5,
+     "dynEnd": 0.58,
+     "syllable": "Blut,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b21.boyS.2",
+     "bar": 21,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 71,
+     "pitch": "B4",
+     "dyn": 0.6,
+     "dynEnd": 0.63,
+     "syllable": "neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b21.boyS.3",
+     "bar": 21,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "dyn": 0.63,
+     "dynEnd": 0.7,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyS.1",
+     "bar": 22,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 71,
+     "pitch": "B4",
+     "dyn": 0.7,
+     "dynEnd": 0.65,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyS.2",
+     "bar": 22,
+     "beat": 1.0,
+     "len": 0.75,
+     "midi": 64,
+     "pitch": "E4",
+     "dyn": 0.65,
+     "dynEnd": 0.61,
+     "syllable": "mei",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b22.boyS.3",
+     "bar": 22,
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 66,
+     "pitch": "F#4",
+     "dyn": 0.61,
+     "dynEnd": 0.6,
+     "syllable": "nen",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyS.4",
+     "bar": 22,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.6,
+     "dynEnd": 0.5,
+     "syllable": "Leib,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyS.1",
+     "bar": 23,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.5,
+     "dynEnd": 0.47,
+     "tied": true
+    },
+    {
+     "id": "b23.boyS.2",
+     "bar": 23,
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.47,
+     "dynEnd": 0.45,
+     "syllable": "auf",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyS.3",
+     "bar": 23,
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.45,
+     "dynEnd": 0.42,
+     "syllable": "dass",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyS.4",
+     "bar": 23,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.42,
+     "dynEnd": 0.35,
+     "syllable": "ihr",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyS.5",
+     "bar": 23,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.35,
+     "dynEnd": 0.4,
+     "syllable": "mein'",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b24.boyS.1",
+     "bar": 24,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.4,
+     "dynEnd": 0.41,
+     "tied": true
+    },
+    {
+     "id": "b24.boyS.2",
+     "bar": 24,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.41,
+     "dynEnd": 0.44,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyS.3",
+     "bar": 24,
+     "beat": 1.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.44,
+     "dynEnd": 0.42,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyS.4",
+     "bar": 24,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 59,
+     "pitch": "B3",
+     "dyn": 0.42,
+     "dynEnd": 0.35,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyS.5",
+     "bar": 24,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.35,
+     "dynEnd": 0.3,
+     "syllable": "ge",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b25.boyS.1",
+     "bar": 25,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.3,
+     "dynEnd": 0.22,
+     "syllable": "denkt!",
+     "wordGoesOn": false
+    }
+   ]
+  },
+  {
+   "id": "boyA",
+   "name": "Boys, altos",
+   "kind": "voice",
+   "passage": "second",
+   "clef": "treble",
+   "notes": [
+    {
+     "id": "b20.boyA.1",
+     "bar": 20,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.37,
+     "dynEnd": 0.41,
+     "syllable": "Neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b20.boyA.2",
+     "bar": 20,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.41,
+     "dynEnd": 0.43,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyA.3",
+     "bar": 20,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.43,
+     "dynEnd": 0.46,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyA.4",
+     "bar": 20,
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.46,
+     "dynEnd": 0.49,
+     "syllable": "mein",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b20.boyA.5",
+     "bar": 20,
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.49,
+     "dynEnd": 0.5,
+     "melisma": true
+    },
+    {
+     "id": "b21.boyA.1",
+     "bar": 21,
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.5,
+     "dynEnd": 0.58,
+     "syllable": "Blut,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b21.boyA.2",
+     "bar": 21,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 71,
+     "pitch": "B4",
+     "dyn": 0.6,
+     "dynEnd": 0.63,
+     "syllable": "neh",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b21.boyA.3",
+     "bar": 21,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "dyn": 0.63,
+     "dynEnd": 0.7,
+     "syllable": "met",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyA.1",
+     "bar": 22,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 71,
+     "pitch": "B4",
+     "dyn": 0.7,
+     "dynEnd": 0.65,
+     "syllable": "hin",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyA.2",
+     "bar": 22,
+     "beat": 1.0,
+     "len": 0.75,
+     "midi": 64,
+     "pitch": "E4",
+     "dyn": 0.65,
+     "dynEnd": 0.61,
+     "syllable": "mei",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b22.boyA.3",
+     "bar": 22,
+     "beat": 1.75,
+     "len": 0.25,
+     "midi": 66,
+     "pitch": "F#4",
+     "dyn": 0.61,
+     "dynEnd": 0.6,
+     "syllable": "nen",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b22.boyA.4",
+     "bar": 22,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.6,
+     "dynEnd": 0.5,
+     "syllable": "Leib,",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyA.1",
+     "bar": 23,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.5,
+     "dynEnd": 0.47,
+     "tied": true
+    },
+    {
+     "id": "b23.boyA.2",
+     "bar": 23,
+     "beat": 0.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.47,
+     "dynEnd": 0.45,
+     "syllable": "auf",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyA.3",
+     "bar": 23,
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.45,
+     "dynEnd": 0.42,
+     "syllable": "dass",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyA.4",
+     "bar": 23,
+     "beat": 1.5,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.42,
+     "dynEnd": 0.35,
+     "syllable": "ihr",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b23.boyA.5",
+     "bar": 23,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.35,
+     "dynEnd": 0.4,
+     "syllable": "mein'",
+     "wordGoesOn": false
+    },
+    {
+     "id": "b24.boyA.1",
+     "bar": 24,
+     "beat": 0.0,
+     "len": 0.5,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.4,
+     "dynEnd": 0.41,
+     "tied": true
+    },
+    {
+     "id": "b24.boyA.2",
+     "bar": 24,
+     "beat": 0.5,
+     "len": 1.0,
+     "midi": 62,
+     "pitch": "D4",
+     "dyn": 0.41,
+     "dynEnd": 0.44,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyA.3",
+     "bar": 24,
+     "beat": 1.5,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.44,
+     "dynEnd": 0.42,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyA.4",
+     "bar": 24,
+     "beat": 2.5,
+     "len": 1.0,
+     "midi": 59,
+     "pitch": "B3",
+     "dyn": 0.42,
+     "dynEnd": 0.35,
+     "melisma": true
+    },
+    {
+     "id": "b24.boyA.5",
+     "bar": 24,
+     "beat": 3.5,
+     "len": 0.5,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.35,
+     "dynEnd": 0.3,
+     "syllable": "ge",
+     "wordGoesOn": true
+    },
+    {
+     "id": "b25.boyA.1",
+     "bar": 25,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.3,
+     "dynEnd": 0.22,
+     "syllable": "denkt!",
+     "wordGoesOn": false
+    }
+   ]
+  },
+  {
+   "id": "pianoR",
+   "name": "Piano, right hand",
+   "kind": "piano",
+   "notes": [
+    {
+     "bar": 1,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b1.pianoR.1"
+    },
+    {
+     "bar": 2,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b2.pianoR.1"
+    },
+    {
+     "bar": 3,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b3.pianoR.1"
+    },
+    {
+     "bar": 3,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b3.pianoR.2"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b4.pianoR.1"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b5.pianoR.1"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 39,
+     "pitch": "Eb2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoR.2"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoR.3"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 39,
+     "pitch": "Eb2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoR.4"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 43,
+     "pitch": "G2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoR.5"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.25,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b6.pianoR.1"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.3333,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b6.pianoR.2"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.4167,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b6.pianoR.3"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b6.pianoR.4"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b6.pianoR.5"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b6.pianoR.6"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b6.pianoR.7"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.25,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b6.pianoR.8"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.3333,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b6.pianoR.9"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.4167,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b6.pianoR.10"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b6.pianoR.11"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b6.pianoR.12"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b6.pianoR.13"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b6.pianoR.14"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b21.pianoR.1"
+    },
+    {
+     "bar": 22,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b22.pianoR.1"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b23.pianoR.1"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b23.pianoR.2"
+    },
+    {
+     "bar": 24,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b24.pianoR.1"
+    },
+    {
+     "bar": 24,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b24.pianoR.2"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.3,
+     "len": 0.1,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b25.pianoR.1"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.4,
+     "len": 0.1,
+     "midi": 55,
+     "pitch": "G3",
+     "id": "b25.pianoR.2"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.5,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b25.pianoR.3"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.5833,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b25.pianoR.4"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.6667,
+     "len": 0.0833,
+     "midi": 55,
+     "pitch": "G3",
+     "id": "b25.pianoR.5"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.75,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b25.pianoR.6"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.25,
+     "len": 0.0833,
+     "midi": 55,
+     "pitch": "G3",
+     "id": "b25.pianoR.7"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.3333,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b25.pianoR.8"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.4167,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b25.pianoR.9"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.5,
+     "len": 0.0833,
+     "midi": 67,
+     "pitch": "G4",
+     "id": "b25.pianoR.10"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.5833,
+     "len": 0.0833,
+     "midi": 63,
+     "pitch": "Eb4",
+     "id": "b25.pianoR.11"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.6667,
+     "len": 0.0833,
+     "midi": 60,
+     "pitch": "C4",
+     "id": "b25.pianoR.12"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.75,
+     "len": 0.0833,
+     "midi": 55,
+     "pitch": "G3",
+     "id": "b25.pianoR.13"
+    }
+   ]
+  },
+  {
+   "id": "pianoL",
+   "name": "Piano, left hand",
+   "kind": "piano",
+   "notes": [
+    {
+     "bar": 1,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b1.pianoL.1"
+    },
+    {
+     "bar": 1,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 32,
+     "pitch": "Ab1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b1.pianoL.2"
+    },
+    {
+     "bar": 2,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b2.pianoL.1"
+    },
+    {
+     "bar": 2,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 32,
+     "pitch": "Ab1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b2.pianoL.2"
+    },
+    {
+     "bar": 3,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 27,
+     "pitch": "Eb1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b3.pianoL.1"
+    },
+    {
+     "bar": 3,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 39,
+     "pitch": "Eb2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b3.pianoL.2"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.1"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.2"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 37,
+     "pitch": "Db2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.3"
+    },
+    {
+     "bar": 4,
+     "passage": "first",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b4.pianoL.4"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 37,
+     "pitch": "Db2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoL.1"
+    },
+    {
+     "bar": 5,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b5.pianoL.2"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 32,
+     "pitch": "Ab1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b6.pianoL.1"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b6.pianoL.2"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.0,
+     "len": 0.0833,
+     "midi": 32,
+     "pitch": "Ab1",
+     "id": "b6.pianoL.3"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.0833,
+     "len": 0.0833,
+     "midi": 39,
+     "pitch": "Eb2",
+     "id": "b6.pianoL.4"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.1667,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b6.pianoL.5"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b6.pianoL.6"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b6.pianoL.7"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.0,
+     "len": 0.0833,
+     "midi": 36,
+     "pitch": "C2",
+     "id": "b6.pianoL.8"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.0833,
+     "len": 0.0833,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b6.pianoL.9"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.1667,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b6.pianoL.10"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b6.pianoL.11"
+    },
+    {
+     "bar": 6,
+     "passage": "first",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b6.pianoL.12"
+    },
+    {
+     "bar": 20,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 32,
+     "pitch": "Ab1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b20.pianoL.1"
+    },
+    {
+     "bar": 20,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b20.pianoL.2"
+    },
+    {
+     "bar": 20,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 31,
+     "pitch": "G1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b20.pianoL.3"
+    },
+    {
+     "bar": 20,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 43,
+     "pitch": "G2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b20.pianoL.4"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.1"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 53,
+     "pitch": "F3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.2"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 38,
+     "pitch": "D2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.3"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 50,
+     "pitch": "D3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.4"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 39,
+     "pitch": "Eb2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.5"
+    },
+    {
+     "bar": 21,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b21.pianoL.6"
+    },
+    {
+     "bar": 22,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 40,
+     "pitch": "E2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b22.pianoL.1"
+    },
+    {
+     "bar": 22,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 52,
+     "pitch": "E3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b22.pianoL.2"
+    },
+    {
+     "bar": 22,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 39,
+     "pitch": "Eb2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b22.pianoL.3"
+    },
+    {
+     "bar": 22,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b22.pianoL.4"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 38,
+     "pitch": "D2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.1"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 50,
+     "pitch": "D3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.2"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 36,
+     "pitch": "C2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.3"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 48,
+     "pitch": "C3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.4"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 32,
+     "pitch": "Ab1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.5"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.6"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 31,
+     "pitch": "G1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.7"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 0.75,
+     "midi": 43,
+     "pitch": "G2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.8"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.9"
+    },
+    {
+     "bar": 23,
+     "passage": "second",
+     "beat": 3.75,
+     "len": 0.25,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b23.pianoL.10"
+    },
+    {
+     "bar": 24,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 29,
+     "pitch": "F1",
+     "marks": [
+      "trem"
+     ],
+     "id": "b24.pianoL.1"
+    },
+    {
+     "bar": 24,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 41,
+     "pitch": "F2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b24.pianoL.2"
+    },
+    {
+     "bar": 24,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 31,
+     "pitch": "G1",
+     "id": "b24.pianoL.3"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 36,
+     "pitch": "C2",
+     "marks": [
+      "trem"
+     ],
+     "id": "b25.pianoL.1"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 48,
+     "pitch": "C3",
+     "marks": [
+      "trem"
+     ],
+     "id": "b25.pianoL.2"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.0,
+     "len": 0.1,
+     "midi": 36,
+     "pitch": "C2",
+     "id": "b25.pianoL.3"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.1,
+     "len": 0.1,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b25.pianoL.4"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.2,
+     "len": 0.1,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b25.pianoL.5"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.8333,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b25.pianoL.6"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 2.9167,
+     "len": 0.0833,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b25.pianoL.7"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.0,
+     "len": 0.0833,
+     "midi": 36,
+     "pitch": "C2",
+     "id": "b25.pianoL.8"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.0833,
+     "len": 0.0833,
+     "midi": 43,
+     "pitch": "G2",
+     "id": "b25.pianoL.9"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.1667,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b25.pianoL.10"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.8333,
+     "len": 0.0833,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b25.pianoL.11"
+    },
+    {
+     "bar": 25,
+     "passage": "second",
+     "beat": 3.9167,
+     "len": 0.0833,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b25.pianoL.12"
+    }
+   ]
+  }
+ ],
+ "text": {
+  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+  "sources": {
+   "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-81 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+   "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
+   "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+   "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+   "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)"
+  },
+  "poem": [
+   "Nehmet hin mein Blut",
+   "um unsrer Liebe Willen!",
+   "Nehmet hin meinen Leib",
+   "auf dass ihr mein' gedenkt!"
+  ],
+  "statements": [
+   {
+    "passage": "first",
+    "singers": "Altos and first tenors, voices from above (Stimmen aus der Höhe)",
+    "german": "Nehmet hin meinen Leib, nehmet hin mein Blut um uns'rer Liebe Willen!",
+    "english": "Take my body, take my blood, for the sake of our love!",
+    "words": [
+     [
+      "Nehmet hin",
+      "take, accept (said to several people)"
+     ],
+     [
+      "meinen Leib",
+      "my body"
+     ],
+     [
+      "nehmet hin",
+      "take, accept"
+     ],
+     [
+      "mein Blut",
+      "my blood"
+     ],
+     [
+      "um … Willen",
+      "for the sake of"
+     ],
+     [
+      "uns'rer",
+      "our, of our"
+     ],
+     [
+      "Liebe",
+      "love"
+     ]
+    ],
+    "older": {
+     "forman": "for sake of love between us",
+     "corder": "Thus be our love remembered",
+     "glyn": "so be our love betoken'd"
+    },
+    "notes": [
+     "unsrer-liebe",
+     "no-eat-drink",
+     "leib",
+     "poem-vs-sung"
+    ]
+   },
+   {
+    "passage": "second",
+    "singers": "Boys, sopranos and altos, from above (Knaben aus der Höhe)",
+    "german": "Nehmet hin mein Blut, nehmet hin meinen Leib, auf dass ihr mein' gedenkt!",
+    "english": "Take my blood, take my body, so that you remember me!",
+    "words": [
+     [
+      "Nehmet hin",
+      "take, accept (said to several people)"
+     ],
+     [
+      "mein Blut",
+      "my blood"
+     ],
+     [
+      "nehmet hin",
+      "take, accept"
+     ],
+     [
+      "meinen Leib",
+      "my body"
+     ],
+     [
+      "auf dass",
+      "so that (old, Bible-like)"
+     ],
+     [
+      "ihr",
+      "you (several people)"
+     ],
+     [
+      "mein'",
+      "of me (NOT \"my\")"
+     ],
+     [
+      "gedenkt",
+      "remember, keep in mind"
+     ]
+    ],
+    "older": {
+     "forman": "and so forget me never",
+     "corder": "Do this and think of me",
+     "glyn": "hereby remember Me"
+    },
+    "notes": [
+     "mein-genitive",
+     "no-eat-drink",
+     "leib",
+     "poem-vs-sung"
+    ]
+   }
+  ],
+  "notes": {
+   "unsrer-liebe": {
+    "flag": "disputed",
+    "text": "The German only says \"for the sake of our love\". It does not say whose love for whom. Forman chooses \"love between us\"; Corder and Glyn turn it into a love that is remembered or shown by a sign, which the German does not say."
+   },
+   "mein-genitive": {
+    "flag": "easy to get wrong",
+    "text": "mein' looks like \"my\" but is a shortened old \"meiner\", \"of me\", which gedenken requires. All three older versions agree on the sense."
+   },
+   "no-eat-drink": {
+    "flag": "older versions add",
+    "text": "Corder and Forman add eating and drinking. Wagner wrote only nehmet hin, \"take\". Glyn also keeps to \"take\"."
+   },
+   "leib": {
+    "flag": "loaded word",
+    "text": "Leib is the word for the body in the German Communion words, not the everyday Körper."
+   },
+   "poem-vs-sung": {
+    "flag": "sung text differs",
+    "text": "The printed poem has one verse, for boys only: blood for love's sake, then body for remembrance. In the score each statement names both, body first and then blood first, and altos with tenors sing the first."
+   }
+  }
+ }
+}
