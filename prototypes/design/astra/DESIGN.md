@@ -1,53 +1,53 @@
 # Astra
 
-## Give someone a tune to recognise
+## Put a tune in someone’s hand
 
-The founder already had a way into *Figaro*. A film had taught him some of the music. Astra should give a first-time listener that same private jolt of recognition, on purpose.
+The minute worth designing for happens with the phone off. Unseen singers begin the Grail ceremony. Someone in the audience recognises a turn their finger took on the train.
 
-Start with one passage you can carry away. In *Parsifal*, learn the upward reach, feel the drop, then hear invisible singers put words to that tune an hour later. Success is a moment in the theatre when the phone is off and you think, **I know this.**
+The first sound of *Parsifal* belongs to four players. Draw their notes as four strands. Let me run a thumb uphill, fall a fifth, go back and make the fall happen again. Take out the clarinet and its colour disappears from both the line and the sound. I can discover unison before I know its name.
 
-Every way in lands on the same bar. The musician, the person curious about the spear and the friend trying to translate a line can point to the same moment and share it.
+## One landscape
 
-## Where you land
+The cover is the widest view. A thread connects the three acts across the lake. Tap an act to open its scenes or hit Play opening to land directly on the opening shape. The landscape stays overhead. Astra takes you home.
 
-**Listen** opens on a work in full colour. One tap starts the prelude. Beneath it, five illustrated paths give the same material different orders. Going tonight budgets twenty minutes for the predicament, the tune, two contrasting sounds and the story. A five-minute version leaves the lobby with just the king and one tune. Motifs follows a sound across acts. In the pit follows a chair, including the rests. Ideas traces a question. Stagings compares decisions directors made decades apart.
+A position belongs to the work. In the catalogue I’d key it by edition, act, bar and beat. Shapes, notes, translations, player entrances and listening cues all point there. Editing an entrance once should fix it everywhere. Search accepts a passage or bar. A bookmark saves the bar.
 
-Search accepts a title or bar number. Save keeps the bar itself. When a recording changes, the saved reference still means something. In a full catalogue, store work, edition, act, bar and beat together, with separate timing maps per recording. An editor should be able to correct one passage and have every path pick up the change.
+The illustrated paths are ways of moving through the same places. Going tonight offers twenty minutes with three contrasting sounds and the return, or five minutes with just the opening and its words. In the pit includes the long wait for a bass trombone entrance. Ideas pairs the wound with the spear. Stagings asks what’s left when a director takes the walls away.
 
-**Houses** starts in San Francisco. Pick a date, then compare seats with the same short passage, at the same gain. The model makes a particularly good argument for trying the balcony after the dress circle. They’re almost equally far from the pit. The house owns ticket inventory and checkout.
+Follow the opening puts four versions of the contour in reach. Switch from strings and winds to trumpet, oboes and violins. Hear voices take it up. At the last words, only the first climb survives. The shorter drawing is the point.
 
-## Two different thumb movements
+Houses takes the same six bars to San Francisco. Pick a performance date and compare three seats at a common gain. The box office handles availability.
 
-Tap a numbered column to go there. Longer marks last longer. Higher marks sound higher. The line keeps moving when you switch from melody to concert-pitch score.
+## Two thumb movements
 
-Use minus and plus to pull back or move in. Tap the scale between them to jump straight to Opera, Act, Scene, Phrase or Bar. At wider scales you choose destinations. At the closest scale the current bar fills the width. The prelude occupies the scene level. Zoom alone leaves playback running.
+**Zoom changes the span.** Use minus and plus or tap the scale between them to jump. Opera opens to acts, acts to scenes. The prelude occupies a scene slot. Its phrases open into numbered bars. At bar scale the notes spread out and Loop repeats just that bar. Tapping a number goes straight there. Keyboard arrows step through the shape.
 
-Below the transport, three equal targets change the music commentary in place. **New here** offers an action for your ear. **Curious** connects it to a person or event. **Deep end** names the musical mechanism. At bar three those are the drop, Amfortas and D-natural. Pause for a longer look. The topic menu opens story, words, players, staging and history at that spot.
+**Depth changes the drawing.** New here keeps the strands close. Curious opens space between players. Deep end adds pitch names. At the drop you can see G give way to C. A single sentence underneath can name the fifth or put Amfortas in the room. Story, words, players, staging and history live behind the topic switch. Score exchanges the drawing for moving notation at the same beat.
 
-Choose sound before starting or under the line. Astra can run its own audio clock, advance silently or wait for a tap per bar while another player runs independently. No streaming account, microphone or live theatre mode.
+## Two clocks
 
-## Play along
+**Study** starts with a locally rendered orchestra. Each available line has its own gain, Solo and Mute. Switch to a modelled grand, slow the passage, loop it or move silently. Drag in either direction to sound notes under your finger.
 
-The Play along tab is a shortcut into the current passage. The player stays put. The commentary space becomes part, passage, backing and count-in. Start at the current barline, slow down, then loop. At bar zoom the loop shrinks to one bar. On a stand, leave the line up and use the space bar. On a laptop, keep the controls beside the score.
+**Listen** stops our sound and holds your place. A plain Apple Music link opens the recording. Press play there and come back. A ring marks the summit. Tap once when you hear it. Our clock advances from that cue using our own bar timings. Earlier and Later shift the page half a second. The catch-up button stays under the thumb. Pick a different landmark after a skip. No service playback data or microphone enters the page.
 
-Compare recordings puts local files together with an independent start mark for each. The ear can compare two attacks without matching timestamps. A production library would use cleared recordings cued by editors.
+**Play along** puts the selected passage on a stand. Choose a part and a recording. The opening gives the bass trombonist six written rests. Karajan and Solti sit beside the page on a laptop and beneath it on a phone. Local recordings play here too. There’s no assessment.
 
-## Look and movement
+## Art direction
 
-Baskerville gives a short title the scale of a theatre poster. Plain sans serif keeps a bar number legible at arm’s length. Warm paper, pine ink and a vermilion sun connect the cover to the moving note. The grain and silhouettes come from original drawings rendered to fit the frame. The castle moves down on phones to leave clear sky for the title. Nothing in the landscape animates. The cursor carries time. Reduced motion removes interface transitions.
+Baskerville, warm paper and grain give the cover the presence of a festival poster. A plain sans serif keeps bar numbers readable at arm’s length. The vermilion sun becomes the moving note. The hills stay still. Reduced motion leaves discrete note changes.
 
-## Three bets to test
+## Three risks
 
-1. **Recognition survives the change of sound.** Teach the synthetic opening, then play a licensed performance with voices the next day. Ask where the tune returns.
-2. **Reading leaves room for hearing.** Compare what newcomers can hum after following changing cues versus listening with the screen down.
-3. **People can recover their place.** Start another recording midway through a phrase. Watch whether listeners can find the bar without knowing its number.
+1. People might see decoration. Give a stranger the opening without instructions and watch whether they play it backwards.
+2. A tap might buy only seconds of alignment. Compare two very different performances and count how often the listener has to repair the match.
+3. The sketch might be easier to remember than the real sound. Try the ceremony the next day with a different cast and the screen down.
 
 ## First cut
 
-Cut the staging path first. A defensible comparison needs archival work for each production. Put that effort into one expertly timed return of the opening melody, including the sung words.
+Cut the staging comparison first. Spend the editorial time mapping real returns by ear.
 
-## Prototype boundary
+## Prototype limits
 
-The supplied study supports bars 1–6, 39–41 and 44–46. Later scenes are reading stops. The opening has four synthesized parts and a piano guide. The later excerpts have brass guides. The pitch and scoring data still need checking against the full score.
+The supplied study covers bars 1–6, 39–41 and 44–46. Later scenes use landmarks. Return sketches change the colour or length of supplied notes. The brass excerpts are guides. The grand uses synthesized strings. Timing estimates come from the study tempos and stop at excerpt boundaries. Each commercial recording still needs a separate timing pass.
 
-[Bayreuth’s production archive](https://www.bayreuther-festspiele.de/fsdb/inszenierungen/parsifal/1951/1444/) informs the act summaries. [Tim King’s account](https://www.wagnersociety.ie/Bayreuth%20Tim%20King.pdf#page=12) informs the staging comparison. Dates follow [San Francisco Opera](https://www.sfopera.com/operas/das-rheingold/).
+[Karajan](https://music.apple.com/us/song/1452207264) and [Solti](https://music.apple.com/us/song/1414681649) link to the Prelude. [Bayreuth](https://www.bayreuther-festspiele.de/fsdb/inszenierungen/parsifal/1951/1444/), [Tim King](https://www.wagnersociety.ie/Bayreuth%20Tim%20King.pdf#page=12) and [San Francisco Opera](https://www.sfopera.com/operas/das-rheingold/) inform the scenes, staging and dates.

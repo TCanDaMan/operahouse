@@ -1,13 +1,17 @@
-# The page gives away its best moment
+# Try to play the drop twice
 
-The most valuable thing on the page happens an hour after its audio runs out. Unseen voices sing a tune you already know. The page tells you this in a paragraph. It never lets you find out whether you recognise it.
+The most revealing test of the six-bars page takes one finger. Wait for the melody to fall. Touch the note that surprised you.
 
-That matters more than the styling. A newcomer can finish every interaction and still have no idea how to find their way back into a performance once they lose the thread.
+Nothing happens.
 
-Look at what happens when you press Play. The first beat of silence disappears. The deep explanation builds an argument around exactly that rest. You can see a note light up, but you can't touch it to hear the drop again. Pick “The ache” while listening and the music stops. Press Play again. Now try to locate that sound on your own recording. The page knows the beat of every note and keeps that knowledge to itself.
+The page knows the pitch, when it sounds, how long it lasts and which four instruments share it. It can even calculate how the room will throw that sound back at your ears. Yet to repeat the drop, you have to guess that the author called it “The ache”, find the button and press Play again.
 
-The depth buttons are the strongest product idea here. Even there, changing depth can change the subject. You go from trying to tap the pulse to a story about a hat and coat. I wanted help hearing why my tapping went wrong.
+That’s a steep price for curiosity. It makes naming the feeling a condition of exploring it. I might have heard relief.
 
-Then the page asks you to compare seats. The first Play button already uses the selected seat, instrument switches and fragment from elsewhere on the page. A listener can change several things between auditions without realising it. That undermines a genuinely interesting acoustic comparison.
+Even the first beat gets lost. The deep explanation makes a beautiful point about the opening rest. Playback starts at the first sounding note. The person who reads the paragraph knows something the person who listens can’t discover.
 
-I’d spend the next recording budget on two excerpts. Let me learn the tune, jump to the ceremony and discover the connection with my eyes shut.
+The four instrument switches come closest to the product. Take away the strings and the same line changes colour. But the picture stays identical. Look away from the switches and you can’t tell whether you’re hearing a single player or four.
+
+Then the most extraordinary transformation happens off the page. An hour later, the tune acquires words. We get a paragraph about that.
+
+I’d trade every paragraph below the staff for a way to drag through that fall, pull the instruments apart, and put the shape beside its return in the mouths of the singers. Let the listener be the first person to point out the resemblance.
