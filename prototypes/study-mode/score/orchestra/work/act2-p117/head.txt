@@ -1,10 +1,10 @@
 # Parsifal, Act II, act2-p117: the Flowermaidens rush in, 95 bars, the orchestra
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 89 ff. (page table in ORCHESTRA.md).
-# One reader, 2026-12-31, not second-read yet. No slurs, no grace notes.
+# One reader, then completely second-read by another thread, 2026-12-31: 1 bar wrong (81, clarinet 1, rhythm), corrected. No slurs, no grace notes.
 # ? 7-11: bassoons are printed with a bass clef; the notes tied over the page only fit the tenor clef, so entered in that.
 # ? Bars 53-57: the scan of vol. 2 image 110 ends at the cellos' staff; double basses, if printed there, are cut off. Entered as silent, as in bars 44-52 and 58.
 # ? Bar 58, clarinets 1 and 2, beat 4: seven notes printed as a sextuplet whose last third is a triplet; the last three (each 1/9 of a beat) are entered as two 32nd triplets and a 16th triplet. The same in bar 94, violin 2, last three notes.
 # ? Bar 60, cellos: read in bass clef (in step with violins, violas and basses); bar 59 is in tenor clef.
 # ? Bar 77, clarinet 1, third triplet: printed B5 (sounds A flat), violin 2 has C6 in the same place.
 # Horns 3 and 4 in E flat, bars 77-80: printed in the old bass clef, an octave lower than they sound against the treble clef; entered as in the treble clef.
-# ? Bars 81-83: D flat is printed in the full score (81 oboe 1 and violin 1, 82 oboe 1, 83 violas); our piano part has D natural there: to compare with the vocal score again.
+# ? Bars 81-83: D flat is printed in the full score (81 oboe 1 and violin 1, 82 oboe 1, 83 violas); confirmed by the second reading; the vocal score prints no flat.
