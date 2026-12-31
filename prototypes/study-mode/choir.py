@@ -1,10 +1,11 @@
 """A stand-in choir for the Grail voices, plus piano -> mp3.   python3 choir.py outdir
 Made from nothing but sine waves shaped to the vowels of the words, one small group of simulated singers per line.
 It is a learning aid, not a recording of singers: consonants are only dips, so the words are not intelligible."""
-import sys, subprocess, numpy as np, voices as W, render_piano as RP
+import sys, json, subprocess, numpy as np, voices as W, render_piano as RP
 SR=44100
 FM={'e':(430,2250,3000),'@':(540,1600,2700),'I':(440,2100,2900),'a':(820,1250,2800),'u':(340,760,2600),'U':(450,950,2650),'i':(310,2500,3200),'E':(600,1950,2850),'o':(420,800,2600),'O':(570,950,2600),'y':(320,1700,2300)}
 VOW={'Oh,':'o','hei':'aI','li':'I','Won':'O','ne,':'@','wie':'i','hell':'E','grüsst':'y','uns':'U','heu':'OI','te':'@','der':'e','Herr!':'E','Neh':'e','neh':'e','met':'E','hin':'I','mei':'aI','nen':'@','Leib,':'aI','Leib':'aI','mein':'aI','mein\'':'aI','Blut':'u','Blut,':'u','um':'U','uns\'':'U','rer':'@','Lie':'i','be':'@','Wil':'I','len!':'@','auf':'aU','dass':'a','ihr':'i','ge':'@','denkt!':'E','Wein':'aI','und':'U','Brod':'o','des':'E','letz':'E','ten':'@','Mah':'a','les':'@','les,':'@','wan':'a',"delt'":'@','einst':'aI','Herr':'E','Gra':'a','durch':'U','Mit':'I',"leid's":'aI','bes':'@','macht,':'a','in':'I','das':'a','er':'e','ver':'E','goss,':'O','den':'e','dar':'a',"bracht'.":'a'}
+VOW.update(json.load(open(W.HERE+'/score/voices/vowels.json')))
 def track(name,ln,seed,down,singers):
     a,z=next((a,z) for n,a,z in W.pas if n==name); rnd=np.random.default_rng(seed); N=int((W.secs(z+1)-W.secs(a)+3)*SR)
     T=lambda b,q:W.secs(b,q)-W.secs(a)
@@ -46,6 +47,12 @@ def track(name,ln,seed,down,singers):
         br=rnd.normal(0,1,N); B=np.fft.rfft(br); q=np.fft.rfftfreq(N,1/SR); br=np.fft.irfft(B*np.exp(-((q-2600)/1500)**2),N); y+=br*np.interp(t,tk,amp)*.012*np.abs(y).max()
         out+=y
     return out/np.sqrt((out**2).mean())
+def cached(*job):   # a line that has not changed is not sung again
+    import hashlib, os
+    name,ln,*_=job; a,z=next((a,z) for n,a,z in W.pas if n==name)
+    k=hashlib.md5(repr((job,W.V[ln],W.DYN[name],[W.bpm(b) for b in range(a,z+2)],[VOW.get(n['syl'].rstrip('-')) for n in W.V[ln]],open(__file__).read().split('def cached')[0])).encode()).hexdigest(); f=f'/tmp/choir-cache/{k}.npy'
+    if os.path.exists(f): return np.load(f)
+    y=track(*job); os.makedirs('/tmp/choir-cache',exist_ok=True); np.save(f,y); return y
 def hall(y,t60,wet,pre=.04,dark=2600):
     g=np.random.default_rng(7); L=int(t60*1.1*SR); tt=np.arange(L)/SR; ir=g.normal(size=(L,2))*np.exp(-6.9*tt/t60)[:,None]; ir[:int(pre*SR)]=0
     q=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(q/dark)**2)[:,None],L,axis=0); ir/=np.sqrt((ir**2).sum(0)); M=len(y)+L
@@ -58,11 +65,11 @@ if __name__=='__main__':
     import mido, multiprocessing as mp
     out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int((W.secs(z+1)-W.secs(a)+3)*SR); v=np.zeros((N,2)); jobs=[]
     for name,ls in W.LINES.items():
-        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln=='tit' else name=='first' and k==1,1 if ln=='tit' else 7))   # Titurel is one voice
-    pool=mp.Pool(); tr=pool.starmap_async(track,jobs)
+        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln in('tit','rit1B','rit2B') else ln in('ten1','rit1T','rit2T'),1 if ln=='tit' else 7))   # Titurel is one voice
+    pool=mp.Pool(); tr=pool.starmap_async(cached,jobs)
     mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); pp=pool.apply_async(RP.render,('/tmp/pianoonly.mid',)); tr=tr.get()
     for (name,ln,k,_,_),y in zip(jobs,tr):
-        s=int((W.secs(next(p[1] for p in W.pas if p[0]==name))-W.secs(a))*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.5,.5) if ln in('tit','boyU') else (.75,.45) if k==1 else (.45,.75))
+        s=int((W.secs(next(p[1] for p in W.pas if p[0]==name))-W.secs(a))*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*np.array((.5,.5) if ln in('tit','boyU','youth') else (.75,.45) if ln in('alto','boyS','rit1T','rit1B') else (.45,.75))*(.62 if name=='knights' else 1)
     v=hall(v,4.2,.62)
     p=pp.get()
     n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); q=int(20*SR); v/=np.sqrt((v[:q]**2).mean()); p/=np.sqrt((p[:q]**2).mean())

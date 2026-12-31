@@ -1,7 +1,7 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-85 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-88 (archive.org/details/parsifaleinbhn00wage), read from the page image",
   "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
   "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
   "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
@@ -233,6 +233,207 @@
     "herr-des-grales",
     "darbracht"
    ]
+  },
+  {
+   "passage": "blood",
+   "singers": "Youths, altos strengthened by some high tenors, from the middle height of the dome (Jünglinge, aus der mittleren Höhe der Kuppel)",
+   "german": "Blut und Leib der heil'gen Gabe wandelt heut' zu eurer Labe sel'ger Tröstung Liebesgeist in den Wein, der euch nun floss, in das Brod, das heut' ihr speis't.",
+   "english": "Today, for your refreshment, the loving spirit of blessed consolation changes the blood and body of the holy gift into the wine that has now flowed for you, into the bread that you eat today.",
+   "words": [
+    [
+     "Blut und Leib",
+     "blood and body (what is changed, though it comes first)"
+    ],
+    [
+     "der heil'gen Gabe",
+     "of the holy gift, the sacred offering"
+    ],
+    [
+     "wandelt",
+     "changes, transforms (present)"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "zu eurer Labe",
+     "for your refreshment, to strengthen and comfort you"
+    ],
+    [
+     "sel'ger Tröstung",
+     "of blessed consolation"
+    ],
+    [
+     "Liebesgeist",
+     "spirit of love (this is who does the changing)"
+    ],
+    [
+     "in den Wein",
+     "into the wine"
+    ],
+    [
+     "der euch nun floss",
+     "that has now flowed, been poured, for you"
+    ],
+    [
+     "in das Brod",
+     "into the bread"
+    ],
+    [
+     "das heut' ihr speis't",
+     "that you eat today"
+    ]
+   ],
+   "older": {
+    "corder": "Blood and Body which he offered Changed to food for you are proffered By the Saviour ye revere In the Wine which now ye pour And the Bread ye eat of here.",
+    "forman": "Blood and flesh, which then he spent, are turned, that strength to you be sent, by comfort-spell and saviour-sway, into wine, that fills your cup, into bread you eat to-day.",
+    "glyn": "Blood and body, gift and … changed now for your refreshing, He, the … poured out for you, to that bread … strength … you. (gaps: the scan's machine text cannot be read there)"
+   },
+   "notes": [
+    "other-way",
+    "liebesgeist",
+    "labe",
+    "blood-poem"
+   ]
+  },
+  {
+   "passage": "knights",
+   "singers": "Knights, first half, tenors and basses in unison (Die Ritter, erste Hälfte)",
+   "lines": {
+    "rit1T": null,
+    "rit1B": null
+   },
+   "german": "Nehmet vom Brod, wandelt es kühn in Leibes Kraft und Stärke, treu bis zum Tod, fest jedem Müh'n zu wirken des Heiland's Werke!",
+   "english": "Take of the bread, boldly change it into the body's power and strength, faithful unto death, steadfast in every toil, to do the Saviour's works!",
+   "words": [
+    [
+     "Nehmet",
+     "take (said to several people)"
+    ],
+    [
+     "vom Brod",
+     "of the bread, some of the bread"
+    ],
+    [
+     "wandelt",
+     "change, transform (a command here)"
+    ],
+    [
+     "es",
+     "it"
+    ],
+    [
+     "kühn",
+     "boldly"
+    ],
+    [
+     "in Leibes Kraft und Stärke",
+     "into the body's power and strength"
+    ],
+    [
+     "treu",
+     "faithful, loyal"
+    ],
+    [
+     "bis zum Tod",
+     "until death"
+    ],
+    [
+     "fest",
+     "firm, steadfast"
+    ],
+    [
+     "jedem Müh'n",
+     "to every toil, in the face of every toil (an unusual form, see the note)"
+    ],
+    [
+     "zu wirken",
+     "to do, to bring about"
+    ],
+    [
+     "des Heiland's Werke",
+     "the Saviour's works"
+    ]
+   ],
+   "older": {
+    "corder": "Take of this Bread, Change it again, Your pow'rs of body firing; Living and dead Strive amain To work out the Lord's desiring.",
+    "forman": "Eat of the bread, turn it with speed to body's strength and fitness; of death without dread, of toils without heed, that by works for the Lord you may witness.",
+    "glyn": "Take ye the bread, change it beside into body's strength and power, true to your Head, steadfast abide to work till the dying hour."
+   },
+   "notes": [
+    "wandelt-command",
+    "jedem-muehn",
+    "heiland"
+   ]
+  },
+  {
+   "passage": "knights",
+   "singers": "Knights, second half, tenors and basses in unison; the first half joins in (Die Ritter, zweite Hälfte)",
+   "lines": {
+    "rit2T": null,
+    "rit2B": null,
+    "rit1T": "Brudergetreu zu kämpfen mit seligem Muthe!",
+    "rit1B": "Froh im Verein, zu kämpfen mit seligem Muthe!"
+   },
+   "german": "Nehmet vom Wein, wandelt ihn neu zu Lebens feurigem Blute, froh im Verein, Brudergetreu zu kämpfen mit seligem Muthe!",
+   "english": "Take of the wine, change it anew into life's fiery blood, glad in fellowship, true as brothers, to fight with blessed courage!",
+   "words": [
+    [
+     "Nehmet",
+     "take (said to several people)"
+    ],
+    [
+     "vom Wein",
+     "of the wine, some of the wine"
+    ],
+    [
+     "wandelt",
+     "change, transform (a command here)"
+    ],
+    [
+     "ihn",
+     "it (the wine)"
+    ],
+    [
+     "neu",
+     "anew, afresh"
+    ],
+    [
+     "zu Lebens feurigem Blute",
+     "into life's fiery blood"
+    ],
+    [
+     "froh",
+     "glad, joyful"
+    ],
+    [
+     "im Verein",
+     "together, in fellowship"
+    ],
+    [
+     "Brudergetreu",
+     "true as a brother, loyal to one's brothers"
+    ],
+    [
+     "zu kämpfen",
+     "to fight"
+    ],
+    [
+     "mit seligem Muthe",
+     "with blessed courage (Muth: courage, and in older German also spirit, frame of mind)"
+    ]
+   ],
+   "older": {
+    "corder": "Take of this Wine, Change it anew To life's impetuous torrent; Gladly combine, Brothers true, To fight as duty shall warrant.",
+    "forman": "Drink of the wine, change it anew to blood that will fill you like fire; with gladness for sign, to brotherhood true, that in fight you may turn not or tire.",
+    "glyn": "Take ye the wine, change it anew to life-blood's fiery pulsation, … one is the sign, brotherly true, to fight for the holy salvation! (one word unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "selig-muth",
+    "wein-poem",
+    "bass-skip"
+   ]
   }
  ],
  "notes": {
@@ -287,6 +488,46 @@
   "darbracht": {
    "flag": "older versions add",
    "text": "den dar er bracht' only says that he offered his body. Corder makes it \"crucified\", Glyn has him break it, and Forman adds \"for our gain\"."
+  },
+  "other-way": {
+   "flag": "easy to get wrong",
+   "text": "The boys sang that bread and wine were once changed into body and blood. The youths sing the reverse: today blood and body are changed into wine and bread. This is what the words say, not a slip of ours: it reverses the direction of the church's Communion. Corder and Forman both keep the direction."
+  },
+  "liebesgeist": {
+   "flag": "easy to get wrong",
+   "text": "The one who does the changing comes last and is easy to miss: sel'ger Tröstung Liebesgeist, \"the loving spirit of blessed consolation\". It could also be heard as \"the spirit of love that is blessed consolation\"."
+  },
+  "labe": {
+   "flag": "loaded word",
+   "text": "Labe is an old, poetic word for what refreshes and revives: food and drink, and comfort with them. Plain \"food\" would be too little."
+  },
+  "blood-poem": {
+   "flag": "sung text differs",
+   "text": "The printed poem of 1877 has der Opfergabe, \"of the sacrificial gift\", and der Erlöser, den ihr preis't, \"the Redeemer whom you praise\", where the score has heil'gen Gabe and sel'ger Tröstung Liebesgeist. In the score the Redeemer is no longer named. Corder's \"Saviour ye revere\" follows the poem; Forman's \"comfort-spell\" follows the score."
+  },
+  "wandelt-command": {
+   "flag": "easy to get wrong",
+   "text": "wandelt was \"changes\" a moment ago. Here it is a command to the knights: \"change it!\" They are to turn the bread into strength for deeds. Corder's \"again\" and Forman's \"with speed\" are not what kühn, \"boldly\", means."
+  },
+  "jedem-muehn": {
+   "flag": "disputed",
+   "text": "fest jedem Müh'n is hard to parse: \"firm to every toil\". The printed poem has the plainer fest in Müh'n, \"steadfast in toils\". Our line leans on that. A German scholar should decide."
+  },
+  "heiland": {
+   "flag": "a choice",
+   "text": "Heiland is the Saviour, literally the one who heals. Corder and Forman write \"the Lord\", which loses the healing, a main thread of the story."
+  },
+  "selig-muth": {
+   "flag": "loaded word",
+   "text": "selig means blessed and also blissfully happy, and the choirs take the word up at once in Selig im Glauben. Corder's \"as duty shall warrant\" and Glyn's \"holy salvation\" are not in the German."
+  },
+  "wein-poem": {
+   "flag": "sung text differs",
+   "text": "The printed poem has brüdertreu; the score has the longer Brudergetreu, with a capital, in all four voices."
+  },
+  "bass-skip": {
+   "flag": "who sings what",
+   "text": "When the first half of the knights joins in, its basses sing \"Froh im Verein\" and its tenors \"Brudergetreu\", so neither sings the whole line. From zu kämpfen all sing together."
   }
  },
  "stage": [
@@ -320,5 +561,17 @@
    "german": "Die 4 Knaben, nachdem sie den Schrein verschlossen, nehmen nun die zwei Weinkrüge, sowie die zwei Brodkörbe, welche Amfortas zuvor durch das Schwenken des Grals-Kelches über sie gesegnet hatte, von dem Altartische, vertheilen das Brod an die Ritter und füllen die vor ihnen stehenden Becher mit Wein. Die Ritter lassen sich zum Mahle nieder, so auch Gurnemanz, welcher einen Platz neben sich leer hält und Parsifal durch ein Zeichen zur Theilnehmung am Mahle einlädt: Parsifal bleibt aber, starr und stumm, wie gänzlich entrückt, zur Seite stehen.",
    "english": "The four boys, having locked the shrine, now take from the altar table the two wine jugs and the two bread baskets, which Amfortas had blessed by moving the Grail cup over them; they share out the bread to the knights and fill the cups in front of them with wine. The knights sit down to the meal, and so does Gurnemanz, who keeps a place empty beside him and invites Parsifal with a sign to take part; but Parsifal stays standing to one side, stiff and silent, as if wholly carried away."
   }
- ]
+ ],
+ "second_reading": {
+  "bars": [
+   73,
+   87,
+   95,
+   97,
+   107,
+   111
+  ],
+  "differences": [],
+  "how": "six of bars 71-123 drawn at random and read again from the PDF by the same reader, who already knew the passage; not an independent reading"
+ }
 }

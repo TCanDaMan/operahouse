@@ -12,12 +12,17 @@ def music(n,h):   # verovio drops a clef change at the very start of a bar on a 
     v=verovio.toolkit(); v.setOptions(dict(pageWidth=2700,pageHeight=h,scale=40,adjustPageHeight=True,footer='none',header='none',pageMarginTop=30,breaks='auto',svgViewBox=True)); v.loadData(etree.tostring(t).decode())
     return [v.renderToSVG(i+1) for i in range(v.getPageCount())]
 def section(title,sub,svg,rest=''): return f'<section><h1>{title}</h1><p class=w>{sub}</p>{svg}{rest}</section>'
-AT=dict(light=(26,35),titurel=(0,0),fade=(36,53),bread=(54,70))
+AT=dict(light=(26,35),titurel=(0,0),fade=(36,53),bread=(54,70),blood=(71,87),knights=(88,123))
 def stage(n): lo,hi=AT.get(n,(0,0)); return ''.join(f'<p class=dir><b>Bar {x["bar"]}.</b> <i>{e(x["german"])}</i><br>{e(x["english"])}</p>' for x in d['stage'] if lo<=x['bar']<=hi)
 st={s['passage']:s for s in d['statements']}; big={}
-for n,title,sub in(('first','“Nehmet hin”, first statement',''),('link','Between the statements, bars 7 to 19','Orchestra alone'),('second','“Nehmet hin”, second statement',''),('light','The light falls on the cup, bars 26 to 35','Orchestra alone'),('titurel','Titurel, bars 36 to 40',''),('fade','The light fades, bars 41 to 53','Orchestra alone'),('bread','“Wein und Brod”, bars 54 to 70','')):
-    if n in st:
-        s=st[n]; pg=music(n,3000 if n!='bread' else 2000); assert len(pg)==1 or n=='bread',(n,len(pg)); dirs=stage(n)
+for n,title,sub in(('first','“Nehmet hin”, first statement',''),('link','Between the statements, bars 7 to 19','Orchestra alone'),('second','“Nehmet hin”, second statement',''),('light','The light falls on the cup, bars 26 to 35','Orchestra alone'),('titurel','Titurel, bars 36 to 40',''),('fade','The light fades, bars 41 to 53','Orchestra alone'),('bread','“Wein und Brod”, bars 54 to 70',''),('blood','“Blut und Leib”, bars 71 to 87','Youths, from the middle height of the dome'),('knights','“Nehmet vom Brod”, bars 88 to 123','Knights, both halves')):
+    if n in('blood','knights'):   # the words get pages of their own
+        for i,p in enumerate(music(n,1900)): body+=section(title+(' (continued)' if i else ''),(sub or e(st[n]['singers']))+'.',p)
+        for i,s in enumerate(x for x in d['statements'] if x['passage']==n):
+            w=''.join(f'<span><b>{e(a)}</b><i>{e(b)}</i></span>' for a,b in s['words']); nt=''.join(f'<li><b>{d["notes"][k]["flag"].capitalize()}.</b> {e(d["notes"][k]["text"])}</li>' for k in s['notes'])
+            body+=section(title+(': the words' if n=='blood' else ': the wine' if i else ': the bread'),e(s['singers'])+'.','',f'<p class=g>{e(s["german"])}</p><p class=e>{e(s["english"])} <small>a guide to the meaning, draft</small></p><div class=ws>{w}</div><ul>{nt}</ul>')
+    elif n in st:
+        s=st[n]; pg=music(n,3000 if n not in('bread','blood') else 2000); assert len(pg)==1 or n in('bread','blood'),(n,len(pg)); dirs=stage(n)
         for p in pg[:-1]: body+=section(title,e(s['singers'])+'.',dirs+p); dirs=''; title+=' (continued)'
         w=''.join(f'<span><b>{e(a)}</b><i>{e(b)}</i></span>' for a,b in s['words'])
         nt=''.join(f'<li><b>{d["notes"][k]["flag"].capitalize()}.</b> {e(d["notes"][k]["text"])}</li>' for k in s['notes'] if n!='second' or k=='mein-genitive')

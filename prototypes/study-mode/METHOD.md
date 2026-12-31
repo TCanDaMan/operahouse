@@ -108,7 +108,7 @@ Bar counts are ROUGH, from a program that counts bar lines on the scan. On 5 pag
 | act1-p040 | 40-55 | 279 | the swan, Parsifal questioned, Kundry's news |
 | act1-p056 | 56-67 | 155 | walk to the Grail castle; knights, youths and boys enter (choirs) |
 | act1-p068 | 68-78 | 170 | Titurel's demand, Amfortas's lament; ends on p. 78 before "Sehr langsam" |
-| act1-grail | 78-93 | about 190 | the Grail scene: "Add singers" thread, done to bar 70 (p. 85), working on |
+| act1-grail | 78-93 | about 190 | the Grail scene: "Add singers" thread, done to bar 123 (p. 88), working on |
 | act2-p094 | 94-116 | 387 | Klingsor and Kundry |
 | act2-p117 | 117-132 | 91 | Flowermaidens 1, up to 12 voices: the hardest reading |
 | act2-p133 | 133-146 | 111 | Flowermaidens 2 |
