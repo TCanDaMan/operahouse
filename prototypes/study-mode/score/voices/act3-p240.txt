@@ -480,7 +480,7 @@ U1 96 | 0+3:G3,Bb3,C#4,F4 3+1:Bb3,C#4,Bb4
 S1 96 | 3+1:G3
 T1 96 | 0+2:~E1,E2 2+2:F1,F2
 V amf 97 | 0+1:r 1+1:Bb3=Weh' 2+.5:Bb3=~ 2.5+.5:r 3+.5:Bb3=ü- 3.5+.5:Bb3=ber
-U1 97 | 0+3:F4 3+1:F4
+U1 97 | 0+3:E4 3+1:F4
 D1 97 | 0+2:F#3,Bb3,C#4 2+2:F3,^Bb3,^C#4
 T1 97 | 0+2:F#1,F#2 2+2:G1,G2
 S 245 3 98 102
@@ -511,6 +511,7 @@ U1 103 | 0+.5:r .5+1:F3,G3 1.5+.5:^F3,Ab3 2+.5:r 2.5+1:G3 3.5+.5:Ab3
 D1 103 | 0+2:r 2+1:r 3+.75:F3 3.75+.25:D3
 S1 103 | 0+2*16:F2,C3 2+2*16:D2&F2,B2
 U2 104 | 0+2:r 2+.5:r 2.5+1.5%:G#3&G#4,A3&A4,B3&B4,C#4&C#5,D4&D5,E4&E5,F4&F5,G4&G5,G#4&G#5,A4&A5,B4&B5,C#5&C#6
+# ? 104: the G at beat 3.5 has no natural sign in print although G sharp stands earlier in the bar; read as G natural. Compare with the full score.
 U1 104 | 0+.5:r .5+1:G3,G4 1.5+.5:G#3,G#4 2+.5:r 2.5+1:G3,D4,F4,G4 3.5+.5:A3,D4,F4,A4
 D1 104 | 0+.75:D4 .75+.25:E4 1+1.5:D4,F4 2.5+1.5:r
 # bar 104 S1 beat 2: printed as dotted quarters with "12", that is 12 notes in the time of 8

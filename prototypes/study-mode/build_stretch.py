@@ -12,7 +12,8 @@ HERE=os.path.dirname(os.path.abspath(__file__)); DIV=10080
 SHORT={'accent':'accent','^':'strong-accent','stacc':'staccato','wedge':'staccatissimo','tenuto':'tenuto'}
 LEV={'ppp':.08,'pp':.18,'p':.32,'mp':.42,'mf':.55,'f':.74,'ff':.92,'fff':1.}
 TITLES={'act1-p007':'Parsifal, Act I: the last bars of the prelude, as the curtain opens','act1-p008':'Parsifal, Act I: the opening, to the squires and Kundry','act1-p022':"Parsifal, Act I: Gurnemanz's story",'act1-p040':'Parsifal, Act I: the swan','act1-p056':'Parsifal, Act I: the walk to the Grail castle',
-  'act1-p068':"Parsifal, Act I: Titurel's demand and Amfortas's lament",'act1-p089':'Parsifal, Act I: the end of the Grail scene','act2-p163':"Parsifal, Act II: Kundry tells of Parsifal's mother",'act3-p229':'Parsifal, Act III: Good Friday'}
+  'act1-p068':"Parsifal, Act I: Titurel's demand and Amfortas's lament",'act1-p089':'Parsifal, Act I: the end of the Grail scene','act2-p163':"Parsifal, Act II: Kundry tells of Parsifal's mother",'act3-p229':'Parsifal, Act III: Good Friday',
+  'act3-p202':'Parsifal, Act III: prelude, Kundry found, Parsifal arrives','act3-p240':'Parsifal, Act III: the funeral procession'}
 
 class Piece:
     def __init__(s,name):
