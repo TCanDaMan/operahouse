@@ -139,3 +139,9 @@ This stretch brought two additions to the format. A bar of 9/8 is written `4.5` 
 Rehearsal numbers: 131 at bar 50; 132 at 70; 133 at 83; 134 at 100; 135 at 108; 136 at 132; 137 at 149; 138 at 164; 139 at 186; 140 at 204; 141 at 220; 142 at 239; 143 at 258; 144 at 277; 145 at 299; 146 at 321; 147 at 333; 148 at 349; 149 at 357; 150 at 369; 151 at 387; 152 at 418; 153 at bar 1 of act2-p117.
 
 The work folder's expand.py has its own shorthand: `n D` = dotted eighth and sixteenth, `[a3 b3/4]` = slashed notes written out as sixteenths, `{a3/2}` = unmeasured tremolo, and one line for several players with an octave shift (`va, vc-1@110 | ...`).
+
+## Pages of act2-p117 (vol. 2, image = bars)
+
+89 = 1-6; 90 = 7-11; sideways pairs (odd image = winds and upper strings, even image = singers with cellos and basses at the bottom): 91/92 = 12-16; 93/94 = 17-19; 95/96 = 20-22; 97/98 = 23-27; 99/100 = 28-32; 101/102 = 33-37; 103/104 = 38-42; 105/106 = 43-47; 107/108 = 48-52; 109/110 = 53-57; 111/112 = 58-62; upright again, two systems a page from 114: 113 = 63-66; 114 = 67-74; 115 = 75-82; 116 = 83-86; 117 = 87-89; 118 = 90-92; sideways pair 119/120 = 93-95, then act2-p133 (here the violins and violas are at the top of the even image).
+
+Rehearsal numbers: 153 at bar 1; 154 at 21; 155 at 35; 156 at 59; 157 at 73; 158 at bar 2 of act2-p133.
