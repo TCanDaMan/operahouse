@@ -1909,8 +1909,8 @@ V c2ab 81 | 0+3:r
 V c2b 81 | 0+3:r
 V c2c 81 | 0+3:r
 V par 81 | 0+1/3:A3=nenn' 1/3+1/3:Bb3=ich 2/3+1/3:C4=euch 1+1:Db4=schön, 2+.5:Db4=~ 2.5+.5:r
-# ? bars 81-83: the D of the right hand (81 and 82, beat 3) and the D of the left hand (83) have no flat in the vocal score (looked at again, enlarged); the full score prints D flat there (81 oboe 1 and violin 1, 82 oboe 1, 83 violas), so the flats are probably missing in the vocal score. To be changed if the second reading of the orchestra confirms them.
-R1 81 | 0+1/3:Gb5 1/3+1/3:Eb5 2/3+1/3:Ab5 1+1:F5 2+1/3:~F5 7/3+1/3:D5 8/3+1/3:Gb5
+# bars 81-83: the vocal score prints no flat before the D of the right hand (81 and 82, beat 3) and of the left hand (83). FULL SCORE: a flat is printed in all three (81 oboe 1 and violin 1, 82 oboe 1, 83 violas; two readers), so entered as D flat.
+R1 81 | 0+1/3:Gb5 1/3+1/3:Eb5 2/3+1/3:Ab5 1+1:F5 2+1/3:~F5 7/3+1/3:Db5 8/3+1/3:Gb5
 I1 81 | 0+1:Gb4 1+1:Ab4 2+2/3:Gb4 8/3+1/3:Eb4
 L1 81 | 0+1/3:A3 1/3+1/3:Bb3 2/3+1/3:C4 1+1/3:Db4 4/3+1/3:C4 5/3+1/3:Bb3 2+2/3:Ab3 8/3+1/3:Bb3
 L2 81 | 0+2:Ab2 2+1:Ab3
@@ -1937,7 +1937,7 @@ V c2ab 82 | 0+3:r
 V c2b 82 | 0+3:r
 V c2c 82 | 0+3:r
 V par 82 | 0+1:r 1+1:Ab3=dünkt 2+.5:Ab3=euch 2.5+.5:Ab3=das
-R1 82 | 0+1.5:F5 1.5+.5:Eb5 2+.5:D5 2.5+.5:Eb5
+R1 82 | 0+1.5:F5 1.5+.5:Eb5 2+.5:Db5 2.5+.5:Eb5
 I1 82 | 0+1/3:Gb4 1/3+1/3:F4 2/3+1/3:Gb4 1+1/3:Bb4 4/3+2/3:Ab4 2+.5:~Ab4 2.5+.5:Gb4
 L1 82 | 0+2:C4 2+g:Bb3 2+g:C4 2+.75:Bb3 2.75+.25:C4
 L2 82 | 0+3:^Ab3
@@ -1962,7 +1962,7 @@ V c2b 83 | 0+3:r
 V c2c 83 | 0+3:r
 V par 83 | 0+1:F4=recht? 1+1:r 2+1:r
 R1 83 | 0+1:F5 1+1/3:~F5 4/3+1/3:Gb5 5/3+1/3:F5 2+1/3:E5 7/3+1/3:F5 8/3+1/3:E5
-L1 83 | 0+2:D4,F4 2+1:^D4,Gb4
+L1 83 | 0+2:Db4,F4 2+1:^Db4,Gb4
 L2 83 | 0+1:^Ab3 1+1:Ab3 2+1:A3
 M 84 0 U (immer p und zart.)
 M 84 0 R1 slur 84 2/3
