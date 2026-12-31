@@ -1267,8 +1267,8 @@
    },
    {
     "bar": 252,
-    "what": "half-note chord shortened to a quarter plus tied-on lower notes, because the run strikes its G sharp again on beat 3; same music",
-    "right": "first"
+    "what": "half-note chord on beat 2: its lower notes were entered as struck again on beat 3; they are held",
+    "right": "second"
    }
   ]
  }
