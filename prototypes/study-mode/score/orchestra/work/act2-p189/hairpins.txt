@@ -1,0 +1,83 @@
+# printed wedges, read from the study score
+> va | 2:2
+> hn4 | 2:1
+< cl1 | 4:3
+> cl1 bn1 bn2 bn3 | 5:1
+< bn1 bn2 hn4 | 4:1
+< cl1 bn1 bn2 bn3 vn1 vn2 va vc cb | 8:1
+> cl1 vn1 vn2 va vc cb | 9:1
+< vn1 vn2 va vc cb | 11:1 16:1
+> vn1 vn2 va vc cb | 12:1 17:1
+< vn2 va | 13:2 19:2 26:1
+> vn1 | 20:3
+> vn2 va vc cb | 20:1
+< vn1 vn2 va vc cb | 22:2
+< ob1 ob2 bn1 bn2 vn2 va vc cb | 28:1
+< cl1 cl2 | 28:3
+< vn1 | 28:2.5
+< eh vn2 vc cb | 32:3
+< ob1 bn1 bn2 bn3 vn2 va vc cb | 33:1
+> ob1 cl1 cl2 eh bn1 bn2 bn3 vn1 vn2 va vc cb | 33:3
+< vn1 | 33:2 34:4 35:4 36:4
+< ob1 cl1 cl2 eh hn1 hn2 bn3 vn2 va vc cb | 34:3 36:3
+> ob1 cl1 cl2 eh bn3 vn1 vn2 va vc cb | 35:1
+< ob1 eh hn1 hn2 bn3 vn2 va vc cb | 35:3
+> ob1 cl1 cl2 eh hn1 hn2 bn3 vn2 va vc cb | 36:1
+> vn1 | 36:2
+< fl1 fl2 fl3 ob1 cl2 cl3 eh bn1 tb1 tb2 tb3 | 45:1
+> vc cb | 57:1
+> ob1 ob2 cl1 cl2 eh hn1 hn2 hn3 hn4 bn1 bn2 bn3 | 63:1
+< ob1 eh bn1 bn2 vn1 vn2 va vc | 69:1
+< cl1 | 69:2 76:1
+< vn1 vn2 va vc | 74:1
+< hn4 | 75:3
+< vn2 va | 79:1.5
+< vn2 va | 81:1.5
+< cb | 81:1
+< fl1 fl2 cl1 | 83:3.5
+< tp1 tp2 hn1 hn2 hn3 hn4 vn1 vn2 va vc cb | 95:3
+< ob1 ob2 cl1 cl2 cl3 eh bn1 bn2 | 108:2.5
+< vn1 vn2 va vc | 119:3 139:4 140:4 143:2 153:2
+< vn1 va vc | 150:2
+< vn2 | 150:2.5
+< ob2 ob3 eh vn2 va vc | 120:3
+< vn1 | 121:2 156:3
+< vn2 va | 121:3
+< vn1 vn2 va | 134:1
+< timp | 138:1
+< cl1 cl2 hn3 bn3 | 143:2
+> cl1 cl2 vn1 | 144:1
+< ob1 eh hn1 hn3 | 148:2
+< ob1 ob2 eh hn2 | 150:2
+> ob1 ob2 eh hn2 cl1 | 151:1
+< cl1 cl2 bn1 bn2 | 153:1
+> ob1 | 154:1
+< ob1 | 156:2
+< eh hn1 bn1 | 156:1
+< hn3 vn2 va vc cb | 156:3.5
+< vn1 vn2 va vc cb | 180:3 181:3 182:3 183:3
+< cl3 hn3 hn4 bn1 bn2 bn3 | 186:1 188:1 190:1
+> cl3 hn3 hn4 bn1 bn2 bn3 | 187:1 189:1 191:1
+< vn2 va vc cb | 186:1 188:1 190:1
+> vn2 va vc cb | 187:1 189:1 191:1
+< ob3 eh | 187:1 189:1
+> ob3 eh | 188:1 190:1
+< fl1 fl2 ob1 ob2 cl1 cl2 | 190:1
+> fl1 fl2 ob1 ob2 cl1 cl2 | 191:1
+< vn1 | 212:3
+> fl1 fl2 fl3 ob1 ob2 ob3 cl1 cl2 cl3 eh hn1 hn2 hn3 hn4 bn2 bn3 timp vn1 vn2 va vc cb | 213:1
+< tp2 tp3 tb1 tb2 | 213:1
+> tp2 tp3 tb1 tb2 | 215:1
+< fl1 fl2 fl3 | 217:1
+< cl1 eh tp1 tp2 tp3 tb1 | 218:1
+> fl1 fl2 fl3 cl1 eh tp1 tp2 tp3 tb1 | 219:1
+< thunder | 225:1
+< tp1 tb1 tb2 | 253:1
+< hn3 hn4 bn1 bn2 bn3 tb3 tu | 254:1
+< eh | 253:3
+< va vc | 252:3
+> va | 254:1
+> fl1 ob1 | 255:3
+> fl2 ob2 cl1 cl2 eh hn3 hn4 bn1 bn2 bn3 tp1 tb3 tu va vc | 255:1
+< timp | 259:1
+> timp | 259:3

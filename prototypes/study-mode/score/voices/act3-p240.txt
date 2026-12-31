@@ -58,7 +58,7 @@ U1 12 | 0+3:E3,G3,E4 3+1:F#3,A3,C4,D#4,F#4
 S1 12 | 0+4:r
 G1 12 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 # bar 13 beat 4: three notes under one beam, no "3" printed; entered as a triplet
-# ? bar 13 beat 4: D sharp as printed; the full score, one reader, has B there (horn 4). For the second reading of the orchestra.
+# FULL SCORE: bar 13 beat 4: horn 4 has E and no player has D sharp (two readers); the D sharp is printed here and stays.
 U1 13 | 0+3:G3,E4,G4 3+1%:G3&G4,F#3&F#4,E3&E4
 I1 13 | 3+1:C4,D#4
 S1 13 | 0+1:r 1+1:C3 2+1:G2 3+1:A2
@@ -376,8 +376,8 @@ S1 79 | 0+.5:G1,G2 .5+.5:Ab1,Ab2 1+.75:A1,A2 1.75+.25:Bb1,Bb2 2+.5:G1,G2 2.5+.5:
 V t1 80 | 0+3:E3=Ma- 3+.5:F3=le! 3.5+.5:r
 V b1 80 | 0+3:E3=Ma- 3+.5:F3=le! 3.5+.5:r
 U1 80 | 0+3:E4,Bb4,Db5,E5 3+1:F4,Bb4,Db5,F5
-# ? bar 80 S1, last note: B flat (no sign in print); the full score, one reader, has a printed natural (cellos, basses). For the second reading of the orchestra.
-S1 80 | 0+.5:G1,G2 .5+.5:Ab1,Ab2 1+.75:A1,A2 1.75+.25:Bb1,Bb2 2+.5:G1,G2 2.5+.5:Ab1,Ab2 3+.75:A1,A2 3.75+.25:Bb1,Bb2
+# FULL SCORE: bar 80 S1, last note: B natural, sign printed (cellos, basses, two readers); no sign in the vocal score.
+S1 80 | 0+.5:G1,G2 .5+.5:Ab1,Ab2 1+.75:A1,A2 1.75+.25:Bb1,Bb2 2+.5:G1,G2 2.5+.5:Ab1,Ab2 3+.75:A1,A2 3.75+.25:B1,B2
 S 244 2 81 85
 V t1 81 | 0+1.5:Bb3=will 1.5+.5:C4=des 2+.5:Eb4=Am- 2.5+1:Db4=tes 3.5+.5:C4=er
 V b1 81 | 0+1.5:Bb3=will 1.5+.5:C4=des 2+.5:Eb4=Am- 2.5+1:Db4=tes 3.5+.5:C4=er
@@ -514,9 +514,8 @@ U1 103 | 0+.5:r .5+1:F3,G3 1.5+.5:^F3,Ab3 2+.5:r 2.5+1:G3 3.5+.5:Ab3
 D1 103 | 0+2:r 2+1:r 3+.75:F3 3.75+.25:D3
 S1 103 | 0+2*16:F2,C3 2+2*16:D2&F2,B2
 U2 104 | 0+2:r 2+.5:r 2.5+1.5%:G#3&G#4,A3&A4,B3&B4,C#4&C#5,D4&D5,E4&E5,F4&F5,G4&G5,G#4&G#5,A4&A5,B4&B5,C#5&C#6
-# 104: the G at beat 3.5 has no natural sign in print although G sharp stands earlier in the bar; read as G natural. Compare with the full score. FULL SCORE p. 350: G natural, as entered
-# ? bar 104 U1 beat 3.5: no sign before the two Gs after the G sharps of beat 2; one reader of the full score saw G natural, a later one G sharp. For the second reading of the orchestra.
-U1 104 | 0+.5:r .5+1:G3,G4 1.5+.5:G#3,G#4 2+.5:r 2.5+1:G3,D4,F4,G4 3.5+.5:A3,D4,F4,A4
+# FULL SCORE: bar 104 U1 beat 3.5: G sharp, sign printed (oboes, English horn, trumpet, trombone, two readers); here the sharps of beat 2.5 simply hold through the bar.
+U1 104 | 0+.5:r .5+1:G3,G4 1.5+.5:G#3,G#4 2+.5:r 2.5+1:G#3,D4,F4,G#4 3.5+.5:A3,D4,F4,A4
 D1 104 | 0+.75:D4 .75+.25:E4 1+1.5:D4,F4 2.5+1.5:r
 # bar 104 S1 beat 2: printed as dotted quarters with "12", that is 12 notes in the time of 8
 S1 104 | 0+1*8:B1&F2,B2 1+1*12:B1&D2,B2 2+1*8:A1&D2&F2,A2 3+1*8:F1&D2,F2
