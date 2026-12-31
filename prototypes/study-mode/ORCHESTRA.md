@@ -69,13 +69,15 @@ Marks look like `slur cl1 | 165:1-166:2 176:3-177:3.75` (bar:beat to bar:beat, b
 
 ## What is known about accuracy and pace
 - act3-p229: 7,460 notes, 998 slurs. Its own reader looked again at 11 bars drawn at random: 2 were wrong (183, clarinets; 218, violas) and are corrected.
-  The rest has **not** been read a second time, so expect more mistakes of that kind.
+- **Second reading by another thread, complete**: all 270 bars, every player's notes, lengths, accidentals and ties against the print. 2 bars were wrong, both viola
+  (about 13 minutes for the reading; 154, G sharp typed as G flat; 172, B typed as A in the last chord). Corrected. Slurs and words were only glanced at, so they have no error rate.
+- Not in the data: a tie on one note only of a repeated chord (violin 2, bars 167 to 169). The format ties whole chords.
 - That reader first passed bar 183 as correct. A check by the same reader is worth little.
 - Pace: about 45 to 50 minutes for 51 pages and 270 bars, with slurs, words and checks. One heavy page of Act I (6 bars, 31 players, 512 notes; sideways) took about 2 minutes for the notes alone.
 - The heaviest pages, the harp and long divided string passages are not timed properly yet.
 
 ## Pages of act3-p229 (vol. 3, image = bars)
-99-118 = 1-112; 119 = 113-115; 120 = 116-125; 121 = 126-134; 122 = 135-138; 123 = 139-142; 124 = 143-148; 125 = 149-157; 126 = 158-161; 127 = 162-165;
+99-118 = 1-112 (105-108 are sideways); 119 = 113-115; 120 = 116-125; 121 = 126-134; 122 = 135-138; 123 = 139-142; 124 = 143-148; 125 = 149-157; 126 = 158-161; 127 = 162-165;
 128 = 166-169; 129 = 170-175; 130 = 176-178; 131 = 179-182; 132 = 183-186; 133 and 134, sideways = 187-193; 135 and 136, sideways = 194-202; 137 = 203-208;
 138 = 209-222; 139 = 223-233; 140 = 234-240; 141 = 241-244; 142 = 245-247; 143 = 248-253; 144 = 254-257; 145 = 258-261; 146 = 262-265; 147 = 266-268;
 148 = 269-270, then act3-p240. Rehearsal numbers: 259 at bar 116, 260 at 133, 261 at 147, 262 at 158, 263 at 180, 264 at 194, 265 at 212, 266 at 230, 267 at 242, 268 at 254.
