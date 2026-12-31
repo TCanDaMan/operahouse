@@ -1,0 +1,2063 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 147-162 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "second_reading": {
+  "by": "not done yet: needs another thread",
+  "bars": [],
+  "differences": []
+ },
+ "statements": [
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Komm'! holder Knabe!",
+   "english": "Come! lovely boy!",
+   "words": [
+    [
+     "Komm'",
+     "come"
+    ],
+    [
+     "holder",
+     "lovely, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden, soprano",
+   "german": "An deinen Busen nimm mich!",
+   "english": "Take me to your breast!",
+   "words": [
+    [
+     "An deinen Busen",
+     "to your breast"
+    ],
+    [
+     "nimm mich",
+     "take me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Lass' mich dir erblühen!",
+   "english": "Let me bloom for you!",
+   "words": [
+    [
+     "Lass' mich",
+     "let me"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "erblühen",
+     "come into bloom"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erbluehen"
+   ]
+  },
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "die Stirn lass' mich dir kühlen.",
+   "english": "let me cool your brow.",
+   "words": [
+    [
+     "die Stirn",
+     "the brow"
+    ],
+    [
+     "lass' mich",
+     "let me"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "kühlen",
+     "cool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "lass-dir"
+   ]
+  },
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden, soprano",
+   "german": "Lass' mich die Wange dir fühlen!",
+   "english": "Let me feel your cheek!",
+   "words": [
+    [
+     "Lass' mich",
+     "let me"
+    ],
+    [
+     "die Wange",
+     "the cheek"
+    ],
+    [
+     "dir",
+     "(of) you"
+    ],
+    [
+     "fühlen",
+     "feel"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "lass-dir"
+   ]
+  },
+  {
+   "passage": "The maidens offer themselves",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden, soprano",
+   "german": "Den Mund lass' mich dir küssen!",
+   "english": "Let me kiss your mouth!",
+   "words": [
+    [
+     "Den Mund",
+     "the mouth"
+    ],
+    [
+     "lass' mich",
+     "let me"
+    ],
+    [
+     "dir",
+     "(of) you"
+    ],
+    [
+     "küssen",
+     "kiss"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "lass-dir"
+   ]
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "Nein! Ich! Die Schönste bin ich.",
+   "english": "No! I! I am the most beautiful.",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "Die Schönste",
+     "the most beautiful"
+    ],
+    [
+     "bin ich",
+     "am I"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden, soprano",
+   "german": "Nein! Ich bin die Schönste.",
+   "english": "No! I am the most beautiful.",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Ich bin",
+     "I am"
+    ],
+    [
+     "die Schönste",
+     "the most beautiful"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1a",
+    "g1c",
+    "g2b"
+   ],
+   "singers": "First group, 1st maiden, soprano; First group, 3rd maiden, soprano; Second group, 2nd maiden, soprano",
+   "german": "Ich bin schöner!",
+   "english": "I am more beautiful!",
+   "words": [
+    [
+     "Ich bin",
+     "I am"
+    ],
+    [
+     "schöner",
+     "more beautiful"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden, soprano",
+   "german": "Nein! Ich dufte süsser.",
+   "english": "No! I smell sweeter.",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Ich dufte",
+     "I give off scent"
+    ],
+    [
+     "süsser",
+     "more sweetly"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1a",
+    "g1b"
+   ],
+   "singers": "First group, 1st maiden, soprano; First group, 2nd maiden, soprano",
+   "german": "Nein! Ich!",
+   "english": "No! I!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Ich",
+     "I"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1c",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group, 3rd maiden, soprano; Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Ich!",
+   "english": "I!",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Ich! Ja, ich!",
+   "english": "I! Yes, I!",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "ich",
+     "I"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "Ihr wild holdes Blumengedränge, soll ich mit euch spielen, entlass't mich der Enge!",
+   "english": "You wildly lovely crush of flowers, if I am to play with you, release me from this tight press!",
+   "words": [
+    [
+     "Ihr",
+     "you"
+    ],
+    [
+     "wild holdes",
+     "wildly lovely"
+    ],
+    [
+     "Blumengedränge",
+     "crowd, crush of flowers"
+    ],
+    [
+     "soll ich",
+     "if I am to"
+    ],
+    [
+     "mit euch spielen",
+     "play with you"
+    ],
+    [
+     "entlass't mich",
+     "release me"
+    ],
+    [
+     "der Enge",
+     "from the narrow space"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wild-hold",
+    "hold",
+    "gedraenge"
+   ]
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden, soprano",
+   "german": "Was zankest du?",
+   "english": "Why are you squabbling?",
+   "words": [
+    [
+     "Was",
+     "why, what for"
+    ],
+    [
+     "zankest du",
+     "do you squabble"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zanken"
+   ]
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "Weil ihr euch streitet.",
+   "english": "Because you are quarrelling.",
+   "words": [
+    [
+     "Weil",
+     "because"
+    ],
+    [
+     "ihr euch streitet",
+     "you quarrel with each other"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1a",
+    "g2b"
+   ],
+   "singers": "First group, 1st maiden, soprano; Second group, 2nd maiden, soprano",
+   "german": "Wir streiten nur um dich.",
+   "english": "We are only quarrelling over you.",
+   "words": [
+    [
+     "Wir streiten",
+     "we quarrel, we fight"
+    ],
+    [
+     "nur um dich",
+     "only over you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zanken"
+   ]
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "Das meidet!",
+   "english": "Avoid that!",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "meidet",
+     "avoid (said to several)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden, soprano",
+   "german": "Du lass' von ihm: sieh', er will mich!",
+   "english": "You, let go of him: see, he wants me!",
+   "words": [
+    [
+     "Du",
+     "you"
+    ],
+    [
+     "lass' von ihm",
+     "leave him alone"
+    ],
+    [
+     "sieh'",
+     "see"
+    ],
+    [
+     "er will mich",
+     "he wants me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g1c"
+   ],
+   "singers": "First group, 3rd maiden, soprano",
+   "german": "Mich lieber!",
+   "english": "Rather me!",
+   "words": [
+    [
+     "Mich",
+     "me"
+    ],
+    [
+     "lieber",
+     "rather"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g2c"
+   ],
+   "singers": "Second group, 3rd maiden, soprano",
+   "german": "Nein, mich!",
+   "english": "No, me!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "mich",
+     "me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They quarrel over Parsifal",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden, soprano",
+   "german": "Nein, lieber will er mich!",
+   "english": "No, he would rather have me!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "lieber",
+     "rather"
+    ],
+    [
+     "will er mich",
+     "he wants me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden, soprano",
+   "german": "Du wehrest mich von dir?",
+   "english": "You fend me off from you?",
+   "words": [
+    [
+     "Du wehrest mich",
+     "you fend me off"
+    ],
+    [
+     "von dir",
+     "from you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wehren"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "Du scheuchest mich fort?",
+   "english": "You shoo me away?",
+   "words": [
+    [
+     "Du scheuchest mich fort",
+     "you scare me away"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden, soprano; First group, 3rd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Du wehrest mir?",
+   "english": "You refuse me?",
+   "words": [
+    [
+     "Du wehrest mir",
+     "you keep me off, refuse me"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wehren"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1c"
+   ],
+   "singers": "First choir, 3rd sopranos",
+   "german": "Wie bist du feige vor Frauen?",
+   "english": "How cowardly are you before women?",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "bist du",
+     "are you"
+    ],
+    [
+     "feige",
+     "cowardly"
+    ],
+    [
+     "vor Frauen",
+     "in front of women"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos",
+   "german": "Bist du feige vor Frauen?",
+   "english": "Are you a coward before women?",
+   "words": [
+    [
+     "Bist du",
+     "are you"
+    ],
+    [
+     "feige",
+     "cowardly"
+    ],
+    [
+     "vor Frauen",
+     "in front of women"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second group, 1st maiden, soprano; Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Mag'st dich nicht getrauen?",
+   "english": "Do you not care to dare?",
+   "words": [
+    [
+     "Mag'st",
+     "do you like, are you willing"
+    ],
+    [
+     "dich nicht getrauen",
+     "not to dare"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "getrauen"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1a",
+    "g2a"
+   ],
+   "singers": "First group, 1st maiden, soprano; Second group, 1st maiden, soprano",
+   "german": "Wie schlimm bist du Zager und Kalter!",
+   "english": "How wicked you are, you timid, cold one!",
+   "words": [
+    [
+     "Wie schlimm",
+     "how bad, how naughty"
+    ],
+    [
+     "bist du",
+     "are you"
+    ],
+    [
+     "Zager",
+     "timid one"
+    ],
+    [
+     "und Kalter",
+     "and cold one"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schlimm",
+    "zager"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Wie schlimm!",
+   "english": "How wicked!",
+   "words": [
+    [
+     "Wie schlimm",
+     "how bad, how naughty"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schlimm"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "So zag? und kalt!",
+   "english": "So timid? and cold!",
+   "words": [
+    [
+     "So zag",
+     "so timid"
+    ],
+    [
+     "und kalt",
+     "and cold"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zager"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "Die Blumen läss'st du umbuhlen den Falter?",
+   "english": "Do you let the flowers woo the butterfly?",
+   "words": [
+    [
+     "Die Blumen",
+     "the flowers (they do the wooing)"
+    ],
+    [
+     "läss'st du",
+     "do you let"
+    ],
+    [
+     "umbuhlen",
+     "court, woo"
+    ],
+    [
+     "den Falter",
+     "the butterfly (it is wooed)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "umbuhlen"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "So zag und kalt!",
+   "english": "So timid and cold!",
+   "words": [
+    [
+     "So zag",
+     "so timid"
+    ],
+    [
+     "und kalt",
+     "and cold"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zager"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1b",
+    "g1c"
+   ],
+   "singers": "First group, 2nd maiden, soprano; First group, 3rd maiden, soprano",
+   "german": "Wie ist er zag!",
+   "english": "How timid he is!",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "ist er",
+     "is he"
+    ],
+    [
+     "zag",
+     "timid"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zager"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Wie ist er kalt!",
+   "english": "How cold he is!",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "ist er",
+     "is he"
+    ],
+    [
+     "kalt",
+     "cold"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos",
+   "german": "Auf! Weichet dem Thoren!",
+   "english": "Up! Give way to the fool!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "Weichet",
+     "give way, withdraw"
+    ],
+    [
+     "dem Thoren",
+     "to, from the fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thor"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c"
+   ],
+   "singers": "First group, 1st maiden, soprano; First group, 2nd maiden, soprano; First group, 3rd maiden, soprano",
+   "german": "Wir geben ihn verloren.",
+   "english": "We give him up for lost.",
+   "words": [
+    [
+     "Wir geben ihn verloren",
+     "we give him up as lost"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Doch sei er uns erkoren!",
+   "english": "Yet let him be chosen for us!",
+   "words": [
+    [
+     "Doch",
+     "yet"
+    ],
+    [
+     "sei er",
+     "let him be"
+    ],
+    [
+     "uns",
+     "for us"
+    ],
+    [
+     "erkoren",
+     "chosen"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erkoren"
+   ]
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1ab",
+    "c1b",
+    "c1bb",
+    "c1c",
+    "c1cb"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 1st sopranos, lower part where they divide; First choir, 2nd sopranos; First choir, 2nd sopranos, lower part where they divide; First choir, 3rd sopranos; First choir, 3rd sopranos, lower part where they divide",
+   "german": "Nein, uns!",
+   "english": "No, for us!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "uns",
+     "for us, to us"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 1st maiden, soprano; Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Nein, mir gehört er an!",
+   "english": "No, he belongs to me!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "gehört er an",
+     "he belongs"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Nein, uns gehöret er!",
+   "english": "No, he belongs to us!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "gehöret er",
+     "he belongs"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Ja uns! Nein uns! Nein uns! Ja uns!",
+   "english": "Yes, to us! No, to us! No, to us! Yes, to us!",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "Nein",
+     "no"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c"
+   ],
+   "singers": "First group, 1st maiden, soprano; First group, 2nd maiden, soprano; First group, 3rd maiden, soprano",
+   "german": "Auch mir! Auch mir! Auch mir, ja mir, ja mir!",
+   "english": "To me too! To me too! To me too, yes to me, yes to me!",
+   "words": [
+    [
+     "Auch",
+     "also"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "ja",
+     "yes"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 1st maiden, soprano; Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Auch mir! Auch mir! Ja mir, ja mir!",
+   "english": "To me too! To me too! Yes to me, yes to me!",
+   "words": [
+    [
+     "Auch",
+     "also"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "Ja",
+     "yes"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Ja uns! Nein uns! Ja uns, ja uns!",
+   "english": "Yes, to us! No, to us! Yes to us, yes to us!",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "Nein",
+     "no"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They mock him",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "Lasst ab! Ihr fangt mich nicht!",
+   "english": "Leave off! You will not catch me!",
+   "words": [
+    [
+     "Lasst ab",
+     "leave off, stop"
+    ],
+    [
+     "Ihr fangt mich nicht",
+     "you do not catch me"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "fangt"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Parsifal!",
+   "english": "Parsifal!",
+   "words": [
+    [
+     "Parsifal",
+     "his name"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "parsifal-name"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Weile!",
+   "english": "Stay!",
+   "words": [
+    [
+     "Weile",
+     "stay, linger"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weile"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "„Parsifal“?",
+   "english": "\"Parsifal\"?",
+   "words": [
+    [
+     "„Parsifal“",
+     "his name"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "parsifal-name"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "So nannte träumend mich einst die Mutter.",
+   "english": "So my mother once named me, dreaming.",
+   "words": [
+    [
+     "So nannte",
+     "so named"
+    ],
+    [
+     "träumend",
+     "dreaming"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "einst",
+     "once"
+    ],
+    [
+     "die Mutter",
+     "the mother"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "traeumend"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Hier weile! Parsifal!",
+   "english": "Stay here! Parsifal!",
+   "words": [
+    [
+     "Hier weile",
+     "stay here"
+    ],
+    [
+     "Parsifal",
+     "his name"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weile"
+   ]
+  },
+  {
+   "passage": "Kundry calls his name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Dich grüsset Wonne und Heil zumal.",
+   "english": "Bliss and salvation greet you, both together.",
+   "words": [
+    [
+     "Dich",
+     "you (the one greeted)"
+    ],
+    [
+     "grüsset",
+     "greets"
+    ],
+    [
+     "Wonne",
+     "bliss"
+    ],
+    [
+     "und Heil",
+     "and well-being, salvation"
+    ],
+    [
+     "zumal",
+     "together, at once"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gruesset",
+    "heil-wonne",
+    "zumal"
+   ]
+  },
+  {
+   "passage": "Kundry sends the maidens away",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Ihr kindischen Buhlen, weichet von ihm; früh welkende Blumen, nicht euch ward er zum Spiele bestellt.",
+   "english": "You childish lovers, withdraw from him; early-fading flowers, he was not appointed for you to play with.",
+   "words": [
+    [
+     "Ihr kindischen Buhlen",
+     "you childish lovers"
+    ],
+    [
+     "weichet von ihm",
+     "withdraw from him"
+    ],
+    [
+     "früh welkende Blumen",
+     "flowers that wither early"
+    ],
+    [
+     "nicht euch",
+     "not for you"
+    ],
+    [
+     "ward er",
+     "was he"
+    ],
+    [
+     "zum Spiele",
+     "for play"
+    ],
+    [
+     "bestellt",
+     "appointed, ordered"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "buhlen",
+    "welkend"
+   ]
+  },
+  {
+   "passage": "Kundry sends the maidens away",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Geht heim, pfleget der Wunden, einsam erharrt euch mancher Held.",
+   "english": "Go home, tend the wounds; many a hero waits for you, lonely.",
+   "words": [
+    [
+     "Geht heim",
+     "go home"
+    ],
+    [
+     "pfleget der Wunden",
+     "tend the wounds"
+    ],
+    [
+     "einsam",
+     "lonely, alone"
+    ],
+    [
+     "erharrt euch",
+     "waits longingly for you"
+    ],
+    [
+     "mancher Held",
+     "many a hero"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "pfleget",
+    "erharrt"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden, soprano",
+   "german": "Dich zu lassen!",
+   "english": "To leave you!",
+   "words": [
+    [
+     "Dich",
+     "you"
+    ],
+    [
+     "zu lassen",
+     "to leave"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Dich zu meiden!",
+   "english": "To shun you!",
+   "words": [
+    [
+     "Dich",
+     "you"
+    ],
+    [
+     "zu meiden",
+     "to avoid, to keep away from"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1c"
+   ],
+   "singers": "First group, 3rd maiden, soprano",
+   "german": "Oh, wie wehe!",
+   "english": "Oh, how it hurts!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "wie wehe",
+     "how painful"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "Oh, wehe!",
+   "english": "Oh, woe!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "wehe",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden, soprano",
+   "german": "Oh! Wehe der Pein!",
+   "english": "Oh! Woe, the torment!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Wehe",
+     "woe"
+    ],
+    [
+     "der Pein",
+     "for the torment"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Oh! Wehe!",
+   "english": "Oh! Woe!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Wehe",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c"
+   ],
+   "singers": "First group, 1st maiden, soprano; First group, 2nd maiden, soprano; First group, 3rd maiden, soprano",
+   "german": "Von Allen möchten gern wir scheiden, mit dir allein zu sein.",
+   "english": "From all of them we would gladly part, to be alone with you.",
+   "words": [
+    [
+     "Von Allen",
+     "from all (the others)"
+    ],
+    [
+     "möchten gern wir",
+     "we would gladly"
+    ],
+    [
+     "scheiden",
+     "part"
+    ],
+    [
+     "mit dir allein",
+     "alone with you"
+    ],
+    [
+     "zu sein",
+     "to be"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "alle-allein"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 1st maiden, soprano; Second group, 2nd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "Mit dir allein, allein zu sein!",
+   "english": "With you alone, to be alone!",
+   "words": [
+    [
+     "Mit dir",
+     "with you"
+    ],
+    [
+     "allein",
+     "alone"
+    ],
+    [
+     "zu sein",
+     "to be"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Leb' wohl, leb' wohl! Leb' wohl, du Holder, du Stolzer, du Thor!",
+   "english": "Farewell, farewell! Farewell, you lovely one, you proud one, you fool!",
+   "words": [
+    [
+     "Leb' wohl",
+     "farewell"
+    ],
+    [
+     "du Holder",
+     "you lovely one"
+    ],
+    [
+     "du Stolzer",
+     "you proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leb-wohl",
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g2a",
+    "g2b"
+   ],
+   "singers": "Second group, 1st maiden, soprano; Second group, 2nd maiden, soprano",
+   "german": "Leb' wohl! du Stolzer, du Thor!",
+   "english": "Farewell! you proud one, you fool!",
+   "words": [
+    [
+     "Leb' wohl",
+     "farewell"
+    ],
+    [
+     "du Stolzer",
+     "you proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leb-wohl",
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden, soprano",
+   "german": "Leb' wohl! du Holder, du Stolzer, du Thor!",
+   "english": "Farewell! you lovely one, you proud one, you fool!",
+   "words": [
+    [
+     "Leb' wohl",
+     "farewell"
+    ],
+    [
+     "du Holder",
+     "you lovely one"
+    ],
+    [
+     "du Stolzer",
+     "you proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leb-wohl",
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Leb' wohl, leb' wohl! Leb' wohl, du holder Stolzer, du Thor!",
+   "english": "Farewell, farewell! Farewell, you lovely proud one, you fool!",
+   "words": [
+    [
+     "Leb' wohl",
+     "farewell"
+    ],
+    [
+     "du holder Stolzer",
+     "you lovely proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leb-wohl",
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden, soprano",
+   "german": "Leb' wohl, du Holder, du Stolzer, du Thor!",
+   "english": "Farewell, you lovely one, you proud one, you fool!",
+   "words": [
+    [
+     "Leb' wohl",
+     "farewell"
+    ],
+    [
+     "du Holder",
+     "you lovely one"
+    ],
+    [
+     "du Stolzer",
+     "you proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leb-wohl",
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 3rd maiden, soprano; Second group, 3rd maiden, soprano",
+   "german": "du Holder, du Stolzer, du Thor!",
+   "english": "you lovely one, you proud one, you fool!",
+   "words": [
+    [
+     "du Holder",
+     "you lovely one"
+    ],
+    [
+     "du Stolzer",
+     "you proud one"
+    ],
+    [
+     "du Thor",
+     "you fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "stolzer",
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "c1ab",
+    "c1bb",
+    "c2ab",
+    "c2bb"
+   ],
+   "singers": "First choir, 1st sopranos, lower part where they divide; First choir, 2nd sopranos, lower part where they divide; Second choir, 1st sopranos, lower part where they divide; Second choir, 2nd sopranos, lower part where they divide",
+   "german": "Thor!",
+   "english": "fool!",
+   "words": [
+    [
+     "Thor",
+     "fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thor"
+   ]
+  },
+  {
+   "passage": "The maidens leave",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal, tenor",
+   "german": "Diess Alles hab' ich nun geträumt?",
+   "english": "Have I now dreamed all this?",
+   "words": [
+    [
+     "Diess Alles",
+     "all this"
+    ],
+    [
+     "hab' ich",
+     "have I"
+    ],
+    [
+     "nun",
+     "now, just now"
+    ],
+    [
+     "geträumt",
+     "dreamed"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "nun-dreamed"
+   ]
+  }
+ ],
+ "notes": {
+  "hold": {
+   "flag": "loaded word",
+   "text": "hold is an old, poetic word: lovely, gracious, kind, dear. No single English word covers it."
+  },
+  "lass-dir": {
+   "flag": "easy to get wrong",
+   "text": "dir is \"for you\" or \"on you\". The maidens sing \"let me cool the brow for you\", \"kiss the mouth for you\", where English says \"your brow\", \"your mouth\"."
+  },
+  "erbluehen": {
+   "flag": "loaded word",
+   "text": "erblühen is to burst into bloom. The maidens are flowers and speak as flowers: let me come into bloom for you."
+  },
+  "gedraenge": {
+   "flag": "made-up word",
+   "text": "Blumengedränge is Wagner's own compound: a crowd, a crush of flowers. Gedränge is the press of a crowd. Parsifal then asks to be let out of the Enge, the tight space."
+  },
+  "wild-hold": {
+   "flag": "two words or one",
+   "text": "The score prints wild holdes as two words. wild has no ending, so it goes with holdes, \"wildly lovely\"; it does not simply say \"wild and lovely\"."
+  },
+  "zanken": {
+   "flag": "loaded word",
+   "text": "zanken is to squabble. Streiten, which Parsifal and the maidens use next, is stronger and can also mean to fight or to compete for something."
+  },
+  "wehren": {
+   "flag": "grammar",
+   "text": "wehren with the \"to\" form mir is to keep someone from something, to forbid or refuse. In the line just before, mich von dir wehren is to fend me off from you."
+  },
+  "getrauen": {
+   "flag": "easy to get wrong",
+   "text": "sich getrauen is to dare, to trust oneself. It has nothing to do with marriage here, although trauen can also mean to wed."
+  },
+  "schlimm": {
+   "flag": "loaded word",
+   "text": "schlimm today means bad, grave. Here it is a half playful scolding: naughty, wicked."
+  },
+  "zager": {
+   "flag": "old word",
+   "text": "zag is timid, faint-hearted, an old short form beside zaghaft. Wagner makes a noun of it, Zager, and pairs it with Kalter, \"cold one\"."
+  },
+  "umbuhlen": {
+   "flag": "easy to get wrong",
+   "text": "The flowers do the courting and the butterfly is courted: it should be the other way round, and that is the reproach. buhlen is an old word for wooing, with a tone of love-making; Kundry throws it back at them later as Buhlen."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor is a fool. The maidens mean it as an insult and do not know what they say: \"the pure fool\" is the one the Grail's prophecy promises."
+  },
+  "erkoren": {
+   "flag": "old word",
+   "text": "erkoren, chosen, comes from erkiesen or küren. It is a solemn word, also used for being chosen by God; the maidens use it for picking a playmate."
+  },
+  "fangt": {
+   "flag": "a choice",
+   "text": "Ihr fangt mich nicht can be \"you are not catching me\" or \"you will not catch me\"."
+  },
+  "parsifal-name": {
+   "flag": "turning point",
+   "text": "This is the first time in the opera that anyone says his name. In the first act he answered that he had once had many names and knew none of them any more."
+  },
+  "weile": {
+   "flag": "loaded word",
+   "text": "weilen is to stay, to linger, a poetic word. The singing of it is long drawn out, as if to show the meaning."
+  },
+  "traeumend": {
+   "flag": "a choice",
+   "text": "träumend can go with the mother or with him: she named him so while she dreamed. The word order puts the dreaming on the mother."
+  },
+  "heil-wonne": {
+   "flag": "loaded word",
+   "text": "Wonne is bliss, delight. Heil is well-being, health, salvation, and also a greeting. Kundry sets the pleasure word and the holy word side by side."
+  },
+  "zumal": {
+   "flag": "old word",
+   "text": "zumal here means \"at the same time, together\": bliss and salvation at once. Today it usually means \"especially\"."
+  },
+  "gruesset": {
+   "flag": "grammar",
+   "text": "The bliss and salvation are what greets him; he is the one greeted. The verb stands in the singular although there are two of them."
+  },
+  "buhlen": {
+   "flag": "loaded word",
+   "text": "Buhle is an old word for a lover, with a tone of contempt here. kindisch is childish, not childlike."
+  },
+  "welkend": {
+   "flag": "loaded word",
+   "text": "früh welkende Blumen: they are flowers of one season and fade early. Kundry says it to their faces."
+  },
+  "pfleget": {
+   "flag": "grammar",
+   "text": "pflegen takes an \"of\" form in older German: pfleget der Wunden, tend the wounds. They are the wounds of the knights whom Parsifal struck down."
+  },
+  "erharrt": {
+   "flag": "old word",
+   "text": "erharren is to wait for someone longingly to the end, stronger than warten."
+  },
+  "alle-allein": {
+   "flag": "loaded word",
+   "text": "von Allen, \"from all of them\", means the other lovers. The maidens would gladly leave them all to be with him alone."
+  },
+  "leb-wohl": {
+   "flag": "easy to get wrong",
+   "text": "Leb' wohl is \"farewell\", literally \"live well\"."
+  },
+  "stolzer": {
+   "flag": "grammar",
+   "text": "Holder, Stolzer: adjectives turned into nouns, \"lovely one\", \"proud one\". The first choir sings holder Stolzer, \"lovely proud one\", without the comma."
+  },
+  "nun-dreamed": {
+   "flag": "a choice",
+   "text": "hab' ich nun geträumt: nun can be \"now\" or \"just now\". The line has no answer; Kundry stands before him when he looks round."
+  }
+ },
+ "stage": [
+  {
+   "bar": 28,
+   "beat": 0,
+   "german": "(ihrer anmuthigen Zudringlichkeit sanft wehrend).",
+   "english": "(Parsifal, gently fending off their graceful importunity.)"
+  },
+  {
+   "bar": 74,
+   "beat": 0,
+   "german": "(halb ärgerlich die Mädchen abschreckend).",
+   "english": "(Parsifal, half annoyed, scaring the maidens off.)"
+  },
+  {
+   "bar": 79,
+   "beat": 1,
+   "german": "(Er will fliehen, als er aus dem Blumenhage KUNDRY’S Stimme vernimmt, und betroffen still steht.)",
+   "english": "(He is about to flee when he hears Kundry's voice from the flower grove, and stands still, startled.)"
+  },
+  {
+   "bar": 88,
+   "beat": 0,
+   "german": "(allmählich sichtbar werdend).",
+   "english": "(Kundry, gradually becoming visible.)"
+  },
+  {
+   "bar": 89,
+   "beat": 2,
+   "german": "(Die Mädchen sind bei dem Vernehmen der Stimme KUNDRY’S erschrocken und haben sich alsbald von PARSIFAL zurückgehalten.)",
+   "english": "(On hearing Kundry's voice the maidens have taken fright and have at once held back from Parsifal.)"
+  },
+  {
+   "bar": 111,
+   "beat": 0,
+   "german": "(Die Mädchen entfernen sich jetzt zaghaft und widerstrebend von PARSIFAL und ziehen sich nach dem Schlosse zurück.)",
+   "english": "(The maidens now move away from Parsifal, timidly and reluctantly, and withdraw towards the castle.)"
+  },
+  {
+   "bar": 122,
+   "beat": 0,
+   "german": "(Mit dem Letzten sind die Mädchen, unten Gelächter, im Schlosse verschwunden.)",
+   "english": "(With these last words the maidens have disappeared into the castle amid laughter.)"
+  },
+  {
+   "bar": 122,
+   "beat": 1,
+   "german": "(PARSIFAL sieht sich schüchtern nach der Seite hin um, von welcher die Stimme kam. Dort ist jetzt, durch Enthüllung des Blumenhages, ein jugendliches Weib von höchster Schönheit – KUNDRY, in durchaus verwandelter Gestalt – auf einem Blumenlager, in leicht verhüllender, phantastischer Kleidung – annähernd arabischen Styles – sichtbar geworden.)",
+   "english": "(Parsifal looks round shyly to the side from which the voice came. There, as the flower grove is uncovered, a young woman of the greatest beauty has become visible, Kundry in a wholly changed form, on a bed of flowers, in lightly veiling, fantastic dress of a roughly Arabian style.)"
+  }
+ ]
+}

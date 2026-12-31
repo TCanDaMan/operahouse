@@ -9,7 +9,33 @@
   "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft); read from the scan's machine text, which is broken by the music; a line that was not clear is left out",
   "poem": "Wagner's printed poem, Schott, Mainz 1877, pp. 77-80 (archive.org/details/11359925bsb); read from the scan's machine text, not from the page image"
  },
- "second_reading": {},
+ "second_reading": {
+  "by": "Parsifal pages 213-228 thread (claude/project-thread-ixc6zj)",
+  "bars": [
+   2,
+   33,
+   40,
+   45,
+   55,
+   65,
+   69,
+   75,
+   78,
+   82,
+   93,
+   96,
+   98,
+   100,
+   112,
+   135,
+   136,
+   137,
+   159,
+   185
+  ],
+  "differences": [],
+  "note": "Also counted the lines of every page (37, as typed). The slur in bars 164-165 is right as typed: it goes from the left hand up to the right-hand chord. Bar 97 was corrected before this reading."
+ },
  "statements": [
   {
    "passage": "the two processions, question",

@@ -1854,7 +1854,8 @@ L1 91 | 0+1/3:r 1/3+2/3%:B3&D#4&A4,B3&D#4&A4 1+1/3:~B3,D#4,A4 4/3+2/3%:B3&D#4&A4
 V par 92 | 0+.5:B3=zuck- .5+.25:B3=te .75+.25:D4=sie 1+.5:G#3=ihm; 1.5+.5:r 2+.5:r 2.5+.5:G3=so 3+.375:G3=neig- 3.375+.125:G3=te 3.5+.25:G3=sich 3.75+.25:G3=der
 R1 92 | 0+.5:B4 .5+1:G#5 1.5+.5:G#5 2+1/3:~G#5 7/3+2/3%:G5,F#5 3+1%:E#5,A#4,B4
 S1 92 | 0+1/6:D4,F4 1/6+1/3%:D4&F4&B4,D4&F4&B4 .5+.5:D4,F4,B4 1+1/3:~D4,F4,B4 4/3+2/3%:D4&F4&B4,D4&F4&B4 2+1.5:~B4 3.5+.5:G#4
-T1 92 | 2+2:C4,^E#4
+# 92: the lower sign before beat 3 is a sharp (C sharp, after the C naturals of bar 91); first typed as C natural
+T1 92 | 2+2:C#4,^E#4
 V par 93 | 0+.25:B3=Nac- .25+.25:E#3=ken, .5+1:r 1.5+.5:B3=so 2+.5:B3=hob 2.5+.5:B3=sich 3+.75:D4=kühn 3.75+.25:E#4=das
 U1 93 | 0+1:D#5 1+.25:~D#5 1.25+.5:E5 1.75+.25:E#5 2+.25:~E#5 2.25+1.5%:F#5,F##5,G#5 3.75+.25:A#5
 D1 93 | 0+1:~B4 1+1:r 2+2:B4
@@ -1968,7 +1969,7 @@ T1 121 | 0+.5:r .5+1:Eb3 1.5+.5:F3 2+2%:Gb3,G3,Ab3,A3
 V kun 122 | 0+1:r 1+1:F#5=was 2+1:C#5=bannt 3+1:D5=dich,
 U1 122 | 0+3:C#5 3+1:D5
 D1 122 | 0+4:~F#4
-S1 122 | 0+3:E4 3+1:D4
+S1 122 | 0+3:Eb4 3+1:D4
 T1 122 | 0+4:~A3
 V kun 123 | 0+2:D#5=Bö- 2+.5:E5=ser, 2.5+.5:r 3+1:E5=nicht
 U1 123 | 0+2:C#4,G4,D#5 2+1:^C#4,^G4,E5 3+1:r
@@ -2121,7 +2122,8 @@ V kun 164 | 0+1:B4=Ihn_ 1+.5:B4=~ 1.5+2.5:r
 U1 164 | 0+2:F#4 2+1.5:G4 3.5+.5:F#4
 D1 164 | 0+1:r 1+.75:B3 1.75+.25:C4 2+g:B3,C4,D4 2+2:C4
 S1 164 | 0+2:B2,D#3 2+2:A2,D#3
-T1 164 | 2+1:F#2 3+.5:r 3.5+.5%:F1&F2,F1&F2,F1&F2
+# ? bar 164: the drum's last three octaves have no sign of their own; the sharp before F2 on beat 3 still holds, so F sharp is entered (first typed as F). Compare with the full score
+T1 164 | 2+1:F#2 3+.5:r 3.5+.5%:F#1&F#2,F#1&F#2,F#1&F#2
 V kun 165 | 0+.5:r .5+1:F#4=Ihn_ 1.5+.5:F#4=~ 2+2:r
 U1 165 | 0+2:~F#4 2+.5:~F#4 2.5+1:G4 3.5+.5:F#4
 D1 165 | 0+1:r 1+.75:B3 1.75+.25:C4 2+g:B3,C4,D4 2+1.5:C4 3.5+.25:~C4 3.75+.25:r
@@ -2496,6 +2498,7 @@ D1 255 | 1+3:B4,D5
 L1 255 | 0+1:F#1,F#2 1+3:F#2,G#3
 V kun 256 | 0+3:G5=dir 3+1:C#5=ent-
 R1 256 | 0+2:G4,B4,C#5,G5 2+.5:~G4,B4,C#5,G5 2.5+1.5:r
+# ? bar 256 L1: the low E has no natural in the print (the key signature would make it E flat); E natural fits the chord C sharp, E, G, B and is entered
 L1 256 | 0+2:E2,B2,G3 2+.5:~E2,B2,G3 2.5+1.5:r
 V kun 257 | 0+4:E5=sün-
 U1 257 | 0+4:E5
@@ -2512,9 +2515,9 @@ U1 260 | 0+1.5:r 1.5+.5:A3 2+2%:Bb3,C4,C#4,D4
 D1 260 | 0+.5:r .5+1.5:G3 2+2:~G3
 L1 260 | 0+2*8:Eb2,Eb3 2+2*8:Eb2,Eb3
 V par 261 | 0+3:r 3+1:Bb3=Auf
-U1 261 | 0+1.5:r 1.5+.5:A4 2+1%:Bb4,C5 3+1%:C#5,D5,E5
+U1 261 | 0+.5:r .5+1:G4 1.5+.5:A4 2+1%:Bb4,C5 3+1%:C#5,D5,E5
 D1 261 | 0+.5:r .5+1.5:G4 2+1:~G4 3+1:G4
-S1 261 | 0+1:C4 1+2:G3
+S1 261 | 0+1:D4 1+2:G3
 L1 261 | 0+1:Eb3 1+1:D3 2+1:Db3 3+1:C3,E3,Bb3
 V par 262 | 0+4:G4=E-
 U1 262 | 0+1.5:G5 1.5+.5:F#5 2+1%:F5,Eb5 3+1%:D5,B4,Ab4
