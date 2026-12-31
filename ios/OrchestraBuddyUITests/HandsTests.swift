@@ -50,6 +50,19 @@ final class HandsTests: XCTestCase {
         drag(at(0.6, 0.55), at(0.62, 0.2)); wait(1.2); XCTAssertEqual(bar, b); shot("scrolled-down")
         drag(at(0.6, 0.2), at(0.6, 0.6)); wait(1.2); XCTAssertEqual(bar, b); shot("scrolled-up")
     }
+    /// Exploring up and down while it plays: a slanting drag scrolls, and the music goes on where it was.
+    func testSlantingDragKeepsTheMusic() {
+        open(0.62); let b = bar, w = score.frame.width
+        let from = at(0.6, 0.55)
+        for (dx, dy) in [(-0.2, 0.2), (0.2, -0.2), (-0.24, -0.14)] { drag(from, from.withOffset(CGVector(dx: dx * w, dy: dy * w))); wait(1); XCTAssertEqual(bar, b, "slanting \(dx) \(dy)") }
+        at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let c = bar
+        // 25 degrees from level: sideways when stopped, not while it plays
+        drag(from, from.withOffset(CGVector(dx: -0.3 * w, dy: 0.14 * w))); wait(0.3); XCTAssert(playing); XCTAssertLessThanOrEqual(bar - c, 1); shot("slanting-while-playing")
+        // a small sideways slip is neither a tap nor a move
+        drag(from, from.withOffset(CGVector(dx: 18, dy: 2))); wait(0.3); XCTAssert(playing); XCTAssertLessThanOrEqual(abs(bar - c), 1)
+        // clearly sideways still moves
+        let d = bar; drag(at(0.85, 0.4), at(0.15, 0.41)); wait(1); XCTAssert(playing); XCTAssertGreaterThan(bar, d)
+    }
     func testPinch() {
         open(0.5); let b = bar
         score.pinch(withScale: 2.2, velocity: 2); wait(1); shot("pinched-in"); XCTAssert(app.buttons["Whole piece"].exists, "pinching in stays on the page"); XCTAssertLessThan(abs(bar - b), 3)

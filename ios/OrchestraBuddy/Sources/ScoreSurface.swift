@@ -3,7 +3,7 @@ import UIKit
 
 /// The music, filling the glass, and the hands on it.
 /// Tap: play or stop. Left and right: move through time. Up and down: see the other players. Pinch: from the whole piece to one note.
-/// Hold a line: bring that player forward. A drag keeps the direction it started in.
+/// Hold a line: bring that player forward. A drag keeps the direction it started in, and leans to up and down (Heading.swift).
 final class ScoreSurface: UIView {
     override class var layerClass: AnyClass { CAMetalLayer.self }
     private var metal: CAMetalLayer { layer as! CAMetalLayer }
@@ -29,7 +29,11 @@ final class ScoreSurface: UIView {
         accessibilityTraits = [.adjustable, .startsMediaSession]
         accessibilityHint = "Double tap to play or stop. Swipe up or down to move by a bar."
         let wheel = UIPanGestureRecognizer(target: self, action: #selector(wheel(_:)))
-        wheel.allowedScrollTypesMask = .all; wheel.allowedTouchTypes = []; addGestureRecognizer(wheel)
+        wheel.allowedScrollTypesMask = .continuous; wheel.allowedTouchTypes = []; addGestureRecognizer(wheel)
+        let notches = UIPanGestureRecognizer(target: self, action: #selector(notches(_:)))
+        notches.allowedScrollTypesMask = .discrete; notches.allowedTouchTypes = []; addGestureRecognizer(notches)
+        let spread = UIPinchGestureRecognizer(target: self, action: #selector(spread(_:)))
+        spread.allowedTouchTypes = []; addGestureRecognizer(spread)
         player.surface = self
     }
     required init?(coder: NSCoder) { fatalError() }
@@ -107,7 +111,7 @@ final class ScoreSurface: UIView {
     private struct Finger { var p: CGPoint; var line: Int? }
     private var fingers: [UITouch: Finger] = [:]
     private var mode = Mode.none
-    private var start = CGPoint.zero, was = false, far = false, struck = ""
+    private var start = CGPoint.zero, moved = false, rolled = CGPoint.zero, was = false, far = false, struck = ""
     private var speed = 0.0, lastMove = 0.0, holdTurn = 0, lastTaste = 0.0
     /// After the finger has left: the music runs on a little and slows down.
     private struct Coast { let across: Bool; var speed: Double }
@@ -118,7 +122,7 @@ final class ScoreSurface: UIView {
         for t in touches {
             fingers[t] = Finger(p: t.location(in: self))
             if fingers.count == 1 {
-                mode = .wait; start = fingers[t]!.p; speed = 0; lastMove = CACurrentMediaTime(); holdTurn += 1
+                mode = .wait; moved = false; start = fingers[t]!.p; speed = 0; lastMove = CACurrentMediaTime(); holdTurn += 1
                 stage.settleView(); far = stage.v.a < 0.35
                 let turn = holdTurn
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.23) { [weak self] in
@@ -147,12 +151,12 @@ final class ScoreSurface: UIView {
         case .wait:
             guard let p = fingers.first?.value.p else { return }
             let dx = p.x - start.x, dy = p.y - start.y
-            guard hypot(dx, dy) >= 9 else { return }
-            holdTurn += 1
-            if abs(dy) > abs(dx) { mode = stage.tall && !player.wide ? .updown : .spent; if mode == .updown { stage.cam.sy += dy } }
-            else {
-                mode = .across; stage.dragging = true; was = player.playing; player.stop(); player.sound.warm()
-                across(from: start.x, to: p.x)
+            // from here on it is neither a hold nor a tap, even if the way is not clear yet
+            if !moved, hypot(dx, dy) >= 9 { moved = true; holdTurn += 1 }
+            switch Heading.of(dx, dy, playing: player.playing || was, free: player.wide) {
+            case .updown: mode = stage.tall && !player.wide ? .updown : .spent; if mode == .updown { stage.cam.sy += dy }
+            case .across: startAcross(); across(from: p.x, to: p.x)
+            case nil: break
             }
         case .updown:
             guard let t = touches.first, let o = before[t], let f = fingers[t] else { return }
@@ -164,6 +168,7 @@ final class ScoreSurface: UIView {
         }
         need()
     }
+    private func startAcross() { mode = .across; stage.dragging = true; was = was || player.playing; player.stop(); player.sound.warm() }
     private func measure(_ d: Double) {
         let now = CACurrentMediaTime(); speed = 0.75 * speed + 0.25 * d / max(0.001, now - lastMove); lastMove = now
     }
@@ -189,6 +194,7 @@ final class ScoreSurface: UIView {
         if CACurrentMediaTime() - lastMove > 0.07 { speed = 0 }
         if coasting, !far, !stage.still, abs(speed) > 120 { coast = Coast(across: true, speed: speed) } else { resume() }
     }
+    /// The music goes on if a hand had stopped it, also when a new touch cut the running-on short.
     private func resume() { if was { was = false; player.start() } }
     private func coastEnds(resume again: Bool) { guard let c = coast else { return }; coast = nil; if c.across { if again { resume() } } }
     private func glide(_ now: Double, _ dt: Double) {
@@ -233,35 +239,56 @@ final class ScoreSurface: UIView {
         switch mode {
         case .hold:
             player.hold(Set(fingers.values.compactMap(\.line)))
-            if fingers.isEmpty { mode = .none; struck = ""; UIView.animate(withDuration: 0.16) { self.tag_.alpha = 0 } }
+            if fingers.isEmpty { mode = .none; struck = ""; resume(); UIView.animate(withDuration: 0.16) { self.tag_.alpha = 0 } }
         case .pinch: if fingers.isEmpty { mode = .none; resume() }
         case .across: mode = .none; endAcross(coasting: kept)
         case .updown:
             mode = .none; if CACurrentMediaTime() - lastMove > 0.07 { speed = 0 }
             if kept, !stage.still, abs(speed) > 60 { coast = Coast(across: false, speed: speed) }
+            resume()
         case .wait:
-            mode = .none; holdTurn += 1; guard kept else { return }
-            stage.settleView()
+            mode = .none; holdTurn += 1; guard kept, !moved else { return resume() }
+            was = false; stage.settleView()
             if let l = stage.name(at: at.x, at.y) { return player.pin([l]) }
             ring(at, Ink.red.ui); player.tap(x: at.x)
-        case .none, .spent: if fingers.isEmpty { mode = .none }
+        case .none, .spent: if fingers.isEmpty { mode = .none; resume() }
         }
     }
-    /// A trackpad or mouse wheel, on an iPad with one.
+    /// Two fingers on a trackpad, of a Mac or an iPad with one: the same rule as a finger on the glass.
     @objc private func wheel(_ g: UIPanGestureRecognizer) {
         let d = g.translation(in: self); g.setTranslation(.zero, in: self)
-        if g.state == .began { coastEnds(resume: false); stage.land(); far = false; mode = .none; start = .zero }
+        if g.state == .began { coastEnds(resume: false); stage.land(); player.quiet(); far = false; mode = .none; rolled = .zero }
         stage.settleView()
-        if g.state == .changed {
-            if mode == .none, d != .zero {
-                if abs(d.y) > abs(d.x) { mode = stage.tall && !player.wide ? .updown : .spent } else { mode = .across; stage.dragging = true; was = player.playing; player.stop() }
-            }
-            if mode == .updown { stage.cam.sy += d.y } else if mode == .across { across(from: 0, to: d.x) }
+        if g.state == .began || g.state == .changed {
+            if mode == .none {
+                rolled.x += d.x; rolled.y += d.y
+                switch Heading.of(rolled.x, rolled.y, playing: player.playing || was, free: player.wide, least: 5) {
+                case .updown: mode = stage.tall && !player.wide ? .updown : .spent; if mode == .updown { stage.cam.sy += rolled.y }
+                case .across: startAcross()
+                case nil: break
+                }
+            } else if mode == .updown { stage.cam.sy += d.y } else if mode == .across { across(from: 0, to: d.x) }
         } else if g.state == .ended || g.state == .cancelled {
-            if mode == .across { lastMove = 0; endAcross(coasting: false) }
-            mode = .none
+            let m = mode; mode = .none
+            if m == .across { lastMove = 0; endAcross(coasting: false) } else { resume() }
+            let v = g.velocity(in: self).y
+            if m == .updown, g.state == .ended, !stage.still, abs(v) > 60 { coast = Coast(across: false, speed: v) }
         }
         need()
+    }
+    /// The wheel of a mouse changes the size, as on the web page.
+    @objc private func notches(_ g: UIPanGestureRecognizer) {
+        let d = g.translation(in: self).y; g.setTranslation(.zero, in: self)
+        guard d != 0 else { return }
+        zoom(exp(clamp(d, -40, 40) * 0.006), at: g.location(in: self).y)
+    }
+    /// A pinch on a trackpad does not arrive as two fingers.
+    @objc private func spread(_ g: UIPinchGestureRecognizer) {
+        guard g.state == .began || g.state == .changed else { return }
+        zoom(g.scale, at: g.location(in: self).y); g.scale = 1
+    }
+    private func zoom(_ f: Double, at y: Double) {
+        coastEnds(resume: true); stage.land(); stage.settleView(); stage.auto = false; stage.size(by: f, around: y); player.pinched(); need()
     }
 
     // MARK: VoiceOver and the keyboard
