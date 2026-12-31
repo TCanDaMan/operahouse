@@ -33,17 +33,21 @@ const own=(cfg,x)=>({...cfg,...x.more,parts:null,places:x.places??cfg.places,sho
  stage:{...cfg.stage,...x.stage,anchor:w=>w*(phone()?.32:.38),head:()=>wide||P?.scene?30:82,pad:()=>foot()+56,light:.34,hands,span:()=>wide?null:span_()},
  state:{auto:()=>auto&&!wide&&!drag,drawn:frame_}})
 // one act as a single piece: its scenes, who sings in it, and what is said about it
-const ACT=Act(ACT1,'act1/act1'),actLen=ACT.secs(),actBar=B=>ACT.scenes[ACT.sceneAt(P.s.core.B[B-1][4])]
-const ACT_ABOUT=ACT.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
-let ACT_SEATS,PIT_FULL // filled once full.js is here
-const actSound=Object.fromEntries(ACT1.lines.filter(l=>ACT.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,/^(gur|kun|amf|pars|tit|alt|rit\d|kn\d)$/.test(l.id)?2.4:/^kna/.test(l.id)?1:1.5]]))
-const actKind=l=>/^(gur|amf|tit|pars|rit\d|kn[34])$/.test(l)?'solo':/^(kun|kn[12]|knSA|alt)$/.test(l)?'women':/^(boy|ks|kalt|kS|kA)/.test(l)?'boys':/B\d?$|^rit\dB/.test(l)?'bass':/ten|T\d?$|^kna/.test(l)?'men':'women'
-const actCfg=()=>own({score:ACT.score,act:ACT,sections:ACT_SEATS,rows:[],kind:Object.fromEntries(ACT1.lines.map(l=>[l.id,actKind(l.id)])),sound:{...actSound,pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2],bells:['piano',.3,.5]},wash:ACT.wash,all:'Everyone',paint:cv=>ACT.picture(cv,ACT.scenes,colOf),stage:{left:965,wide:ACT1.x.at(-1),wash:ACT.wash}},{engine:ACT.engine(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'},111),places:ACT.scenes.flatMap(s=>[[s.a,s.name]]),
- stage:{fams:[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn1 vn2 va vc cb'],['Single voices','gur kun amf pars tit rit1 rit2 kn1 kn2 kn3 kn4 alt'],['Choirs',[...ACT.sings].filter(l=>!/^(gur|kun|amf|pars|tit|rit\d|kn\d|alt)$/.test(l)).join(' ')],['Piano','pianoR pianoL bells']]},
- credit:'In the prelude you hear our recording, made in Logic Pro with its own instruments. Bars 111 to 113 and everything after them are played from the 1882 piano arrangement by Joseph Rubinstein, because the orchestra after the prelude is not in the app yet. The singers are a computer stand-in that sings vowels, not words. The bells are played on the piano. All notes and words were entered by hand from the 1882 vocal score, and the speeds are ours. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Orchestra samples: Versilian Studios Chamber Orchestra 2. Notes engraved with Verovio.'})
-const colOf=id=>COL[ACT_SEATS.find(g=>g[3].split(' ').includes(id))[2]]
-const PIECES=()=>(ACT_SEATS=[...PIT_SEATS,...ACT1.groups],PIT_FULL={sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]]},[
- {id:'act1',name:'Act I',sub:'Parsifal. The whole act, scene by scene',act:ACT,about:ACT_ABOUT,seats:{sections:ACT_SEATS,rows:[]},cfg:actCfg},
+const SOLO=/^(gur|kun|amf|pars|tit|kli|alt|rit\d|kn\d)$/
+const actKind=l=>/^(gur|amf|tit|pars|kli|rit\d|kn[34])$/.test(l)?'solo':/^(kun|kn[12]|knSA|alt)$/.test(l)?'women':/^(boy|ks|kalt|kS|kA)/.test(l)?'boys':/B\d?$|^rit\dB|^b\d/.test(l)?'bass':/ten|T\d?$|^kna|^t\d/.test(l)?'men':'women'
+const HAND='The singers are a computer stand-in that sings vowels, not words. The bells are played on the piano. All notes and words were entered by hand from the 1882 vocal score, and the speeds are ours. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. '
+function actPiece(D,tape){
+ const A=Act(D,`${D.id}/${D.id}`),seats=[...(tape?PIT_SEATS:[]),...D.groups],col=id=>COL[seats.find(g=>g[3].split(' ').includes(id))[2]],missing=A.scenes.some(s=>!s.ok)
+ const about=A.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
+ const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?2.4:/^kna/.test(l.id)?1:1.5]]))
+ const cfg=()=>own({score:A.score,act:A,sections:seats,rows:[],kind:Object.fromEntries(D.lines.map(l=>[l.id,actKind(l.id)])),sound:{...sound,pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2],bells:['piano',.3,.5]},wash:A.wash,all:'Everyone',paint:cv=>A.picture(cv,A.scenes,col),stage:{left:965,wide:D.x.at(-1),wash:A.wash}},{engine:tape?A.engine(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'},111):A.engine([[0,0],[1,1]],{},1),places:A.scenes.map(s=>[s.a,s.name]),
+  stage:{fams:[['Woodwinds','fl ob eh cl bn cbn'],['Brass','hn tp tb tu'],['Timpani','timp'],['Strings','vn1 vn2 va vc cb'],['Single voices',[...A.sings].filter(l=>SOLO.test(l)).join(' ')],['Choirs',[...A.sings].filter(l=>!SOLO.test(l)).join(' ')],['Piano','pianoR pianoL bells']].filter(f=>f[1])},
+  credit:(tape?'In the prelude you hear our recording, made in Logic Pro with its own instruments. Bars 111 to 113 and everything after them are played from the 1882 piano arrangement by Joseph Rubinstein, because the orchestra after the prelude is not in the app yet. ':'You hear the 1882 piano arrangement by Joseph Rubinstein, because the orchestra for this act is not in the app yet. ')+HAND+(tape?'Orchestra samples: Versilian Studios Chamber Orchestra 2. ':'')+'Notes engraved with Verovio.'+(missing?' Parts of this act are still being typed, so after the first missing part the bars are counted from 1 in each scene.':'')})
+ return{id:D.id,name:D.name,sub:'Parsifal. '+(missing?`${A.scenes.filter(s=>s.ok).length} of ${A.scenes.length} parts ready`:'The whole act, scene by scene'),act:A,secs:A.secs(),col,about,all:{sections:seats},seats:{sections:seats,rows:[]},cfg}
+}
+let PIT_FULL // filled once full.js is here
+const PIECES=()=>(PIT_FULL={sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]]},[
+ actPiece(ACT1,true),actPiece(ACT2),actPiece(ACT3),
  {id:'prelude',name:'Prelude',sub:'Parsifal. On its own, with its concert ending. Orchestra, 12 minutes',about:ABOUT.prelude,seats:PRELUDE_CFG,cfg:()=>own(PRELUDE_CFG,{engine:Tape(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'}),places:[[1,'Opening tune'],[20,'In C minor'],[39,'Grail'],[44,'Faith'],[78,'Tune in pieces']],
   credit:'The recording was made in Logic Pro with its own instruments, from notes entered by hand from the 1923 Philharmonia score. When you hold a line, or slow the music down, free sampled instruments play it: Versilian Studios Chamber Orchestra 2, with the oboe standing in for the English horn and the bassoon for the contrabassoon. The piano version is by Joseph Rubinstein, 1882. Its last bars, 111 to 116, are our own arrangement, because his goes on into the opera there. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})},
  {id:'garden',name:'Klingsor’s garden',sub:'Parsifal, Act II. Voices, piano and a drawn scene',scene:true,seats:WALTZ_CFG,cfg:()=>own(WALTZ_CFG,{})}])
@@ -116,7 +120,7 @@ function tag(l,e){const w=$('who');w.textContent=lit.length>1?lit.map(i=>P.s.cor
 /* ---------- going in and out */
 function dive(ms=1500){auto=true;setWide(false);const g=inner;regroup();if(ms)P.s.stage.visit(P.s.core.pos,ms);learned('play');bits()}
 function glideTo(t){const K=P.s.core,a=K.pos,t0=performance.now();if(P.s.on)P.s.stop();K.pos=t;regroup()}
-function go_(){P.fresh=false;learned('play');P.s.core.start();bits()}
+function go_(){const g=P.act?.gap(P.s.core.pos);if(g){if(!g.next)return stopGap(g);P.s.core.pos=g.next.t0;regroup()}P.fresh=false;learned('play');P.s.core.start();bits()}
 function toggle(){quiet();if(P.s.on||P.s.core.loading)return P.s.stop();if(wide)dive();go_()}
 function out(){pins.clear();lead();auto=true;setWide(true);regroup();P.s.stage.whole(1300)}
 function back(){if($('foot').classList.contains('open'))return shut();P.act?page(true):wide?shelf(true):out()}
@@ -143,12 +147,12 @@ function enter(p,from,stay){
 const clockOf=s=>s<90?'1 minute':Math.round(s/60)+' minutes'
 function page(show){
  const el=$('page');if(!show){el.hidden=true;return}
- P.s.stop();quiet();shut();const most=Math.max(...actLen),K=P.s.core;mem.set('at-'+P.id,K.pos.toFixed(1))
- el.innerHTML=`<header><button class="pillb" id="pback">${BACK}All music</button><h1>${P.name}</h1><p>${P.sub.split('.')[0]}. Tap anywhere in a scene to start there.</p></header><div class="rows">`+P.act.scenes.map((s,i)=>`<div class="act-row"><h2>${s.name}</h2><p>${clockOf(actLen[i])}${s.ok?s.read?'':', <b>draft</b>':', not typed yet'}</p><button data-i="${i}" ${s.ok?'':'disabled'} style="width:${Math.max(22,actLen[i]/most*100).toFixed(1)}%" aria-label="${s.name}. Start here"><canvas aria-hidden="true"></canvas>${s.moments.map(([b,t])=>`<span style="left:${((K.B[b-1][4]-s.t0)/(s.t1-s.t0)*100).toFixed(2)}%">${t}</span>`).join('')}<i></i></button></div>`).join('')+`</div><p class="fine">Typed from the 1882 vocal score. A second reading checked samples of most scenes, so a few wrong notes may remain.${P.act.scenes.some(s=>s.ok&&!s.read)?' A draft has had no second reading yet.':''}</p>`
+ P.s.stop();quiet();shut();const len=P.secs,most=Math.max(...len),K=P.s.core;mem.set('at-'+P.id,K.pos.toFixed(1))
+ el.innerHTML=`<header><button class="pillb" id="pback">${BACK}All music</button><h1>${P.name}</h1><p>${P.sub.split('.')[0]}. Tap anywhere in a scene to start there.</p></header><div class="rows">`+P.act.scenes.map((s,i)=>`<div class="act-row"><h2>${s.name}</h2><p>${s.ok?clockOf(len[i])+(s.read?'':', <b>unchecked</b>'):'Not ready yet'}</p><button data-i="${i}" ${s.ok?'':'disabled'} style="width:${Math.max(22,len[i]/most*100).toFixed(1)}%" aria-label="${s.name}. Start here"><canvas aria-hidden="true"></canvas>${s.moments.map(([b,t])=>`<span style="left:${((K.B[b-1][4]-s.t0)/(s.t1-s.t0)*100).toFixed(2)}%">${t}</span>`).join('')}<i></i></button></div>`).join('')+`</div><p class="fine">Typed from the 1882 vocal score. A second reading checked samples, so a few wrong notes may remain.${P.act.scenes.some(s=>s.ok&&!s.read)?' Unchecked means no second reading yet.':''}${P.act.scenes.some(s=>!s.ok)?' Striped parts are still being typed, and the music stops there.':''}</p>`
  el.hidden=false;$('pback').onclick=()=>shelf(true)
  el.querySelectorAll('.act-row>button').forEach(b=>{
   const s=P.act.scenes[b.dataset.i],mark=b.querySelector('i'),tm=e=>{const r=b.getBoundingClientRect();return s.t0+Math.max(0,Math.min(.999,(e.clientX-r.left)/r.width))*(s.t1-s.t0)}
-  P.act.picture(b.querySelector('canvas'),[s],colOf,phone()?0:20);if(K.pos>=s.t0&&K.pos<s.t1&&K.pos>0){mark.style.left=(K.pos-s.t0)/(s.t1-s.t0)*100+'%';mark.className='on'}
+  P.act.picture(b.querySelector('canvas'),[s],P.col,phone()?0:20);if(K.pos>=s.t0&&K.pos<s.t1&&K.pos>0){mark.style.left=(K.pos-s.t0)/(s.t1-s.t0)*100+'%';mark.className='on'}
   // moment names that would run into each other wait until a finger is near them
   let end=-9;b.querySelectorAll('span').forEach(x=>{const l=x.offsetLeft,w=x.offsetWidth;if(l<end||l+w>b.clientWidth)x.className='no';else end=l+w+8})
   if(!s.ok)return
@@ -162,16 +166,18 @@ function page(show){
 const lost=()=>hint('This part of the score did not load. Check the connection, then try again.',6000)
 // the strip under the score, and the seats, belong to the scene being played
 let sceneNow=-1
-function strip(){const c=$('map').querySelector('canvas');P.act?P.act.picture(c,[P.act.scenes[sceneNow]],colOf):P.s.core.paint(c)}
+// the music stops where the notes are missing. It never runs on into the next part as if nothing were left out
+function stopGap(g){P.s.stop();hint(`${g.s.name} is not ready yet. `+(g.next?`Tap to go on with ${g.next.name}.`:'The act stops here for now.'),7000)}
+function strip(){const c=$('map').querySelector('canvas');P.act?P.act.picture(c,[P.act.scenes[sceneNow]],P.col):P.s.core.paint(c)}
 const span=()=>{const s=P.act&&P.act.scenes[sceneNow];return s?[s.t0,s.t1]:[0,P.s.core.T]}
-function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sceneNow=i;const s=P.act.scenes[i];$('where').innerHTML=`<span>${s.name}</span>`+(s.read?'':' <b>Draft</b>');strip()
- const g=ACT_SEATS.filter(g=>g[3].split(' ').some(l=>s.who.includes(l))).map(g=>[g[0],g[1],g[2],g[3].split(' ').filter(l=>s.who.includes(l)).join(' ')]),n=g.length,k=n>9?4:n>4?Math.ceil(n/2):4;P.seats=s.who.includes('vn1')?PIT_FULL:{sections:g,rows:Array.from({length:Math.ceil(n/k)},(_,r)=>[r*k,Math.min(n,r*k+k)])};pit()}
+function atScene(){const i=P.act.sceneAt(P.s.core.pos);if(i===sceneNow)return;sceneNow=i;const s=P.act.scenes[i];$('where').innerHTML=`<span>${s.name}</span>`+(s.ok?s.read?'':' <b>Unchecked</b>':' <b>Not ready yet</b>');strip()
+ const g=P.all.sections.filter(g=>g[3].split(' ').some(l=>s.who.includes(l))).map(g=>[g[0],g[1],g[2],g[3].split(' ').filter(l=>s.who.includes(l)).join(' ')]),n=g.length,k=n>9?4:n>4?Math.ceil(n/2):4;P.seats=s.who.includes('vn1')?PIT_FULL:{sections:g,rows:Array.from({length:Math.ceil(n/k)},(_,r)=>[r*k,Math.min(n,r*k+k)])};pit()}
 
 /* ---------- every drawn frame: the knob rides on the line, the words follow */
 function frame_(v){
  const K=P?.s.core;if(!K||!v)return;const x=v.ox+v.ux(K.pos)*v.k,kn=$('knob');kn.style.transform=`translateX(${Math.max(34,Math.min(innerWidth-34,x))}px)`
  if(P.s.on){regroup();let s=0;for(const l of K.LN){const n=l.s.findLast(n=>n.at<=K.pos);if(n&&n.at+n[8]>K.pos)s=Math.max(s,n[9])}kn.style.setProperty('--loud',s.toFixed(2))}else kn.style.setProperty('--loud',0)
- if(P.act){atScene();if(P.s.on){const g=P.act.gap(K.pos);if(g!==null){P.s.stop();K.pos=g;P.s.core.start()}}}const [t0,t1]=span();glow_();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
+ if(P.act){atScene();const g=P.s.on&&P.act.gap(K.pos);if(g&&K.pos>g.s.t0+1.5)stopGap(g)}const [t0,t1]=span();glow_();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
 }
 /* ---------- the pit: every seat, lit while it sounds. Hold one with a thumb, or tap it to keep it in front */
 function pit(){
@@ -207,23 +213,30 @@ function phrases(K){ // when each sung sentence starts and ends, from the notes 
 function phraseAt(K){const on=phrases(K).filter(o=>K.pos>=o.a-3&&K.pos<=o.z+2),now=on.filter(o=>o.a<=K.pos+.01);return now.sort((a,b)=>b.a-a.a)[0]||on.sort((a,b)=>a.a-b.a)[0]}
 // what the score says happens on stage, the last thing said in this scene
 const dirAt=bar=>{const s=P.act.scenes[P.act.sceneAt(P.s.core.B[bar-1][4])];return P.act.score.stage.findLast(d=>d[0]<=bar&&d[0]>=s.a)}
+// a very long sentence is shown a few phrases at a time while it is sung; opened, the panel has all of it
+function part(T,W,i){
+ if(T.german.length<=200||open_)return[0,W.length,T.english];i=Math.max(0,i);const cut=(X,p)=>{const o=[0];X.forEach((w,k)=>p.test(w)&&k<X.length-1&&o.push(k+1));return[...o,X.length]},len=(a,b)=>W.slice(a,b).join(' ').length
+ const c=cut(W,/[,;:.!?]$/);let a=0,b=0;for(let k=0;k<c.length-1&&c[k]<=i;k++){if(k&&len(a,c[k+1])>150)a=c[k];b=c[k+1]}for(let k=c.indexOf(b)+1;k<c.length&&len(a,c[k])<=150;k++)b=c[k]
+ const E=T.english.split(' '),x=cut(W,/[;:.!?]$/),y=cut(E,/[;:.!?]$/),k=x.findLastIndex(v=>v<=i);return[a,b,x.length===y.length&&k<x.length-1?E.slice(y[k],y[k+1]).join(' '):T.english]
+}
 function say(){
- const K=P.s.core,bar=K.barAt(K.pos)+K.first,A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],q=phraseAt(K),T=q&&K.SCORE.text[q.t]
- const now=T?q.on.findLast(o=>o[0]<=K.pos+.01)?.[1]:null,key=[P.id,i,T?q.t:'',now,depth,wide&&!P.act,open_,P.act?dirAt(bar)?.[0]:''].join('|');if(key===lastSaid)return;const fresh=lastSaid.split('|').slice(0,3).join()!==key.split('|').slice(0,3).join();lastSaid=key
- const el=$('say'),more=`<span class="more">${UP}</span>`;el.className=T&&!wide?'words'+(T.german.length>85?' long':''):''
- if(T&&!wide){const hot=now===null||now===undefined?-1:T.ids.findLastIndex(w=>w===now);el.innerHTML=`<h2 lang="de">${T.german.split(' ').map((w,j)=>`<b${T.ids[j]===now?' class="now"':''}>${w}</b>`).join(' ')}</h2>${more}<p>${T.english}</p>`}
+ const K=P.s.core,bar=K.barAt(K.pos)+K.first,no=b=>P.act?P.act.num(b-1):b,hole=P.act?.gap(K.pos),A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],q=phraseAt(K),T=q&&K.SCORE.text[q.t]
+ const now=T?q.on.findLast(o=>o[0]<=K.pos+.01)?.[1]:null,key=[P.id,i,T?q.t:'',now,depth,wide&&!P.act,open_,P.act?dirAt(bar)?.[0]:'',hole?.s.name].join('|');if(key===lastSaid)return;const fresh=lastSaid.split('|').slice(0,3).join()!==key.split('|').slice(0,3).join();lastSaid=key
+ const el=$('say'),more=`<span class="more">${UP}</span>`;el.className=T&&!wide&&!hole?'words'+(T.german.length>85?' long':'')+(T.german.length>135?' longer':''):''
+ if(T&&!wide&&!hole){const W=T.german.split(' '),[g0,g1,en]=part(T,W,T.ids.findLastIndex(w=>w===now));el.innerHTML=`<h2 lang="de">${g0?'… ':''}${W.slice(g0,g1).map((w,j)=>`<b${T.ids[j+g0]===now?' class="now"':''}>${w}</b>`).join(' ')}${g1<W.length?' …':''}</h2>${more}<p>${en}</p>`}
+ else if(hole)el.innerHTML=`<h2>${hole.s.name}</h2>${more}<p>Not ready yet. The notes of this part are still being typed.${hole.next?` Tap the music to go on with ${hole.next.name}.`:''}</p>`
  else if(wide&&!P.act)el.innerHTML=`<h2>${P.name}</h2>${more}<p>${P.sub}</p>`
- else if(p&&!p[2]){const d=dirAt(bar);el.innerHTML=`<h2>${p[1]} <small>From bar ${p[0]}</small></h2>${more}<p>${d?'On stage: '+d[1].replace(/^\(|\)$/g,''):''}</p>`}
- else if(p){const end=(A[i+1]?.[0]??K.B.length+K.first)-1;el.innerHTML=`<h2>${p[1]} <small>Bars ${p[0]} to ${end}</small></h2>${more}<p>${p[2+depth]}</p>`}
+ else if(p&&!p[2]){const d=dirAt(bar);el.innerHTML=`<h2>${p[1]} <small>From bar ${no(p[0])}</small></h2>${more}<p>${d?'On stage: '+d[1].replace(/^\(|\)$/g,''):''}</p>`}
+ else if(p){const end=(A[i+1]?.[0]??K.B.length+K.first)-1;el.innerHTML=`<h2>${p[1]} <small>Bars ${no(p[0])} to ${no(end)}</small></h2>${more}<p>${p[2+depth]}</p>`}
  else el.innerHTML=`<h2>${P.name}</h2>${more}<p>${P.sub}</p>`
  if(fresh&&open_)extra()
 }
 function extra(){
  const K=P.s.core,q=phraseAt(K),T=q&&K.SCORE.text[q.t],bar=K.barAt(K.pos)+K.first,A=P.about||[],p=A.findLast(p=>p[0]<=bar),set=(k,names,at)=>`<div role="group">${names.map((n,i)=>`<button data-set="${k}:${i}" aria-pressed="${i===at}">${n}</button>`).join('')}</div>`
  $('extra').innerHTML=(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p&&p[2]?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')
- +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&K.byId.vn1.n.length?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
+ +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&K.byId.vn1?.n.length?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
  <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
- ${T?'<p class="fine">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>':''}${P.act&&!P.act.scenes[sceneNow].read?'<p class="fine">Draft: the notes and words of this scene were typed from the printed score but not yet read a second time.</p>':''}<p class="fine">${K.credit()}</p>`
+ ${T?'<p class="fine">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>':''}${P.act&&P.act.scenes[sceneNow].ok&&!P.act.scenes[sceneNow].read?'<p class="fine">Unchecked: the notes and words of this scene were typed from the printed score but not yet read a second time.</p>':''}<p class="fine">${K.credit()}</p>`
 }
 let picked=null;const meaning_=()=>{if(picked===null)return'Tap a word to see what it means.';const w=P.s.core.SCORE.text[picked/100|0]?.words[picked%100];if(!w)return'Tap a word to see what it means.';if(!w[1])return`<i lang="de">${w[0]}</i>`;return`<i lang="de">${w[0]}</i>: ${w[1]}`}
 function word(w){picked=w;hint(meaning_().replace(/<[^>]+>/g,''),4200)}

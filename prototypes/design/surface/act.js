@@ -1,5 +1,5 @@
-/* A long piece, such as a whole act. Its bars, scene names and a coarse picture come first (act1/act1.js); notes, engraving and words come in sections
-   of about 40 bars, and only those around the moment being heard are in use. Made by act1/build_act.py. Nothing here is about opera only. */
+/* A long piece, such as a whole act. Its bars, scene names and a coarse picture come first (act1/act1.js, act2/act2.js, act3/act3.js); notes, engraving and words come in sections
+   of about 40 bars, and only those around the moment being heard are in use. Made by acts/build_act.py. Nothing here is about opera only. */
 const Act=(A,dir)=>{
 const B=A.bars,T=B.at(-1)[4]+B.at(-1)[0]*4/B.at(-1)[1],SP=40,size=i=>B[i][0]*4/B[i][1],sings=new Set(A.groups.filter(g=>!['piano','bells'].includes(g[0])).flatMap(g=>g[3].split(' ')))
 const score={bars:B,lines:A.lines.map(l=>({...l,n:[],r:[],d:[],sl:[],fm:[],sings:sings.has(l.id)})),tempo:A.tempo,first:1,text:{},stage:A.stage}
@@ -36,9 +36,9 @@ function join_(){
 }
 /* ---------- the coarse picture of one scene, or of the whole act */
 function picture(cv,list,colour,pad=0){
- const W=cv.clientWidth,H=cv.clientHeight;if(!W)return;const q=Math.min(2,devicePixelRatio||1),c=cv.getContext('2d');cv.width=W*q;cv.height=H*q;c.scale(q,q);const t0=list[0].t0,t1=list.at(-1).t1,X=t=>(t-t0)/(t1-t0)*W,h=H-pad,Y=m=>h-h*.06-(m-26)/(96-26)*h*.88
- for(const s of list){const g=c.createLinearGradient(X(s.t0),0,X(s.t1),0),[a,b]=tint(s);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(X(s.t0),0,X(s.t1)-X(s.t0)+1,H)
-  if(!s.ok){c.strokeStyle='#182e2b22';c.lineWidth=1;c.beginPath();for(let x=X(s.t0)-H;x<X(s.t1);x+=9){c.moveTo(x,H);c.lineTo(x+H,0)}c.save();const p=new Path2D;p.rect(X(s.t0),0,X(s.t1)-X(s.t0),H);c.clip(p);c.stroke();c.restore();continue}
+ const W=cv.clientWidth,H=cv.clientHeight;if(!W)return;const wt=s=>s.ok?s.t1-s.t0:s.about_bars*4.2,sum=list.reduce((n,s)=>n+wt(s),0),L=new Map;let run=0;for(const s of list){L.set(s,run/sum*W);run+=wt(s)}const q=Math.min(2,devicePixelRatio||1),c=cv.getContext('2d');cv.width=W*q;cv.height=H*q;c.scale(q,q);let sc=list[0];const X=t=>L.get(sc)+(t-sc.t0)/(sc.t1-sc.t0)*wt(sc)/sum*W,h=H-pad,Y=m=>h-h*.06-(m-26)/(96-26)*h*.88
+ for(const s of list){sc=s;const g=c.createLinearGradient(X(s.t0),0,X(s.t1),0),[a,b]=tint(s);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(X(s.t0),0,X(s.t1)-X(s.t0)+1,H)
+  if(!s.ok){c.strokeStyle='#182e2b45';c.lineWidth=1;c.beginPath();for(let x=X(s.t0)-H;x<X(s.t1);x+=9){c.moveTo(x,H);c.lineTo(x+H,0)}c.save();const p=new Path2D;p.rect(X(s.t0),0,X(s.t1)-X(s.t0),H);c.clip(p);c.stroke();c.restore();continue}
   c.lineCap='round';for(const pass of [0,1])for(const id in s.over){const v=sings.has(id);if(+v!==pass)continue;const o=s.over[id];let t=0;c.strokeStyle=colour(id);c.globalAlpha=v?.95:id.startsWith('piano')?.2:.5;c.lineWidth=(v?3.4:1.6)*Math.min(1,.45+H/160);c.beginPath();for(let i=0;i<o.length;i+=3){t+=o[i];const x=X(s.t0+t),y=Y(o[i+2]);c.moveTo(x,y);c.lineTo(Math.max(x+.7,X(s.t0+t+o[i+1])-.8),y)}c.stroke()}
   c.globalAlpha=1}
 }
@@ -76,9 +76,12 @@ const engine=(clock,files,bar)=>m=>{
  }
 }
 // seconds of a scene at our speeds, for its length on the page
-const secs=(clock,bar)=>scenes.map(s=>{let v=0;for(let i=s.a-1;i<s.z;i++)v+=size(i)*60/B[i][3];return v})
+const secs=()=>scenes.map(s=>{if(!s.ok)return s.about_bars*3.5;let v=0;for(let i=s.a-1;i<s.z;i++)v+=size(i)*60/B[i][3];return v})
 const api={A,score,scenes,sceneAt,near,picture,engine,wash,secs,tint,glyphs:A.glyphs,x:A.x,xn:A.xn,far:46*1300,sings,T,barAt,join(h){host=h;near(h.core.pos)},
  ready:t=>Promise.all([get(at(t)).wait]).then(()=>near(t)),
- gap:t=>{const i=sceneAt(t);if(scenes[i].ok)return null;let k=i;while(k<scenes.length&&!scenes[k].ok)k++;return k<scenes.length?scenes[k].t0:T-.01}}
+ // bar numbers run through the act as far as it is typed without a break, then start at 1 in every scene
+ num:i=>{const s=scenes.findLast(s=>s.a-1<=i);return s.ok?i-s.a+1+s.first:null},
+ // in a part that is not typed yet: that part, and the next one that is
+ gap:t=>{const i=sceneAt(t);return scenes[i].ok?null:{s:scenes[i],next:scenes.slice(i).find(s=>s.ok)}}}
 return api
 }

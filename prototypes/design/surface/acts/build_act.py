@@ -1,12 +1,13 @@
-"""One whole act for the surface: python3 build_act.py STUDY_DIR ENGRAVED_DIR OUT_DIR
+"""One whole act for the surface: python3 build_act.py ACT STUDY_DIR ENGRAVED_DIR OUT_DIR
+ACT         act1, act2 or act3: what belongs to it is in ACT.json
 STUDY_DIR   prototypes/study-mode of the singers' branch, after build_stretch.py has run for each stretch (data/ and musicxml/)
 ENGRAVED_DIR  one folder per stretch with Verovio's drawing (../../merged/engrave/engrave.cjs)
-Writes OUT_DIR/act1.js (bars, names, a coarse picture of every scene) and OUT_DIR/act1-N.json, the notes and engraving in pieces of about 40 bars.
-What belongs to the act is in scenes.json. A stretch without data yet becomes a gap with its name."""
+Writes OUT_DIR/ACT.js (bars, names, a coarse picture of every scene) and OUT_DIR/ACT-N.json, the notes and engraving in pieces of about 40 bars.
+A stretch without data yet becomes a short gap with its name. Bars are numbered through the act up to the first gap, and from 1 in every scene after it."""
 import bisect, json, os, pathlib, re, subprocess, sys
 from lxml import etree as E
-here = pathlib.Path(__file__).resolve().parent; merged = here.parents[1] / 'merged'; ST, EN, OUT = map(pathlib.Path, sys.argv[1:4]); OUT.mkdir(parents=True, exist_ok=True)
-C = json.load(open(here / 'scenes.json')); r = lambda x, n=3: (lambda v: int(v) if v == int(v) else v)(round(float(x), n)); LONG = 40
+here = pathlib.Path(__file__).resolve().parent; merged = here.parents[1] / 'merged'; ID = sys.argv[1]; ST, EN, OUT = map(pathlib.Path, sys.argv[2:5]); OUT.mkdir(parents=True, exist_ok=True)
+C = json.load(open(here / f'{ID}.json')); r = lambda x, n=3: (lambda v: int(v) if v == int(v) else v)(round(float(x), n)); LONG = 40; GAP = 4
 dia = lambda s, o: int(o) * 7 + 'CDEFGAB'.index(s); SEMI = dict(zip('CDEFGAB', (0, 2, 4, 5, 7, 9, 11)))
 src = (merged / 'build_grail.py').read_text(); VOW = eval('{' + src.split('VOW = {', 1)[1].split('}\n', 1)[0] + '}'); VOW.update(json.load(open(ST / 'score/voices/vowels.json')))
 def vowel(s, first, last):
@@ -26,7 +27,13 @@ def vowel(s, first, last):
 def finished(js, eng, last=None):
     d = json.loads((merged / js).read_text().split('=', 1)[1].rstrip().rstrip(';')); e = json.load(open(merged / eng)); return d, e
 def stretch(name):
-    d = json.load(open(ST / f'data/parsifal-{name}.json')); NEW = lambda i: C['same'].get(i, i); X = E.parse(str(ST / f'musicxml/parsifal-{name}.musicxml')).getroot()
+    d = json.load(open(ST / f'data/parsifal-{name}.json')); tidy = lambda w: re.sub(r'(?<=[^\s_])_+(?=\s|$)', '', w)  # a typing sign for a held syllable, not a word
+    for l in d['lines']:
+        for n in l['notes']:
+            if 'syllable' in n: n['syllable'] = tidy(n['syllable'])
+    for q in d['text']['statements']: q['german'] = tidy(q['german']); q['words'] = [[tidy(w[0]), *w[1:]] for w in q['words']]
+    for q in d['stage']: q['english'] = re.sub(r'\s*(\[[^\]]*\bpage \d[^\]]*\]|\([^()]*\bpage \d+\.?\))', '', q['english'])  # notes to ourselves about the print
+    NEW = lambda i: C['same'].get(i, i); X = E.parse(str(ST / f'musicxml/parsifal-{name}.musicxml')).getroot()
     B = []; S = 0
     for b in d['bars']: B.append([*b['time'], b['keyFifths'], b['quarterBpm'], S]); S += b['time'][0] * 4 / b['time'][1]
     div = int(X.find('.//divisions').text); known = {l['id']: l for l in d['lines']}; voices = [l for l in d['lines'] if l['kind'] == 'voice']; ids = [l['id'] for l in voices] + (['bells'] if 'bells' in known else []) + ['piano']; parts = X.findall('part'); assert len(parts) == len(ids)
@@ -105,12 +112,13 @@ def load(n):
     if n == 'grail': d, e = finished('grail-data.js', 'engraving-grail.json'); d.update(moments=[], read=bool(json.load(open(ST / 'score/voices/grail-text.json')).get('second_reading', {}).get('independent'))); return d, e
     return stretch(n) if (ST / f'data/parsifal-{n}.json').exists() and (EN / n / 'full.svg').exists() else None
 # ---------- joined: one row of bars, one row of x
-BARS = []; X0 = []; XN = []; scenes = []; pieces = []; glyph = {}; glyphs = []; lines = {}; order = []; texts = 0; stage = []; tempo = []; beat = 0; x = 965; key = None; clefs = {}; prev = {}
+BARS = []; X0 = []; XN = []; scenes = []; pieces = []; glyph = {}; glyphs = []; lines = {}; order = []; texts = 0; stage = []; tempo = []; beat = 0; x = 965; known = True; key = None; clefs = {}; prev = {}
 size = lambda b: b[0] * 4 / b[1]
 for sc in C['scenes']:
-    parts = [load(n) for n in sc['from']]; a = len(BARS) + 1; mom = [[a + b - 1, t] for b, t in sc.get('moments', [])]; ok = all(parts); over = {}; b0 = beat; who = []
+    parts = [load(n) for n in sc['from']]; a = len(BARS) + 1; ok = all(parts); mom = [[a + b - 1, t] for b, t in sc.get('moments', [])] if ok else []; over = {}; b0 = beat; who = []
     if not ok:
-        for _ in range(sc['bars']): BARS.append([4, 4, 0, 60, r(beat)]); X0.append(x); XN.append(x + 60); beat += 4; x += 900
+        known = False
+        for _ in range(GAP): BARS.append([4, 4, 0, 60, r(beat)]); X0.append(x); XN.append(x + 60); beat += 4; x += 900
         key = None
     for part in parts if ok else []:
         d, e = part; first = len(BARS) + 1; n = len(d['bars']); B = d['bars']; E_ = e['lines']; at = e['at']; bx = e['bars'][:n + 1]; base = B[0][4]; off = beat - base
@@ -162,10 +170,10 @@ for sc in C['scenes']:
         m.sort(); last = 0; flat = []
         for t, z, p in m: flat += [t - last, z, p]; last = t
         over[id_] = flat
-    scenes.append(dict(name=sc['name'], a=a, z=len(BARS), sub=sc.get('sub', ''), about=sc.get('about'), ok=ok, read=ok and not sc.get('draft') and bool(sc.get('checked') or all(p[0]['read'] for p in parts)), moments=sorted(mom), who=who, over=over)); print(sc['name'], a, len(BARS), 'typed' if ok else 'GAP', 'read twice' if scenes[-1]['read'] else 'draft')
+    scenes.append(dict(name=sc['name'], a=a, z=len(BARS), first=a if known else 1, **({} if ok else {'about_bars': sc['bars']}), sub=sc.get('sub', ''), about=sc.get('about'), ok=ok, read=ok and not sc.get('draft') and bool(sc.get('checked') or all(p[0]['read'] for p in parts)), moments=sorted(mom), who=who, over=over)); print(sc['name'], a, len(BARS), 'typed' if ok else 'GAP', 'read twice' if scenes[-1]['read'] else 'draft')
 X0.append(r(x))
 rank = {l: i for i, l in enumerate(x for g in C['groups'] for x in g[3].split())}; orch = [i for i in order if i not in rank]; order = orch + sorted((i for i in order if i in rank), key=lambda i: rank[i]); print('lines', len(order), 'without a group:', orch)
-for i, P in enumerate(pieces): (OUT / f'act1-{i}.json').write_text(json.dumps({k: v for k, v in P.items()}, separators=(',', ':'), ensure_ascii=False))
+for i, P in enumerate(pieces): (OUT / f'{ID}-{i}.json').write_text(json.dumps({k: v for k, v in P.items()}, separators=(',', ':'), ensure_ascii=False))
 A = dict(id=C['id'], name=C['name'], sub=C['sub'], bars=BARS, x=X0, xn=XN, scenes=scenes, pieces=[[P['a'], P['z']] for P in pieces], glyphs=glyphs, lines=[lines[i] for i in order], groups=[[*g[:3], ' '.join(i for i in g[3].split() if i in lines)] for g in C['groups'] if any(i in lines for i in g[3].split())], tempo=tempo, stage=stage)
-(OUT / 'act1.js').write_text('const ACT1=' + json.dumps(A, separators=(',', ':'), ensure_ascii=False))
-print('bars', len(BARS), 'pieces', len(pieces), 'act1.js', os.path.getsize(OUT / 'act1.js') // 1024, 'KB; pieces', sum(os.path.getsize(OUT / f'act1-{i}.json') for i in range(len(pieces))) // 1024, 'KB, largest', max(os.path.getsize(OUT / f'act1-{i}.json') for i in range(len(pieces))) // 1024)
+(OUT / f'{ID}.js').write_text(f'const {ID.upper()}=' + json.dumps(A, separators=(',', ':'), ensure_ascii=False))
+print('bars', len(BARS), 'pieces', len(pieces), ID, os.path.getsize(OUT / f'{ID}.js') // 1024, 'KB; pieces', sum(os.path.getsize(OUT / f'{ID}-{i}.json') for i in range(len(pieces))) // 1024, 'KB, largest', max(os.path.getsize(OUT / f'{ID}-{i}.json') for i in range(len(pieces))) // 1024)

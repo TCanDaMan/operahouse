@@ -1,0 +1,12 @@
+{"id":"act3","name":"Act III","sub":"Parsifal. The whole act, with voices, words and piano",
+ "scenes":[
+ {"from":["act3-p202"],"name":"Gurnemanz finds Kundry","bars":239,"moments":[[1,"Orchestra alone"],[49,"A groan"],[68,"Kundry is found"],[140,"Kundry has changed"],[167,"The stranger in armor"]]},
+ {"from":["act3-p213"],"name":"Parsifal comes back","bars":321,"moments":[[1,"Gurnemanz knows the spear"],[47,"His wandering"],[96,"News of the Grail knights"],[183,"Parsifal blames himself"],[221,"The spring"],[285,"Washing his feet"]]},
+ {"from":["act3-p229"],"name":"Good Friday","bars":270,"moments":[[1,"The anointing"],[46,"Kundry is baptized"],[81,"The meadow"],[105,"Why nature smiles"],[184,"Thanks"],[220,"The meadow laughs"],[243,"To the castle"]]},
+ {"from":["act3-p240"],"name":"Titurel’s funeral","bars":191,"moments":[[1,"The walk"],[35,"Two processions"],[82,"The knights turn on Amfortas"],[112,"Amfortas to his father"],[166,"The knights press closer"]]},
+ {"from":["act3-p251"],"name":"Parsifal heals Amfortas","bars":106}],
+ "groups":[
+ ["gur","Gurnemanz","g1","gur"],["kun","Kundry","g2","kun"],["pars","Parsifal","g4","pars"],["amf","Amfortas","g3","amf"],
+ ["zug1","First knights","g7","t1 t1b b1 b1b"],["zug2","Second knights","g8","t2 t2b b2 b2b"],["bells","Bells","b","bells"],["piano","Piano","t","pianoR pianoL"]],
+ "same":{"par":"pars"},
+ "names":{"gur":"Gurnemanz","kun":"Kundry","pars":"Parsifal","amf":"Amfortas","t1":"First knights, tenors","t1b":"First knights, tenors, lower","b1":"First knights, basses","b1b":"First knights, basses, lower","t2":"Second knights, tenors","t2b":"Second knights, tenors, lower","b2":"Second knights, basses","b2b":"Second knights, basses, lower","bells":"Bells","pianoR":"Piano, right","pianoL":"Piano, left"}}

@@ -170,6 +170,9 @@ function paintScore(q){
  const gap=sp*4*a;if(a>.25&&look!==2){c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,sp*.11);
   for(const [,r] of seen){if(r.v<.05)continue;c.globalAlpha=v.apart*r.o*(a-.25)/.75*step(sp,1.8,3.6);if(c.globalAlpha<.01)continue;c.beginPath();const ry=r.y+r.lift;for(let i=0;i<5;i++){const y=oy+(ry+i)*sp;c.moveTo(Math.max(0,barX(0)),y);c.lineTo(Math.min(W,ox+XT*k),y)}for(let b=b0;b<=b1+1;b++){const x=barX(b);c.moveTo(x,oy+ry*sp);c.lineTo(x,oy+(ry+4)*sp)}c.stroke()}}
  if(barX(b0+1)-barX(b0)>12){c.globalAlpha=.16*(look===2?1:1-n);c.strokeStyle=INK;c.lineWidth=1;c.beginPath();for(let b=b0;b<=b1+1;b++){c.moveTo(barX(b),28);c.lineTo(barX(b),H)}c.stroke()}
+ // a part of the act that is not typed yet: striped, with its name, so nobody takes the two sides for neighbours
+ if(act)for(const s of act.scenes){if(s.ok||s.a-1>b1||s.z-1<b0)continue;const x0=Math.max(-20,barX(s.a-1)),x1=Math.min(W+20,barX(s.z)),m=(Math.max(x0,PL)+x1)/2;c.save();c.beginPath();c.rect(x0,26,x1-x0,H);c.clip();c.globalAlpha=1;c.fillStyle=PAPER;c.fillRect(x0,26,x1-x0,H);c.globalAlpha=.13;c.strokeStyle=INK;c.lineWidth=1.5;c.beginPath();const o=((ox%22)+22)%22;for(let x=Math.floor((x0-H)/22)*22+o;x<x1;x+=22){c.moveTo(x,H);c.lineTo(x+H,0)}c.stroke()
+  c.globalAlpha=1;const y=26+(H-26-inset())*.45,w=x1-Math.max(x0,PL);if(w>150){c.textAlign='center';c.fillStyle=PAPER;c.fillRect(m-Math.min(w,330)/2,y-40,Math.min(w,330),74);c.fillStyle=INK;c.font=`${Math.min(27,w/11)}px Baskerville,"Times New Roman",serif`;c.fillText(s.name,m,y-8,w-20);c.font='15px "Helvetica Neue",Arial,sans-serif';c.fillText('Not ready yet',m,y+17,w-20);c.textAlign='left'}c.restore()}
  // ribbons
  const wide=Math.max(2,lerp(2.8,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),rib=look===1?lerp(.85,.3,n):look===2?.8:lerp(.85,0,n)
  if(rib>.01)for(const pass of [0,1,2])for(const [l,r] of seen){if(pass!==(state.front().includes(l.id)?2:mine.has(l.id)?1:0))continue
@@ -247,7 +250,7 @@ function names(seen,b0,b1,barX,t0){
  const w=barX(b0+1)-barX(b0),avg=(barX(Math.min(B.length,b1+1))-barX(b0))/(b1+1-b0),by=[1,2,5,10,20].find(s=>s*Math.min(w>0?avg:1e9,avg)>38)||20;c.textAlign='left'
  const said=[];if(sp>1.6)for(const [b,t,eq] of tempo){const i=b-1;if(i<b0||i>b1)continue;const x=barX(i)+26;c.globalAlpha=1;c.fillStyle=INK;c.font=`700 14px Baskerville,"Times New Roman",serif`;c.fillText(t,x,17);let e=x+(t?c.measureText(t).width+10:0);if(eq){e=equal(eq,e,16)}said.push([x-4,e+8])}
  c.font=`600 12px ${sans}`;c.fillStyle='#53615a'
- for(let b=b0;b<=b1;b++){if((b+first)%by&&!(b===0&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(b+first,x,17)}
+ for(let b=b0;b<=b1;b++){const no=act?act.num(b):b+first;if(no===null||no%by&&!(no===1&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(no,x,17)}
  if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;const ends=[];places.forEach(([b,t])=>{const x=barX(b-1);let j=0;while(ends[j]>x-6)j++;ends[j]=x+5+c.measureText(t).width;const y=H-inset()-8-j*18;c.fillRect(x,y-12,1.5,14+j*18);c.fillText(t,x+5,y)})}
  c.globalAlpha=1
 }
