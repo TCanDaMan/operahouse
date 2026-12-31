@@ -1,0 +1,1116 @@
+# Act I, pages 56-67: Gurnemanz leads Parsifal to the Grail castle; the transformation; the knights enter (chorus);
+# the youths' and the boys' choruses; Titurel's voice, as far as "Muss ich sterben, vom" (the sentence goes on in act1-p068).
+# Source: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882, project files study-mode/scans. Read by eye.
+# Bars count from 1 at the first bar of page 56. Format: METHOD.md.
+# Voices: tenors are entered an octave below the print. jten1b and jten2b are the lower notes where a tenor line divides.
+# Until a line divides, its b line repeats the upper one from the start of the sentence, so that the words are whole.
+# The knights are printed on two staves, tenors and basses, at the same sounding pitch throughout.
+# G1 = the bells, G2 = trumpets and trombones on stage (page 59), at sounding pitch.
+N gur bass E2 F4 | Gurnemanz
+N pars treble8 C3 A5 | Parsifal
+N ritT treble8 C3 E4 | Gralsritter (knights of the Grail), tenors
+N ritB bass C3 E4 | Gralsritter (knights of the Grail), basses
+N jalt treble A3 C5 | Jünglinge (youths), altos
+N jten1 treble8 F3 A4 | Jünglinge (youths), 1st tenors
+N jten1b treble8 F3 A4 | Jünglinge (youths), 1st tenors, lower part where divided
+N jten2 treble8 D3 A4 | Jünglinge (youths), 2nd tenors
+N jten2b treble8 D3 A4 | Jünglinge (youths), 2nd tenors, lower part where divided
+N ksop1 treble G4 A5 | Knaben (boys), 1st sopranos
+N ksop2 treble Eb4 F5 | Knaben (boys), 2nd sopranos
+N ksop3 treble C4 D5 | Knaben (boys), 3rd sopranos
+N kalt treble Eb3 A4 | Knaben (boys), altos
+N tit bass Bb2 D4 | Titurel's voice
+
+T 1 4/4
+
+S 56 1 1 4
+S 56 2 5 8
+S 56 3 9 12
+S 56 4 13 17
+S 57 1 18 21
+S 57 2 22 25
+S 57 3 26 29
+S 57 4 30 33
+S 58 1 34 38
+S 58 2 39 43
+S 58 3 44 47
+S 58 4 48 51
+S 58 5 52 55
+S 59 1 56 58
+S 59 2 59 62
+S 59 3 63 66
+S 59 4 67 71
+S 59 5 72 78
+S 60 1 79 82
+S 60 2 83 86
+S 60 3 87 88
+S 60 4 89 90
+S 61 1 91 96
+S 61 2 97 102
+S 61 3 103 107
+S 62 1 108 112
+S 62 2 113 117
+S 62 3 118 122
+S 63 1 123 124
+S 63 2 125 126
+S 63 3 127 128
+S 64 1 129 131
+S 64 2 132 134
+S 64 3 135 137
+S 65 1 138 141
+S 65 2 142 145
+S 65 3 146 150
+S 66 1 151 155
+S 66 2 156 160
+S 67 1 161 166
+S 67 2 167 173
+S 67 3 174 180
+T 154 6/4
+T 167 4/4
+K 1 -2
+K 2 3
+K 9 -3
+K 13 4
+K 26 1
+K 29 -2
+K 35 -4
+K 54 0
+K 56 -2
+K 62 -3
+K 75 0
+K 109 -3
+K 117 0
+K 129 -3
+K 147 0 piano only; the voices keep -3
+K 151 -3
+K 154 -4
+W 2 0 Langsam und feierlich.
+W 129 0 Voriges Zeitmaass.
+W 166 0 Immer noch langsamer werdend.
+W 170 0 Sehr langsam.
+
+V gur 1 | 0+4:r
+V gur 2 | 0+4:r
+V gur 3 | 0+1.5:r 1.5+.5:F#3=Vom 2+.75:F#3=Ba- 2.75+.25:F#3=de 3+.5:G#3=kehrt 3.5+.5:G#3=der
+V gur 4 | 0+.5:A3=Kö- .5+.5:C#3=nig 1+1:E3=heim; 2+2:r
+V gur 5 | 0+1:r 1+1:E3=hoch 2+1.5:F#3=steht 3.5+.5:B3=die
+V gur 6 | 0+1:B3=Son- 1+.5:E3=ne: 1.5+2:r 3.5+.5:C4=nun
+V gur 7 | 0+.5:B3=lass' .5+.5:B3=zum 1+.75:A3=from- 1.75+.25:A3=men 2+.5:A3=Mah- 2.5+.5:E3=le 3+.5:E3=mich 3.5+.25:E3=dich 3.75+.25:E3=ge-
+V gur 8 | 0+1:E3=lei- 1+.5:G3=ten, 1.5+1:r 2.5+.5:G3=denn 3+.5:Eb3=bist 3.5+.5:Eb3=du
+V gur 9 | 0+2:G3=rein, 2+1:r 3+1:G3=wird
+V gur 10 | 0+1.5:Bb3=nun 1.5+.5:G3=der 2+1.5:C4=Gral 3.5+.5:Eb3=dich
+V gur 11 | 0+1.5:Ab3=trän- 1.5+.5:G3=_ 2+.5:F3=ken 2.5+.5:G3=_ 3+.5:Ab3=und 3.5+.5:Bb3=_
+V gur 12 | 0+2:Bb3=spei- 2+.5:Eb3=sen. 2.5+1.5:r
+V gur 13 | 0+4:r
+V gur 14 | 0+3.5:r 3.5+.5:F#3=Das
+V gur 15 | 0+.75:F#3=sagt .75+.25:B3=sich 1+1:D#3=nicht; 2+1:r 3+1:G#3=doch,
+V gur 16 | 0+1:r 1+.5:G#3=bist 1.5+.5:G#3=du 2+.5:E3=selbst 2.5+.5:F#3=zu 3+.5:G#3=ihm 3.5+.5:A#3=er-
+V gur 17 | 0+1:B3=ko- 1+.5:D#3=ren, 1.5+.5:r 2+1:G#3=bleibt 3+.5:G#3=dir 3.5+.5:B3=die
+V gur 18 | 0+1.5:A#3=Kun- 1.5+.5:F#3=de 2+1.5:F#3=un- 3.5+.25:A#3=ver- 3.75+.25:G#3=_
+V gur 19 | 0+1:F#3=lo- 1+.5:E#3=ren. 1.5+2:r 3.5+.5:D#3=Und
+V gur 20 | 0+1:G#3=sieh'! 1+3:r
+V gur 21 | 0+1.5:r 1.5+.5:E3=Mich 2+1:B2=dünkt, 3+.5:r 3.5+.5:C#3=dass
+V gur 22 | 0+.5:E3=ich .5+.5:E3=dich 1+.75:E3=recht 1.75+.25:G#3=er- 2+1:B2=kannt: 3+.5:r 3.5+.5:E3=kein
+V gur 23 | 0+1:G#3=Weg 1+1:E3=führt 2+.5:E3=zu 2.5+.5:E3=ihm 3+.5:E3=durch 3.5+.5:F#3=das
+V gur 24 | 0+1:D#3=Land, 1+2:r 3+1:D3=und
+V gur 25 | 0+1:G3=Nie- 1+1:F#3=mand 2+.75:E3=könn- 2.75+.25:G3=te 3+.5:G3=ihn 3.5+.5:G3=be-
+V gur 26 | 0+1:F#3=schrei- 1+1:E3=ten, 2+1:r 3+1:G3=den
+V gur 27 | 0+1:B3=er 1+1:G3=nicht 2+.5:G3=sel- 2.5+.5:A3=ber 3+.5:B3=möcht' 3.5+.5:C#4=ge-
+V gur 28 | 0+1:D4=lei- 1+1:D3=ten. 2+2:r
+V gur 29 | 0+4:r
+V gur 30 | 0+4:r
+V gur 31 | 0+3.5:r 3.5+.5:D3=Du
+V gur 32 | 0+1:F3=sieh'st, 1+.5:r 1.5+.5:F3=mein 2+1:Bb3=Sohn, 3+.5:r 3.5+.5:G3=zum
+V gur 33 | 0+1:C4=Raum 1+1:G3=wird 2+1:Bb3=hier 3+1/3:Bb3=~ 10/3+1/3:D4=_ 11/3+1/3:C4=die
+V gur 34 | 0+1:F3=Zeit. 1+3:r
+V gur 79 | 0+4:r
+V gur 80 | 0+4:r
+V gur 81 | 0+.5:r .5+.5:C4=Nun 1+.75:C4=ach- 1.75+.25:C4=te 2+.5:A3=wohl, 2.5+.25:r 2.75+.25:F3=und 3+.5:D3=lass' 3.5+.5:D3=mich
+V gur 82 | 0+1:A3=seh'n: 1+1:r 2+.5:r 2.5+.5:A3=bist 3+.5:A3=du 3.5+.5:A3=ein
+V gur 83 | 0+1:A3=Thor 1+.5:r 1.5+.5:G3=und 2+1:C4=rein, 3+.5:r 3.5+.5:Ab3=welch'
+V gur 84 | 0+.75:Db4=Wis- .75+.25:Db4=sen 1+.5:A3=dir 1.5+.5:A3=auch 2+.5:F3=mag 2.5+.5:G3=be- 3+.5:A3=schie- 3.5+.5:B3=den
+V gur 85 | 0+1:C4=sein. 1+3:r
+V pars 13 | 0+1:r 1+1:F#4=Wer 2+1:r 3+1:G#4=ist
+V pars 14 | 0+.5:r .5+.5:G#4=der 1+1:B4=Gral? 2+2:r
+V pars 28 | 0+3:r 3+1:Bb4=Ich
+V pars 29 | 0+.75:Bb4=schrei- .75+.25:D5=te 1+1:G4=kaum, 2+1.5:r 3.5+.5:Bb4=doch
+V pars 30 | 0+.75:Bb4=wähn' .75+.25:Bb4=ich 1+1:Bb4=mich 2+1:r 3+1:D5=schon
+V pars 31 | 0+1:F4=weit. 1+3:r
+V ritB 91 | 0+4:r
+V ritB 92 | 0+4:r
+V ritB 93 | 0+1:r 1+1:C3=Zum 2+1.5:C4=letz- 3.5+.5:C4=ten
+V ritB 94 | 0+1:B3=Lie- 1+1:A3=bes- 2+2:G3=mah-
+V ritB 95 | 0+2:G3=~ 2+1:E3=le 3+.5:r 3.5+.5:E3=ge-
+V ritB 96 | 0+1:F3=rüs- 1+1:G3=tet 2+1:A3=Tag 3+1:B3=für
+V ritB 97 | 0+2:C4=Tag, 2+2:r
+V ritB 98 | 0+4:r
+V ritB 99 | 0+4:r
+V ritB 100 | 0+4:r
+V ritB 101 | 0+1:r 1+1:C3=gleich 2+1.5:C4=ob 3.5+.5:C4=zum
+V ritB 102 | 0+1:B3=letz- 1+1:A3=ten 2+2:G3=Ma-
+V ritB 103 | 0+2:G3=~ 2+1:E3=le 3+.5:r 3.5+.5:E3=es
+V ritB 104 | 0+1:F3=heut' 1+1:Bb3=uns 2+1:A3=letz- 3+1:G#3=en
+V ritB 105 | 0+1:A3=mag, 1+3:r
+V ritB 106 | 0+4:r
+V ritB 107 | 0+4:r
+V ritB 108 | 0+4:r
+V ritB 109 | 0+1:r 1+1:Eb3=wer 2+1:Bb3=gu- 3+1:C4=ter
+V ritB 110 | 0+3:G3=That 3+1:G3=sich
+V ritB 111 | 0+4:Bb3=freu't,
+V ritB 112 | 0+4:r
+V ritB 113 | 0+1:r 1+1:Gb3=ihm 2+1:Db4=wird 3+1:Eb4=das
+V ritB 114 | 0+3:Bb3=Mahl 3+1:Bb3=er-
+V ritB 115 | 0+4:Db4=neu't:
+V ritB 116 | 0+4:r
+V ritB 117 | 0+1:r 1+1:A3=der 2+2:D4=La-
+V ritB 118 | 0+4:D4=~
+V ritB 119 | 0+1:D4=~ 1+1:C#4=bung 2+1:F#3=darf 3+1:G#3=er
+V ritB 120 | 0+2:A3=nah'n, 2+1:r 3+1:B3=die
+V ritB 121 | 0+3:B3=hehr- 3+1:C#4=ste
+V ritB 122 | 0+2:D4=Gab' 2+2:G3=em-
+V ritB 123 | 0+4:C4=pfah'n.
+V jalt 129 | 0+3:r 3+1:Bb3=Den
+V jalt 130 | 0+1:Bb4=sün- 1+1/3:Bb4=~ 4/3+1/3:Bb4=di- 5/3+1/3:Bb4=gen 2+1:Bb4=Wel- 3+1:A4=ten,
+V jalt 131 | 0+.5:A4=~ .5+.5:A4=mit 1+2:Ab4=tau- 3+1:G4=send
+V jalt 132 | 0+.5:Bb4=Schmer- .5+.5:Ab4=_ 1+.5:Gb4=zen, 1.5+.5:F4=wie 2+.5:F4=einst 2.5+.5:Gb4=_ 3+1/3:Gb4=~ 10/3+1/3:F4=sein 11/3+1/3:E4=_
+V jalt 133 | 0+1:E4=Blut 1+2:D#4=_ 3+1/3:D#4=~ 10/3+1/3:D#4=ge- 11/3+1/3:E4=_
+V jalt 134 | 0+1.75:E4=flos- 1.75+.25:F#4=_ 2+1:G4=sen, 3+1:r
+V jalt 138 | 0+3:r 3+.75:Bb3=dem 3.75+.25:Bb4=Er-
+V jalt 139 | 0+3:Bb4=lö- 3+1:A4=sung's-
+V jalt 140 | 0+1:A4=hel- 1+1:Ab4=den 2+.5:Ab4=~ 2.5+.5:Ab4=sei 3+.5:Gb4=nun 3.5+.5:Fb4=mit
+V jalt 141 | 0+.5:Ab4=freu- .5+.5:Gb4=_ 1+.5:Fb4=di- 1.5+.5:Eb4=gem 2+.5:Eb4=Her- 2.5+.5:Fb4=zen 3+1/3:Fb4=~ 10/3+1/3:Eb4=mein 11/3+1/3:Db4=_
+V jalt 142 | 0+1:Db4=~ 1+2:Cb4=Blut 3+1:Bb3=ver-
+V jalt 143 | 0+.5:Db4=gos- .5+.5:Cb4=sen: 1+3:r
+V jalt 144 | 0+4:r
+V jalt 145 | 0+1:r 1+1:Bb3=der 2+2:Eb4=Leib,
+V jalt 146 | 0+1:Eb4=~ 1+1:F4=den 2+1:Gb4=Er 3+1/3:Gb4=~ 10/3+1/3:F4=_ 11/3+1/3:Eb4=zur
+V jalt 147 | 0+1:Db4=Sühn' 1+1:Eb4=uns 2+1:Fb4=bot, 3+.5:Fb4=~ 3.5+.5:r
+V jalt 148 | 0+4:r
+V jalt 149 | 0+1:r 1+1:Cb4=er 2+2:Fb4=leb'
+V jalt 150 | 0+1:Fb4=~ 1+1:Gb4=in 2+1:Ab4=uns 3+1/3:Ab4=~ 10/3+1/3:Gb4=_ 11/3+1/3:Fb4=durch
+V jalt 151 | 0+3:Eb4=sei- 3+1:Bb3=nen
+V jalt 152 | 0+1:Bb3=Tod; 1+.5:Bb3=~ 1.5+2.5:r
+V jten1 129 | 0+3:r 3+1:Bb3=Den
+V jten1 130 | 0+1:Gb4=sün- 1+1/3:Gb4=~ 4/3+1/3:Gb4=di- 5/3+1/3:Gb4=gen 2+1:Gb4=Wel- 3+1:F4=ten,
+V jten1 131 | 0+.5:F4=~ .5+.5:F4=mit 1+2:Fb4=tau- 3+1/3:Fb4=~ 10/3+1/3:Eb4=_ 11/3+1/3:Db4=send
+V jten1 132 | 0+1:Eb4=Schmer- 1+1/3:Ebb4=zen, 4/3+1/3:Db4=_ 5/3+1/3:Cb4=wie 2+.5:Ebb4=einst 2.5+.5:Db4=_ 3+1:C4=sein
+V jten1 133 | 0+2:C4=Blut 2+1:B3=_ 3+1/3:B3=~ 10/3+1/3:A3=_ 11/3+1/3:G3=ge-
+V jten1 134 | 0+1.75:G3=flos- 1.75+.25:A3=_ 2+1:B3=sen, 3+1:r
+V jten1 138 | 0+3:r 3+.75:Bb3=dem 3.75+.25:Bb3=Er-
+V jten1 139 | 0+3:Gb4=lö- 3+1:F4=sung's-
+V jten1 140 | 0+1:F4=hel- 1+1:Fb4=den 2+.5:Fb4=~ 2.5+.5:Fb4=sei 3+.5:Eb4=nun 3.5+.5:Db4=mit
+V jten1 141 | 0+1:Eb4=freu- 1+.5:Cb4=di- 1.5+.5:Cb4=gem 2+1:Cb4=Her- 3+.5:Cb4=zen 3.5+.5:Cb4=mein
+V jten1 142 | 0+1.5:Gb3=Blut 1.5+.5:G3=ver- 2+.5:G3=gos- 2.5+1:Ab3=_ 3.5+.5:Gb3=_
+V jten1 143 | 0+1:Gb3=sen: 1+3:r
+V jten1 144 | 0+4:r
+V jten1 145 | 0+1:r 1+1:Bb3=der 2+2:Eb4=Leib,
+V jten1 146 | 0+1:Eb4=~ 1+1:F4=den 2+1:Eb4=Er 3+2/3:Eb4=~ 11/3+1/3:Cb4=zur
+V jten1 147 | 0+1:Bb3=Sühn' 1+1:Eb4=uns 2+1:Cb4=bot, 3+.5:Cb4=~ 3.5+.5:r
+V jten1 148 | 0+4:r
+V jten1 149 | 0+1:r 1+1:Cb4=er 2+2:Fb4=leb'
+V jten1 150 | 0+1:Fb4=~ 1+1:Gb4=in 2+1:Fb4=uns 3+2/3:Fb4=~ 11/3+1/3:Db4=durch
+V jten1 151 | 0+2:Cb4=sei- 2+2:Bb3=nen
+V jten1 152 | 0+1:Bb3=Tod; 1+.5:Bb3=~ 1.5+2.5:r
+V jten2 129 | 0+4:r
+V jten2 130 | 0+.5:r .5+.5:Bb3=Den 1+2:Eb4=sün- 3+1/3:Eb4=~ 10/3+1/3:Db4=di- 11/3+1/3:C4=gen
+V jten2 131 | 0+.5:C4=Wel- .5+.5:Db4=_ 1+.5:Db4=ten 1.5+.5:Db4=mit 2+1:Db4=tau- 3+1/3:Db4=~ 10/3+1/3:Cb4=_ 11/3+1/3:Bb3=send
+V jten2 132 | 0+1:Cb4=Schmer- 1+.5:Cb4=zen, 1.5+.5:Ab3=wie 2+.5:Cb4=einst 2.5+1:Bbb3=_ 3.5+.5:A3=sein
+V jten2 133 | 0+3:A3=Blut 3+.5:F#3=_ 3.5+.5:B3=ge-
+V jten2 134 | 0+2:B3=flos- 2+1:E3=sen, 3+1:r
+V jten2 138 | 0+3:r 3+.75:Bb3=dem 3.75+.25:Bb3=Er-
+V jten2 139 | 0+3:Eb4=lö- 3+1/3:Eb4=~ 10/3+1/3:Db4=_ 11/3+1/3:C4=sung's-
+V jten2 140 | 0+.5:C4=hel- .5+.5:Db4=_ 1+.5:Db4=den 1.5+.5:Db4=sei 2+1.5:Bb3=nun 3.5+.5:Bb3=mit
+V jten2 141 | 0+1:Cb4=freu- 1+.5:Ab3=di- 1.5+.5:Ab3=gem 2+1:Ab3=Her- 3+.5:G3=zen 3.5+.5:Ab3=mein
+V jten2 142 | 0+.5:D3=Blut .5+1:Eb3=_ 1.5+.5:Eb3=ver- 2+2:Fb3=gos-
+V jten2 143 | 0+1:Eb3=sen: 1+3:r
+V jten2 144 | 0+4:r
+V jten2 145 | 0+1:r 1+1:Bb3=der 2+2:Eb4=Leib,
+V jten2 146 | 0+1:Eb4=~ 1+1:Db4=den 2+1:Cb4=Er 3+2/3:Ab3=zur 11/3+1/3:F3=_
+V jten2 147 | 0+1:Gb3=Sühn' 1+1:Cb4=uns 2+1:Fb3=bot, 3+.5:Fb3=~ 3.5+.5:r
+V jten2 148 | 0+4:r
+V jten2 149 | 0+1:r 1+1:Cb4=er 2+2:Fb4=leb'
+V jten2 150 | 0+1:Fb4=~ 1+1:Eb4=in 2+1:Db4=uns 3+2/3:Bb3=durch 11/3+1/3:Gb3=_
+V jten2 151 | 0+2:Ab3=sei- 2+2:Bb3=nen
+V jten2 152 | 0+1:G3=Tod; 1+.5:G3=~ 1.5+2.5:r
+V jten1b 145 | 0+1:r 1+1:Bb3=der 2+2:Eb4=Leib,
+V jten1b 146 | 0+1:Eb4=~ 1+1:Db4=den 2+1:Eb4=Er 3+2/3:Cb4=_ 11/3+1/3:Ab3=zur
+V jten1b 147 | 0+1:Bb3=Sühn' 1+1:Cb4=uns 2+1:Ab3=bot, 3+.5:Ab3=~ 3.5+.5:r
+V jten1b 148 | 0+4:r
+V jten1b 149 | 0+1:r 1+1:Cb4=er 2+2:Fb4=leb'
+V jten1b 150 | 0+1:Fb4=~ 1+1:Eb4=in 2+1:Fb4=uns 3+2/3:Db4=_ 11/3+1/3:Bb3=durch
+V jten1b 151 | 0+2:Cb4=sei- 2+2:Bb3=nen
+V jten1b 152 | 0+1:Bb3=Tod; 1+.5:Bb3=~ 1.5+2.5:r
+V jten2b 145 | 0+1:r 1+1:Bb3=der 2+2:Eb4=Leib,
+V jten2b 146 | 0+1:Eb4=~ 1+1:Db4=den 2+1:Cb4=Er 3+2/3:Ab3=zur 11/3+1/3:F3=_
+V jten2b 147 | 0+1:Gb3=Sühn' 1+1:Cb4=uns 2+1:Fb3=bot, 3+.5:Fb3=~ 3.5+.5:r
+V jten2b 148 | 0+4:r
+V jten2b 149 | 0+1:r 1+1:Cb4=er 2+2:Fb4=leb'
+V jten2b 150 | 0+1:Fb4=~ 1+1:Eb4=in 2+1:Db4=uns 3+2/3:Bb3=durch 11/3+1/3:Gb3=_
+V jten2b 151 | 0+2:Ab3=sei- 2+2:Bb3=nen
+V jten2b 152 | 0+1:Eb3=Tod; 1+.5:Eb3=~ 1.5+2.5:r
+V ksop1 154 | 0+5:r 5+1:Eb5=Der
+V ksop1 155 | 0+1:Ab5=Glau- 1+1:G5=_ 2+1:F5=be 3+2:Eb5=lebt; 5+1:F5=die
+V ksop1 156 | 0+1:G5=Tau- 1+1:F5=_ 2+1:Eb5=be 3+2:Db5=schwebt, 5+1:Eb5=des
+V ksop1 157 | 0+1:F5=Heil- 1+1:Eb5=_ 2+1:Db5=_ 3+1:Eb5=_ 4+2:C5=and's
+V ksop1 158 | 0+3:Db5=hol- 3+1:Db5=~ 4+1:C5=_ 5+1:Bb4=der
+V ksop1 159 | 0+2:Bb4=Bo- 2+1:C5=_ 3+1:C5=te: 4+2:r
+V ksop1 160 | 0+1:Ab4=der 1+1:Bb4=für 2+1:C5=euch 3+2:Db5=fliesst, 5+1:C5=des
+V ksop1 161 | 0+1:Bb4=Wei- 1+1:C5=nes 2+1:Db5=ge- 3+2:Eb5=niesst, 5+1:Eb5=und
+V ksop1 162 | 0+1:Ab5=nehmt 1+1:G5=_ 2+1:F5=vom 3+2:Eb5=Le- 5+1:F5=_
+V ksop1 163 | 0+1:G5=_ 1+1:F5=_ 2+1:Eb5=_ 3+1:F5=_ 4+1:Eb5=_ 5+1:Db5=_
+V ksop1 164 | 0+1:Eb5=_ 1+2:C5=_ 3+1:Db5=_ 4+1:C5=ben's-- 5+1:Bb4=_
+V ksop1 165 | 0+3:Bb4=Bro- 3+2:Bb4=~ 5+.5:Bb4=~ 5.5+.5:Ab4=_
+V ksop1 166 | 0+1:Ab4=de! 1+5:r
+V ksop2 154 | 0+5:r 5+1:Eb4=Der
+V ksop2 155 | 0+2:C5=Glau- 2+1:Db5=be 3+2:C5=lebt; 5+1:Db5=die
+V ksop2 156 | 0+1:Eb5=Tau- 1+.5:Db5=_ 1.5+.5:C5=_ 2+1:Bb4=be 3+2:Bb4=schwebt, 5+1:Bb4=des
+V ksop2 157 | 0+1:Db5=Heil- 1+.5:C5=_ 1.5+.5:Bb4=_ 2+1:Ab4=_ 3+3:Ab4=and's
+V ksop2 158 | 0+3:Ab4=hol- 3+3:G4=der
+V ksop2 159 | 0+2:G4=Bo- 2+1:Ab4=_ 3+1:Ab4=te: 4+1:r 5+1:Ab4=der
+V ksop2 160 | 0+2:Ab4=für 2+1:Ab4=euch 3+2:Ab4=fliesst, 5+1:Ab4=des
+V ksop2 161 | 0+2:G4=Wein's 2+1:Ab4=ge- 3+1:Ab4=niesst, 4+1:Bb4=_ 5+.5:C5=und 5.5+.5:Db5=_
+V ksop2 162 | 0+2:C5=nehmt 2+1:Db5=vom 3+2:C5=Le- 5+1:Db5=_
+V ksop2 163 | 0+2:C5=_ 2+1:Ab4=_ 3+1:Db5=_ 4+2:Ab4=_
+V ksop2 164 | 0+3:Ab4=~ 3+3:Ab4=ben's--
+V ksop2 165 | 0+3:Ab4=Bro- 3+2:G4=_ 5+.5:G4=~ 5.5+.5:Ab4=_
+V ksop2 166 | 0+1:Ab4=de! 1+5:r
+V ksop3 154 | 0+5:r 5+1:Eb4=Der
+V ksop3 155 | 0+2:Ab4=Glau- 2+1:Ab4=be 3+2:Ab4=lebt; 5+1:Ab4=die
+V ksop3 156 | 0+1:Bb4=Tau- 1+1:Ab4=_ 2+1:G4=be 3+2:Gb4=schwebt, 5+1:Gb4=des
+V ksop3 157 | 0+1:Ab4=Heil- 1+1:Gb4=_ 2+1:F4=_ 3+3:Eb4=and's
+V ksop3 158 | 0+3:F4=hol- 3+3:Eb4=der
+V ksop3 159 | 0+3:Eb4=Bo- 3+1:Eb4=te: 4+1:r 5+1:Eb4=der
+V ksop3 160 | 0+2:F4=für 2+1:Eb4=euch 3+2:F4=fliesst, 5+1:F4=des
+V ksop3 161 | 0+2:G4=Wein's 2+1:F4=ge- 3+1:Eb4=niesst 4+1:F4=_ 5+1:G4=und
+V ksop3 162 | 0+2:Ab4=nehmt 2+1:Ab4=vom 3+3:Ab4=Le-
+V ksop3 163 | 0+2:G4=_ 2+1:C5=_ 3+1:Ab4=_ 4+1:Eb4=_ 5+1:F4=_
+V ksop3 164 | 0+2:Eb4=_ 2+1:Ab4=_ 3+3:F4=ben's--
+V ksop3 165 | 0+3:Eb4=Bro- 3+2:Eb4=~ 5+.5:Eb4=~ 5.5+.5:C4=_
+V ksop3 166 | 0+1:C4=de! 1+5:r
+V kalt 154 | 0+5:r 5+1:Eb4=Der
+V kalt 155 | 0+2:F4=Glau- 2+1:F4=be 3+1:Ab4=lebt; 4+1:G4=_ 5+1:F4=die
+V kalt 156 | 0+2:Eb4=Tau- 2+1:Eb4=be 3+1:Gb4=schwebt, 4+1:F4=_ 5+1:Eb4=des
+V kalt 157 | 0+2:Db4=Heil- 2+1:Db4=and's 3+2:C4=hol- 5+1:F4=der
+V kalt 158 | 0+3:Bb3=Bo- 3+1:Eb4=te: 4+2:r
+V kalt 159 | 0+3:r 3+1:Ab3=der 4+1:Bb3=für 5+1:C4=euch
+V kalt 160 | 0+2:Db4=fliesst 2+1:C4=des 3+1:Bb3=Wei- 4+1:C4=nes 5+1:Db4=ge-
+V kalt 161 | 0+2:Eb4=niesst, 2+1:Db4=und 3+1:C4=nehmt 4+1:Db4=_ 5+1:Eb4=vom
+V kalt 162 | 0+3:F4=Le- 3+1:Ab4=_ 4+1:G4=_ 5+1:F4=_
+V kalt 163 | 0+3:Eb4=_ 3+1:Db4=_ 4+1:C4=_ 5+1:Bb3=_
+V kalt 164 | 0+2:C4=_ 2+1:F4=_ 3+2:Bb3=_ 5+1:Db4=ben's--
+V kalt 165 | 0+3:Eb3=Bro- 3+2:Eb3=~ 5+.5:Eb3=~ 5.5+.5:Ab3=_
+V kalt 166 | 0+1:Ab3=de! 1+5:r
+V tit 171 | 0+1:r 1+1:Db3=Mein 2+1:Fb3=Sohn 3+.5:r 3.5+.5:Ab3=Am-
+V tit 172 | 0+1:Ab3=for- 1+1:Db3=tas, 2+.5:r 2.5+.5:Fb3=bist 3+.5:Fb3=du 3.5+.5:Db3=am
+V tit 173 | 0+2:G3=Amt? 2+2:r
+V tit 174 | 0+4:r
+V tit 175 | 0+1:r 1+1:G3=Soll 2+1:Ab3=ich 3+1:Bb3=den
+V tit 176 | 0+2:Db3=Gral 2+1:Db3=heut' 3+.5:Eb3=noch 3.5+.5:Fb3=er-
+V tit 177 | 0+1:Ab3=schau'n 1+.5:r 1.5+.5:G3=und 2+1:Bb3=le- 3+.5:Eb3=ben? 3.5+.5:r
+V tit 178 | 0+4:r
+V tit 179 | 0+1:r 1+2:Gb3=Muss 3+1:Ebb3=ich
+V tit 180 | 0+2:Cb3=ster- 2+1:Bb2=ben, 3+.5:r 3.5+.5:Db3=vom
+C ritT ritB
+
+M 1 0 U pp
+# bar 1: the G#3 is tied over from the last bar of page 55 (the stretch before)
+U1 1 | 0+1:~G#3 1+1:A3 2+.5:~A3 2.5+1.5:r
+T1 1 | 0+4:r
+M 2 0 L pp
+M 2 2 U pp (Viol. gut gehalten.)
+U1 2 | 0+3:r 3+.75:A3,C#4,E4,A4 3.75+.25:A3,C#4,E4,A4
+D1 2 | 2+2:A1
+T1 2 | 0+4%:A2,A2,A2,A2,A2,A2,A2,A2
+U1 3 | 0+1:G#3,C#4,E4 1+1:F#3,A3,C#4,F#4 2+1:r 3+.75:G#3,C#4,E4,G#4 3.75+.25:G#3,C#4,E4,G#4
+T1 3 | 0+4%:A2,A2,A2,A2,A2,A2,G#2,G#2
+U1 4 | 0+1:A3,C#4,F#4,A4 1+1:B3,E4,G#4,B4 2+1:r 3+.75:C#4,E4,G#4,C#5 3.75+.25:C#4,E4,G#4,C#5
+T1 4 | 0+4%:F#2,F#2,E3&E2,E3&E2,D3&D2,D3&D2,C#3&C#2,C#3&C#2
+U1 5 | 0+1:D4,F#4,B4,D5 1+.75:E4,A4,C#5,E5 1.75+.25:E4,A4,C#5,E5 2+2%:F#5&C#5&A4&F#4,G#5&B4&G#4,A5&C#5&A4,^A5&B5&D#5&B4
+T1 5 | 0+4%:B2&B1,B2&B1,A2&A1,A2&A1,F#2&F#1,F#2&F#1,F#3&F#2,F#3&F#2
+M 6 2 U pp (Hob.)
+M 6 2 L immer pp
+U1 6 | 0+1:B4,E5,G#5,B5 1+.5:~B4,E5,G#5,B5 1.5+1.5:r 3+.75:C4,E4,G4,C5 3.75+.25:C4,E4,G4,C5
+D1 6 | 2+2:E3,G3
+T1 6 | 0+4%:E3&E2,E3&E2,E3&E2,E3&E2,C3&C2,C3&C2,C3&C2,C3&C2
+U1 7 | 0+1:B3,C4,E4,G4 1+1:A3,C4,E4,A4 2+1:r 3+.75:B3,E4,G4,B4 3.75+.25:B3,E4,G4,B4
+T1 7 | 0+4%:C3&C2,C3&C2,C3&C2,C3&C2,C3&C2,C3&C2,B2&B1,B2&B1
+M 8 2 U pp
+U1 8 | 0+1:C4,E4,A4,C5 1+1:D4,G4,B4,D5 2+1:r 3+.75:Eb4,G4,Bb4,Eb5 3.75+.25:Eb4,G4,Bb4,Eb5
+D1 8 | 2+2:G3,Bb3
+T1 8 | 0+4%:A2&A1,A2&A1,G2&G1,G2&G1,Eb3&Eb2,Eb3&Eb2,Eb3&Eb2,Eb3&Eb2
+M 9 0 U sempre pp
+U1 9 | 0+1:D4,G4,Bb4 1+.75:C4,G4,C5 1.75+.25:C4,G4,C5 2+1:D4,G4,Bb4,D5 3+.75:Eb4,G4,C5,Eb5 3.75+.25:Eb4,G4,C5,Eb5
+T1 9 | 0+4%:Eb3&Eb2,Eb3&Eb2,Eb3&Eb2,Eb3&Eb2,D3&D2,D3&D2,C3&C2,C3&C2
+U1 10 | 0+1:F4,Bb4,D5,F5 1+1%:D5&D4,Eb5&Eb4,F5&F4 2+1:G4,Bb4,Eb5,G5 3+1%:Eb5&Eb4,F5&F4,G5&G4
+D1 10 | 1+1:Bb4 3+1:C5
+T1 10 | 0+4%:Bb2&Bb1,Bb2&Bb1,G3&G2,G3&G2,C3&C2,C3&C2,Ab2,Ab2
+U1 11 | 0+1.5:Ab4,C5,Ab5 1.5+.5:G4,Bb4,G5 2+2%:F5&Ab4&F4,G5&Bb4&G4,Ab5&C5&Ab4,Bb5&D5&Bb4
+D1 11 | 0+1:D5 1+1:Eb5 2+1:C5 3+1:F5
+T1 11 | 0+4%:F3&F2,F3&F2,F3&F2,F3&F2,Bb2&Bb1,Bb2&Bb1,Bb2&Bb1,Bb2&Bb1
+U1 12 | 0+3:Bb4,Eb5,G5,Bb5 3+.5:~Bb4,Eb5,G5,Bb5 3.5+.5:r
+S1 12 | 0+2%:Eb4&Eb3,Eb4&Eb3,Eb4&Eb3,Eb4&Eb3 2+1:Eb3 3+.5:~Eb3 3.5+.5:r
+I2 12 | 0+2:G3,Bb3
+T1 12 | 2+2%:Eb2,Eb2,Eb2,Eb2
+M 13 0 U pp (Saiten)
+U1 13 | 0+2:B3,D#4,F#4 2+1.5:D#4,G#4 3.5+.5:E4,B4
+T1 13 | 0+2:r 2+1.5:G#3,B3 3.5+.5:E3,G#3
+U1 14 | 0+2:E4,B4 2+2%:E4&C#5,F#4&D#5,G#4&E5,A#4&F#5
+T1 14 | 0+2:E3,G#3 2+2:C#3,E3,C#4
+M 15 0 L pp (Pos.)
+U1 15 | 0+2%:F#5,G#5,A#5,B5 2+2%:^B5,A#5,C#6,B5
+D1 15 | 0+2:B4 2+2%:B4,C#5,D#5,E5
+T1 15 | 0+2:B2,D#3,F#3 2+1.5:G#2,B2,D#3,G#3 3.5+.5:E3,G#3,B3
+T1 16 | 0+g:E2
+U1 16 | 0+2%:A#5,G#5,A#5,B5 2+1:~B5 3+1:E5
+D1 16 | 0+2:G#4 2+1.5:G#4 3.5+.5:F#4
+S1 16 | 0+2:B3 2+2%:C#4&E3,D#4&F#3,E4&G#3,A#3
+T1 16 | 0+2:E3,G#3 2+2:C#3
+M 17 0 U (immer pp)
+U1 17 | 0+2%:^E5,D#5,G#5,F#5 2+1:~F#5 3+1:B5
+D1 17 | 0+2:F#4 2+2%:G#4,A#4,B4,C#5
+S1 17 | 0+2:B3 2+2%:B3,C#4,D#4,E#4
+T1 17 | 0+2:B2,F#3 2+2:G#3
+M 18 0 L (Hrn.)
+M 18 2.5 U dolce
+U1 18 | 0+2%:^B5,A#5,G#5,F#5 2+1:~F#5 3+.5%:G#5,F#5,E#5,F#5 3.5+.5%:A#5,G#5
+D1 18 | 0+2:C#5 2+1.5:C#5 3.5+.5%:C#5,B#4,A#4,B#4
+S1 18 | 0+2:C#4 2+2%:D#4&F#3,E#4&G#3,F#4&A#3,G#4&B#3
+T1 18 | 0+2:F#3,A#3 2+2:D#3
+U1 19 | 0+1:F#5 1+1:E#5 2+1.5:E#4 3.5+.5:D#4
+D1 19 | 0+2%:D#5,C#5,G#4,E#4 2+1%:A#3,B#3 3+1:C#4
+S1 19 | 0+2:G#3 2+2%:C#3,D#3,E#3,F##3
+T1 19 | 0+2:C#3 2+2:A#2
+M 20 0 U più p
+M 20 2 U pp (Tr.)
+M 20 2 L pp
+U1 20 | 0+2:D#4 2+1.5:G#3,B3,E4 3.5+.5:G#3,B3,E4
+D1 20 | 0+1:C#4 1+1:B#3
+T1 20 | 0+2:G#2,G#3 2+2~3:E2,E3
+U1 21 | 0+1:D#3,G#3,B3 1+1:C#3,G#3,C#4 2+1:r 3+.75:E3,A3,E4 3.75+.25:E3,A3,E4
+S1 21 | 0+1:r 1+.75:E3 1.75+.25:E3 2+1:B1,B2 3+1:C#2,C#3
+T1 21 | 0+.75:E2 .75+.25:E2 1+.75:E2 1.75+.25:E2 2+.75:E2 2.75+.25:E2 3+.75:E2 3.75+.25:E2
+U1 22 | 0+1:D#3,G#3,B3 1+1:C#3,G#3,C#4 2+1:r 3+.75:E3,A3,E4 3.75+.25:E3,A3,E4
+S1 22 | 0+1:r 1+.75:E3 1.75+.25:E3 2+1:B1,B2 3+1:C#2,C#3
+T1 22 | 0+.75:E2 .75+.25:E2 1+.75:E2 1.75+.25:E2 2+.75:E2 2.75+.25:E2 3+.75:E2 3.75+.25:E2
+U1 23 | 0+1:G#3,B3 1+1:G#3,C#4 2+2%:^C#4&E3,D#4&^E3&F#3,E4&G#3,^E4&F#4&A#3
+S1 23 | 0+1:r 1+.75:E3 1.75+.25:E3 2+1:D#2,D#3 3+1:C#2,C#3
+T1 23 | 0+.75:E2 .75+.25:E2 1+.75:E2 1.75+.25:E2
+M 24 0 U <
+M 24 2 U ! pp (Clar.)
+M 24 2 L pp
+U1 24 | 0+2:B3,D#4,F#4 2+1.5:G3,B3,D4,G4 3.5+.5:G3,B3,D4,G4
+S1 24 | 0+.75:B2 .75+.25:B2 1+.75:B2 1.75+.25:B2
+T1 24 | 0+2:B1 2+2~4:G2,G1
+U1 25 | 0+1:F#3,B3,D4 1+1:E3,B3,E4 2+1:r 3+.75:G3,C4,G4 3.75+.25:G3,C4,G4
+S1 25 | 0+1:r 1+.75:G3 1.75+.25:G3 2+1:D2,D3 3+1:E2,E3
+T1 25 | 0+.75:G2 .75+.25:G2 1+.75:G2 1.75+.25:G2 2+.75:G2 2.75+.25:G2 3+.75:G2 3.75+.25:G2
+U1 26 | 0+1:F#3,B3,D4 1+1:E3,B3,E4 2+1:r 3+.75:G3,C4,G4 3.75+.25:G3,C4,G4
+S1 26 | 0+1:r 1+.75:G3 1.75+.25:G3 2+1:D2,D3 3+1:E2,E3
+T1 26 | 0+.75:G2 .75+.25:G2 1+.75:G2 1.75+.25:G2 2+.75:G2 2.75+.25:G2 3+.75:G2 3.75+.25:G2
+U1 27 | 0+1:G3,B3,D4 1+1:B3,E4 2+2%:^E4&G3,F#4&^G3&A3,G4&B3,^G4&A4&C#4
+S1 27 | 0+1:r 1+.75:G3 1.75+.25:G3 2+1:F#2,F#3 3+1:E2,E3
+T1 27 | 0+.75:G2 .75+.25:G2 1+.75:G2 1.75+.25:G2
+M 28 2 U pp (Tromp.)
+M 28 2 L pp
+U1 28 | 0+2:D4,F#4,A4 2+1.5:Bb3,D4,F4,Bb4 3.5+.5:Bb3,D4,Bb4
+S1 28 | 0+.75:D3 .75+.25:D3 1+.75:D3 1.75+.25:D3
+T1 28 | 0+2:D2 2+2~4:Bb2,Bb1
+M 29 3 U (Vl.)
+U1 29 | 0+1:A3,D4,F4 1+1:G3,D4,G4 2+1:r 3+.75:Bb3,D4,Bb4 3.75+.25:Bb3,D4,Bb4
+S1 29 | 0+1:r 1+.75:Bb3 1.75+.25:Bb3 2+1:F2,F3 3+1:G2,G3
+T1 29 | 0+.75:Bb2 .75+.25:Bb2 1+.75:Bb2 1.75+.25:Bb2 2+.75:Bb2 2.75+.25:Bb2 3+.75:Bb2 3.75+.25:Bb2
+U1 30 | 0+1:A3,D4,F4 1+1:G3,D4,G4 2+1:r 3+.75:Bb3,D4,Bb4 3.75+.25:Bb3,D4,Bb4
+S1 30 | 0+1:r 1+.75:Bb3 1.75+.25:Bb3 2+1:F2,F3 3+1:G2,G3
+T1 30 | 0+.75:Bb2 .75+.25:Bb2 1+.75:Bb2 1.75+.25:Bb2 2+.75:Bb2 2.75+.25:Bb2 3+.75:Bb2 3.75+.25:Bb2
+U1 31 | 0+1:A3,D4,F4 1+1:G3,D4,G4 2+1:D4,F4,A4 3+.75:Bb3,D4,Bb4 3.75+.25:Bb3,D4,Bb4
+S1 31 | 0+1:r 1+.75:Bb3 1.75+.25:Bb3 2+1:A2,A3 3+1:G2,G3
+T1 31 | 0+.75:Bb2 .75+.25:Bb2 1+.75:Bb2 1.75+.25:Bb2
+U1 32 | 0+1:C5 1+1%:^C5,D5,Eb5 2+1:F4,Bb4,F5 3+1%:D5,Eb5&C5,F5&D5
+D1 32 | 0+1:Eb4,Bb4 1+1:F4,A4 3+1:Bb4
+T1 32 | 0+1:F2,F3 1+.75:Eb2,Eb3 1.75+.25:Eb2,Eb3 2+1:D2,D3 3+1:G2,G3
+M 33 1 U poco cresc.
+U1 33 | 0+.75:Eb5,G5 .75+.25:D5,F5 1+.75:C5,Eb5 1.75+.25:Bb4,D5 2+.75:D5,F5 2.75+.25:C5,Eb5 3+1%:D5&Bb4,F5&D5,Eb5&C5
+D1 33 | 0+2:Bb4 2+1:Bb4 3+2/3:F#4 11/3+1/3:G4
+T1 33 | 0+1:C2,C3 1+1:G2,G3 2+1:D2,D3 3+1:Eb2,Eb3
+M 34 3 U pp (Hob.)
+M 34 3 L pp
+U1 34 | 0+1:Eb4,C5 1+.75:Eb5 1.75+.25:D5 2+1:A4,C5 3+.75:Db4,F4,Ab4,Db5 3.75+.25:Db4,F4,Ab4,Db5
+D1 34 | 0+1%:Bb4,G4,A4 1+1:G4,Bb4
+S1 34 | 1+1%:C4,D4,E4 2+1:F4
+T1 34 | 0+1:F2,F3 1+1:F3 2+1:~F3 3+1*8:Db3,Db2
+U1 35 | 0+1:C4,F4,Ab4 1+1:Db4,F4,Bb4 2+1:r 3+.75:Db4,Gb4,Bb4,Db5 3.75+.25:Db4,Gb4,Bb4,Db5
+S1 35 | 0+1:r 1+.75:Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:Gb2,Gb3
+T1 35 | 0+.75:Db3 .75+.25:Db3 1+.75:Db3 1.75+.25:Db3 2+.75:Db3 2.75+.25:Db3 3+.75:Db3 3.75+.25:Db3
+U1 36 | 0+1:C4,F4,Ab4 1+1:Db4,F4,Bb4 2+1:r 3+.75:Db4,Bb4,Eb5 3.75+.25:Db4,Bb4,Eb5
+S1 36 | 0+1:r 1+.75:Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:G2,G3
+T1 36 | 0+.75:Db3 .75+.25:Db3 1+.75:Db3 1.75+.25:Db3 2+.75:Db3 2.75+.25:Db3 3+.75:Db3 3.75+.25:Db3
+M 37 0 U p
+M 37 1 U poco cresc.
+U1 37 | 0+1:C4,Eb4 1+1:F3,Db4,F4 2+1:Gb3,Bb3,Db4,Gb4 3+.75:Ab3,C4,Db4,Ab4 3.75+.25:Ab3,Ab4
+S1 37 | 0+1:Gb3,Ab3 1+.75:Ab3 1.75+.25:Ab3 2+1:Eb3 3+1:F3
+T1 37 | 0+1:r 1+.75:Ab2 1.75+.25:Ab2 2+1:Eb2 3+1:F2
+U1 38 | 0+1:Bb3,Db4,Bb4 1+1:C4,Ab4,C5 2+1:Db4,F4,Ab4,Db5 3+.75:Eb4,Gb4,C5,Eb5 3.75+.25:Eb4,Eb5
+T1 38 | 0+1:Gb2,Gb3 1+.75:F2,F3 1.75+.25:F2,F3 2+1:Bb1,Bb2 3+1:Ab1,Ab2
+M 39 0 U poco f
+M 39 2 U1 tr
+U1 39 | 2+g:Ab5 4+g:F5,G5
+U1 39 | 0+2:F4,Ab4,Db5,F5 2+2:G5
+D1 39 | 2+1.5:F5 3.5+.5:Eb5
+S1 39 | 0+.75:Ab2 .75+.25:Ab2,Db3 1+.5:Ab2,Db3,F3 1.5+.5:Db3,F3,Ab3 2+2%:Db3&Bb3,Eb3&C4,F3&Db4,G3&Eb4
+T1 39 | 0+2:Db2 2+2:Bb2
+U1 40 | 0+2%:Bb5,Ab5,G5,F5 2+2%:^F5,G5,Ab5,Bb5
+D1 40 | 0+1:C5 1+1:Db5 2+1.5:D5 3.5+.5%:C5,Bb4
+S1 40 | 0+1:Eb4 1+1:Db4 2+1.5:Ab3,C4 3.5+.5:D4,F4
+T1 40 | 0+2:F3,Ab3 2+2:Bb2
+U1 41 | 0+1:Bb4,^Bb5 1+1:Ab4,Ab5 2+1.5:A4,G5 3.5+.5:C5,C6
+D1 41 | 0+2%:F5,Eb5,D5,C5 2+2%:^C5,D5,Eb5,F5
+S1 41 | 0+1:G3 1+1:Ab3 2+2%:Eb3,F3,G3,A3
+T1 41 | 0+2:C3 2+2:F2
+M 42 0 U più f
+U1 42 | 0+2%:^C6,Bb5,A5,G5 2+2%:^G5,A5,Bb5,C6
+D1 42 | 0+1:D5 1+1:Eb5 2+1.5:E5 3.5+.5%:D5,C5
+S1 42 | 0+1:F4 1+1:Eb4 2+1.5:Bb3,D4 3.5+.5:E4,G4
+T1 42 | 0+2:G3,Bb3 2+2:C3
+M 43 0 U poco cresc.
+U1 43 | 0+1:C5,^C6 1+1:Bb4,Bb5 2+1.5:B4,A5 3.5+.5:D5,D6
+D1 43 | 0+2%:G5,F5,E5,D5 2+2%:^D5,E5,F5,G5
+S1 43 | 0+1:A3 1+1:Bb3 2+2%:F3,G3,A3,B3
+T1 43 | 0+2:D3 2+2:G2
+M 44 0 U f
+U1 44 | 0+2%:^D6,C6,Bb5,Ab5 2+1.5:G5 3.5+.5%:G5,Ab5,Bb5
+D1 44 | 0+2:Eb5 2+2:Eb5
+S1 44 | 0+1:G3 1+1:Ab3 2+2%:Bb3,C4,D4,Eb4
+I2 44 | 3+1:G3
+T1 44 | 0+2:C3,Eb4 2+2:Eb3
+U1 45 | 0+2%:C6&C5,Bb5&Bb4,Ab5&Ab4,G5&G4 2+1.5:F4,F5 3.5+.5%:F5,G5,Ab5
+D1 45 | 0+1:D5 1+2:Eb5 3+.5:D5 3.5+.5:Db5
+S1 45 | 0+1.5:Bb2 1.5+.5%:C3,D3,Eb3 2+2%:F3,G3,Ab3,Bb3
+T1 45 | 0+2:G2 2+2:Bb2
+M 46 2 U dimin.
+U1 46 | 0+2%:Bb5,Ab5,G5,F5 2+1.5:Eb5 3.5+.5%:Eb5,F5,G5
+D1 46 | 0+1:C5 1+2:Db5 3+1:C5
+S1 46 | 0+1:F2 1+3/8:~F2 11/8+1/8:G2 1.5+.5%:Ab2,Bb2,C3,Db3 2+2%:Eb3,F3,G3,Ab3
+T1 46 | 0+2:F1,F2 2+2:Ab2
+M 47 2.5 U p
+U1 47 | 0+2%:Ab5,G5,F5&B4,Eb5&C5 2+1%:^Eb5,D5 3+.25:~D5 3.25+.5:C5 3.75+.25:B4
+D1 47 | 0+1.5:Ab4 1.5+.5:G4 2+1:Ab4 3+1:D4,G4
+I1 47 | 0+1:C5
+T1 47 | 0+1:D2,D3 1+1:Eb2,Eb3 2+1:F2,F3 3+1:G2,G3
+M 48 0 U f
+U1 48 | 0+2:C5 2+2:Ab4,Ab5
+D1 48 | 0+2%:G4,F4,Eb4,Db4 2+1.5:C5 3.5+.5%:Db5,Eb5,F5
+T1 48 | 0+1:Ab1,Ab2 1+.5%:^Ab2&^Ab1,Bb2,C3 1.5+.5%:Db3&Db2,Eb3,F3 2+2%:F3&F2,Eb3&Eb2,Db3&Db2,C3&C2
+U1 49 | 0+3:Ab4,Ab5 3+1:G4,Eb5,G5
+D1 49 | 0+2%:F5&Db5,Eb5,Db5,C5 2+1.5:Bb4 3.5+.5%:Bb4,C5,Db5
+T1 49 | 0+1:Bb1,Bb2 1+.5%:^Bb2&^Bb1,G2,Ab2 1.5+.5%:Bb2&Bb1,C3,Db3 2+2%:Eb3&Eb2,Db3&Db2,C3&C2,Bb2&Bb1
+U1 50 | 0+1:C5,F5,C6 1+1:Ab4,Ab5 2+1:Db5,Gb5,Db6 3+1:Bb4,Bb5
+D1 50 | 0+2%:Eb5,Db5,C5,Bb4 2+2%:F5,Eb5,Db5,C5
+T1 50 | 0+1:Ab1,Ab2 1+.5%:^Ab2&^Ab1,Bb2,C3 1.5+.5%:Db3&Db2,Eb3,F3 2+1:Bb1,Bb2 3+.5%:^Bb2&^Bb1,C3,Db3 3.5+.5%:Eb3&Eb2,F3,Gb3
+U1 51 | 0+1:Eb5,A5,Eb6 1+.75:C5,Eb5,C6 1.75+.25:Eb5,Eb6 2+1:Gb5,Bb5,Gb6 3+.75:Ab4 3.75+.25:Ab5
+D1 51 | 0+1%:Gb5,F5 3+1:Eb4,Gb4
+T1 51 | 0+1:C2,C3 1+.5%:^C3&^C2,Db3,Eb3 1.5+.5%:F3&F2,Gb3,F3 2+.5%:Eb3&Eb2,F3,Gb3 2.5+.5%:Ab3&Ab2,Gb3,Ab3 3+.5%:Bb3&Bb2,Ab3,Bb3 3.5+.5%:C4&C3,Bb3,C4
+M 52 0 U ff
+U1 52 | 0+3:Fb5,Ab5 3+1:Eb5,G5
+D1 52 | 0+.5:r .5+.5:Ab4 1+2:Db5 3+1%:^Db5,Cb5,Bb4
+S1 52 | 0+.5:r .5+.5:Ab3 1+2:Db4 3+1%:^Db4&Eb4,Cb4,Bb3
+T1 52 | 0+2:Db3,Fb3 2+2:Eb2,Eb3
+M 53 3 U dim.
+U1 53 | 0+1:~Eb5,G5 1+2:Ebb5,Gb5 3+1:F4,F5
+D1 53 | 0+1%:^Bb4,Cb5 1+2:~Cb5 3+1%:^Ebb5&^Cb5,Db5&Bbb4,Cb5&Ab4
+S1 53 | 0+.5:r .5+.5:Cb4 1+2:^Cb4,Ebb4,Gb4
+T1 53 | 0+2:Ab2,Ab3 2+2:Db2,Db3
+M 54 2.5 U (zart)
+U1 54 | 0+1%:G#5,F#5 1+.75:E5 1.75+.25:D#5 2+1%:^D#5,E5 3+1%:^E5,Eb5,D5
+D1 54 | 0+1:F#4 1+1%:C5&A4,B4&G4,A4&F#4 2+.5:~A4,F#4 2.5+1:G4 3.5+.5:G4
+S1 54 | 0+1:C#3,A3 1+.75:F#3 1.75+.25:B3 2+1:~B3 3+1%:Bb3,Eb4,E4
+T1 54 | 0+1:F#2 1+1:B2 2+1:E3 3+1:G3
+M 55 0 U (Hob.)
+M 55 0 L pp (ausdrucksv.) (Pauke) (trem.)
+U1 55 | 0+1:D5 1+1:C#5 2+1:C#4 3+.75:~C#4 3.75+.25:D4
+D1 55 | 0+1:G4,A4 1+1:Bb4 2+1:Bb3 3+1%:A3,G3
+I1 55 | 0+2:D4 2+1:G3 3+1:E3
+T1 55 | 0+2~3:A1,A2 2+2~3:A1,A2
+M 56 1 L crescendo (sehr ausdrucksvoll)
+M 56 3 U (Nicht eilen.)
+U1 56 | 0+.5:F4 .5+.5:Eb4 1+.75:D4 1.75+.25:C#4 2+1:C#4 3+.5:C4 3.5+.5%:^C4,D4,Eb4,D4
+D1 56 | 0+1.5:Bb3 1.5+.5:A3 2+.5:G3,A4 2.5+.5:Ab3,Ab4 3+.75:G4 3.75+.25:F#4
+S1 56 | 0+1:Eb3 1+1%:E3',F3,G3' 2+1:Eb3 3+1:A3
+T1 56 | 0+1:F2 1+1:E2 2+1:Eb2 3+1:D3
+# bar 57, beat 4: the D4 in the left hand has no accidental after the Db4 of beat 2, so Db4 (= the C#4 two notes later)
+U1 57 | 0+.5:Bb4 .5+.5:A4 1+.75:Ab4 1.75+.25:G4 2+.5:C5 2.5+.5:B4 3+.75:Bb4 3.75+.25:A4
+D1 57 | 0+1:F4 1+1:E4 2+1:F#4 3+1:G4
+S1 57 | 0+.75:G3 .75+.25:A3 1+1%:Bb3,C4,Db4 2+.75:A3 2.75+.25:B3 3+1%:Db4,B#3,C#4
+T1 57 | 0+1:Db3 1+1:C3 2+1:Eb3 3+1:E3
+M 58 0 U (2e Vl.)
+M 58 0 L piu cresc.
+M 58 2 U (1e Vl.)
+M 58 3.5 L ff
+U1 58 | 0+.5:D5 .5+.5:C5 1+.75:B4 1.75+.25:A#4 2+1:Bb4 3+.5:G4,Bb4 3.5+.5:E4,G4
+D1 58 | 0+1:Ab4 1+1%:G4&E4,F#4,E4&C#4 2+.5:E5 2.5+.5:Eb5 3+.75:D5 3.75+.25:C#5
+I1 58 | 0+.75:C4 .75+.25:C#4 2+.5:D4 2.5+.5%:^D4,D#4,E4
+S1 58 | 3.5+.5%:A3,A4
+T1 58 | 0+1:F2,F3 1+1:F#2,F#3 2+1:G2,G3 3+1:A2,A3
+M 59 0 U f
+M 59 0 L (Volles Orchester)
+U1 59 | 0+3:D5,F5,A5 3+1:E5,G#5
+D1 59 | 0+.5:r .5+.5:A4 1+2:D5 3+1%:^D5,C5,B4
+S1 59 | 0+.5:r .5+.5:A3 1+2:D4 3+1%:D4&E4,C4,B3
+T1 59 | 0+2:D2,D3 2+2:E2,E3
+U1 60 | 0+1:~E5,G#5 1+2:Eb5,G5 3+1:F#4,F#5
+D1 60 | 0+.5:~B4 .5+.5:C5 1+2:~C5 3+1%:C5&Eb5,Bb4&D5,A4&C5
+S1 60 | 0+.5:r .5+.5:C4 1+2:^C4,Eb4,G4
+T1 60 | 0+2:A2,A3 2+2:D2,D3
+M 61 2 U piu f
+M 61 2 L (trem.)
+M 61 3.5 U <
+U1 61 | 4+g:E5,F5,G5,Ab5,Bb5
+U1 61 | 0+.5:A4,A5 .5+.5:G4,G5 1+1%:^G4&^G5,Gb4&Gb5,F4&F5 2+.5:F4,F5 2.5+.5:E4,E5 3+.5:Db4 3.5+.5:C4
+D1 61 | 0+1:D5 1+1:Db5 2+1:Bb4,Db5 3+1:E3,G3,Bb3
+S1 61 | 0+.75:D3 .75+.25:E3 1+1%:F3,Gb3,G3
+I2 61 | 0+1:Bb3 1+1:Bb3
+T1 61 | 0+1:G2 1+1:Bb2 2+2~3:C2,C3
+M 62 0 U ff
+M 62 3 U (Hr.)
+U1 62 | 0+3:C5,F5,Ab5,C6 3+1:B4,G5,B5
+D1 62 | 3+1%:^F5,Eb5,D5
+S1 62 | 0+.5:r .5+.5:C4 1+2:F4,Ab4 3+1%:F4&G4,Eb4,D4
+T1 62 | 0+2:F1,F2 2+2:G1,G2
+M 63 0 U (Hr.) the chord is tied from the bar before
+U1 63 | 0+1:~B4,G5,B5 1+2:Bb4,Eb5,Gb5,Bb5 3+1:A4,A5
+D1 63 | 0+.5:~D5 .5+.5:Eb5 3+1%:^Gb5&^Eb5,F5&Db5,Eb5&C5
+S1 63 | 0+1:r 1+2:Eb4,Gb4 3+1%:Gb4&Eb4,F4&Db4,Eb4&C4
+T1 63 | 0+2:C2,C3 2+2:F1,F2
+M 64 1 L piu f
+U1 64 | 0+.5:C5,C6 .5+.5:Bb4,Bb5 1+1%:^Bb5&^Bb4,A5&A4,Ab5&Ab4 2+.5:Ab4,Ab5 2.5+1:G4,G5 3.5+.5%:G5&G4,Ab5&Ab4,Bb5&Bb4
+D1 64 | 0+1:F5 1+1:Fb5 2+1.5:Db5
+S1 64 | 0+.75:F3 .75+.25:G3 1+1%:Ab3,A3,Bb3 2+1:Bb3,Fb4 3+.5:Cb4,Eb4 3.5+.5:Bb3,Db4
+T1 64 | 0+1:Bb2,Db3 1+1:Db3 2+2:Eb3
+M 65 0 U ff
+M 65 0 L ff
+G2 65 | 0+2:Fb3 2+1:Ab3 3+1:Cb4
+U1 65 | 0+.5:Bb4,Fb5,Bb5 .5+1:Ab4,^Fb5,Ab5 1.5+1:Gb4,Ab4,Cb5,Gb5 2.5+1:Fb4,Ab4,Cb5,Fb5 3.5+.5:Eb4,Ab4,Cb5,Eb5
+T1 65 | 0+4~3:Cb2&Fb1,Fb2
+M 66 0 U dim
+M 66 1 U (Vl.)
+M 66 2.5 G2 ff
+M 66 3.5 U p
+G2 66 | 0+.5:~Cb4 .5+.5:Db4 1+1:~Db4 2+.5:~Db4 2.5+1:Eb4 3.5+.5:Fb4
+U1 66 | 0+1:Db5 1+.5:Cb5 1.5+.5:Bb4 2+2%:Db5,Cb5,Bb4,Ab4
+D1 66 | 0+1:Db4 1+1:Cb4 2+.5:~Cb4
+I1 66 | 0+2:Ab4 2+.5:~Ab4
+T1 66 | 0+2~3:Cb3&Fb2,Fb3 2+2~3:Fb2,Fb3
+M 67 0 G2 ff dim.
+M 67 1 U p (Bl.)
+M 67 3 L p (Saiten.)
+G2 67 | 0+4:Eb4
+U1 67 | 0+1:r 1+.75:Eb4,G4,Bb4,Eb5 1.75+.25:Eb4,G4,Bb4,Eb5 2+1:D4,G4,Bb4 3+1:C4,G4,C5
+T1 67 | 0+3:r 3+.75:Eb3,Eb4 3.75+.25:Eb3,Eb4
+G2 68 | 0+4:~Eb4
+U1 68 | 0+1:r 1+.75:Eb4,G4,C5,Eb5 1.75+.25:Eb4,G4,C5,Eb5 2+1:D4,G4,Bb4 3+1:Eb4,G4,C5
+T1 68 | 0+1:Bb2,Bb3 1+1:C3,C4 2+1:r 3+.75:C3,C4 3.75+.25:C3,C4
+M 69 1 U cresc.
+M 69 3 L cresc.
+G2 69 | 0+1:~Eb4 1+3:r
+U1 69 | 0+1:r 1+.75:Ab4,C5,Eb5,Ab5 1.75+.25:Ab4,C5,Eb5,Ab5 2+1:G4,Ab4,C5,Eb5 3+1:F4,Ab4,C5,F5
+T1 69 | 0+1:G2,G3 1+1:Ab2,Ab3 2+1:r 3+.75:Ab2,Ab3 3.75+.25:Ab2,Ab3
+U1 70 | 0+1:r 1+.75:Ab4,C5,F5,Ab5 1.75+.25:Ab4,C5,F5,Ab5 2+1:G4,Ab4,C5,Eb5 3+1:F4,Ab4,C5,F5
+T1 70 | 0+1:Eb2,Eb3 1+1:F2,F3 2+1:r 3+.75:F2,F3 3.75+.25:F2,F3
+U1 71 | 0+1:r 1+.75:Bb4,F5,Ab5,Bb5 1.75+.25:Bb4,F5,Ab5,Bb5 2+1:Gb4,Bb4,Eb5,Gb5 3+.75:C5,E5,G5,C6 3.75+.25:C5,E5,G5,C6
+T1 71 | 0+1:C2,C3 1+.75:D2,D3 1.75+.25:D2,D3 2+1:Eb2,Eb3 3+.75:C2,C3 3.75+.25:C2,C3
+M 72 0 U cresc.
+U1 72 | 0+1:Ab4,C5,F5,Ab5 1+.75:C5,D5,F#5,A5,D6 1.75+.25:C5,D5,F#5,A5,D6 2+2%:Bb4&D5&G5&Bb5,C5&E5&C6,D5&F5&Bb5&D6,E5&G5&E6
+T1 72 | 0+1:F2,F3 1+.75:D2,D3 1.75+.25:D2,D3 2+1:G2,G3 3+1:C2,C3
+M 73 0 G2 ff (Tromp. u. Pos. auf dem Theater.)
+M 73 0 U ff
+M 73 3 U dim.
+G2 73 | 0+2:Db3,Db4 2+1:F3,F4 3+1:Ab3,Ab4
+# printed an octave lower under an 8va line, from beat 4 of the bar before to beat 4 of this one
+U1 73 | 0+.5:G5,Db6,G6 .5+1:F5,^Db6,F6 1.5+1:Eb5,Ab5,Eb6 2.5+1.5%:Db6&F5&Db5,C6&^F5&C5,Bb5&F5&Bb4
+T1 73 | 0+4~3:Db2&Ab2,Db3
+M 74 3 U p
+G2 74 | 0+.5:~Ab3,Ab4 .5+.5:Bb3,Bb4 1+1:~Bb3,Bb4 2+.5:~Bb3,Bb4 2.5+1:C4,C5 3.5+.5:Db4,Db5
+U1 74 | 0+2%:Ab5&^F5&Ab4,G5&G4,F5&F4,E5&E4 2+2%:G5&G4,F5&F4,Eb5&^F4,Db5
+T1 74 | 0+2~3:Db2&Ab2,Db3 2+2~3:Db2,Db3
+M 75 0 G2 ff dim.
+M 75 1 G1 (Glocken auf dem Theater.) printed an octave higher with 8va bassa, to page 60; pitches here are the sounding ones
+G2 75 | 0+4:C4,C5
+G1 75 | 0+1:r 1+1:C2 2+1:G1 3+1:A1
+U1 75 | 0+4:r
+T1 75 | 0+4:r
+G2 76 | 0+4:~C4,C5
+G1 76 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 76 | 0+4:r
+T1 76 | 0+4:r
+M 77 0 G2 p
+G2 77 | 0+1:~C4,C5 1+3:r
+G1 77 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 77 | 0+4:r
+T1 77 | 0+4:r
+# bar 78: fermata over every line. Footnote: "Dieser Takt wird, als anwachsendes und dann abnehmendes Glockengeläute, nach der Notenvorschrift viermal - wenn nöthig auch öfter - wiederholt."
+# (this bar is repeated four times, more often if needed, as a ringing of bells that swells and then fades). Entered once.
+M 78 0 U fermata
+M 78 0 L fermata
+M 78 0 G1 fermata
+M 78 0 U (bar repeated four times or more, see the footnote)
+G1 78 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 78 | 0+4:r
+T1 78 | 0+4:r
+M 79 0 G1 (abnehmend)
+M 79 1 U p (Saiten.)
+M 79 3 L p
+G1 79 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 79 | 0+1:r 1+.75:C4,E4,G4,C5 1.75+.25:C4,E4,G4,C5 2+1:B3,C4,E4,G4 3+1:A3,E4,A4
+T1 79 | 0+3:r 3+.75:C3,C4 3.75+.25:C3,C4
+G1 80 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 80 | 0+1:r 1+.75:C4,E4,A4,C5 1.75+.25:C4,E4,A4,C5 2+1:B3,C4,E4,G4 3+1:C4,E4,A4
+T1 80 | 0+1:G2,G3 1+1:A2,A3 2+1:r 3+.75:A2,A3 3.75+.25:A2,A3
+G1 81 | 0+1:E1 1+1:C2 2+1:r 3+1:A1
+U1 81 | 0+1:r 1+.75:F4,A4,C5,F5 1.75+.25:F4,A4,C5,F5 2+1:E4,F4,A4,C5 3+1:D4,A4,D5
+T1 81 | 0+1:E2,E3 1+1:F2,F3 2+1:r 3+.75:F3,F4 3.75+.25:F3,F4
+U1 82 | 0+1:r 1+.75:F4,A4,D5,F5 1.75+.25:F4,A4,D5,F5 2+1:E4,F4,A4,C5 3+1:F4,A4,D5
+T1 82 | 0+1:C3,C4 1+1:D3,D4 2+1:r 3+.75:D3,D4 3.75+.25:D3,D4
+U1 83 | 0+1:r 1+.75:F4,G4,D5,G5 1.75+.25:G4,G5 2+1:Eb4,G4,Eb5 3+.75:Gb4,Ab4,C5,Ab5 3.75+.25:Ab4,Ab5
+T1 83 | 0+1:A2,A3 1+.75:B2,G3,B3 1.75+.25:B2,B3 2+1:C3,G3,C4 3+.75:Ab2,Eb3,Ab3 3.75+.25:Ab2,Ab3
+M 84 1 L poco cresc.
+U1 84 | 0+1:Fb4,Db5,Fb5 1+.75:G4,C#5,A5 1.75+.25:G4,A5 2+2%:F5&D5&A4&F4,G5&B4&G4,A5&C5&A4,B5&D5&B4
+T1 84 | 0+1:Db3,Ab3,Db4 1+.75:A2,E3,A3 1.75+.25:A2,A3 2+1:D3,D4 3+1:G2,F3,G3
+M 85 0 U p (Vl.) (trem.)
+M 85 0 L p (Pos.)
+M 85 2 U cresc.
+U1 85 | 0+2~3:C6,C5 2+2~3:C6,C5
+T1 85 | 0+2:C3,E3,G3 2+1.5:A2,C3,E3,A3 3.5+.5:F3,A3,C4
+T1 86 | 0+g:F2
+T1 86 | 2+g:D2,D3
+M 86 2 U cresc. molto
+U1 86 | 0+2~3:C6&A5&F5,C5 2+.5*4:D6&F5,D5 2.5+.5*4:E6&G5,E5 3+.5*4:F6&A5,F5 3.5+.5*4:G6&B5,G5
+T1 86 | 0+2:F3,A3,C4 2+2%:F3&D4,G3&E4,A3&F4,B3&G4
+# bells: from here the print has no "8va bassa" line, so the pitches are entered as printed, an octave above bars 75-81
+M 87 0 U ff
+M 87 0 L ff
+M 87 0 G1 (sehr stark)
+G1 87 | 0+1:r 1+1:C3 2+1:G2 3+1:A2
+U1 87 | 0+2~3:G6&E6&C6,G5 2+1%:G6&E6&C6,G5,G5&E5&C5,G4,G5&E5&C5,G4,G5&E5&C5,G4 3+1*8:G5&E5&C5,G4
+S1 87 | 0+4:C4,E4,G4
+T1 87 | 0+1:r 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+G1 88 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 88 | 0+1%:G5&E5&C5,E5,E6&C6&G5,E5,E6&C6&G5,E5,E6&C6&G5,E5 1+1%:E6&C6&G5,E5,E5&C5&G4,E4,E5&C5&G4,E4,E5&C5&G4,E4 2+1%:E5&C5&G4,E4,E4&C4&G3,E3,E4&C4&G3,E3,E4&C4&G3,E3 3+1%:E4&C4&G3,E4,E5&C5&G4,E4,E5&C5&G4,E4,E5&C5&G4,E4
+T1 88 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 89 0 U dim.
+G1 89 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 89 | 0+1%:E5&C5&G4,C5,C6&G5&E5,C5,C6&G5&E5,C5,C6&G5&E5,C5 1+1%:C6&G5&E5,C5,C5&G4&E4,C4,C5&G4&E4,C4,C5&G4&E4,C4 2+1%:C5&G4&E4,C4,C4&G3&E3,C3,C4&G3&E3,C3,C4&G3&E3,C3 3+1%:C4&G3&E3,C4,C5&G4&E4,C4,C5&G4&E4,C4,C5&G4&E4,C4
+T1 89 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 90 3 G1 (abnehmend)
+G1 90 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 90 | 0+1%:C5&G4&E4,G4,G5&E5&C5,G4,G5&E5&C5,G4,G5&E5&C5,G4 1+1%:G5&E5&C5,G4,G4&E4&C4,G3,G4&E4&C4,G3,G4&E4&C4,G3 2+1%:G4&E4&C4,G3,G4&E4&C4,G4,G5&E5&C5,G4,G5&E5&C5,G4 3+1%:C6&G5&E5,C5,C6&G5&E5,C5,E6&C6&G5,E5,E6&C6&G5,E5
+T1 90 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 91 3 L (Pauken.) rolled
+G1 91 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+U1 91 | 0+4~3:G6&E6&C6,G5
+T1 91 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+.75:C2,C3 3.75+.25:C2,C3
+M 92 0 U p
+M 92 3 U p (Saiten.)
+G1 92 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+U1 92 | 0+2~3:G6&E6&C6,G5 2+.5:C6,E6,G6 2.5+.5:r 3+.75:C4,E4,G4,C5 3.75+.25:C4,E4,G4,C5
+T1 92 | 0+1:G1,G2 1+1:C2,C3 2+1:G1,G2 3+1:r
+M 93 1 L p
+U1 93 | 0+1:B3,C4,E4,G4 1+1:A3,E4,A4 2+1:r 3+.75:C4,E4,A4,C5 3.75+.25:C4,E4,A4,C5
+T1 93 | 0+1:r 1+.75:C3,C4 1.75+.25:C3,C4 2+1:G2,G3 3+1:A2,A3
+U1 94 | 0+1:B3,C4,E4,G4 1+1:A3,E4,A4 2+1:B3,D4,G4,B4 3+.75:D4,F4,C5 3.75+.25:D4,F4,C5
+T1 94 | 0+1:r 1+.75:C3,C4 1.75+.25:C3,C4 2+1:G2,G3 3+1:A2,A3
+U1 95 | 0+1:D5 1+1%:^D5,E5,F5 2+1:G5 3+1%:^G5,F5,E5
+D1 95 | 0+1:G4 1+1%:A4,B4 2+2:C5
+I1 95 | 0+2:F4 2+1:r 3+1:G4
+T1 95 | 0+1:B2,B3 1+1:G2,G3 2+1:E2,E3 3+1:A1,A2
+U1 96 | 0+.5:G5 .5+1:F5 1.5+.5:E5 2+1.5:D5 3.5+.5%:E5,F5
+D1 96 | 0+1:A4 1+1:G4 2+1:A4,C5 3+1:G4,B4
+I1 96 | 0+2:C5
+T1 96 | 0+1:D2,D3 1+1:E2,E3 2+1:F2,F3 3+1:G2,G3
+M 97 0 U p (Bläser.)
+M 97 2 U gut gehalten.
+M 97 1 G1 printed with 8va bassa to the third beat of bar 100; sounding pitches here
+G1 97 | 0+1:r 1+1:C2 2+1:G1 3+1:A1
+U1 97 | 0+2:E4,G4,C5,E5 2+1:D4,G4,B4,D5 3+1:C4,E4,A4,C5
+T1 97 | 0+1:C2,C3 1+.75:C3,E3,G3,C4 1.75+.25:C3 2+1:G2,B2,D3,G3 3+1:A2,C3,E3,A3
+G1 98 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 98 | 0+1:B3,E4,G4,B4 1+1%:A4,B4,C5 2+1:D4,G4,B4,D5 3+1%:C5&C4,E5&E4
+D1 98 | 1+2/3:E4 5/3+1/3:A4 3+1%:E4,F4,F#4
+T1 98 | 0+1:E2,G2,B2,E3 1+.75:C3,E3,G3,C4 1.75+.25:C3 2+1:G2,B2,D3,G3 3+1:A2,C3,A3
+G1 99 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
+U1 99 | 0+1%:^E5,D5 1+1%:^D5,C5,B4 2+1%:D5,C5 3+1%:^C5,B4,A4
+D1 99 | 0+1:D4,G#4 1+1:E4,A4 2+1:F4,A4 3+1:D4
+T1 99 | 0+1:E2,B2,E3 1+.75:C3,E3,A3,C4 1.75+.25:C3 2+1:G2,D3,G3 3+1:A2,F3,A3
+M 100 3 U p (Vl.)
+G1 100 | 0+1:E1 1+1:C2 2+1:G1 3+1:r
+U1 100 | 0+1%:A4,G4 1+.75:C5 1.75+.25:E4 2+1:D4 3+.75:C4,E4,G4,C5 3.75+.25:C4,E4,G4,C5
+D1 100 | 0+1:C4 1+.75:C4,E4 1.75+.25:C4 2+1:B3
+T1 100 | 0+1:E2,C3,E3 1+.75:C3,G3 1.75+.25:C3,G3 2+1:G2,G3 3+1:r
+M 101 1 L p (Bässe.)
+U1 101 | 0+1:B3,C4,E4,G4 1+1:A3,E4,A4 2+1:r 3+.75:C4,E4,A4,C5 3.75+.25:C4,E4,A4,C5
+T1 101 | 0+1:r 1+.75:C3,C4 1.75+.25:C3,C4 2+1:G2,G3 3+1:A2,A3
+U1 102 | 0+1:B3,C4,E4,G4 1+1:A3,E4,A4 2+1:B3,D4,G4,B4 3+.75:D4,F4,C5 3.75+.25:D4,F4,C5
+T1 102 | 0+1:r 1+.75:C3,C4 1.75+.25:C3,C4 2+1:G2,G3 3+1:A2,A3
+U1 103 | 0+1:D5 1+1%:^D5,E5,F5&B4 2+1:G5 3+1%:^G5&E4,F5&F4,E5&G4
+D1 103 | 0+1:F4,G4 1+.5:F4,A4 2+2:C5
+S1 103 | 1.5+.5:D4
+T1 103 | 0+1:B2,B3 1+1:G2,G3 2+1:E2,E3 3+1:A2,A3
+U1 104 | 0+1%:G5,F5 1+1%:^F5,E5,D5 2+1%:E5,C5 3+.75:~C5 3.75+.25:B4
+D1 104 | 0+1:A4,C#5 1+1:Bb4 2+1%:A4,G4,F4 3+1%:E4,D4
+I1 104 | 3+1:G#4
+T1 104 | 0+1:F2,F3 1+1:D2,D3 2+1:C2,C3 3+1:E2,E3
+M 105 0 U p (Fl.)
+M 105 0 L p (l. H.)
+M 105 2 U (gehalten.)
+M 105 1 L p
+# bells: no 8va bassa sign from here on, pitches as printed
+G1 105 | 0+1:r 1+1:C3 2+1:G2 3+1:A2
+U1 105 | 0+2:C5,E5,A5,C6 2+1:B4,E5,G5,B5 3+1:A4,C5,F5,A5
+D1 105 | 0+1:A3,C4,E4,A4
+T1 105 | 0+1:r 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 106 3 U poco cresc.
+G1 106 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 106 | 0+1.5:G4,G5 1.5+.5:A4,E5,A5 2+1:B4,G5,B5 3+.75:C5,C6 3.75+.25:E5,E6
+D1 106 | 0+1:C5 1+1%:A4,B4,C5 2+1:D5 3+1%:E5,F5,F#5
+T1 106 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+G1 107 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 107 | 0+1%:E6&E5,D6&D5 1+1%:^D6&^D5,C6&C5,B5&B4 2+1%:D6&D5,C6&C5 3+1%:^C6&^C5,B5&B4,A5&A4
+D1 107 | 0+1:G#5,B5 1+1:E5,A5 2+1:F5,A5 3+1:D5,F5
+T1 107 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 108 3 U p (Tromp.)
+G1 108 | 0+1:E2 1+1:C3 2+1:G2 3+1:r
+U1 108 | 0+1%:^A5&^A4,E5&E4,G5&G4 1+1%:C6&E5&C5,G5&G4,E5&C5&E4 2+1:D4,B4,D5 3+.75:Eb4,G4,Bb4,Eb5 3.75+.25:Eb4,G4,Bb4,Eb5
+D1 108 | 0+1:C5
+T1 108 | 0+1:E1,E2 1+.75:C3,G3,C4 1.75+.25:C3,E3,G3 2+1:G2,G3 3+1:r
+M 109 1 L p
+M 109 3 U (Hob.)
+U1 109 | 0+1:D4,Eb4,G4,Bb4 1+1:C4,G4,C5 2+1:r 3+.75:Eb4,G4,C5,Eb5 3.75+.25:Eb4,G4,C5,Eb5
+T1 109 | 0+1:r 1+.75:Eb3,Eb4 1.75+.25:Eb3,Eb4 2+1:Bb2,Bb3 3+1:C3,C4
+M 110 1 U poco cresc.
+U1 110 | 0+1:D4,Eb4,G4,Bb4 1+1:C4,Eb4,G4,C5 2+1:D4,G4,Bb4,D5 3+.75:Eb4,G4,C5,Eb5 3.75+.25:Eb4,G4,C5,Eb5
+T1 110 | 0+1:r 1+.75:Eb3 1.75+.25:Eb3 2+1:D3 3+1:C3,C4
+M 111 0 U p crescendo
+M 111 1 L f (Pos.)
+U1 111 | 0+2~3:F5&D5&Bb4,F4 2+2~3:F5&D5&Bb4,F4
+T1 111 | 0+1:Bb2 1+.75:^Bb2,Bb3 1.75+.25:Bb2,Bb3 2+1:F2,F3 3+1:G2,G3
+M 112 1 L ff
+M 112 2 U f
+M 112 3 U p subito
+U1 112 | 0+2~3:F5&D5&Bb4,F4 2+.5:Bb4,D5,F5 2.5+.5:r 3+.75:Gb4,Bb4,Db5,Gb5 3.75+.25:Gb4,Bb4,Db5,Gb5
+T1 112 | 0+1:D2,D3 1+.75:Bb1,Bb2 1.75+.25:Bb1,Bb2 2+1:F1,F2 3+1:Gb1,Gb2
+M 113 1 L p
+U1 113 | 0+1:F4,Gb4,Bb4,Db5 1+1:Eb4,Gb4,Bb4,Eb5 2+1:r 3+.75:Gb4,Bb4,Eb5,Gb5 3.75+.25:Gb4,Bb4,Eb5,Gb5
+T1 113 | 0+1:r 1+.75:Gb2,Gb3 1.75+.25:Gb2,Gb3 2+1:Db2,Db3 3+1:Eb2,Eb3
+M 114 1 U <
+M 114 4 U !
+U1 114 | 0+1:F4,Gb4,Bb4,Db5 1+1:Eb4,Gb4,Bb4,Eb5 2+1:F4,Bb4,Db5,F5 3+.75:Gb4,Bb4,Eb5,Gb5 3.75+.25:Gb4,Bb4,Eb5,Gb5
+T1 114 | 0+1:r 1+.75:Gb2,Gb3 1.75+.25:Gb2,Gb3 2+1:F2,F3 3+1:Eb2,Eb3
+M 115 0 U p cresc.
+M 115 1 L f
+U1 115 | 0+2~3:Ab5&F5&Db5,Ab4 2+2~3:Ab5&F5&Db5,Ab4
+S1 115 | 0+1:r 1+.75:Db3,Db4 1.75+.25:Db3,Db4 2+1:Ab2,Ab3 3+1:Bb2,Bb3
+T1 115 | 0+4:Db2
+M 116 3 U f
+M 116 3 L f
+U1 116 | 0+3~3:Ab5&F5&Db5,Ab4 3+.75:A4,C#5,E5,A5 3.75+.25:A4,C#5,E5,A5
+T1 116 | 0+1:F2,F3 1+.75:Db2,Db3 1.75+.25:Db2,Db3 2+1:Ab1,Ab2 3+.75:A1,A2 3.75+.25:A2,E3,A3
+M 117 0 U f (Vl.) (ausdrucksvoll) (Hrn.)
+M 117 0 L f
+U1 117 | 0+1:G#4,G#5 1+1:F#4,F#5 2+1.5:E4,E5 3.5+.5:F#4,F#5
+D1 117 | 0+2:D5 2+2:D5
+I1 117 | 2+1:G#4 3+1:A4
+S1 117 | 2+2:D3
+T1 117 | 0+2:D3,A3,D4 2+1:B2,G#3 3+1:A2,A3
+M 118 2 U dim.
+U1 118 | 0+1:F#4,F#5 1+1:E4,E5 2+1.5:D4,D5 3.5+.5%:F#5&F#4,E5&E4
+D1 118 | 0+2:B4 2+1:A4 3+1:G#4
+T1 118 | 0+2:G#2,D3,B3 2+1:F#2,A2,F#3 3+1:E2,B2,E3
+M 119 2 U p
+M 119 2.5 L p cresc.
+M 119 3 U cresc.
+U1 119 | 0+1:D4,F#4,D5 1+1:C#4,E4,C#5 2+1:D4,F#4,D5 3+1:E4,G#4,E5
+D1 119 | 2+2:B4
+S1 119 | 0+1:G#3 1+1:A3 2+.5:~A3 2.5+1:A3 3.5+.5:G#3
+T1 119 | 0+2:A2 2+.5:~A2 2.5+1:A2,D3 3.5+.5:G#2,B2
+M 120 2 U (Fl. Hob.)
+U1 120 | 0+1:F#4,A4,F#5 1+1:G#4,G#5 2+2:A4,A5
+D1 120 | 0+2:E5 2+1:D#5 3+1:B4
+S1 120 | 0+1:A2 1+1:B2 2+1:C#3 3+1:D#3
+T1 120 | 0+4:F#2,F#3
+M 121 0 U poco a poco
+U1 121 | 0+1:G#4,B4,G#5 1+1:A4,C#5,A5 2+1:B4,D5,B5 3+1:C#5,E5,C#6
+S1 121 | 3+1:A2
+T1 121 | 0+2*12:E2,E3 2+2*12:E2,E3
+# bar 122, beats 2 to 4: under an 8va line
+U1 122 | 0+1:D5,F5,D6 1+1:E5,G5,E6 2+1:F5,A5,F6 3+1:G5,B5,G6
+T1 122 | 0+2*12:D2&A2,D3 2+2*12:D3&F3,D4
+M 123 0 U ff
+U1 123 | 0+2~3:C5&E5&G5,G4 2+1.5*12:C5&E5&A5,A4 3.5+.5*4:F5&A5&C6,C5
+T1 123 | 0+2~3:C3&E3&G3,C4 2+1.5*12:A2&C3&E3,A3 3.5+.5*4:F2&A2&C3,F3
+U1 124 | 0+2*16:F5&A5&C6,C5 2+.5:D5,F5,D6 2.5+.5:E5,G5,E6 3+.5:F5,A5,F6 3.5+.5:G5,B5,G6
+S1 124 | 2+2%:r,F3,D4,E4,G3,E4,F4,A3,F4,G4,B3,G4
+T1 124 | 0+2:F2,A2,C3,F3 2+2:D2,D3
+M 125 0 U ff
+M 125 1 L ff
+M 125 1 G1 f
+G1 125 | 0+1:r 1+1:C3 2+1:G2 3+1:A2
+U1 125 | 0+1~3:C6&E6&G6,G5 1+1%:C6&E6&G6,G5,C5&E5&G5,G4,C5&E5&G5,G4,C5&E5&G5,G4 2+1%:C5&E5&G5,G4,C4&E4&G4,G3,C4&E4&G4,G3,C4&E4&G4,G3 3+1%:C4&E4&G4,G4,C5&E5&G5,G4,C5&E5&G5,G4,C5&E5&G5,G4
+S1 125 | 0+4:C4,E4,G4
+T1 125 | 0+1:r 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+G1 126 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 126 | 0+1%:C5&E5&G5,E5,G5&C6&E6,E5,G5&C6&E6,E5,G5&C6&E6,E5 1+1%:G5&C6&E6,E5,G4&C5&E5,E4,G4&C5&E5,E4,G4&C5&E5,E4 2+1%:G4&C5&E5,E4,G3&C4&E4,E3,G3&C4&E4,E3,G3&C4&E4,E3 3+1%:G3&C4&E4,E4,G4&C5&E5,E4,G4&C5&E5,E4,G4&C5&E5,E4
+T1 126 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+G1 127 | 0+1:E2 1+1:C3 2+1:G2 3+1:A2
+U1 127 | 0+1%:G4&C5&E5,C5,E5&G5&C6,C5,E5&G5&C6,C5,E5&G5&C6,C5 1+1%:E5&G5&C6,C5,E4&G4&C5,C4,E4&G4&C5,C4,E4&G4&C5,C4 2+1%:E4&G4&C5,C4,E3&G3&C4,C3,E3&G3&C4,C3,E3&G3&C4,C3 3+1%:E3&G3&C4,C4,E4&G4&C5,C4,G4&C5&E5,E4,G4&C5&E5,E4
+T1 127 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:A1,A2
+M 128 2 U (Sehr zurückhaltend.)
+G1 128 | 0+1:E2 1+3:r
+U1 128 | 0+.5:G5 .5+1:G5 1.5+1:G5 2.5+1:Gb5 3.5+.5:F5
+D1 128 | 0+2*16:C5&E5,G4 2+1%:C5&Eb5,G4,C5&Eb5,G4,C5&Eb5,Gb4,C5&Eb5,Gb4 3+1%:Cb5&Eb5,Gb4,Cb5&Eb5,Gb4,Cb5&Eb5,F4,Cb5&Eb5,F4
+T1 128 | 0+1:E1,E2 1+.75:C2,C3 1.75+.25:C2,C3 2+1:G1,G2 3+1:Ab1,Ab2
+# bar 132, 1st tenors beat 3 and the piano: the E has no new sign after the double flat of beat 2, so it stays Ebb (it fits the chord)
+M 129 0 jalt (Aus der mittleren Höhe vernehmbar.)
+U1 129 | 0+1.5:Bb4,Bb5 1.5+.5:Ab4,Ab5 2+.5:~Ab4,Ab5 2.5+1:Gb4,Gb5 3.5+.25:~Gb4,Gb5 3.75+.25:F4,F5
+D1 129 | 0+1:Eb5,Gb5 1+1:Eb5,F5 2+1:Cb5,Eb5 3+1:Ab4,D5
+T1 129 | 0+1%:Eb2&Gb2&Bb2,Eb3,Eb2&Gb2,Eb3,Eb2&Gb2,Eb3,Eb2&Gb2,Eb3 1+1*8:Cb3&Eb3&F3,Cb4 2+1*8:F2&Eb3,F3 3+1*8:Bb2&D3&Ab3,Bb3
+M 130 0 U dim.
+M 130 0 L dim. (Saiten)
+M 130 2 U p
+M 130 2 L p
+U1 130 | 0+1:Eb5 1+.5:~Eb5 1.5+.5:r 2+1:r 3+1:F4,A4
+D1 130 | 0+3:Gb4,Bb4
+I1 130 | 2+2:Eb4
+T1 130 | 0+2:Eb3,Eb4 2+2:F3,C4
+M 131 3 L p
+U1 131 | 0+1:~F4,A4 1+2:Fb4,Ab4 3+1:G4
+D1 131 | 0+.5:~Eb4 .5+.5:Db4 1+2:~Db4 3+1:Db4
+S1 131 | 0+.5:~C4 .5+.5:Bb3 1+2:~Bb3 3+1:Bb3
+T1 131 | 0+2:Bb2 2+2:Eb3
+M 132 0 L (gebunden)
+U1 132 | 0+2%:Bb4,Ab4,Gb4,F4 2+1%:^F4,Gb4 3+1%:^Gb4,F4,E4
+D1 132 | 0+1:Eb4 1+1%:Ebb4,Db4,Cb4 2+1%:Ebb4&Cb4,Db4&Bbb3 3+1:C4,A3
+S1 132 | 0+1.5:Cb4 1.5+.5:Ab3 2+.75:~Db3 2.75+.25:Eb3 3+1%:E3,F3,F#3
+T1 132 | 0+1:Ab2 1+1:Db3 2+1:Gb2 3+1:A2
+M 133 0 U piu p
+M 133 0 L pp (Pk.)
+U1 133 | 0+1:F#3,A3,C4,E4 1+1:^F#3,^A3,^C4,D#4 2+.5:^F#3,^A3,B3,^D#4 2.5+1.5:r
+T1 133 | 0+2~3:B1,B2 2+2~3:B1,B2
+M 134 0 U p (Hr. gestopft)
+M 134 0 L pp (Pk.)
+M 134 2.5 U p (Saiten)
+M 134 2.5 L p
+U1 134 | 0+2:G3,B3,E4 2+.5:~G3,B3,E4 2.5+1:G4,E5 3.5+.5:G4,E5
+S1 134 | 2.5+1:B3 3.5+.5:B3
+T1 134 | 0+2~3:E2,E3 2+1:E2 3+1:r
+M 135 1 L (Bässe)
+M 135 2.5 L p
+U1 135 | 0+.5:~G4,E5 .5+1:B4 1.5+.5:C5 2+.5:r 2.5+1:A4,F#5 3.5+.5:A4,F#5
+D1 135 | .5+1:F#4,G4 1.5+.5:E4,G4
+S1 135 | 0+.5:~B3 2+.5:r 2.5+1:C4 3.5+.5:C4
+T1 135 | 0+1:r 1+.75:A2,A3 1.75+.25:A2,A3 2+1:D2,D3 3+1:E2,E3
+M 136 1 U cresc.
+U1 136 | 0+.5:~A4,F#5 .5+1:A#4,C#5 1.5+.5:B4,D5 2+.5:r 2.5+1:F4,G4,B4,D5,G5 3.5+.5:F4,G4,B4,D5,G5
+D1 136 | .5+1:E4 1.5+.5:D4,F#4
+S1 136 | 0+.5:~C4
+T1 136 | 0+1:r 1+.75:F#2,F#3 1.75+.25:F#2,F#3 2+1:B1,B2 3+1:G2,G3
+U1 137 | 0+.5:~F4,G4,B4,D5,G5 .5+1:Gb4,Eb5 1.5+.5:Gb4,Ab5 2+.5:~Gb4,Ab5 2.5+1:G4,Fb5 3.5+.5:G4,A5
+D1 137 | .5+1%:A4,Bb4 1.5+1%:C5,^C5 2.5+1%:Bb4,B4 3.5+.5:C#5
+T1 137 | 0+1:C3,C4 1+.75:Ab2,Ab3 1.75+.25:Ab2,Ab3 2+1:Db3,Db4 3+.75:A2,A3 3.75+.25:A2,A3
+M 138 3 jalt f
+M 138 3 jten1 f
+M 138 3 jten2 f
+U1 138 | 0+.5:~G4,A5 .5+1:Ab4,F5 1.5+1:Cb5,Eb5,Ab5,Cb6 2.5+1:Bb4,D5,Ab5,Bb5 3.5+.5:Bb4,D5,Ab5,Bb5
+D1 138 | 0+.5:~C#5 .5+1%:B4,D5
+T1 138 | 0+1:D3,D4 1+.75:Ab2,Ab3 1.75+.25:Ab2,Ab3 2+1:F3,F4 3+1:Bb2,Bb3
+M 139 0 U >
+M 139 0 L > (weich)
+M 139 3 U p (Hörner offen)
+M 139 2 L p
+U1 139 | 0+3:Gb4,Bb4 3+1:F4,A4
+S1 139 | 0+.5:r .5+.5:Bb3 1+2:Eb4 3+1%:^Eb4,Db4,C4'
+T1 139 | 0+2:Eb3 2+2:F3
+# bar 140, last chord: D4 has no sign on the upper staff, but the lower staff has Db4 and the 1st tenors sing Db: Db4
+U1 140 | 0+1:~F4,A4 1+2:Fb4,Ab4 3+1%:Gb4&Eb4,Fb4&Db4
+D1 140 | 2+2:Bb3
+S1 140 | 0+.5:~C4' .5+.5:Db4 1+1:~Db4 2+2:Db3
+T1 140 | 0+2:Bb2 2+2:Gb2
+U1 141 | 0+2%:Ab4,Gb4,Fb4,Eb4 2+1%:^Eb4,Fb4 3+1%:^Fb4,Eb4,Db4
+D1 141 | 0+1:Cb4,Eb4 1+2:Ab3,Cb4 3+1:~Cb4
+S1 141 | 3+1%:G3,Ab3
+T1 141 | 0+1:Eb2,Eb3 1+1:Ab2 2+1:Db2,Db3 3+1:Fb2
+M 142 0 U pp
+M 142 0 L pp
+U1 142 | 0+1:Gb3,Db4 1+.5:^Gb3,Cb4 1.5+2.5:r
+D1 142 | 0+.5:D3 .5+1:Eb3
+T1 142 | 0+2~3:Gb1,Gb2 2+2~3:Gb1,Gb2
+M 143 0.5 U p (Vl.)
+U1 143 | 0+.5:r .5+1:Eb4,Cb5 1.5+.5:Eb4,Gb4,Cb5 2+.5:~Eb4,Gb4,Cb5 2.5+1:Cb4,Eb4,Gb4 3.5+.5:Cb4,Eb4,Ab4
+S1 143 | 0+.5:r .5+1:Gb3
+T1 143 | 0+2:Cb3 2+1:Bb2 3+1:Ab2
+M 144 1 U crescendo
+U1 144 | 0+.5:~Cb4,Eb4,Ab4 .5+.5:Db4,Fb4,Bb4 1+1%:Eb4&Gb4&Cb5,Fb4&Ab4&Db5 2+.5:~Fb4,Ab4,Db5 2.5+.5:Gb4,Bb4,Eb5 3+1%:Ab4&Cb5&Fb5,Bb4&Fb5&Gb5
+T1 144 | 0+1:Gb2,Gb3 1+.75:Fb2,Fb3 1.75+.25:Eb2,Eb3 2+1:Eb2,Eb3 3+1:Db2,Db3
+M 145 1 jalt f
+M 145 1 jten1 f (getheilt.)
+M 145 1 jten2 f
+M 145 2 U f (Vl.)
+M 145 2 L f
+U1 145 | 0+.5:~Bb4,Fb5,Gb5 .5+1:Cb5,Eb5,Ab5 1.5+.5:D5,F5,Bb5 2+1%:Eb5&Gb5&^Bb5,Gb5&Bb4 3+.25:Gb4,Eb5 3.25+.5:Eb4,Bb4 3.75+.25:Bb3,Gb4
+T1 145 | 0+1:Cb3,Cb4 1+1:Bb2,Ab3,Bb3 2+1:Eb3,Gb3,Bb3 3+.5:~Eb3,Gb3,Bb3 3.5+.5:r
+M 146 0 U p
+U1 146 | 0+.5:Eb4 .5+3.5:r
+T1 146 | 0+.5:Gb3 .5+3.5:r
+# bar 147 and the next three bars: the piano is printed without flats, the voices keep three flats, so sung Fb = the piano's E
+M 147 1 U p (Bässe)
+M 147 3 U (Vl.)
+U1 147 | 0+3:r 3+.75:G#3,B3,E4 3.75+.25:G#3,E4
+D1 147 | 0+1:r 1+.75:B3 1.75+.25:B3
+T1 147 | 0+1:r 1+.75:B2 1.75+.25:B2 2+2:E2,E3
+M 148 3.5 U cresc.
+U1 148 | 0+1:^G#3,B3 1+1:G#3,C#4 2+1%:^G#3&^C#4,A3&D#4 3+1%:G#3&E4,A#3&F#4
+S1 148 | 1+1:E3 2+1%:^E3,F#3 3+1:E3
+T1 148 | 0+2:D#3 2+2:C#3
+M 149 2.5 U poco f
+M 149 3 U dim.
+M 149 3 L >
+U1 149 | 0+2%:A3&^F#4,B3&G#4,C#4&A4,D#4&A4&B4 2+1%:E4&G#4&^B4,G#4&B4&E5 3+1%:^G#4&^B4&^E5,B4&E5&G#5,E5&G#5&B5
+S1 149 | 0+1.5:D#3 1.5+.5:r
+T1 149 | 0+1:B2 1+1:F#2 2+1:E2 3+1:E3,G#3,B3,E4
+M 150 0 U p
+M 150 0 L p
+U1 150 | 0+.5:G#5,B5,E6 .5+3.5:r
+T1 150 | 0+.5:~E3,G#3,B3,E4 .5+3.5:r
+M 151 0 jalt dim. >
+M 151 0 jten1 dim. >
+M 151 0 jten2 dim. >
+M 152 0 jalt p
+M 152 0 jten1 p
+M 152 0 jten2 p
+M 151 1 U p (4 Hörner)
+M 151 2 L p
+U1 151 | 0+1:r 1+2:Eb4 3+1%:^Eb4,D4
+T1 151 | 0+2:r 2+2:Bb2,F3,Ab3
+M 152 0 U p (weich) (Tr.)
+U1 152 | 0+2:Eb4,Bb4 2+1.5:Eb4,G4,C5 3.5+.5:Ab4,Eb5
+T1 152 | 0+2:Eb3,G3 2+1.5:C3,G3,C4 3.5+.5:Ab3,C4
+M 153 2 U (Fl.)
+U1 153 | 0+2:Ab4,Eb5 2+2%:Ab4&F5,Bb4&G5,C5&Ab5
+T1 153 | 0+2:Ab3,C4 2+2:F3,C4,F4
+# bar 154: printed with a 3 over each half of the 6/4 bar; six quarter notes fill it, so the 3 only marks the groups
+M 154 0 ksop1 (aus der äussersten Höhe der Kuppel)
+M 154 0 U <
+M 154 0 L <
+M 154 3 U ! >
+M 154 3 L ! >
+M 154 5 U p
+M 154 5 ksop1 f
+M 154 5 ksop2 f
+M 154 5 ksop3 f
+M 154 5 kalt f
+U1 154 | 0+1:~C5,Ab5 1+1:D5,Bb5 2+1:Eb5,C6 3+1:E5,^C6 4+1:F5,Db6 5+1:G5,Eb6
+D1 154 | 3+2:G5 5+1:Bb5
+S1 154 | 0+2:F4 2+1%:Eb4,D4 3+2:Db4 5+1%:C4,Bb3
+T1 154 | 0+3:Bb3 3+3:Eb3
+M 155 3 ksop1 dim. >
+M 155 3 ksop2 dim. >
+M 155 3 ksop3 >
+M 155 3 kalt >
+M 155 5 ksop1 p
+M 155 5 ksop2 p
+M 155 5 ksop3 p
+U1 155 | 0+6:r
+T1 155 | 0+6:r
+U1 156 | 0+6:r
+T1 156 | 0+6:r
+U1 157 | 0+6:r
+T1 157 | 0+6:r
+U1 158 | 0+6:r
+T1 158 | 0+6:r
+M 159 3 kalt p
+U1 159 | 0+6:r
+T1 159 | 0+6:r
+M 160 0 ksop1 p
+M 160 5 ksop1 cresc.
+M 160 5 ksop2 cresc.
+M 160 5 ksop3 cresc.
+M 160 5 kalt cresc.
+U1 160 | 0+6:r
+T1 160 | 0+6:r
+# the sentence goes on in the next stretch (page 68)
+M 162 3 ksop1 f
+M 162 3 ksop2 f
+M 162 3 ksop3 f
+M 162 3 kalt f
+M 164 4 ksop1 dim.
+M 164 4 ksop2 dim.
+M 164 4 ksop3 dim.
+M 164 4 kalt dim.
+M 166 0 ksop1 p
+M 166 0 ksop2 p
+M 166 0 ksop3 p
+M 166 0 kalt p
+U1 161 | 0+6:r
+T1 161 | 0+6:r
+U1 162 | 0+6:r
+T1 162 | 0+6:r
+U1 163 | 0+6:r
+T1 163 | 0+6:r
+U1 164 | 0+6:r
+T1 164 | 0+6:r
+M 165 5 U p (Vl.)
+U1 165 | 0+5:r 5+1:Eb4
+T1 165 | 0+6:r
+M 166 0 L p (Celli)
+U1 166 | 0+1:Ab4 1+1:G4 2+1:F4 3+2:Eb4 5+1:F4
+D1 166 | 0+6:Ab3,C4
+T1 166 | 0+3:F2 3+3:Ab2
+M 167 1 L p (Hr.)
+U1 167 | 0+3:Bb3,Eb4,G4 3+1:Eb4,Ab4
+S1 167 | 0+1:r 1+.75:Eb3 1.75+.25:Eb3 2+1:Bb2 3+1:C3
+T1 167 | 0+4:Eb2
+M 168 1 L p (Hr.)
+M 168 1 U piu p
+U1 168 | 0+3:Eb4,Bb4 3+.75:C5 3.75+.25:Eb5
+D1 168 | 3+1:F4
+S1 168 | 0+1:r 1+.75:C3 1.75+.25:C3 2+1:G2 3+1:Ab2
+I2 168 | 0+2:G2
+T1 168 | 0+4:Eb2
+M 169 0 U pp
+M 169 0 U fermata
+M 169 0 L fermata
+U1 169 | 0+4:G4,Eb5
+T1 169 | 0+4:Eb2,Bb2
+M 170 0 U fermata
+M 170 0 L fermata
+M 170 0 tit fermata
+U1 170 | 0+4:r
+T1 170 | 0+4:r
+U1 171 | 0+4:r
+T1 171 | 0+4:r
+U1 172 | 0+4:r
+T1 172 | 0+4:r
+M 173 2 L p (Pauke)
+T1 173 | 2+g:Eb2
+U1 173 | 0+4:r
+T1 173 | 0+2:r 2+1:Eb3 3+.5:r 3.5+.5%:Eb3,Eb2,Eb3
+T1 174 | 0+g:Eb2 2+g:Eb2
+M 174 0 U fermata
+M 174 0 tit fermata
+M 174 3 L fermata
+U1 174 | 0+4:r
+T1 174 | 0+1:Eb3 1+1:r 2+1:Eb3 3+1:r
+U1 175 | 0+4:r
+T1 175 | 0+4:r
+U1 176 | 0+4:r
+T1 176 | 0+4:r
+U1 177 | 0+4:r
+T1 177 | 0+4:r
+M 178 0 L (Pk.)
+T1 178 | 0+g:Eb2 2+g:Eb2
+M 178 0 U fermata
+M 178 0 tit fermata
+M 178 3 L fermata
+U1 178 | 0+4:r
+T1 178 | 0+1:Eb3 1+.5:r 1.5+.5%:Eb3,Eb2,Eb3 2+1:Eb3 3+1:r
+U1 179 | 0+4:r
+T1 179 | 0+4:r
+U1 180 | 0+4:r
+T1 180 | 0+4:r

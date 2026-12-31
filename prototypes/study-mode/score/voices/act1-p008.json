@@ -1,0 +1,2431 @@
+{
+ "status": "draft, not reviewed",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 8-21 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
+ },
+ "poem_checked": true,
+ "statements": [
+  {
+   "passage": "Waking",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "He! Ho! Waldhüter ihr, Schlafhüter mitsammen, so wacht doch mindest am Morgen.",
+   "english": "Hey! Ho! You forest-keepers, sleep-keepers all together, do at least be awake in the morning.",
+   "words": [
+    [
+     "He! Ho!",
+     "hey! ho!"
+    ],
+    [
+     "Waldhüter",
+     "keepers of the forest"
+    ],
+    [
+     "ihr",
+     "you (several people)"
+    ],
+    [
+     "Schlafhüter",
+     "keepers of sleep"
+    ],
+    [
+     "mitsammen",
+     "all together"
+    ],
+    [
+     "so wacht doch",
+     "do be awake, do keep watch"
+    ],
+    [
+     "mindest",
+     "at least"
+    ],
+    [
+     "am Morgen",
+     "in the morning"
+    ]
+   ],
+   "older": {
+    "corder": "Wood-keepers twain! Sleep-keepers I deem ye!",
+    "forman": "Wood-keepers you! Sleep-keepers in couple!",
+    "glyn": "Ward of the woods! Dream-warders, I warrant"
+   },
+   "notes": [
+    "waldhueter"
+   ]
+  },
+  {
+   "passage": "Waking",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hört ihr den Ruf?",
+   "english": "Do you hear the call?",
+   "words": [
+    [
+     "Hört ihr",
+     "do you hear"
+    ],
+    [
+     "den Ruf",
+     "the call"
+    ]
+   ],
+   "older": {
+    "corder": "Hear ye the call?",
+    "forman": "Hear you the cry?",
+    "glyn": "Hear ye the call?"
+   },
+   "notes": [
+    "ruf"
+   ]
+  },
+  {
+   "passage": "Waking",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Nun danket Gott, dass ihr berufen ihn zu hören!",
+   "english": "Now thank God that you are called to hear it!",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "danket Gott",
+     "thank God (a command to several people)"
+    ],
+    [
+     "dass ihr berufen",
+     "that you (are) called"
+    ],
+    [
+     "ihn",
+     "it (the call)"
+    ],
+    [
+     "zu hören",
+     "to hear"
+    ]
+   ],
+   "older": {
+    "corder": "Now thank the Lord that ye are called in time to hear it",
+    "forman": "that you are called of him to hear it",
+    "glyn": "Now thank our God that He hath called on you to hear it"
+   },
+   "notes": [
+    "berufen"
+   ]
+  },
+  {
+   "passage": "After the prayer",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Jetzt auf, ihr Knaben!",
+   "english": "Up now, you boys!",
+   "words": [
+    [
+     "Jetzt auf",
+     "now up"
+    ],
+    [
+     "ihr Knaben",
+     "you boys"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "After the prayer",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Seht nach dem Bad.",
+   "english": "See to the bath.",
+   "words": [
+    [
+     "Seht nach",
+     "see to, look after"
+    ],
+    [
+     "dem Bad",
+     "the bath"
+    ]
+   ],
+   "notes": [
+    "bad"
+   ]
+  },
+  {
+   "passage": "After the prayer",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Zeit ist's des König's dort zu harren.",
+   "english": "It is time to await the King there.",
+   "words": [
+    [
+     "Zeit ist's",
+     "it is time"
+    ],
+    [
+     "des König's",
+     "(for) the King: harren takes this \"of\" form"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "zu harren",
+     "to wait, to await"
+    ]
+   ],
+   "older": {
+    "corder": "'Tis time to wait there for our monarch",
+    "forman": "the King, 'tis time to wait for yonder"
+   },
+   "notes": [
+    "harren"
+   ]
+  },
+  {
+   "passage": "After the prayer",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dem Siechbett, das ihn trägt, voraus seh' ich die Boten schon uns nah'n!",
+   "english": "Ahead of the sickbed that carries him I already see the messengers coming towards us!",
+   "words": [
+    [
+     "Dem Siechbett … voraus",
+     "ahead of the sickbed"
+    ],
+    [
+     "das ihn trägt",
+     "that carries him"
+    ],
+    [
+     "seh' ich",
+     "I see"
+    ],
+    [
+     "die Boten",
+     "the messengers"
+    ],
+    [
+     "schon",
+     "already"
+    ],
+    [
+     "uns nah'n",
+     "draw near to us"
+    ]
+   ],
+   "older": {
+    "corder": "before his litter bed",
+    "forman": "before the litter, in which he rides"
+   },
+   "notes": [
+    "siech"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Heil euch!",
+   "english": "Hail to you!",
+   "words": [
+    [
+     "Heil",
+     "hail"
+    ],
+    [
+     "also wholeness, health"
+    ],
+    [
+     "euch",
+     "to you (several people)"
+    ]
+   ],
+   "notes": [
+    "heil"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wie geht's Amfortas heut?",
+   "english": "How is Amfortas today?",
+   "words": [
+    [
+     "Wie geht's",
+     "how goes it with"
+    ],
+    [
+     "Amfortas",
+     "the King of the Grail"
+    ],
+    [
+     "heut",
+     "today"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wohl früh verlangt' er nach dem Bade: das Heilkraut, das Gawan mit List und Kühnheit ihm gewann, ich wähne, dass es Lind'rung schuf?",
+   "english": "He asked for the bath early, it seems: the healing herb that Gawan won for him by cunning and boldness, I suppose it brought relief?",
+   "words": [
+    [
+     "Wohl",
+     "it seems, no doubt"
+    ],
+    [
+     "früh",
+     "early"
+    ],
+    [
+     "verlangt' er nach",
+     "he asked for"
+    ],
+    [
+     "dem Bade",
+     "the bath"
+    ],
+    [
+     "das Heilkraut",
+     "the healing herb"
+    ],
+    [
+     "das Gawan … gewann",
+     "that Gawan won"
+    ],
+    [
+     "mit List",
+     "with cunning"
+    ],
+    [
+     "und Kühnheit",
+     "and boldness"
+    ],
+    [
+     "ihm",
+     "for him"
+    ],
+    [
+     "ich wähne",
+     "I suppose, I fancy"
+    ],
+    [
+     "dass es",
+     "that it"
+    ],
+    [
+     "Lind'rung",
+     "relief, easing"
+    ],
+    [
+     "schuf",
+     "created, brought"
+    ]
+   ],
+   "older": {
+    "corder": "I'm hopeful it hath brought relief?",
+    "forman": "I deem it brought his illness ease?",
+    "glyn": "I dare say, he is eased thereby"
+   },
+   "notes": [
+    "waehnen",
+    "gawan"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "Das wähnest du, der doch alles weiss?",
+   "english": "You suppose that, you who know everything?",
+   "words": [
+    [
+     "Das wähnest du",
+     "you suppose that"
+    ],
+    [
+     "der doch",
+     "who after all"
+    ],
+    [
+     "alles weiss",
+     "know everything"
+    ]
+   ],
+   "older": {
+    "corder": "and still canst hope?",
+    "forman": "So deem'st thou, who yet knowest all?",
+    "glyn": "who yet all dost know?"
+   },
+   "notes": [
+    "waehnen",
+    "poem-knights"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "Ihm kehrten sehrender nur die Schmerzen bald zurück: schlaflos von starkem Bresten, befahl er eifrig uns das Bad.",
+   "english": "The pains soon came back to him, only more searing: sleepless from his great affliction, he eagerly ordered the bath from us.",
+   "words": [
+    [
+     "Ihm",
+     "to him"
+    ],
+    [
+     "kehrten … zurück",
+     "came back"
+    ],
+    [
+     "sehrender nur",
+     "only more searing, more wounding"
+    ],
+    [
+     "die Schmerzen",
+     "the pains"
+    ],
+    [
+     "bald",
+     "soon"
+    ],
+    [
+     "schlaflos",
+     "sleepless"
+    ],
+    [
+     "von starkem Bresten",
+     "from strong affliction, infirmity"
+    ],
+    [
+     "befahl er",
+     "he ordered"
+    ],
+    [
+     "eifrig",
+     "eagerly, urgently"
+    ],
+    [
+     "uns",
+     "(from) us"
+    ],
+    [
+     "das Bad",
+     "the bath"
+    ]
+   ],
+   "older": {
+    "corder": "With keener smart than before",
+    "forman": "It but more burningly soon brought back the pangs again",
+    "glyn": "With e'en more vehement throb the pain did soon return"
+   },
+   "notes": [
+    "sehrend",
+    "bresten"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Thoren wir. auf Lindrung da zu hoffen, wo einzig Heilung lindert!",
+   "english": "Fools that we are, to hope for relief where only healing relieves!",
+   "words": [
+    [
+     "Thoren wir",
+     "fools (that) we (are)"
+    ],
+    [
+     "auf Lindrung … zu hoffen",
+     "to hope for relief"
+    ],
+    [
+     "da … wo",
+     "there where"
+    ],
+    [
+     "einzig",
+     "only, solely"
+    ],
+    [
+     "Heilung",
+     "healing, a cure"
+    ],
+    [
+     "lindert",
+     "relieves, eases"
+    ]
+   ],
+   "older": {
+    "corder": "When but one salve relieves him!",
+    "forman": "where nought but healing eases",
+    "glyn": "when only cure can ease him"
+   },
+   "notes": [
+    "thor",
+    "lindrung-heilung",
+    "thoren-stop"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Nach allen Kräutern, allen Tränken forscht und jagt weit durch die Welt: ihm hilft nur Eines, nur der Eine!",
+   "english": "Search and hunt far through the world for all herbs, all potions: only one thing helps him, only the one man!",
+   "words": [
+    [
+     "Nach allen Kräutern",
+     "for all herbs"
+    ],
+    [
+     "allen Tränken",
+     "all potions"
+    ],
+    [
+     "forscht und jagt",
+     "search and hunt"
+    ],
+    [
+     "weit durch die Welt",
+     "far through the world"
+    ],
+    [
+     "ihm hilft",
+     "helps him"
+    ],
+    [
+     "nur Eines",
+     "only one thing"
+    ],
+    [
+     "nur der Eine",
+     "only the One (a man)"
+    ]
+   ],
+   "older": {
+    "corder": "When helps but one thing - And but one man",
+    "forman": "one thing, one wight - alone can help him",
+    "glyn": "one thing helpeth, and the one helper"
+   },
+   "notes": [
+    "der-eine",
+    "forscht"
+   ]
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "So nenn' uns den!",
+   "english": "Then name him to us!",
+   "words": [
+    [
+     "So",
+     "then, in that case"
+    ],
+    [
+     "nenn' uns",
+     "name to us"
+    ],
+    [
+     "den",
+     "that one, him"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The knights' news",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Sorgt für das Bad!",
+   "english": "See to the bath!",
+   "words": [
+    [
+     "Sorgt für",
+     "take care of, see to"
+    ],
+    [
+     "das Bad",
+     "the bath"
+    ]
+   ],
+   "notes": [
+    "bad"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn2"
+   ],
+   "singers": "Second squire (alto)",
+   "german": "Seht dort, die wilde Reiterin!",
+   "english": "Look there, the wild rider!",
+   "words": [
+    [
+     "Seht dort",
+     "look there"
+    ],
+    [
+     "die wilde",
+     "the wild"
+    ],
+    [
+     "Reiterin",
+     "horsewoman, woman rider"
+    ]
+   ],
+   "older": {
+    "corder": "Behold yon frenzied horsewoman!",
+    "forman": "See yonder the headlong horsewoman!",
+    "glyn": "See there, 'tis she, the rider wild!"
+   },
+   "notes": [
+    "poem-knights"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn1"
+   ],
+   "singers": "First squire (soprano)",
+   "german": "Hei! Wie fliegen der Teufelsmähre die Mähnen!",
+   "english": "Hey! How the devil's mare's mane flies!",
+   "words": [
+    [
+     "Hei!",
+     "hey!"
+    ],
+    [
+     "Wie fliegen",
+     "how (they) fly"
+    ],
+    [
+     "der Teufelsmähre",
+     "of the devil's mare, or on the devil's nag"
+    ],
+    [
+     "die Mähnen",
+     "the mane (the German is plural)"
+    ]
+   ],
+   "older": {
+    "corder": "The mane of the devil's mare flyeth madly!",
+    "forman": "How the mane of her hell-filly leaps in the wind!",
+    "glyn": "mare goes a-flying"
+   },
+   "notes": [
+    "maehre"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "Ha! Kundry dort?",
+   "english": "Ha! Kundry there?",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "Kundry dort",
+     "Kundry there"
+    ]
+   ],
+   "notes": [
+    "poem-kundry-in"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "rit1"
+   ],
+   "singers": "First knight (tenor)",
+   "german": "Die bringt wohl wicht'ge Kunde?",
+   "english": "She must be bringing important news?",
+   "words": [
+    [
+     "Die",
+     "she, that one"
+    ],
+    [
+     "bringt",
+     "brings"
+    ],
+    [
+     "wohl",
+     "surely, I suppose"
+    ],
+    [
+     "wicht'ge Kunde",
+     "important news"
+    ]
+   ],
+   "notes": [
+    "kunde"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn2"
+   ],
+   "singers": "Second squire (alto)",
+   "german": "Die Märe taumelt.",
+   "english": "The mare is staggering.",
+   "words": [
+    [
+     "Die Märe",
+     "the mare, the nag"
+    ],
+    [
+     "taumelt",
+     "staggers, reels"
+    ]
+   ],
+   "older": {
+    "corder": "The mare is tottering",
+    "forman": "Giddy the mare is"
+   },
+   "notes": [
+    "maehre"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn1"
+   ],
+   "singers": "First squire (soprano)",
+   "german": "Flog sie durch die Luft?",
+   "english": "Did she fly through the air?",
+   "words": [
+    [
+     "Flog sie",
+     "did she (or it, the mare) fly"
+    ],
+    [
+     "durch die Luft",
+     "through the air"
+    ]
+   ],
+   "notes": [
+    "sie-mare"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn2"
+   ],
+   "singers": "Second squire (alto)",
+   "german": "Jetzt kriecht sie am Boden hin.",
+   "english": "Now she is crawling along the ground.",
+   "words": [
+    [
+     "Jetzt",
+     "now"
+    ],
+    [
+     "kriecht sie … hin",
+     "she (or it) crawls along"
+    ],
+    [
+     "am Boden",
+     "on the ground"
+    ]
+   ],
+   "older": {
+    "corder": "she grovels",
+    "forman": "Now skims she the ground",
+    "glyn": "She stretches now along the ground"
+   },
+   "notes": [
+    "sie-mare"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "kn1"
+   ],
+   "singers": "First squire (soprano)",
+   "german": "Mit den Mähnen fegt sie das Moos.",
+   "english": "With her mane she sweeps the moss.",
+   "words": [
+    [
+     "Mit den Mähnen",
+     "with the mane"
+    ],
+    [
+     "fegt sie",
+     "she (or it) sweeps"
+    ],
+    [
+     "das Moos",
+     "the moss"
+    ]
+   ],
+   "older": {
+    "corder": "Mark her mane that brushes the moss",
+    "forman": "With her mane she brushes the moss",
+    "glyn": "And her mane is sweeping the moss"
+   },
+   "notes": [
+    "sie-mare"
+   ]
+  },
+  {
+   "passage": "Kundry rides in",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "Da schwingt sich die Wilde herab!",
+   "english": "There the wild woman swings herself down!",
+   "words": [
+    [
+     "Da",
+     "there"
+    ],
+    [
+     "schwingt sich … herab",
+     "swings herself down"
+    ],
+    [
+     "die Wilde",
+     "the wild woman, the wild one"
+    ]
+   ],
+   "older": {
+    "corder": "The wild witch has swung herself off",
+    "forman": "Now wildly the woman alights",
+    "glyn": "See, Kundry has flung herself off"
+   },
+   "notes": [
+    "poem-schwang"
+   ]
+  },
+  {
+   "passage": "The balsam",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Hier! Nimm du! Balsam...",
+   "english": "Here! You take it! Balsam...",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "Nimm du",
+     "take (it), you"
+    ],
+    [
+     "Balsam",
+     "balsam, healing ointment"
+    ]
+   ],
+   "notes": [
+    "kundry-speech"
+   ]
+  },
+  {
+   "passage": "The balsam",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Woher brachtest du diess?",
+   "english": "Where did you bring this from?",
+   "words": [
+    [
+     "Woher",
+     "from where"
+    ],
+    [
+     "brachtest du",
+     "did you bring"
+    ],
+    [
+     "diess",
+     "this"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The balsam",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Von weiter her als du denken kannst: Hilft der Balsam nicht, Arabia birgt dann nichts mehr zu seinem Heil.",
+   "english": "From farther away than you can think: if the balsam does not help, then Arabia holds nothing more for his healing.",
+   "words": [
+    [
+     "Von weiter her",
+     "from farther away"
+    ],
+    [
+     "als du denken kannst",
+     "than you can think"
+    ],
+    [
+     "Hilft der Balsam nicht",
+     "if the balsam does not help"
+    ],
+    [
+     "Arabia",
+     "Arabia"
+    ],
+    [
+     "birgt",
+     "holds, hides"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "nichts mehr",
+     "nothing more"
+    ],
+    [
+     "zu seinem Heil",
+     "for his healing, his salvation"
+    ]
+   ],
+   "older": {
+    "corder": "Nought else that can give him ease",
+    "forman": "nought left that can do him good",
+    "glyn": "for his relief"
+   },
+   "notes": [
+    "heil",
+    "birgt",
+    "poem-fragt"
+   ]
+  },
+  {
+   "passage": "The balsam",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Fragt nicht weiter! Ich bin müde.",
+   "english": "Ask no further! I am tired.",
+   "words": [
+    [
+     "Fragt nicht weiter",
+     "ask no further (to several people)"
+    ],
+    [
+     "Ich bin müde",
+     "I am tired"
+    ]
+   ],
+   "notes": [
+    "muede",
+    "poem-fragt"
+   ]
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Er naht, sie bringen ihn getragen.",
+   "english": "He is coming, they are carrying him here.",
+   "words": [
+    [
+     "Er naht",
+     "he draws near"
+    ],
+    [
+     "sie bringen ihn",
+     "they bring him"
+    ],
+    [
+     "getragen",
+     "carried"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Oh, weh'! Wie trag' ich's im Gemüthe, in seiner Mannheit stolzer Blüthe des siegreichsten Geschlechtes Herrn, als seines Siechthum's Knecht zu seh'n!",
+   "english": "Oh, sorrow! How do I bear it in my heart, to see the lord of the most victorious race, in the proud bloom of his manhood, as the servant of his sickness!",
+   "words": [
+    [
+     "Oh, weh'",
+     "oh, sorrow, alas"
+    ],
+    [
+     "Wie trag' ich's",
+     "how do I bear it"
+    ],
+    [
+     "im Gemüthe",
+     "in my heart and mind"
+    ],
+    [
+     "in … stolzer Blüthe",
+     "in the proud bloom"
+    ],
+    [
+     "seiner Mannheit",
+     "of his manhood"
+    ],
+    [
+     "des siegreichsten Geschlechtes",
+     "of the most victorious race, line"
+    ],
+    [
+     "Herrn",
+     "the lord, master"
+    ],
+    [
+     "als",
+     "as"
+    ],
+    [
+     "seines Siechthum's Knecht",
+     "the servant, bondman of his sickness"
+    ],
+    [
+     "zu seh'n",
+     "to see"
+    ]
+   ],
+   "older": {
+    "corder": "To stubborn sickness made a slave!",
+    "forman": "slave of his sickness thus to see!",
+    "glyn": "now to his sickness fall'n a slave!"
+   },
+   "notes": [
+    "gemuet",
+    "geschlecht",
+    "siech",
+    "knecht"
+   ]
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Behutsam! Hört, der König stöhnt.",
+   "english": "Gently! Listen, the King is groaning.",
+   "words": [
+    [
+     "Behutsam",
+     "gently, carefully"
+    ],
+    [
+     "Hört",
+     "hear, listen"
+    ],
+    [
+     "der König",
+     "the King"
+    ],
+    [
+     "stöhnt",
+     "groans"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Recht so! Habt Dank! Ein wenig Rast.",
+   "english": "Good, like that! Thank you! A little rest.",
+   "words": [
+    [
+     "Recht so",
+     "right so, good like that"
+    ],
+    [
+     "Habt Dank",
+     "have thanks"
+    ],
+    [
+     "Ein wenig",
+     "a little"
+    ],
+    [
+     "Rast",
+     "rest"
+    ]
+   ],
+   "notes": [
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Nach wilder Schmerzensnacht nun Waldes Morgenpracht!",
+   "english": "After a wild night of pain, now the forest's morning splendour!",
+   "words": [
+    [
+     "Nach",
+     "after"
+    ],
+    [
+     "wilder",
+     "wild"
+    ],
+    [
+     "Schmerzensnacht",
+     "night of pain"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "Waldes",
+     "the forest's"
+    ],
+    [
+     "Morgenpracht",
+     "morning splendour"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Amfortas is carried in",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Im heilgen See wohl labt mich auch die Welle: es staunt das Weh', die Schmerzensnacht wird helle.",
+   "english": "In the holy lake the wave too will surely refresh me: the pain is astonished, the night of pain grows bright.",
+   "words": [
+    [
+     "Im heilgen See",
+     "in the holy lake"
+    ],
+    [
+     "wohl",
+     "surely, no doubt"
+    ],
+    [
+     "or well"
+    ],
+    [
+     "labt mich",
+     "refreshes me"
+    ],
+    [
+     "auch",
+     "also, too"
+    ],
+    [
+     "die Welle",
+     "the wave, the water"
+    ],
+    [
+     "es staunt",
+     "is astonished, stands amazed"
+    ],
+    [
+     "das Weh'",
+     "the pain, the sorrow"
+    ],
+    [
+     "die Schmerzensnacht",
+     "the night of pain"
+    ],
+    [
+     "wird helle",
+     "grows bright"
+    ]
+   ],
+   "older": {
+    "corder": "My pain will flee And tortured nights' oppression",
+    "forman": "faint grows my ache, its night less darkly lowers",
+    "glyn": "pain's dark night brighten"
+   },
+   "notes": [
+    "laben",
+    "staunt"
+   ]
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Gawan!",
+   "english": "Gawan!",
+   "words": [
+    [
+     "Gawan",
+     "a knight of the Grail (Gawain)"
+    ]
+   ],
+   "notes": [
+    "gawan"
+   ]
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second knight (bass)",
+   "german": "Herr! Gawan weilte nicht; da seines Heilkraut's Kraft, wie schwerer's auch errungen, doch deine Hoffnung trog, hat er auf neue Sucht sich fortgeschwungen.",
+   "english": "Lord! Gawan did not stay; since the power of his healing herb, however hard he won it, still betrayed your hope, he has swung himself off on a new search.",
+   "words": [
+    [
+     "Herr",
+     "lord"
+    ],
+    [
+     "Gawan weilte nicht",
+     "Gawan did not linger"
+    ],
+    [
+     "da",
+     "since"
+    ],
+    [
+     "seines Heilkraut's Kraft",
+     "the power of his healing herb"
+    ],
+    [
+     "wie schwer … auch",
+     "however hard"
+    ],
+    [
+     "er's … errungen",
+     "he won it"
+    ],
+    [
+     "doch",
+     "still, all the same"
+    ],
+    [
+     "deine Hoffnung trog",
+     "betrayed, deceived your hope"
+    ],
+    [
+     "hat er … sich fortgeschwungen",
+     "he has swung himself off"
+    ],
+    [
+     "auf neue Sucht",
+     "on a new search"
+    ]
+   ],
+   "older": {
+    "corder": "He to another search in haste proceeded",
+    "forman": "on search again in haste away he started",
+    "glyn": "upon a farther quest at once he ventured"
+   },
+   "notes": [
+    "sucht",
+    "schwerer",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Ohn' Urlaub!",
+   "english": "Without leave!",
+   "words": [
+    [
+     "Ohn'",
+     "without"
+    ],
+    [
+     "Urlaub",
+     "leave, permission to go"
+    ]
+   ],
+   "older": {
+    "corder": "Unordered?",
+    "forman": "Without my leave?",
+    "glyn": "Unbidden!"
+   },
+   "notes": [
+    "urlaub"
+   ]
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Möge das er sühnen, dass schlecht er Gralsgebote hält!",
+   "english": "May he atone for this, that he keeps the Grail's commands badly!",
+   "words": [
+    [
+     "Möge … er",
+     "may he"
+    ],
+    [
+     "das",
+     "this"
+    ],
+    [
+     "sühnen",
+     "atone for"
+    ],
+    [
+     "dass",
+     "that"
+    ],
+    [
+     "schlecht",
+     "badly"
+    ],
+    [
+     "Gralsgebote",
+     "the Grail's commands"
+    ],
+    [
+     "hält",
+     "keeps"
+    ]
+   ],
+   "older": {
+    "corder": "May he be requited For slighting thus the Grail's commands!",
+    "forman": "Now ill betide him",
+    "glyn": "Now may he atone it, thus ill the Grail's behest to keep!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Oh wehe ihm, dem trotzig Kühnen, wenn er in Klingsor's Schlingen fällt!",
+   "english": "Oh, woe to him, the defiantly bold man, if he falls into Klingsor's snares!",
+   "words": [
+    [
+     "Oh wehe ihm",
+     "oh, woe to him"
+    ],
+    [
+     "dem trotzig Kühnen",
+     "the defiantly bold one"
+    ],
+    [
+     "wenn er",
+     "if he"
+    ],
+    [
+     "in Klingsor's Schlingen",
+     "into Klingsor's snares, nooses"
+    ],
+    [
+     "fällt",
+     "falls"
+    ]
+   ],
+   "older": {
+    "corder": "O woe to him, whom foes ne'er frighted",
+    "forman": "Woe to his rashness"
+   },
+   "notes": [
+    "klingsor",
+    "kuehn"
+   ]
+  },
+  {
+   "passage": "Gawan is gone",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "So breche Keiner mir den Frieden!",
+   "english": "So let no one break my peace!",
+   "words": [
+    [
+     "So",
+     "so, then"
+    ],
+    [
+     "breche Keiner",
+     "let no one break"
+    ],
+    [
+     "mir",
+     "(for) me, my"
+    ],
+    [
+     "den Frieden",
+     "the peace"
+    ]
+   ],
+   "older": {
+    "corder": "Let none my feelings henceforth harry",
+    "forman": "So let by none the peace be broken"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The promised fool",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Ich harre dess', der mir beschieden: „durch Mitleid wissend“ war's nicht so?",
+   "english": "I am waiting for the one who is allotted to me: \"knowing through compassion\", was it not so?",
+   "words": [
+    [
+     "Ich harre",
+     "I wait for, await"
+    ],
+    [
+     "dess'",
+     "that one, him"
+    ],
+    [
+     "der mir beschieden",
+     "who (is) allotted, destined to me"
+    ],
+    [
+     "durch Mitleid",
+     "through compassion"
+    ],
+    [
+     "wissend",
+     "knowing"
+    ],
+    [
+     "war's nicht so",
+     "was it not so"
+    ]
+   ],
+   "older": {
+    "corder": "By pity 'lightened",
+    "forman": "by fellow-pain who knows",
+    "glyn": "by ruth his knowledge"
+   },
+   "notes": [
+    "harren",
+    "mitleid",
+    "wissend"
+   ]
+  },
+  {
+   "passage": "The promised fool",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Uns sagtest du es so.",
+   "english": "You told it to us so.",
+   "words": [
+    [
+     "Uns",
+     "to us"
+    ],
+    [
+     "sagtest du es",
+     "you told it"
+    ],
+    [
+     "so",
+     "so, like that"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The promised fool",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "„der reine Thor“ Mich dünkt ihn zu erkennen: dürft' ich den Tod ihn nennen!",
+   "english": "\"the pure fool\" I think I recognize him: if only I might call him Death!",
+   "words": [
+    [
+     "der reine Thor",
+     "the pure fool"
+    ],
+    [
+     "Mich dünkt",
+     "it seems to me"
+    ],
+    [
+     "ihn zu erkennen",
+     "(I) recognize him"
+    ],
+    [
+     "dürft' ich",
+     "if I might, were I allowed"
+    ],
+    [
+     "den Tod",
+     "death"
+    ],
+    [
+     "ihn nennen",
+     "call him"
+    ]
+   ],
+   "older": {
+    "corder": "The guileless Fool",
+    "forman": "the spotless fool",
+    "glyn": "the blameless Fool"
+   },
+   "notes": [
+    "thor",
+    "duerft"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Doch zuvor versuch' es noch mit diesem!",
+   "english": "But first, do try it with this!",
+   "words": [
+    [
+     "Doch",
+     "but"
+    ],
+    [
+     "zuvor",
+     "before that, first"
+    ],
+    [
+     "versuch' es",
+     "try it (to one person, familiar du)"
+    ],
+    [
+     "noch",
+     "still, yet"
+    ],
+    [
+     "mit diesem",
+     "with this"
+    ]
+   ],
+   "notes": [
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Woher diess heimliche Gefäss?",
+   "english": "Where is this mysterious vessel from?",
+   "words": [
+    [
+     "Woher",
+     "from where"
+    ],
+    [
+     "diess",
+     "this"
+    ],
+    [
+     "heimliche",
+     "secret, mysterious"
+    ],
+    [
+     "Gefäss",
+     "vessel"
+    ]
+   ],
+   "older": {
+    "corder": "this wondrous looking flask",
+    "forman": "this outland-looking flask",
+    "glyn": "this vial strangely formed"
+   },
+   "notes": [
+    "heimlich"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dir ward es aus Arabia hergeführt.",
+   "english": "It was brought here for you from Arabia.",
+   "words": [
+    [
+     "Dir",
+     "for you"
+    ],
+    [
+     "ward es … hergeführt",
+     "it was brought here"
+    ],
+    [
+     "aus Arabia",
+     "from Arabia"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Und wer gewann es?",
+   "english": "And who won it?",
+   "words": [
+    [
+     "Und wer",
+     "and who"
+    ],
+    [
+     "gewann es",
+     "won it, got it"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dort liegt's, das wilde Weib. Auf Kundry! Komm!",
+   "english": "There it lies, the wild woman. Up, Kundry! Come!",
+   "words": [
+    [
+     "Dort liegt's",
+     "there it lies"
+    ],
+    [
+     "das wilde Weib",
+     "the wild woman"
+    ],
+    [
+     "Auf",
+     "up, get up"
+    ],
+    [
+     "Komm",
+     "come"
+    ]
+   ],
+   "older": {
+    "corder": "'Twas she, yon woman wild",
+    "forman": "Here lies she, the wandering woman",
+    "glyn": "There lies the rover wild"
+   },
+   "notes": [
+    "liegts",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Du Kundry? Muss ich dir nochmals danken, du rastlos scheue Magd?",
+   "english": "You, Kundry? Must I thank you once again, you restless, shy maid?",
+   "words": [
+    [
+     "Du Kundry",
+     "you, Kundry"
+    ],
+    [
+     "Muss ich",
+     "must I"
+    ],
+    [
+     "dir",
+     "you"
+    ],
+    [
+     "nochmals",
+     "once again"
+    ],
+    [
+     "danken",
+     "thank"
+    ],
+    [
+     "du rastlos scheue",
+     "you restlessly shy"
+    ],
+    [
+     "Magd",
+     "maid, servant woman"
+    ]
+   ],
+   "older": {
+    "corder": "Thou restless, fearful maid",
+    "forman": "thou wild unresting work-maid",
+    "glyn": "thou shy and restless maid"
+   },
+   "notes": [
+    "magd"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas",
+   "german": "Wohlan, den Balsam nun versuch' ich noch: es sei aus Dank für deine Treue.",
+   "english": "Well then, I will still try the balsam now: let it be out of thanks for your loyalty.",
+   "words": [
+    [
+     "Wohlan",
+     "well then"
+    ],
+    [
+     "den Balsam",
+     "the balsam"
+    ],
+    [
+     "nun versuch' ich noch",
+     "I now still try"
+    ],
+    [
+     "es sei",
+     "let it be"
+    ],
+    [
+     "aus Dank",
+     "out of thanks"
+    ],
+    [
+     "für deine Treue",
+     "for your loyalty, faithfulness"
+    ]
+   ],
+   "older": {
+    "corder": "In gratitude for thy good service",
+    "forman": "if but in thanks for thy faithful toil",
+    "glyn": "let this be thanks for thy devotion"
+   },
+   "notes": [
+    "treue",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Nicht Dank! ha ha! was wird es helfen!",
+   "english": "No thanks! Ha ha! What good will it do!",
+   "words": [
+    [
+     "Nicht Dank",
+     "not thanks"
+    ],
+    [
+     "ha ha",
+     "(laughter)"
+    ],
+    [
+     "was wird es helfen",
+     "what will it help"
+    ]
+   ],
+   "older": {
+    "corder": "What will it help thee?",
+    "forman": "How will it help thee?",
+    "glyn": "What will it help thee?"
+   },
+   "notes": [
+    "kundry-dank"
+   ]
+  },
+  {
+   "passage": "Thanks to Kundry",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Nicht Dank! Fort, fort in's Bad!",
+   "english": "No thanks! Away, away to the bath!",
+   "words": [
+    [
+     "Nicht Dank",
+     "not thanks"
+    ],
+    [
+     "Fort",
+     "away, off"
+    ],
+    [
+     "in's Bad",
+     "into the bath"
+    ]
+   ],
+   "notes": [
+    "kundry-dank",
+    "poem-small"
+   ]
+  },
+  {
+   "passage": "The squires and Kundry",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "Third squire (tenor)",
+   "german": "He! Du da!",
+   "english": "Hey! You there!",
+   "words": [
+    [
+     "He!",
+     "hey!"
+    ],
+    [
+     "Du da",
+     "you there"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The squires and Kundry",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "Third squire (tenor)",
+   "german": "Was liegst du dort wie ein wildes Thier?",
+   "english": "Why are you lying there like a wild animal?",
+   "words": [
+    [
+     "Was",
+     "why (here)"
+    ],
+    [
+     "liegst du dort",
+     "do you lie there"
+    ],
+    [
+     "wie",
+     "like"
+    ],
+    [
+     "ein wildes Thier",
+     "a wild animal"
+    ]
+   ],
+   "older": {
+    "corder": "like a savage beast",
+    "forman": "like a desert beast"
+   },
+   "notes": [
+    "thier"
+   ]
+  },
+  {
+   "passage": "The squires and Kundry",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry",
+   "german": "Sind die Thiere hier nicht heilig?",
+   "english": "Are the animals here not holy?",
+   "words": [
+    [
+     "Sind",
+     "are"
+    ],
+    [
+     "die Thiere",
+     "the animals"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "nicht heilig",
+     "not holy"
+    ]
+   ],
+   "older": {
+    "corder": "Are not beasts here safe and sacred?",
+    "forman": "Are the beasts then here not holy?"
+   },
+   "notes": [
+    "thier"
+   ]
+  },
+  {
+   "passage": "The squires and Kundry",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "Third squire (tenor)",
+   "german": "Ja, doch ob heilig du, das wissen wir grad' noch nicht.",
+   "english": "Yes, but whether you are holy, that we do not quite know yet.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "ob heilig du",
+     "whether you (are) holy"
+    ],
+    [
+     "das wissen wir",
+     "that we know"
+    ],
+    [
+     "grad' noch nicht",
+     "not quite yet"
+    ]
+   ],
+   "notes": []
+  },
+  {
+   "passage": "The squires and Kundry",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "Fourth squire (tenor)",
+   "german": "Mit ihrem Zaubersaft, wähn' ich, wird sie den Meister vollends verderben.",
+   "english": "With her magic juice, I fancy, she will ruin the master completely.",
+   "words": [
+    [
+     "Mit ihrem Zaubersaft",
+     "with her magic juice"
+    ],
+    [
+     "wähn' ich",
+     "I fancy, I suppose"
+    ],
+    [
+     "wird sie … verderben",
+     "she will ruin, destroy"
+    ],
+    [
+     "den Meister",
+     "the master (Amfortas)"
+    ],
+    [
+     "vollends",
+     "completely, once and for all"
+    ]
+   ],
+   "older": {
+    "corder": "With her enchanted drugs, I ween",
+    "forman": "is like to make an end of the Master",
+    "glyn": "ere long the Master wholly she'll ruin"
+   },
+   "notes": [
+    "waehnen"
+   ]
+  }
+ ],
+ "notes": {
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work: the promised fool is made wise durch Mitleid, \"through compassion\". Corder and Glyn say \"pity\", which can sound like looking down on someone. Forman's \"fellow-pain\" is the literal sense. Glyn has \"ruth\" at this place."
+  },
+  "waldhueter": {
+   "flag": "wordplay",
+   "text": "Waldhüter are keepers of the forest; Schlafhüter is made up on the same pattern, \"keepers of sleep\". Gurnemanz is teasing them for guarding their sleep and not the woods."
+  },
+  "ruf": {
+   "flag": "stage",
+   "text": "The call is the solemn morning call of the trombones, which has just sounded from the direction of the Grail castle."
+  },
+  "berufen": {
+   "flag": "easy to get wrong",
+   "text": "A verb is left out: dass ihr berufen (seid), \"that you are called\". Ruf and berufen are the same root, call and called. berufen also means having a calling."
+  },
+  "bad": {
+   "flag": "loaded word",
+   "text": "Das Bad is Amfortas's morning bath in the holy lake, which eases his wound for a while. Gurnemanz comes back to it several times, partly to avoid a question."
+  },
+  "harren": {
+   "flag": "loaded word",
+   "text": "harren is an old, solemn word for waiting, and takes the \"of\" form: des Königs, dess'. Amfortas uses it again when he says who he is waiting for."
+  },
+  "siech": {
+   "flag": "loaded word",
+   "text": "siech is an old word for being ill for a long time without getting better. Siechbett is the bed of such an illness, Siechthum the illness itself."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "Heil is a greeting, \"hail\", and also wholeness, health and salvation. When Kundry says zu seinem Heil, both healing and salvation can be heard. We write \"healing\" because she is talking about a balsam."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen means to suppose, often wrongly: to fancy. The second knight picks the word up sharply from Gurnemanz, and the fourth squire uses it of Kundry later."
+  },
+  "gawan": {
+   "flag": "name",
+   "text": "Gawan is Gawain, known from the stories of King Arthur. Here he is a knight of the Grail who never appears."
+  },
+  "sehrend": {
+   "flag": "old word",
+   "text": "sehrend comes from an old verb meaning to wound or hurt, the root also of versehren and unversehrt (\"unhurt\"). It is stronger than \"painful\"."
+  },
+  "bresten": {
+   "flag": "old word",
+   "text": "Bresten is an old word for a bodily affliction or infirmity, no longer in everyday use. It is related to bersten, to burst or break."
+  },
+  "lindrung-heilung": {
+   "flag": "loaded word",
+   "text": "Gurnemanz sets two words against each other: Linderung, easing the pain for a time, and Heilung, a real cure."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. Gurnemanz uses it here of himself and the others; later it is the word of the prophecy, der reine Thor, \"the pure fool\". It has nothing to do with Tor, a gate."
+  },
+  "thoren-stop": {
+   "flag": "print",
+   "text": "The vocal score prints a full stop after \"Thoren wir\", though the sentence runs on. We keep what is printed and translate it as one sentence."
+  },
+  "der-eine": {
+   "flag": "loaded word",
+   "text": "nur Eines is neuter, \"only one thing\"; nur der Eine is masculine, \"only the one man\". The knight asks for his name and Gurnemanz does not answer."
+  },
+  "forscht": {
+   "flag": "a choice",
+   "text": "forscht und jagt has no subject, so it can be a command to several people, \"search and hunt\", or be read with a missing \"one\", \"though one search and hunt\". We take the command, in the sense of \"however far you search\"."
+  },
+  "maehre": {
+   "flag": "a choice",
+   "text": "Mähre is an old word for a horse, usually a poor one, and is related to English \"mare\". der Teufelsmähre can be \"of the devil's mare\" or \"on\" it. At bar 92 this score prints Märe, which is also an old word for a tale or tidings; since it staggers, the horse must be meant. Wagner's printed poem has Mähre in both places."
+  },
+  "kunde": {
+   "flag": "old word",
+   "text": "Kunde here is news, tidings. It is not der Kunde, a customer."
+  },
+  "sie-mare": {
+   "flag": "a choice",
+   "text": "sie is \"she\" for Kundry and also for the horse, because Mähre is feminine. The squires are describing the horse, so \"it\" would be as right as \"she\"."
+  },
+  "kundry-speech": {
+   "flag": "how it is said",
+   "text": "Kundry speaks in broken pieces. The dots are in the vocal score."
+  },
+  "birgt": {
+   "flag": "loaded word",
+   "text": "birgt is from bergen, to hold in safety and also to hide. The sense is that Arabia has no further cure hidden in it."
+  },
+  "muede": {
+   "flag": "loaded word",
+   "text": "Kundry's tiredness is more than tiredness from the ride. Her longing for sleep comes back later in the act."
+  },
+  "gemuet": {
+   "flag": "no English word",
+   "text": "Gemüth is the seat of feeling, somewhere between heart, mind and temper. \"in my heart\" is the nearest short English."
+  },
+  "geschlecht": {
+   "flag": "loaded word",
+   "text": "Geschlecht is a family line or race in the old sense of descent. Here it means the line of Grail knights and kings. Herrn, \"lord\", is Amfortas."
+  },
+  "knecht": {
+   "flag": "loaded word",
+   "text": "Herr and Knecht, lord and servant, are set against each other: the lord of the knights is the servant of his illness."
+  },
+  "laben": {
+   "flag": "loaded word",
+   "text": "laben is to refresh and revive. It is the verb behind Labe, which is sung in the Grail scene."
+  },
+  "staunt": {
+   "flag": "hard to parse",
+   "text": "Literally \"the pain is astonished\": the pain itself stands amazed, as if halted, and the night grows bright. The image is Wagner's, and we leave it as it is."
+  },
+  "sucht": {
+   "flag": "easy to get wrong",
+   "text": "Sucht here is a search, from suchen. In German today Sucht means addiction, and in older German also sickness, which can be heard too."
+  },
+  "schwerer": {
+   "flag": "easy to get wrong",
+   "text": "schwerer's is not \"heavier\" or \"harder\" but schwer er's run together: \"however hard he won it\"."
+  },
+  "urlaub": {
+   "flag": "easy to get wrong",
+   "text": "Urlaub today is a holiday. The old meaning, and the one here, is permission to leave. Corder's \"unordered\" and Glyn's \"unbidden\" miss this; Forman has it."
+  },
+  "klingsor": {
+   "flag": "name",
+   "text": "Klingsor is the sorcerer who is the enemy of the Grail knights. This is the first time he is named on stage."
+  },
+  "wissend": {
+   "flag": "loaded word",
+   "text": "wissend is \"knowing\", not yet \"wise\". The prophecy says that he comes to know through compassion."
+  },
+  "duerft": {
+   "flag": "a choice",
+   "text": "dürft' ich is a wish left open: \"if I might\". Amfortas thinks the promised one can only be Death. den Tod ihn nennen can only mean \"call him Death\", as both words are objects."
+  },
+  "heimlich": {
+   "flag": "a choice",
+   "text": "heimlich is secret or hidden; of an object, strange and mysterious."
+  },
+  "liegts": {
+   "flag": "easy to get wrong",
+   "text": "Gurnemanz says \"it\" because das Weib, \"the woman\", is neuter in German. The word Weib was not in itself an insult, but das wilde Weib is rough."
+  },
+  "magd": {
+   "flag": "loaded word",
+   "text": "Magd is a maidservant, and in older German a maiden. Kundry serves the Grail knights without being asked, so both can be heard."
+  },
+  "treue": {
+   "flag": "loaded word",
+   "text": "Treue is loyalty, keeping faith. We avoid \"faith\" alone, because the Grail scene uses Glaube for that."
+  },
+  "kundry-dank": {
+   "flag": "how it is said",
+   "text": "Not a polite \"no, thank you\": Kundry refuses to be thanked at all. She is lying on the ground, moving restlessly and violently."
+  },
+  "thier": {
+   "flag": "loaded word",
+   "text": "Thier (now Tier) is an animal, or a beast. Kundry turns the squire's insult round: in the Grail's land the animals are holy. This matters again when Parsifal shoots the swan."
+  },
+  "poem-knights": {
+   "flag": "sung text differs",
+   "text": "The printed poem gives the second knight's lines here to the first knight, and the squires' calls the other way round."
+  },
+  "poem-kundry-in": {
+   "flag": "sung text differs",
+   "text": "The printed poem has \"Ja! Kundry dort.\", a plain statement; the score has \"Ha! Kundry dort?\", a question."
+  },
+  "poem-schwang": {
+   "flag": "sung text differs",
+   "text": "The printed poem has the past, schwang sich, \"swung herself\"; the score puts it in the present."
+  },
+  "poem-fragt": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Frag', to Gurnemanz alone; the score has Fragt, to everyone there. It also has Arabien for Arabia."
+  },
+  "poem-small": {
+   "flag": "sung text differs",
+   "text": "Small difference from the printed poem, same sense. The poem has: So recht! (score: Recht so!); seines Krautes Kraft (score: seines Heilkraut's Kraft); Doch hier zuvor (score: Doch zuvor); Da liegt's (score: Dort liegt's); Wohl denn! (score: Wohlan); Zum Bad! (score: in's Bad!)."
+  },
+  "kuehn": {
+   "flag": "older versions change",
+   "text": "trotzig Kühnen blames Gawan for being bold in defiance of the rules. Corder turns it into praise, \"whom foes ne'er frighted\"."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "Im Gebiet des Grales. Wald, schattig und ernst, doch nicht düster. Eine Lichtung in der Mitte. Links aufsteigend wird der Weg zur Gralsburg angenommen. Der Mitte des Hintergrundes zu senkt sich der Boden zu einem tiefer gelegenen Waldsee hinab. Tagesanbruch.",
+   "english": "In the domain of the Grail. A forest, shady and solemn but not gloomy. A clearing in the middle. The way up to the Grail castle is taken to rise on the left. Towards the middle of the background the ground slopes down to a forest lake lying lower. Daybreak."
+  },
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "GURNEMANZ (rüstig greisenhaft) und zwei Knappen von zartem Jünglingsalter sind schlafend unter einem Baume gelagert. Von der linken Seite, wie von der Gralsburg her, ertönt der feierliche Morgenweckruf der Posaunen.",
+   "english": "Gurnemanz (an old man, but vigorous) and two squires in tender youth lie asleep under a tree. From the left, as if from the Grail castle, sounds the solemn morning call of the trombones."
+  },
+  {
+   "bar": 3,
+   "beat": 0,
+   "german": "(erwachend und die Knaben rüttelnd).",
+   "english": "(waking, and shaking the boys)."
+  },
+  {
+   "bar": 6,
+   "beat": 0,
+   "german": "(Die beiden Knappen springen auf.)",
+   "english": "(The two squires jump up.)"
+  },
+  {
+   "bar": 12,
+   "beat": 0,
+   "german": "(Er senkt sich mit den Knappen auf die Knie und verrichtet mit ihnen gemeinschaftlich stumm das Morgengebet.)",
+   "english": "(He sinks to his knees with the squires and, together with them, silently says the morning prayer.)"
+  },
+  {
+   "bar": 29,
+   "beat": 0,
+   "german": "(Sie erheben sich langsam.)",
+   "english": "(They rise slowly.)"
+  },
+  {
+   "bar": 40,
+   "beat": 0,
+   "german": "(Er blickt nach links in die Scene.)",
+   "english": "(He looks off to the left.)"
+  },
+  {
+   "bar": 44,
+   "beat": 0,
+   "german": "(Zwei Ritter treten auf.)",
+   "english": "(Two knights enter.)"
+  },
+  {
+   "bar": 65,
+   "beat": 0,
+   "german": "(Das Haupt traurig senkend.)",
+   "english": "(Sadly lowering his head.)"
+  },
+  {
+   "bar": 82,
+   "beat": 0,
+   "german": "(ausweichend).",
+   "english": "(evasively)."
+  },
+  {
+   "bar": 83,
+   "beat": 0,
+   "german": "(Die beiden Knappen haben sich dem Hintergrunde zugewendet und blicken nach rechts.)",
+   "english": "(The two squires have turned to the background and are looking to the right.)"
+  },
+  {
+   "bar": 97,
+   "beat": 0,
+   "german": "(Alle blicken lebhaft nach der rechten Seite.)",
+   "english": "(All look eagerly to the right.)"
+  },
+  {
+   "bar": 106,
+   "beat": 0,
+   "german": "(Sie stürzt hastig, fast taumelnd herein. Wilde Kleidung, hoch geschürzt: Gürtel von Schlangenhäuten lang herabhängend; schwarzes in losen Zöpfen flatterndes Haar; tief braun-röthliche Gesichtsfarbe; stechende schwarze Augen, zuweilen wild aufblitzend, öfters wie todesstarr und unbeweglich. Sie eilt auf GURNEMANZ zu und dringt ihm ein kleines Krystallgefäss auf).",
+   "english": "(She rushes in hastily, almost staggering. Wild clothing, tucked up high; a belt of snakeskins hanging down long; black hair flying in loose braids; deep reddish-brown complexion; piercing black eyes, at times flashing wildly, more often as if fixed in death and motionless. She hurries up to Gurnemanz and presses a small crystal vessel on him)."
+  },
+  {
+   "bar": 124,
+   "beat": 0,
+   "german": "(Sie wirft sich an den Boden.)",
+   "english": "(She throws herself on the ground.)"
+  },
+  {
+   "bar": 126,
+   "beat": 0,
+   "german": "(Ein Zug von Knappen und Rittern, die Sänfte tragend und geleitend, in welcher AMFORTAS ausgestreckt liegt, gelangt von links her auf die Bühne.)",
+   "english": "(A procession of squires and knights, carrying and escorting the litter in which Amfortas lies stretched out, comes onto the stage from the left.)"
+  },
+  {
+   "bar": 127,
+   "beat": 0,
+   "german": "(GURNEMANZ hat sich von KUNDRY ab sogleich den Ankommenden zugewendet.)",
+   "english": "(Gurnemanz has at once turned from Kundry to those arriving.)"
+  },
+  {
+   "bar": 142,
+   "beat": 0,
+   "german": "(Die Knappen halten an und stellen das Siechbett nieder.)",
+   "english": "(The squires stop and set down the sickbed.)"
+  },
+  {
+   "bar": 144,
+   "beat": 0,
+   "german": "AMFORTAS (erhebt sich ein wenig).",
+   "english": "Amfortas (raises himself a little)."
+  },
+  {
+   "bar": 222,
+   "beat": 0,
+   "german": "(indem er AMFORTAS das Fläschchen KUNDRY'S überreicht).",
+   "english": "(handing Amfortas Kundry's little flask)."
+  },
+  {
+   "bar": 235,
+   "beat": 0,
+   "german": "(KUNDRY weigert sich und bleibt am Boden.)",
+   "english": "(Kundry refuses and stays on the ground.)"
+  },
+  {
+   "bar": 247,
+   "beat": 0,
+   "german": "(unruhig und heftig am Boden sich bewegend).",
+   "english": "(moving restlessly and violently on the ground)."
+  },
+  {
+   "bar": 252,
+   "beat": 0,
+   "german": "(AMFORTAS giebt das Zeichen zum Aufbruch; der Zug entfernt sich nach dem tieferen Hintergrunde zu. GURNEMANZ, schwermüthig nachblickend, und KUNDRY, fortwährend auf dem Boden gelagert, sind zurückgeblieben. Knappen gehen ab und zu.)",
+   "english": "(Amfortas gives the sign to set off; the procession moves away towards the far background. Gurnemanz, looking after it sorrowfully, and Kundry, still lying on the ground, have stayed behind. Squires come and go.)"
+  }
+ ],
+ "self_check": {
+  "bars": [
+   11,
+   19,
+   31,
+   32,
+   37,
+   43,
+   51,
+   53,
+   61,
+   70,
+   82,
+   98,
+   107,
+   111,
+   112,
+   118,
+   128,
+   141,
+   155,
+   158,
+   185,
+   187,
+   224,
+   225,
+   227,
+   231,
+   244,
+   249
+  ],
+  "differences": [],
+  "note": "Same reader as the first reading, some bars seen shortly before. Not an independent error rate."
+ },
+ "second_reading": {
+  "by": "Add singers to Parsifal score",
+  "bars": [
+   2,
+   3,
+   5,
+   6,
+   10,
+   17,
+   23,
+   33,
+   71,
+   75,
+   79,
+   91,
+   92,
+   103,
+   125,
+   172,
+   182,
+   203,
+   211,
+   226,
+   233,
+   248,
+   251,
+   254,
+   255,
+   264,
+   271,
+   277
+  ],
+  "differences": [
+   {
+    "bar": 2,
+    "what": "left hand, first note: Cb4 (first), C4 (second); the flat is tied over from bar 1",
+    "right": "first"
+   },
+   {
+    "bar": 33,
+    "what": "left hand, low Ab3: tied quarter (first), new half note (second)",
+    "right": "second"
+   },
+   {
+    "bar": 71,
+    "what": "right hand, lower note: Fb4 (first), Eb4 (second)",
+    "right": "second"
+   },
+   {
+    "bar": 233,
+    "what": "right hand, first chord: F4 G#4 (first), F#4 G4 (second)",
+    "right": "first"
+   }
+  ],
+  "note": "The first reader's singer lines for bars 3, 5, 6 and 10 had come on screen before the reread, so those four are not fully independent. Marks were not compared. Outside the draw, a false tie in bar 72 was also corrected."
+ }
+}

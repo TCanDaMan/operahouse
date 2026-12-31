@@ -1,0 +1,1516 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 68-78 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "second_reading": {
+  "by": "not done yet: needs another thread",
+  "bars": [],
+  "differences": []
+ },
+ "own_check": {
+  "by": "the first reader, so not an independent error rate",
+  "piano_and_voices_bars": [
+   8,
+   19,
+   22,
+   40,
+   50,
+   54,
+   67,
+   78,
+   85,
+   96,
+   108,
+   119,
+   126,
+   133,
+   149,
+   152,
+   161,
+   179
+  ],
+  "note_differences": 0,
+  "whole_vocal_line_bars": "1-148, read twice more",
+  "marks": "one tenuto dash was missing in the 18 bars (bar 8), added; staccato dots, slurs and most pedal signs were not entered",
+  "word_slips_corrected": [
+   "bar 110 comma after hervor",
+   "bar 132 Büssung",
+   "bar 139 All-Erbarmer"
+  ]
+ },
+ "statements": [
+  {
+   "passage": "Titurel's demand",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen, from the niche behind",
+   "german": "Retter ungeleitet?",
+   "english": "(Must I die) unguided by the deliverer?",
+   "words": [
+    [
+     "Retter",
+     "rescuer, deliverer (the line begins \"vom\", \"by the\")"
+    ],
+    [
+     "ungeleitet",
+     "not guided, without his escort"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "retter-start",
+    "retter"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, a cry of pain"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Wehe mir der Qual!",
+   "english": "Woe to me for this torment!",
+   "words": [
+    [
+     "Wehe mir",
+     "woe to me"
+    ],
+    [
+     "der Qual",
+     "for the torment (\"of\" form)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "qual-of"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Mein Vater, oh! noch einmal verrichte du das Amt!",
+   "english": "My father, oh! once more, you perform the office!",
+   "words": [
+    [
+     "Mein Vater",
+     "my father"
+    ],
+    [
+     "oh",
+     "oh"
+    ],
+    [
+     "noch einmal",
+     "once more"
+    ],
+    [
+     "verrichte du",
+     "you perform, carry out (a plea; \"you\" is stressed)"
+    ],
+    [
+     "das Amt",
+     "the office, the sacred duty"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "amt"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Lebe, leb' und lass' mich sterben.",
+   "english": "Live, live, and let me die.",
+   "words": [
+    [
+     "Lebe, leb'",
+     "live, live"
+    ],
+    [
+     "und lass' mich",
+     "and let me"
+    ],
+    [
+     "sterben",
+     "die"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Titurel's demand",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen, from the niche behind",
+   "german": "Im Grabe leb' ich durch des Heiland's Huld: zu schwach doch bin ich, ihm zu dienen.",
+   "english": "In the grave I live, by the Saviour's grace: but I am too weak to serve him.",
+   "words": [
+    [
+     "Im Grabe",
+     "in the grave"
+    ],
+    [
+     "leb' ich",
+     "I live"
+    ],
+    [
+     "durch",
+     "through, by"
+    ],
+    [
+     "des Heiland's Huld",
+     "the Saviour's grace, favour"
+    ],
+    [
+     "zu schwach",
+     "too weak"
+    ],
+    [
+     "doch",
+     "but, however"
+    ],
+    [
+     "bin ich",
+     "I am"
+    ],
+    [
+     "ihm zu dienen",
+     "to serve him"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "heiland",
+    "huld",
+    "ihm-dienen"
+   ]
+  },
+  {
+   "passage": "Titurel's demand",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen, from the niche behind",
+   "german": "Du büss' im Dienste deine Schuld!",
+   "english": "You, atone for your guilt in the service!",
+   "words": [
+    [
+     "Du büss'",
+     "you, atone for (a demand)"
+    ],
+    [
+     "im Dienste",
+     "in the service (of the Grail)"
+    ],
+    [
+     "deine Schuld",
+     "your guilt, your debt"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "buess",
+    "schuld"
+   ]
+  },
+  {
+   "passage": "Titurel's demand",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen, from the niche behind",
+   "german": "Enthüllet den Gral!",
+   "english": "Uncover the Grail!",
+   "words": [
+    [
+     "Enthüllet",
+     "uncover, unveil (to several people)"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Nein!",
+   "english": "No!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Lasst ihn unenthüllt!",
+   "english": "Leave it covered!",
+   "words": [
+    [
+     "Lasst",
+     "leave (to several people)"
+    ],
+    [
+     "ihn",
+     "it, the Grail"
+    ],
+    [
+     "unenthüllt",
+     "un-uncovered, not unveiled"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "ihn-gral"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Oh!",
+   "english": "Oh!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Dass Keiner, Keiner diese Qual ermisst, die mir der Anblick weckt, der euch entzückt!",
+   "english": "That no one, no one can measure this torment, which is woken in me by the sight that delights you!",
+   "words": [
+    [
+     "Dass",
+     "that (a cry: to think that)"
+    ],
+    [
+     "Keiner",
+     "no one"
+    ],
+    [
+     "diese Qual",
+     "this torment"
+    ],
+    [
+     "ermisst",
+     "measures, takes the full extent of"
+    ],
+    [
+     "die",
+     "which (the torment)"
+    ],
+    [
+     "mir",
+     "in me"
+    ],
+    [
+     "der Anblick",
+     "the sight"
+    ],
+    [
+     "weckt",
+     "wakes"
+    ],
+    [
+     "der",
+     "which (the sight)"
+    ],
+    [
+     "euch",
+     "you, all of you"
+    ],
+    [
+     "entzückt",
+     "delights, enraptures"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "entzueckt"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Was ist die Wunde, ihrer Schmerzen Wuth gegen die Noth, die Höllenpein, zu diesem Amt verdammt zu sein!",
+   "english": "What is the wound, the fury of its pains, against the distress, the torment of hell, of being condemned to this office!",
+   "words": [
+    [
+     "Was ist",
+     "what is"
+    ],
+    [
+     "die Wunde",
+     "the wound"
+    ],
+    [
+     "ihrer Schmerzen Wuth",
+     "the fury of its pains"
+    ],
+    [
+     "gegen",
+     "against, compared with"
+    ],
+    [
+     "die Noth",
+     "the distress"
+    ],
+    [
+     "die Höllenpein",
+     "the torment of hell"
+    ],
+    [
+     "zu diesem Amt",
+     "to this office"
+    ],
+    [
+     "verdammt zu sein",
+     "to be condemned, damned"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "noth",
+    "amt"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Wehvolles Erbe, dem ich verfallen, ich, einz'ger Sünder unter Allen, des höchsten Heiligthum's zu pflegen, auf Reine herabzuflehen seinen Segen!",
+   "english": "Woeful inheritance to which I have fallen, I, the only sinner among them all: to tend the highest holy thing, to pray its blessing down upon the pure!",
+   "words": [
+    [
+     "Wehvolles",
+     "full of woe"
+    ],
+    [
+     "Erbe",
+     "inheritance"
+    ],
+    [
+     "dem ich verfallen",
+     "to which I (have) fallen, in whose power I am"
+    ],
+    [
+     "ich",
+     "I"
+    ],
+    [
+     "einz'ger Sünder",
+     "only sinner"
+    ],
+    [
+     "unter Allen",
+     "among all"
+    ],
+    [
+     "des höchsten Heiligthum's",
+     "the highest holy thing (\"of\" form)"
+    ],
+    [
+     "zu pflegen",
+     "to tend"
+    ],
+    [
+     "auf Reine",
+     "upon the pure, upon pure people"
+    ],
+    [
+     "herabzuflehen",
+     "to pray down, beg down"
+    ],
+    [
+     "seinen Segen",
+     "its blessing"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "verfallen",
+    "heiligthum",
+    "pflegen",
+    "seinen-segen"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Oh, Strafe!",
+   "english": "Oh, punishment!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Strafe",
+     "punishment"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Strafe ohne Gleichen des, ach! gekränkten Gnadenreichen!",
+   "english": "Punishment without equal, from the one, ah! so rich in grace, whom I have wronged!",
+   "words": [
+    [
+     "Strafe",
+     "punishment"
+    ],
+    [
+     "ohne Gleichen",
+     "without equal"
+    ],
+    [
+     "des",
+     "of the, from the"
+    ],
+    [
+     "ach",
+     "ah, alas"
+    ],
+    [
+     "gekränkten",
+     "offended, wronged (by whom is not said)"
+    ],
+    [
+     "Gnadenreichen",
+     "one rich in grace"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gnadenreich",
+    "gekraenkt"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Nach ihm, nach seinem Weihegrusse, muss sehnlich mich's verlangen; aus tiefster Seele Heilesbusse zu ihm muss ich gelangen.",
+   "english": "For him, for his hallowing greeting, I must ardently long; by saving penance from the depth of my soul I must come to him.",
+   "words": [
+    [
+     "Nach ihm",
+     "for him"
+    ],
+    [
+     "nach seinem Weihegrusse",
+     "for his hallowing greeting"
+    ],
+    [
+     "muss",
+     "must"
+    ],
+    [
+     "sehnlich",
+     "longingly, ardently"
+    ],
+    [
+     "mich's verlangen",
+     "I long (\"it longs me\")"
+    ],
+    [
+     "aus",
+     "out of"
+    ],
+    [
+     "tiefster Seele",
+     "of the deepest soul"
+    ],
+    [
+     "Heilesbusse",
+     "penance that brings healing and salvation"
+    ],
+    [
+     "zu ihm",
+     "to him"
+    ],
+    [
+     "muss ich gelangen",
+     "I must come, must reach"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weihegruss",
+    "michs-verlangen",
+    "heilesbusse",
+    "heil"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Die Stunde naht: ein Lichtstrahl senkt sich auf das heilige Werk; die Hülle fällt.",
+   "english": "The hour draws near: a ray of light sinks down upon the holy work; the covering falls.",
+   "words": [
+    [
+     "Die Stunde",
+     "the hour"
+    ],
+    [
+     "naht",
+     "draws near"
+    ],
+    [
+     "ein Lichtstrahl",
+     "a ray of light"
+    ],
+    [
+     "senkt sich",
+     "sinks, lowers itself"
+    ],
+    [
+     "auf",
+     "upon"
+    ],
+    [
+     "das heilige Werk",
+     "the holy work"
+    ],
+    [
+     "die Hülle",
+     "the covering"
+    ],
+    [
+     "fällt",
+     "falls"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "werk",
+    "vision"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Des Weihgefässes göttlicher Gehalt erglüht mit leuchtender Gewalt; durchzückt von seligsten Genusses Schmerz, des heiligsten Blutes Quell fühl' ich sich giessen in mein Herz: des eig'nen sündigen Blutes Gewell', in wahnsinniger Flucht muss mir zurück dann fliessen, in die Welt der Sündensucht mit wilder Scheu sich ergiessen; von Neuem sprengt es das Thor, daraus es nun strömt hervor, hier durch die Wunde, der seinen gleich, geschlagen von desselben Speeres Streich, der dort dem Erlöser die Wunde stach, aus der mit blut'gen Thränen der Göttliche weint' ob der Menschheit Schmach in Mitleid's heiligem Sehnen, und aus der nun mir, an heiligster Stelle, dem Pfleger göttlichster Güter, des Erlösung's Balsam's Hüter, das heisse Sündenblut entquillt, ewig erneut aus des Sehnen's Quelle, das, ach! keine Büssung je mir stillt!",
+   "english": "The divine content of the hallowed vessel begins to glow with shining power; flashed through by the pain of most blissful enjoyment, I feel the spring of the holiest blood pour into my heart: the surge of my own sinful blood must then flow back from me in mad flight, and with wild dread pour out into the world of sinful craving; once again it bursts the gate out of which it now streams, here through the wound, like his, struck by the blow of the same spear that there stabbed the wound into the Redeemer, out of which with bloody tears the divine one wept over the disgrace of mankind, in compassion's holy longing, and out of which now, at the holiest place, from me, the one who tends the most divine goods, the keeper of the balm of redemption, the hot blood of sin wells up, for ever renewed from the spring of longing that, ah! no penance ever stills in me!",
+   "words": [
+    [
+     "Des Weihgefässes",
+     "of the hallowed vessel"
+    ],
+    [
+     "göttlicher Gehalt",
+     "divine content"
+    ],
+    [
+     "erglüht",
+     "begins to glow"
+    ],
+    [
+     "mit leuchtender Gewalt",
+     "with shining power"
+    ],
+    [
+     "durchzückt",
+     "flashed through, pierced with rapture"
+    ],
+    [
+     "von",
+     "by"
+    ],
+    [
+     "seligsten Genusses Schmerz",
+     "the pain of most blissful enjoyment"
+    ],
+    [
+     "des heiligsten Blutes Quell",
+     "the spring of the holiest blood"
+    ],
+    [
+     "fühl' ich",
+     "I feel"
+    ],
+    [
+     "sich giessen",
+     "pour (itself)"
+    ],
+    [
+     "in mein Herz",
+     "into my heart"
+    ],
+    [
+     "des eig'nen sündigen Blutes Gewell'",
+     "the surging of (my) own sinful blood"
+    ],
+    [
+     "in wahnsinniger Flucht",
+     "in mad flight"
+    ],
+    [
+     "muss",
+     "must"
+    ],
+    [
+     "mir zurück",
+     "back in me, or back from me"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "fliessen",
+     "flow"
+    ],
+    [
+     "in die Welt",
+     "into the world"
+    ],
+    [
+     "der Sündensucht",
+     "of sinful craving, of the sickness of sin"
+    ],
+    [
+     "mit wilder Scheu",
+     "with wild dread"
+    ],
+    [
+     "sich ergiessen",
+     "pour (itself) out"
+    ],
+    [
+     "von Neuem",
+     "anew, once again"
+    ],
+    [
+     "sprengt es",
+     "it bursts"
+    ],
+    [
+     "das Thor",
+     "the gate"
+    ],
+    [
+     "daraus",
+     "out of which"
+    ],
+    [
+     "es nun",
+     "it now"
+    ],
+    [
+     "strömt hervor",
+     "streams forth"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "durch die Wunde",
+     "through the wound"
+    ],
+    [
+     "der seinen gleich",
+     "like his (wound)"
+    ],
+    [
+     "geschlagen von",
+     "struck by"
+    ],
+    [
+     "desselben Speeres Streich",
+     "the blow of the same spear"
+    ],
+    [
+     "der dort",
+     "that there"
+    ],
+    [
+     "dem Erlöser",
+     "into the Redeemer"
+    ],
+    [
+     "die Wunde stach",
+     "stabbed the wound"
+    ],
+    [
+     "aus der",
+     "out of which"
+    ],
+    [
+     "mit blut'gen Thränen",
+     "with bloody tears"
+    ],
+    [
+     "der Göttliche",
+     "the divine one"
+    ],
+    [
+     "weint'",
+     "wept (the apostrophe marks the past)"
+    ],
+    [
+     "ob",
+     "over, on account of"
+    ],
+    [
+     "der Menschheit Schmach",
+     "the disgrace of mankind"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "Mitleid's heiligem Sehnen",
+     "compassion's holy longing"
+    ],
+    [
+     "und aus der",
+     "and out of which"
+    ],
+    [
+     "nun mir",
+     "now from me"
+    ],
+    [
+     "an heiligster Stelle",
+     "at the holiest place"
+    ],
+    [
+     "dem Pfleger",
+     "the one who tends (same person as mir)"
+    ],
+    [
+     "göttlichster Güter",
+     "of most divine goods"
+    ],
+    [
+     "des Erlösung's Balsam's Hüter",
+     "the keeper of the balm of redemption"
+    ],
+    [
+     "das heisse Sündenblut",
+     "the hot blood of sin"
+    ],
+    [
+     "entquillt",
+     "wells up out of"
+    ],
+    [
+     "ewig erneut",
+     "for ever renewed"
+    ],
+    [
+     "aus des Sehnen's Quelle",
+     "from the spring of longing"
+    ],
+    [
+     "das",
+     "which (the longing, or the blood)"
+    ],
+    [
+     "ach",
+     "ah, alas"
+    ],
+    [
+     "keine Büssung",
+     "no penance"
+    ],
+    [
+     "je",
+     "ever"
+    ],
+    [
+     "mir",
+     "for me, in me"
+    ],
+    [
+     "stillt",
+     "stills, staunches"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "vision",
+    "weihegruss",
+    "gehalt",
+    "durchzueckt",
+    "genuss",
+    "mir-zurueck",
+    "suendensucht",
+    "scheu",
+    "thor-gate",
+    "der-seinen",
+    "der-dort",
+    "aus-der",
+    "ob",
+    "schmach",
+    "mitleid",
+    "sehnen",
+    "pflegen",
+    "des-balsams",
+    "stillt"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Erbarmen!",
+   "english": "Mercy!",
+   "words": [
+    [
+     "Erbarmen",
+     "mercy, pity that helps"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erbarmen"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Erbarmen!",
+   "english": "Mercy!",
+   "words": [
+    [
+     "Erbarmen",
+     "mercy"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erbarmen"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Du All-Erbarmer!",
+   "english": "You, the all-merciful!",
+   "words": [
+    [
+     "Du",
+     "you"
+    ],
+    [
+     "All-Erbarmer",
+     "one who has mercy on all"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "all-er",
+    "erbarmen"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Ach, Erbarmen!",
+   "english": "Ah, mercy!",
+   "words": [
+    [
+     "Ach",
+     "ah, alas"
+    ],
+    [
+     "Erbarmen",
+     "mercy"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erbarmen"
+   ]
+  },
+  {
+   "passage": "Amfortas's lament",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (bass-baritone)",
+   "german": "Nimm mir mein Erbe, schliesse die Wunde, dass heilig ich sterbe, rein dir gesunde!..",
+   "english": "Take my inheritance from me, close the wound, that I may die holy, and pure, for you, be healed!..",
+   "words": [
+    [
+     "Nimm mir",
+     "take from me"
+    ],
+    [
+     "mein Erbe",
+     "my inheritance"
+    ],
+    [
+     "schliesse",
+     "close"
+    ],
+    [
+     "die Wunde",
+     "the wound"
+    ],
+    [
+     "dass",
+     "so that"
+    ],
+    [
+     "heilig",
+     "holy"
+    ],
+    [
+     "ich sterbe",
+     "I may die"
+    ],
+    [
+     "rein",
+     "pure"
+    ],
+    [
+     "dir",
+     "for you, to you"
+    ],
+    [
+     "gesunde",
+     "may become well (a verb)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gesunde"
+   ]
+  },
+  {
+   "passage": "The prophecy",
+   "lines": [
+    "chS"
+   ],
+   "singers": "Boys, sopranos, unseen from the height",
+   "german": "Durch Mitleid wissend, der reine Thor: harre sein, den ich erkor!",
+   "english": "Knowing through compassion, the pure fool: wait for him whom I chose!",
+   "words": [
+    [
+     "Durch Mitleid",
+     "through compassion"
+    ],
+    [
+     "wissend",
+     "knowing"
+    ],
+    [
+     "der reine Thor",
+     "the pure fool"
+    ],
+    [
+     "harre sein",
+     "wait for him"
+    ],
+    [
+     "den",
+     "whom"
+    ],
+    [
+     "ich erkor",
+     "I chose"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mitleid",
+    "wissend",
+    "thor",
+    "harren",
+    "harre-sein",
+    "erkor",
+    "two-wordings"
+   ]
+  },
+  {
+   "passage": "The prophecy",
+   "lines": [
+    "chA"
+   ],
+   "singers": "Boys, altos, unseen from the height",
+   "german": "Der mitleidvoll reine Thor: harre sein, den ich erkor!",
+   "english": "The compassionately pure fool: wait for him whom I chose!",
+   "words": [
+    [
+     "Der",
+     "the"
+    ],
+    [
+     "mitleidvoll",
+     "full of compassion, compassionately"
+    ],
+    [
+     "reine Thor",
+     "pure fool"
+    ],
+    [
+     "harre sein",
+     "wait for him"
+    ],
+    [
+     "den",
+     "whom"
+    ],
+    [
+     "ich erkor",
+     "I chose"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mitleid",
+    "mitleidvoll",
+    "thor",
+    "harren",
+    "harre-sein",
+    "erkor",
+    "two-wordings"
+   ]
+  },
+  {
+   "passage": "The prophecy",
+   "lines": [
+    "chT1",
+    "chT2"
+   ],
+   "singers": "Youths, tenors, unseen from the height",
+   "german": "Der mitleidvoll reine Thor: harre sein!",
+   "english": "The compassionately pure fool: wait for him!",
+   "words": [
+    [
+     "Der",
+     "the"
+    ],
+    [
+     "mitleidvoll",
+     "full of compassion, compassionately"
+    ],
+    [
+     "reine Thor",
+     "pure fool"
+    ],
+    [
+     "harre sein",
+     "wait for him"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mitleid",
+    "mitleidvoll",
+    "thor",
+    "harren",
+    "harre-sein",
+    "two-wordings"
+   ]
+  },
+  {
+   "passage": "The knights answer",
+   "lines": [
+    "riT1",
+    "riT2",
+    "riB1",
+    "riB2"
+   ],
+   "singers": "The knights (two tenor and two bass lines)",
+   "german": "So ward es dir verhiessen: harre getrost; des Amtes walte heut'!",
+   "english": "So it was promised to you: wait with confidence; carry out the office today!",
+   "words": [
+    [
+     "So",
+     "so, thus"
+    ],
+    [
+     "ward es dir verhiessen",
+     "it was promised to you"
+    ],
+    [
+     "harre",
+     "wait"
+    ],
+    [
+     "getrost",
+     "confidently, in good comfort"
+    ],
+    [
+     "des Amtes walte",
+     "preside over, carry out the office"
+    ],
+    [
+     "heut'",
+     "today"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "harren",
+    "amt",
+    "walte"
+   ]
+  },
+  {
+   "passage": "Titurel again",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen, from the niche behind",
+   "german": "Enthüllet den Gral!",
+   "english": "Uncover the Grail!",
+   "words": [
+    [
+     "Enthüllet",
+     "uncover, unveil (to several people)"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  }
+ ],
+ "notes": {
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work: the promised fool is made wise durch Mitleid, \"through compassion\". Corder and Glyn say \"pity\", which can sound like looking down on someone. Forman's \"fellow-pain\" is the literal sense."
+  },
+  "heiland": {
+   "flag": "a choice",
+   "text": "Heiland is the Saviour, literally the one who heals. Corder and Forman write \"the Lord\", which loses the healing, a main thread of the story."
+  },
+  "wissend": {
+   "flag": "loaded word",
+   "text": "wissend is \"knowing\", not yet \"wise\". The prophecy says that he comes to know through compassion."
+  },
+  "harren": {
+   "flag": "loaded word",
+   "text": "harren is an old, solemn word for waiting, and takes the \"of\" form: des Königs, dess'. Amfortas uses it again when he says who he is waiting for."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "Heil is a greeting, \"hail\", and also wholeness, health and salvation. When Kundry says zu seinem Heil, both healing and salvation can be heard. We write \"healing\" because she is talking about a balsam."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. This is the prophecy itself, der reine Thor, \"the pure fool\". It is not the other word Tor, a gate."
+  },
+  "thor-gate": {
+   "flag": "easy to get wrong",
+   "text": "das Thor here is a gate, not der Thor, the fool of the prophecy. The two words look the same and only the article tells them apart. The gate is the wound, which the blood bursts open."
+  },
+  "retter-start": {
+   "flag": "begins earlier",
+   "text": "The sentence begins on the page before: \"Muss ich sterben, vom Retter ungeleitet?\" Only its last two words fall in this passage."
+  },
+  "retter": {
+   "flag": "a choice",
+   "text": "Retter is one who rescues, a saviour. Titurel says Heiland a moment later, which we give as \"Saviour\", so we use \"deliverer\" here to keep the two words apart."
+  },
+  "huld": {
+   "flag": "old word",
+   "text": "Huld is an old, courtly word for the favour or grace that a lord shows to someone who serves him."
+  },
+  "ihm-dienen": {
+   "flag": "a choice",
+   "text": "ihm, \"him\", most naturally means the Saviour just named. The Grail is also masculine in German, der Gral, so the service of the Grail can be heard too."
+  },
+  "buess": {
+   "flag": "grammar",
+   "text": "büss' is a command or a demand, \"atone\". With du in front it is sharper: you, not I. Titurel says he is too weak himself."
+  },
+  "schuld": {
+   "flag": "loaded word",
+   "text": "Schuld is both guilt and debt. \"Guilt\" is the first sense here. Titurel says that the office itself is where Amfortas is to atone."
+  },
+  "amt": {
+   "flag": "loaded word",
+   "text": "Amt is an office, a duty that someone is appointed to. In church language it can also mean the celebration of Mass. Here it is the uncovering of the Grail. Amfortas, his father and the knights all use the same word, so we keep \"office\" each time."
+  },
+  "qual-of": {
+   "flag": "grammar",
+   "text": "der Qual is an \"of\" form that names the cause of the cry: woe to me because of this torment."
+  },
+  "ihn-gral": {
+   "flag": "easy to get wrong",
+   "text": "ihn is \"him\" word for word, because der Gral is masculine. It means the Grail."
+  },
+  "entzueckt": {
+   "flag": "loaded word",
+   "text": "entzückt is \"delights\", and more strongly \"enraptures\": to be carried out of oneself. Amfortas later uses a sister word of himself, durchzückt, where the delight is also pain."
+  },
+  "noth": {
+   "flag": "loaded word",
+   "text": "Noth (now Not) is need, distress, extreme hardship. \"Need\" alone would be too weak in English."
+  },
+  "verfallen": {
+   "flag": "loaded word",
+   "text": "jemandem verfallen is to fall to someone, as forfeited property does, and also to be in the power of something and unable to get free. Both fit. A verb is left out: verfallen (bin), \"am fallen to\"."
+  },
+  "heiligthum": {
+   "flag": "loaded word",
+   "text": "Heiligthum is a holy thing or a holy place. Here it is the Grail, \"the highest holy thing\"."
+  },
+  "pflegen": {
+   "flag": "loaded word",
+   "text": "pflegen is to tend, to look after, and also to carry out a duty. It takes the \"of\" form here. Later Amfortas calls himself Pfleger, \"the one who tends\"."
+  },
+  "seinen-segen": {
+   "flag": "easy to get wrong",
+   "text": "seinen, \"his\" or \"its\", goes back to Heiligthum: the blessing of the holy thing."
+  },
+  "gekraenkt": {
+   "flag": "loaded word",
+   "text": "gekränkt is hurt in feelings or honour: offended, wronged. It has the same root as krank, \"ill\", so Amfortas, who is ill himself, says it of the one he has wronged."
+  },
+  "gnadenreich": {
+   "flag": "a choice",
+   "text": "der Gnadenreiche is \"the one rich in grace\". The text does not name him. We take him to be the Redeemer. Strafe des Gnadenreichen is the punishment that comes from him."
+  },
+  "weihegruss": {
+   "flag": "loaded word",
+   "text": "Weihe is consecration, the making holy of something. Weihegruss is Wagner's own compound: a greeting that hallows. Weihgefäss, the vessel, is made in the same way."
+  },
+  "michs-verlangen": {
+   "flag": "grammar",
+   "text": "mich's verlangen is impersonal: \"it must long me\", so I must long for it. The wish happens to him rather than being his choice."
+  },
+  "heilesbusse": {
+   "flag": "hard to parse",
+   "text": "Heilesbusse joins Heil, healing and salvation, with Busse, penance. aus tiefster Seele Heilesbusse is either \"out of the saving penance of the deepest soul\" or \"out of the deepest soul, by saving penance\". Both come to nearly the same thing. A German scholar should decide."
+  },
+  "werk": {
+   "flag": "a choice",
+   "text": "das heilige Werk is \"the holy work\". It can be the sacred act that is about to be done, or the Grail itself as a thing made. The German leaves it open, and so do we."
+  },
+  "vision": {
+   "flag": "how it is said",
+   "text": "Amfortas describes the uncovering as if it were already happening. The stage direction has him staring in front of him. The Grail is still covered, and is uncovered only after the lament."
+  },
+  "gehalt": {
+   "flag": "a choice",
+   "text": "Gehalt is what something holds, its contents, and also its inner worth. Here it is the blood in the vessel."
+  },
+  "durchzueckt": {
+   "flag": "old word",
+   "text": "durchzückt, \"flashed through\", from the same root as entzückt, \"enraptured\". It is not durchzuckt, \"twitched through\", though that is close in sound and sense."
+  },
+  "genuss": {
+   "flag": "loaded word",
+   "text": "Genuss is enjoyment, and it is also the word for partaking of the bread and wine at Communion. Both are meant to be heard, and the pain comes out of the enjoyment itself."
+  },
+  "mir-zurueck": {
+   "flag": "a choice",
+   "text": "mir zurück fliessen is either \"flow back in me\" or \"flow back from me\". His own blood gives way before the holy blood and rushes away. We write \"from me\", because in the next line it pours out into the world."
+  },
+  "suendensucht": {
+   "flag": "loaded word",
+   "text": "Sucht in older German is a sickness, and also a craving that cannot be controlled. Sündensucht is the sickness of sin and the craving for it. Today Sucht means addiction."
+  },
+  "scheu": {
+   "flag": "loaded word",
+   "text": "Scheu is shyness, and also the fear of a frightened animal, or awe before something holy. \"Wild dread\" is the nearest here."
+  },
+  "der-seinen": {
+   "flag": "easy to get wrong",
+   "text": "der seinen gleich is \"like his\", like his wound. \"His\" is explained only two lines later: the Redeemer, whose side was pierced by the same spear."
+  },
+  "der-dort": {
+   "flag": "grammar",
+   "text": "der dort, \"that there\", can go back to the spear or to its blow, both masculine. The sense is the same: one spear made both wounds."
+  },
+  "aus-der": {
+   "flag": "easy to get wrong",
+   "text": "aus der is said twice, \"out of which\". The first time it is the Redeemer's wound, the second time Amfortas's own. Grammatically the sentence hardly separates the two, and that closeness is part of what he is saying."
+  },
+  "ob": {
+   "flag": "old word",
+   "text": "ob with this meaning is old and poetic: over, on account of. It is not the everyday ob, \"whether\"."
+  },
+  "schmach": {
+   "flag": "loaded word",
+   "text": "Schmach is deep disgrace, shame that is done to someone or that someone bears."
+  },
+  "sehnen": {
+   "flag": "loaded word",
+   "text": "Sehnen, longing, comes twice in this sentence and means opposite things: the holy longing of the Redeemer's compassion, and Amfortas's own longing, from which the sinful blood keeps coming."
+  },
+  "des-balsams": {
+   "flag": "odd in the print",
+   "text": "des Erlösung's Balsam's Hüter is odd German: des belongs to Balsam's, and Erlösung's is set between them, so \"the keeper of the balm of redemption\". We keep what is printed."
+  },
+  "stillt": {
+   "flag": "a choice",
+   "text": "stillt is \"stills\" and also the word for stopping blood. das, \"that\", can go back to the longing or to the blood, as both are neuter. We take the longing, which stands nearer. The other reading, \"the blood that no penance ever staunches\", is just as possible."
+  },
+  "erbarmen": {
+   "flag": "loaded word",
+   "text": "Erbarmen is mercy, pity that leads to help. It is a different word from Mitleid, \"compassion\", which the voices from the height sing a few bars later. We keep the two apart."
+  },
+  "all-er": {
+   "flag": "odd in the print",
+   "text": "The score prints \"All\" with a long line after it and then \"Er-barmer\" with a capital E. We read one word, Allerbarmer, \"the all-merciful one\", and keep the capital."
+  },
+  "gesunde": {
+   "flag": "easy to get wrong",
+   "text": "gesunde is a verb, \"may become well\", not the adjective \"healthy\". He asks to die and to become well in the same breath. rein can go with both: pure, and well, for you. The score ends the sentence with two dots."
+  },
+  "erkor": {
+   "flag": "old word",
+   "text": "erkor is the past of an old, solemn word for choosing, erkiesen or erküren. Someone is speaking as \"I\", but the voices do not say who."
+  },
+  "two-wordings": {
+   "flag": "who sings what",
+   "text": "The voices sing two wordings at the same time. Only the sopranos have the prophecy as Amfortas has quoted it, durch Mitleid wissend. The altos and tenors sing der mitleidvoll reine Thor, and the tenors stop after \"harre sein\"."
+  },
+  "mitleidvoll": {
+   "flag": "easy to get wrong",
+   "text": "mitleidvoll has no ending, so it describes how he is pure: \"compassionately pure\". It is not a second adjective beside \"pure\"."
+  },
+  "harre-sein": {
+   "flag": "grammar",
+   "text": "sein is an old \"of\" form, \"of him\", which harren takes. It is not \"his\" and not the verb \"to be\"."
+  },
+  "walte": {
+   "flag": "loaded word",
+   "text": "walten takes the \"of\" form here, des Amtes: to preside over, to carry out with authority."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "AMFORTAS (im Ausbruche qualvoller Verzweiflung sich halb aufrichtend).",
+   "english": "Amfortas (half raising himself in an outburst of agonised despair)."
+  },
+  {
+   "bar": 26,
+   "beat": 2,
+   "german": "(Gegen die Knaben sich erhebend).",
+   "english": "(Rising up against the boys.)"
+  },
+  {
+   "bar": 93,
+   "beat": 0,
+   "german": "(vor sich hinstarrend)",
+   "english": "(staring in front of him)"
+  },
+  {
+   "bar": 149,
+   "beat": 3,
+   "german": "Knaben und Jünglinge aus der Höhe (unsichtbar)",
+   "english": "Boys and youths from the height (unseen)."
+  },
+  {
+   "bar": 150,
+   "beat": 0,
+   "german": "(Er sinkt wie bewusstlos zurück.)",
+   "english": "(He sinks back as if unconscious.)"
+  },
+  {
+   "bar": 165,
+   "beat": 0,
+   "german": "(AMFORTAS erhebt sich langsam und mühevoll)",
+   "english": "(Amfortas raises himself slowly and with great effort.)"
+  },
+  {
+   "bar": 175,
+   "beat": 0,
+   "german": "(Die Knaben nehmen die Decke vom goldenen Schreine, entnehmen ihm eine antike Krystall-Schale, von welcher sie ebenfalls eine Verhüllung hinwegnehmen und setzen diese vor AMFORTAS hin.)",
+   "english": "(The boys take the cover from the golden shrine, take out of it an ancient crystal bowl, from which they likewise remove a covering, and set it down in front of Amfortas.)"
+  }
+ ]
+}

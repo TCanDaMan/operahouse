@@ -1,0 +1,374 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 89-93 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "statements": [
+  {
+   "passage": "gurnemanz",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Was stehst du noch da?",
+   "english": "Why are you still standing there?",
+   "words": [
+    [
+     "Was",
+     "here: why, what for"
+    ],
+    [
+     "stehst du",
+     "are you standing"
+    ],
+    [
+     "noch",
+     "still"
+    ],
+    [
+     "da",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why"
+   ]
+  },
+  {
+   "passage": "gurnemanz",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Weisst du, was du sah'st?",
+   "english": "Do you know what you saw?",
+   "words": [
+    [
+     "Weisst du",
+     "do you know"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "du sah'st",
+     "you saw"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weisst"
+   ]
+  },
+  {
+   "passage": "gurnemanz",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du bist doch eben nur ein Thor!",
+   "english": "So you are just a fool after all!",
+   "words": [
+    [
+     "Du bist",
+     "you are"
+    ],
+    [
+     "doch",
+     "after all"
+    ],
+    [
+     "eben nur",
+     "simply, nothing more than"
+    ],
+    [
+     "ein Thor",
+     "a fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thor"
+   ]
+  },
+  {
+   "passage": "gurnemanz",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dort hinaus, deinem Wege zu!",
+   "english": "Out that way, and be on your way!",
+   "words": [
+    [
+     "Dort hinaus",
+     "out there, out that way"
+    ],
+    [
+     "deinem Wege zu",
+     "toward your own path"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "gurnemanz",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Doch räth dir Gurnemanz: lass' du hier künftig die Schwäne in Ruh' und suche dir Gänser die Gans!",
+   "english": "But Gurnemanz advises you: from now on leave the swans here in peace, and find yourself, gander, a goose!",
+   "words": [
+    [
+     "Doch",
+     "but"
+    ],
+    [
+     "räth dir",
+     "advises you"
+    ],
+    [
+     "Gurnemanz",
+     "he speaks of himself by name"
+    ],
+    [
+     "lass' … in Ruh'",
+     "leave in peace"
+    ],
+    [
+     "du",
+     "you (stressed)"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "künftig",
+     "in future"
+    ],
+    [
+     "die Schwäne",
+     "the swans"
+    ],
+    [
+     "und suche dir",
+     "and look for … for yourself"
+    ],
+    [
+     "Gänser",
+     "gander: what he calls Parsifal"
+    ],
+    [
+     "die Gans",
+     "the goose"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gans",
+    "schwan"
+   ]
+  },
+  {
+   "passage": "voice",
+   "lines": [
+    "alt"
+   ],
+   "singers": "One alto, from above (Eine Altstimme aus der Höhe)",
+   "german": "Durch Mitleid wissend, der reine Thor.",
+   "english": "Knowing through compassion, the pure fool.",
+   "words": [
+    [
+     "Durch Mitleid",
+     "through compassion"
+    ],
+    [
+     "wissend",
+     "knowing"
+    ],
+    [
+     "der reine Thor",
+     "the pure fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mitleid",
+    "wissend",
+    "broken-off",
+    "thor"
+   ]
+  },
+  {
+   "passage": "selig",
+   "lines": [
+    "sH1",
+    "sH3"
+   ],
+   "singers": "Two groups of sopranos, from the greatest height",
+   "german": "Selig im Glauben!",
+   "english": "Blessed in the faith!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "im Glauben",
+     "in the faith (im = in dem, \"in the\")"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "selig"
+   ]
+  },
+  {
+   "passage": "selig",
+   "lines": [
+    "sH2"
+   ],
+   "singers": "A third group of sopranos, from the greatest height",
+   "german": "Selig!",
+   "english": "Blessed!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "selig",
+    "one-word"
+   ]
+  },
+  {
+   "passage": "selig",
+   "lines": [
+    "mS1",
+    "mS2",
+    "mA1",
+    "mA2"
+   ],
+   "singers": "Low sopranos, and altos with some tenors, from the middle height",
+   "german": "Selig im Glauben!",
+   "english": "Blessed in the faith!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "im Glauben",
+     "in the faith (im = in dem, \"in the\")"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "selig"
+   ]
+  }
+ ],
+ "notes": {
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work: the promised fool is made wise durch Mitleid, \"through compassion\". Corder and Glyn say \"pity\", which can sound like looking down on someone. Forman's \"fellow-pain\" is the literal sense."
+  },
+  "selig": {
+   "flag": "loaded word",
+   "text": "selig joins two things English keeps apart: blessed by God, and blissfully happy. Der Glaube is both faith and belief. The German has \"the\" with faith (im Glauben) and none with love, so we write \"in the faith\"; Forman's \"in faith\" is close too."
+  },
+  "was-why": {
+   "flag": "grammar",
+   "text": "\"Was\" normally means \"what\". With a verb like this it is an old and everyday way of asking \"why\", so it is not \"what are you standing there\"."
+  },
+  "weisst": {
+   "flag": "worth noticing",
+   "text": "Parsifal does not answer in words. The stage direction says only that he clutches his heart and shakes his head a little."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Gurnemanz says Thor as an insult, \"a mere fool\". It is also the word of the prophecy, der reine Thor, the pure fool, which a voice sings from above a few bars later. English needs the same word, fool, in both places or the link is lost. Thor is the old spelling of Tor, fool; it has nothing to do with the god Thor."
+  },
+  "gans": {
+   "flag": "disputed or easily missed",
+   "text": "Gänser is an older word for gander. We read it as Gurnemanz calling Parsifal a gander: \"and you, gander, find yourself a goose\". The score prints no commas around it. Eine Gans, a goose, is also a common German insult for a silly person, so the joke is on Parsifal. A reviewer should confirm the reading."
+  },
+  "schwan": {
+   "flag": "looks back",
+   "text": "Earlier in this act Parsifal shot a swan, and Gurnemanz scolded him for it."
+  },
+  "wissend": {
+   "flag": "loaded word",
+   "text": "wissend is plainly \"knowing\". Many translations say \"made wise\" or \"enlightened\", which explains the idea but adds to the word."
+  },
+  "broken-off": {
+   "flag": "looks back",
+   "text": "These are the opening words of the prophecy Amfortas was given. The voice stops before the rest, which tells him to wait for the one who has been chosen. The score prints an opening quotation mark before Durch, so the line is meant as a quotation."
+  },
+  "one-word": {
+   "flag": "odd in the print",
+   "text": "The middle soprano line has only the word Selig, stretched over five bars, while the lines above and below it sing all of Selig im Glauben."
+  }
+ },
+ "stage": [
+  {
+   "bar": 5,
+   "german": "Während des Mahles, an welchem er nicht theilnahm, ist Amfortas aus seiner begeisterungsvollen Erhebung allmählich wieder herabgesunken: er neigt das Haupt und hält die Hand auf die Wunde. Die Knaben nähern sich ihm; ihre Bewegungen deuten auf das erneuerte Bluten der Wunde: sie pflegen Amfortas, geleiten ihn wieder auf die Sänfte, und, während Alle sich zum Aufbruch rüsten, tragen sie, in der Ordnung, wie sie kamen, Amfortas und den heiligen Schrein wieder von dannen. Die Ritter ordnen sich ebenfalls wieder zum feierlichen Zuge und verlassen langsam den Saal.",
+   "english": "During the meal, in which he took no part, Amfortas has gradually sunk back from his rapt exaltation: he bows his head and holds his hand to the wound. The boys go to him; their movements show that the wound is bleeding again: they tend Amfortas, lead him back to the litter, and, while all prepare to leave, they carry Amfortas and the holy shrine away again in the order in which they came. The knights too form up again in solemn procession and slowly leave the hall."
+  },
+  {
+   "bar": 33,
+   "german": "Hier entfernt sich der Zug mit Amfortas gänzlich. Verminderte Tageshelle tritt ein.",
+   "english": "Here the procession with Amfortas goes out completely. The daylight grows dimmer."
+  },
+  {
+   "bar": 46,
+   "german": "Knappen ziehen wieder schnelleren Schrittes durch die Halle.",
+   "english": "Squires pass through the hall again at a quicker step."
+  },
+  {
+   "bar": 57,
+   "german": "Die letzten Ritter und Knappen haben hier den Saal verlassen: die Thüren werden geschlossen. Parsifal hatte bei dem vorangehenden stärksten Klagerufe des Amfortas eine heftige Bewegung nach dem Herzen gemacht, welches er krampfhaft eine Zeitlang gefasst hielt; jetzt steht er noch, wie erstarrt, regungslos da.",
+   "english": "The last knights and squires have now left the hall: the doors are closed. At Amfortas's loudest cry of pain, earlier, Parsifal had made a violent movement toward his heart, which he held clutched for some time; now he still stands there motionless, as if frozen."
+  },
+  {
+   "bar": 61,
+   "german": "Gurnemanz tritt missmüthig an Parsifal heran und rüttelt ihn am Arme.",
+   "english": "Gurnemanz, out of temper, goes up to Parsifal and shakes him by the arm."
+  },
+  {
+   "bar": 65,
+   "german": "Parsifal fasst sich krampfhaft am Herzen und schüttelt dann ein wenig mit dem Haupte.",
+   "english": "Parsifal clutches convulsively at his heart and then shakes his head a little."
+  },
+  {
+   "bar": 69,
+   "german": "Gurnemanz: sehr ärgerlich.",
+   "english": "Gurnemanz: very annoyed."
+  },
+  {
+   "bar": 71,
+   "german": "Gurnemanz öffnet eine schmale Seitenthüre.",
+   "english": "Gurnemanz opens a narrow side door."
+  },
+  {
+   "bar": 76,
+   "german": "Er stösst Parsifal hinaus und schlägt, mürrisch, hinter ihm die Thüre stark zu. Während er dann den Rittern folgt, schliesst, auf dem letzten Takte mit der Fermate, sich der Vorhang.",
+   "english": "He pushes Parsifal out and, sullenly, slams the door hard behind him. While he then follows the knights, the curtain closes on the last bar, the one with the fermata."
+  }
+ ],
+ "second_reading": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "bars": [7, 19, 36, 51, 67, 68, 72, 84, 85, 86],
+  "differences": []
+ }
+}

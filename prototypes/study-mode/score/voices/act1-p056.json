@@ -1,0 +1,1010 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 56-67 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "second_reading": {
+  "by": "not done yet: needs another thread",
+  "bars": [],
+  "differences": []
+ },
+ "statements": [
+  {
+   "passage": "setting-out",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Vom Bade kehrt der König heim; hoch steht die Sonne: nun lass' zum frommen Mahle mich dich geleiten, denn bist du rein, wird nun der Gral dich tränken und speisen.",
+   "english": "The king is returning home from the bath; the sun stands high: now let me lead you to the devout meal, for if you are pure, the Grail will now give you drink and food.",
+   "words": [
+    [
+     "Vom Bade",
+     "from the bath"
+    ],
+    [
+     "kehrt … heim",
+     "returns home"
+    ],
+    [
+     "der König",
+     "the king: Amfortas"
+    ],
+    [
+     "hoch steht die Sonne",
+     "the sun stands high"
+    ],
+    [
+     "nun lass' … mich dich geleiten",
+     "now let me lead you"
+    ],
+    [
+     "zum frommen Mahle",
+     "to the devout meal"
+    ],
+    [
+     "denn bist du rein",
+     "for if you are pure (not a question)"
+    ],
+    [
+     "wird nun der Gral dich",
+     "the Grail will now … you"
+    ],
+    [
+     "tränken",
+     "give to drink"
+    ],
+    [
+     "speisen",
+     "feed"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bad",
+    "fromm"
+   ]
+  },
+  {
+   "passage": "setting-out",
+   "lines": [
+    "pars"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wer ist der Gral?",
+   "english": "Who is the Grail?",
+   "words": [
+    [
+     "Wer",
+     "who (not \"what\")"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "der Gral",
+     "the Grail"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wer-gral"
+   ]
+  },
+  {
+   "passage": "setting-out",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das sagt sich nicht; doch, bist du selbst zu ihm erkoren, bleibt dir die Kunde unverloren.",
+   "english": "That cannot be said; but if you yourself are chosen for it, the knowledge will not stay lost to you.",
+   "words": [
+    [
+     "Das sagt sich nicht",
+     "that does not say itself: it cannot be put into words"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "bist du selbst",
+     "if you yourself are"
+    ],
+    [
+     "zu ihm",
+     "for it, to it: the Grail, a \"he\" in German"
+    ],
+    [
+     "erkoren",
+     "chosen"
+    ],
+    [
+     "bleibt dir",
+     "remains to you, for you"
+    ],
+    [
+     "die Kunde",
+     "the knowledge, the tidings"
+    ],
+    [
+     "unverloren",
+     "not lost"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "sagt-sich",
+    "erkoren",
+    "unverloren"
+   ]
+  },
+  {
+   "passage": "setting-out",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Und sieh'! Mich dünkt, dass ich dich recht erkannt: kein Weg führt zu ihm durch das Land, und Niemand könnte ihn beschreiten, den er nicht selber möcht' geleiten.",
+   "english": "And see! It seems to me that I have known you rightly: no path leads to it through the land, and no one could walk it whom the Grail itself did not wish to guide.",
+   "words": [
+    [
+     "Und sieh'!",
+     "and see!"
+    ],
+    [
+     "Mich dünkt",
+     "it seems to me"
+    ],
+    [
+     "dass ich dich recht erkannt",
+     "that I (have) recognised you rightly"
+    ],
+    [
+     "kein Weg führt",
+     "no path leads"
+    ],
+    [
+     "zu ihm",
+     "to it: the Grail"
+    ],
+    [
+     "durch das Land",
+     "through the land"
+    ],
+    [
+     "Niemand",
+     "no one"
+    ],
+    [
+     "könnte ihn beschreiten",
+     "could set foot on it, walk it: the path"
+    ],
+    [
+     "den er nicht selber",
+     "whom it itself … not: the Grail"
+    ],
+    [
+     "möcht' geleiten",
+     "would wish to guide"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "ihn-er"
+   ]
+  },
+  {
+   "passage": "walk",
+   "lines": [
+    "pars"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich schreite kaum, doch wähn' ich mich schon weit.",
+   "english": "I hardly take a step, yet I fancy myself already far.",
+   "words": [
+    [
+     "Ich schreite kaum",
+     "I hardly step, hardly walk"
+    ],
+    [
+     "doch",
+     "yet"
+    ],
+    [
+     "wähn' ich mich",
+     "I fancy myself"
+    ],
+    [
+     "schon weit",
+     "already far"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "waehnen"
+   ]
+  },
+  {
+   "passage": "walk",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du sieh'st, mein Sohn, zum Raum wird hier die Zeit.",
+   "english": "You see, my son, here time becomes space.",
+   "words": [
+    [
+     "Du sieh'st",
+     "you see"
+    ],
+    [
+     "mein Sohn",
+     "my son"
+    ],
+    [
+     "zum Raum wird",
+     "becomes space, turns into space"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "die Zeit",
+     "time (the subject, though it comes last)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zum-raum"
+   ]
+  },
+  {
+   "passage": "hall",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Nun achte wohl, und lass' mich seh'n: bist du ein Thor und rein, welch' Wissen dir auch mag beschieden sein.",
+   "english": "Now pay good heed, and let me see: if you are a fool, and pure, what knowledge may be granted to you too.",
+   "words": [
+    [
+     "Nun achte wohl",
+     "now pay good heed"
+    ],
+    [
+     "und lass' mich seh'n",
+     "and let me see"
+    ],
+    [
+     "bist du ein Thor",
+     "if you are a fool"
+    ],
+    [
+     "und rein",
+     "and pure"
+    ],
+    [
+     "welch' Wissen",
+     "what knowledge"
+    ],
+    [
+     "dir auch",
+     "to you too; with welch' also \"what-ever\""
+    ],
+    [
+     "mag beschieden sein",
+     "may be granted, allotted"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thor",
+    "welch-auch"
+   ]
+  },
+  {
+   "passage": "knights",
+   "lines": [
+    "ritT",
+    "ritB"
+   ],
+   "singers": "Knights of the Grail (tenors and basses, all on the same notes)",
+   "german": "Zum letzten Liebesmahle gerüstet Tag für Tag, gleich ob zum letzten Male es heut' uns letzen mag, wer guter That sich freu't, ihm wird das Mahl erneu't: der Labung darf er nah'n, die hehrste Gab' empfah'n.",
+   "english": "Made ready day after day for the last love-feast, as though today it might refresh us for the last time: whoever takes joy in good deeds, for him the meal is renewed; he may draw near to the refreshment and receive the most exalted gift.",
+   "words": [
+    [
+     "Zum letzten Liebesmahle",
+     "for the last love-feast"
+    ],
+    [
+     "gerüstet",
+     "made ready, armed"
+    ],
+    [
+     "Tag für Tag",
+     "day after day"
+    ],
+    [
+     "gleich ob",
+     "just as if; or: no matter whether"
+    ],
+    [
+     "zum letzten Male",
+     "for the last time"
+    ],
+    [
+     "es heut' uns letzen mag",
+     "it may refresh us today"
+    ],
+    [
+     "wer guter That sich freu't",
+     "whoever takes joy in good deeds (literally: in a good deed)"
+    ],
+    [
+     "ihm wird … erneu't",
+     "for him … is renewed"
+    ],
+    [
+     "das Mahl",
+     "the meal"
+    ],
+    [
+     "der Labung",
+     "to the refreshment"
+    ],
+    [
+     "darf er nah'n",
+     "he may draw near"
+    ],
+    [
+     "die hehrste Gab'",
+     "the most exalted gift"
+    ],
+    [
+     "empfah'n",
+     "receive"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "liebesmahl",
+    "letzen",
+    "gleich-ob",
+    "labe",
+    "empfahn"
+   ]
+  },
+  {
+   "passage": "youths",
+   "lines": [
+    "jalt",
+    "jten1"
+   ],
+   "singers": "Youths, unseen, half way up the dome: altos, first tenors",
+   "german": "Den sündigen Welten, mit tausend Schmerzen, wie einst sein Blut geflossen, dem Erlösung'shelden sei nun mit freudigem Herzen mein Blut vergossen:",
+   "english": "As once his blood flowed, with a thousand pains, for the sinful worlds, so let my blood now be shed, with a joyful heart, for the hero of redemption:",
+   "words": [
+    [
+     "Den sündigen Welten",
+     "for the sinful worlds"
+    ],
+    [
+     "mit tausend Schmerzen",
+     "with a thousand pains"
+    ],
+    [
+     "wie einst",
+     "as once"
+    ],
+    [
+     "sein Blut geflossen",
+     "his blood (has) flowed"
+    ],
+    [
+     "dem Erlösung'shelden",
+     "for the hero of redemption"
+    ],
+    [
+     "sei nun … vergossen",
+     "let … now be shed"
+    ],
+    [
+     "mit freudigem Herzen",
+     "with a joyful heart"
+    ],
+    [
+     "mein Blut",
+     "my blood"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mein-blut",
+    "erloesungsheld",
+    "heard-from"
+   ]
+  },
+  {
+   "passage": "youths",
+   "lines": [
+    "jten2"
+   ],
+   "singers": "Youths: second tenors",
+   "german": "Den sündigen Welten mit tausend Schmerzen, wie einst sein Blut geflossen, dem Erlösung'shelden sei nun mit freudigem Herzen mein Blut vergossen:",
+   "english": "As once his blood flowed, with a thousand pains, for the sinful worlds, so let my blood now be shed, with a joyful heart, for the hero of redemption:",
+   "words": [
+    [
+     "Den sündigen Welten",
+     "for the sinful worlds"
+    ],
+    [
+     "mit tausend Schmerzen",
+     "with a thousand pains"
+    ],
+    [
+     "wie einst",
+     "as once"
+    ],
+    [
+     "sein Blut geflossen",
+     "his blood (has) flowed"
+    ],
+    [
+     "dem Erlösung'shelden",
+     "for the hero of redemption"
+    ],
+    [
+     "sei nun … vergossen",
+     "let … now be shed"
+    ],
+    [
+     "mit freudigem Herzen",
+     "with a joyful heart"
+    ],
+    [
+     "mein Blut",
+     "my blood"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "mein-blut",
+    "erloesungsheld",
+    "heard-from",
+    "comma-varies"
+   ]
+  },
+  {
+   "passage": "youths",
+   "lines": [
+    "jalt",
+    "jten1",
+    "jten1b",
+    "jten2",
+    "jten2b"
+   ],
+   "singers": "Youths: altos, first and second tenors, the tenors dividing",
+   "german": "der Leib, den Er zur Sühn' uns bot, er leb' in uns durch seinen Tod;",
+   "english": "the body that He offered us in atonement, may it live in us through his death;",
+   "words": [
+    [
+     "der Leib",
+     "the body"
+    ],
+    [
+     "den Er … uns bot",
+     "which He offered us"
+    ],
+    [
+     "zur Sühn'",
+     "in atonement, as an atonement"
+    ],
+    [
+     "er leb' in uns",
+     "may it live in us (er: the body)"
+    ],
+    [
+     "durch seinen Tod",
+     "through his death"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "leib",
+    "er-leb"
+   ]
+  },
+  {
+   "passage": "boys",
+   "lines": [
+    "ksop1"
+   ],
+   "singers": "Boys, unseen, at the very top of the dome: first sopranos",
+   "german": "Der Glaube lebt; die Taube schwebt, des Heiland's holder Bote: der für euch fliesst, des Weines geniesst, und nehmt vom Leben's-Brode!",
+   "english": "Faith lives; the dove hovers, the Saviour's gracious messenger: partake of the wine that flows for you, and take of the bread of life!",
+   "words": [
+    [
+     "Der Glaube lebt",
+     "faith lives"
+    ],
+    [
+     "die Taube schwebt",
+     "the dove hovers"
+    ],
+    [
+     "des Heiland's holder Bote",
+     "the Saviour's gracious messenger"
+    ],
+    [
+     "der für euch fliesst",
+     "which flows for you: the wine"
+    ],
+    [
+     "des Weines geniesst",
+     "partake of the wine (a command to several people)"
+    ],
+    [
+     "und nehmt",
+     "and take"
+    ],
+    [
+     "vom Leben's-Brode",
+     "of the bread of life"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "glaube-lebt",
+    "taube",
+    "heiland",
+    "des-weines",
+    "heard-from"
+   ]
+  },
+  {
+   "passage": "boys",
+   "lines": [
+    "ksop2"
+   ],
+   "singers": "Boys, unseen, at the very top of the dome: second sopranos",
+   "german": "Der Glaube lebt; die Taube schwebt, des Heiland's holder Bote: der für euch fliesst, des Wein's geniesst, und nehmt vom Leben's-Brode!",
+   "english": "Faith lives; the dove hovers, the Saviour's gracious messenger: partake of the wine that flows for you, and take of the bread of life!",
+   "words": [
+    [
+     "Der Glaube lebt",
+     "faith lives"
+    ],
+    [
+     "die Taube schwebt",
+     "the dove hovers"
+    ],
+    [
+     "des Heiland's holder Bote",
+     "the Saviour's gracious messenger"
+    ],
+    [
+     "der für euch fliesst",
+     "which flows for you: the wine"
+    ],
+    [
+     "des Wein's geniesst",
+     "partake of the wine (a command to several people)"
+    ],
+    [
+     "und nehmt",
+     "and take"
+    ],
+    [
+     "vom Leben's-Brode",
+     "of the bread of life"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "glaube-lebt",
+    "taube",
+    "heiland",
+    "des-weines",
+    "heard-from",
+    "comma-varies"
+   ]
+  },
+  {
+   "passage": "boys",
+   "lines": [
+    "ksop3"
+   ],
+   "singers": "Boys, unseen, at the very top of the dome: third sopranos",
+   "german": "Der Glaube lebt; die Taube schwebt, des Heiland's holder Bote: der für euch fliesst, des Wein's geniesst und nehmt vom Leben's-Brode!",
+   "english": "Faith lives; the dove hovers, the Saviour's gracious messenger: partake of the wine that flows for you, and take of the bread of life!",
+   "words": [
+    [
+     "Der Glaube lebt",
+     "faith lives"
+    ],
+    [
+     "die Taube schwebt",
+     "the dove hovers"
+    ],
+    [
+     "des Heiland's holder Bote",
+     "the Saviour's gracious messenger"
+    ],
+    [
+     "der für euch fliesst",
+     "which flows for you: the wine"
+    ],
+    [
+     "des Wein's geniesst",
+     "partake of the wine (a command to several people)"
+    ],
+    [
+     "und nehmt",
+     "and take"
+    ],
+    [
+     "vom Leben's-Brode",
+     "of the bread of life"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "glaube-lebt",
+    "taube",
+    "heiland",
+    "des-weines",
+    "heard-from",
+    "comma-varies"
+   ]
+  },
+  {
+   "passage": "boys",
+   "lines": [
+    "kalt"
+   ],
+   "singers": "Boys, unseen, at the very top of the dome: altos",
+   "german": "Der Glaube lebt; die Taube schwebt, des Heiland's holder Bote: der für euch fliesst des Weines geniesst, und nehmt vom Leben's-Brode!",
+   "english": "Faith lives; the dove hovers, the Saviour's gracious messenger: partake of the wine that flows for you, and take of the bread of life!",
+   "words": [
+    [
+     "Der Glaube lebt",
+     "faith lives"
+    ],
+    [
+     "die Taube schwebt",
+     "the dove hovers"
+    ],
+    [
+     "des Heiland's holder Bote",
+     "the Saviour's gracious messenger"
+    ],
+    [
+     "der für euch fliesst",
+     "which flows for you: the wine"
+    ],
+    [
+     "des Weines geniesst",
+     "partake of the wine (a command to several people)"
+    ],
+    [
+     "und nehmt",
+     "and take"
+    ],
+    [
+     "vom Leben's-Brode",
+     "of the bread of life"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "glaube-lebt",
+    "taube",
+    "heiland",
+    "des-weines",
+    "heard-from",
+    "comma-varies"
+   ]
+  },
+  {
+   "passage": "titurel",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen",
+   "german": "Mein Sohn Amfortas, bist du am Amt?",
+   "english": "My son Amfortas, are you at your office?",
+   "words": [
+    [
+     "Mein Sohn",
+     "my son"
+    ],
+    [
+     "bist du",
+     "are you"
+    ],
+    [
+     "am Amt",
+     "at the office, at your sacred duty"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "amt"
+   ]
+  },
+  {
+   "passage": "titurel",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen",
+   "german": "Soll ich den Gral heut' noch erschau'n und leben?",
+   "english": "Shall I look upon the Grail again today, and live?",
+   "words": [
+    [
+     "Soll ich",
+     "shall I, am I to"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ],
+    [
+     "heut' noch",
+     "still today, yet today"
+    ],
+    [
+     "erschau'n",
+     "look upon"
+    ],
+    [
+     "und leben",
+     "and live"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "heut-noch"
+   ]
+  },
+  {
+   "passage": "titurel",
+   "lines": [
+    "tit"
+   ],
+   "singers": "Titurel (bass), unseen",
+   "german": "Muss ich sterben, vom",
+   "english": "Must I die, by the … (the sentence goes on in the next stretch, p. 68)",
+   "words": [
+    [
+     "Muss ich sterben",
+     "must I die"
+    ],
+    [
+     "vom",
+     "by the, from the: goes on in the next stretch"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "cut-off"
+   ]
+  }
+ ],
+ "notes": {
+  "bad": {
+   "flag": "loaded word",
+   "text": "Das Bad is Amfortas's morning bath in the holy lake, which eases his wound for a while."
+  },
+  "fromm": {
+   "flag": "loaded word",
+   "text": "fromm is pious or devout today. In older German it also meant upright and good. Das fromme Mahl is the holy meal of the Grail knights."
+  },
+  "wer-gral": {
+   "flag": "easy to get wrong",
+   "text": "Parsifal asks \"who\", not \"what\". He takes the Grail for a person. In German the word is masculine, der Gral, so \"he\" and \"him\" in what follows fit both his question and the thing itself."
+  },
+  "sagt-sich": {
+   "flag": "grammar",
+   "text": "Literally \"that does not say itself\". The meaning is that it is not something that can be told, and not only that Gurnemanz refuses to tell it."
+  },
+  "erkoren": {
+   "flag": "old word",
+   "text": "erkoren is an old, solemn word for chosen, from an old verb for choosing. The prophecy Amfortas was given uses a form of the same verb for the one he is to wait for."
+  },
+  "unverloren": {
+   "flag": "easy to get wrong",
+   "text": "unverloren is \"not lost\". The sense is that the knowledge will come to him if he is chosen. It is put as a double negative, and we keep that."
+  },
+  "ihn-er": {
+   "flag": "a choice",
+   "text": "Two masculine words are in play, der Weg (the path) and der Gral. We take ihn, \"walk it\", as the path and er, \"itself\", as the Grail. Our line names the Grail there, where the German has only er, so that English readers can follow."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen means to suppose, often wrongly: to fancy. Parsifal feels that he has come far although he has hardly walked."
+  },
+  "zum-raum": {
+   "flag": "disputed",
+   "text": "A famous and much interpreted line. The words are plain: here time turns into space. Time is the subject; it is not \"space becomes time\". What it means is left open by Wagner, and a reviewer should advise before we explain it. On stage the scenery moves while the two seem to walk."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. With rein, \"pure\", Gurnemanz is testing whether Parsifal is the one the prophecy speaks of, der reine Thor. It has nothing to do with Tor, a gate, or with the god."
+  },
+  "welch-auch": {
+   "flag": "a choice",
+   "text": "The sentence can be read in two ways: \"let me see what knowledge may be granted to you too\", or \"whatever knowledge may be granted to you\". We take the first, because lass' mich seh'n, \"let me see\", wants something to look for. Wissen, knowledge, answers the wissend of the prophecy. A German scholar should decide."
+  },
+  "liebesmahl": {
+   "flag": "loaded word",
+   "text": "Liebesmahl is literally a meal of love. It is a word for the shared meal of the early Christians, and it also points to the Last Supper. In zum letzten Liebesmahle the word \"last\" can be heard both ways: the Last Supper, and the last one the knights themselves may share."
+  },
+  "letzen": {
+   "flag": "wordplay",
+   "text": "letzen is an old word for refreshing or delighting someone. It is not letzten, \"last\", but Wagner puts the two side by side: zum letzten Male … letzen. English cannot keep the echo."
+  },
+  "gleich-ob": {
+   "flag": "a choice",
+   "text": "gleich ob can be \"just as if\" or, as in German today, \"no matter whether\". We take \"as though\": the knights prepare each day as if it were the last time. A German scholar should decide."
+  },
+  "labe": {
+   "flag": "loaded word",
+   "text": "Labung, like Labe in the later scene, is an old, poetic word for what refreshes and revives: food and drink, and comfort with them."
+  },
+  "empfahn": {
+   "flag": "old word",
+   "text": "empfah'n is an old form of empfangen, to receive, and is also used of receiving Communion."
+  },
+  "mein-blut": {
+   "flag": "easy to get wrong",
+   "text": "The blood changes owner in the middle of the sentence: sein Blut, his blood, was shed for the sinful worlds; mein Blut, my blood, is now to be shed for him. The German puts \"for the sinful worlds\" first, which makes this easy to miss."
+  },
+  "erloesungsheld": {
+   "flag": "loaded word",
+   "text": "Held is a hero. The choir calls Christ the hero of redemption and does not name him. The score prints the word divided, with an apostrophe: Erlösung's-hel-den."
+  },
+  "heard-from": {
+   "flag": "stage",
+   "text": "The two choirs are not seen. The score has the youths heard from half way up the dome and the boys from its very top, so with the knights on the ground the sound climbs in three steps."
+  },
+  "comma-varies": {
+   "flag": "print",
+   "text": "The vocal score does not print the same commas or the same form of Weines (Wein's) in every line of the choir. We keep each line as printed. The meaning is the same."
+  },
+  "leib": {
+   "flag": "loaded word",
+   "text": "Leib is the word for the body in the German Communion words, not the everyday Körper."
+  },
+  "er-leb": {
+   "flag": "easy to get wrong",
+   "text": "leb' is a wish, \"may it live\". er, \"it\", most naturally goes back to der Leib, the body, which is masculine; \"may he live in us\" can be heard too. The capital in Er, \"He\", is printed only in den Er zur Sühn' uns bot."
+  },
+  "glaube-lebt": {
+   "flag": "loaded word",
+   "text": "Der Glaube is both faith and belief."
+  },
+  "taube": {
+   "flag": "loaded word",
+   "text": "The dove is the sign of the Holy Spirit. At the very end of the work a white dove comes down and hovers over Parsifal's head. hold is an old word: gracious, lovely, well disposed."
+  },
+  "heiland": {
+   "flag": "a choice",
+   "text": "Heiland is the Saviour, literally the one who heals. The healing matters in this story."
+  },
+  "des-weines": {
+   "flag": "grammar",
+   "text": "geniesst here takes the old \"of\" form: des Weines, \"of the wine\". It is a command to several people, like nehmt. der für euch fliesst, \"which flows for you\", belongs to the wine, though it is sung first and could for a moment be taken for the messenger."
+  },
+  "amt": {
+   "flag": "loaded word",
+   "text": "Amt is an office or duty, and also a word for a sung Mass. Titurel is asking whether Amfortas is ready to carry out his holy office, uncovering the Grail."
+  },
+  "heut-noch": {
+   "flag": "a choice",
+   "text": "heut' noch is \"still today\". Titurel asks whether he may once more see the Grail, and he lives only by seeing it. We write \"again today\"; \"yet today\" would be as near."
+  },
+  "cut-off": {
+   "flag": "goes on",
+   "text": "The page ends in the middle of the sentence. The translation has to be made together with the first words of the next stretch, act1-p068."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "KUNDRY (sie zuckt hinter dem Gebüsch zusammen und bleibt von jetzt an unbemerkt). Zug der Ritter und Knappen mit der Sänfte.",
+   "english": "Kundry (she flinches behind the bushes, and from now on is not noticed). The procession of knights and squires with the litter."
+  },
+  {
+   "bar": 9,
+   "beat": 0,
+   "german": "GURNEMANZ hat PARSIFAL'S Arm sich sanft um den Nacken gelegt und dessen Leib mit seinem eigenen Arme umschlungen; so geleitet er ihn bei sehr allmählichem Schreiten.",
+   "english": "Gurnemanz has gently laid Parsifal's arm around his own neck and put his own arm around Parsifal's body; so he leads him, walking very gradually."
+  },
+  {
+   "bar": 34,
+   "beat": 0,
+   "german": "Allmählich, während GURNEMANZ und PARSIFAL zu schreiten scheinen, hat sich die Scene bereits immer merklicher verwandelt; es verschwindet so der Wald und in Felsenwänden öffnet sich ein Thorweg, welcher die Beiden jetzt einschliesst.",
+   "english": "Gradually, while Gurnemanz and Parsifal seem to walk, the scene has been changing more and more noticeably; the forest disappears, and in walls of rock a gateway opens, which now closes the two of them in."
+  },
+  {
+   "bar": 78,
+   "beat": 0,
+   "german": "Dieser Takt wird, als anwachsendes und dann abnehmendes Glockengeläute, nach der Notenvorschrift viermal - wenn nöthig auch öfter - wiederholt.",
+   "english": "(Footnote.) This bar is repeated four times as written, or more often if needed, as a pealing of bells that grows and then dies away."
+  },
+  {
+   "bar": 79,
+   "beat": 0,
+   "german": "Durch aufsteigende gemauerte Gänge führend, hat die Scene sich vollständig verwandelt: GURNEMANZ und PARSIFAL treten jetzt in den mächtigen Saal der Gralsburg ein.",
+   "english": "Leading through rising passages of masonry, the scene has changed completely: Gurnemanz and Parsifal now enter the mighty hall of the Grail castle."
+  },
+  {
+   "bar": 87,
+   "beat": 0,
+   "german": "SCENE: Säulenhalle mit Kuppelgewölbe den Speiseraum überdeckend. Auf beiden Seiten des Hintergrundes werden die Thüren geöffnet: von rechts schreiten die Ritter des Grales herein und reihen sich um die Speisetafeln.",
+   "english": "Scene: a pillared hall with a vaulted dome over the dining space. On both sides of the background the doors are opened: from the right the knights of the Grail walk in and take their places in rows around the dining tables."
+  },
+  {
+   "bar": 98,
+   "beat": 0,
+   "german": "Ein Zug von Knappen durchschreitet schnelleren Schrittes die Scene nach hinten zu.",
+   "english": "A procession of squires crosses the stage towards the back at a quicker step."
+  },
+  {
+   "bar": 106,
+   "beat": 0,
+   "german": "Ein zweiter Zug von Knappen durchschreitet den Saal.",
+   "english": "A second procession of squires crosses the hall."
+  },
+  {
+   "bar": 124,
+   "beat": 0,
+   "german": "Die versammelten Ritter stellen sich an den Speisetafeln auf.",
+   "english": "The assembled knights take up their places at the dining tables."
+  },
+  {
+   "bar": 128,
+   "beat": 2,
+   "german": "Hier wird von Knappen und dienenden Brüdern durch die entgegengesetzte Thüre AMFORTAS auf einer Sänfte hereingetragen: vor ihm schreiten die vier Knappen, welche den verhängten Schrein des Grales tragen. Dieser Zug begiebt sich nach der Mitte des Hintergrundes, wo ein erhöhetes Ruhebett aufgerichtet steht, auf welches AMFORTAS von der Sänfte herab niedergelassen wird; hiervor steht ein länglicher Steintisch, auf welchen die Knaben den verhängten Grals-Schrein hinstellen.",
+   "english": "Here Amfortas is carried in on a litter by squires and serving brothers through the opposite door: before him walk the four squires who carry the covered shrine of the Grail. This procession goes to the middle of the background, where a raised couch stands ready, onto which Amfortas is let down from the litter; in front of it stands a long stone table, on which the boys set down the covered Grail shrine."
+  },
+  {
+   "bar": 129,
+   "beat": 0,
+   "german": "JÜNGLINGE (Aus der mittleren Höhe vernehmbar.)",
+   "english": "Youths (heard from half way up)."
+  },
+  {
+   "bar": 151,
+   "beat": 0,
+   "german": "KNABEN (aus der äussersten Höhe der Kuppel).",
+   "english": "Boys (from the very top of the dome)."
+  },
+  {
+   "bar": 170,
+   "beat": 0,
+   "german": "Nachdem Alle ihre Stelle eingenommen und ein allgemeiner Stillstand eingetreten war vernimmt man vom tiefsten Hintergrunde her, aus der gewölbten Nische hinter dem Ruhebette des AMFORTAS, die Stimme des alten TITUREL, wie aus einem Grabe heraufdringend.",
+   "english": "After all have taken their places and everything has come to a standstill, the voice of the aged Titurel is heard from the farthest background, from the vaulted niche behind Amfortas's couch, as if rising from a grave."
+  },
+  {
+   "bar": 173,
+   "beat": 2,
+   "german": "Langes Schweigen.",
+   "english": "Long silence."
+  },
+  {
+   "bar": 178,
+   "beat": 0,
+   "german": "Langes Schweigen.",
+   "english": "Long silence."
+  }
+ ]
+}
