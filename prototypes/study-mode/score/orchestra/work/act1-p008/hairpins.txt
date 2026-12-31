@@ -20,3 +20,9 @@
 # violas (divided) have the same swell in bars 91 and 92
 # the divided basses swell under their half note in bar 97
 < vn1 vn2 va | 107:2.75
+< bcl vc | 126:1
+> bcl vc | 126:3
+> vn1 vn2 va | 127:1.5 128:1.5
+< vn1 vn2 va | 129:1.5 132:2.5
+< vc | 127:1 129:3 132:3
+< bcl | 129:1

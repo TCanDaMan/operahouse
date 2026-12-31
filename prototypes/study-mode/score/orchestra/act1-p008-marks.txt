@@ -90,6 +90,15 @@ slur vc | 105:3-107:1
 slur vn1 vn2 va | 107:2.75-107:3 108:2.75-110:1
 words vn1 vn2 va | 108:2.75 poco cresc. 109 dim. 113 pizz.
 words vc | 108 poco cresc.
+slur cl1 cl2 | 113-115:4.75 117:2-121:1
+slur bn1 bn2 | 117:2-121:1
+slur bcl | 126:3-127:6.5 128-129:5 130-130:5 131-131:5 132-132:5
+slur vn1 vn2 va | 126:1.5-126:3.5 127:1.5-127:3.5 128:1.5-128:5.5 129:1.5-129:5.5
+slur vc | 126-127:6.5 128-129:5 130-130:5 131-131:5 132-132:5
+words vn1 vn2 va vc cb | 123 pizz.
+words vn1 vn2 va vc | 126 Bogen
+words bcl vc | 130 cresc.
+words bcl | 132:3 cresc.
 
 words vc | 110 pizz.  113 pizz.
 slur bcl | 133-134 142-146 155:5.5-158 164:3-166:1 258-258 259-260:1 262-263:3 265-266:1
