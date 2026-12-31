@@ -50,39 +50,39 @@ const CLEF={
  c:(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M3 -24h4v48h-4zM10 -24h1.6v48h-1.6z"/><path d="M12 0C18 -3 17 -7 20 -7C31 -4 32 -25 20 -24C15 -23 14 -18 17 -16M12 0C18 3 17 7 20 7C31 4 32 25 20 24C15 23 14 18 17 16" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="17" cy="-17" r="2.6"/><circle cx="17" cy="17" r="2.6"/></g>`}
 const AC=['','♭','♮','♯','♭♭','𝄪'],base=v=>parseInt(v),flags=v=>({8:1,16:2,32:3})[base(v)]||0,dots=v=>v.split('.').length-1
 const keySig=(l,i)=>l.shift===null?0:B[i][2]+l.shift
-function clefFor(l,a,b){
- if(l.clef==='treble')return 'treble'
- const v=[];for(let i=a;i<=b;i++)(l.by[i+1]||[]).forEach(n=>v.push(n[4]));if(!v.length)return l.clef
- v.sort((x,y)=>x-y);const h=v[v.length>>1]-BOT[l.clef]
- return l.clef==='bass'?(h>15?'treble':h>10?'tenor':'bass'):h>11?'treble':'alto'
-}
-function barTicks(i,ls){
+const clefAt=(l,bar,beat)=>l.cl.findLast(c=>c[0]<bar||c[0]===bar&&c[1]<=beat+.002)?.[2]||l.clef
+LN.forEach(l=>{l.n.forEach(n=>n.h=n[4]-BOT[clefAt(l,n[0],n[1])]);l.cc=l.cl.filter(c=>c[0]>1);l.div=n=>n[7]&384;l.sl.forEach(v=>{const a=l.n[v[0]],b=l.n[v[1]];v.ns=l.n.slice(v[0],v[1]+1).filter(n=>!l.div(n)||l.div(n)===l.div(a)||l.div(n)===l.div(b));v.up=l.div(a)?l.div(a)===128:v.ns.some(n=>n.h>=4)})})
+function barTicks(i,ls,first){
  const m=new Map();for(const l of ls){for(const n of l.by[i+1]||[]){const k=n[1];m.set(k,Math.max(m.get(k)||0,n[5]?1:0))}if(l.by[i+1])for(const x of l.rb[i+1]||[])if(!m.has(x[1]))m.set(x[1],0)}
+ const cl=new Set();for(const l of ls)for(const c of l.cc)if(c[0]===i+1&&(c[1]||!first)){cl.add(c[1]);if(!m.has(c[1]))m.set(c[1],0)}
  if(!m.size)m.set(0,0)
  const t=[...m.keys()].sort((a,b)=>a-b),g=S().g;let x=g*2.2;const at=[]
- t.forEach((k,j)=>{if(m.get(k))x+=g*1.6;at.push([k,x]);const d=(t[j+1]??barLen(i))-k;x+=Math.max(g*2.35,g*(1.2+3.9*Math.sqrt(d)))})
+ t.forEach((k,j)=>{if(m.get(k))x+=g*1.6;if(cl.has(k))x+=g*(k?4.6:3);at.push([k,x]);const d=(t[j+1]??barLen(i))-k;x+=Math.max(g*2.35,g*(1.2+3.9*Math.sqrt(d)))})
  return{at,w:Math.max(x,g*9)}
 }
 const S=()=>innerWidth<=760?{g:5,k:.83}:{g:5.6,k:.93}
 function plan(W,ls){
  const {g}=S(),sys=[],head=i=>g*7+Math.max(...ls.map(l=>Math.abs(keySig(l,i))))*g*1.35+g
  let i=win[0];const many=ls.length>2?1:ls.length>1?2:3
- while(i<B.length&&sys.length<many){const h=head(i)+(i===0||timeNew(i)?g*4:0);let w=h,bars=[];while(i<B.length){const b=barTicks(i,ls),extra=bars.length&&timeNew(i)?g*4:0;if(bars.length&&w+b.w+extra>W-4)break;if(bars.length&&B[i][2]!==B[i-1][2])break;bars.push({i,...b,extra});w+=b.w+extra;i++}sys.push({bars,h,w})}
+ while(i<B.length&&sys.length<many){const h=head(i)+(i===0||timeNew(i)?g*4:0);let w=h,bars=[];while(i<B.length){const b=barTicks(i,ls,!bars.length),extra=bars.length&&timeNew(i)?g*4:0;if(bars.length&&w+b.w+extra>W-4)break;if(bars.length&&B[i][2]!==B[i-1][2])break;bars.push({i,...b,extra});w+=b.w+extra;i++}sys.push({bars,h,w})}
  win=[win[0],i-1];return sys
 }
 const timeNew=i=>i===0||B[i][0]!==B[i-1][0]
 function stave(l,s,y,W,xs){
- const {g,k}=S(),a=s.bars[0].i,z=s.bars.at(-1).i,cf=clefFor(l,a,z),bot=BOT[cf],Y=d=>y-(d-bot)*g,c=col(l.id)
+ const {g,k}=S(),a=s.bars[0].i,z=s.bars.at(-1).i,cf=clefAt(l,a+1,0),Y=n=>y-n.h*g,c=col(l.id)
  let o='',u='';const line=(d,w=1,extra='')=>`<path d="${d}" fill="none" stroke="currentColor" stroke-width="${w}" ${extra}/>`
  for(let i=0;i<5;i++)o+=`<path d="M0 ${y-i*2*g}H${W}" stroke="#7d8b83"/>`
  o+=cf==='treble'?CLEF.treble(0,y,k):cf==='bass'?CLEF.bass(0,y,k):CLEF.c(2,y-(cf==='alto'?4:6)*g,k)
  const f=keySig(l,a),fl=[4,7,3,6,2,5,1],sh=[8,5,9,6,3,7,4]
  for(let i=0;i<Math.abs(f);i++){let h=(f<0?fl[i]:sh[i])+KS[cf];if(h>9)h-=7;o+=`<text x="${g*6.4+i*g*1.35}" y="${y-h*g+g*.8}" font-size="${g*3.5}">${f<0?'♭':'♯'}</text>`}
- const pts=[];let trip=0
+ const ferm=[],pts=[],nb={},box=[],over=(p,q)=>box.filter(v=>v[0]<q&&v[1]>p),topAt=(p,q)=>Math.min(y-8*g,...over(p,q).map(v=>v[2]));let trip=0
+ box.push([0,g*6,y-(cf==='treble'?11:9)*g,y])
  s.bars.forEach((b,bi)=>{
   const x0=xs[bi],xAt=t=>{let p=b.at.find(v=>Math.abs(v[0]-t)<.002);return x0+(p?p[1]*b.sc:0)},num=b.i+1,ns=l.by[num]||[]
   if(timeNew(b.i))[B[b.i][0],B[b.i][1]].forEach((v,j)=>o+=`<text class="meter" x="${x0-g*1.2}" y="${y-(j?0:4)*g-g*.15}" text-anchor="middle" style="font-size:${g*4.4}px">${v}</text>`)
   o+=`<path d="M${x0+b.w*b.sc} ${y}V${y-8*g}" stroke="#7d8b83"/>`
+  for(const v of l.cc)if(v[0]===num&&(v[1]||bi)){const x=xAt(v[1])-g*((ns.some(n=>Math.abs(n[1]-v[1])<.002&&n[5])?3.4:1.4)+4.2),q=k*.78;o+=v[2]==='treble'?CLEF.treble(x,y,q):v[2]==='bass'?CLEF.bass(x,y-g,q):CLEF.c(x,y-(v[2]==='alto'?4:6)*g,q)}
+  for(const v of l.fm)if(v[0]===num)ferm.push(ns.length?xAt(v[1]):x0+b.w*b.sc/2)
   if(!ns.length){o+=`<rect x="${x0+b.w*b.sc/2-g*1.2}" y="${y-6*g}" width="${g*2.4}" height="${g}"/>`;return}
   const div=ns.some(n=>n[7]&384)
   if(!div)for(const r of l.rb[num]||[]){const x=xAt(r[1]),v=base(r[2])
@@ -95,11 +95,11 @@ function stave(l,s,y,W,xs){
    // beams: neighbours inside one beat
    const groups=[];let cur=null;for(const n of vs){const u=n[7]&64?2/3:1,bt=Math.floor(n[1]/u+1e-3),ok=flags(n[6])&&cur&&cur.bt===bt&&cur.ns.at(-1)!==n&&Math.abs(cur.ns.at(-1)[1]+cur.ns.at(-1)[2]-n[1])<.01;if(ok)cur.ns.push(n);else{cur={bt,ns:[n]};groups.push(cur)}if(!flags(n[6]))cur=null}
    for(const G of groups){
-    const q=G.ns,mean=q.reduce((a,n)=>a+n[4]-bot,0)/q.length,dn=voice===256?true:voice===128?false:mean>=4,s1=dn?1:-1,ys=q.map(n=>Y(n[4])),hx=g*1.08
+    const q=G.ns,mean=q.reduce((a,n)=>a+n.h,0)/q.length,dn=voice===256?true:voice===128?false:mean>=4,s1=dn?1:-1,ys=q.map(Y),hx=g*1.08
     let tip=dn?Math.max(...ys)+g*6:Math.min(...ys)-g*6;if(q.length===1){tip=ys[0]+s1*g*6.6;if(dn&&tip<y-4*g)tip=y-4*g;if(!dn&&tip>y-4*g)tip=y-4*g}
     const beam=q.length>1
     q.forEach((n,j)=>{
-     const x=xAt(n[1]),cy=ys[j],h=n[4]-bot,sx=x-s1*hx,v=base(n[6]);let e=''
+     const x=xAt(n[1]),cy=ys[j],h=n.h,sx=x-s1*hx,v=base(n[6]);let e=''
      for(let d=-2;d>=h;d-=2)e+=line(`M${x-g*1.9} ${y-d*g}H${x+g*1.9}`);for(let d=10;d<=h;d+=2)e+=line(`M${x-g*1.9} ${y-d*g}H${x+g*1.9}`)
      e+=`<ellipse cx="${x}" cy="${cy}" rx="${g*1.15}" ry="${g*.8}" transform="rotate(-20 ${x} ${cy})" ${v<=2?'fill="#fffdf6" stroke="currentColor" stroke-width="2"':''}/>`
      if(n[5])e+=`<text x="${x-g*(n[5]===4?5:3.2)}" y="${cy+g*.95}" font-size="${g*3.5}">${AC[n[5]]}</text>`
@@ -112,19 +112,50 @@ function stave(l,s,y,W,xs){
      if(n[7]&16&&!(n[7]&2))e+=`<text class="dyn" x="${x-g}" y="${Math.min(y-8*g,cy)-g*2.4}" style="font-size:${g*2.8}px">tr</text>`
      if(n[7]&4)e+=line(`M${x-g*.8} ${Math.min(y-8*g,cy-g,dn?1e9:tip)-g*.9}l${g*.8} ${-g*1.5}l${g*.8} ${g*1.5}`,1.6)
      if(n[7]&32)e+=`<text class="dyn" x="${x-g}" y="${Math.min(y-8*g,cy)-g*2}" style="font-size:${g*2.4}px">pizz.</text>`
-     if(n[7]&1){const nx=l.n.slice(n.i+1,n.i+9).find(m=>m[7]&2&&m[3]===n[3]);const same=nx&&nx[0]===num?xAt(nx[1]):nx&&nx[0]<=z+1?(()=>{const q=s.bars.findIndex(v=>v.i===nx[0]-1),p=s.bars[q]?.at.find(v=>Math.abs(v[0]-nx[1])<.002);return p?xs[q]+p[1]*s.bars[q].sc:W})():W-3,w=-s1*g*1.5;e+=line(`M${x+g*.6} ${cy+w}Q${(x+same)/2} ${cy+w*2.1} ${same-g*.6} ${cy+w}`,1.4)}
+     if(n[7]&1){const nx=l.n.slice(n.i+1,n.i+80).find(m=>m[7]&2&&m[3]===n[3]&&Math.abs(m.at-n.at-n[2])<.02);const same=nx&&nx[0]===num?xAt(nx[1]):nx&&nx[0]<=z+1?(()=>{const q=s.bars.findIndex(v=>v.i===nx[0]-1),p=s.bars[q]?.at.find(v=>Math.abs(v[0]-nx[1])<.002);return p?xs[q]+p[1]*s.bars[q].sc:W})():W-3,w=-s1*g*1.5;e+=line(`M${x+g*.6} ${cy+w}Q${(x+same)/2} ${cy+w*2.1} ${same-g*.6} ${cy+w}`,1.4)}
      o+=`<g fill="currentColor" stroke-width="0" data-f="${l.id}:${n.i}">${e}</g>`;if(voice!==256)pts.push([x,cy,n.at,n[2]])
+     const te=v>1?tip:cy,mark=n[7]&36||n[7]&16&&!(n[7]&2),t0=Math.min(cy-g,te)
+     nb[n.i]={x,cy,up:Math.min(cy-g*1.5,te-g*.7),dn:Math.max(cy+g*1.5,te+g*.7)};box.push([x-g*2,x+g*2,mark?Math.min(y-8*g,t0)-g*4.6:t0,Math.max(cy+g,te)])
     })
     if(beam&&/t/.test(q[0][6])&&trip++<2){const a=xAt(q[0][1]),b=xAt(q[Math.min(2,q.length-1)][1]);o+=`<text class="dyn" x="${(a+b)/2-s1*hx}" y="${tip+s1*g*2+(dn?g:0)}" text-anchor="middle" style="font-size:${g*2.3}px">3</text>`}
    }}
  })
+ // slurs: raised until they clear the notes they cover
+ const A1=a+1,Z1=z+1
+ for(const v of l.sl){
+  const f=l.n[v[0]],e=l.n[v[1]];if(f[0]>Z1||e[0]<A1)continue
+  const ns=v.ns.map(n=>nb[n.i]).filter(Boolean);if(!ns.length)continue
+  const s1=v.up?-1:1,edge=q=>v.up?q.up:q.dn,p=nb[v[0]],q=nb[v[1]],x1=p?p.x:xs[0]-g,x2=q?q.x:W-3;if(x2-x1<g)continue
+  const y1=p?edge(p):edge(ns[0]),y2=q?edge(q):edge(ns.at(-1)),sh=Math.min(.22,g*6/(x2-x1)),bx=x1+(x2-x1)*sh,cx=x2-(x2-x1)*sh,pt=(t,A,B,C,D)=>(1-t)**3*A+3*t*(1-t)**2*B+3*t*t*(1-t)*C+t**3*D
+  let hgt=Math.min(g*4,g+(x2-x1)*.09);for(let i=0;i<16;i++){if(ns.every(m=>{if(m.x<=x1+g||m.x>=x2-g)return true;const t=(m.x-x1)/(x2-x1),yy=pt(t,y1,y1+s1*hgt,y2+s1*hgt,y2);return v.up?yy<=m.up+g*.3:yy>=m.dn-g*.3}))break;hgt+=g*.7}
+  const c1=y1+s1*hgt,c2=y2+s1*hgt;o+=`<path d="M${x1} ${y1}C${bx} ${c1} ${cx} ${c2} ${x2} ${y2}C${cx} ${c2+s1*g*.5} ${bx} ${c1+s1*g*.5} ${x1} ${y1}Z" fill="currentColor" stroke="currentColor" stroke-width=".7"/>`
+  for(let i=0;i<8;i++){const t=(i+.5)/8,yy=pt(t,y1,c1,c2,y2)+s1*g*.4;box.push([x1+(x2-x1)*i/8,x1+(x2-x1)*(i+1)/8,Math.min(yy,y),Math.max(yy,y)])}
+ }
+ for(const x of ferm){const q=topAt(x-g*2,x+g*2)-g*1.2;o+=line(`M${x-g*1.9} ${q}A${g*1.9} ${g*1.9} 0 0 1 ${x+g*1.9} ${q}`,1.7)+`<circle cx="${x}" cy="${q-g*.4}" r="${g*.4}"/>`;box.push([x-g*2,x+g*2,q-g*2.2,y])}
+ for(const v of l.w)if(v[0]>=A1&&v[0]<=Z1){const w=v[2].length*g*1.25,x=Math.min(W-w,xOf(s,xs,B[v[0]-1][4]+v[1])-g),q=topAt(x,x+w)-g*1.1;o+=`<text class="dyn" x="${x}" y="${q}" style="font-size:${g*2.5}px">${v[2]}</text>`;box.push([x,x+w,q-g*2.4,y])}
  // dynamics and hairpins, under the lowest note of the system
- const low=Math.max(y+g*3,...pts.map(p=>p[1]+g*3))+g*2,X=t=>xOf(s,xs,t),t1=B[z][4]+barLen(z),ds=l.d.map(d=>[B[d[0]-1][4]+d[1],d[2]])
+ const low=Math.max(y+g*3,...box.map(v=>v[3]+g))+g*2,X=t=>xOf(s,xs,t),t1=B[z][4]+barLen(z),ds=l.d.map(d=>[B[d[0]-1][4]+d[1],d[2]])
  ds.forEach(([t,m],i)=>{const hair=m==='<'||m==='>',end=hair?Math.min(t1,ds[i+1]?.[0]??t+4,t+8):t;if(end<B[a][4]||t>=t1)return
   if(!hair){if(t>=B[a][4])o+=`<text class="dyn" x="${X(t)-g}" y="${low+g*.9}" style="font-size:${g*3}px">${m}</text>`;return}
   const x=X(Math.max(t,B[a][4]))+(ds[i-1]&&Math.abs(ds[i-1][0]-t)<.3?g*3.4:0),x2=X(end)-g*1.4;if(x2>x+4)o+=line(m==='<'?`M${x2} ${low-g*.7}L${x} ${low}L${x2} ${low+g*.7}`:`M${x} ${low-g*.7}L${x2} ${low}L${x} ${low+g*.7}`,1)})
  if(look===1){let d='',run=0;pts.forEach((p,i)=>{const q=pts[i-1];if(q&&p[2]-q[2]-q[3]<.02){const m=(q[0]+p[0])/2;d+=`C${m} ${q[1]} ${m} ${p[1]} ${p[0]} ${p[1]}`}else d+=`${q?`H${q[0]+3}`:''}M${p[0]} ${p[1]}h.1`});u=`<path d="${d}" fill="none" stroke="${c}" stroke-width="${g*3.4}" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>`}
- return u+o+`<text class="who" x="2" y="${y-8*g-g*3.4}" fill="${c}">${l.name}</text>`
+ const wy=topAt(0,l.name.length*9+6)-g*2
+ return{svg:u+o+`<text class="who" x="2" y="${wy}" fill="${c}">${l.name}</text>`,top:Math.min(wy-13,...box.map(v=>v[2])),bot:low+g*1.4}
+}
+// how the pulse carries over: old notes = new notes
+function tempoMark(bar,x,y,W){
+ const t=SCORE.tempo.find(v=>v[0]===bar);if(!t)return ''
+ x=Math.max(0,Math.min(x,W-t[1].length*7.6-(t[2]?90:0)))
+ let o=t[1]?`<text class="tempo" x="${x}" y="${y}">${t[1]}</text>`:'';x+=t[1].length*7.6+(t[1]?8:0)
+ t[2]?.forEach((c,i)=>{if(i){o+=`<text class="tempo" x="${x}" y="${y}">=</text>`;x+=14}
+  for(let k=0;k<(parseInt(c)||1);k++){o+=`<g transform="translate(${x+4} ${y-3})"><ellipse rx="3.8" ry="2.7" transform="rotate(-20)" ${c.includes('h')?'fill="none" stroke="currentColor" stroke-width="1.5"':''}/><path d="M3.4 0V-12" stroke="currentColor" stroke-width="1.2"/>${c.includes('.')?'<circle cx="7.5" cy="0" r="1.3"/>':''}</g>`;x+=11}x+=c.includes('.')?6:2})
+ return o
+}
+const SAYS={'Sehr langsam':'very slow','Wie vorher':'as before','Etwas zurückhaltend':'holding back a little','Sehr gehalten':'very sustained','Etwas gedehnt':'stretched a little','ten.':'held for its full length','ausdrucksvoll':'with expression','sehr gehalten':'very sustained','sehr ausdrucksvoll':'with great expression','sehr getragen':'solemn and very sustained','get.':'the section divides','Dämpfer weg':'mutes off','mit Dämpfer':'with mutes','sehr zart':'very tender','weich':'soft and gentle'}
+function wordsHere(){
+ const el=$('fwords');if(!el)return
+ const inn=b=>b>win[0]&&b<=win[1]+1,w=[...new Set([...SCORE.tempo.filter(t=>t[1]&&inn(t[0])).map(t=>t[1]),...lines().flatMap(id=>byId[id].w.filter(v=>inn(v[0])).map(v=>v[2]))])]
+ el.hidden=look===2||!w.length;el.innerHTML=w.map(t=>`<i lang="de">${t}</i> ${SAYS[t]||''}`).join('; ')
 }
 function xOf(s,xs,t){
  let q=s.bars.findLastIndex(b=>B[b.i][4]<=t+1e-6);if(q<0)q=0
@@ -133,17 +164,18 @@ function xOf(s,xs,t){
 }
 function draw(){
  const el=$('fstaff');if(!el)return
+ drawIt(el);wordsHere()
+}
+function drawIt(el){
  const box=el.parentElement,ls=lines().map(id=>byId[id]);let W=box.clientWidth
  if(look===2)return roll(el,W,ls)
  const {g}=S(),sys=plan(W,ls);W=Math.max(W,...sys.map(s=>s.w));layout={kind:'staff',rows:[]}
  let y=0,o=''
  for(const s of sys){
   const free=W-s.w,sum=s.bars.reduce((a,b)=>a+b.w,0),stretch=Math.min(1+free/sum,1.9);let x=s.h;const xs=s.bars.map(b=>{x+=b.extra;const v=x;b.sc=stretch;x+=b.w*stretch;return v})
-  const SW=Math.max(x,s.h),top=y;y+=g*2.4
-  ls.forEach(l=>{
-   const ns=s.bars.flatMap(b=>l.by[b.i+1]||[]),bot=BOT[clefFor(l,s.bars[0].i,s.bars.at(-1).i)],hi=Math.max(10,...ns.map(n=>n[4]-bot+(n[4]-bot<4?6:1))),lo=Math.min(-2,...ns.map(n=>n[4]-bot-(n[4]-bot>=4?6:0)))
-   y+=(hi+4.5)*g;o+=stave(l,s,y,SW,xs);y+=(-lo+6.5)*g})
-  s.bars.forEach((b,j)=>o+=`<text class="num" x="${xs[j]+(timeNew(b.i)?g*2:2)}" y="${top+12}">${b.i+1}</text>`)
+  const SW=Math.max(x,s.h),top=y+=s.bars.some(b=>SCORE.tempo.some(t=>t[0]===b.i+1))?18:0;y+=g*2.4
+  y+=g*1.2;ls.forEach(l=>{const v=stave(l,s,0,SW,xs);y-=v.top;o+=`<g transform="translate(0 ${y})">${v.svg}</g>`;y+=v.bot+g})
+  s.bars.forEach((b,j)=>o+=`<text class="num" x="${xs[j]+(timeNew(b.i)?g*2:2)}" y="${top+12}">${b.i+1}</text>`+tempoMark(b.i+1,xs[j]+(timeNew(b.i)?g*2:2),top-6,SW))
   layout.rows.push({s,xs,top,bottom:y,t0:B[s.bars[0].i][4],t1:B[s.bars.at(-1).i][4]+barLen(s.bars.at(-1).i)});y+=8
  }
  el.setAttribute('viewBox',`0 0 ${W} ${y}`);el.style.width=W+'px';el.style.height=y+'px';el.innerHTML=o+'<path id="fnow" stroke="#be3b21" stroke-width="2"/>'
@@ -242,7 +274,7 @@ function page(b){win=[Math.max(0,b),0];draw()}
 let lastBar=-1
 function sweepF(){
  const l=$('fnow');if(!l||!layout)return
- let x,y1,y2;if(layout.kind==='roll'){x=(pos-layout.a)/(layout.b-layout.a)*layout.W;y1=0;y2=layout.H}else{const w=layout.rows.find(v=>pos>=v.t0-1e-6&&pos<v.t1);if(w){x=xOf(w.s,w.xs,pos);y1=w.top+16;y2=w.bottom-4;const box=$('fstaff').parentElement;if(on&&box.scrollWidth>box.clientWidth+2)box.scrollLeft=x-box.clientWidth*.4}}
+ let x,y1,y2;if(layout.kind==='roll'){x=(pos-layout.a)/(layout.b-layout.a)*layout.W;y1=0;y2=layout.H}else{const w=layout.rows.find(v=>pos>=v.t0-1e-6&&pos<v.t1);if(w){x=xOf(w.s,w.xs,pos);y1=w.top+12;y2=w.bottom-4;const box=$('fstaff').parentElement;if(on&&box.scrollWidth>box.clientWidth+2)box.scrollLeft=x-box.clientWidth*.4}}
  l.setAttribute('d',x===undefined?'':`M${x} ${y1}V${y2}`)
  const m=document.querySelector('.fmap i');if(m)m.style.left=pos/T*100+'%'
  const now=[];for(const s of SEC){let loud=0;for(const id of s.lines){const n=byId[id].s.findLast(n=>n.at<=pos+1e-3);if(n&&n.at+n[8]>pos+1e-3){loud=Math.max(loud,.35+n[9]*.75);now.push(id+':'+n.i)}}const b=document.querySelector(`[data-do="fsec:${s.id}"]`);if(b)b.style.setProperty('--on',Math.min(1,loud))}
@@ -259,7 +291,7 @@ function html(){
  return `<div class="full"><div class="between fhead"><button class="crumb" data-do="home">${icon('back')} Parsifal</button><div class="looks">${tabs(['Notes','Both','Ribbons'],look,'look','How to see the music')}</div></div>
  ${map()}
  <div class="between fwho"><h2>${title()}</h2>${parts()}</div>
- <div class="fbox"><svg id="fstaff" role="img" aria-label="${title()}, their own written part"></svg></div>
+ <div class="fbox"><svg id="fstaff" role="img" aria-label="${title()}, their own written part"></svg></div><p class="fwords" id="fwords" hidden></p>
  <div class="ftrans"><span id="fbar"></span>${ib('rewind','fpage:-1','Earlier')}<button id="fplay" class="circle hot" data-do="fplay"></button>${ib('forward','fpage:1','Later')}<button class="fslow" data-do="fslow" aria-pressed="${slow}">Slower</button></div>
  <div class="fmix">${tabs(['Everyone','Just mine','Without mine'],mix,'fmix','Who to hear')}<button class="pill line" data-do="fpiano" aria-pressed="${piano}">On piano</button><button class="pill line" data-do="fnext">Next entrance</button></div>
  <div class="pit" role="group" aria-label="The orchestra. Choose whose part to see.">${ROWS.map(([a,b])=>`<div>${SEC.slice(a,b).map(s=>`<button data-do="fsec:${s.id}" aria-pressed="${sel.has(s.id)}" style="--c:${COL[s.f]}"><i>${'<b></b>'.repeat(s.lines.length)}</i>${s.name}</button>`).join('')}</div>`).join('')}</div>

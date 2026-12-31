@@ -1,7 +1,7 @@
 """The folder to publish: python3 prototypes/design/merged/build_site.py OUT_DIR
 Page files from here; note data, sound module and samples from the Study thread's commit below."""
 import io, pathlib, shutil, subprocess, sys, tarfile, tempfile
-STUDY = '00bf09c'
+STUDY = '2d60c39'
 here = pathlib.Path(__file__).resolve().parent; out = pathlib.Path(sys.argv[1]).resolve()
 shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
 for n in ('index.html', 'score-data.js', 'full.js'): shutil.copy(here / n, out)
