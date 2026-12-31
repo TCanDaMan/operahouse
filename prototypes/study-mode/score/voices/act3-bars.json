@@ -1,0 +1,57 @@
+{
+ "about": "Act-long bar number = bar in the stretch + add.",
+ "total": 1143,
+ "gaps": [],
+ "stretches": [
+  {
+   "name": "act3-p202",
+   "page": 202,
+   "add": 0,
+   "bars": 239,
+   "act": [
+    1,
+    239
+   ]
+  },
+  {
+   "name": "act3-p213",
+   "page": 213,
+   "add": 239,
+   "bars": 321,
+   "act": [
+    240,
+    560
+   ]
+  },
+  {
+   "name": "act3-p229",
+   "page": 229,
+   "add": 560,
+   "bars": 270,
+   "act": [
+    561,
+    830
+   ]
+  },
+  {
+   "name": "act3-p240",
+   "page": 240,
+   "add": 830,
+   "bars": 191,
+   "act": [
+    831,
+    1021
+   ]
+  },
+  {
+   "name": "act3-p251",
+   "page": 251,
+   "add": 1021,
+   "bars": 122,
+   "act": [
+    1022,
+    1143
+   ]
+  }
+ ]
+}

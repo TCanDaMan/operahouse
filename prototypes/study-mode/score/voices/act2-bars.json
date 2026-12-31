@@ -1,0 +1,69 @@
+{
+ "about": "Act-long bar number = bar in the stretch + add.",
+ "total": 1400,
+ "gaps": [
+  "pages 133-146 missing before act2-p147"
+ ],
+ "stretches": [
+  {
+   "name": "act2-p094",
+   "page": 94,
+   "add": 0,
+   "bars": 426,
+   "act": [
+    1,
+    426
+   ]
+  },
+  {
+   "name": "act2-p117",
+   "page": 117,
+   "add": 426,
+   "bars": 95,
+   "act": [
+    427,
+    521
+   ]
+  },
+  {
+   "name": "act2-p147",
+   "page": 147,
+   "add": 521,
+   "bars": 125,
+   "act": [
+    522,
+    646
+   ]
+  },
+  {
+   "name": "act2-p163",
+   "page": 163,
+   "add": 646,
+   "bars": 230,
+   "act": [
+    647,
+    876
+   ]
+  },
+  {
+   "name": "act2-p175",
+   "page": 175,
+   "add": 876,
+   "bars": 265,
+   "act": [
+    877,
+    1141
+   ]
+  },
+  {
+   "name": "act2-p189",
+   "page": 189,
+   "add": 1141,
+   "bars": 259,
+   "act": [
+    1142,
+    1400
+   ]
+  }
+ ]
+}
