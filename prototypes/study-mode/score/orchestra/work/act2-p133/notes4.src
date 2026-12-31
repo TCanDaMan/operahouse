@@ -1,0 +1,45 @@
+fl12@82 | !p ab5/2.~ | ab5/2. | g5/2. | f5/2~ f5/8 r8
+ob1@82 | !p ab5/2.~ | K(ab5 ab5 bb5) | K(g5 g5 ab5) | f5/2~ f5/8 r8
+ob2@82 | !pp d=5/2.~ | d=5/2.~ | d=5/2.~ | d=5/2~ d5/8 r8
+ob3@82 | !pp ab4/2.~ | ab4/2.~ | ab4/2.~ | ab4/2~ ab4/8 r8
+eh@85 | !p eb5/2.~ | eb5/2.~ | eb5/2.~ | eb5/2.~ | eb5/2.~ | eb5/4 d5/2~ | !pp d5/2.
+cl1 in B@82 | !p bb5/2.~ | bb5/2.~ | bb5/2.~ | bb5/8 r8 r4 r4
+cl2 in B@82 | !p e=5/2.~ | e=5/2.~ | e=5/2.~ | e=5/2~ e5/8 r8
+cl3 in B@82 | !p bb4/2.~ | bb4/2.~ | bb4/2.~ | bb4/2.~ | bb4/2.~ | !pp bb4/2.~ | bb4/2.~ | bb4/2.~ | bb4/4 a4/2~ | a4/2~ a4/8 r8
+bcl in B@82 | !p c3/2.~ | c3/2.~ | c3/2.~ | c3/2. | !pp c#3/2.~ | c#3/2. | f#2/2.~ | f#2/2. | !pp f=2/2.~ | f2/8 r8 r4 r4
+hn1 in F@82 | !p c5/2.~ | c5/2.~ | c5/2.~ | c5/2.~ | c5/2.~ | c5/2. | a4/2. | Q(bb4 b=4 c5) | eb5/4 d5/2~ | d5/8 r8 r4 r4
+hn2 in F@82 | !p f4/2.~ | f4/2.~ | f4/2.~ | f4/2~ f4/8 r8
+hn3 in Es@82 | !p f5/2.~ | f5/2.~ | f5/2.~ | f5/2~ f5/8 r8
+hn4 in Es@82 | !p g3/2.~ | g3/2.~ | g3/2.~ | g3/2~ g3/8 r8
+hn3 in Es@90 | !pp c4/2.~ | c4/2.
+hn4 in Es@90 | !pp c3/2.~ | c3/2.
+bn1@82 | !p d=4/2.~ | d=4/2.~ | d=4/2.~ | d=4/2. | !pp d=4/2.~ | d=4/2. | !pp b=3/2.~ | b=3/2. | !pp db4/2.~ | db4/2. | !pp c4/2~ c4/8 r8
+bn2@82 | !p f3/2.~ | f3/2.~ | f3/2.~ | f3/2. | !pp ab3/2.~ | ab3/2. | !pp g#3/2.~ | g#3/2. | !pp bb3/2.~ | bb3/2. | !pp ab3/2~ ab3/8 r8
+bn1@96 | !pp c4/2~ c4/8 r8
+bn2@96 | !pp ab3/2~ ab3/8 r8
+bn3@82 | !p bb2/2.~ | bb2/2.~ | bb2/2.~ | bb2/2. | !pp b=2/2.~ | b=2/2. | !pp e=2/2.~ | e=2/2. | !pp eb2/2.~ | eb2/2~ eb2/8 r8
+tb1@82 | !pp d=4/2.~ | d=4/2.~ | d=4/2.~ | d=4/4~ d4/8 r8 r4
+tb2@82 | !pp ab3/2.~ | ab3/2.~ | ab3/2.~ | ab3/4~ ab3/8 r8 r4
+tb3@82 | !pp bb2/2.~ | bb2/2.~ | bb2/2.~ | bb2/4~ bb2/8 r8 r4
+tu@82 | !pp bb1/2.~ | bb1/2.~ | bb1/2.~ | bb1/4~ bb1/8 r8 r4
+tb1@90 | !pp db4/2.~ | db4/8 r8 r4 r4
+tb2@90 | !pp bb3/2.~ | bb3/8 r8 r4 r4
+tb3@90 | !pp eb3/2.~ | eb3/8 r8 r4 r4
+tu@90 | !pp eb2/2.~ | eb2/8 r8 r4 r4
+timp@82 | !pp f2/2.:tr | f2/2.:tr | f2/2.:tr | f2/2.:tr
+hp@82 | !p S(bb2 d=3 f3 ab3 d=4 f4 ab4 d=5 f5 ab5 d=6 f6) | ab6/8 r8 r4 r4
+hp.a@94 | r4 r16 !p c5/16 Y(eb5 ab5 c6) bb5/8 r8 | r4 r16 db5/16 Y(f5 bb5 f6) eb6/8 r8
+hp.b@94 | r4 !p <eb4,c4>/8 r8 <f4,db4>/8 r8 | r4 <bb4,g4>/8 r8 <g5,bb4>/8 r8
+vn1, vn2@82 | !p ab5/2.~ | K(ab5 ab5 bb5) | !mf K(g5 g5 ab5) | K(f5 fb5 eb5) | !pp K(f=5 e=5 f5) | K(eb5 d=5 c#5) | K(f5 e=5 f5) | K(d#5 d=5 c#5) | !pp K(f5 eb5 f5)
+va.a@82 | !p f4%ab4*12 | f4%ab4*12 | f4%ab4*12 | f4%ab4*12 | !pp f4%ab4*12 | f4%ab4*12 | b=3%d=4*12 | b=3%d#4*4 b3%e=4*4 b3%f4*4 | !pp ab4/4 g4/2~ | g4/2~ g4/8 r8 | r4 !pp Q(eb4 ab3) | Q(cb4 c=4 db4) | c4/2 eb4/4 | Q(f4 g4 db4) | r4 !pp Q(eb4 c4) | cb4/2 c=4/4
+va.b@82 | !p d=4%f4*12 | d=4%f4*12 | d=4%f4*12 | d=4%bb3*12 | !pp d=4%f4*12 | d=4%f4*12 | g#3%b=3*12 | g#3%b=3*12 | !pp bb3%db4*12 | bb3%db4*12 | r4 !pp Q(c4 ab3) | Q(cb4 c=4 db4) | c4/2 eb4/4 | Q(f4 g4 db4) | r4 !pp Q(ab3 c4) | cb4/2 c=4/4
+vc@82 | !p <bb3,f3>%<d=4,bb3>*12 | <bb3,f3>%<d=4,bb3>*12 | <bb3,f3>%<d=4,bb3>*12 | <bb3,f3>%<d=4,bb3>*12 | !pp <ab3,f3>/2.:tr | <ab3,f3>/2.:tr | !pp <b=3,g#3>%<g#3,e=3>*12 | <b=3,g#3>%<g#3,e=3>*12 | !pp <db4,bb3>%<bb3,g=3>*12 | <db4,bb3>/8 r8 r4 r4 | !p ab3/2.~ | ab3/2.~ | ab3/2.~ | ab3/2. | ab3/2.~ | ab3/2.
+cb@82 | !p bb2/2.~ | bb2/2.~ | bb2/2.~ | bb2/2. | !pp b=2/2.~ | b=2/4 r4 r4 | !pp <e=3,e=2>/2.~ | <e=3,e=2>/4 r4 r4 | !pp eb3/4 r4 r4 | - | !pp ab3/8 r8 r4 r4 | - | - | - | ab3/8 r8 r4 r4
+fl2@92 | !pp eb5/2~ eb5/8 r8 | - | - | - | !pp eb5/2~ eb5/8 r8
+ob2@92 | !pp ab4/2~ ab4/8 r8 | - | - | - | !pp ab4/2~ ab4/8 r8
+cl2 in B@92 | !pp f4/2~ f4/8 r8 | - | - | - | !pp f4/2~ f4/8 r8
+fl1@94 | r4 !p Q(ab5 bb5) | r4 Q(bb5 eb6)
+ob1@94 | r4 !p Q(eb5 f5) | r4 Q(f5 g5)
+cl1 in B@94 | r4 !p Q(d5 eb5) | r4 Q(eb5 c5)
+vn1@91 | K(d=5 db5 c5) | !pp K(eb5 eb5 f5) | d=5/2~ d5/8 Y(d5 eb5 f5) | eb5/2.~ | eb5/4 r4 r4 | !pp K(eb5 eb5 f5) | d=5/2~ d5/8 Y(d5 eb5 f5)
+vn2@91 | d=5/4~ d5/8 r8 r4 | r4 !pp Q(ab4 <c5,eb4>) | Q(f4 gb4 g=4) | ab4/2 eb4/4 | Q(f4 g4 db4) | r4 !pp Q(c5 eb4) | Q(fb4 f=4 gb4)
