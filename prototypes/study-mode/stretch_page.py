@@ -56,7 +56,7 @@ def page(pc,fn,out):
     body+=''.join(f'<div class=m>{s}</div>' for l in L for s in l); used=[]; w=''
     for s in T['statements']:
         ws=''.join(f'<span><b>{e(a)}</b><i>{e(b)}</i></span>' for a,b in s['words'])
-        for k in s['notes']: k in used or used.append(k)
+        for k in s.get('notes',[]): k in used or used.append(k)
         w+=f'<div class=st><p class=w>{e(s["singers"])}</p><p class=g>{e(s["german"])}</p><p class=e>{e(s["english"])}</p><div class=ws>{ws}</div></div>'
     body+=f'<article><h1>The words</h1><p class=w>German as sung. The English is a guide to the meaning, not a singing version, and a draft until an expert has read it.</p>{w}'
     def tx(k): x=T['notes'][k]; return (x.get('flag','').capitalize(),x['text']) if isinstance(x,dict) else (k.replace('-',' ').capitalize(),x)

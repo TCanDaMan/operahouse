@@ -56,5 +56,5 @@ def sound(pc,out):
     if len(jobs): v/=np.sqrt((v[:N][on]**2).mean())
     keep=int((pc.at(pc.end)+2.6)*SR); k=int(1.6*SR); v,p=v[:keep],p[:keep]
     for x in(v,p): x[-k:]*=np.linspace(1,0,k)[:,None]
-    t=pc.name; J=[(p,'piano only')]+([(v+.62*p,'stand-in voices with piano'),(v,'stand-in voices only')] if jobs else [])
+    t=pc.name; J=[(p,'piano only')]+([(.75*v+.62*p,'stand-in voices with piano'),(v,'stand-in voices only')] if jobs else [])
     with TP() as ex: list(ex.map(lambda a:C.write(a[0],f'{out}/{t} - {a[1]}.mp3',f'Parsifal, {t}, {a[1]}'),J))

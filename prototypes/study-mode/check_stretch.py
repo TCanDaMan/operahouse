@@ -7,7 +7,7 @@ python3 check_stretch.py score/voices/<stretch>.txt            format and rules:
     --against FILE   compares with a second reader's file (only the bars that file holds)
 Faults (exit 1): a note outside its bar, overlapping notes, a bar not filled, a bad tie, sung words that differ from the text file.
 Looks (listed, not faults): sung notes outside the piano's chord or the line's range, ties with nothing to tie to, bars where a singer has no line."""
-import sys,os,json,random
+import sys,os,json,random,re
 from stretch import load,midi,UPPER,LOWER,F
 def spans(bs):
     out=[]
@@ -74,7 +74,17 @@ def main(path,loose):
                 if x2>=y: break
                 if n[0]==n2[0] and n.rstrip('0123456789')!=n2.rstrip('0123456789'):
                     b=max(c for c in start if start[c]<=x2); key=(b,*sorted((n,n2)))
-                    if key not in seen: seen.add(key); look.append(f'bar {b} beat {float(x2-start[b])+1:g}: {n} ({k}) and {n2} ({k2}) sound together')
+                    if key not in seen: seen.add(key); look.append(f'bar {b} beat {float(x2-start[b])+1:g}: {n} ({k}) and {n2} ({k2}) sound together'+(' and start together' if x==x2 else ''))
+    on={}                                  # signs on single notes and ends of slurs must fall on a note
+    for x,y,n,k in ev:
+        for t in {k,'U' if k[0] in UPPER else '','L' if k[0] in LOWER else ''} if k not in V else {k}: on.setdefault(t,set()).add(x)
+    for b,q,t,w in o['M']:
+        z=[(b,q)] if re.search(r'(?<!\S)(accent|\^|stacc|wedge|tenuto|tr)(?![\w])',w) else []
+        g=re.search(r'slur (\d+) ([\d./]+)',w)
+        if g: z+=[(b,q),(int(g[1]),F(g[2]))]
+        hand=on.get(t,set()) if t in V or not t else on.get(t,set())|on.get('U' if t[0] in UPPER else 'L',set())      # a slur may end in another voice of the same hand
+        for b1,q1 in z:
+            if b1 in start and start[b1]+q1 not in hand: look.append(f'bar {b1} beat {float(q1)+1:g}: no note starts here for "{w}" on {t}')
     tx=path[:-4]+'.json'
     if not loose:
         if not os.path.exists(tx): bad.append('no text file '+os.path.basename(tx))

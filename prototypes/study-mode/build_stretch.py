@@ -181,7 +181,7 @@ def make_midi(pc,only=None):
     for t in ('U','L',*{p.k for p in pc.P}):
         for b,q,w in pc.marks.get(t,[]):
             for a in w.split():
-                m=re.fullmatch(r'(accent|\^|stacc|wedge|tenuto)(?:-([\d.]+))?',a)
+                m=re.fullmatch(r'(accent|\^|stacc|wedge|tenuto)(?:-([\d./]+))?',a)
                 if m: short.setdefault((t,b),[]).append((q,F(m[2]) if m[2] else q,m[1]))
     out={}; ends={}; top={}
     for n in S:
@@ -257,7 +257,7 @@ def mark(m,k,q=0,staff=None,tempo=False):
         elif t in LEV or t in('fp','sf','sfp'):
             if w and w[-1] in('più','poco'): w.append(t); continue
             flush(); one(lambda T:sub(sub(T,'dynamics'),t))
-        elif re.fullmatch(r'(accent|\^|stacc|wedge|tenuto|fermata|tr|slur)(-[\d.]+)?',t): break
+        elif re.fullmatch(r'(accent|\^|stacc|wedge|tenuto|fermata|tr|slur)(-[\d./]+)?',t): break
         else: w.append(t)
     flush()
 def staffclefs(pc,st):      # treble or bass for every bar, with the fewest ledger lines and few changes
@@ -367,7 +367,7 @@ def artic(pc):      # (what, bar) -> [(from, to, sign)]
     for t,L in pc.marks.items():
         for b,q,w in L:
             for a in w.split():
-                m=re.fullmatch(r'(accent|\^|stacc|wedge|tenuto|fermata|tr)(?:-([\d.]+))?',a)
+                m=re.fullmatch(r'(accent|\^|stacc|wedge|tenuto|fermata|tr)(?:-([\d./]+))?',a)
                 if m: A.setdefault((t,b),[]).append((q,F(m[2]) if m[2] else q,m[1]))
             m=re.search(r'slur (\d+) ([\d./]+)',w)
             if m: slurs.setdefault(t,[]).append((pc.abs(b,q),pc.abs(int(m[1]),F(m[2]))))
@@ -413,10 +413,25 @@ def xml(pc):
         if b==pc.a:
             if len(clefs)>1: sub(at,'staves',2)
             for i,c in enumerate(clefs): clef(at,c,i+1 if len(clefs)>1 else None)
+    PL={}; ons={}                          # slurs of the piano: which voice carries each end, and a number that no overlapping slur has
+    for p in pc.P:
+        for t,_,c in p.notes():
+            if c: ons.setdefault(p.k,set()).add(pc.abs(p.b,t))
+    side=lambda k:k[0] in 'RUMDIA'
+    def carrier(t,x):                      # a slur may begin or end in another voice, or in the other hand
+        c=[k for k in ons if x in ons[k]]
+        return min(c,key=lambda k:(k!=t,side(k)!=side(t),k)) if c else None
+    busy=[]
+    for t,L in slurs.items():
+        if t in pc.V: PL.setdefault(t,[]).extend((x,w,i%6+1) for i,(a,z) in enumerate(L) for x,w in((a,'start'),(z,'stop'))); continue
+        for a,z in L:
+            ka,kz=carrier(t,a),carrier(t,z)
+            if not ka or not kz or a>=z: continue
+            n=next((n for n in range(1,17) if not any(m==n and a<=z2 and z>=a2 for a2,z2,m in busy)),1); busy.append((a,z,n))
+            PL.setdefault(ka,[]).append((a,'start',n)); PL.setdefault(kz,[]).append((z,'stop',n))
     def slurmarks(k,xs):    # onsets -> notations
         out={}
-        for i,(a,z) in enumerate(slurs.get(k,[])):
-            for x,w in((a,'start'),(z,'stop')): out.setdefault(x,[]).append(lambda N,w=w,i=i:sub(N,'slur',type=w,number=i%6+1))
+        for x,w,n in PL.get(k,[]): out.setdefault(x,[]).append(lambda N,w=w,n=n:sub(N,'slur',type=w,number=n))
         return out
     first=True
     for pi,l in enumerate(ids[:len(pc.lines)]):

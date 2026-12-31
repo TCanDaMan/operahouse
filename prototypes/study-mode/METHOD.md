@@ -47,6 +47,8 @@ These are not in the project files, and the cloud container cannot open archive.
    Then two separate passes over the pages, each on its own:
    - words only: every sung word and stage direction, letter by letter. In one stretch the slips were in the words, not in the notes.
    - marks only: loudness, hairpins with their ends, slurs, accents, dots, wedges, fermatas. Pedal signs are not needed.
+   - then run the checker with `--same-letter` too. It lists notes of the same letter with different accidentals that sound together (G against Gb). Wagner often means it,
+     but a missed sharp or flat shows up here. Look at each one in the print. The checker also lists signs and slurs that fall where no note starts.
 5. Second reading, by a DIFFERENT thread, never the one that typed the notes. The first thread commits, pushes and says it is ready; the coordinator picks a reader.
    The reader:
    - runs `python3 check_stretch.py score/voices/<stretch>.txt --draw`, which draws one bar in ten and says where each is printed. Opens nothing else of the first thread's work;
