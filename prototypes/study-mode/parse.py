@@ -116,7 +116,7 @@ def load():
             c=s.split('|'); head=c[0].strip(); start=sec[0]
             m=re.search(r'@(\d+)',head)
             if m: start=int(m[1]); head=head.replace(m[0],'')
-            six='[6/4]' in head; three='[3/4]' in head; head=head.replace('[6/4]','').replace('[3/4]','') # another metre than the bar's: 6/4 in 4/4, 3/4 in 9/8
+            six='[6/4]' in head; three='[3/4]' in head; four='[4/4]' in head; head=head.replace('[6/4]','').replace('[3/4]','').replace('[4/4]','') # another metre than the bar's: 6/4 in 4/4, 3/4 in 9/8, 4/4 in 6/4
             cr=re.search(r'in ([A-Z]s?)\b',head); crook=cr[1] if cr else None; head=re.sub(r'in [A-Z]s?\b','',head)
             ids=head.split()
             if crook and any((fam(i),crook) not in CROOK and (fam(i),crook) not in (('hn','F'),('tp','F'),('cl','B'),('bcl','B')) for i in ids): problems.append(f'{os.path.basename(fn)} {head} in {crook}: this transposition is not in CROOK, so it would sound wrong')
@@ -125,7 +125,7 @@ def load():
             for i,txt in enumerate(c[1:]):
                 b=start+i
                 if b not in bars: continue
-                L=6 if six and bars[b]['beats']==4 else 3 if three and bars[b]['beats']==F(9,2) else bars[b]['beats']
+                L=6 if six and bars[b]['beats']==4 else 3 if three and bars[b]['beats']==F(9,2) else 4 if four and bars[b]['beats']==6 else bars[b]['beats']
                 ev,st=bar_events(txt.strip(),L,st,f'bar {b} {head.strip()}')
                 if len({TR.get(fam(i),(0,0,0)) for i in ids})>1: problems.append(f'bar {b} {head.strip()}: mixes transpositions')
                 f=fam(ids[0]); t=TR.get(f,(0,0,0)); semis,steps=CROOK.get((f,crook),t[:2])
