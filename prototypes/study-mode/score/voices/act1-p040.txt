@@ -1907,7 +1907,7 @@ M 244 1 U cresc.
 M 244 2 U <
 V gur 244 | 0+4:r
 V par 244 | 0+4:r
-V kun 244 | 0+.5:C#5=Kraft; .5+.25:r .75+.25:D5=den 1+.5:D5=freis- 1.5+.25:D5=li- 1.75+.25:C#5=chen 2+.75:C#5=Kna- 2.75+.25:D5=ben 3+.5:D5=fürch- 3.5+.25:D5=ten 3.75+.25:E5=sie
+V kun 244 | 0+.5:C#5=Kraft; .5+.25:r .75+.25:D5=den 1+.5:D5=freis- 1.5+.25:D5=li- 1.75+.25:C#5=chen 2+.75:C#5=Kna- 2.75+.25:D5=ben 3+.5:D5=fürch- 3.5+.25:D5=ten 3.75+.25:Eb5=sie
 R1 244 | 0+.75:C#4,F4,Bb4,C#5 .75+.25:D4,Bb4,D5 1+.75:D4,Bb4,D5 1.75+.25:C#4,Bb4,C#5 2+.75:C#4,Bb4,C#5 2.75+.25:D4,Bb4,D5 3+.75:D4,Bb4,D5 3.75+.25:Eb4,Cb5,Eb5
 L1 244 | 0+.75:G2 .75+.25:G2,E3 1+.75:G2,E3 1.75+.25:G2,F3 2+.75:G2,F3 2.75+.25:G2,E3 3+.75:G2,E3 3.75+.25:Gb2,Eb3
 # bar 245: the A5 on the fourth beat has no flat printed (the flat there belongs to F); entered as A natural

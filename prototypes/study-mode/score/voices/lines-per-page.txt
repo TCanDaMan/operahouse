@@ -1,4 +1,5 @@
 # Lines of music (systems) on each printed page of the vocal score, counted on the scan by eye. page count. Add a page when you have counted it.
+7 5
 8 4
 9 5
 10 4
@@ -31,6 +32,22 @@
 37 4
 38 4
 39 3
+40 2
+41 3
+42 3
+43 3
+44 5
+45 5
+46 5
+47 4
+48 5
+49 4
+50 4
+51 4
+52 4
+53 4
+54 4
+55 5
 56 4
 57 4
 58 6
@@ -54,6 +71,16 @@
 76 4
 77 2
 78 4
+79 5
+80 4
+81 6
+82 4
+83 4
+84 5
+85 5
+86 3
+87 2
+88 2
 89 2
 90 6
 91 4
