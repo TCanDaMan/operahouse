@@ -1,0 +1,1465 @@
+{
+ "status": "draft, not reviewed",
+ "older_checked": true,
+ "poem_checked": true,
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 240-250 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn; read from the scan's machine text",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn; read from the scan's machine text",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft); read from the scan's machine text, which is broken by the music; a line that was not clear is left out",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, pp. 77-80 (archive.org/details/11359925bsb); read from the scan's machine text, not from the page image"
+ },
+ "second_reading": {
+  "by": "Parsifal pages 213-228 thread (claude/project-thread-ixc6zj)",
+  "bars": [
+   2,
+   33,
+   40,
+   45,
+   55,
+   65,
+   69,
+   75,
+   78,
+   82,
+   93,
+   96,
+   98,
+   100,
+   112,
+   135,
+   136,
+   137,
+   159,
+   185
+  ],
+  "differences": [],
+  "note": "Also counted the lines of every page (39, as typed). The slur in bars 164-165 is right as typed: it goes from the left hand up to the right-hand chord. Bar 97 was corrected before this reading."
+ },
+ "statements": [
+  {
+   "passage": "the two processions, question",
+   "lines": [
+    "t1",
+    "b1"
+   ],
+   "singers": "Knights of the first procession, with Amfortas and the Grail (tenors and basses)",
+   "german": "Geleiten wir im bergenden Schrein den Gral zum heiligen Amte, wen berget ihr im düst'ren Schrein und führt ihr trauernd daher?",
+   "english": "While we escort the Grail, in its sheltering shrine, to the holy office, whom do you shelter in the gloomy shrine and bring here in mourning?",
+   "words": [
+    [
+     "Geleiten wir",
+     "while we escort (verb first: when, while)"
+    ],
+    [
+     "im bergenden Schrein",
+     "in the sheltering, covering shrine"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ],
+    [
+     "zum heiligen Amte",
+     "to the holy office, the service"
+    ],
+    [
+     "wen berget ihr",
+     "whom do you shelter, hide"
+    ],
+    [
+     "im düst'ren Schrein",
+     "in the gloomy shrine: the coffin"
+    ],
+    [
+     "und führt ihr",
+     "and do you lead, bring"
+    ],
+    [
+     "trauernd",
+     "mourning"
+    ],
+    [
+     "daher",
+     "along, here"
+    ]
+   ],
+   "notes": [
+    "bergen",
+    "schrein",
+    "amt-poem",
+    "ihr-ihn"
+   ],
+   "older": {
+    "corder": "To sacred place in sheltering shrine The Holy Grail do we carry; What hide ye there in gloomy shrine, Which hither mourning ye bear?",
+    "forman": "While here we carry in covering shrine the Grail to holy service, whom cover you in gloomy shrine and bring in sorrow along?",
+    "glyn": "E'en thus bear we in sheltering shrine the Grail to hallowed altar; whom shelter ye in gloomy shrine, and hither sorrowing bear?"
+   }
+  },
+  {
+   "passage": "the two processions, answer",
+   "lines": [
+    "t2",
+    "b2"
+   ],
+   "singers": "Knights of the second procession, with Titurel's body (tenors and basses)",
+   "german": "Es birgt den Helden der Trauerschrein, er birgt die heilige Kraft, der Gott einst selbst zur Pflege sich gab: Titurel führen wir her.",
+   "english": "The shrine of mourning shelters the hero; it shelters the holy strength into whose care God himself once gave himself: we bring Titurel.",
+   "words": [
+    [
+     "Es birgt den Helden",
+     "shelters the hero (the hero is the object)"
+    ],
+    [
+     "der Trauerschrein",
+     "the shrine of mourning, the coffin (the subject)"
+    ],
+    [
+     "er birgt",
+     "it shelters"
+    ],
+    [
+     "die heilige Kraft",
+     "the holy strength, power"
+    ],
+    [
+     "der",
+     "to which, to whom (the strength)"
+    ],
+    [
+     "Gott einst selbst",
+     "God himself, once"
+    ],
+    [
+     "zur Pflege sich gab",
+     "gave himself to be cared for"
+    ],
+    [
+     "Titurel führen wir her",
+     "Titurel we bring here"
+    ]
+   ],
+   "notes": [
+    "bergen",
+    "pflege",
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "A hero lies in this dismal shrine With all this heavenly strength, To whom all things once God did entrust: Titurel hither we bear.",
+    "forman": "The grave-shrine covers the hero here, it covers the holy might to whose keeping God once gave himself: Titurel bear we along."
+   }
+  },
+  {
+   "passage": "who felled him?",
+   "lines": [
+    "t1",
+    "b1"
+   ],
+   "singers": "Knights of the first procession, with Amfortas and the Grail (tenors and basses)",
+   "german": "Wer hat ihn gefällt, der in Gottes Hut, Gott selbst einst beschirmte?",
+   "english": "Who felled him, who, in God's keeping, once shielded God himself?",
+   "words": [
+    [
+     "Wer hat ihn gefällt",
+     "who has felled him"
+    ],
+    [
+     "der",
+     "who (Titurel, the subject)"
+    ],
+    [
+     "in Gottes Hut",
+     "in God's keeping"
+    ],
+    [
+     "Gott selbst",
+     "God himself (the object)"
+    ],
+    [
+     "einst beschirmte",
+     "once shielded, protected"
+    ]
+   ],
+   "notes": [
+    "beschirmte"
+   ],
+   "older": {
+    "corder": "By whom was he slain, who by God himself Once was ever sheltered?",
+    "forman": "What slew him, who, under the eye of God, God himself once guarded?",
+    "glyn": "Who laid him thus low, whom in Godhead's guard, God Himself once shielded?"
+   }
+  },
+  {
+   "passage": "age felled him",
+   "lines": [
+    "t2",
+    "b2"
+   ],
+   "singers": "Knights of the second procession, with Titurel's body (tenors and basses)",
+   "german": "Ihn fällte des Alter's siegende Last, da den Gral er nicht mehr erschaute.",
+   "english": "The conquering burden of age felled him, when he no longer looked upon the Grail.",
+   "words": [
+    [
+     "Ihn fällte",
+     "him felled (Titurel is the object)"
+    ],
+    [
+     "des Alter's siegende Last",
+     "the conquering weight of age"
+    ],
+    [
+     "da",
+     "when, since"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ],
+    [
+     "er nicht mehr erschaute",
+     "he no longer beheld"
+    ]
+   ],
+   "notes": [
+    "siegende",
+    "da",
+    "erschauen"
+   ],
+   "older": {
+    "corder": "He sank neath the mortal burden of years, When the Grail no more he might look on.",
+    "forman": "He fell by the burden of killing age when the Grail he beheld no longer.",
+    "glyn": "The burden of age hath laid him thus low, since the Grail no longer he beheld."
+   }
+  },
+  {
+   "passage": "who kept him from it?",
+   "lines": [
+    "t1",
+    "b1"
+   ],
+   "singers": "Knights of the first procession, with Amfortas and the Grail (tenors and basses)",
+   "german": "Wer wehrt ihm des Grales Huld zu erschauen?",
+   "english": "Who denies him the sight of the Grail's grace?",
+   "words": [
+    [
+     "Wer wehrt ihm",
+     "who denies him, bars him from (present tense)"
+    ],
+    [
+     "des Grales Huld",
+     "the Grail's grace, favor"
+    ],
+    [
+     "zu erschauen",
+     "to behold"
+    ]
+   ],
+   "notes": [
+    "wehrt",
+    "erschauen"
+   ],
+   "older": {
+    "corder": "Who veiled then the Grail's delights from his vision?",
+    "forman": "From sight of the Grail who was it then that barred him?",
+    "glyn": "Who stayed him the Grail's pure grace from beholding?"
+   }
+  },
+  {
+   "passage": "the sinful keeper",
+   "lines": [
+    "t2",
+    "b2"
+   ],
+   "singers": "Knights of the second procession, with Titurel's body (tenors and basses)",
+   "german": "Den dort ihr geleitet, der sündige Hüter.",
+   "english": "The one you are escorting there, the sinful guardian.",
+   "words": [
+    [
+     "Den dort ihr geleitet",
+     "him whom you escort there"
+    ],
+    [
+     "der sündige Hüter",
+     "the sinful guardian: Amfortas, keeper of the Grail"
+    ]
+   ],
+   "notes": [
+    "hueter"
+   ],
+   "older": {
+    "corder": "He whom ye are bearing: its criminal guardian.",
+    "forman": "Whom yonder you carry, its sinful keeper.",
+    "glyn": "Whom there ye are bearing, its unworthy Guardian."
+   }
+  },
+  {
+   "passage": "for the last time",
+   "lines": [
+    "t1",
+    "b1"
+   ],
+   "singers": "Knights of the first procession, with Amfortas and the Grail (tenors and basses)",
+   "german": "Wir geleiten ihn heut', weil heut' noch einmal zum letzten Male! will des Amtes er walten.",
+   "english": "We escort him today, because today once more, for the last time, he means to carry out his office.",
+   "words": [
+    [
+     "Wir geleiten ihn heut'",
+     "we escort him today"
+    ],
+    [
+     "weil heut'",
+     "because today"
+    ],
+    [
+     "noch einmal",
+     "once more"
+    ],
+    [
+     "zum letzten Male",
+     "for the last time"
+    ],
+    [
+     "will … er",
+     "he wants to, means to"
+    ],
+    [
+     "des Amtes walten",
+     "carry out the office (old wording with the genitive)"
+    ]
+   ],
+   "notes": [
+    "walten",
+    "weil-denn"
+   ],
+   "older": {
+    "corder": "We conduct him to-day, for here once again, And once more only, He fulfilleth his office.",
+    "forman": "We bring him to-day, for to-day once further and never after! he girds himself to the service.",
+    "glyn": "We do bear him this day, because yet once more, the last time even, will he now serve his Office."
+   }
+  },
+  {
+   "passage": "the knights turn on Amfortas",
+   "lines": [
+    "t1"
+   ],
+   "singers": "First procession, tenors",
+   "german": "Ach, zum letzten Mal! Weh'! Zum letzten Mal sei des Amtes gemahnt! Zum letzten Mal!",
+   "english": "Ah, for the last time! Woe! For the last time be reminded of your office! For the last time!",
+   "words": [
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "zum letzten Mal",
+     "for the last time"
+    ],
+    [
+     "Weh'",
+     "woe"
+    ],
+    [
+     "sei … gemahnt",
+     "be reminded, be admonished (said to Amfortas)"
+    ],
+    [
+     "des Amtes",
+     "of the office"
+    ]
+   ],
+   "notes": [
+    "gemahnt",
+    "wehe",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Be once more only Warned of thy duty to all.",
+    "forman": "For the latest time in mind of thy charge be put!"
+   }
+  },
+  {
+   "passage": "the knights turn on Amfortas",
+   "lines": [
+    "b1"
+   ],
+   "singers": "First procession, basses",
+   "german": "Wehe! Du Hüter des Gral's, zum letzten Mal sei des Amtes gemahnt! Zum letzten Mal!",
+   "english": "Woe! You guardian of the Grail, for the last time be reminded of your office! For the last time!",
+   "words": [
+    [
+     "Wehe",
+     "woe"
+    ],
+    [
+     "Du Hüter des Gral's",
+     "you guardian of the Grail"
+    ],
+    [
+     "zum letzten Mal",
+     "for the last time"
+    ],
+    [
+     "sei des Amtes gemahnt",
+     "be reminded of the office"
+    ]
+   ],
+   "notes": [
+    "wehe",
+    "gral-heil",
+    "hueter",
+    "gemahnt",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Sorrow! Sorrow! Thou guard of the Grail!",
+    "forman": "Sorrow! Sorrow! Thou guard of our weal!"
+   }
+  },
+  {
+   "passage": "the knights turn on Amfortas",
+   "lines": [
+    "t2"
+   ],
+   "singers": "Second procession, tenors",
+   "german": "Ach, zum letzten Mal! Sei des Amtes gemahnt zum letzten Mal!",
+   "english": "Ah, for the last time! Be reminded of your office for the last time!",
+   "words": [
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "zum letzten Mal",
+     "for the last time"
+    ],
+    [
+     "Sei des Amtes gemahnt",
+     "be reminded of the office"
+    ]
+   ],
+   "notes": [
+    "gemahnt",
+    "chorus-overlap"
+   ],
+   "older": {
+    "glyn": "Shame! The last time! Be to Office recalled! The last time!"
+   }
+  },
+  {
+   "passage": "the knights turn on Amfortas",
+   "lines": [
+    "b2"
+   ],
+   "singers": "Second procession, basses",
+   "german": "Wehe! Du Hüter des Gral's! Sei deines Amtes gemahnt, zum letzten Mal sei des Amtes gemahnt! Zum letzten Mal!",
+   "english": "Woe! You guardian of the Grail! Be reminded of your office; for the last time be reminded of the office! For the last time!",
+   "words": [
+    [
+     "Wehe",
+     "woe"
+    ],
+    [
+     "Du Hüter des Gral's",
+     "you guardian of the Grail"
+    ],
+    [
+     "Sei deines Amtes gemahnt",
+     "be reminded of your office"
+    ],
+    [
+     "zum letzten Mal",
+     "for the last time"
+    ]
+   ],
+   "notes": [
+    "wehe",
+    "gral-heil",
+    "gemahnt",
+    "chorus-overlap"
+   ],
+   "older": {
+    "glyn": "Woe thee! Who guardest the Grail!"
+   }
+  },
+  {
+   "passage": "Amfortas joins the cry",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Ja Wehe! Wehe! Weh' über mich! So ruf' ich willig mit euch.",
+   "english": "Yes, woe! Woe! Woe upon me! So I cry, willingly, with you.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "Wehe",
+     "woe"
+    ],
+    [
+     "Weh' über mich",
+     "woe upon me"
+    ],
+    [
+     "So ruf' ich",
+     "so I call, cry"
+    ],
+    [
+     "willig",
+     "willingly"
+    ],
+    [
+     "mit euch",
+     "with you"
+    ]
+   ],
+   "notes": [
+    "wehe"
+   ],
+   "older": {
+    "corder": "Aye, sorrow! Sorrow! Sorrow for me! With you I willingly cry;",
+    "forman": "Yea, sorrow! Sorrow! Sorrow to me! So wail I freely with you:",
+    "glyn": "So cry I freely with you."
+   }
+  },
+  {
+   "passage": "the mildest atonement",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Williger nähm' ich von euch den Tod, der Sünde mildeste Sühne!",
+   "english": "More willingly would I take death from you, the mildest atonement for sin!",
+   "words": [
+    [
+     "Williger",
+     "more willingly"
+    ],
+    [
+     "nähm' ich",
+     "I would take, accept"
+    ],
+    [
+     "von euch",
+     "from you, at your hands"
+    ],
+    [
+     "den Tod",
+     "death"
+    ],
+    [
+     "der Sünde",
+     "of the sin, for sin"
+    ],
+    [
+     "mildeste Sühne",
+     "mildest atonement (this describes death)"
+    ]
+   ],
+   "notes": [
+    "suehne"
+   ],
+   "older": {
+    "corder": "Liefer yet would I ye'd give me death, Atonement light for my trespass!",
+    "forman": "freelier death at your hands I would take, for sin the easiest penance!",
+    "glyn": "Better still to take from you my death, the sinner's lightest atonement!"
+   }
+  },
+  {
+   "passage": "to his dead father",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Mein Vater! Hochgesegneter der Helden! Du Reinster, dem einst die Engel sich neigten:",
+   "english": "My father! Highly blessed among heroes! You purest one, to whom the angels once bowed down:",
+   "words": [
+    [
+     "Mein Vater",
+     "my father"
+    ],
+    [
+     "Hochgesegneter",
+     "highly blessed one"
+    ],
+    [
+     "der Helden",
+     "of the heroes, among heroes"
+    ],
+    [
+     "Du Reinster",
+     "you purest one"
+    ],
+    [
+     "dem",
+     "to whom"
+    ],
+    [
+     "einst",
+     "once"
+    ],
+    [
+     "die Engel sich neigten",
+     "the angels bowed, inclined"
+    ]
+   ],
+   "notes": [
+    "neigten"
+   ],
+   "older": {
+    "corder": "My father! Highest venerated hero! Thou purest, to whom once e'en angels bended!",
+    "forman": "My father! High and blessed among heroes, whose holiness drew to thee once the angels!",
+    "glyn": "pure one, 'fore whom the angels have bended:"
+   }
+  },
+  {
+   "passage": "I gave you death",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "der einzig ich sterben wollt', dir gab ich den Tod!",
+   "english": "I, who alone wished to die, to you I gave death!",
+   "words": [
+    [
+     "der … ich",
+     "I who (one phrase, split up)"
+    ],
+    [
+     "einzig",
+     "alone, only"
+    ],
+    [
+     "sterben wollt'",
+     "wished to die"
+    ],
+    [
+     "dir",
+     "to you"
+    ],
+    [
+     "gab ich",
+     "I gave"
+    ],
+    [
+     "den Tod",
+     "death"
+    ]
+   ],
+   "notes": [
+    "einzig"
+   ],
+   "older": {
+    "corder": "I only desired to perish, Yet gave thee to death!",
+    "forman": "While death I hungered to suffer, thine was the life I took!",
+    "glyn": "while only I longed to die, thee gave I to death!"
+   }
+  },
+  {
+   "passage": "pray to him for me",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Oh! Der du jetzt in göttlichem Glanz den Erlöser selbst erschau'st, erflehe von ihm dass sein heiliges Blut, wenn noch einmal heut' sein Segen die Brüder soll erquicken, wie ihnen neues Leben mir endlich spende den Tod!",
+   "english": "Oh! You who now, in divine radiance, behold the Redeemer himself, beg of him that his holy blood, if once more today its blessing is to revive the brothers, may, as it gives them new life, at last give me death!",
+   "words": [
+    [
+     "Der du",
+     "you who"
+    ],
+    [
+     "jetzt",
+     "now"
+    ],
+    [
+     "in göttlichem Glanz",
+     "in divine radiance"
+    ],
+    [
+     "den Erlöser selbst",
+     "the Redeemer himself"
+    ],
+    [
+     "erschau'st",
+     "behold"
+    ],
+    [
+     "erflehe von ihm",
+     "beg, implore of him"
+    ],
+    [
+     "dass sein heiliges Blut",
+     "that his holy blood"
+    ],
+    [
+     "wenn noch einmal heut'",
+     "if once more today"
+    ],
+    [
+     "sein Segen",
+     "its (or his) blessing"
+    ],
+    [
+     "die Brüder soll erquicken",
+     "is to refresh, revive the brothers"
+    ],
+    [
+     "wie ihnen neues Leben",
+     "as to them new life"
+    ],
+    [
+     "mir endlich",
+     "to me at last"
+    ],
+    [
+     "spende den Tod",
+     "may give, bestow death"
+    ]
+   ],
+   "notes": [
+    "erflehe",
+    "erquicken",
+    "sein-segen",
+    "heut-jetzt"
+   ],
+   "older": {
+    "corder": "Oh! thou who now in heavenly heights Dost behold the Saviour's self, Implore him to grant that his hallowed blood, (If once again here his blessing He pour upon these brothers) To them new life while giving, To me may offer but Death!",
+    "forman": "Oh! Thou, who now in heavenly light the Redeemer's self beholdest, by prayer from him wring that his holy blood, when for once again its blessing it sheds upon the brothers, as life anew to their bodies, at last may yield to me death!",
+    "glyn": "Oh! Thou who now in radiance divine dost the Lord Himself behold, entreat thou of Him, that His holy blood, if yet once more now His blessing the brothers here shall quicken, while in them life renewing, death grant me even at last!"
+   }
+  },
+  {
+   "passage": "death, the only mercy",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Tod! Sterben: einz'ge Gnade!",
+   "english": "Death! To die: the only mercy!",
+   "words": [
+    [
+     "Tod",
+     "death"
+    ],
+    [
+     "Sterben",
+     "dying, to die"
+    ],
+    [
+     "einz'ge",
+     "only, single"
+    ],
+    [
+     "Gnade",
+     "mercy, grace"
+    ]
+   ],
+   "notes": [
+    "gnade"
+   ],
+   "older": {
+    "corder": "Death, darkness! Solit'ry mercy!",
+    "forman": "Death! To die! Grace beyond measure!",
+    "glyn": "Death! Dying... only mercy!"
+   }
+  },
+  {
+   "passage": "the wound and the heart",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Die schreckliche Wunde, das Gift, ersterbe, das es zernagt, erstarre das Herz!",
+   "english": "May the terrible wound, the poison, die away; may the heart that it gnaws grow stiff!",
+   "words": [
+    [
+     "Die schreckliche Wunde",
+     "the terrible wound"
+    ],
+    [
+     "das Gift",
+     "the poison"
+    ],
+    [
+     "ersterbe",
+     "may (it) die away"
+    ],
+    [
+     "das es zernagt",
+     "which it (the poison) gnaws through"
+    ],
+    [
+     "erstarre",
+     "may (it) stiffen, go rigid"
+    ],
+    [
+     "das Herz",
+     "the heart"
+    ]
+   ],
+   "notes": [
+    "zernagt"
+   ],
+   "older": {
+    "corder": "Take from me the horrible wound, the poison, Stiffen the heart so tortured and rent!",
+    "forman": "Away let the wound and its venom be stifled, the heart that it feeds on grow pulseless and cold!"
+   }
+  },
+  {
+   "passage": "give my son rest",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Mein Vater! Dich ruf' ich: rufe du ihm es zu, \"Erlöser, gieb meinem Sohne Ruh'!\"",
+   "english": "My father! I call to you: call it to him: \"Redeemer, give my son rest!\"",
+   "words": [
+    [
+     "Mein Vater",
+     "my father"
+    ],
+    [
+     "Dich ruf' ich",
+     "I call you, on you"
+    ],
+    [
+     "rufe du ihm es zu",
+     "you, call it out to him"
+    ],
+    [
+     "Erlöser",
+     "Redeemer"
+    ],
+    [
+     "gieb",
+     "give (old spelling of gib)"
+    ],
+    [
+     "meinem Sohne",
+     "to my son"
+    ],
+    [
+     "Ruh'",
+     "rest, peace"
+    ]
+   ],
+   "notes": [
+    "ruhe"
+   ],
+   "older": {
+    "corder": "My father! I call thee, Cry thou my words to Him: \"Redeemer! give to my son release!\"",
+    "forman": "My father! Thee I cry to, cry thou in turn to him: \"Redeemer, at length to my son give rest!\""
+   }
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t2",
+    "b2"
+   ],
+   "singers": "Second procession, tenors and basses",
+   "german": "Enthüllet den Gral!",
+   "english": "Uncover the Grail!",
+   "words": [
+    [
+     "Enthüllet",
+     "uncover, unveil (to several people)"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ]
+   ],
+   "notes": [
+    "enthuellet"
+   ],
+   "older": {
+    "corder": "Uncover the shrine!",
+    "forman": "Unmuffle the shrine!",
+    "glyn": "Reveal ye the Grail!"
+   }
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t1",
+    "b1"
+   ],
+   "singers": "First procession, tenors and basses",
+   "german": "Walte des Amtes!",
+   "english": "Carry out your office!",
+   "words": [
+    [
+     "Walte",
+     "carry out, see to (to Amfortas)"
+    ],
+    [
+     "des Amtes",
+     "the office"
+    ]
+   ],
+   "notes": [
+    "walten"
+   ],
+   "older": {
+    "corder": "Do now thine office!",
+    "forman": "Quick to the service!",
+    "glyn": "Serve thou the Office!"
+   }
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t2",
+    "b2",
+    "b2b"
+   ],
+   "singers": "Second procession, tenors and basses; the basses are divided",
+   "german": "Dich mahnet dein Vater: du musst!",
+   "english": "Your father admonishes you: you must!",
+   "words": [
+    [
+     "Dich",
+     "you (the object)"
+    ],
+    [
+     "mahnet",
+     "reminds, admonishes"
+    ],
+    [
+     "dein Vater",
+     "your father"
+    ],
+    [
+     "du musst",
+     "you must"
+    ]
+   ],
+   "notes": [
+    "gemahnt",
+    "dein-vater"
+   ],
+   "older": {
+    "corder": "Thy father demands it; Thou must, thou must!",
+    "forman": "So bids thee thy father: thou must, thou must!",
+    "glyn": "Thy father doth warn thee: thou must!"
+   }
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t2b"
+   ],
+   "singers": "Second procession, lower tenors; before this they sing the same notes as the upper tenors",
+   "german": "Vater: du musst!",
+   "english": "Father: you must!",
+   "words": [
+    [
+     "Vater",
+     "father"
+    ],
+    [
+     "du musst",
+     "you must"
+    ]
+   ],
+   "notes": [
+    "chorus-overlap"
+   ],
+   "older": {}
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t1",
+    "b1",
+    "b1b"
+   ],
+   "singers": "First procession; the basses are divided",
+   "german": "Du musst!",
+   "english": "You must!",
+   "words": [
+    [
+     "Du musst",
+     "you must"
+    ]
+   ],
+   "notes": [
+    "chorus-overlap"
+   ],
+   "older": {}
+  },
+  {
+   "passage": "the knights press closer",
+   "lines": [
+    "t1",
+    "b1",
+    "b1b",
+    "t1b"
+   ],
+   "singers": "First procession; all are divided from here",
+   "german": "Du musst!",
+   "english": "You must!",
+   "words": [
+    [
+     "Du musst",
+     "you must"
+    ]
+   ],
+   "notes": [
+    "chorus-overlap"
+   ],
+   "older": {}
+  },
+  {
+   "passage": "the knights press closer, all together",
+   "lines": [
+    "t1",
+    "b1",
+    "b1b",
+    "t1b",
+    "t2",
+    "b2",
+    "b2b",
+    "t2b"
+   ],
+   "singers": "All the knights",
+   "german": "Du musst!",
+   "english": "You must!",
+   "words": [
+    [
+     "Du musst",
+     "you must"
+    ]
+   ],
+   "notes": [
+    "chorus-overlap"
+   ],
+   "older": {}
+  },
+  {
+   "passage": "Amfortas refuses",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Nein! Nicht mehr! Ha!",
+   "english": "No! No more! Ha!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Nicht mehr",
+     "no more, no longer"
+    ],
+    [
+     "Ha",
+     "ha (a cry)"
+    ]
+   ],
+   "notes": [],
+   "older": {
+    "corder": "No! No more! Ha!",
+    "forman": "No! No more! Ha!"
+   }
+  },
+  {
+   "passage": "back into life?",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Schon fühl' ich den Tod mich umnachten, und noch einmal sollt' ich in's Leben zurück?",
+   "english": "Already I feel death wrapping me in night, and I should go back into life once more?",
+   "words": [
+    [
+     "Schon",
+     "already"
+    ],
+    [
+     "fühl' ich",
+     "I feel"
+    ],
+    [
+     "den Tod",
+     "death"
+    ],
+    [
+     "mich umnachten",
+     "surround me with night, darken my mind"
+    ],
+    [
+     "und noch einmal",
+     "and once more"
+    ],
+    [
+     "sollt' ich",
+     "I should, am I supposed to"
+    ],
+    [
+     "in's Leben zurück",
+     "back into life"
+    ]
+   ],
+   "notes": [
+    "umnachten"
+   ],
+   "older": {
+    "corder": "Already is death glooming round me, And shall I yet again return to life?",
+    "forman": "Already with death my soul is darkened, and again to life shall I tear myself back?",
+    "glyn": "The darkness of death now is and yet once more back into life shall I turn?"
+   }
+  },
+  {
+   "passage": "you madmen",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Wahnsinnige! Wer will mich zwingen zu leben, könnt ihr doch Tod nur mir geben?",
+   "english": "Madmen! Who means to force me to live, when death is all you can give me?",
+   "words": [
+    [
+     "Wahnsinnige",
+     "madmen, you mad ones"
+    ],
+    [
+     "Wer will mich zwingen",
+     "who wants to force me"
+    ],
+    [
+     "zu leben",
+     "to live"
+    ],
+    [
+     "könnt ihr doch",
+     "since you can, after all"
+    ],
+    [
+     "Tod nur",
+     "only death"
+    ],
+    [
+     "mir geben",
+     "give me"
+    ]
+   ],
+   "notes": [
+    "wahnsinnige",
+    "doch-nur"
+   ],
+   "older": {
+    "corder": "Insanity! What one in life can yet stay me? Rather I bid ye to slay me!",
+    "forman": "What wilders you! Who is there should force me to live? 'T is death that alone you can give!",
+    "glyn": "Mad deem I ye! Who bids me live as a sinner"
+   }
+  },
+  {
+   "passage": "the open wound",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Hier bin ich, die off'ne Wunde hier! Das mich vergiftet, hier fliesst mein Blut:",
+   "english": "Here I am, the open wound is here! What poisons me, here it flows, my blood:",
+   "words": [
+    [
+     "Hier bin ich",
+     "here I am"
+    ],
+    [
+     "die off'ne Wunde hier",
+     "the open wound here"
+    ],
+    [
+     "Das mich vergiftet",
+     "that which poisons me (it points ahead to Blut)"
+    ],
+    [
+     "hier fliesst",
+     "here flows"
+    ],
+    [
+     "mein Blut",
+     "my blood"
+    ]
+   ],
+   "notes": [
+    "vergiftet"
+   ],
+   "older": {
+    "corder": "Behold me! the open wound behold! Here is my poison, my streaming blood.",
+    "forman": "Here am I, the gaping wound is here! The blood that eats me, behold it flow!",
+    "glyn": "Here stand I, the open wound is here! Thus am I poisoned, here flows my blood:"
+   }
+  },
+  {
+   "passage": "out with your weapons",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "heraus die Waffen! Taucht eure Schwerte",
+   "english": "out with your weapons! Plunge your swords …",
+   "words": [
+    [
+     "heraus",
+     "out (with)"
+    ],
+    [
+     "die Waffen",
+     "the weapons"
+    ],
+    [
+     "Taucht",
+     "dip, plunge (to several people)"
+    ],
+    [
+     "eure Schwerte",
+     "your swords (older plural; today Schwerter)"
+    ]
+   ],
+   "notes": [
+    "schwerte",
+    "goes-on"
+   ],
+   "older": {
+    "corder": "Take up your weapons! Bury your swordblades",
+    "forman": "Your swords unshackle! Bury your weapons",
+    "glyn": "bring out your weapons! Plunge in the swordblade"
+   }
+  }
+ ],
+ "notes": {
+  "bergen": {
+   "flag": "repeated word",
+   "text": "bergen means to shelter and also to hide. The first group carries the Grail in a \"bergender Schrein\"; then both groups use the same verb for the coffin that holds Titurel. We keep \"shelter\" each time so the echo can be heard. The other versions change the word."
+  },
+  "schrein": {
+   "flag": "same word, two things",
+   "text": "Schrein is used for the Grail's covered shrine and for the coffin. That is why the two processions seem to mirror each other. \"Coffin\" would be clearer, but would lose this."
+  },
+  "amt-poem": {
+   "flag": "loaded word",
+   "text": "Amt is an office or duty, and also a church service. The Grail office that Amfortas has refused to hold is meant. Glyn has \"altar\", which is not in the German."
+  },
+  "ihr-ihn": {
+   "flag": "score and poem differ",
+   "text": "The score has \"führt ihr trauernd daher\" (do you bring, mourning), without a word for \"him\". The 1877 poem has \"führt ihn trauernd daher\" (bring him, mourning). Both make sense. Keep what is sung; an expert should say if the score has a slip."
+  },
+  "pflege": {
+   "flag": "easy to get wrong",
+   "text": "\"der Gott … zur Pflege sich gab\": der stands for the strength, in the dative, so God gave himself into the care of Titurel's strength. Titurel looks after God, in the form of the Grail and the spear, not the other way round. Forman keeps this. Glyn turns it round (God sheltered the hero), and Corder has \"to whom all things once God did entrust\"."
+  },
+  "beschirmte": {
+   "flag": "older versions differ",
+   "text": "der is the subject and Gott selbst the object: Titurel once shielded God, while he himself stood in God's keeping. Corder and Glyn read it the other way (God sheltered him). The sentence before says that God gave himself into Titurel's care, so our reading fits it. An expert should confirm."
+  },
+  "siegende": {
+   "flag": "score and poem differ",
+   "text": "The score has \"siegende Last\", the conquering burden. The 1877 poem has \"tödtende Last\", the killing burden, which Corder (\"mortal\") and Forman (\"killing\") seem to follow. The apostrophe in \"Alter's\" is as printed."
+  },
+  "da": {
+   "flag": "two readings",
+   "text": "da can mean \"when\" or \"since, because\". Both fit: Titurel lived only by looking at the Grail. We write \"when\"."
+  },
+  "erschauen": {
+   "flag": "raised word",
+   "text": "erschauen is a raised word for seeing, \"behold\". It is used here for the Grail, and by Amfortas for his father seeing the Redeemer."
+  },
+  "wehrt": {
+   "flag": "score and poem differ",
+   "text": "The score has \"wehrt\", present tense: who denies him. The scan of the 1877 poem has \"wehrt'\", which is short for the past tense: who denied him. Corder, Forman and Glyn use the past."
+  },
+  "hueter": {
+   "flag": "who is meant",
+   "text": "The guardian of the Grail is Amfortas, Titurel's son and successor. By refusing to uncover the Grail he has caused his father's death."
+  },
+  "walten": {
+   "flag": "old wording",
+   "text": "\"des Amtes walten\" is a fixed old phrase, \"to carry out one's office\", with the genitive. The knights later turn it into a command: \"Walte des Amtes!\""
+  },
+  "weil-denn": {
+   "flag": "score and poem differ",
+   "text": "The score has \"weil heut'\" (because today), the 1877 poem \"denn heut'\" (for today). The meaning is the same. The score prints an exclamation mark after \"Male\", in the middle of the sentence; the poem sets the words off with dashes."
+  },
+  "gemahnt": {
+   "flag": "loaded word",
+   "text": "mahnen is to remind someone sternly of a duty. \"Remind\" alone is a little mild, \"warn\" a little strong. The same verb returns in \"Dich mahnet dein Vater\"."
+  },
+  "wehe": {
+   "flag": "sound word",
+   "text": "Wehe and Weh' are cries of grief and also of threat, \"woe\". Corder and Forman write \"sorrow\", which loses the threat. The knights turn it on Amfortas, and he takes it up against himself."
+  },
+  "gral-heil": {
+   "flag": "score and poem differ",
+   "text": "The score has \"Hüter des Gral's\", the 1877 poem \"Hüter des Heil's\" (guardian of salvation). Forman's \"guard of our weal\" follows the poem."
+  },
+  "chorus-overlap": {
+   "flag": "how the voices are split",
+   "text": "The four groups of knights sing over one another here, each with its own share of the same few sentences. Each group's words are given in the order it sings them. The poem has the text only once."
+  },
+  "suehne": {
+   "flag": "loaded word",
+   "text": "Sühne is atonement, making good for guilt. Tod and \"mildeste Sühne\" stand side by side: death would be the gentlest way to atone."
+  },
+  "neigten": {
+   "flag": "score and poem differ",
+   "text": "sich neigen is to bow or bend down towards. The angels bent down to Titurel when they gave him the Grail and the spear, as Gurnemanz tells in Act I. The poem has the words in another order: \"dem einst sich die Engel neigten\"."
+  },
+  "einzig": {
+   "flag": "two readings",
+   "text": "\"der einzig ich sterben wollt'\" can be \"I, who alone wished to die\" or \"I, who wished only to die\". Wagner's word order leaves it open. Corder's \"I only desired to perish\" is as open as the German; Glyn has \"only I longed\"."
+  },
+  "erflehe": {
+   "flag": "strong word",
+   "text": "erflehen is to obtain by begging, stronger than \"ask\". It is a command to the dead father."
+  },
+  "erquicken": {
+   "flag": "older meaning",
+   "text": "erquicken is to refresh or revive. It has the old word quick, \"alive\", in it, as in English \"the quick and the dead\". Glyn's \"quicken\" keeps that."
+  },
+  "sein-segen": {
+   "flag": "two readings",
+   "text": "sein can point to the blood (\"its blessing\") or to the Redeemer (\"his blessing\"). Forman takes the first, Corder and Glyn the second."
+  },
+  "heut-jetzt": {
+   "flag": "score and poem differ",
+   "text": "The score has \"wenn noch einmal heut'\" (today), the 1877 poem \"wenn noch einmal jetzt\" (now)."
+  },
+  "gnade": {
+   "flag": "loaded word",
+   "text": "Gnade is mercy and also God's grace. Amfortas asks for death as if it were grace. The poem has the full form \"Einzige\"."
+  },
+  "zernagt": {
+   "flag": "hard word order",
+   "text": "In plain order: may the wound, the poison, die away; may the heart, which it gnaws through, go stiff. \"das es zernagt\" belongs to Herz, which comes after it. es is the poison."
+  },
+  "ruhe": {
+   "flag": "loaded word",
+   "text": "Ruhe is rest and also peace. For Amfortas it means death. Corder's \"release\" is freer."
+  },
+  "enthuellet": {
+   "flag": "score and poem differ",
+   "text": "The score has \"Enthüllet den Gral\", the 1877 poem \"Enthüllet den Schrein\" (the shrine). Corder and Forman follow the poem. The command is plural, so it goes to those who carry the shrine."
+  },
+  "dein-vater": {
+   "flag": "score and poem differ",
+   "text": "The score has \"dein Vater\" (your father), the scan of the 1877 poem \"der Vater\" (the father)."
+  },
+  "umnachten": {
+   "flag": "loaded word",
+   "text": "umnachten is to surround with night. It is also said of a mind going dark. Forman takes the second sense (\"my soul is darkened\"), Corder the first."
+  },
+  "wahnsinnige": {
+   "flag": "who is meant",
+   "text": "Wahnsinnige is a cry to the knights: you madmen. Corder has \"Insanity!\", which makes it a general remark."
+  },
+  "doch-nur": {
+   "flag": "two readings",
+   "text": "\"könnt ihr doch Tod nur mir geben\": with the verb first and doch it gives a reason, \"since death is all you can give me\". The score ends it with a question mark, the poem with an exclamation mark. Corder's \"Rather I bid ye to slay me\" is a different thought."
+  },
+  "vergiftet": {
+   "flag": "hard word order",
+   "text": "\"Das mich vergiftet\" is \"that which poisons me\", and it points ahead to Blut. His own blood is the poison."
+  },
+  "schwerte": {
+   "flag": "old form",
+   "text": "Schwerte is an older plural of Schwert; today it is Schwerter, which Glyn's score prints."
+  },
+  "goes-on": {
+   "flag": "goes on in the next stretch",
+   "text": "The sentence goes on on page 251 (\"tief, tief hinein, bis an's Heft!\" in the poem). Join the two halves and translate them as one."
+  },
+  "poem-changes": {
+   "flag": "score and poem differ",
+   "text": "The poem has \"der Gott selbst einst zur Pflege sich gab\", the score \"der Gott einst selbst\". The meaning is the same."
+  }
+ },
+ "stage": [
+  {
+   "bar": 7,
+   "beat": 0,
+   "german": "(In gewölbten Gängen stets anwachsend vernehmbares Geläute.)",
+   "english": "(In vaulted passages, a ringing of bells is heard, growing all the time.)",
+   "note": "The print has \"stest\" for \"stets\", a printing slip."
+  },
+  {
+   "bar": 11,
+   "beat": 0,
+   "german": "(Dunkele gewölbte Gänge. Anwachsendes Glockengeläute.)",
+   "english": "(Dark vaulted passages. The ringing of bells grows.)"
+  },
+  {
+   "bar": 29,
+   "beat": 0,
+   "german": "(Hier öffnen sich die Felsenwände und die grosse Grals-Halle, wie im ersten Aufzuge, nur ohne Speisetafeln, stellt sich wieder dar. — Düstere Beleuchtung. — Von der einen Seite ziehen die, Titurel's Leiche im Sarge tragenden, Ritter herein; von der anderen Seite die Amfortas im Siechbette geleitenden, vor diesem der verhüllte Schrein mit dem Grale.)",
+   "english": "(Here the walls of rock open and the great hall of the Grail appears again, as in the first act, only without the dining tables. — Gloomy light. — From one side come the knights who carry Titurel's body in the coffin; from the other side those who escort Amfortas on his sickbed, with the covered shrine with the Grail before him.)"
+  },
+  {
+   "bar": 35,
+   "beat": 0,
+   "german": "Erster Zug (mit Amfortas)",
+   "english": "First procession (with Amfortas)"
+  },
+  {
+   "bar": 44,
+   "beat": 0,
+   "german": "(Während die beiden Züge an einander vorbeischreiten.)",
+   "english": "(While the two processions walk past each other.)"
+  },
+  {
+   "bar": 44,
+   "beat": 3,
+   "german": "Zweiter Zug (mit Titurel's Leiche).",
+   "english": "Second procession (with Titurel's body)."
+  },
+  {
+   "bar": 80,
+   "beat": 3,
+   "german": "(Amfortas ist jetzt auf das Ruhebett hinter dem Gralstische niedergelassen, der Sarg davor niedergesetzt worden: die Ritter wenden sich mit dem Folgenden an Amfortas.)",
+   "english": "(Amfortas has now been let down onto the couch behind the Grail table, and the coffin set down in front of it: with what follows the knights turn to Amfortas.)"
+  },
+  {
+   "bar": 94,
+   "beat": 0,
+   "german": "(sich matt ein wenig aufrichtend.)",
+   "english": "(raising himself a little, weakly.)"
+  },
+  {
+   "bar": 104,
+   "beat": 0,
+   "german": "(Der Sarg wird geöffnet. — Beim Anblick der Leiche Titurel's bricht Alles in einen jähen Wehruf aus.)",
+   "english": "(The coffin is opened. — At the sight of Titurel's body all break into a sudden cry of woe.)"
+  },
+  {
+   "bar": 111,
+   "beat": 0,
+   "german": "(von seinem Lager sich hoch aufrichtend, zur Leiche gewendet).",
+   "english": "(raising himself high from his couch, turned to the body)."
+  },
+  {
+   "bar": 166,
+   "beat": 0,
+   "german": "(Die Ritter drängen sich näher an Amfortas heran.)",
+   "english": "(The knights press closer to Amfortas.)"
+  },
+  {
+   "bar": 172,
+   "beat": 2,
+   "german": "(Amfortas springt in wüthender Verzweiflung auf, und stürzt sich unter die zurückweichenden Ritter.)",
+   "english": "(Amfortas leaps up in raging despair and throws himself among the knights, who draw back.)"
+  },
+  {
+   "bar": 183,
+   "beat": 2,
+   "german": "(Er reisst sich das Gewand auf.)",
+   "english": "(He tears open his robe.)"
+  }
+ ]
+}

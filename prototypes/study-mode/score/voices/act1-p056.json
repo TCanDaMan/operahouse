@@ -1047,5 +1047,23 @@
    "german": "Langes Schweigen.",
    "english": "Long silence."
   }
- ]
+ ],
+ "third_reading": {
+  "by": "Transcribe the swan scene, Act I",
+  "bars": "all, 1-184",
+  "differences": [
+   {
+    "bar": 4,
+    "what": "right hand, last beat: E sharp is printed, E natural had been entered (both chords)",
+    "right": "third"
+   },
+   {
+    "bar": 59,
+    "what": "middle voice, last triplet note: B flat is printed (one flat), B double flat had been entered",
+    "right": "third"
+   }
+  ],
+  "doubtful": "Bar 61, beat 4, left hand: D flat by the rule, D natural would be the more usual turn. Compare with the full score.",
+  "not_compared": "slurs, accents, dots and hairpins"
+ }
 }

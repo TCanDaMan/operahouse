@@ -1529,7 +1529,7 @@ R1 135 | 0+4:r
 L1 135 | 0+.75:~Bb2 .75+.25%:A2,Bb2 1+1%:Db3,Cb3,Bb2 2+1:Bb2 3+.5:r 3.5+.5:Bb2
 M 135 0 L1 slur 135 5/3
 M 135 3.5 L1 wedge
-R1 136 | 0+2:F4,A4 2+1.5:D4,F4 3.5+.5:B3,D4
+R1 136 | 0+2:F4,A4 2+1.5:D4,F4 3.5+.5:Bb3,D4
 L1 136 | 0+.5:A2,D3 .5+3.5:r
 M 136 0 U p
 M 136 0 U (Clar.)
@@ -1537,7 +1537,7 @@ M 136 0 R1 slur 137 0
 M 136 0 L1 wedge
 V kun 137 | 0+.5:G4=Die- .5+.5:D4=nen, 1+3:r
 # ? bar 137: the rests of the upper staff add up to half a beat too little in the print
-R1 137 | 0+1:G3,B3 1+3:r
+R1 137 | 0+1:G3,Bb3 1+3:r
 L1 137 | 0+.5:E2,D3 .5+1.5:r 2+.5:A2,C#3,E3,A3 2.5+1.5:r
 M 137 0 L p
 M 137 2 L p
@@ -1551,7 +1551,7 @@ M 138 0 L p
 M 138 1.5 U (Vl. ohne Dämpf.)
 M 138 1.5 R1 slur 138 2
 M 138 2 R1 slur 140 3.5
-U1 139 | 0+3:A3 3+1:B3
+U1 139 | 0+3:A3 3+1:Bb3
 I1 139 | 0+3:x 3+1:F#3
 D1 139 | 0+1:r 1+1:/F#3 2+1:\C3 3+1:Bb2
 S1 139 | 0+3:~D3 3+1:x
@@ -1590,7 +1590,7 @@ M 143 0 U p
 M 143 0 L p
 M 143 3 U p
 V gur 144 | 0+.5:Eb3=Kräu- .5+.5:Eb3=ter 1+.5:r 1.5+.5:D3=und 2+.5:C#3=Wur- 2.5+.5:C#3=zeln 3+1:r
-R1 144 | 0+1:r 1+1:B3,Eb4 2+1:r 3+1:B3,C#4
+R1 144 | 0+1:r 1+1:Bb3,Eb4 2+1:r 3+1:Bb3,C#4
 L1 144 | 0+1:r 1+1:G2,D3 2+1:r 3+1:G2,E3
 V gur 145 | 0+1/3:C3=fin- 1/3+1/3:C3=det 2/3+1/3:C3=ein 1+1/3:Eb3=Je- 4/3+1/3:F3=der 5/3+1/3:Gb3=sich 2+1:A2=selbst, 3+1:r
 R1 145 | 0+4:r
