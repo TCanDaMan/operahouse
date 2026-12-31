@@ -266,12 +266,35 @@ dialog{width:100%;margin:auto auto 0;border-radius:20px 20px 0 0;max-width:100%;
 .ways svg{width:100%;max-height:120px}.ways b{display:block;font:400 28px/1.1 var(--serif);letter-spacing:-.03em}.ways span{font-size:15px;font-weight:400}
 @media(max-width:760px){.ways{grid-template-columns:1fr;gap:10px}.ways button{flex-direction:row;align-items:center;padding:10px 14px;gap:14px}.ways svg{width:128px;flex:none}.ways b{font-size:25px}.door p{margin:8px 0 18px}.looks .tabs button{padding:0 9px;font-size:13px}.zoom button:nth-child(2){min-width:58px}}
 @media(max-width:760px){.studio.along #bookmark{display:none}}
+
+.full{display:grid;gap:14px;max-width:1080px;margin:auto}.full>*{min-width:0}
+.fmap{position:relative;height:170px;border-radius:15px;overflow:hidden;cursor:pointer;touch-action:pan-y}
+.fmap canvas{width:100%;height:100%;display:block}.fmap i{position:absolute;top:0;bottom:0;width:2px;background:var(--red);left:0;pointer-events:none}
+.fmap span{position:absolute;bottom:3px;font-size:13px;font-weight:600;padding-left:5px;border-left:1.5px solid #182e2b88;pointer-events:none;white-space:nowrap}
+.fwho h2{font-size:30px}.fwho .tabs button{padding:0 14px}
+.fbox{overflow-x:auto;scrollbar-width:none}.full+*{}
+#fstaff{display:block;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+#fstaff text{font-family:"Noto Music","Apple Symbols","Segoe UI Symbol","DejaVu Sans",serif}
+#fstaff .num{font:600 12px "Helvetica Neue",Arial,sans-serif;fill:#53615a}#fstaff .who{font:600 14px "Helvetica Neue",Arial,sans-serif}#fstaff .dyn{font-family:var(--serif);font-style:italic;font-weight:700}#fstaff .meter{font-family:var(--serif);font-weight:700}
+#fstaff g.sounding{color:var(--red);fill:var(--red);stroke:none}#fstaff .fr{opacity:0}#fstaff .fr.sounding{opacity:1;fill:none}
+.ftrans{display:flex;align-items:center;justify-content:center;gap:14px}.ftrans #fbar{flex:1;font-weight:600;color:var(--red)}.ftrans .fslow{flex:1;justify-content:flex-end}.fslow[aria-pressed=true]{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+#fplay{width:58px;height:58px;color:#fff}#fplay .i{width:25px;height:25px}
+.fmix{display:flex;flex-wrap:wrap;gap:8px}.fmix .tabs{flex:1 1 320px}.fmix .pill{min-height:52px}.fmix .pill[aria-pressed=true]{background:var(--ink);color:#fff}
+.pit{background:#26201d;border-radius:22px;padding:16px 12px 14px;display:grid;gap:7px;justify-items:center;color:#d8c9b2}
+.pit>div{display:flex;gap:6px;justify-content:center;width:100%}.pit>div:nth-child(1){max-width:62%}.pit>div:nth-child(2){max-width:76%}.pit>div:nth-child(3){max-width:64%}
+.pit button{flex:1;flex-direction:column;gap:5px;font-size:14px;border-radius:12px;padding:8px 2px;min-height:56px;background:#3a302b;--on:0;white-space:nowrap}
+.pit button[aria-pressed=true]{background:#fffdf6;color:var(--ink);font-weight:700}
+.pit i{display:flex;gap:4px}.pit b{width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,#ffcf6b calc(var(--on)*100%),#75675c);box-shadow:0 0 calc(var(--on)*14px) calc(var(--on)*4px) #ffb84a}
+.hint .link{display:inline;min-height:0;font-size:16px;text-decoration:underline}
+@media(max-width:760px){.fmap{height:112px}.fmap span{font-size:11px;padding-left:3px}.pit{padding:12px 8px;border-radius:16px}.pit>div{gap:4px;max-width:100%!important}.pit button{font-size:12px}.fwho h2{font-size:26px}.fwho .tabs button{padding:0 10px}.full{gap:11px}.fmix .tabs button{font-size:13px}}
 </style>
 </head>
 <body>
 <header class="wrap"></header>
 <main id="app" class="wrap" tabindex="-1"></main>
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+<script src="score-data.js"></script>
+<script src="full.js"></script>
 <script>
 'use strict'
 const $=id=>document.getElementById(id)
@@ -637,13 +660,13 @@ function home(){
  return '<div class="poster">'+art('hero')+'<div><div class="kicker">Richard Wagner</div><h1>Parsifal</h1><div class="split"><button data-do="open:0" class="pill hot">'+icon(source?'arrow':'play')+['Start with the tune','Follow my recording','Follow silently'][source]+'</button><button aria-label="Listening mode" title="Listening mode" data-do="source">'+icon('down')+'</button></div></div></div>'+
  '<section class="section"><div class="between whole"><h2>The whole opera</h2>'+keys()+'</div>'+pan()+'</section>'+
  '<section class="section"><div class="between"><h2>Listening paths</h2><div class="pathArrows">'+ib('prev','scroll:-1','Previous paths')+ib('next','scroll:1','Next paths')+'</div></div><div class="paths">'+paths.map((p,i)=>'<button class="path" data-do="path:'+i+'">'+art(i)+p+icon('up')+'</button>').join('')+'</div></section>'+
- '<section class="section"><div class="between"><h2>Prelude</h2><button class="link" data-do="map">'+icon('map')+'Opera map</button></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
+ '<section class="section"><div class="between"><h2>The prelude, every instrument</h2></div>'+FULL.map()+'<div class="hands" style="margin-top:14px"><button class="pill" data-do="full:1">Open the score</button><button class="pill line" data-do="fsit:tb">Sit with the trombones</button></div></section><section class="section"><div class="between"><h2>Short passages</h2></div><div class="list">'+titles.map((_,i)=>passage(i)).join('')+'</div></section>'
 }
 function render(){
  observe.disconnect();header()
  document.body.classList.toggle('atdoor',view==='door')
- $('app').innerHTML=view==='door'?door():view==='home'?home():view==='houses'?houses():player()
- document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads()
+ $('app').innerHTML=view==='door'?door():view==='home'?home():view==='houses'?houses():view==='full'?FULL.html():player()
+ document.querySelectorAll('canvas.art').forEach(el=>observe.observe(el));threads();FULL.after()
  if(view==='listen'||view==='practice')update(true)
 }
 
@@ -794,6 +817,7 @@ function room(seat){
  return c
 }
 function halt(){
+ if(FULL.on)FULL.stop()
  cancelAnimationFrame(raf)
  if(session){
   session.gain.setTargetAtTime(0,ctx.currentTime,.01)
@@ -1224,7 +1248,7 @@ function path(n,short=false){
  entry('5 minutes','Picture the ending','Read the three acts. Then turn your phone off. Save one question for the journey home. Who needed rescuing?')+overview(0)),
  entry('Act I · Prelude','Follow a sound','A motif is a musical idea you can recognise when it comes back.')+titles.map((_,i)=>passage(i)).join('')+item('The tune finds words','act:3','Act I')+item('The Grail changes shape','act:1','Act II')+item('The last words','return','Act III'),
  entry('Bars 1–6','Bass trombone','Your part is six bars of listening. Find the four instruments holding the line together.')+item('Hear the players','players')+
- entry('The next statement','Under the trumpet','When the tune comes back, you join the horns and bassoons on soft chords. Listen up through the flutes and clarinets for the trumpet, oboes and violins.')+item('Take the bass trombone part','chair'),
+ entry('The next statement','Under the trumpet','When the tune comes back, you join the horns and bassoons on soft chords. Listen up through the flutes and clarinets for the trumpet, oboes and violins.')+item('See the trombone parts','fsit:tb'),
  entry('Bars 3–5','Can pain teach compassion?','The tune falls, then reaches up again. The spear that made the wound will have to heal it. Does the music let you separate hurt from healing?')+item('Hear the fall','hear:2','Bar 3')+
  entry('Act I → Act III','What changes?','Parsifal sees the king in agony long before he knows how to help. Listen for the same music when looking finally becomes acting.')+item('The last words','return'),
  entry('Bayreuth · 1882','Make a place','Imagine building the Grail’s temple as the top voice climbs. The premiere put the knights in a richly detailed hall.')+passage(1)+
@@ -1294,6 +1318,7 @@ function act(action,button){
   if(sheet.open)sheet.querySelectorAll('audio').forEach(a=>a.pause())
   sheet.close()
  }
+ if(FULL.act(cmd,arg))return
  switch(cmd){
   case 'only':only=only===arg?'':arg;document.querySelectorAll('.pan').forEach(p=>p.dataset.only=only);button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='only:'+only));if(only)playMotif(only);break
   case 'motif':playMotif(arg);break
@@ -1333,7 +1358,7 @@ function act(action,button){
    if(muted.has(i))muted.delete(i);else muted.add(i)
    if(playing)play()
    update(true);document.querySelector('[data-do="'+action+'"]').focus({preventScroll:true});break
-  case 'look':look=i;save_();{const y=scrollY;render();scrollTo(0,y)}document.querySelector('[data-do="'+action+'"]')?.focus({preventScroll:true});break
+  case 'look':look=i;save_();if(view==='full')FULL.stop();{const y=scrollY;render();scrollTo(0,y)}document.querySelector('[data-do="'+action+'"]')?.focus({preventScroll:true});break
   case 'reads':look=i;save_();view='home';render();scrollTo(0,0);break
   case 'shape':{const [a,z]=arg.split('-').map(Number);playShape(a,z);break}
   case 'zoom':show('Zoom',choices(levels,zoom,'level'));break
@@ -1419,12 +1444,13 @@ document.addEventListener('change',({target})=>{
  update(true)
 })
 document.addEventListener('keydown',e=>{
+ if(view==='full'&&e.key===' '&&!sheet.open&&!e.target.closest('button,input')){e.preventDefault();FULL.toggle();return}
  if(sheet.open||!$('toggle')||e.ctrlKey||e.altKey||e.metaKey||e.target.closest('input,select,textarea,a'))return
  if(e.key===' '&&!e.target.closest('button')){e.preventDefault();$('toggle').click()}
- if(view==='houses')return
+ if(view==='houses'||view==='full')return
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
 })
-new ResizeObserver(()=>{drawRib();threads();two()}).observe($('app'))
+new ResizeObserver(()=>{drawRib();threads();two();if(!FULL.on)FULL.draw()}).observe($('app'))
 render()
 </script>
 </body>
