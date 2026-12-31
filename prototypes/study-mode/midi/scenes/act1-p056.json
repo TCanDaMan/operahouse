@@ -1,0 +1,626 @@
+{
+ "scene": "act1-p056",
+ "bars": 184,
+ "seconds": 828.56,
+ "orchestra": [
+  {
+   "track": 1,
+   "part": "fl1",
+   "name": "Flute 1",
+   "patch": "Flute Solo",
+   "seat": 57
+  },
+  {
+   "track": 2,
+   "part": "fl2",
+   "name": "Flute 2",
+   "patch": "Flute Solo",
+   "seat": 60
+  },
+  {
+   "track": 3,
+   "part": "fl3",
+   "name": "Flute 3",
+   "patch": "Flute Solo",
+   "seat": 63
+  },
+  {
+   "track": 4,
+   "part": "ob1",
+   "name": "Oboe 1",
+   "patch": "Oboe",
+   "seat": 71
+  },
+  {
+   "track": 5,
+   "part": "ob2",
+   "name": "Oboe 2",
+   "patch": "Oboe",
+   "seat": 74
+  },
+  {
+   "track": 6,
+   "part": "ob3",
+   "name": "Oboe 3",
+   "patch": "Oboe",
+   "seat": 77
+  },
+  {
+   "track": 7,
+   "part": "eh",
+   "name": "English horn",
+   "patch": "English Horn",
+   "seat": 77
+  },
+  {
+   "track": 8,
+   "part": "cl1",
+   "name": "Clarinet 1",
+   "patch": "Clarinet Solo",
+   "seat": 51
+  },
+  {
+   "track": 9,
+   "part": "cl2",
+   "name": "Clarinet 2",
+   "patch": "Clarinet Solo",
+   "seat": 54
+  },
+  {
+   "track": 10,
+   "part": "cl3",
+   "name": "Clarinet 3",
+   "patch": "Clarinet Solo",
+   "seat": 57
+  },
+  {
+   "track": 11,
+   "part": "bcl",
+   "name": "Bass clarinet",
+   "patch": "Bass Clarinet if Logic has one, otherwise Clarinet Solo",
+   "seat": 60,
+   "check": "patch name"
+  },
+  {
+   "track": 12,
+   "part": "bn1",
+   "name": "Bassoon 1",
+   "patch": "Bassoon Solo",
+   "seat": 76
+  },
+  {
+   "track": 13,
+   "part": "bn2",
+   "name": "Bassoon 2",
+   "patch": "Bassoon Solo",
+   "seat": 79
+  },
+  {
+   "track": 14,
+   "part": "bn3",
+   "name": "Bassoon 3",
+   "patch": "Bassoon Solo",
+   "seat": 82
+  },
+  {
+   "track": 15,
+   "part": "cbn",
+   "name": "Contrabassoon",
+   "patch": "Bassoon Solo",
+   "seat": 84
+  },
+  {
+   "track": 16,
+   "part": "hn1",
+   "name": "Horn 1",
+   "patch": "French Horn Solo",
+   "seat": 40
+  },
+  {
+   "track": 17,
+   "part": "hn2",
+   "name": "Horn 2",
+   "patch": "French Horn Solo",
+   "seat": 43
+  },
+  {
+   "track": 18,
+   "part": "hn3",
+   "name": "Horn 3",
+   "patch": "French Horn Solo",
+   "seat": 46
+  },
+  {
+   "track": 19,
+   "part": "hn4",
+   "name": "Horn 4",
+   "patch": "French Horn Solo",
+   "seat": 49
+  },
+  {
+   "track": 20,
+   "part": "tp1",
+   "name": "Trumpet 1",
+   "patch": "Trumpets",
+   "seat": 82
+  },
+  {
+   "track": 21,
+   "part": "tp2",
+   "name": "Trumpet 2",
+   "patch": "Trumpets",
+   "seat": 85
+  },
+  {
+   "track": 22,
+   "part": "tp3",
+   "name": "Trumpet 3",
+   "patch": "Trumpets",
+   "seat": 88
+  },
+  {
+   "track": 23,
+   "part": "tb1",
+   "name": "Trombone 1",
+   "patch": "Trombones",
+   "seat": 90
+  },
+  {
+   "track": 24,
+   "part": "tb2",
+   "name": "Trombone 2",
+   "patch": "Trombones",
+   "seat": 93
+  },
+  {
+   "track": 25,
+   "part": "tb3",
+   "name": "Trombone 3",
+   "patch": "Trombones",
+   "seat": 96
+  },
+  {
+   "track": 26,
+   "part": "tu",
+   "name": "Tuba",
+   "patch": "Tuba",
+   "seat": 97
+  },
+  {
+   "track": 27,
+   "part": "timp",
+   "name": "Timpani",
+   "patch": "Timpani",
+   "seat": 50
+  },
+  {
+   "track": 28,
+   "part": "timp2",
+   "name": "Timpani 2",
+   "patch": "Timpani",
+   "seat": 53
+  },
+  {
+   "track": 29,
+   "part": "stp",
+   "name": "Stage trumpets",
+   "patch": "Trumpets",
+   "seat": 22
+  },
+  {
+   "track": 30,
+   "part": "stb1",
+   "name": "Stage trombones 1",
+   "patch": "Trombones",
+   "seat": 16
+  },
+  {
+   "track": 31,
+   "part": "stb2",
+   "name": "Stage trombones 2",
+   "patch": "Trombones",
+   "seat": 19
+  },
+  {
+   "track": 32,
+   "part": "drum",
+   "name": "Side drum",
+   "patch": "snare of an orchestral drum kit",
+   "seat": 24,
+   "check": "patch name, and the key that plays the snare (written as 38)"
+  },
+  {
+   "track": 33,
+   "part": "bell1",
+   "name": "Grail bells 1",
+   "patch": "Tubular Bells",
+   "seat": 104,
+   "check": "whether the patch reaches down to E2 (key 40); if not, play an octave higher and lower the recording"
+  },
+  {
+   "track": 34,
+   "part": "bell2",
+   "name": "Grail bells 2",
+   "patch": "Tubular Bells",
+   "seat": 107,
+   "check": "whether the patch reaches down to E2 (key 40); if not, play an octave higher and lower the recording"
+  },
+  {
+   "track": 35,
+   "part": "vn1",
+   "name": "Violins 1",
+   "patch": "Studio Violins 1",
+   "seat": 32
+  },
+  {
+   "track": 36,
+   "part": "vn1",
+   "name": "Violins 1 (divided)",
+   "patch": "Studio Violins 1",
+   "seat": 32
+  },
+  {
+   "track": 37,
+   "part": "vn1",
+   "name": "Violins 1 (tremolo)",
+   "patch": "Studio Strings, tremolo",
+   "seat": 32
+  },
+  {
+   "track": 38,
+   "part": "vn2",
+   "name": "Violins 2",
+   "patch": "Studio Violins 2",
+   "seat": 47
+  },
+  {
+   "track": 39,
+   "part": "vn2",
+   "name": "Violins 2 (divided)",
+   "patch": "Studio Violins 2",
+   "seat": 47
+  },
+  {
+   "track": 40,
+   "part": "vn2",
+   "name": "Violins 2 (tremolo)",
+   "patch": "Studio Strings, tremolo",
+   "seat": 47
+  },
+  {
+   "track": 41,
+   "part": "vn2",
+   "name": "Violins 2 (pizzicato)",
+   "patch": "Studio Strings, pizzicato",
+   "seat": 47
+  },
+  {
+   "track": 42,
+   "part": "va",
+   "name": "Violas",
+   "patch": "Studio Violas",
+   "seat": 78
+  },
+  {
+   "track": 43,
+   "part": "va",
+   "name": "Violas (divided)",
+   "patch": "Studio Violas",
+   "seat": 78
+  },
+  {
+   "track": 44,
+   "part": "va",
+   "name": "Violas (tremolo)",
+   "patch": "Studio Strings, tremolo",
+   "seat": 78
+  },
+  {
+   "track": 45,
+   "part": "va",
+   "name": "Violas (pizzicato)",
+   "patch": "Studio Strings, pizzicato",
+   "seat": 78
+  },
+  {
+   "track": 46,
+   "part": "vc",
+   "name": "Cellos",
+   "patch": "Studio Cellos",
+   "seat": 88
+  },
+  {
+   "track": 47,
+   "part": "vc",
+   "name": "Cellos (divided)",
+   "patch": "Studio Cellos",
+   "seat": 88
+  },
+  {
+   "track": 48,
+   "part": "vc",
+   "name": "Cellos (tremolo)",
+   "patch": "Studio Strings, tremolo",
+   "seat": 88
+  },
+  {
+   "track": 49,
+   "part": "vc",
+   "name": "Cellos (pizzicato)",
+   "patch": "Studio Strings, pizzicato",
+   "seat": 88
+  },
+  {
+   "track": 50,
+   "part": "cb",
+   "name": "Basses",
+   "patch": "Studio Basses",
+   "seat": 98
+  },
+  {
+   "track": 51,
+   "part": "cb",
+   "name": "Basses (tremolo)",
+   "patch": "Studio Strings, tremolo",
+   "seat": 98
+  },
+  {
+   "track": 52,
+   "part": "cb",
+   "name": "Basses (pizzicato)",
+   "patch": "Studio Strings, pizzicato",
+   "seat": 98
+  }
+ ],
+ "strings": [
+  {
+   "track": 1,
+   "part": "vn1",
+   "name": "Violins 1",
+   "patch": "Violins 1",
+   "seat": 32
+  },
+  {
+   "track": 2,
+   "part": "vn1",
+   "name": "Violins 1 (divided)",
+   "patch": "Violins 1",
+   "seat": 32
+  },
+  {
+   "track": 3,
+   "part": "vn2",
+   "name": "Violins 2",
+   "patch": "Violins 2",
+   "seat": 47
+  },
+  {
+   "track": 4,
+   "part": "vn2",
+   "name": "Violins 2 (divided)",
+   "patch": "Violins 2",
+   "seat": 47
+  },
+  {
+   "track": 5,
+   "part": "va",
+   "name": "Violas",
+   "patch": "Violas",
+   "seat": 78
+  },
+  {
+   "track": 6,
+   "part": "va",
+   "name": "Violas (divided)",
+   "patch": "Violas",
+   "seat": 78
+  },
+  {
+   "track": 7,
+   "part": "vc",
+   "name": "Cellos",
+   "patch": "Cellos",
+   "seat": 88
+  },
+  {
+   "track": 8,
+   "part": "vc",
+   "name": "Cellos (divided)",
+   "patch": "Cellos",
+   "seat": 88
+  },
+  {
+   "track": 9,
+   "part": "cb",
+   "name": "Basses",
+   "patch": "Basses",
+   "seat": 98
+  }
+ ],
+ "barStarts": [
+  0.0,
+  4.129,
+  8.158,
+  12.307,
+  16.559,
+  20.688,
+  24.717,
+  28.866,
+  33.276,
+  37.405,
+  41.434,
+  45.583,
+  49.993,
+  54.122,
+  58.151,
+  62.299,
+  66.552,
+  70.681,
+  74.71,
+  78.859,
+  83.111,
+  87.24,
+  91.269,
+  95.418,
+  99.67,
+  103.951,
+  107.98,
+  112.129,
+  116.381,
+  120.51,
+  124.539,
+  128.688,
+  132.94,
+  137.069,
+  141.248,
+  145.397,
+  149.649,
+  153.778,
+  157.808,
+  161.956,
+  166.208,
+  170.337,
+  174.367,
+  178.515,
+  182.768,
+  186.896,
+  190.926,
+  195.074,
+  199.327,
+  203.456,
+  207.485,
+  211.633,
+  215.886,
+  220.167,
+  224.196,
+  228.344,
+  232.597,
+  236.726,
+  240.755,
+  244.903,
+  249.156,
+  253.285,
+  257.314,
+  261.463,
+  265.715,
+  269.996,
+  274.025,
+  278.174,
+  282.426,
+  286.555,
+  290.584,
+  294.733,
+  298.985,
+  303.114,
+  307.143,
+  311.292,
+  315.544,
+  319.673,
+  323.852,
+  328.001,
+  332.253,
+  336.382,
+  343.64,
+  347.788,
+  352.041,
+  356.17,
+  360.199,
+  364.348,
+  368.6,
+  372.729,
+  376.758,
+  380.907,
+  385.159,
+  389.288,
+  393.318,
+  397.466,
+  401.719,
+  405.847,
+  409.877,
+  414.025,
+  418.278,
+  422.407,
+  426.436,
+  430.584,
+  434.837,
+  438.966,
+  442.995,
+  447.143,
+  451.396,
+  455.525,
+  459.554,
+  463.703,
+  468.113,
+  472.242,
+  476.271,
+  480.419,
+  484.672,
+  488.801,
+  492.83,
+  496.979,
+  501.389,
+  505.518,
+  509.547,
+  513.695,
+  517.948,
+  522.077,
+  526.106,
+  530.255,
+  534.507,
+  538.636,
+  542.665,
+  546.814,
+  551.224,
+  555.353,
+  559.382,
+  563.531,
+  567.783,
+  571.912,
+  575.941,
+  580.09,
+  584.342,
+  588.471,
+  592.501,
+  596.649,
+  600.902,
+  605.03,
+  609.06,
+  613.208,
+  617.461,
+  621.59,
+  625.769,
+  629.917,
+  634.17,
+  638.299,
+  642.478,
+  646.626,
+  650.879,
+  655.007,
+  661.052,
+  667.28,
+  673.658,
+  679.846,
+  685.891,
+  692.119,
+  698.497,
+  704.685,
+  710.73,
+  716.958,
+  723.336,
+  729.524,
+  736.282,
+  741.046,
+  746.153,
+  755.507,
+  765.085,
+  770.554,
+  776.159,
+  781.602,
+  791.18,
+  796.648,
+  802.254,
+  807.696,
+  817.274,
+  822.743
+ ]
+}

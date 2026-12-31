@@ -59,6 +59,11 @@
   "without_strings": 0.4
  },
  "families": {
+  "bcl": {"name": "Bass clarinet", "sound": "now", "patches": {"now": "Bass Clarinet if Logic has one, otherwise Clarinet Solo"}, "check": "patch name", "players": 1, "picked": "Claude, waits for Tyler", "seat": 60, "hall": -6.5, "gain": 0, "control": "CC11 is loudness and tone; CC1 stays at 0"},
+  "stp": {"name": "Stage trumpets (six in unison)", "sound": "section", "patches": {"section": "Trumpets"}, "players": 1, "picked": "Claude, waits for Tyler", "seat": 22, "hall": 4, "gain": -5, "place": "behind the scene: mostly hall, little direct sound", "control": "CC11 is loudness and tone; CC1 stays at 0"},
+  "stb": {"name": "Stage trombones (six in unison)", "sound": "section", "patches": {"section": "Trombones"}, "players": 2, "picked": "Claude, waits for Tyler", "seat": 16, "hall": 4, "gain": 1, "place": "behind the scene: mostly hall, little direct sound", "control": "CC11 is loudness and tone; CC1 stays at 0"},
+  "drum": {"name": "Side drum on stage", "sound": "section", "patches": {"section": "snare of an orchestral drum kit"}, "check": "patch name, and the key that plays the snare (written as 38)", "players": 1, "picked": "Claude, waits for Tyler", "seat": 24, "hall": 4, "gain": -6, "control": "touch is loudness; the roll is written as about 13 strokes a second"},
+  "bell": {"name": "Grail bells", "sound": "now", "patches": {"now": "Tubular Bells"}, "check": "whether the patch reaches down to E2 (key 40); if not, play an octave higher and lower the recording", "players": 2, "picked": "Claude, waits for Tyler", "seat": 104, "hall": 2, "gain": 0, "place": "high up in the dome: far away, long hall", "control": "touch is loudness; notes ring on"},
   "fl": {
    "name": "Flutes",
    "sound": "now",

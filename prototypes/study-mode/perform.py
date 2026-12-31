@@ -45,6 +45,7 @@ PULSE={'fl1','fl2','fl3','cl1','cl2','cl3'}
 SECTION={'vn1','vn2','va','vc','cb'}
 # seconds each group speaks early (-) or late (+): basses and low winds speak slowly, so they start a hair sooner
 SPEAK=dict(cb=-.018,vc=-.010,cbn=-.018,tu=-.015,bn1=-.004,bn2=-.004,bn3=-.004,timp=.004)
+DRUMS={'timp'}      # rolls written out stroke by stroke; scene.py adds the second timpani and the side drum
 STUDIO={'tp1','tp2','tp3','tb1','tb2','tb3','vn1','vn2','va','vc','cb'}
 SEAT={k:v['seat'] for k,v in TEMPLATE['families'].items()}   # 64 is the middle; the numbers live in template/orchestra.json
 seat=lambda p:SEAT.get(p) or SEAT[p[:-1]]+dict(zip('1234',(0,3,6,9)))[p[-1]]
@@ -130,11 +131,11 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 if studio: c1=round(8+119*v); c11=round(74+53*v)
                 else:
                     c11=round(26+101*v**.85); c1=0
-                    if p=='timp': c11=110                                                 # a drum's loudness is in the strokes
+                    if p in DRUMS: c11=110                                                 # a drum's loudness is in the strokes
                 if (c11,c1)!=prev:
                     x=max(0,q-lo); ev+=[(x,mido.Message('control_change',control=11,value=c11,channel=ch)),(x,mido.Message('control_change',control=1,value=c1,channel=ch))]; prev=(c11,c1)
                 q+=STEP/4 if p[:2]=='tp' else STEP
-            if p!='timp' and how!='pizzicato':          # each line sits a few cents off its neighbours, and moves
+            if p not in DRUMS and how!='pizzicato':          # each line sits a few cents off its neighbours, and moves
                 base=rnd.uniform(-3,3)
                 for i in range(int(ck.end)+1): ev.append((float(i),mido.Message('pitchwheel',pitch=round((base+2*math.sin(i*.9+ph))/200*8192),channel=ch)))
             pitches={(float(m['t']),m['midi']) for m in ns}
@@ -156,7 +157,7 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
                 if p in PULSE and again: v=v*TOUCH['pulse']
                 if p[:2]=='tp': v=12+(v-12)*TOUCH['trumpet']
                 on=max(0,on); off=max(off,on+.04)
-                if p=='timp' and 'tr' in n['marks']:                          # a roll is two sticks, about 13 strokes a second
+                if p in DRUMS and 'tr' in n['marks']:                          # a roll is two sticks, about 13 strokes a second
                     x,i=on,0
                     while x<off-.03*r:
                         g=30+88*loud(min(lo+x,e-.01))**.9-(5 if i%2 else 0)+(5 if i==0 else 0)+rnd.gauss(0,2.5)
