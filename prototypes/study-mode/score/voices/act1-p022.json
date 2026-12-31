@@ -2839,5 +2839,59 @@
    "german": "(sehr leise)",
    "english": "(very softly)"
   }
- ]
+ ],
+ "second_reading": {
+  "by": "Transcribe Amfortas's lament, Act I",
+  "bars": [
+   4,
+   5,
+   8,
+   16,
+   27,
+   38,
+   47,
+   55,
+   93,
+   105,
+   110,
+   114,
+   118,
+   135,
+   137,
+   145,
+   173,
+   176,
+   179,
+   181,
+   197,
+   207,
+   238,
+   243,
+   253,
+   262,
+   266,
+   274,
+   289,
+   314,
+   324,
+   326,
+   331,
+   337,
+   346
+  ],
+  "differences": [
+   {
+    "bar": 176,
+    "what": "lower staff: the third small note A1, before the last A2, was missing",
+    "right": "second"
+   },
+   {
+    "bar": 314,
+    "what": "upper staff: sixteenths in turn (two beams), not a tremolo",
+    "right": "first"
+   }
+  ],
+  "page_count": "systems and bars counted on all 18 pages (22-39): 80 systems, 348 bars, none missing",
+  "not_checked": "marks (loudness, slurs, accents) were not compared"
+ }
 }
