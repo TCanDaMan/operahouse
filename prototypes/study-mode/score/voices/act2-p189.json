@@ -5,7 +5,68 @@
  },
  "poem_checked": false,
  "older_checked": false,
- "second_reading": {},
+ "second_reading": {
+  "by": "Parsifal pages 213-228 thread (claude/project-thread-ixc6zj)",
+  "bars": [
+   9,
+   18,
+   41,
+   45,
+   46,
+   55,
+   72,
+   90,
+   96,
+   118,
+   119,
+   126,
+   129,
+   133,
+   134,
+   160,
+   163,
+   170,
+   176,
+   180,
+   224,
+   225,
+   228,
+   237,
+   243,
+   254
+  ],
+  "differences": [
+   {
+    "bar": 160,
+    "what": "the sharp belongs to the G, not the F: G sharp and F natural in both hands (first: F sharp and G)",
+    "right": "second"
+   }
+  ],
+  "also_looked_at": [
+   {
+    "bar": 107,
+    "what": "the natural belongs to the B, not the A: B natural and A flat (first: B flat and A natural)",
+    "right": "second"
+   },
+   {
+    "bar": 159,
+    "what": "same chord as bar 160: G sharp and F natural",
+    "right": "second"
+   },
+   {
+    "bars": [
+     139,
+     186,
+     195,
+     198,
+     218
+    ],
+    "what": "doubtful bars: the first reading fits the print best; left as typed, still to be compared with the full score",
+    "right": "first"
+   }
+  ],
+  "note": "1 wrong bar in 26 drawn. Bars 107 and 159 were not drawn; they were corrected as well."
+ },
  "statements": [
   {
    "passage": "Parsifal's answer",

@@ -73,6 +73,7 @@ K 213 2
 N kun soprano A3 B5 | Kundry
 N par tenor C3 A4 | Parsifal
 N kli bass E2 F4 | Klingsor
+# octave checked: kli (his whole part here is printed above the bass staff, D4 to G sharp 3)
 W 14 0 Immer im Zeitmaass bewegt.
 W 14 0 Immer leidenschaftlich.
 W 41 0 quarter = quarter
@@ -984,8 +985,8 @@ M 107 3 R1 wedge
 M 107 10/3 R1 wedge
 M 107 11/3 R1 wedge
 V par 107 | 0+2:F4=Lieb' 2+.5:r 2.5+1:F4=und 3.5+.5:F4=Er-
-# ? bar 107 R1: the natural is printed only before the lower A of the horn chord; the A at the top of the half-note chord is taken as natural too
-R1 107 | 0+.75:A3,Bb3,F4 .75+.25:A3,Bb3,F4 1+2:Bb3,F4,A4 3+1%:A3&C4&F4,F3&A3&C4,A3&C4&F4
+# bar 107 R1: the natural stands at the height of the B (B natural); both As are flat by the key signature: D, F, A flat, B
+R1 107 | 0+.75:Ab3,B3,F4 .75+.25:Ab3,B3,F4 1+2:B3,F4,Ab4 3+1%:Ab3&C4&F4,F3&Ab3&C4,Ab3&C4&F4
 L1 107 | 0+2:D2,D3 2+1:Db2,Db3 3+1:C2,C3
 M 108 0 U fp
 M 108 0 L fp
@@ -1469,16 +1470,16 @@ M 159 1 L1 ^
 M 159 2 L1 ^
 V kun 159 | 0+1:D4=sein! 1+2:r
 V par 159 | 0+2.5:r 2.5+.5:D4=Ver-
-R1 159 | 0+1:r 1+2:D5,F#5,G5,C6
-L1 159 | 0+1:r 1+1:B1,B2 2+1:F#3,G3,D4
+R1 159 | 0+1:r 1+2:D5,F5,G#5,C6
+L1 159 | 0+1:r 1+1:B1,B2 2+1:F3,G#3,D4
 M 160 0 R1 slur 160 17/6
 M 160 0 L1 wedge
 M 160 .5 L ff
 M 160 .5 L (Bratsch.)
 M 160 .5 L1 slur 160 17/6
 V par 160 | 0+3:F4=geh',
-R1 160 | 0+.75:~D5,F#5,G5,C6 .75+.25:B5 1+1%:Bb5,A5,G#5,F#5 2+.5%:E5,Eb5 2.5+.5%:D5,B4,G#4
-L1 160 | 0+.5:B3,F#4,G4 .5+.5%:C5,B4 1+1%:Bb4,A4,G#4,F#4 2+.5%:E4,Eb4 2.5+.5%:D4,B3,G#3
+R1 160 | 0+.75:~D5,F5,G#5,C6 .75+.25:B5 1+1%:Bb5,A5,G#5,F5 2+.5%:E5,Eb5 2.5+.5%:D5,B4,G#4
+L1 160 | 0+.5:B3,F4,G#4 .5+.5%:C5,B4 1+1%:Bb4,A4,G#4,F4 2+.5%:E4,Eb4 2.5+.5%:D4,B3,G#3
 M 161 0 R1 wedge
 M 161 0 L1 wedge
 M 161 .5 U (Saiten.)

@@ -258,8 +258,8 @@ M 18 0 U slur 18 11/6
 M 18 2 U slur 18 23/6
 M 18 0 S1 slur 18 1
 M 18 2 S1 slur 18 3
-M 18 0 L slur 18 11/6
-M 18 2 L slur 18 23/6
+M 18 0 L slur 18 1.75
+M 18 2 L slur 18 3.75
 U1 19 | 0+1.5:Cb5 1.5+.5:Fb5 2+1.5:Bb4 3.5+.5:B4
 I1 19 | 0+2:E4,G4 2+1:F4 3+.5:F#4 3.5+.5:G4
 D1 19 | 0+2:x 2+2:Db4
@@ -576,7 +576,8 @@ M 36 1 D1 wedge-1.75
 M 36 1.75 U1 wedge
 M 36 2 U1 wedge
 M 36 2.5 U1 ^
-M 36 2.5 U1 slur 36 4
+# bar 36, beat 3 1/2: the slur runs from the upper voice to the G flat that opens the run on beat 4 (voice D1)
+M 36 2.5 U1 slur 36 3
 M 36 2.5 D1 slur 36 3
 M 36 3 D1 wedge-23/6
 M 36 0 L1 ^
@@ -617,6 +618,7 @@ M 38 .5 U (Vl.)
 M 38 1 U1 slur 39 0
 M 38 0 A1 slur 38 3
 M 38 0 D1 slur 38 1.5
+# this slur runs into the other hand, as printed
 M 38 1.5 D1 slur 38 2
 M 38 2 T1 slur 39 0
 M 38 0 L1 slur 39 0
@@ -1143,6 +1145,7 @@ L1 89 | 0+2:E2 2+2:^E2,B2,D3
 M 89 0 S1 (Celli.)
 M 89 0 U (mit bewegtem Ausdruck.)
 M 89 0 U1 slur 89 2
+# this slur runs into the other hand, as printed
 M 89 1/3 S1 slur 89 5/3
 M 89 2/3 L <
 M 89 5/3 L !
@@ -1374,6 +1377,7 @@ M 110 0 U (Hrn. gedämpft.)
 R1 111 | 0+4:~F3
 L1 111 | 0+4:r
 M 111 0 U dim.
+# this slur runs into the other hand, as printed
 M 111 0 R1 slur 112 0
 R1 112 | 0+4:r
 L1 112 | 0+1%:B2,B2,B2,B2 1+1:B2 2+.75:~B2 2.75+.25%:A#2,B2 3+1%:D3,C3,B2
@@ -1462,6 +1466,7 @@ S1 126 | 0+1:x 1+1:Db4 2+1:C4 3+1:Bb3
 M 126 0 U p
 M 126 0 U1 slur 127 0
 M 126 0 D1 slur 126 3
+# this slur runs into the other hand, as printed
 M 126 0 S1 slur 126 3
 V gur 127 | 0+1.5:B3=To- 1.5+.5:F#3=des- 2+1:F#3=schla- 3+.5:G3=fe 3.5+.5:G3=noch
 U1 127 | 0+3:F#4 3+1:G4
@@ -1645,8 +1650,8 @@ M 152 3.5 U !
 M 152 2 L <
 M 152 3.5 L !
 V gur 153 | 0+1:Bb3=Tag? 1+.5:Bb3=~ 1.5+1:r 2.5+1:G3=Oh! 3.5+.5:G3=~
-# ? bar 153, beat 3: no natural before the D5 after the Db5 of beat 1. Entered as Db5, the same key as the C#5 that follows
-U1 153 | 0+2:Db5 2+1.5:Db5 3.5+.5:C#5
+# ? bar 153, beat 3: no natural is printed before the D5 after the Db5 of beat 1. Entered as D natural: it leans on the C#5 that follows, as in bar 154; D flat would be the same key as that C#
+U1 153 | 0+2:Db5 2+1.5:D5 3.5+.5:C#5
 D1 153 | 0+2:Gb4 2+2:G4
 L1 153 | 0+2:Gb3,Bb3 2+2:E3,A#3
 M 153 0 U poco cresc.
@@ -1761,6 +1766,7 @@ D1 164 | 0+1:Db4 1+1:Bb3 2+1:Db4 3+1:Bb3
 L1 164 | 0+4:Ab1,Ab2
 M 164 .5 U pp
 M 164 0 D1 slur 164 3
+# this slur runs into the other hand, as printed
 M 164 3 D1 slur 165 2
 U1 165 | 0+.5:~F4,Db5 .5+1:E4,Bb4 1.5+1:G4,Db5 2.5+1:F4,G4 3.5+.5:E4,Bb4
 S1 165 | 0+1:G3 1+1:Bb3 2+1:Db4 3+1:r
