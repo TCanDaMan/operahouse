@@ -37,9 +37,9 @@ def smear(sec,seed):
     """a short cloud, no first hit: several desks that never change note at quite the same instant"""
     g=np.random.default_rng(seed); L=int(sec*3*SR); t=np.arange(L)/SR; e=(1-np.exp(-t/.02))*np.exp(-t/(sec/2.2)); ir=g.normal(size=(L,2))*e[:,None]; F=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(F/3500)**2)[:,None],L,axis=0); return ir/np.sqrt((ir**2).sum(0))
 def conv(y,ir): N=fast(len(y)+len(ir)); return np.stack([np.fft.irfft(np.fft.rfft(y[:,c],N)*np.fft.rfft(ir[:,c],N),N)[:len(y)] for c in(0,1)],1)
-def arpeggios(y,i,seed=0):
-    A=T['arpeggios']; y=y.copy(); IR=smear(A['melt'],seed+i)
-    for s,e,on in runs(i):
+def arpeggios(y,i,A=T['arpeggios'],quick=.3,seed=0):
+    y=y.copy(); IR=smear(A['melt'],seed+i)
+    for s,e,on in runs(i,quick):
         a=max(0,int((s-.06)*SR)); z=min(len(y),int((e+A['melt'])*SR)); x=y[a:z].astype(float); t=np.arange(len(x))/SR+a/SR
         # 1 even out: each note is pulled part of the way to the level of its neighbours
         b=[int((q-t[0])*SR) for q in on]+[len(x)]; lv=np.array([20*np.log10(np.sqrt((x[p:max(p+1,q)]**2).mean())+1e-6) for p,q in zip(b,b[1:])]); W=np.hanning(11)[1:-1]
@@ -69,7 +69,7 @@ def polish(y,i,p,how):
     if how: return y
     if p in P.SECTION: return arpeggios(y,i)
     if p[:2]=='tp': return gentle(y,i,T['trumpets'])
-    if p[:2] in('fl','cl') : return gentle(y,i,T['soft_winds'])
+    if p[:2] in('fl','cl','ob','eh') or p[:2]=='bn': return arpeggios(gentle(y,i,T['soft_winds']) if p[:2] in('fl','cl') else y,i,T['wind_pulses'],.55)
     return y
 if __name__=='__main__':
     for i,(p,d,h) in enumerate((x[0],x[3],x[4]) for x in P.order()):

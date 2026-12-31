@@ -31,13 +31,22 @@
    "squeeze_above": 0
   },
   "arpeggios": {
-   "melt": 0.38,
-   "melt_share": 0.55,
-   "even": 0.75,
-   "start": 0.62,
-   "bloom": 0.08,
-   "tone": 4200,
-   "level": -3
+   "melt": 0.42,
+   "melt_share": 0.68,
+   "even": 0.85,
+   "start": 0.5,
+   "bloom": 0.09,
+   "tone": 3600,
+   "level": -3.5
+  },
+  "wind_pulses": {
+   "melt": 0.22,
+   "melt_share": 0.4,
+   "even": 0.6,
+   "start": 0.42,
+   "bloom": 0.12,
+   "tone": 5000,
+   "level": -1.5
   }
  },
  "families": {
