@@ -8,6 +8,7 @@ It shares the viewer, notes and art in `../merged` and adds only what is here.
 - `tape.js`: plays a recording cut into 20 second pieces, in step with the notes. Slower speed, and a line held forward, use the sampled instruments.
 - `tape-data.js`: where every beat falls in the recording.
 - `act.js`: a whole act in one piece. The bars, scene names and a coarse picture load first; the score follows in pieces of about 40 bars around the moment being heard.
+- `chords.js`: the chord lane under the bar numbers and the card of one chord, off until "Chords" is pressed. Its data, `chords-data.js`, is made in `../../theory` (README there).
 - `build.py OUT_DIR TAPE_DIR ACT_DIR`: puts the folder to publish together. `ACT_DIR` is the output of `acts/refresh.sh`. `TAPE_DIR` is not in git (22 MB).
 
 ## Cutting the recordings

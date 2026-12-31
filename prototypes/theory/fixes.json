@@ -1,0 +1,9 @@
+{
+ "passages": {
+  "1": "The opening line has no chords. Its first three notes, A-flat, C, and E-flat, are the home chord, A-flat major. Bar 3 leans toward C minor, then returns. Chords enter in bar 6 on A-flat for five bars; bar 11 brings C minor at the same place in the tune. Bars 12 to 14 walk home, each chord pulling onward: F minor 7, D-flat, B-flat minor 7, E-flat 7, A-flat."
+ },
+ "chords": {
+  "108.1": "This is the chord that wants to go home. Listen as it sounds for three bars, higher and higher. In the opera it is left open. The concert ending resolves it in bar 111.",
+  "54.1": "On the piano, F, C-flat, E-flat, and A-flat are the same notes as the famous first chord of Wagner's Tristan und Isolde (F, B, D-sharp, G-sharp). There it leads into the open; here to a full close in E-flat minor."
+ }
+}
