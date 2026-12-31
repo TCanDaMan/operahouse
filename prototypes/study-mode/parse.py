@@ -10,7 +10,7 @@ STEP='cdefgab'; SEMI=dict(c=0,d=2,e=4,f=5,g=7,a=9,b=11)
 FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
 TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(-12,-7,0))
-CROOK={('hn','E'):(-8,-5),('tp','E'):(4,2)}
+CROOK={('hn','E'):(-8,-5),('tp','E'):(4,2),('cl','A'):(-3,-2)}; CROOKKEY={('cl','A'):-3}
 DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
 def fam(p): return re.match(r'[a-z]+',p).group() if p[:2] not in('vn','va','vc') else p[:2]
@@ -24,7 +24,7 @@ DUR=r'(?:1|2|4|8|16|32)(?:t|\.)?'
 def dur(s):
     b=F(4,int(re.match(r'\d+',s).group()))
     return b*F(7,4) if s.endswith('..') else b*F(3,2) if s.endswith('.') else b*F(2,3) if s.endswith('t') else b
-NOTE=re.compile(r'^([a-g])(=|bb|b|#)?(\d+(?:t|\.\.?)?)?$')
+NOTE=re.compile(r'^([a-g])(=|bb|b|##|#)?(\d+(?:t|\.\.?)?)?$')
 def split(tok):
     """core, explicit duration, tie, marks"""
     tie='~' in tok; tok=tok.replace('~','')
@@ -97,9 +97,10 @@ def bar_events(text,length,st,where):
     good=[q for q in best if not q[0]]
     if len(good)>1 and good[1][2]!=b[2] and good[1][1]-b[1]<2: choices.append((where,text,b[2]))
     return b[2],b[3]
+FILES=None; MARKFILE=None   # set these to read another passage than the prelude (see orchestra.py)
 def load():
     bars={}; cells={}; sections=[]
-    for fn in sorted(glob.glob(HERE+'/score/[0-9]*.txt')):
+    for fn in FILES or sorted(glob.glob(HERE+'/score/[0-9]*.txt')):
         sec=None
         for raw in open(fn):
             s='' if raw.startswith('#') else raw.strip()
@@ -125,7 +126,7 @@ def load():
                 ev,st=bar_events(txt.strip(),L,st,f'bar {b} {head.strip()}')
                 if len({TR.get(fam(i),(0,0,0)) for i in ids})>1: problems.append(f'bar {b} {head.strip()}: mixes transpositions')
                 f=fam(ids[0]); t=TR.get(f,(0,0,0)); semis,steps=CROOK.get((f,crook),t[:2])
-                fif=None if t[2] is None else bars[b]['fifths']+t[2]
+                fif=None if t[2] is None else bars[b]['fifths']+CROOKKEY.get((f,crook),t[2])
                 key=alters(fif); acc={}; held=heldn
                 res=[]; first=True; lastn=None
                 for e in ev:
@@ -134,7 +135,7 @@ def load():
                         res.append(e); continue
                     ns=[]
                     for l,a,o in e[4]:
-                        if a: acc[l,o]={'=':0,'b':-1,'#':1,'bb':-2}[a]
+                        if a: acc[l,o]={'=':0,'b':-1,'#':1,'bb':-2,'##':2}[a]
                         al=acc.get((l,o),held[l,o] if (l,o) in held and first else key.get(l,0))
                         other=[v for (ll,oo),v in acc.items() if ll==l and oo!=o]
                         if (l,o) not in acc and any(v!=al for v in other): choices.append((f'bar {b} {head.strip()}','accidental in another octave',f'{l}{o}'))
@@ -168,7 +169,7 @@ def marks(bars,cells,problems=problems):
         if x in('first','last'): t=(min if x=='first' else max)(c,key=lambda q:q[1])[1]; return next(q for q in c if q[1]==t)
         q=min(c,key=lambda q:abs(q[1]-x)); return q if abs(q[1]-x)<=F(1,3) else None
     def at(s): b,_,x=s.partition(':'); return int(b),(F(x).limit_denominator(16)-1 if x else None)
-    for ln,raw in enumerate(open(HERE+'/score/marks.txt'),1):
+    for ln,raw in enumerate(open(MARKFILE or HERE+'/score/marks.txt'),1):
         raw=raw.split('#')[0].strip() if raw.startswith('#') else raw.strip()
         if not raw: continue
         kind,rest=raw.split(None,1); bad=lambda m:problems.append(f'marks.txt {ln}: {m}: {raw}')
