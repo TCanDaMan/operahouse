@@ -1,0 +1,86 @@
+{
+ "about": "Act-long bar number = bar in the stretch + add. Bars 1-110 are the prelude (the last bars of the concert ending are not used in the opera). The bar with the bells on p. 59 that the print repeats at least four times counts once.",
+ "total": 1666,
+ "stretches": [
+  {
+   "name": "act1-p007",
+   "page": 7,
+   "add": 110,
+   "bars": 3,
+   "act": [
+    111,
+    113
+   ]
+  },
+  {
+   "name": "act1-p008",
+   "page": 8,
+   "add": 113,
+   "bars": 280,
+   "act": [
+    114,
+    393
+   ]
+  },
+  {
+   "name": "act1-p022",
+   "page": 22,
+   "add": 393,
+   "bars": 348,
+   "act": [
+    394,
+    741
+   ]
+  },
+  {
+   "name": "act1-p040",
+   "page": 40,
+   "add": 741,
+   "bars": 330,
+   "act": [
+    742,
+    1071
+   ]
+  },
+  {
+   "name": "act1-p056",
+   "page": 56,
+   "add": 1071,
+   "bars": 184,
+   "act": [
+    1072,
+    1255
+   ]
+  },
+  {
+   "name": "act1-p068",
+   "page": 68,
+   "add": 1255,
+   "bars": 184,
+   "act": [
+    1256,
+    1439
+   ]
+  },
+  {
+   "name": "grail-nehmet-hin",
+   "page": 78,
+   "add": 1439,
+   "bars": 135,
+   "act": [
+    1440,
+    1574
+   ]
+  },
+  {
+   "name": "act1-p089",
+   "page": 89,
+   "add": 1574,
+   "bars": 92,
+   "act": [
+    1575,
+    1666
+   ]
+  }
+ ]
+}
