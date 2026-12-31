@@ -780,7 +780,7 @@
    ],
    "singers": "Titurel (bass), unseen",
    "german": "Muss ich sterben, vom",
-   "english": "Must I die, by the … (the sentence goes on in the next stretch, p. 68)",
+   "english": "Must I die, (unguided by the deliverer?)",
    "words": [
     [
      "Muss ich sterben",
@@ -788,7 +788,7 @@
     ],
     [
      "vom",
-     "by the, from the: goes on in the next stretch"
+     "by the: goes with Retter, \"deliverer\", in the next stretch"
     ]
    ],
    "older": {},
@@ -912,7 +912,7 @@
   },
   "cut-off": {
    "flag": "goes on",
-   "text": "The page ends in the middle of the sentence. The translation has to be made together with the first words of the next stretch, act1-p068."
+   "text": "The page ends in the middle of the sentence. The rest is in act1-p068: \"Muss ich sterben, vom Retter ungeleitet?\" The whole sentence is \"Must I die, unguided by the deliverer?\""
   }
  },
  "stage": [
