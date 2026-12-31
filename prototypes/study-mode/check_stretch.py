@@ -69,6 +69,7 @@ def main(path,loose):
         ps=sorted(midi(n[3]) for n in ns if n[3]!='r'); kind=' '.join(map(str,N[ln][2:])).lower() if ln in N else ''; mid=ps[len(ps)//2] if ps else 0
         kind=next((k for w,k in(('tenor','tenor'),('treble8','tenor'),('barit','bass'),('bass','bass'),('mezzo','mezzo'),('alt','alto'),('sopr','soprano')) if w in kind),'')
         lo,hi=dict(bass=(45,60),tenor=(50,65),alto=(55,72),mezzo=(57,76),soprano=(60,79)).get(kind,(0,127))
+        if len(ps)<40 and hi<127: hi+=2  # a short outburst can lie high: Klingsor at the end of Act II
         if len(ps)>7 and not lo<=mid<=hi: bad.append(f'{ln}: middle note {mid} (MIDI) is unusual for a {kind}; is the line typed an octave off?')
     ev=[(start[p.b]+t,start[p.b]+t+l,n.strip("^'()"),p.k) for p in P for t,l,c in p.notes() for n,_ in c]+[(start[b]+q,start[b]+q+d,p,ln) for ln in V for b,q,d,p,_ in V[ln] if p!='r' and b in start]; seen=set()
     if '--same-letter' in sys.argv:      # G and G flat at once: sometimes meant, often a missed or a wrong accidental
