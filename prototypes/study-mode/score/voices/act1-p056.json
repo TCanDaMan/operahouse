@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 56-67 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 56-67 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "second_reading": {
   "by": "Transcribe Gurnemanz's story, pages 22 to 39",
   "bars": [
@@ -102,7 +106,10 @@
      "feed"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "From bathing comes the king again; High stands the sun now: Let me to the holy Feast then conduct thee; For, an thou'rt pure, Surely the Grail will feed and refresh thee.",
+    "forman": "The King has left the lake for home: high stands the sun; now let me to our love-meal lead thee; for, art thou pure, the Grail will slake thy thirst and feed thee."
+   },
    "notes": [
     "bad",
     "fromm"
@@ -130,7 +137,10 @@
      "the Grail"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What is the Grail?",
+    "forman": "Who is the Grail?"
+   },
    "notes": [
     "wer-gral"
    ]
@@ -177,7 +187,10 @@
      "not lost"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I may not say: But if to serve it thou be bidden, Knowledge of it will not be hidden.",
+    "forman": "That tell we not; but if thou hast to Him been bidden, from thee the news will stay not hidden."
+   },
    "notes": [
     "sagt-sich",
     "erkoren",
@@ -234,7 +247,10 @@
      "would wish to guide"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "And lo! Methinks I know thee now indeed: No earthly road to it doth lead, By no one can it be detected Who by itself is not elected.",
+    "forman": "And see! Thy face methinks I rightly knew: the land no path to Him leads through; and search but severs from Him wider, when He himself is not its guider."
+   },
    "notes": [
     "ihn-er"
    ]
@@ -265,7 +281,10 @@
      "already far"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I scarcely move, Yet swiftly seem to run.",
+    "forman": "I hardly walk, yet seem to move apace."
+   },
    "notes": [
     "waehnen"
    ]
@@ -300,9 +319,13 @@
      "time (the subject, though it comes last)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My son, thou seest Here Space and Time are one.",
+    "forman": "Thou see'st, my son, here time is turned to space."
+   },
    "notes": [
-    "zum-raum"
+    "zum-raum",
+    "poem-5"
    ]
   },
   {
@@ -343,10 +366,14 @@
      "may be granted, allotted"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Now give good heed, and let me see, If thou'rt a Fool and pure, What wisdom thou presently canst secure.",
+    "forman": "Now watch with heed; and let me learn, if spotless and a fool thou be, what knowledge is at least allowed to thee."
+   },
    "notes": [
     "thor",
-    "welch-auch"
+    "welch-auch",
+    "poem-6"
    ]
   },
   {
@@ -412,13 +439,17 @@
      "receive"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The Holy Supper duly Prepare we day by day, As on that last time truly The soul it still may stay. Who lives to do good deeds This Meal for ever feeds; The Cup his hand may lift And claim the purest gift.",
+    "forman": "Who day by day is able to look on as his last the love-meal on the table at which he stays his fast, who joys in deeds of good, for him be bread renewed: his want he here may slake, the godly gift may take."
+   },
    "notes": [
     "liebesmahl",
     "letzen",
     "gleich-ob",
     "labe",
-    "empfahn"
+    "empfahn",
+    "poem-7"
    ]
   },
   {
@@ -464,11 +495,15 @@
      "my blood"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "As anguished and lowly His life stream's spilling For sinners He did offer, For the Saviour holy With heart free and willing My blood I now will proffer.",
+    "forman": "For worlds of sin, in torturing flood as once his life was poured, from deep within now yearns my blood to flow for Christ our Lord."
+   },
    "notes": [
     "mein-blut",
     "erloesungsheld",
-    "heard-from"
+    "heard-from",
+    "poem-8"
    ]
   },
   {
@@ -513,7 +548,10 @@
      "my blood"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "As anguished and lowly His life stream's spilling For sinners He did offer, For the Saviour holy With heart free and willing My blood I now will proffer.",
+    "forman": "For worlds of sin, in torturing flood as once his life was poured, from deep within now yearns my blood to flow for Christ our Lord."
+   },
    "notes": [
     "mein-blut",
     "erloesungsheld",
@@ -555,7 +593,10 @@
      "through his death"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "His body, given our sins to shrive, Through death becomes in us alive.",
+    "forman": "The flesh he deigned for us to give, by death of him in us shall live."
+   },
    "notes": [
     "leib",
     "er-leb"
@@ -599,7 +640,10 @@
      "of the bread of life"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "His love endures. The dove upsoars, The Saviour's sacred token. Take the wine red, For you 'twas shed; Let Bread of Life be broken.",
+    "forman": "Faith beams above, down wings the dove by the Saver sent to speed you, who knows when wine in your cup should shine and bread of life should feed you."
+   },
    "notes": [
     "glaube-lebt",
     "taube",
@@ -646,7 +690,10 @@
      "of the bread of life"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "His love endures. The dove upsoars, The Saviour's sacred token. Take the wine red, For you 'twas shed; Let Bread of Life be broken.",
+    "forman": "Faith beams above, down wings the dove by the Saver sent to speed you, who knows when wine in your cup should shine and bread of life should feed you."
+   },
    "notes": [
     "glaube-lebt",
     "taube",
@@ -694,7 +741,10 @@
      "of the bread of life"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "His love endures. The dove upsoars, The Saviour's sacred token. Take the wine red, For you 'twas shed; Let Bread of Life be broken.",
+    "forman": "Faith beams above, down wings the dove by the Saver sent to speed you, who knows when wine in your cup should shine and bread of life should feed you."
+   },
    "notes": [
     "glaube-lebt",
     "taube",
@@ -742,7 +792,10 @@
      "of the bread of life"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "His love endures. The dove upsoars, The Saviour's sacred token. Take the wine red, For you 'twas shed; Let Bread of Life be broken.",
+    "forman": "Faith beams above, down wings the dove by the Saver sent to speed you, who knows when wine in your cup should shine and bread of life should feed you."
+   },
    "notes": [
     "glaube-lebt",
     "taube",
@@ -774,7 +827,10 @@
      "at the office, at your sacred duty"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My son Amfortas! Art at thy post?",
+    "forman": "My son Amfortas! Hast thou begun?"
+   },
    "notes": [
     "amt"
    ]
@@ -809,7 +865,10 @@
      "and live"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Shall I again look on the Grail and quicken?",
+    "forman": "Shall I the Grail to-day behold and live?"
+   },
    "notes": [
     "heut-noch"
    ]
@@ -832,7 +891,10 @@
      "by the: goes with Retter, \"deliverer\", in the next stretch"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Must I perish, unguided by my Saver?",
+    "forman": "Am I to die unguided by the Saver?"
+   },
    "notes": [
     "cut-off"
    ]
@@ -954,6 +1016,22 @@
   "cut-off": {
    "flag": "goes on",
    "text": "The page ends in the middle of the sentence. The rest is in act1-p068: \"Muss ich sterben, vom Retter ungeleitet?\" The whole sentence is \"Must I die, unguided by the deliverer?\""
+  },
+  "poem-5": {
+   "flag": "compared",
+   "text": "The printed poem has exactly the same line. Corder makes one of space and time; Forman keeps Wagner's direction, time turning into space."
+  },
+  "poem-6": {
+   "flag": "sung text differs",
+   "text": "The printed poem begins Jetzt achte wohl; the score has Nun. Same sense."
+  },
+  "poem-7": {
+   "flag": "sung text differs",
+   "text": "The printed poem has es heut' ihn letzen mag, \"whether it may refresh him today\", and ihm sei das Mahl erneu't, \"let the meal be renewed for him\". The score has uns, \"us\", and wird, \"is\". With \"him\" the sentence is easier to follow."
+  },
+  "poem-8": {
+   "flag": "sung text differs",
+   "text": "The printed poem puts sei nun mein Blut vergossen after mit freudigem Herzen; the score changes the order. Same sense. The poem has Den Leib, \"the body\", where the score has der Leib."
   }
  },
  "stage": [
