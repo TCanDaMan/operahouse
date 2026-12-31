@@ -1,0 +1,39 @@
+@bars 17-19
+fl1 [6/4] | a5/8 c6/4 c c8~ c8 c4 c c8~ | c8 c4 e4 e8~ e2 !ppp e4~ | e2.~ e8 r8 r4 r4
+fl23 [6/4] | <c5,e5>/8 <e5,a5>/4 . .8~ .8 .4 . .8~ | .8 .4 . .8~ .2 !ppp .4~ | .2.~ .8 r8 r4 r4
+cl1 [6/4] | b4/8 d5/4 d d8~ d8 d4 d d8~ | d8 d4 d d8~ d2 !ppp d4~ | d2.~ d8 r8 r4 r4
+cl2 [6/4] | f4/8 b4/4 b b8~ b8 r8 r4 r4 | r1. | r1.
+cl3 [6/4] | d4/8 f4/4~ f8 r4 r2. | r1. | r1.
+bn1 | c4/4~ c8 r8 r2 | r1 | r1
+bn23 | <a2,e3>/4~ .8 r8 r2 | r1 | r1
+tb12 | <a3,e4>/1~ | .8 r8 r4 r2 | r1
+tb3 | c3/1~ | c8 r8 r4 r2 | r1
+tu | a2/1~ | a8 r8 r4 r2 | r1
+timp | ab2:tr/4~ ab8 r8 r2 | r1 | r1
+va | !pp e5/4~ e8 r8 r2 | r1 | r1
+vc | a2/8 r8 r4 r2 | r1 | r1
+cb | !pp a2:pizz/8 r8 r4 r2 | r1 | r1
+@bars 20-24
+ob23@21 | r2 r8 !p b=4/4 !< c5/8 | !f b=4/4 !> e=4/8 r8 r2 | r1 | r1
+eh | r2 r4 r8 !p d5/8~ | !< d8. e16 e4~ e8 f#5/4 g5/8 | !f f#5/4 b=4/8. c#5/16 !> d5/2~ | d8 g4 a=4/8. bb4/16 !p b2~ | !< b8 a=4/4 g4/8~ g8 !mf f#4/4~ !> f16 g16
+cl1 | r4 !p d4~ !< d8 f4/4 a4/8~ | a8. b16 b4~ b8 c#5/4 d5/8 | !f c#5/4 f#4/8. g#4/16 !> a4/2~ | a8 d4 e=4/8. f=4/16 !p f2~ | !< f8 e=4/4 d4/8~ d8 !mf c#4/4~ !> c16 d16
+bn1 | r4 !p c4~ !< c8 e4/4 g4/8~ | g8. a16 a4~ a8 r8 r4 | r2 !mp g4/2~ | !> g8 c4 d=4/8. eb4/16 !p e2~ | !< e8 d=4/4 c4/8~ c8 !mf b=3/4~ !> b16 c4
+vn1 vn2 | r4 !p c4~ !< c8 e4/4 g4/8~ | g8. a16 a4~ a8 b=4/4 c5/8 | !f b=4/4 e=4/8. f#4/16 !> g4/2~ | g8 c4 d=4/8. eb4/16 !p e2~ | !< e8 d=4/4 c4/8~ c8 !mf b=3/4~ !> b16 c4
+vc | r4 !p c4~ !< c8 e4/4 g4/8~ | g8. a16 a4~ a8 b=4/4 c5/8 | !f b=4/4 e=4/8. f#4/16 !> g4/2~ | g8 c4 d=4/8. eb4/16 !p e2~ | !< e8 d=4/4 c4/8~ c8 !mf b=3/4~ !> b16 c4
+@bars 25-26
+fl1 [6/4] | r2. !pp r8t e4 e e8 e e8t e e | e4/8t g4 g g8 g g8t g g g8t c5 c c8 c c8t c c
+fl23 [6/4] | r1. | r2. !pp r8t <e4,g4> . .8 . .8t . .
+eh | g4/2~ !pp g8 r8 r4 | r1
+cl1 | !p d4/1~ | !pp d8 r8 r4 r2
+cl23 [6/4] | r2. !pp r8t <a3,d4> . .8 . .8t . . | <a3,d4>/8t <d4,f4> . .8 . .8t . . <d4,f4> <a3,d4> . .8 . .8t . .
+bn1 | c4/2 !pp g3 | c4 e4
+bn23 | r2 !pp <c3,e3> | <e3,g3> <g3,c4>
+hn2 | r2 !pp d4~ | d4 g4
+hn34 | r2 !pp <g3,bb4> | <bb3,g4> <d4,bb4>
+tp3 | r2 !pp bb3~ | bb3/4~ b8 r8 r2
+tb12 | r2 !pp <g3,c4>~ | .4~ .8 r8 r2
+tb3 | r2 !pp c3~ | c4~ c8 r8 r2
+timp | r2 !pp c3:tr/2~ | c4:tr~ c8 r8 r2
+vn1 vn2 | c4/2.~ !pp c8 r8 | r1
+va | r2 !pp ^c3,e3,g3,c4 ^e3,g3,c4,e4 | ^e3,g3,c4,e4 ^g3,c4,e4,g4 ^g3,c4,e4,g4 ^c4,e4,g4,c5
+vc | c4/2~ !pp c8 r8 r4 | r1

@@ -1,0 +1,31 @@
+# Transcribed as printed (written pitch, key signature applied by the reader)
+# Source: Wiener Philharmonischer Verlag No. 70 (1923), archive.org parsifalvorspiel00wagn
+@bars 1-5
+eh | r1 | r4 !p c5~ !< c8 d4 e8 | !f d4 g4/8. a=4/16 !> b4/2~ | b8 e4 f4 g4 a4/2~ | !p a4/8 r8 r4 r2
+cl1 | r4 !p b3~ !< b8 d4/4 f4/8~ | f8. g16 g4~ g8 a4/4 b4/8 | !f a4/4 d4/8. e=4/16 !> f4/2~ | f8 b3 c4 d4 e4/2~ | !p e4/8 d4/4 c4/8~ !pp c4/4. d4/8
+bn1 | r4 !p a3~ !< a8 c4/4 e4/8~ | e8. f16 f4~ f8 g4/4 a4/8 | !f g4/4 c4/8. d=4/16 !> e4/2~ | e8 a3 b3 c4 d4/2~ | !p d4/8 c4/4 b3/8~ !pp b3/4. c4/8
+vn1 vn2 vc | r4 !p a3~ !< a8 c4/4 e4/8~ | e8. f16 f4~ f8 g4/4 a4/8 | !f g4/4 c4/8. d=4/16 !> e4/2~ | e8 a3 b3 c4 d4/2~ | !p d4/8 c4/4 b3/8~ !pp b3/4. c4/8
+@bars 6-10
+fl1 [6/4] | r2. !pp r8t e4 e e8 e e8t e e | e4/8t a4 a a8 a a8t a a a8t c5 c c8 c c8t c c | c5/8t e e e8 e e8t e e e8t a a a8 a a8t a a | a5/8t c6 c c8 c c8t c c c8t e e e8 e e8t e e | !< e6/8t e e e e e e e e e8t f f f8 f f8t f f
+fl23 [6/4] | r1. | r2. !pp r8t <e4,a4> . .8 . .8t . . | <e4,a4>/8t <a4,c5> . .8 . .8t . . <a4,c5> <c5,e5> . .8 . .8t . . | <c5,e5>/8t <e5,a5> . .8 . .8t . . <e5,a5> <a5,c6> . .8 . .8t . . | !< <a5,c6>/8t . . . . . . . . . . . .8 . .8t . .
+cl1 | !pp d4/1~ | d8 r8 r4 r2 | r1
+cl1@9 [6/4] | !pp b4/8t d5 d d8 d d8t d d d8t f f f8 f f8t f f | !< f5/8t f f f f f f f f f f f f8 f f8t g g
+cl23 [6/4] | r2. !pp r8t <b3,d4> . .8 . .8t . . | <b3,d4>/8t <d4,f4> . .8 . .8t . . <d4,f4> <b3,d4> . .8 . .8t . . | <b3,d4>/8t <d4,f4> . .8 . .8t . . <d4,f4> <f4,b4> . .8 . .8t . . | <d4,f4>/8t <f4,b4> . .8 . .8t . . <f4,b4> <b4,d5> . .8 . .8t . . | !< <b4,d5>/8t . . . . . . . . . . . .8 . .8t <d5,f5> .
+bn1 | !pp c4/1 | a3/2 c4 | e4/1~ | e8 r8 r4 r2 | r1
+bn23 | r2 !pp <a2,e3> | <c3,e3> <e3,a3> | <a3,c4>/1~ | .8 r8 r4 r2 | r1
+hn2 | r2 !pp bb3~ | b3 eb4 | g4/2~ g8 r8 r4 | r1 | r1
+hn1@8 | r2 !pp g4 | bb4/2 eb5 | !< g5/2 eb5
+hn3 | r2 !pp g4 | eb4 g4 | bb4 eb5/4~ e8 r8 | r1 | r1
+hn4 | r2 !pp eb3 | g3 bb3 | eb4/2~ e8 r8 r4 | r1 | r1
+tb12 | r2 !pp <e3,c4>~ | .4~ .8 r8 r2 | r1 | r1 | r1
+tb3 | r2 !pp a2~ | a4~ a8 r8 r2 | r1 | r1 | r1
+timp | r2 !ppp ab2:tr/2~ | ab4:tr~ a8 r8 r2 | r1 | r1 | r1
+ob123@9 | r4 !p a4~ a8 c5/4 e5/8~ | !< e8. f16 f4~ f8 g4 a8
+tp1@9 | r4 !pp eb4~ e8 g4/4 bb4/8~ | !< b8. c5/16 c4~ c8 d5/4 eb5/8
+vn1 | !pp c4/2.~ c8 r8 | r1 | r2 r2
+vn2 | !pp c4/2~ c8 r8 r4 | r1
+vc | !pp c4/2~ c8 r8 r4 | r1 | r2 !pp c4 | e4 a4 | !< c5 a4
+va | r2 !pp ^c3,e3,a3,c4 ^e3,a3,c4,e4 | ^e3,a3,c4,e4 ^a3,c4,e4,a4 ^a3,c4,e4,a4 ^c4,e4,a4,c5 | ^a3,c4,e4,a4 ^c4,e4,a4,c5 ^c4,e4,a4,c5 ^c4,e4,a4,c5 | ^c4,e4,a4,c5 ^e4,a4,c5,e5 ^e4,a4,c5,e5 ^a4,c5,e5,a5 | !< ^a4,c5,e5,a5 ^a4,c5,e5,a5 ^a4,c5,e5,a5 ^a4,c5,e5,a5
+vn2a@8 | !pp ^c4,e4,a4,c5 ^e4,a4,c5,e5 ^e4,a4,c5,e5 ^e4,a4,c5,e5 | ^e4,a4,c5,e5 ^a4,c5,e5,a5 ^a4,c5,e5,a5 ^c5,e5,a5,c6 | !< ^c5,e5,a5,c6 ^c5,e5,a5,c6 ^c5,e5,a5,c6 ^c5,e5,a5,c6
+vn1a@8 | r2 !pp ^e4,a4,c5,e5 ^a4,c5,e5,a5 | ^a4,c5,e5,a5 ^c5,e5,a5,c6 ^c5,e5,a5,c6 ^e5,a5,c6,e6 | !< ^e5,a5,c6,e6 ^c5,e5,a5,e6 ^c5,e5,a5,f6 ^a4,e5,c6,f6
+vn1b vn2b @9 | r4 !p a4~ a8 c5/4 e5/8~ | !< e8. f16 f4~ f8 g4 a8
