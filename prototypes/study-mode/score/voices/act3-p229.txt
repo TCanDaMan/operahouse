@@ -101,11 +101,11 @@ T1 14 | 0+.5:^B2 .5+1.5:r 2+.75:B2 2.75+.25:B2
 U1 15 | 0+2~3:B3&D#4&G#4,G#3 2+1:G#3,B3,G#4
 T1 15 | 0+1:B2,D#3 1+.5:~B2,D#3 1.5+.5:r 2+.25:E2 2.25+.75%:F#2,G#2,A#2,B2,C#3,D#3
 U1 16 | 0+1.5:G#3,^B3,^G#4 1.5+.5:F#3,B3,F#4 2+.75:F#3,A#3,E4 2.75+.25:F#3,B3,D#4
-S1 16 | 0+1:E3 1+1:D#3 2+.75:C#3 2.75+.25:B2
-T1 16 | 0+.5:E2 .5+.5:r 1+.5:D#2 1.5+.5:r 2+.5:C#2 2.5+.25:r 2.75+.25:B1
+S1 16 | 0+1!:E3 1+1!:D#3 2+.75!:C#3 2.75+.25:B2
+T1 16 | 0+.5!:E2 .5+.5:r 1+.5!:D#2 1.5+.5:r 2+.5!:C#2 2.5+.25:r 2.75+.25:B1
 U1 17 | 0+.75:F#3,A#3,E4 .75+.25:F#3,A#3,C#4 1+.5:F#3,B3,F#4 1.5+.5:F#3',B3',D#4 2+.5:D#3,G#3,B3 2.5+.5:G#3,B3,D#4
-S1 17 | 0+.75:C#3 .75+.25:E3
-T1 17 | 0+.5:C#2 .5+.5:r 1+.5:D#2,D#3 1.5+.5:B2 2+.5:G#2 2.5+.5:E#2
+S1 17 | 0+.75!:C#3 .75+.25:E3
+T1 17 | 0+.5!:C#2 .5+.5:r 1+.5!:D#2,D#3 1.5+.5:B2 2+.5:G#2 2.5+.5:E#2
 W 13 0 (Mit dem Folgenden schüttet Gurnemanz das Fläschchen vollends auf Parsifal's Haupt aus, reibt diess sanft und faltet dann die Hände darüber.)
 M 13 0 U p
 M 14 2 U f
@@ -126,9 +126,8 @@ D1 19 | 0+3:^B3
 S1 19 | 0+1:^G#3 1+1:F##3 2+1:G#3
 L1 19 | 0+3:^B2
 T1 19 | 0+2:^E2 2+1:E#2
-# bar 20: the lower staff has a slashed grace note F#1 before the F#2 on beat 2
 U1 20 | 0+1~3:A#3&C#4,F#3 1+.875%:A#3&C#4,F#3,A#3&C#4,F#3,A#3&C#4,F#3,A#3&C#4 1.875+.125:r 2+1%:F#2,G#2,A#2,B2,C#3,D#3,E3,F#3
-T1 20 | 0+1:F#2 1+.5:F#2 1.5+.5:r 2+1%:F#1,A#1,C#2,F#2
+T1 20 | 0+1:F#2 1+g:F#1 1+.5:F#2 1.5+.5:r 2+1%:F#1,A#1,C#2,F#2
 U1 21 | 0+.75:A#3,C#4 .75+.25:G#3,B3,E4 1+.75:G#3,B3,E4 1.75+.25:B3,E4,G#4 2+1:B3,E4,G#4
 T1 21 | 0+.75:F#2,F#3 .75+.25:E2,E3 1+.75:E2,E3 1.75+.25:C#2,C#3 2+1:C#2,C#3
 U1 22 | 0+1:^B3,^E4,^G#4 1+1:^B3,F#4 2+1:^B3,E4
@@ -204,8 +203,8 @@ T1 32 | 0+3:A2,G3
 U1 33 | 0+3:D5,F5
 I1 33 | 0+1:C5 1+1:B4 2+.5:A#4 2.5+.5:B4
 D1 33 | 1+1.5:E#4
-S1 33 | 0+1:C4 1+1:B3 2+.5:A#3 2.5+.5:B3
-T1 33 | 0+3:G#2,D3
+S1 33 | 0+1!:C4 1+1:B3 2+.5:A#3 2.5+.5:B3
+T1 33 | 0+3!:G#2,D3
 M 30 1 U poco cresc.
 S 230 3 34 37
 V gur 34 | 0+3:B3=Last
@@ -236,7 +235,18 @@ V gur 40 | 0+3:r
 V gur 41 | 0+3:r
 V gur 42 | 0+3:r
 V gur 43 | 0+3:r
-# bars 40-43 each have a fermata over the whole bar in every line
+M 40 0 U fermata
+M 40 0 L fermata
+M 40 0 gur fermata
+M 41 0 U fermata
+M 41 0 L fermata
+M 41 0 gur fermata
+M 42 0 U fermata
+M 42 0 L fermata
+M 42 0 gur fermata
+M 43 0 U fermata
+M 43 0 L fermata
+M 43 0 gur fermata
 U1 38 | 0+2:B4,E5,G#5,B5 2+1:C#5,E5,G#5,C#6
 T1 38 | 0+2~3:E3&G#3&B3,E4 2+1~3:C#3&E3&G#3,C#4
 U1 39 | 0+1:~C#5,E5,G#5,C#6 1+1:D#5,F#5,D#6 2+.5:E5,G#5,E6 2.5+.5:F#5,C#6,E6,F#6
@@ -823,8 +833,8 @@ M 138 0 U (Hb.)
 M 138 1 U poco cresc.
 M 140 0 U cresc. (Bläser, extra staff)
 M 141 0 U poco f
-M 141 0 U tr (Vl., extra staff)
-M 142 0 U tr (extra staff)
+M 141 0 I1 tr (Vl.)
+M 142 0 I1 tr
 S 235 1 143 149
 V gur 143 | 0+1:D4=~ 1+2:A3=ihm
 V gur 144 | 0+2:A3=wei- 2+1:E3=hen.
@@ -858,8 +868,8 @@ T1 148 | 0+1:E#1,B1 1+1.5:r 2.5+.5:E#3
 U1 149 | 0+.5:^D#4 .5+1:E4 1.5+1:F#4 2.5+.5:G4
 D1 149 | 0+2:G3,^B3 2+1:C4
 T1 149 | 0+2:E3 2+1:C3,E3
-M 143 0 U tr (extra staff)
-M 143 2 U tr (extra staff)
+M 143 0 I1 tr
+M 143 2 I1 tr
 M 144 0 U >
 M 144 2 U >
 M 145 0 U >
@@ -1130,20 +1140,18 @@ S1 190 | 0+3:D3,F#3,A3
 I1 191 | 0+.5:^F#4 .5+2.5%:B4,D4,E4,F#4,B3
 U1 191 | 0+1:B4,B5 1+1.5:F#4,F#5 2.5+.5:D5,G5,D6
 S1 191 | 0+2:B2,D3,F#3,B3 2+.5:~B2,D3,F#3,B3 2.5+.5:G3,B3,D4
-# bar 192: a small grace note G2 stands before the left-hand chord
 U1 192 | 0+1:B4,B5 1+1.5:D5,D6 2.5+.5:B4,B5
 D1 192 | 0+3:D5
-S1 192 | 0+3:G3,B3,D4
+S1 192 | 0+g:G2 0+3:G3,B3,D4
 U1 193 | 0+1:E5,E6 1+1.5:C#5,C#6 2.5+.5:A5,A6
 D1 193 | 0+1.5:E5 1.5+1.5%:F#5,G5,A5
 S1 193 | 0+1.5:G3,B3,E4 1.5+1.5%:A3&F#4,B3&G4,C#4&E4&A4
 T1 193 | 0+3:E3
-# bar 194: small grace notes D2, D3 stand before the left-hand chord
 I1 194 | 0+3:A5,A6
 U1 194 | 0+1:A5,D6,A6 1+1.5:A4,D5,A5 2.5+.5:F#5,F#6
 S1 194 | 0+3:F#4
 L1 194 | 0+1:D4 1+1:C#4 2+1:C4
-T1 194 | 0+3:D2,D3
+T1 194 | 0+g:D2,D3 0+3:D2,D3
 I1 195 | 0+3:~A5,A6
 U1 195 | 0+1:E5,E6 1+1.5:D5,D6 2.5+.5:F#5
 S1 195 | 0+3:D4,F#4
@@ -1395,7 +1403,7 @@ S 238 3 238 243
 K 238 0
 T 238 4/4
 W 238 0 Langsam.
-# L1 in bars 238-244 is not piano: it is the staff for the theatre bells, "Glocken a. d. Th. (wie aus der Ferne.)", printed an octave above its sound (bracket 8 below)
+# G1 in bars 238-244 is the staff for the theatre bells, "Glocken a. d. Th. (wie aus der Ferne.)", printed an octave above its sound (bracket 8 below)
 M 238 0 L pp
 M 238 0 L Glocken a. d. Th. (wie aus der Ferne.)
 M 238 0 U più p
@@ -1413,10 +1421,10 @@ D1 240 | 0+4:Eb4
 S1 240 | 0+4:C3,A3
 U1 241 | 0+3:A3,D#4 3+.5:~A3,D#4 3.5+.5:r
 S1 241 | 0+3:C3,F#3 3+.5:~C3,F#3 3.5+.5:r
-L1 238 | 1+1:C2 2+1:G1 3+1:A1
-L1 239 | 1+1:C2 2+1:G1 3+1:A1
-L1 240 | 1+1:C2 2+1:G1 3+1:A1
-L1 241 | 1+1:C2 2+1:G1 3+1:A1
+G1 238 | 1+1:C2 2+1:G1 3+1:A1
+G1 239 | 1+1:C2 2+1:G1 3+1:A1
+G1 240 | 1+1:C2 2+1:G1 3+1:A1
+G1 241 | 1+1:C2 2+1:G1 3+1:A1
 T 242 6/4
 W 242 0 (Viertel = Viertel)
 M 242 0 L p
@@ -1425,13 +1433,13 @@ M 242 5 U p
 M 242 5 U (Hr.) (Bl.)
 U1 242 | 0+5:r 5+1:D3,G3,B3,D4
 S1 242 | 5+1:G2,B2
-T1 242 | 0+.5:E2 .5+.5:D2 1+.75:C2 1.75+.25:D2 2+1:E2 3+.5:^E2
-L1 242 | 0+2:E1 3+1:A1 4+1:E1 5+1:G1
+T1 242 | 0+.5:E2 .5+.5:D2 1+.75:C2 1.75+.25:D2 2+1:E2 3+.5:^E2 3.5+1.5:r
+G1 242 | 0+2:E1 3+1:A1 4+1:E1 5+1:G1
 V gur 243 | 0+1:B3=Mit- 1+1:E3=tag: 2+2.5:r 4.5+.5:E3=die 5+.5:G3=Stund' 5.5+.5:G3=ist
 U1 243 | 0+2:E3,G3,B3,E4 2+3:r 5+1:D3,G3,B3,D4
 S1 243 | 0+2:E2,G2,B2 5+1:G2,B2
-T1 243 | 0+.5:E2 .5+.5:D2 1+.75:C2 1.75+.25:D2 2+1:E2 3+.5:^E2
-L1 243 | 0+2:E1 3+1:A1 4+1:E1 5+1:G1
+T1 243 | 0+.5:E2 .5+.5:D2 1+.75:C2 1.75+.25:D2 2+1:E2 3+.5:^E2 3.5+1.5:r
+G1 243 | 0+2:E1 3+1:A1 4+1:E1 5+1:G1
 S 238 4 244 248
 T 244 4/4
 V gur 244 | 0+1:G#3=da. 1+1.5:r 2.5+.5:G#3=Ge- 3+.5:G#3=stat- 3.5+.5:G#3=te,
@@ -1440,7 +1448,7 @@ V gur 246 | 0+.5:A#3=lei- .5+.5:G#3=te! 1+3:r
 U1 244 | 0+4:E3,G#3,B3,E4
 S1 244 | 0+4:E2,G#2,B2
 T1 244 | 0+.5:E2 0.5+.5:D2 1+.75:C2 1.75+.25:D2 2+.5:E2 2.5+.5:D2 3+.75:C2 3.75+.25:D2
-L1 244 | 0+2:E1
+G1 244 | 0+2:E1
 M 244 2 L <
 M 245 0 L !
 K 245 4
@@ -1594,6 +1602,136 @@ D1 270 | 0+1:B3 1+1:E4 2+1:^E4
 I1 270 | 0+1.5:A3 1.5+.5:G#3 2+1:^G#3
 S1 270 | 2.5+1.5%:G#3',A#3',B3'
 T1 270 | 0+.5:E2,E3 0.5+.5:D#2,D#3 1+.75:C#2,C#3 1.75+.25:B#1,B#2 2+.5:D#2,D#3 2.5+.5:C#2,C#3 3+.75:C2,C3 3.75+.25:B1,B2
+# second pass, marks only: hairpins, accents and left-hand loudness left out the first time. Hairpin ends are not marked
+M 1 0 L >
+M 2 0 L pp
+M 2 2 L pp
+M 9 2 L poco f
+M 12 0 L ^
+M 12 1 U >
+M 13 0 L p
+M 14 1 U p
+M 14 2 U ^
+M 14 2 L f
+M 14 2 L ^
+M 15 0 L fp
+M 15 2 L p
+M 15 2.25 L <
+M 16 0 U p
+M 16 0 L >
+M 16 1 L p
+M 17 1 L cresc.
+M 18 2 L f
+M 19 0 L dim.
+M 20 0 L p
+M 20 2 L <
+M 21 0 L cresc.
+M 21 2 L f
+M 22 0 L p
+M 23 2 L cresc.
+M 24 0 L f
+M 24 2 U >
+M 24 2 L >
+M 25 0 L p
+M 30 1 L poco cresc.
+M 34 1 U >
+M 35 2 L p
+M 38 0 U >
+M 38 2 U >
+M 39 1 U >
+M 39 2 U >
+M 39 2.5 U >
+M 63 0 L <
+M 86 1 L <
+M 87 0 L >
+M 88 2 U <
+M 89 0 L >
+M 109 1 U <
+M 110 2 U <
+M 111 .5 U <
+M 111 0 L <
+M 111 2 L sf
+M 111 2 L >
+M 111 2.5 U sf
+M 111 2.5 U >
+M 112 .5 U <
+M 112 0 L <
+M 112 2 L sf
+M 112 2.5 U sf
+M 113 0 L dim.
+M 125 1 L poco cresc.
+M 130 0 L >
+M 130 2 L >
+M 130 2 U >
+M 136 1 L <
+M 149 1 L <
+M 150 1 L >
+M 152 1 U >
+M 152 1.5 U >
+M 152 1 L <
+M 153 0 L >
+M 154 1 U >
+M 154 1.5 U >
+M 155 0 L <
+M 157 0 L >
+M 158 2.5 U <
+M 158 2.5 L <
+M 159 0 U >
+M 159 0 L >
+M 160 1 L <
+M 161 0 L >
+M 167 1.5 U >
+M 167 1 L >
+M 169 1 L <
+M 170 0 L >
+M 230 1.5 U <
+M 231 0 U >
+M 234 2 L >
+M 235 2 L >
+M 251 2 U ^
+M 252 2 U ^
+M 262 2 U <
+M 263 2.5 U <
+M 264 0 L <
+M 264 1 U <
+M 265 0 U >
+M 265 0 L >
+M 249 0 L ^
+M 249 .5 L ^
+M 249 1 L ^
+M 249 2.5 L ^
+M 249 3 L ^
+M 250 0 L ^
+M 250 1 L ^
+M 250 2.5 L ^
+M 250 3 L ^
+M 250 3.5 L ^
+M 251 0 L ^
+M 251 1 L ^
+M 252 0 L ^
+M 252 .75 L ^
+M 252 1 L ^
+M 252 1.75 L ^
+M 252 0 U ^
+M 252 .75 U ^
+M 252 1 U ^
+M 252 1.75 U ^
+M 253 0 U ^
+M 253 .75 U ^
+M 253 1 U ^
+M 253 1.75 U ^
+M 253 2 U ^
+M 253 2.75 U ^
+M 253 3 U ^
+M 253 3.75 U ^
+M 253 0 L ^
+M 253 .75 L ^
+M 253 1 L ^
+M 253 1.75 L ^
+M 253 2 L ^
+M 253 2.75 L ^
+M 253 3 L ^
+M 253 3.75 L ^
 # ---- silent bars: the singer has no notes here (rest printed, or no staff printed for that singer)
 V par 13 | 0+3:r
 V par 14 | 0+3:r
