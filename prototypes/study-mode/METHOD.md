@@ -158,6 +158,6 @@ Bar counts are ROUGH, from a program that counts bar lines on the scan. On 5 pag
 | act3-p213 | 213-228 | 258 | Parsifal's wandering, Titurel's death, washing |
 | act3-p229 | 229-239 | 229 | anointing, baptism, Good Friday music |
 | act3-p240 | 240-250 | 168 | second walk, funeral procession, Amfortas's despair |
-| act3-p251 | 251-261 | 106 | Parsifal heals him; closing choirs |
+| act3-p251 | 251-261 | 122 | Parsifal heals him; closing choirs |
 
 A tie or a word that crosses into the next stretch: say so in a comment on your last bar. Do not type the neighbour's bars.
