@@ -11,10 +11,12 @@ from stretch import load,midi
 HERE=os.path.dirname(os.path.abspath(__file__)); DIV=10080
 SHORT={'accent':'accent','^':'strong-accent','stacc':'staccato','wedge':'staccatissimo','tenuto':'tenuto'}
 LEV={'ppp':.08,'pp':.18,'p':.32,'mp':.42,'mf':.55,'f':.74,'ff':.92,'fff':1.}
+TITLES={'act1-p008':'Parsifal, Act I: the opening, to the squires and Kundry','act1-p022':"Parsifal, Act I: Gurnemanz's story",'act1-p040':'Parsifal, Act I: the swan','act1-p056':'Parsifal, Act I: the walk to the Grail castle',
+  'act1-p068':"Parsifal, Act I: Titurel's demand and Amfortas's lament",'act1-p089':'Parsifal, Act I: the end of the Grail scene','act2-p163':"Parsifal, Act II: Kundry tells of Parsifal's mother",'act3-p229':'Parsifal, Act III: Good Friday'}
 
 class Piece:
     def __init__(s,name):
-        s.name=name; s.o=o=load(f'{HERE}/score/voices/{name}.txt'); s.text=json.load(open(f'{HERE}/score/voices/{name}.json')); s.P=o['P']; s.size=o['size']; s.N=o['N']
+        s.name=name; s.o=o=load(f'{HERE}/score/voices/{name}.txt'); s.text=json.load(open(f'{HERE}/score/voices/{name}.json')); s.text.setdefault('title',TITLES.get(name,name)); s.P=o['P']; s.size=o['size']; s.N=o['N']
         s.a=min(p.b for p in s.P); s.z=max(p.b for p in s.P); s.start={}; x=F(0)
         for b in range(s.a,s.z+2): s.start[b]=x; x+=s.size(b)
         s.end=s.start[s.z+1]; s.lines=[l for l in s.N if l in o['V']]

@@ -55,8 +55,8 @@ def cached(*job):   # a line that has not changed is not sung again
     y=track(*job); os.makedirs('/tmp/choir-cache',exist_ok=True); np.save(f,y); return y
 def hall(y,t60,wet,pre=.04,dark=2600):
     g=np.random.default_rng(7); L=int(t60*1.1*SR); tt=np.arange(L)/SR; ir=g.normal(size=(L,2))*np.exp(-6.9*tt/t60)[:,None]; ir[:int(pre*SR)]=0
-    q=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(q/dark)**2)[:,None],L,axis=0); ir/=np.sqrt((ir**2).sum(0)); M=len(y)+L
-    w=np.fft.irfft(np.fft.rfft(y,M,axis=0)*np.fft.rfft(ir,M,axis=0),M,axis=0); d=np.vstack([y,np.zeros((L,2))]); return d*(1-wet)+w*wet
+    q=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(q/dark)**2)[:,None],L,axis=0); ir/=np.sqrt((ir**2).sum(0)); M=RP.fast(len(y)+L)
+    w=np.fft.irfft(np.fft.rfft(y,M,axis=0)*np.fft.rfft(ir,M,axis=0),M,axis=0)[:len(y)+L]; d=np.vstack([y,np.zeros((L,2))]); return d*(1-wet)+w*wet
 def write(y,fn,title):
     y=y/np.abs(y).max()*.84; e=np.nonzero(np.abs(y).max(1)>2e-3)[0][-1]; y=y[:e]; f=int(1.0*SR); y[-f:]*=np.linspace(1,0,f)[:,None]
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title='+title,'-metadata','comment=Synthetic voices. Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0',fn],input=y.astype(np.float32).tobytes(),check=True)

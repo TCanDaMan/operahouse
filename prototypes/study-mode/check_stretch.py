@@ -2,6 +2,7 @@
 python3 check_stretch.py score/voices/<stretch>.txt            format and rules: METHOD.md
     --loose          older files that have no written rests and no text file of the same name
     --draw           draws one bar in ten for the second reading, and says where each is printed
+    --same-letter    also lists notes of the same letter with different accidentals that sound together (G and Gb)
     --fill           writes the missing rests into the file: piano bars or staves with nothing in them. Lists each one; look at the scan that they really are empty
     --against FILE   compares with a second reader's file (only the bars that file holds)
 Faults (exit 1): a note outside its bar, overlapping notes, a bar not filled, a bad tie, sung words that differ from the text file.
@@ -65,6 +66,15 @@ def main(path,loose):
             if any(x<q+d and y>q for x,y,c in snd.get(b,[])) and not any(x<q+d and y>q and c==m%12 for x,y,c in snd[b]): look.append(f'{ln} bar {b} beat {float(q)+1:g}: {p} ({s}) is not in the piano chord')
             if s not in'_~': w+=s[:-1] if s.endswith('-') else s+' '
         words[ln]=w.strip()
+    ev=[(start[p.b]+t,start[p.b]+t+l,n.strip("^'()"),p.k) for p in P for t,l,c in p.notes() for n,_ in c]+[(start[b]+q,start[b]+q+d,p,ln) for ln in V for b,q,d,p,_ in V[ln] if p!='r' and b in start]; seen=set()
+    if '--same-letter' in sys.argv:      # G and G flat at once: sometimes meant, often a missed or a wrong accidental
+        ev.sort(key=lambda e:e[0])
+        for i,(x,y,n,k) in enumerate(ev):
+            for x2,y2,n2,k2 in ev[i+1:]:
+                if x2>=y: break
+                if n[0]==n2[0] and n.rstrip('0123456789')!=n2.rstrip('0123456789'):
+                    b=max(c for c in start if start[c]<=x2); key=(b,*sorted((n,n2)))
+                    if key not in seen: seen.add(key); look.append(f'bar {b} beat {float(x2-start[b])+1:g}: {n} ({k}) and {n2} ({k2}) sound together')
     tx=path[:-4]+'.json'
     if not loose:
         if not os.path.exists(tx): bad.append('no text file '+os.path.basename(tx))

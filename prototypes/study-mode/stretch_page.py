@@ -38,14 +38,17 @@ def cut(root,ids,a,z,keep):  # the bars a to z of the parts wanted, with clef, k
                     for x in h: now[(x.tag,x.get('number'))]=x
                     m.remove(h)
                 h=E.Element('attributes'); m.insert(0,h)
+                if a>1 and not any(x.tag=='time' for y in src if y.get('number')==str(a) for x in y.findall('attributes/time')):
+                    now[('time',None)]=copy.deepcopy(now[('time',None)]); now[('time',None)].set('print-object','no')
                 for t in('divisions','key','time','staves','clef'):
                     for k in sorted((k for k in now if k[0]==t),key=str): h.append(copy.deepcopy(now[k]))
         last=pt[-1]; t=last.findall('attributes')     # no clef change after the last bar line
         if t and last.index(t[-1])==len(last)-1 and len(last)>1: last.remove(t[-1])
     return E.tostring(R).decode()
-def draw(x):
-    verovio.enableLog(verovio.LOG_OFF); v=verovio.toolkit(); v.setOptions(dict(pageWidth=2700,pageHeight=200,scale=36,footer='none',header='none',pageMarginTop=0,pageMarginBottom=0,pageMarginLeft=20,pageMarginRight=20,breaks='auto',svgViewBox=True,adjustPageHeight=True,mnumInterval=1,minLastJustification=.6,xmlIdSeed=x[1])); v.loadData(x[0])
-    return [v.renderToSVG(i+1) for i in range(v.getPageCount())]
+def draw(x,wide=2700):
+    verovio.enableLog(verovio.LOG_OFF); v=verovio.toolkit(); v.setOptions(dict(pageWidth=wide,pageHeight=200,scale=36,footer='none',header='none',pageMarginTop=0,pageMarginBottom=0,pageMarginLeft=20,pageMarginRight=20,breaks='auto',svgViewBox=True,adjustPageHeight=True,mnumInterval=1,minLastJustification=.6,xmlIdSeed=x[1])); v.loadData(x[0])
+    L=[v.renderToSVG(i+1) for i in range(v.getPageCount())]
+    return draw(x,wide+150) if len(L)>1 and wide<3200 and L[-1].count('class="measure"')<2 else L      # no line with a single bar left over
 def page(pc,fn,out):
     T=pc.text; pp=[s[0] for s in pc.o['S']]; title=T.get('title') or pc.name; root=E.parse(fn).getroot(); ids=pc.lines+(['bells'] if any(p.k[0]=='G' for p in pc.P) else [])+['piano']; runs=parts_of(pc)
     with PP() as ex: L=list(ex.map(draw,[(cut(root,ids,a,z,s|{'piano'}),i+1) for i,(a,z,s) in enumerate(runs)]))
