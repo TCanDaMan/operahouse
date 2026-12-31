@@ -76,8 +76,11 @@ function tight(z,now){
   // the two piano staves: as close as the notes allow, but exactly as engraved while a run crosses from one to the other
   if(prev===k-1&&l.id==='pianoL'){const g=act?eng.gap:(eng.tops[k]-eng.tops[k-1])/SP;y=u>=g-5||low>=g-1?rows_y+g:Math.min(y,rows_y+g)}prev=k;low=d;r.ty=y;rows_y=y}else r.ty=y;r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
  rowsH=y+low+1.5
+ // the whole orchestra at once: too many staves to read, so the ribbons move together until every player is on the page
+ const room=(H-inset()-val(head)-4)/small();squeezed=!!state.auto?.()&&H>0&&rowsH>room;if(squeezed){const q=room/rowsH;rowsH=room;rows.forEach(r=>{r.ty*=q;if(now||still.matches)r.y=r.ty})}
 }
-let rows_y=0
+let rows_y=0,squeezed=false;// the smallest size at which every player still has a row of its own
+const small=()=>Math.max(innerWidth<=760?1.45:1.7,act?least()*1.36*Math.exp(.7):0)
 function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=still.matches?pullT:pull+d*.13;go=true}else pull=pullT
  rows.forEach((r,i)=>{if(i!==lifted&&r.lift){r.lift*=.78;if(Math.abs(r.lift)<.03)r.lift=0;go=true}})
  for(const r of rows){const a=r.ty-r.y,b=r.tv-r.v;if(Math.abs(a)>.02||Math.abs(b)>.01){r.y+=a*.18;r.v+=b*.2;go=true}else{r.y=r.ty;r.v=r.tv}}return go}
@@ -145,7 +148,7 @@ function frame(now){
  pace(now,moved_);const was=seen_;draw();moved_=was!==seen_;state.drawn?.(v);if(more||state.on())need()
 }
 // left alone, the picture opens and closes so that everyone who is playing fits
-function fit(){if(!state.auto?.())return false;const L=H-inset(),top=val(head),t=clamp((L-top-4)/rowsH,innerWidth<=760?1.45:1.7,readable()*1.12),d=Math.log(t/cam.sp);cam.ry=rowsH/2;cam.sy=top+(L-top)/2;if(Math.abs(d)<.004)return false;cam.sp*=Math.exp(still.matches?d:d*.045);return true}
+function fit(){if(!state.auto?.()){if(squeezed)arrange();return false}const L=H-inset(),top=val(head),t=clamp((L-top-4)/rowsH,small(),readable()*1.12),d=Math.log(t/cam.sp);cam.ry=rowsH/2;cam.sy=top+(L-top)/2;if(Math.abs(d)<.004)return false;cam.sp*=Math.exp(still.matches?d:d*.045);return true}
 function wash(){
  const g=c.createLinearGradient(xAt(0),0,xAt(T),0);(tint||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b))
  c.globalAlpha=1-v.a*(1-light);c.fillStyle=g;c.fillRect(0,0,W,H)

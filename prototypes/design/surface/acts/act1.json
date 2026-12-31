@@ -1,6 +1,6 @@
 {"id":"act1","name":"Act I","sub":"Parsifal. The whole act, with voices, words and piano",
  "scenes":[
- {"from":["prelude","act1-p007"],"name":"Prelude","sub":"Orchestra alone","about":"prelude","checked":true,"moments":[[1,"Opening tune"],[20,"In C minor"],[39,"Grail"],[44,"Faith"],[78,"Tune in pieces"]]},
+ {"from":["prelude","act1-p007"],"name":"Prelude","sub":"Opening music","about":"prelude","checked":true,"moments":[[1,"Opening tune"],[20,"In C minor"],[39,"Grail"],[44,"Faith"],[78,"Tune in pieces"]]},
  {"from":["act1-p008"],"name":"Morning in the forest","bars":280},
  {"from":["act1-p022"],"name":"Gurnemanz’s story","bars":348},
  {"from":["act1-p040"],"name":"The swan","bars":330},

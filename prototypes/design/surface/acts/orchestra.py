@@ -34,10 +34,11 @@ build.HERE = str(OUT); build.midi = lambda: None; build.main()
 j = json.loads(subprocess.run([sys.executable, str(here / '../../merged/build_score.py'), str(OUT / 'data/parsifal-prelude.json')], capture_output=True, text=True, check=True).stdout.split('=', 1)[1])
 # which key a player reads, and how far the sound lies from it, bar by bar: a clarinet in A or a horn in E changes both
 def hands(p):
-    o = []
+    o = []; now = None; key = {x['bar']: x['keyFifths'] for x in D['bars']}  # the page counts from the key of the voices, which the full score does not always share
     for b in sorted(build.bars):
         c = next((build.cells[p, h, b] for h in ('', 'a', 'b') if (p, h, b) in build.cells and musicxml.has(build.cells[p, h, b][0])), None)
-        if c: w = [b, c[2], None if c[5] is None else c[5] - build.bars[b]['fifths']]; o += [w] if not o or o[-1][1:] != w[1:] else []
+        if c: now = [c[2], None if c[5] is None else c[5] - build.bars[b]['fifths']]
+        if now: w = [b, now[0], None if now[1] is None else now[1] + build.bars[b]['fifths'] - key[b]]; o += [w] if not o or o[-1][1:] != w[1:] else []
     return o
 for l in j['lines']: l['hands'] = hands(l['id']); l['tr'] = [[0, l['hands'][0][1]]]; l['shift'] = l['hands'][0][2]
 (OUT / 'orch.json').write_text(json.dumps(dict(a=min(own), z=max(own), lines=j['lines']), ensure_ascii=False))
@@ -50,7 +51,7 @@ for p, name, _ in build.NAMES:
             for k in a.findall('key'): a.remove(k)
             t = a.find('time')
             if t is not None and time[i] is not None: a.replace(t, copy.deepcopy(time[i]))
-        s = next((w[2] for w in reversed(way) if w[0] <= i + 1), way[0][2]); key = 0 if s is None else build.bars[i + 1]['fifths'] + s
+        s = next((w[2] for w in reversed(way) if w[0] <= i + 1), way[0][2]); key = 0 if s is None else D['bars'][i]['keyFifths'] + s
         if key != last:
             a = m.find('attributes'); a = a if a is not None else m.makeelement('attributes', {}); m.insert(0, a) if a.getparent() is None else None
             k = E.Element('key'); E.SubElement(k, 'fifths').text = str(key); a.insert(1 if a.find('divisions') is not None else 0, k); last = key

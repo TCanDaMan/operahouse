@@ -1,6 +1,6 @@
 {"id":"act3","name":"Act III","sub":"Parsifal. The whole act, with voices, words and piano",
  "scenes":[
- {"from":["act3-p202"],"name":"Gurnemanz finds Kundry","bars":239,"moments":[[1,"Orchestra alone"],[49,"A groan"],[68,"Kundry is found"],[140,"Kundry has changed"],[167,"The stranger in armor"]]},
+ {"from":["act3-p202"],"name":"Gurnemanz finds Kundry","bars":239,"moments":[[1,"Opening music"],[49,"A groan"],[68,"Kundry is found"],[140,"Kundry has changed"],[167,"The stranger in armor"]]},
  {"from":["act3-p213"],"name":"Parsifal comes back","bars":321,"moments":[[1,"Gurnemanz knows the spear"],[47,"His wandering"],[96,"News of the Grail knights"],[183,"Parsifal blames himself"],[221,"The spring"],[285,"Washing his feet"]]},
  {"from":["act3-p229"],"name":"Good Friday","bars":270,"moments":[[1,"The anointing"],[46,"Kundry is baptized"],[81,"The meadow"],[105,"Why nature smiles"],[184,"Thanks"],[220,"The meadow laughs"],[243,"To the castle"]]},
  {"from":["act3-p240"],"name":"Titurel’s funeral","bars":191,"moments":[[1,"The walk"],[35,"Two processions"],[82,"The knights turn on Amfortas"],[112,"Amfortas to his father"],[166,"The knights press closer"]]},
