@@ -26,6 +26,8 @@ final class Sound {
         for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
         return nil
     }
+    /// How long the recording is, with the last chord dying away.
+    var length: Double { file.map { Double($0.length) / $0.processingFormat.sampleRate } ?? 0 }
     static func has(_ v: Version) -> Bool { url(v.rawValue) != nil }
 
     init() {
