@@ -63,7 +63,7 @@ const engine=(clock,files,bar)=>m=>{
   cut(i){return i*20>=cutS?null:super.cut(i)}
   needs(){return this.from<cutS&&!this.taped()&&this.sound!=='piano'?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
   // the instruments that play between two moments, where the orchestra is in the notes
-  players(a,z){const o=new Set;if(A.orch)for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&plays(n.line)){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;if(i!=='piano')o.add(i)}return[...o]}
+  players(a,z){const o=new Set;for(const n of this.notes)if(n.a<z&&n.z>a&&n.a>=cutS&&(plays(n.line)||sings.has(n.line))){let i=m.VOICES[n.line][0];for(const k of n.marks)i=SPECIAL[k]?.[i]||i;if(i!=='piano')o.add(i)}return[...o]}
   // what comes later is fetched while the music plays
   ahead(){if(this.sound==='piano')return;const o=this.players(0,1/0);if(o.length)this.orch.load(o).catch(()=>{})}
   load(f){if(this.taped()){this.pianoIn().catch(()=>{});return Promise.resolve()}const n=this.needs();if(n[0]!=='piano')return this.orch.load(n,{onProgress:f});return n.length<2?this.pianoIn(f):this.orch.load(n.slice(1),{onProgress:f}).then(()=>this.pianoIn())}

@@ -72,9 +72,9 @@ function struck(l){
 }
 const vowel=(l,n)=>{let i=n.i;while(i>0&&!l.sy[i])i--;return l.sy[i]?.[3]||'a'}
 function standIns(m){
- if(!act_)rec.load=f=>rec.orch.load(['piano'],{onProgress:f});for(const id of voices){const [,pan,g]=m.VOICES[id],b=rec.orch.bus({gain:1.6*g,reverb:.62,pan});(rec.buses??={})[id]={b,input:b.input,line:id}}
+ if(!act_)rec.load=f=>rec.orch.load([...new Set(['piano',...Object.values(cfg.sound||{}).map(v=>v[0]).filter(v=>v!=='choir')])],{onProgress:f});for(const id of voices){if(m.VOICES[id][0]!=='choir')continue;const [,pan,g]=m.VOICES[id],b=rec.orch.bus({gain:1.6*g,reverb:.62,pan});(rec.buses??={})[id]={b,input:b.input,line:id}}
  const play=rec.sing;rec.sing=function(n,start,pass){
-  if(piano||!voices.has(n.line))return play.call(this,n,start,pass)
+  if(piano||!voices.has(n.line)||m.VOICES[n.line][0]!=='choir')return play.call(this,n,start,pass)
   const l=byId[n.line],s=l.s,k=s.findIndex(x=>Math.abs(x.at-n.t)<.002),x=s[k];if(!x)return
   const at=this.when(start,pass),dur=(Math.min(n.z,this.Z)-start)/this.speed,before=s[k-1],next=s[k+1],joined=(a,b)=>a&&b&&Math.abs(a.at+a[8]-b.at)<.02,whole=vowel(l,x),more=next&&!l.sy[next.i];if(dur<.02)return
   this.voices.push(Choir.sing(this.ctx,this.bus(n.line).input,{midi:n.midi,at,dur,vowel:more?whole[0]:l.sy[x.i]?whole:whole.at(-1)===whole[0]||joined(x,next)&&more?whole[0]:whole,from:!l.sy[x.i]&&joined(before,x)&&start<=n.a?before[3]:null,fresh:!!l.sy[x.i],last:!joined(x,next),level:n.v,kind:cfg.kind[n.line]}))}
@@ -83,9 +83,9 @@ function standIns(m){
 function recorded(){
  actx??=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'});actx.resume()
  return getting??=import('./sound/sound.js').then(m=>{
-  if(cfg.sound)Object.assign(m.VOICES,cfg.sound);rec=new (cfg.engine?cfg.engine(m):m.StudySound)(studyData(),'sound/samples/',actx);orchestra?rec.orch=orchestra:orchestra=rec.orch;if(voices.size)standIns(m);rec.level=id=>rec.on.has(id)?(rec.taped?.(id)?(front.includes(id)?1.3:0):weight(id)):0
+  if(cfg.sound)Object.assign(m.VOICES,cfg.sound);rec=new (cfg.engine?cfg.engine(m):m.StudySound)(studyData(),'sound/samples/',actx);orchestra?rec.orch=orchestra:orchestra=rec.orch;if(voices.size)standIns(m);rec.level=id=>rec.on.has(id)?(rec.taped?.(id)?(front.includes(id)?1.3:0):weight(id)*held_(id)):0
   // singers go to the stand-in choir; the piano has one set of keys, so softer players simply strike more gently
-  const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)):1;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES;showBends()
+  const sing=rec.sing;rec.sing=function(n,...a){const w=piano?Math.min(1,weight(n.line)*held_(n.line)):1;if(!w)return;return sing.call(this,w<1?{...n,v:n.v*w,w:n.w*w}:n,...a)};rec.voicing=m.VOICES;showBends()
   rec.onPosition=e=>{if(!on||loading)return;pos=Math.max(floor,Math.min(T-.001,B[e.bar-1][4]+e.beat));sweepF()}
   rec.onEnd=()=>{stop();pos=0;bits();stage.reveal(0,900)}
   return rec
@@ -115,7 +115,7 @@ const credit=()=>noRec?'The recorded instruments did not load, so these are simp
 const said=()=>{const c=$('fcred');if(c)c.innerHTML=credit()}
 /** Sound a touched note with the recorded instrument once it is here; the synth answers until then. */
 function pluck(id,m,n){
- if(voices.has(id)&&!piano&&rec){if(!rec.on.has(id))rec.setLines(LN.map(l=>l.id));return Choir.sing(actx,rec.bus(id).input,{midi:m,at:actx.currentTime+.01,dur:.7,vowel:n?vowel(byId[id],n):'a',level:.55,kind:cfg.kind[id]})}
+ if(voices.has(id)&&!piano&&rec&&rec.voicing[id][0]==='choir'){if(!rec.on.has(id))rec.setLines(LN.map(l=>l.id));return Choir.sing(actx,rec.bus(id).input,{midi:m,at:actx.currentTime+.01,dur:.7,vowel:n?vowel(byId[id],n):'a',level:.55,kind:cfg.kind[id]})}
  const want=piano?'piano':rec?.voicing[id][0]
  if(rec?.orch.has(want)){
   const o={instrument:want,midi:m,at:actx.currentTime+.01,duration:piano?1.2:.6,velocity:.6}
@@ -222,6 +222,8 @@ const stage=Stage({...cfg.stage,act:act_,first,B,LN,T,colour:col,clefAt,keyOf,te
  solo(l){const s=secOf(l.id);act('fsec',s.id)},
  touch(t,notes){if(on&&notes===undefined)return;if(on)stop();pos=t;if(notes){if(!rec)wake();notes.forEach(([l,n])=>pluck(l.id,n[3],n));const [l,n]=notes[0];told=`${l.name}: ${NAMES(barAt(n.at))[n[3]%12]}, bar ${n[0]+first-1}`}sweepF();bits()}}})
 // the balance: whoever is lifted out comes forward, the rest soften
+// all the singers together can be turned down or off; one you bring forward is always heard
+let sung=1;const held_=id=>voices.has(id)&&!front.includes(id)?sung:1
 const weight=id=>!front.length?1:front.includes(id)?1.2:.2
 function balance(){if(!rec)return;rec.setLines([...rec.on]);if(piano&&rec.playing)rec.replan()}
 const PULLS=[[.25,'One strand: everyone on the same scale. Lines that merge are playing the same notes.'],[.75,'The four families.'],[2,'Every player on their own line.']]
@@ -320,7 +322,7 @@ function act(cmd,arg){
   default:return false}
  return true
 }
-const core={SCORE,B,LN,T,byId,col,barAt,first,voices,paint,pluck,credit,start,stop,seek,title,meaning,NAMES,get pos(){return pos},set pos(t){pos=Math.max(0,Math.min(T-.01,t));sweepF()},get loading(){return loading},get rec(){return rec},get noRec(){return noRec},warm:recorded,get front(){return front},set front(ids){front=ids;balance();stage.need()},get piano(){return piano},set piano(v){piano=v;act_?.near(pos)},get slow(){return slow},set slow(v){slow=v}}
+const core={SCORE,B,LN,T,byId,col,barAt,first,voices,paint,pluck,credit,start,stop,seek,title,meaning,NAMES,get pos(){return pos},set pos(t){pos=Math.max(0,Math.min(T-.01,t));sweepF()},get loading(){return loading},get rec(){return rec},get noRec(){return noRec},warm:recorded,get front(){return front},set front(ids){front=ids;balance();stage.need()},get piano(){return piano},set piano(v){piano=v;act_?.near(pos)},get sung(){return sung},set sung(v){if(sung!==v){sung=v;balance()}},get slow(){return slow},set slow(v){slow=v}}
 const self={feed,core,html,after,act,open,stop,bendNote,draw:stage.resize,map,wire,stage,get on(){return on},toggle:()=>act('fplay')}
 act_?.join(self);return self
 }

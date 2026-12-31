@@ -16,30 +16,61 @@ let wide=true,shownKey=''
 const short=()=>P.s.core.T<90||!!P.act
 const setWide=v=>{if(wide===v)return;wide=v;setTimeout(bits)}
 const pinched=()=>{const lo=inner.least(),sp=inner.cam.sp;if(wide?sp>lo*(short()?1.15:2.4):sp<lo*(short()?1.02:1.5))setWide(!wide);if(sp<=lo*1.05)auto=true}
-const span_=()=>{const k=P.s.core,b=k.barAt(k.pos)&~3;return[k.B[Math.max(0,b-2)][4],k.B[Math.min(k.B.length-1,b+(phone()?6:9))][4]+4]}
 function around(){
  const k=P.s.core
  // a player kept in front has the page alone, at reading size
- if(!wide&&pins.size)return near_=k.LN.filter(l=>pins.has(l.id)||k.front.includes(l.id)).map(l=>l.id)
+ if(!wide&&!every&&pins.size)return near_=k.LN.filter(l=>pins.has(l.id)||k.front.includes(l.id)).map(l=>l.id)
  if(wide)return near_=k.LN.map(l=>l.id)
- const b=k.barAt(k.pos),a=k.B[Math.max(0,b-1)][4],z=k.B[Math.min(k.B.length-1,b+(phone()?1:2))][4]+.5,was=new Set(near_||[]),keep=k.B[Math.max(0,b-3)][4]
- // someone who has just stopped stays a moment longer, so the page does not flicker
+ if(every)return near_=cast()
+ // whoever plays in these four bars or the next one. The page changes only where four new bars begin, and someone who has stopped stays for four bars more
+ const b=k.barAt(k.pos)&~3,a=k.B[b][4],z=k.B[Math.min(k.B.length-1,b+(phone()?4:5))][4]+.01,was=new Set(near_||[]),keep=k.B[Math.max(0,b-4)][4]
  const on=k.LN.filter(l=>l.s.some(n=>n.at<z&&n.at+n[8]>(was.has(l.id)?keep:a))||k.front.includes(l.id)).map(l=>l.id);return near_=on.length?on:near_||k.LN.slice(0,2).map(l=>l.id)
 }
-function regroup(){if(lit.length&&near_&&lit.every(l=>near_.includes(l)))return;const old=shownKey;around();shownKey=near_.join()+(wide?'w':(P.s.core.barAt(P.s.core.pos)>>2));if(old!==shownKey)P.s.stage.arrange()}
+// two ways to see the players: all of the scene, each in one fixed place, or only those playing now
+let every=mem.get('players')!=='now',castOf='',cast_=[]
+const steady_=()=>every&&!wide&&!!P?.s
+function cast(){
+ const K=P.s.core;if(!P.act)return K.LN.map(l=>l.id);const s=P.act.scenes[P.act.sceneAt(K.pos)],key=P.id+s.a+K.piano;if(key===castOf)return cast_;castOf=key
+ const keys=id=>/^(piano|bells$)/.test(id),who=new Set(s.who.filter(id=>P.act.sings.has(id)||(K.piano?keys(id):playedBy(s)!=='Orchestra'||!keys(id))));return cast_=K.LN.filter(l=>who.has(l.id)).map(l=>l.id)
+}
+// how far a player's notes go above and below the staff in this scene, in staff spaces; the words need room under a singer
+const TOP={treble:77,treble8:65,alto:67,tenor:64,bass:57},rooms=new Map()
+function room(l){
+ const K=P?.s?.core;if(!K||K.byId[l.id]!==l)return[1.2,1.2,0]
+ const s=P.act?.scenes[P.act.sceneAt(K.pos)],key=P.id+l.id+(s?.a||'');if(rooms.has(key))return rooms.get(key)
+ const o=s?.over[l.id],m=(o?o.filter((_,i)=>i%3===2):l.s.map(n=>n[3])).slice().sort((a,b)=>a-b),q=f=>m[Math.floor(f*(m.length-1))],top=TOP[l.clef]||77,fit=x=>Math.max(1.2,Math.min(5,x/3.4+1.4));const r=m.length?[fit(q(.98)-top),fit(top-13-q(.02)),m.length]:[1.2,1.2,0]
+ if(P.act?.sings.has(l.id)||l.sy)r[1]=Math.max(r[1],6.2);rooms.set(key,r);return r
+}
+function setEvery(v){every=v;mem.set('players',v?'all':'now');auto=true;near_=null;shownKey='';if(wide&&P.s.core.T>90&&!P.act)dive(0);regroup();P.s.stage.focus(P.s.core.pos);tools()}
+const LOUDNESS=[1,.45,0];let sung=+(mem.get('sung')||0)
+function setSung(i){sung=i;mem.set('sung',i);P.s.core.sung=LOUDNESS[i];tools()}
+const hasSingers=()=>P.act?P.act.scenes[Math.max(0,sceneNow)].who.some(id=>P.act.sings.has(id)):P.s.core.voices.size>0
+const group=(k,names,at,label)=>`<div role="group"${label?` aria-label="${label}"`:''}>${names.map((n,i)=>`<button data-set="${k}:${i}" aria-pressed="${i===at}">${n}</button>`).join('')}</div>`
+const pickPlayers=()=>group('every',['All players','Playing now'],+!every,'Which players to show'),pickSingers=()=>group('sung',['Singers','Softer','Off'],sung,'How loud the singers are')
+function tools(){const t=$('tools'),w=P.name+every+sung+hasSingers()+phone();if(t.w===w)return;t.w=w;t.innerHTML=phone()?`<button class="pillb" data-set="every:${+every}" aria-label="${every?'All players are shown. Show only those playing now':'Only those playing now are shown. Show all players'}">${every?'All':'Now'}</button>`:pickPlayers()+(hasSingers()?pickSingers():'');if(open_)extra()}
+// players who sound outside the part of the page on show
+let awayT=0
+function away(){
+ const now=performance.now();if(now-awayT<350)return;awayT=now;const g=inner,K=P.s.core,lo=[],hi=[];if(g&&steady_()&&P.s.stage.tall&&P.s.on){const R=g.rows(),y0=$('top').offsetTop+30,y1=g.H-foot()-56;K.LN.forEach((l,i)=>{if(!R[i].tv)return;const n=l.s.findLast(n=>n.at<=K.pos+4);if(!n||n.at+n[8]<K.pos-2)return;const y=g.v.oy+(R[i].y+2)*g.v.sp;if(y<y0)lo.push(l);else if(y>y1)hi.push(l)})}
+ for(const [id,a,t] of [['above',lo.reverse(),'Above: '],['below',hi,'Below: ']]){const b=$(id),w=a.length?t+a.slice(0,phone()?1:2).map(l=>l.name).join(', ')+(a.length>(phone()?1:2)?` and ${a.length-(phone()?1:2)} more`:''):'';if(b.w!==w){b.w=w;if(w)b.textContent=w;b.classList.toggle('on',!!w);b.tabIndex=w?0:-1}b.go=a[0]&&K.LN.indexOf(a[0])}
+}
+function scrollTo_(b){const g=inner;if(b.go===undefined)return;g.view();const up=b.id==='above',L=g.H-foot()-56,r=g.rows()[b.go];P.s.stage.go({t:P.s.core.pos,sx:g.cam.sx,sp:g.cam.sp,ry:up?r.ty+6:r.ty-4,sy:up?L:82},600)}
+function regroup(){if(lit.length&&near_&&lit.every(l=>near_.includes(l)))return;const old=shownKey;around();shownKey=near_.join()+(wide?'w':'w'+(P.act?P.act.sceneAt(P.s.core.pos):''));if(old!==shownKey){P.s.stage.arrange();if(steady_()&&old&&old.split('w')[0]!==near_.join())P.s.stage.focus(P.s.core.pos)}}
 
 /* ---------- the pieces. Nothing here is about opera only: a symphony has notes, passages and a clock too */
 const own=(cfg,x)=>({...cfg,...x.more,parts:null,places:x.places??cfg.places,show:()=>near_||cfg.score.lines.map(l=>l.id),tell:()=>P&&bits(),engine:x.engine,scene:null,credit:x.credit??cfg.credit,
- stage:{...cfg.stage,...x.stage,anchor:w=>w*(phone()?.32:.38),head:()=>wide||P?.scene?30:82,pad:()=>foot()+56,light:.34,hands,span:()=>wide?null:span_()},
+ stage:{...cfg.stage,...x.stage,anchor:w=>w*(phone()?.32:.38),head:()=>wide||P?.scene?30:82,pad:()=>foot()+56,light:.34,hands,steady:steady_,room,near:()=>!wide&&!!P?.s},
  state:{auto:()=>auto&&!wide&&!drag,drawn:frame_}})
 // one act as a single piece: its scenes, who sings in it, and what is said about it
 const SOLO=/^(gur|kun|amf|pars|tit|kli|alt|rit\d|kn\d)$/
 const actKind=l=>/^(gur|amf|tit|pars|kli|rit\d|kn[34])$/.test(l)?'solo':/^(kun|kn[12]|knSA|alt)$/.test(l)?'women':/^(boy|ks|kalt|kS|kA)/.test(l)?'boys':/B\d?$|^rit\dB|^b\d/.test(l)?'bass':/ten|T\d?$|^kna|^t\d/.test(l)?'men':'women'
-const HAND='The singers are a computer stand-in that sings vowels, not words. The bells are played on the piano. All notes and words were entered by hand from the 1882 vocal score, and the speeds are ours. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. '
+const HAND='Instruments play the sung lines: cellos for the low voices, violas for Parsifal and the tenors, a clarinet for Kundry and the other women, a flute for the boys. The bells are played on the piano. All notes and words were entered by hand from the 1882 vocal score, and the speeds are ours. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. '
+// each voice is played by an instrument of its own range
+const VOX=(id,kind)=>/^pars|ten|T\d?$|^t\d/.test(id)?'violas':{women:'clarinet',boys:'flute',men:'violas'}[kind]||'celli'
 function actPiece(D,tape){
  const A=Act(D,`${D.id}/${D.id}`),seats=[...[...PIT_SEATS,['hp','Harp','s','hp'],['band','Stage band','b','stp stb1 stb2 drum']].map(([i,n,f,l])=>[i,n,f,({cl:l+' bcl',tb:l+' tb4',timp:l+' timp2'}[i]||l).split(' ').filter(x=>D.lines.some(q=>q.id===x)).join(' ')]).filter(g=>g[3]),...D.groups],col=id=>COL[seats.find(g=>g[3].split(' ').includes(id))[2]],missing=A.scenes.some(s=>!s.ok)
  const about=A.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).map(p=>s.about==='prelude'?p.map(runsOn):p.map(inAct(s.a-1))).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
- const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?.95:/^kna/.test(l.id)?.45:.6]]))
+ const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,[VOX(l.id,actKind(l.id)),{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?1.15:/^kna/.test(l.id)?.6:actKind(l.id)==="boys"?.5:.75]]))
  const full=()=>A.scenes.flatMap(s=>D.orch.filter(([a,z])=>a<=s.z&&z>=s.a&&!(tape&&s.z<=113)).map(([a,z])=>a<=s.a&&z>=s.z?s.name:`${s.name}, bars ${A.num(Math.max(a,s.a)-1)} to ${A.num(Math.min(z,s.z)-1)}`)).join(', and in ')
  const cfg=()=>own({score:A.score,act:A,sections:seats,rows:[],kind:Object.fromEntries(D.lines.map(l=>[l.id,actKind(l.id)])),sound:{...sound,pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2],bells:['piano',.3,.5],bell1:['piano',.25,.5],bell2:['piano',.35,.5],bcl:['clarinet',-.05,.6],tb4:['trombone',.4,.55],timp2:['timpani',.1,.6],stp:['trumpet',-.1,.7],stb1:['trombone',0,.7],stb2:['trombone',.1,.7],drum:['snareRoll',0,.5],hp:['harp',-.45,.7]},wash:A.wash,all:'Everyone',paint:cv=>A.picture(cv,A.scenes,col),stage:{left:965,wide:D.x.at(-1),wash:A.wash}},{engine:tape?A.engine(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'},111):A.engine([[0,0],[1,1]],{},1),places:A.scenes.map(s=>[s.a,s.name]),
   stage:{fams:[['Single voices',[...A.sings].filter(l=>SOLO.test(l)).join(' ')],['Choirs',[...A.sings].filter(l=>!SOLO.test(l)).join(' ')],['Woodwinds','fl ob eh cl bcl bn cbn'],['Brass','hn tp tb tu stp stb'],['Timpani','timp drum'],['Strings','vn1 vn2 va vc cb'],['Harp','hp'],['Piano','pianoR pianoL bells bell']].filter(f=>f[1])},
@@ -55,7 +86,7 @@ const PIECES=()=>(PIT_FULL={sections:PIT_SEATS,rows:[[0,4],[4,8],[8,11],[11,16]]
  actPiece(ACT1,true),actPiece(ACT2),actPiece(ACT3),
  {id:'prelude',name:'Prelude',sub:'Parsifal. On its own, with its concert ending. Orchestra, 12 minutes',about:ABOUT.prelude,seats:PRELUDE_CFG,cfg:()=>own(PRELUDE_CFG,{engine:Tape(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'}),places:[[1,'Opening tune'],[20,'In C minor'],[39,'Grail'],[44,'Faith'],[78,'Tune in pieces']],
   credit:'The recording was made in Logic Pro with its own instruments, from notes entered by hand from the 1923 Philharmonia score. When you hold a line, or slow the music down, free sampled instruments play it: Versilian Studios Chamber Orchestra 2, with the oboe standing in for the English horn and the bassoon for the contrabassoon. The piano version is by Joseph Rubinstein, 1882. Its last bars, 111 to 116, are our own arrangement, because his goes on into the opera there. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})},
- {id:'garden',name:'Klingsor’s garden',sub:'Parsifal, Act II. Voices, piano and a drawn scene',scene:true,seats:WALTZ_CFG,cfg:()=>own(WALTZ_CFG,{})}])
+ {id:'garden',name:'Klingsor’s garden',sub:'Parsifal, Act II. Voices, piano and a drawn scene',scene:true,seats:WALTZ_CFG,cfg:()=>own({...WALTZ_CFG,sound:Object.fromEntries(Object.entries(WALTZ_CFG.sound).map(([k,v])=>[k,v[0]==='choir'?['clarinet',v[1],v[2]*.8]:v]))},{credit:WALTZ_CFG.credit.replace('The singers are a computer stand-in that sings vowels, not words.','A clarinet plays each sung line, from free samples: Versilian Studios Chamber Orchestra 2.')})}])
 
 /* ---------- hands on the music */
 function hands(g,cv){
@@ -89,7 +120,8 @@ function hands(g,cv){
    if(way.kind==='part'){g.setPull(P.s.stage.pulled+(dy-dy0)/(g.H*.55),true);return}
    const f=Math.hypot(dx,dy)/Math.max(24,Math.hypot(dx0,dy0));if(g.cam.sp<=g.least()*1.01&&f<1){way.out=(way.out||1)*f;if(way.out<.72){F.clear();mode='';return P.act?page(true):shelf(true)}}else way.out=1
    auto=false;g.size(f,(p[1]+q[1])/2);pinched();regroup();learned('pinch');return}
-  if(mode==='wait'){if(Math.hypot(p[0]-start[0],p[1]-start[1])<9)return;clearTimeout(timer);mode='drag';drag=true;was=P.s.on||k().loading;if(was)P.s.stop();k().warm().catch(()=>{});lastX=o[0]}
+  if(mode==='scroll'){g.cam.sy+=p[1]-o[1];return g.need()}
+  if(mode==='wait'){if(Math.hypot(p[0]-start[0],p[1]-start[1])<9)return;clearTimeout(timer);if(P.s.stage.tall&&!wide&&Math.abs(p[1]-start[1])>Math.abs(p[0]-start[0])*1.2){mode='scroll';g.cam.sy+=p[1]-start[1];return g.need()}mode='drag';drag=true;was=P.s.on||k().loading;if(was)P.s.stop();k().warm().catch(()=>{});lastX=o[0]}
   if(mode==='drag'){const now=performance.now(),dx=p[0]-lastX;g.view();if(far)to(g.timeAt(p[0]));else{to(g.timeAt(g.xAt(k().pos)-dx));const c=g.cam;if(Math.abs(p[1]-o[1])>.5&&!auto){c.sy+=p[1]-o[1]}}
    vel=.75*vel+.25*dx/Math.max(1,now-lastT);lastX=p[0];lastT=now;learned('drag')}
  }
@@ -104,6 +136,7 @@ function hands(g,cv){
   if(mode==='hold'){if(!F.size){mode='';drop()}else{const id=[...F.keys()][0];lit=[...new Set([...F.values()].map(v=>v.line).filter(Boolean))];lead()}return}
   if(mode==='pinch'){if(way?.kind==='part'){const q=P.s.stage.pulled;g.setPull([0,.5,1].reduce((m,s)=>Math.abs(s-q)<Math.abs(m-q)?s:m))}if(!F.size)mode='';return}
   if(mode==='drag'){mode='';return endDrag(ok)}
+  if(mode==='scroll'){mode='';return}
   if(mode!=='wait')return;mode='';if(!ok)return
   const p=f.p;g.view()
   if(g.v.a>.8&&p[0]<g.v.PL&&p[1]>26){const l=g.rowAt(p[1]);if(l){pin(l.id);return}}
@@ -113,7 +146,7 @@ function hands(g,cv){
   if(wide){k().pos=g.timeAt(p[0]);dive()}else{const t=g.timeAt(p[0]),x=g.xAt(k().pos);if(Math.abs(p[0]-x)>90&&!P.fresh)glideTo(t)}
   go_()
  }
- cv.onwheel=e=>{e.preventDefault();const d=e.deltaMode?16:1;if(e.ctrlKey||e.metaKey){auto=false;if(g.cam.sp<=g.least()*1.01&&e.deltaY>0)return;g.size(Math.exp(-e.deltaY*d*.008));pinched();regroup();return learned('pinch')}g.view();const dx=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*d,on=P.s.on;if(on)P.s.stop();to(g.timeAt(g.xAt(k().pos)+dx));learned('drag');clearTimeout(cv.t);if(on||cv.again){cv.again=true;cv.t=setTimeout(()=>{cv.again=false;k().start()},260)}}
+ cv.onwheel=e=>{e.preventDefault();const d=e.deltaMode?16:1;if(e.ctrlKey||e.metaKey){auto=false;if(g.cam.sp<=g.least()*1.01&&e.deltaY>0)return;g.size(Math.exp(-e.deltaY*d*.008));pinched();regroup();return learned('pinch')}g.view();if(!e.shiftKey&&!wide&&P.s.stage.tall&&Math.abs(e.deltaY)>Math.abs(e.deltaX)){g.land();g.cam.sy-=e.deltaY*d;return g.need()}const dx=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*d,on=P.s.on;if(on)P.s.stop();to(g.timeAt(g.xAt(k().pos)+dx));learned('drag');clearTimeout(cv.t);if(on||cv.again){cv.again=true;cv.t=setTimeout(()=>{cv.again=false;k().start()},260)}}
  cv.onkeydown=e=>{const n={ArrowRight:1,ArrowLeft:-1,PageDown:8,PageUp:-8}[e.key];if(e.key===' '||e.key==='Enter')toggle();else if(n)P.s.core.seek(k().B[Math.max(0,Math.min(k().B.length-1,k().barAt(k().pos)+n))][4]);else if('+=-'.includes(e.key)){auto=false;g.size(e.key==='-'?1/1.4:1.4);pinched()}else if(e.key==='Escape')back();else return;e.preventDefault();e.stopPropagation();regroup();bits()}
 }
 const pins=new Set(),seats=new Map(),pinned=()=>[...pins]
@@ -139,7 +172,7 @@ function shelf(show){
 const make=p=>p.s??=makeScore(p.cfg())
 function enter(p,from,stay){
  if(p.act&&!stay){make(p);P?.s.stop();P=p;FULL=p.s;$('shelf').hidden=true;mem.set('piece',p.id);return page(true)}
- const f=from?.getBoundingClientRect();pins.clear();seats.clear();lit=[];if(p.s)p.s.core.front=[];const same=P===p;if(P&&!same)P.s.stop();P=p;make(p);FULL=p.s;near_=null;wide=true;auto=true;shownKey='';p.fresh=true
+ const f=from?.getBoundingClientRect();pins.clear();seats.clear();lit=[];if(p.s)p.s.core.front=[];const same=P===p;if(P&&!same)P.s.stop();P=p;make(p);FULL=p.s;p.s.core.sung=LOUDNESS[sung];castOf='';near_=null;wide=true;auto=true;shownKey='';p.fresh=true
  $('music').classList.toggle('scene',!!p.scene);$('cv').setAttribute('aria-label',`${p.name}. Tap to play or stop, drag to move through time, pinch to change the size. Keys: space, arrows, plus and minus.`)
  // each piece keeps its own viewer, so the canvas is handed over fresh
  const cv=$('cv').cloneNode();$('cv').replaceWith(cv);size();p.s.stage.load();p.s.stage.attach(cv);if(!same&&!p.act)p.s.core.pos=0;p.s.stage.whole(0);regroup();if(p.scene)Garden.attach({lines:p.s.core.LN,pos:()=>p.s.core.pos,front:()=>p.s.core.front,words:p.s.core.SCORE.text[0].words,lift:pin})
@@ -184,7 +217,7 @@ function here(){
 }
 // a tune as its own small drawing: how long and how high each note is
 const shape=(k,h=22)=>{const n=TUNES[k][2],T=Math.max(...n.map(x=>x[0]+x[1])),lo=Math.min(...n.map(x=>x[2])),hi=Math.max(...n.map(x=>x[2]));return`<svg viewBox="0 0 ${T*10} 40" width="${(T*h/3.4).toFixed(0)}" height="${h}" preserveAspectRatio="none" aria-hidden="true">${n.map(([t,d,p])=>`<rect x="${t*10}" y="${(34-(p-lo)/(hi-lo)*32).toFixed(1)}" width="${d*10-1.5}" height="5" rx="2"/>`).join('')}</svg>`}
-function jump(bar){const K=P.s.core,on=P.s.on||!!K.loading;if(on)P.s.stop();K.pos=K.B[bar-1][4]+.001;landed=[P.id,K.pos];P.act.ready(K.pos).then(()=>{regroup();P.s.stage.need()}).catch(lost);if(wide)dive(0);lastSaid='';say();if(on)go_()}
+function jump(bar){const K=P.s.core,on=P.s.on||!!K.loading;if(on)P.s.stop();K.pos=K.B[bar-1][4]+.001;landed=[P.id,K.pos];P.act.ready(K.pos).then(()=>{regroup();P.s.stage.focus(K.pos,0);P.s.stage.need()}).catch(lost);if(wide)dive(0);lastSaid='';say();if(on)go_()}
 // for the first seconds after arriving somewhere, the panel says where that is, then it follows the singers
 let landed=null;const landing=()=>landed&&landed[0]===P.id&&P.s.core.pos>=landed[1]-.5&&P.s.core.pos<landed[1]+9
 // the music stops where the notes are missing. It never runs on into the next part as if nothing were left out
@@ -208,7 +241,7 @@ function pill(){const h=here(),k=h.s.a+h.tune;if(k===whereNow)return;whereNow=k;
 function frame_(v){
  const K=P?.s.core;if(!K||!v)return;const x=v.ox+v.ux(K.pos)*v.k,kn=$('knob');kn.style.transform=`translateX(${Math.max(34,Math.min(innerWidth-34,x))}px)`
  if(P.s.on){regroup();let s=0;for(const l of K.LN){const n=l.s.findLast(n=>n.at<=K.pos);if(n&&n.at+n[8]>K.pos)s=Math.max(s,n[9])}kn.style.setProperty('--loud',s.toFixed(2))}else kn.style.setProperty('--loud',0)
- if(P.act){atScene();pill();const g=P.s.on&&P.act.gap(K.pos);if(g&&K.pos>g.s.t0+1.5)stopGap(g)}const [t0,t1]=span();glow_();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
+ if(P.act){atScene();pill();const g=P.s.on&&P.act.gap(K.pos);if(g&&K.pos>g.s.t0+1.5)stopGap(g)}const [t0,t1]=span();glow_();away();$('mapNow').style.left=(K.pos-t0)/(t1-t0)*100+'%';$('map').classList.toggle('on',!wide);say();if(P.scene)Garden.need()
 }
 /* ---------- the pit: every seat, lit while it sounds. Hold one with a thumb, or tap it to keep it in front */
 function pit(){
@@ -228,7 +261,7 @@ function pitHands(){
  m.onpointerdown=e=>{m.setPointerCapture(e.pointerId);inner.land();quiet();was=P.s.on||!!P.s.core.loading;if(was)P.s.stop();drag=true;drag0=span();go(e)};m.onpointermove=e=>{if(drag&&m.hasPointerCapture(e.pointerId))go(e)};m.onpointerup=m.onpointercancel=()=>{drag=false;if(was)P.s.core.start();bits()}
 }
 function bits(){
- const K=P?.s?.core;if(!K)return;const on=P.s.on,k=$('knob'),wait=!!K.loading;$('where').hidden=!P.act;if(k.dataset.on!==String(on)){k.dataset.on=on;k.innerHTML=on?STOP:PLAY;k.setAttribute('aria-label',on?'Stop':'Play')}k.classList.toggle('wait',wait)
+ const K=P?.s?.core;if(!K)return;const on=P.s.on,k=$('knob'),wait=!!K.loading;$('where').hidden=!P.act;tools();if(k.dataset.on!==String(on)){k.dataset.on=on;k.innerHTML=on?STOP:PLAY;k.setAttribute('aria-label',on?'Stop':'Play')}k.classList.toggle('wait',wait)
  const b=$('back'),w=P.act?P.name:wide?'All music':P.scene||K.T<120?'See all of it':'Whole piece';if(b.dataset.w!==w){b.dataset.w=w;b.innerHTML=BACK+w}
  if(K.noRec)hint('The recorded sound did not load. Check the connection, then tap to try again.',5000)
 }
@@ -267,8 +300,8 @@ function extra(){
  const h=P.act&&here(),row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'',uses=h?[...new Set(h.tunes.map(t=>t[2]))]:[]
  const place=h&&h.s.ok?`<section id="place"><h3>${h.s.name}</h3>${h.scene?`<p>${h.scene}</p>`:''}<dl>${row('Played by',playedBy(h.s)==='Piano'?'Piano. The orchestra of this scene is not entered yet.':playedBy(h.s)+(K.piano?', switched to piano':''))}${row('On stage',h.who)}${row('Now',T&&!landing()?h.now||h.title:'')}${row('Tune now',h.tune&&`${shape(h.tune)} <b>${TUNES[h.tune][0]}</b> ${TUNES[h.tune][1]}`)}</dl>${uses.length?`<p class="cap">Tunes in this scene. Tap a bar to go there.</p><div class="tunes">${uses.map(k=>`<div${k===h.tune?' class="on"':''}>${shape(k)}<b>${TUNES[k][0]}</b><span>${h.tunes.filter(t=>t[2]===k).map(t=>`<button data-go="${h.s.a+t[0]-1}" aria-label="${TUNES[k][0]}, bar ${P.act.num(h.s.a+t[0]-2)}">${P.act.num(h.s.a+t[0]-2)}</button>`).join('')}</span></div>`).join('')}</div>`:''}</section>`:''
  $('extra').innerHTML=(opened==='where'?place:'')+(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p&&p[2]?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')+(opened==='where'?'':place)
- +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&(K.byId.vn1?.n.length||P.act.orchAt(K.pos))?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
- <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
+ +`<div class="pick">${p&&p[2]?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'||P.act&&(K.byId.vn1?.n.length||P.act.orchAt(K.pos))?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}${pickPlayers()}${hasSingers()?pickSingers():''}</div>
+ <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Drag or scroll up and down</dt><dd>see the other players, when all are shown</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
  ${T?'<p class="fine">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>':''}${P.act&&P.act.scenes[sceneNow].ok&&!P.act.scenes[sceneNow].read?'<p class="fine">Unchecked: the notes and words of this scene were typed from the printed score but not yet read a second time.</p>':''}<p class="fine">${K.credit()}</p>`
 }
 let picked=null;const meaning_=()=>{if(picked===null)return'Tap a word to see what it means.';const w=P.s.core.SCORE.text[picked/100|0]?.words[picked%100];if(!w)return'Tap a word to see what it means.';if(!w[1])return`<i lang="de">${w[0]}</i>`;return`<i lang="de">${w[0]}</i>: ${w[1]}`}
@@ -289,7 +322,8 @@ function size(){const f=$('foot');footH=f.classList.contains('open')?footH:f.off
 function boot(){
  pieces=PIECES();pieces.forEach(p=>p.s=null);size()
  pitHands();$('knob').onclick=toggle;$('back').onclick=back;$('where').onclick=()=>open_?sheet(false):sheet(true,'where');$('say').onclick=()=>sheet(!open_);$('say').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sheet(!open_)}}
- $('extra').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go){jump(+b.dataset.go);return}if(b.dataset.word){picked=+b.dataset.word;extra();return}const [k,i]=b.dataset.set.split(':'),K=P.s.core,on=P.s.on;if(k==='depth'){depth=+i;mem.set('depth',i)}else if(k==='look'){look=+i;mem.set('look',i)}else{if(on)P.s.stop();K[k]=!!+i;if(on)K.start()}lastSaid='';say();extra();P.s.stage.need()}
+ $('above').onclick=$('below').onclick=e=>scrollTo_(e.currentTarget);$('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;const [k,i]=b.dataset.set.split(':');if(k==='every'){setEvery(i==='0');hint(every?'All players: everyone keeps one place. Drag up and down to see them all.':'Playing now: only the players of this moment.',3600)}else setSung(+i)}
+ $('extra').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go){jump(+b.dataset.go);return}if(b.dataset.word){picked=+b.dataset.word;extra();return}const [k,i]=b.dataset.set.split(':'),K=P.s.core,on=P.s.on;if(k==='depth'){depth=+i;mem.set('depth',i)}else if(k==='look'){look=+i;mem.set('look',i);auto=true;setTimeout(()=>P.s.stage.focus(K.pos))}else if(k==='every')return setEvery(i==='0');else if(k==='sung')return setSung(+i);else{if(on)P.s.stop();K[k]=!!+i;if(on)K.start()}lastSaid='';say();extra();P.s.stage.need()}
  addEventListener('resize',()=>{size();P?.s.stage.resize();if(P&&(!P.act||sceneNow>=0))strip();if(!$('shelf').hidden)shelf(true);else if(!$('page').hidden)page(true)});new ResizeObserver(()=>P?.s.stage.resize()).observe($('hold'))
  addEventListener('keydown',e=>{if(e.key==='Escape')back()});for(const t of['gesturestart','gesturechange','contextmenu','dblclick'])document.addEventListener(t,e=>e.preventDefault(),{passive:false})
  $('gcv').onclick=null;depth=+(mem.get('depth')||0);const l=mem.get('look'),first=pieces.find(p=>p.id===mem.get('piece'))||pieces[0]
