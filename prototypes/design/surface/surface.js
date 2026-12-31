@@ -161,10 +161,12 @@ function phrases(K){ // when each sung sentence starts and ends, from the notes 
  if(phraseOf===K)return phrase;phraseOf=K;const m=new Map();for(const l of K.LN)if(l.sy)for(const i in l.sy){const n=l.n[i],w=l.sy[i][2],t=w/100|0,o=m.get(t)||{t,a:1e9,z:0,on:[]};o.a=Math.min(o.a,n.at);o.z=Math.max(o.z,n.at+n[2]);o.on.push([n.at,w]);m.set(t,o)}
  phrase=[...m.values()];phrase.forEach(o=>o.on.sort((a,b)=>a[0]-b[0]));return phrase
 }
+// when several groups sing at once, the words are those of the group that came in last
+function phraseAt(K){const on=phrases(K).filter(o=>K.pos>=o.a-3&&K.pos<=o.z+2),now=on.filter(o=>o.a<=K.pos+.01);return now.sort((a,b)=>b.a-a.a)[0]||on.sort((a,b)=>a.a-b.a)[0]}
 function say(){
- const K=P.s.core,bar=K.barAt(K.pos)+K.first,A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],q=phrases(K).find(o=>K.pos>=o.a-3&&K.pos<=o.z+2),T=q&&K.SCORE.text[q.t]
+ const K=P.s.core,bar=K.barAt(K.pos)+K.first,A=P.about||[],i=A.findLastIndex(p=>p[0]<=bar),p=A[i],q=phraseAt(K),T=q&&K.SCORE.text[q.t]
  const now=T?q.on.findLast(o=>o[0]<=K.pos+.01)?.[1]:null,key=[P.id,i,T?q.t:'',now,depth,wide,open_].join('|');if(key===lastSaid)return;const fresh=lastSaid.split('|').slice(0,3).join()!==key.split('|').slice(0,3).join();lastSaid=key
- const el=$('say'),more=`<span class="more">${UP}</span>`;el.className=T&&!wide?'words':''
+ const el=$('say'),more=`<span class="more">${UP}</span>`;el.className=T&&!wide?'words'+(T.german.length>85?' long':''):''
  if(T&&!wide){const hot=now===null||now===undefined?-1:T.ids.findLastIndex(w=>w===now);el.innerHTML=`<h2 lang="de">${T.german.split(' ').map((w,j)=>`<b${T.ids[j]===now?' class="now"':''}>${w}</b>`).join(' ')}</h2>${more}<p>${T.english}</p>`}
  else if(wide)el.innerHTML=`<h2>${P.name}</h2>${more}<p>${P.sub}</p>`
  else if(p){const end=(A[i+1]?.[0]??K.B.length+K.first)-1;el.innerHTML=`<h2>${p[1]} <small>Bars ${p[0]} to ${end}</small></h2>${more}<p>${p[2+depth]}</p>`}
@@ -172,7 +174,7 @@ function say(){
  if(fresh&&open_)extra()
 }
 function extra(){
- const K=P.s.core,q=phrases(K).find(o=>K.pos>=o.a-3&&K.pos<=o.z+2),T=q&&K.SCORE.text[q.t],bar=K.barAt(K.pos)+K.first,A=P.about||[],p=A.findLast(p=>p[0]<=bar),set=(k,names,at)=>`<div role="group">${names.map((n,i)=>`<button data-set="${k}:${i}" aria-pressed="${i===at}">${n}</button>`).join('')}</div>`
+ const K=P.s.core,q=phraseAt(K),T=q&&K.SCORE.text[q.t],bar=K.barAt(K.pos)+K.first,A=P.about||[],p=A.findLast(p=>p[0]<=bar),set=(k,names,at)=>`<div role="group">${names.map((n,i)=>`<button data-set="${k}:${i}" aria-pressed="${i===at}">${n}</button>`).join('')}</div>`
  $('extra').innerHTML=(T?`<div id="mean"><div>${T.words.map((w,i)=>`<button lang="de" data-word="${q.t*100+i}" aria-pressed="${picked===q.t*100+i}">${w[0]}</button>`).join(' ')}</div><p aria-live="polite">${meaning_()}</p></div>`+(p?`<p style="max-width:66ch;margin-bottom:18px">${p[2+depth]}</p>`:''):'')
  +`<div class="pick">${A.length?set('depth',depths,depth):''}${set('look',['Notes','Notes and ribbons','Ribbons'],look)}${set('piano',['As written','On piano'],+K.piano).replace('As written',P.id==='prelude'?'Orchestra':'Voices')}${set('slow',['Normal speed','Slower'],+K.slow)}</div>
  <dl><dt>Tap</dt><dd>play or stop</dd><dt>Drag</dt><dd>move through the music</dd><dt>Pinch</dt><dd>from the whole piece to one note</dd><dt>Hold a line, or a seat</dt><dd>bring that player forward. Use more fingers for more players.</dd><dt>Tap a name, or a seat</dt><dd>keep that player in front</dd><dt>Two fingers, up and down</dt><dd>gather the players together or part them</dd><dt>Pencil</dt><dd>move a note and hear it</dd></dl>
