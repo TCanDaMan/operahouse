@@ -25,6 +25,10 @@ T = B[-1][4] + size(B[-1])
 pieces = [json.loads((act / f"act1-{i}.json").read_text()) for i, (a, z) in enumerate(A["pieces"]) if a <= LAST]
 assert pieces[-1]["z"] == LAST
 
+# the names printed in orchestral scores, for narrow screens
+SHORT = dict(fl="Fl.", ob="Ob.", eh="E. H.", cl="Cl.", bcl="B. Cl.", bn="Bn.", cbn="C. Bn.", hn="Hn.", tp="Tpt.", tb="Tbn.", tu="Tuba", timp="Timp.", hp="Harp",
+             gur="Gurn.", kun="Kun.", amf="Amf.", kn="Sq.", rit="Kn.", vn="Vln.", va="Vla.", vc="Vc.", cb="D. B.")
+def short(i): return " ".join(re.fullmatch(r"([a-z]+)(\d*)", i).expand(r"\1 \2").split()).replace(re.sub(r"\d", "", i), SHORT[re.sub(r"\d", "", i)], 1)
 KIND = {**dict.fromkeys(["fl", "ob", "eh", "cl", "bcl", "bn", "cbn"], "w"), **dict.fromkeys(["hn", "tp", "tb", "tu"], "b"),
         "timp": "t", **dict.fromkeys(["vn", "va", "vc", "cb", "hp"], "s"), **dict.fromkeys(["gur", "kun", "amf", "kn", "rit"], "v")}
 
@@ -88,7 +92,7 @@ for l in order:
         beams.append([b[0], (b[1] + b[7]) / 2, b[2], (b[3] + b[5]) / 2, abs(b[7] - b[1])])
     # how the key signature is written, bar by bar: a horn or a bass clarinet may change its crook
     hands = [[h[0], h[2]] for h in l.get("hands") or [[1, 0, l["shift"]]]]
-    lines.append(dict(id=l["id"], name=l["name"], kind=KIND[re.sub(r"\d", "", l["id"])], clef=l["clef"], clefs=[c[:3] for c in l["cl"]],
+    lines.append(dict(id=l["id"], name=l["name"], short=short(l["id"]), kind=KIND[re.sub(r"\d", "", l["id"])], clef=l["clef"], clefs=[c[:3] for c in l["cl"]],
                       shifts=[h for i, h in enumerate(hands) if i == 0 or h[1] != hands[i - 1][1]], reach=[r[:LAST] for r in A["reach"][l["id"]]], notes=notes,
                       glyphs=sorted(E["g"], key=lambda g: g[1]), strokes=sorted(E["l"]), beams=beams, slurs=E["s"], hairpins=E["p"], dots=sorted(E["d"]),
                       words=[dict(x=t[0], y=t[1], s=t[2]) for t in sorted(E["t"])], sung=sung))

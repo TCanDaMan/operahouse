@@ -15,7 +15,7 @@ import SwiftUI
             Group {
                 if let player, straight || guide == nil { ContentView(player: player) { straight = false; guide?.close() } }
                 else if let guide { Shelf(guide: guide) } else { Text("The music could not be opened.").font(.title2) }
-            }.preferredColorScheme(.light)
+            }.preferredColorScheme(.light).environment(guide)
             #if DEBUG || PROBE
             .onAppear { rehearse() }
             #endif

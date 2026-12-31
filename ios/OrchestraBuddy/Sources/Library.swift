@@ -23,6 +23,20 @@ struct Library: Decodable {
     struct Link: Decodable { let name, url: String }
     struct Part: Decodable { let title, text: String; let rows: [Row]; let link: Link? }
     struct Path: Decodable { let name: String; let parts: [Part] }
+    struct Kind: Decodable { let id, name: String }
+    /// A name or word and what it means. `forms`: how it stands in a text.
+    struct Entry: Decodable, Identifiable {
+        struct At: Decodable { let act: String; let bar: Int; let line: String? }
+        let id, kind, name, text, hear: String
+        let forms: [String]
+        let at: At?
+        let tune: String?
+        let drawn: Bool
+        func answers(_ asked: String) -> Bool {
+            let q = asked.trimmingCharacters(in: .whitespaces)
+            return q.isEmpty || ([name] + forms).contains { $0.localizedStandardContains(q) } || q.count > 3 && text.localizedStandardContains(q)
+        }
+    }
 
     let composer: Composer
     let places: [Place]
@@ -30,10 +44,35 @@ struct Library: Decodable {
     let tunes: [Tune]
     let contours: [String: [Double]]
     let paths: [Path]
+    let kinds: [Kind]
+    let entries: [Entry]
+    /// The entries shown as a row of portraits.
+    let people: [String]
+    /// Finds every form of every entry, the longest first.
+    let terms: String
 
     var span: Double { places.reduce(0) { $0 + $1.wide } }
     func act(_ id: String) -> Act? { acts.first { $0.id == id } }
     func tune(_ id: String) -> Tune? { tunes.first { $0.id == id } }
+    func entry(_ id: String) -> Entry? { entries.first { $0.id == id } }
+    /// The text with a dotted line under the first place of each known name or word, but for the entry the text belongs to.
+    func marked(_ text: String, own: String? = nil) -> AttributedString {
+        var out = AttributedString(), had: Set<String> = own.map { [$0] } ?? [], last = text.startIndex
+        guard let find = Library.finder(terms) else { return AttributedString(text) }
+        for m in find.matches(in: text, range: NSRange(text.startIndex..., in: text)) {
+            guard let r = Range(m.range, in: text), let e = entries.first(where: { $0.forms.contains(text[r].replacingOccurrences(of: "'", with: "’")) }), had.insert(e.id).inserted else { continue }
+            out += AttributedString(text[last..<r.lowerBound])
+            var w = AttributedString(text[r]); w.link = URL(string: "word://\(e.id)"); w.swiftUI.foregroundColor = .ink; w.swiftUI.underlineStyle = Text.LineStyle(pattern: .dot, color: .dim)
+            out += w; last = r.upperBound
+        }
+        return out + AttributedString(text[last...])
+    }
+    private static var found: (String, NSRegularExpression)?
+    private static func finder(_ p: String) -> NSRegularExpression? {
+        if let f = found, f.0 == p { return f.1 }
+        guard let r = try? NSRegularExpression(pattern: p) else { return nil }
+        found = (p, r); return r
+    }
     /// Where a bar stands in the drawing, from 0 to 1.
     func along(_ id: String, _ bar: Int) -> Double? {
         var x = 0.0
@@ -48,7 +87,7 @@ struct Library: Decodable {
     }
 }
 
-enum Stop: Hashable { case opera, act(String), tune(String), path(Int) }
+enum Stop: Hashable { case opera, words, act(String), tune(String), path(Int) }
 
 /// Going from place to place, into the music, and back to where you were.
 @Observable final class Guide {

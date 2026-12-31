@@ -14,7 +14,7 @@ private struct Raw: Decodable {
         }
     }
     struct Line: Decodable {
-        let id, name, kind, clef: String
+        let id, name, short, kind, clef: String
         let clefs: [Clef]
         let shifts: [[Int?]]
         let reach: [[Int]]
@@ -128,7 +128,8 @@ final class Score {
     struct Seat: Identifiable { let id: String; let name: String; let lines: [Int] }
 
     final class Line {
-        let id, name, kind, clef: String
+        /// `short`: as printed in orchestral scores, for narrow screens.
+        let id, name, short, kind, clef: String
         let clefs: [(bar: Int, beat: Double, name: String)]
         /// How a line writes its key: steps added to the key from a bar on, or none for one that writes no key signature.
         let shifts: [(bar: Int, by: Int?)]
@@ -142,7 +143,7 @@ final class Score {
         let dots: [Stroke], words: [Word], sung: [Syllable]
         var sings: Bool { !sung.isEmpty }
         fileprivate init(_ r: Raw.Line) {
-            id = r.id; name = r.name; kind = r.kind; clef = r.clef; shifts = r.shifts.map { ($0[0] ?? 1, $0[1]) }
+            id = r.id; name = r.name; short = r.short; kind = r.kind; clef = r.clef; shifts = r.shifts.map { ($0[0] ?? 1, $0[1]) }
             clefs = r.clefs.map { ($0.bar, $0.beat, $0.name) }
             notesUp = r.reach[0]; marksUp = r.reach[1]; notesDown = r.reach[2]; marksDown = r.reach[3]
             marks = r.glyphs.map { Mark(glyph: Int($0[0]), x: $0[1], y: $0[2]) }

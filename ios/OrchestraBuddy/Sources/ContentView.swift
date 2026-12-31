@@ -213,6 +213,7 @@ private struct Light: View {
 
 private struct Details: View {
     @Bindable var player: Player
+    @Environment(Guide.self) private var guide: Guide?
     @Environment(\.dismiss) private var dismiss
     var body: some View {
         let p = player.score.passages[player.passage]
@@ -221,7 +222,7 @@ private struct Details: View {
                 VStack(alignment: .leading, spacing: 22) {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(p.name).font(.custom("Baskerville", size: 30))
-                        Text(p.text[player.depth]).font(.system(size: 18)).lineSpacing(4)
+                        Explained(text: p.text[player.depth], guide: guide).font(.system(size: 18)).lineSpacing(4)
                         Choice(names: ["New to it", "More detail", "For musicians"], at: player.depth) { player.depth = $0 }
                     }
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }

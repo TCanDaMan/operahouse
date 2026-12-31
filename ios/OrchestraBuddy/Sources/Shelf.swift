@@ -8,6 +8,7 @@ struct Shelf: View {
             Composers(guide: guide).navigationDestination(for: Stop.self) { s in
                 switch s {
                 case .opera: Opera(guide: guide)
+                case .words: WordsPage(guide: guide)
                 case .act(let id): if let a = guide.library.act(id) { ActPage(guide: guide, act: a) }
                 case .tune(let id): if let t = guide.library.tune(id) { TunePage(guide: guide, tune: t) }
                 case .path(let i): PathPage(guide: guide, at: i)
@@ -97,7 +98,7 @@ private struct Composers: View {
     var body: some View {
         Page(title: "Composers") {
             Titled(title: guide.library.composer.name) {
-                Text(guide.library.composer.text).font(.body).lineSpacing(3)
+                Explained(text: guide.library.composer.text, guide: guide).font(.body).lineSpacing(3)
                 NavigationLink(value: Stop.opera) {
                     VStack(alignment: .leading, spacing: 4) {
                         Print(name: "hero-wide").aspectRatio(2.6, contentMode: .fit).clipShape(.rect(cornerRadius: 17))
@@ -145,6 +146,10 @@ private struct Opera: View {
                 Keys(guide: guide)
                 Story(guide: guide, high: small ? 300 : 384)
                 Card(guide: guide, place: l.places[guide.place])
+            }
+            Titled(title: "Who is who") {
+                People(guide: guide)
+                Onward(name: "All names and words", to: .words)
             }
             Titled(title: "Tunes") { Tunes(tunes: l.tunes) }
             Titled(title: "Listening paths") {
@@ -263,7 +268,7 @@ private struct Card: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(place.title).font(serif(24, .title2)).accessibilityAddTraits(.isHeader)
-            Text(place.text).font(.body).lineSpacing(3)
+            Explained(text: place.text, guide: guide).font(.body).lineSpacing(3)
             if let a = guide.library.act(place.act) {
                 VStack(spacing: 0) {
                     ForEach(place.scenes.filter(a.scenes.indices.contains), id: \.self) { Going(guide: guide, name: a.scenes[$0].name, act: a.id, bar: a.scenes[$0].from) }
@@ -312,7 +317,7 @@ private struct TunePage: View {
             VStack(alignment: .leading, spacing: 18) {
                 Text(tune.name).font(serif(40, .largeTitle)).accessibilityAddTraits(.isHeader)
                 TimelineView(.animation(paused: !ringing)) { _ in Shape_(tune: tune, beat: ringing ? guide.beat : nil) }.frame(height: 120)
-                Text(tune.text).font(.body).lineSpacing(3)
+                Explained(text: tune.text, guide: guide).font(.body).lineSpacing(3)
                 Pill(name: ringing ? "Stop" : "Hear the tune alone", icon: ringing ? "stop.fill" : "play.fill") { ringing ? guide.hush() : guide.ring(tune.id) }
                 if let s = here.first { Pill(name: "Hear it in the opera", icon: "play.fill", hot: true) { guide.enter(s.bar) } }
             }.padding(20).frame(maxWidth: .infinity, alignment: .leading).background(Color(tune.colour).opacity(0.13), in: .rect(cornerRadius: 17))
@@ -332,7 +337,7 @@ private struct TunePage: View {
             if tune.prelude.count == 3 {
                 Titled(title: "In the prelude") {
                     Choice(names: ["New to it", "More detail", "Musicians"], at: guide.player.depth) { guide.player.depth = $0 }
-                    Text(tune.prelude[guide.player.depth]).font(.body).lineSpacing(4)
+                    Explained(text: tune.prelude[guide.player.depth], guide: guide).font(.body).lineSpacing(4)
                 }
             }
             Titled(title: "Other tunes") { Tunes(tunes: l.tunes.filter { $0.id != tune.id }) }
@@ -367,7 +372,7 @@ private struct ActPage: View {
                 VStack(alignment: .leading, spacing: 10) {
                     Text(s.name).font(serif(25, .title2)).accessibilityAddTraits(.isHeader)
                     Text("Bars \(s.from) to \(s.to)" + (on ? "" : ". Not in the app yet.")).font(.subheadline).foregroundStyle(Color.dim)
-                    if !s.text.isEmpty { Text(s.text).font(.body).lineSpacing(3) }
+                    if !s.text.isEmpty { Explained(text: s.text, guide: guide).font(.body).lineSpacing(3) }
                     if on { Pill(name: "Play this scene", icon: "play.fill") { guide.enter(s.from) } }
                 }.frame(maxWidth: 680, alignment: .leading)
             }
@@ -388,7 +393,7 @@ private struct PathPage: View {
             ForEach(p.parts.indices, id: \.self) { i in
                 let part = p.parts[i]
                 Titled(title: part.title) {
-                    Text(part.text).font(.body).lineSpacing(3)
+                    Explained(text: part.text, guide: guide).font(.body).lineSpacing(3)
                     VStack(spacing: 0) {
                         ForEach(part.rows.indices, id: \.self) { j in
                             let r = part.rows[j]

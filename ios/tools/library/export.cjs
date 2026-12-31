@@ -9,7 +9,7 @@ const read = f => fs.readFileSync(f, 'utf8')
 const shape = read(design + '/surface/surface.js').split('\n').find(l => l.startsWith('const shape='))
 const code = [read(design + '/merged/art.js'), read(design + '/merged/about.js'), read(design + '/surface/where.js'), ...[1, 2, 3].map(n => read(`${acts}/act${n}.js`)),
   `const $=id=>document.getElementById(id),still={matches:true},depths=['','',''],mem={get:()=>'',set(){}},draw_=()=>'',PLAY='',BACK='',NAME='',lead=()=>{};let depth=0,P=null
-   const pieces=[ACT1,ACT2,ACT3].map(a=>({id:a.id,name:a.name,sub:a.sub,act:{scenes:a.scenes,num:i=>i+1}}))`, shape, read(design + '/surface/front.js')].join('\n;')
+   const pieces=[ACT1,ACT2,ACT3].map(a=>({id:a.id,name:a.name,sub:a.sub,act:{scenes:a.scenes,num:i=>i+1}}))`, shape, read(design + '/surface/glossary.js'), read(design + '/surface/front.js'), read(design + '/surface/gloss.js')].join('\n;')
 const server = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') { r.setHeader('content-type', 'text/html'); return r.end('<!doctype html><div id="shelf"></div>') }
   const f = path.join(site, path.normalize(u)); if (!fs.existsSync(f)) { r.statusCode = 404; return r.end() }
@@ -34,13 +34,21 @@ const server = http.createServer((q, r) => {
         const at = { open: 1, grail: 39, faith: 44 }[id], a = at && ABOUT.prelude.find(p => p[0] === at)
         return { id, name, text, tint: TINTS[id].slice(1), notes, prelude: a ? a.slice(2, 5) : [],
           spots: pieces.flatMap(p => p.act.scenes.flatMap((s, i) => (WHERE[p.id]?.[s.name]?.u || []).filter(u => u[2] === id).map(u => ({ act: p.id, scene: i, bar: s.a + u[0] - 1 })))) }
-      }), contours: CONTOUR, paths
+      }), contours: CONTOUR, paths,
+      kinds: KINDS.map(([id, name]) => ({ id, name })), terms: TERMS.source,
+      people: (d => (d.innerHTML = people(), [...d.querySelectorAll('[data-who]')].map(b => b.dataset.who)))(document.createElement('div')),
+      entries: GLOSSARY.map(e => ({ id: e.id, kind: e.k, name: e.n, text: e.t, forms: e.f, tune: e.tune || null, at: e.at ? { act: e.at[0], bar: e.at[1], line: e.at[2] || null } : null,
+        hear: (d => (d.innerHTML = hear(e), d.textContent))(document.createElement('div')), drawn: e.id in DRAW }))
     }
   })
   fs.writeFileSync(out + '/library.json', JSON.stringify(data))
   for (const [name, art, w, h] of [['hero-tall', 'hero', 430, 520], ['hero-wide', 'hero', 1040, 400], ['story', 'pan', 1360, 384], ...[0, 1, 2, 3, 4].map(i => ['path-' + i, i, 330, 285])]) {
     const jpg = await page.evaluate(([art, w, h]) => { const c = document.createElement('canvas'); c.dataset.art = art; c.style.cssText = `width:${w}px;height:${h}px;position:absolute`; document.body.append(c); illustrate(c); const u = c.toDataURL('image/jpeg', .8); c.remove(); return u.split(',')[1] }, [art, w, h])
     fs.writeFileSync(`${out}/${name}.jpg`, Buffer.from(jpg, 'base64'))
+  }
+  for (const e of data.entries.filter(e => e.drawn)) {
+    const png = await page.evaluate(async id => { const i = new Image(), c = document.createElement('canvas'); i.src = 'data:image/svg+xml,' + encodeURIComponent(small(id).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" ')); await i.decode(); c.width = c.height = 288; c.getContext('2d').drawImage(i, 0, 0); return c.toDataURL().split(',')[1] }, e.id)
+    fs.writeFileSync(`${out}/portrait-${e.id}.png`, Buffer.from(png, 'base64'))
   }
   for (const t of data.tunes) {
     const pcm = await page.evaluate(async notes => {

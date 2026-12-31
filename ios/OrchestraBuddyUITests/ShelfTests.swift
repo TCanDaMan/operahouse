@@ -51,6 +51,14 @@ final class ShelfTests: XCTestCase {
         find(app.buttons.matching(NSPredicate(format: "label CONTAINS 'scenes play'")).firstMatch).tap(); wait(1); shot("act"); app.navigationBars.buttons.firstMatch.tap(); wait(1)
         app.navigationBars.buttons.firstMatch.tap(); wait(1); shot("composers"); XCTAssert(app.staticTexts["Richard Wagner"].exists)
     }
+    /// A name in a text opens its card; the card leads to the music, and the page of all of them can be searched.
+    func testNamesAndWords() {
+        find(app.buttons["The Grail hall"]).tap(); wait(1); find(app.links["Grail"].firstMatch.exists ? app.links["Grail"].firstMatch : app.links.firstMatch).tap(); wait(1.2); shot("word"); app.buttons["Close"].firstMatch.tap(); wait(1)
+        find(app.buttons["Gurnemanz"].firstMatch); shot("who-is-who"); app.buttons["Gurnemanz"].firstMatch.tap(); wait(1.2); shot("gurnemanz")
+        app.buttons["Hear Gurnemanz"].tap(); inMusic(116...118); shot("gurnemanz-sings"); app.buttons["Close the music"].tap(); wait(1.2)
+        find(app.buttons["All names and words"]).tap(); wait(1); shot("words")
+        app.searchFields.firstMatch.tap(); app.typeText("spear"); wait(1); shot("words-searched"); XCTAssert(app.staticTexts["The holy spear"].exists); XCTAssertFalse(app.staticTexts["Harp"].exists)
+    }
     /// The largest reading size: nothing cut off or on top of something else.
     func testLargeText() {
         app.terminate(); app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]; app.launch(); wait(2); shot("large-text"); app.swipeUp(); wait(1); shot("large-text-2")

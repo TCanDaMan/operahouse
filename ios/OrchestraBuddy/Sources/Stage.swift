@@ -54,7 +54,9 @@ final class Stage {
     // MARK: sizes
 
     var phone: Bool { min(W, H) <= 500 || W <= 760 }
-    var anchor: Double { W * (phone && W <= 700 ? 0.32 : 0.38) }
+    /// A narrow page: the names are the short ones.
+    private var brief: Bool { W <= 700 }
+    var anchor: Double { W * (brief ? 0.36 : 0.38) }
     private var ruler: Double { safeTop + 26 }
     private var head: Double { safeTop + (wide ? 30 : 82) }
     private var inset: Double { foot + 56 }
@@ -108,16 +110,12 @@ final class Stage {
         return y < 80 ? -y / unit + (word ? 1.5 : 0.9) + Double((word ? l.marksDown : l.notesDown)[b]) / 2 <= rows[k].y - rows[j].y - 4 + 0.1
             : (y - 160) / unit + 0.4 + Double((word ? l.marksUp : l.notesUp)[b]) / 2 <= rows[j].y - rows[k].y - 4 + 0.1
     }
-    /// Where names have no column of their own they stand above the staff: when everyone keeps one place, there is room for them under the neighbour's staff, and under its sung words.
-    private func between(_ p: Int, _ k: Int) -> Double {
-        let g = apart(p, k); return fixed && W <= 700 ? max(g.gap, 4.7 + (score.lines[p].sings ? g.words - 4 : 0)) : g.gap
-    }
     func arrange(now: Bool = false) {
         var y = 0.0, prev = -1
         for i in rows.indices {
             rows[i].up = -1; rows[i].down = -1
             if shown[i] {
-                y = prev < 0 ? max(2, apart(-1, i).gap) : y + 4 + between(prev, i)
+                y = prev < 0 ? max(2, apart(-1, i).gap) : y + 4 + apart(prev, i).gap
                 rows[i].up = prev; if prev >= 0 { rows[prev].down = i }
                 if score.lines[i].sings { rows[i].words = apart(i, -1).words }
                 prev = i
@@ -149,9 +147,9 @@ final class Stage {
         let a = log(least * 1.35), b = log(clamp((bottom - 40) / rowsH, 0.8, 2.4))
         return step(log(cam.sp), a, max(a + 0.7, b))
     }
+    /// Names have a column of their own at every width, so that none ever stands on the music.
     private func column(_ p: Painter?) -> Double {
-        guard W > 700 else { return 0 }
-        if names == 0, let p { names = (score.lines.map { p.width($0.name, .sans, 14) }.max() ?? 0) + 20 }
+        if names == 0, let p { names = (score.lines.map { p.width(brief ? $0.short : $0.name, .sans, brief ? 12 : 14) }.max() ?? 0) + (brief ? 13 : 20) }
         return names + side
     }
     private weak var painter: Painter?
@@ -160,7 +158,7 @@ final class Stage {
         let b = score.bar(cam.t), gut = column(painter); var f = 0
         for (i, l) in score.lines.enumerated() where rows[i].wanted > 0 { f = max(f, abs(score.key(l, bar: b))) }
         let full = cam.sp * (4 + Double(f) * 1.05), room = min(full, max(40, anchor - gut - 42))
-        return (gut + lerp(W < 600 ? 64 : gut > 0 ? 6 : 78, room, n), room / full)
+        return (gut + lerp(6, room, n), room / full)
     }
     private func ux(_ t: Double, _ a: Double) -> Double { lerp(left + t / score.total * (score.end - left), score.x(t), a) }
     func settleView() {
@@ -506,12 +504,11 @@ final class Stage {
                         }
                     }
                 }
-                // names have a column of their own where there is room, and stand above the staff where there is not
                 p.alpha = o * r.show * max(0.45, s.o)
-                let ny = gut > 0 ? y + 2 * sp + 5 : lerp(y + 2 * sp + 4, y - max(5, sp * 1.1), n)
+                let ny = y + 2 * sp + (brief ? 4 : 5)
                 p.rect(side, y, 3, 4 * sp, colour[s.i])
                 if ny - lastY < 11 { continue }
-                lastY = ny; p.text(l.name, .sans, n > 0.5 || sp > 5 ? 14 : 11, side + 8, ny.rounded(), colour[s.i], halo: true)
+                lastY = ny; p.text(brief ? l.short : l.name, .sans, n > 0.5 || sp > 5 ? (brief ? 12 : 14) : 11, side + 8, ny.rounded(), colour[s.i], halo: true)
             }
         }
         // the ruler: tempo words and bar numbers
