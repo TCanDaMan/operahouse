@@ -23,9 +23,14 @@ def tempo(b,x):  # quarter notes a minute at bar b, x of the way through
     elif b<=43: base=42
     elif b<=54: base=66
     elif b<=59: base=42
-    else: base=64
+    elif b<=77: base=64
+    elif b<=98: base=43
+    elif b<=105: base=39
+    elif b<=114: base=42
+    else: base=38
     if b in(19,38,55): base*=.62      # fermata bars
     if b in(43,75): base*=.92
+    if b==116: base*=.5
     return base
 for b in bars: bars[b]['tempo']=round(tempo(b,0),1)
 absb=lambda n:t0[n['bar']]+n['beat']

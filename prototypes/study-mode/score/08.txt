@@ -1,0 +1,30 @@
+# concert ending
+@bars 106-116
+vn1 | !pp b3/1~ | b1~ | b1~ | b4. e4/8~ e4 g4/4 | b4/4 e5 g5 b5/8. e6/16~ | e4 r4 r2 | r1 | r2 !p !< e6/2~ | !> e4 d6/2. | !pp e6/1~ | e4 r4 r2
+timp | !pp eb3:tr/1~ | eb3:tr~ | eb3:tr~ | eb3:tr/2~ e8 r8 r4
+tb12 | !pp <e3,a3>/1~ | .1 | <e3,g3>/1~ | .2~ .8 r8 r4 | r1 | !pp <a3,c4>/2 <c4,f4>/4. <d4,a4>/8 | <d4,a4>/4~ .8 r8 r2 | r1 | r1 | r1 | !pp <a3,e4>/1
+tb3 | !pp e2/1~ | e1~ | e1~ | e2~ e8 r8 r4 | r1 | !pp a3/2 f3/4. d3/8 | d3/4~ d8 r8 r2 | r1 | r1 | r1 | !pp c3/1
+tu@112 | !pp d3/2 b2 | a2~ a8 r8 r4 | r1 | r1 | !pp a2/1
+bn23 | !pp <e3,a3>/1~ | .1 | <e3,g3>/1~ | .2~ .8 !pp <b3,d4>/4 .8~ | .8 .4 . . .8 | !p <a3,c4>/2 <f3,a3>/4. <d3,f3>/8 | <d3,f3>/2 <b3,d4> | !< <a3,c4>/1 | !> <a3,d4> | !p <a3,c4>/2 !pp <a2,e3> | <a2,e3>/1
+bn1 | r4 !pp d4/2.~ | d1~ | d1~ | d2~ d8 e4/4 e4/8~ | e8 e4/4 e4 e4 e4/8~ | e4~ e8 r8 r2 | r1 | r1 | r1 | r2 !pp c4 | c4/1
+cl1 | r4 !p e4~ e8 g4/4 b4/8~ | b8. c5/16 c2.~ | c1~ | c2~ c8 !pp e5/4 e5/8~ | e8 e5/4 e5 e5 e5/8 | !p d5/4~ d8 r8 r2 | r1 | !p !< f5/1~ | !> f4 e5/2. | !pp f5/1~ | f1
+cl2@107 | !pp b4/1 | a4/1~ | a2~ a8 c5/4 c5/8~ | c8 c5/4 c5 c5 c5/8 | !p d5/2 b4/4. g4/8 | g4/2 e4 | !< d4/1 | !> c5/1 | !pp d5/1~ | d1
+cl3@109 | r2 r8 !pp a4/4 a4/8~ | a8 a4/4 a4 a4 a4/8 | b4/4~ b8 r8 r2 | r2 !p e5 | !< d5/1 | !> c5/1 | !pp b4/1~ | b1
+eh@107 | r4 !pp a4/2.~ | a1~ | a2.~ a8 r8 | r1 | !p b4/2 c5/4. e5/8 | e5/2 f5 | g5/4~ g8 r8 r2 | r1 | r2 !pp e5 | e5/1
+ob1@107 | r4 !p b4~ b8 d5/4 f5/8~ | f8. g5/16 g2.~ | g1~ | g8 r8 r4 r2 | !p e5/2 f5/4. a5/8 | a5/4~ a8 r8 r2 | !p !< a5/1 | !> f5/2. g5/4 | !pp a5/1~ | a4 r4 r2
+ob2@108 | !pp d5/1~ | d1~ | d8 r8 r4 r2 | r1 | !p d5/2~ d8 e5 f5 g5 | a5/4 r4 r2
+ob3@111 | !p a4/2 c5/4. d5/8 | d5/4~ d8 r8 r2
+ob23@115 | r2 !pp <c5,e5> | <c5,e5>/1
+fl1@108 | r4 !p g5~ g8 b5/4 d6/8~ | d8. e6/16 e4~ e8 !pp e6/4 e6/8~ | e8 e6/4 e6 e6 e6/8~ | e4~ e8 r8 r2 | !p a5/2 b5/8 c6 d6 e6 | !< e6/1~ | !> e4 d6/2. | !pp e6/2 e6 | e6/1
+fl23@109 | r2 r8 !pp <g5,b5>/4 .8~ | .8 .4 . . .8 | <a5,c6>/4~ .8 r8 r2 | r1 | r1 | r1 | r2 !pp <a5,c6> | <a5,c6>/1
+hn1@109 | !pp ab4/1~ | a1 | r1 | !p c5/2 c5/4. d5/8 | !< eb5/1 | !> c5/2. d5/4 | !pp eb5/1~ | e1
+hn2@109 | !pp d4/1~ | d1 | r1 | !p eb4/2 ab4 | !< g4/1 | !> f4/1 | !pp g4/1~ | g1
+hn3@109 | !pp f4/1~ | f1 | r1 | !p eb4/2 f4 | !< g4/1 | !> ab4/1 | !pp g4/1~ | g1
+hn4@109 | !pp bb3/1~ | b1 | r1 | !p ab3/2 f3 | !< eb3/1~ | !> e1 | !pp eb3/1~ | e1
+tp1@111 | !pp bb4/2 c5/4. eb5/8 | eb5/4~ e8 r8 r2
+tp2@111 | !pp g4/2 g4/4. ab4/8 | ab4/4~ a8 r8 r2
+tp3@111 | !pp eb4/2 eb4/4. c4/8 | c4/4~ c8 r8 r2
+vn2a@112 | !p a4/2 b4/8 c5 d5 e5 | !< e5/1 | !> f5/2. g5/4 | !pp a5/4~ a8 r8 r2
+vn2b@112 | !p d4/2 d4/8 e4 f4 g4 | !< a4/1 | !> f4/2. g4/4 | !pp a4/4~ a8 r8 r2
+va@112 | !p <d4,f4>/2 <b3,d4> | !< <a3,c4>/1 | !> <d4,b4>/1 | !pp <a3,c5>/4~ .8 r8 r2
+vc cb @114 | !p a3:pizz/4 r4 r2

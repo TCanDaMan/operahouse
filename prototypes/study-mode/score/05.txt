@@ -29,8 +29,8 @@ cb@36 | !pp c3:pizz/8 r8 r4 r2
 fl1 [6/4] | e6/4~ e2~ e4~ e2~ | e2.~ e4 r4 r4
 fl23 [6/4] | <g5,c6>/4~ .2~ .4~ .2~ | .2.~ .4 r4 r4
 cl23 [6/4] | <d5,f5>/4~ .2~ .4~ .2~ | .2.~ .4 r4 r4
-tp1@39 | !p bb3/2 !< c4/4. eb4/8 | e2 f4/8 g4 ab4 bb4 | !f bb4/1~ | !p b8 r8 r4 r2
-tp3@39 | r2 !p g3/4. !< ab3/8 | a2~ a8 bb3 c4 d4 | !f eb4/1~ | !p e8 r8 r4 r2
+tp1@39 | !p bb3/2 !< c4/4. eb4/8 | eb4/2 f4/8 g4 ab4 bb4 | !f bb4/1~ | !p b8 r8 r4 r2
+tp3@39 | r2 !p g3/4. !< ab3/8 | ab3/2~ a8 bb3 c4 d4 | !f eb4/1~ | !p e8 r8 r4 r2
 tb12@39 | !p <a3,c4>/2 !< .4. <f3,d4>/8 | .2 <e3,b3> | !f <a3,c4>/1~ | !p .8 r8 r4 r2
 tb3@39 | !p a3/2 !< f3/4. d3/8 | d2 b2 | !f a2/1~ | !p a8 r8 r4 r2
 fl1@41 | r2 !pp e5~ | e2 f5/8 g5 a5 b5 | b1

@@ -11,10 +11,11 @@ FLATS='beadgcf'; SHARPS='fcgdaeb'
 # (semitones, diatonic steps) from written to sounding, and key-signature shift in fifths
 TR=dict(eh=(-7,-4,1),cl=(-2,-1,2),hn=(-7,-4,None),tp=(5,3,None),timp=(0,0,None),cb=(-12,-7,0),cbn=(-12,-7,0))
 CROOK={('hn','E'):(-8,-5),('tp','E'):(4,2)}
-DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92)
+DYN=dict(ppp=.12,pp=.22,p=.36,mp=.48,mf=.6,f=.76,ff=.92,sf=.68)
 problems=[]; choices=[]
 def fam(p): return re.match(r'[a-z]+',p).group() if p[:2] not in('vn','va','vc') else p[:2]
 def players(tok):
+    if '.' in tok: return [tuple(tok.split('.'))]
     m=re.match(r'^([a-z]+)(\d*)([ab]?)$',tok); f,d,h=m.groups()
     if f=='vn': return [(f+d,h)]
     if not d: return [(f,h)]
@@ -22,8 +23,8 @@ def players(tok):
 DUR=r'(?:1|2|4|8|16|32)(?:t|\.)?'
 def dur(s):
     b=F(4,int(re.match(r'\d+',s).group()))
-    return b*F(3,2) if s.endswith('.') else b*F(2,3) if s.endswith('t') else b
-NOTE=re.compile(r'^([a-g])([=b#]?)(\d+[t.]?)?$')
+    return b*F(7,4) if s.endswith('..') else b*F(3,2) if s.endswith('.') else b*F(2,3) if s.endswith('t') else b
+NOTE=re.compile(r'^([a-g])(=|bb|b|#)?(\d+(?:t|\.\.?)?)?$')
 def split(tok):
     """core, explicit duration, tie, marks"""
     tie='~' in tok; tok=tok.replace('~','')
@@ -51,7 +52,7 @@ def bar_events(text,length,st,where):
         if core.startswith('<'): items.append(('note',core.strip('<>').split(','),ex,tie,marks,None)); continue
         m=NOTE.match(core)
         if not m: problems.append(f'{where}: cannot read {t}'); continue
-        l,acc,d=m.groups(); kind=None
+        l,acc,d=m.groups(); acc=acc or ''; kind=None
         if d:
             if ex or d in('3','5','6','7'): kind='oct'
             elif d in('1','2','4'): kind='?'; amb.append(len(items))
@@ -64,7 +65,7 @@ def bar_events(text,length,st,where):
             if it[0]=='dyn': out.append(('dyn',pos,it[1])); continue
             if it[0]=='arp':
                 for n in it[1]:
-                    m=NOTE.match(n); out.append(('n',pos,F(1,8),'32',[(m[1],m[2],int(m[3]))],False,[])); pos+=F(1,8)
+                    m=NOTE.match(n); out.append(('n',pos,F(1,8),'32',[(m[1],m[2] or '',int(m[3]))],False,[])); pos+=F(1,8)
                 d='32'; ptie=False; prev=None; continue
             if it[0]=='rest':
                 d=it[1] or d; out.append(('r',pos,dur(d),d)); pos+=dur(d); ptie=False; continue
@@ -73,7 +74,7 @@ def bar_events(text,length,st,where):
             if it[0]=='note':
                 d=it[2] or d; last=[]
                 for n in it[1]:
-                    m=NOTE.match(n); last.append((m[1],m[2],int(m[3])))
+                    m=NOTE.match(n); last.append((m[1],m[2] or '',int(m[3])))
                 prev=(last[0][0],last[0][2])
             else:
                 l,acc,x=it[1]; k=it[5]
@@ -101,7 +102,7 @@ def load():
     for fn in sorted(glob.glob(HERE+'/score/*.txt')):
         sec=None
         for raw in open(fn):
-            s=raw.split('#')[0].strip() if raw.startswith('#') else raw.strip()
+            s='' if raw.startswith('#') else raw.strip()
             if not s: continue
             if s.startswith('@bars'):
                 p=s.split(); a,z=(p[1].split('-')*2)[:2]; m=[x for x in p[2:] if re.match(r'\d/4',x)]
@@ -132,7 +133,7 @@ def load():
                         res.append(e); continue
                     ns=[]
                     for l,a,o in e[4]:
-                        if a: acc[l,o]={'=':0,'b':-1,'#':1}[a]
+                        if a: acc[l,o]={'=':0,'b':-1,'#':1,'bb':-2}[a]
                         al=acc.get((l,o),held[l,o] if (l,o) in held and first else key.get(l,0))
                         other=[v for (ll,oo),v in acc.items() if ll==l and oo!=o]
                         if (l,o) not in acc and any(v!=al for v in other): choices.append((f'bar {b} {head.strip()}','accidental in another octave',f'{l}{o}'))
