@@ -1,0 +1,8 @@
+# Act I, Grail scene: full orchestra, bars 1-135 of grail-nehmet-hin (act bars 1440-1574).
+# Written pitch as printed, in the prelude's format (see parse.py). Read with: python3 orchestra.py grail-nehmet-hin
+# Source: Schott study score, plate 27200a, from page 277, archive.org/details/parsifaleinbhnen01wagn (image = page + 7).
+# Horns in F, trumpets in F or E flat ("Es"), clarinets in B flat, as printed at each place.
+# "cb.a" and "cb.b", "va.a" and so on: the staves of a divided section.
+# ? bars 12-13, cello: printed under a bass clef, which must be a misprint for the tenor clef (then the same as bassoon 1).
+# ? bar 77, bassoon 1, first note: printed with a black head like a quarter, must be a half (as the cello).
+# bar 88, cello trill: ends with small notes c2 d2, not entered. Bar 123, violin 1: small notes g5 a5 before b5, not entered.

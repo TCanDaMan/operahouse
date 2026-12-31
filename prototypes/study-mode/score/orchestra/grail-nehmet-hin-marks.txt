@@ -1,4 +1,3 @@
-# Slurs and words of score/orchestra/grail-nehmet-hin.txt, format as in score/marks.txt.
 words hn12 | 117 cresc.
 words hn34 | 117 cresc.
 words bn123 | 117 cresc.
