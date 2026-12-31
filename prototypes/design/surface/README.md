@@ -1,0 +1,17 @@
+# Orchestra Buddy: the full-screen music surface
+
+One screen, no page to scroll. The music fills it and is played by touch. Built for iPad first; the phone has its own layout.
+It shares the viewer, notes and art in `../merged` and adds only what is here.
+
+- `index.html`: markup and style. The name is in `NAME` and `<title>`, nowhere else.
+- `surface.js`: the gestures, which players are on show, the words underneath, the list of pieces (`PIECES`).
+- `tape.js`: plays a recording cut into 20 second pieces, in step with the notes. Slower speed, and a line held forward, use the sampled instruments.
+- `tape-data.js`: where every beat falls in the recording.
+- `build.py OUT_DIR TAPE_DIR`: puts the folder to publish together. `TAPE_DIR` is not in git (22 MB).
+
+## Cutting the recordings
+From the project files `study-mode/Parsifal Prelude Orchestra v3.mp3` and `Piano v2.mp3`, for N = 0 to 34:
+start at N x 20 - 0.05 s (0 for the first), length 20.1 s, 128 kbit/s mp3, named `orch-N.mp3` and `piano-N.mp3`.
+
+## Keep on the page
+Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of the piano version are our own arrangement.

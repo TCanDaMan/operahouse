@@ -164,7 +164,7 @@ const io=new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;if(seen)need(
 return{
  html:()=>`<div class="garden"><canvas id="gcv" role="img" aria-label="Klingsor’s garden: a castle with domes and round arches, giant leaves and blossoms, and Flower Maidens in blossom gowns dancing around Parsifal."></canvas><p id="gsay" aria-live="polite">${words()}</p><div class="gend"><button class="circle hot" data-do="fplay"></button><input id="gfall" type="range" min="0" max="1000" value="${fall*1000}" aria-label="From garden to desert"><button class="pill line" id="gend">${fall>=1||anim?'Back to the garden':'Show how it ends'}</button></div></div>`,
  attach(a){api=a;cv=$('gcv');if(!cv)return;io.disconnect();ro.disconnect();W=0;c=cv.getContext('2d');io.observe(cv);ro.observe(cv);size()
-  $('gfall').oninput=e=>{cancelAnimationFrame(anim);anim=0;set(e.target.value/1000)};$('gend').onclick=end
+  if($('gfall')){$('gfall').oninput=e=>{cancelAnimationFrame(anim);anim=0;set(e.target.value/1000)};$('gend').onclick=end}
   cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,h=hits.map(([a,b,s,id])=>[Math.hypot(a-x,b-y)/s,id]).sort((a,b)=>a[0]-b[0])[0];if(h&&h[0]<1.25)api.lift(h[1])}},
  need,set,leave(){cancelAnimationFrame(anim);anim=0;fall=0}
 }})()

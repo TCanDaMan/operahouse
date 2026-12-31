@@ -4,7 +4,7 @@ import io, pathlib, shutil, subprocess, sys, tarfile, tempfile
 STUDY = '2d60c39'
 here = pathlib.Path(__file__).resolve().parent; out = pathlib.Path(sys.argv[1]).resolve()
 shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
-for n in ('index.html', 'score-data.js', 'about.js', 'full.js', 'stage.js', 'engraving.json', 'choir.js', 'grail-data.js', 'engraving-grail.json', 'garden-data.js', 'garden.js', 'engraving-garden.json'): shutil.copy(here / n, out)
+for n in ('index.html', 'art.js', 'score-data.js', 'about.js', 'full.js', 'stage.js', 'engraving.json', 'choir.js', 'grail-data.js', 'engraving-grail.json', 'garden-data.js', 'garden.js', 'engraving-garden.json'): shutil.copy(here / n, out)
 with tempfile.TemporaryDirectory() as t:
     tar = subprocess.run(['git', 'archive', STUDY, 'prototypes/study-mode'], cwd=here.parents[2], check=True, capture_output=True).stdout
     tarfile.open(fileobj=io.BytesIO(tar)).extractall(t, filter='data')

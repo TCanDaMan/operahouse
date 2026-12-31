@@ -1,7 +1,7 @@
 /* The viewer: one canvas and one camera, from the whole prelude down to a single note.
    Far out it is the drawn picture (time across, pitch up). Closer, every line slides to its own row as a ribbon.
    Closer still the engraved notes appear on the ribbons. Engraving: engraving.json, drawn beforehand by Verovio (engrave/). */
-const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,hands=null})=>{
+const Stage=({B,LN,T,colour,clefAt,keyOf,tempo,places,says,state,engraving='engraving.json',wash:tint,left=965,wide=144000,first=1,anchor=null,pad=0,light=.06,head=30,span=null,hands=null})=>{
 const INK='#182e2b',PAPER='#fbf8f0',RED='#be3b21',SP=40,still=matchMedia('(prefers-reduced-motion:reduce)')
 const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2,step=(v,a,b)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)}
 let cv,c,front,base=document.createElement('canvas'),back=base.getContext('2d'),kept='',W=0,H=0,eng=null,asked=false,cam=null,fly=null,raf=0,rows=[],rowsH=1,noise=null,held=0,scrubbing=false,glow=0,pull=1,pullT=1,lifted=-1
@@ -45,13 +45,26 @@ const put=(g,x,y,sp,color=INK)=>{const s=stamp(g,sp,color);c.drawImage(s.o,x+s.x
 const G=k=>eng.glyphs.findIndex(g=>g[0]===k)
 
 /* ---------- rows: the lines on show, the rest folded away */
+function reach(k,z){ // how far a line goes above and below its staff between two moments: [up, down, where its words sit]
+ const E=eng.lines[k],a=X(z[0])-60,b=X(z[1])+60;let u=0,d=160,w=0;const f=(y0,y1,s)=>{u=Math.min(u,y0);d=Math.max(d,y1);if(s)w=Math.max(w,y1)},on=x=>x>a&&x<b
+ E.h.forEach(v=>v&&on(v[1])&&f(v[2]-20,v[2]+20,1));E.l.forEach(v=>on(v[0])&&v[1]!==v[3]&&f(Math.min(v[1],v[3]),Math.max(v[1],v[3]),1));E.g.forEach(v=>on(v[1])&&f(v[2]-24,v[2]+24));E.t.forEach(v=>on(v[0])&&f(v[1]-50,v[1]+8))
+ for(const A of[E.s,E.b,E.p])for(const v of A)if(v.z>a&&v.a<b)for(let i=1;i<v.length;i+=2)f(v[i],v[i])
+ return[-u/SP,d/SP]}
 function arrange(now){
+ const z=span&&eng&&span();if(z)return tight(z,now)
  const on=new Set(state.shown());let y=0,prev=-1
  rows=LN.map((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},E=eng?.lines[k],show=on.has(l.id)
   if(show){if(prev<0)y=(E?.up??4)+3;else y+=eng&&prev===k-1?Math.max((eng.tops[k]-eng.tops[k-1])/SP,eng.lines[prev].ly?eng.lines[prev].ly+5.5:0):(eng?.lines[prev].dn??6)+(E?.up??4)+2.5;prev=k;r.ty=y}else r.ty=y
   r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
  rowsH=y+(eng?.lines[Math.max(0,prev)].dn??6)+2
 }
+// only as much room as the music on show needs, so that it can be drawn larger
+function tight(z,now){
+ const on=new Set(state.shown());let y=0,prev=-1,low=0
+ rows=LN.map((l,k)=>{const r=rows[k]||{y:0,v:0,i:k},show=on.has(l.id);if(show){let[u,d]=reach(k,z);if(l.sy)d=Math.max(d+3.4,(eng.lines[k].ly??0)+1);y=prev<0?u+3.4:y+Math.max(low+u+1.6,8.5);if(prev===k-1&&l.id==='pianoL')y=Math.max(y,rows_y+(eng.tops[k]-eng.tops[k-1])/SP);prev=k;low=d;r.ty=y;rows_y=y}else r.ty=y;r.tv=show?1:0;r.lift??=0;if(now||still.matches){r.y=r.ty;r.v=r.tv}return r})
+ rowsH=y+low+1.5
+}
+let rows_y=0
 function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=still.matches?pullT:pull+d*.13;go=true}else pull=pullT
  rows.forEach((r,i)=>{if(i!==lifted&&r.lift){r.lift*=.78;if(Math.abs(r.lift)<.03)r.lift=0;go=true}})
  for(const r of rows){const a=r.ty-r.y,b=r.tv-r.v;if(Math.abs(a)>.02||Math.abs(b)>.01){r.y+=a*.18;r.v+=b*.2;go=true}else{r.y=r.ty;r.v=r.tv}}return go}
@@ -60,15 +73,15 @@ function settle(){let go=false;const d=pullT-pull;if(Math.abs(d)>.003){pull=stil
 // the picture's pitch range: the prelude's, stretched where a score goes higher or lower
 const ALL=LN.flatMap(l=>l.s.map(n=>n[3])),HI=Math.max(94,...ALL),LO=tint?Math.min(28,Math.min(...ALL)-5):28
 const least=()=>(W-16)/(XT-U0)*SP,most=()=>Math.min(46,W/9)
-const spread=()=>{if(T<60)return 1;const a=Math.log(least()*1.35),b=Math.log(clamp((H-inset()-40)/rowsH,.8,2.4));return step(Math.log(cam.sp),a,Math.max(a+.7,b))} // 0 picture, 1 rows
+const spread=()=>{if(T<90)return 1;const a=Math.log(least()*1.35),b=Math.log(clamp((H-inset()-40)/rowsH,.8,2.4));return step(Math.log(cam.sp),a,Math.max(a+.7,b))} // 0 picture, 1 rows
 const headW=(n,sp)=>{let f=0;const b=state.bar(cam.t);LN.forEach((l,k)=>{if(rows[k].tv)f=Math.max(f,Math.abs(keyOf(l,b)))});return lerp(innerWidth<600?64:78,sp*(4+f*1.05),n)}
 const showNotes=(a,sp)=>state.look()===2||!eng?0:a*step(sp,2.2,3.8)
-const inset=()=>typeof pad==='function'?pad():pad
+const val=f=>typeof f==='function'?f():f,inset=()=>val(pad)
 let v={}
 function view(){
  const sp=cam.sp,k=sp/SP,a=spread(),room=anchor?a*W:0,apart=step(pull,.72,1),n=showNotes(a,sp)*apart,PL=lerp(8,headW(n,sp)+10,a*step(pull,.1,.5)),ux=t=>lerp(U0+t/T*(XT-U0),X(t),a)
  let ox=cam.sx-ux(cam.t)*k;ox=clamp(ox,W-8-XT*k-room,PL-U0*k+room);cam.sx=ox+ux(cam.t)*k
- const h=rowsH*sp,top=30,L=H-inset();let oy=cam.sy-cam.ry*sp;oy=h<=L-top?top+(L-top-h)/2:clamp(oy,L-h,top);cam.sy=oy+cam.ry*sp
+ const h=rowsH*sp,top=val(head),L=H-inset();let oy=cam.sy-cam.ry*sp;oy=h<=L-top?top+(L-top-h)/2:clamp(oy,L-h,top);cam.sy=oy+cam.ry*sp
  v={sp,k,a,n,PL,ox,oy,ux,apart};if(pull<1)band();return v
 }
 const xAt=t=>v.ox+v.ux(t)*v.k,picY=m=>H-inset()-14-(m-LO)/(HI-LO)*(H-inset()-46)
@@ -113,7 +126,7 @@ function frame(now){
  draw();state.drawn?.(v);if(more||state.on())need()
 }
 // left alone, the picture opens and closes so that everyone who is playing fits
-function fit(){if(!state.auto?.())return false;const L=H-inset(),t=clamp((L-34)/rowsH,innerWidth<=760?1.9:2.3,readable()*1.12),d=Math.log(t/cam.sp);cam.ry=rowsH/2;cam.sy=30+(L-30)/2;if(Math.abs(d)<.004)return false;cam.sp*=Math.exp(still.matches?d:d*.045);return true}
+function fit(){if(!state.auto?.())return false;const L=H-inset(),top=val(head),t=clamp((L-top-4)/rowsH,innerWidth<=760?1.45:1.7,readable()*1.12),d=Math.log(t/cam.sp);cam.ry=rowsH/2;cam.sy=top+(L-top)/2;if(Math.abs(d)<.004)return false;cam.sp*=Math.exp(still.matches?d:d*.045);return true}
 function wash(){
  const g=c.createLinearGradient(xAt(0),0,xAt(T),0);(tint||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b))
  c.globalAlpha=1-v.a*(1-light);c.fillStyle=g;c.fillRect(0,0,W,H)
@@ -142,7 +155,7 @@ function paintScore(q){
  const seen=inSight(mine)
  // staves
  const gap=sp*4*a;if(a>.25&&look!==2){c.strokeStyle='#7d8b83';c.lineWidth=Math.max(.5,sp*.11);
-  for(const [,r] of seen){if(r.v<.05)continue;c.globalAlpha=v.apart*r.o*(a-.25)/.75*step(sp,1.1,2.4);if(c.globalAlpha<.01)continue;c.beginPath();const ry=r.y+r.lift;for(let i=0;i<5;i++){const y=oy+(ry+i)*sp;c.moveTo(Math.max(0,barX(0)),y);c.lineTo(Math.min(W,ox+XT*k),y)}for(let b=b0;b<=b1+1;b++){const x=barX(b);c.moveTo(x,oy+ry*sp);c.lineTo(x,oy+(ry+4)*sp)}c.stroke()}}
+  for(const [,r] of seen){if(r.v<.05)continue;c.globalAlpha=v.apart*r.o*(a-.25)/.75*step(sp,1.8,3.6);if(c.globalAlpha<.01)continue;c.beginPath();const ry=r.y+r.lift;for(let i=0;i<5;i++){const y=oy+(ry+i)*sp;c.moveTo(Math.max(0,barX(0)),y);c.lineTo(Math.min(W,ox+XT*k),y)}for(let b=b0;b<=b1+1;b++){const x=barX(b);c.moveTo(x,oy+ry*sp);c.lineTo(x,oy+(ry+4)*sp)}c.stroke()}}
  if(barX(b0+1)-barX(b0)>12){c.globalAlpha=.16*(look===2?1:1-n);c.strokeStyle=INK;c.lineWidth=1;c.beginPath();for(let b=b0;b<=b1+1;b++){c.moveTo(barX(b),28);c.lineTo(barX(b),H)}c.stroke()}
  // ribbons
  const wide=Math.max(1.8,lerp(2.6,Math.max(1.6,sp*lerp(.95,look===1?1.9:.95,n)),a)),rib=look===1?lerp(.85,.3,n):look===2?.8:lerp(.85,0,n)
@@ -172,14 +185,13 @@ function paintScore(q){
 const wordY=(l,n,r,i)=>lerp(noteY(n,r)+Math.max(18,v.sp*2.4),v.oy+(r.y+r.lift+(eng?.lines[i].ly??8))*v.sp,v.a*step(pull,.6,1)),wordFont=()=>`${clamp(v.sp*1.95,12,24)}px Baskerville,"Times New Roman",serif`
 function sung(seen,t0,t1,now){
  const row=step(pull,.6,1)
- for(const [l,r,i] of seen){if(!l.sy||r.v<.5||v.sp<1.5||row<.5&&seen.some(([m],j)=>m.sy&&seen[j][2]<i))continue
+ for(const [l,r,i] of seen){if(!l.sy||r.v<.5||v.sp<(state.front().includes(l.id)?1.5:3)||row<.5&&seen.some(([m],j)=>m.sy&&seen[j][2]<i))continue
   let end=-99;c.textAlign='center';c.font=wordFont();const ks=Object.keys(l.sy).map(Number)
   for(let q=0;q<ks.length;q++){const n=l.n[ks[q]],[s,on,w]=l.sy[ks[q]];if(n.at<t0-4||n.at>t1)continue
    const y=wordY(l,n,r,i),wd=c.measureText(s).width,pick=state.wordOn()===w,lit=now!==undefined,gap=q&&l.sy[ks[q-1]][1]?1:v.sp*.7,x=Math.max(noteX(n),end+gap+wd/2) // crowded words move along, none is ever left out
-   if(lit){end=x+wd/2;if(now!==ks[q])continue;c.globalAlpha=1;c.fillStyle=RED;c.fillText(s,x,y);continue}
-   c.globalAlpha=Math.min(r.v,r.o);c.fillStyle=pick?'#6b559c':INK;if(pick)c.fillRect(x-wd/2-2,y+4,wd+4,2.5);c.fillText(s,x,y);end=x+wd/2
-   const m=l.n[ks[q+1]];if(on&&m){const x2=noteX(m)-c.measureText(l.sy[ks[q+1]][0]).width/2;if(x2-end>v.sp*.9)c.fillText('-',(end+x2)/2,y)}
-   else if(row>.5){const z=l.me.filter(j=>j>ks[q]&&(q===ks.length-1||j<ks[q+1])).at(-1);if(z!==undefined){const x2=noteX(l.n[z])+v.sp*.6;if(x2-end>8){c.fillRect(end+4,y,x2-end-4,1);end=x2}}}
+   if(lit){end=x+wd/2;if(now===ks[q]){c.globalAlpha=1;c.fillStyle=RED;c.fillText(s,x,y)}}else{c.globalAlpha=Math.min(r.v,r.o);c.fillStyle=pick?'#6b559c':INK;if(pick)c.fillRect(x-wd/2-2,y+4,wd+4,2.5);c.fillText(s,x,y);end=x+wd/2}
+   const m=l.n[ks[q+1]];if(on&&m){const x2=noteX(m)-c.measureText(l.sy[ks[q+1]][0]).width/2;if(!lit&&x2-end>v.sp*.9)c.fillText('-',(end+x2)/2,y)}
+   else if(row>.5){const z=l.me.filter(j=>j>ks[q]&&(q===ks.length-1||j<ks[q+1])).at(-1);if(z!==undefined){const x2=noteX(l.n[z])+v.sp*.6;if(x2-end>8){if(!lit)c.fillRect(end+4,y,x2-end-4,1);end=x2}}}
   }}
  c.textAlign='left'
 }
@@ -223,7 +235,7 @@ function names(seen,b0,b1,barX,t0){
  const said=[];if(sp>1.6)for(const [b,t,eq] of tempo){const i=b-1;if(i<b0||i>b1)continue;const x=barX(i)+26;c.globalAlpha=1;c.fillStyle=INK;c.font=`700 14px Baskerville,"Times New Roman",serif`;c.fillText(t,x,17);let e=x+(t?c.measureText(t).width+10:0);if(eq){e=equal(eq,e,16)}said.push([x-4,e+8])}
  c.font=`600 12px ${sans}`;c.fillStyle='#53615a'
  for(let b=b0;b<=b1;b++){if((b+first)%by&&!(b===0&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(b+first,x,17)}
- if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;places.forEach(([b,t],i)=>{const x=barX(b-1),y=H-inset()-8-(b===39?18:0);c.fillRect(x,y-12,1.5,b===39?14:H);c.fillText(t,x+5,y)})}
+ if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;const ends=[];places.forEach(([b,t])=>{const x=barX(b-1);let j=0;while(ends[j]>x-6)j++;ends[j]=x+5+c.measureText(t).width;const y=H-inset()-8-j*18;c.fillRect(x,y-12,1.5,14+j*18);c.fillText(t,x+5,y)})}
  c.globalAlpha=1
 }
 function equal([p,q],x,y){

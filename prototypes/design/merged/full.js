@@ -23,9 +23,9 @@ function paint(cv){
  const W=cv.clientWidth,H=cv.clientHeight;if(!W)return
  const q=Math.min(2,devicePixelRatio||1),c=cv.getContext('2d');cv.width=W*q;cv.height=H*q;c.scale(q,q)
  const g=c.createLinearGradient(0,0,W,0);(cfg.wash||[[0,'#f9e8c4'],[.17,'#f6dcaf'],[.2,'#ccd2d0'],[.32,'#c3ccd0'],[.36,'#f8ebc6'],[.62,'#fbe6b4'],[.7,'#e7d3c4'],[1,'#d9d8d2']]).forEach(([a,b])=>g.addColorStop(a,b));c.fillStyle=g;c.fillRect(0,0,W,H)
- const X=t=>t/T*W,Y=m=>H-(H>90?20:5)-(m-28)/(94-28)*(H-(H>90?30:10)),me=new Set(here()&&sel.size?lines():[]);c.lineCap='round'
+ const X=t=>t/T*W,Y=m=>H-(H>90?20:5)-(m-28)/(94-28)*(H-(H>90?30:10)),me=new Set(here()&&sel.size&&!cfg.show?lines():[]),thin=H<40?.45:1;c.lineCap='round'
  for(const pass of [0,1])for(const l of LN){const mine=me.has(l.id);if(!!pass!==mine)continue
-  c.strokeStyle=col(l.id);c.globalAlpha=me.size?(mine?.95:.2):.5;c.lineWidth=mine?3.2:2
+  c.strokeStyle=col(l.id);c.globalAlpha=me.size?(mine?.95:.2):.5;c.lineWidth=(mine?3.2:2)*thin
   c.beginPath();for(const n of l.s){const y=Y(n[3]);c.moveTo(X(n.at)+.6,y);c.lineTo(Math.max(X(n.at)+1,X(n.at+n[8])-.8),y)}c.stroke()}
  c.globalAlpha=1
  const im=c.getImageData(0,0,cv.width,cv.height),a=im.data;let s=7;for(let i=0;i<a.length;i+=4){s=Math.imul(s,1664525)+1013904223>>>0;const v=(s/4294967296-.5)*22;a[i]+=v;a[i+1]+=v;a[i+2]+=v}c.putImageData(im,0,0)
