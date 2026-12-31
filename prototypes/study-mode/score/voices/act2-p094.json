@@ -43,9 +43,60 @@
   "note": "Same reader as the first reading. Not an independent error rate. The whole sung line was also read again: no wrong notes, five missing exclamation marks added."
  },
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "Transcribe swan scene and first Flowermaidens",
+  "bars": [
+   7,
+   9,
+   19,
+   53,
+   59,
+   60,
+   70,
+   83,
+   86,
+   95,
+   110,
+   113,
+   119,
+   135,
+   146,
+   165,
+   177,
+   204,
+   209,
+   225,
+   226,
+   234,
+   252,
+   262,
+   280,
+   281,
+   298,
+   301,
+   321,
+   329,
+   333,
+   349,
+   355,
+   364,
+   374,
+   387,
+   388,
+   391,
+   393,
+   394,
+   402,
+   418,
+   420
+  ],
+  "differences": [
+   {
+    "bar": 391,
+    "what": "right hand, beat 2: the print has A4 and B sharp 4; A sharp 4 and B4 had been entered. The same slip ran on into bar 392 (outside the sample); both corrected",
+    "right": "second"
+   }
+  ],
+  "note": "1 of 43 bars wrong. Not fully blind: the first reader's S1 lines were seen before typing. Outside the sample, the chords that hold two neighbouring notes with a sharp or flat were looked at again on the scan: one more wrong note, bar 288 beat 4, G4 not G sharp 4, corrected. Lines of music counted on all 23 pages: 106, as typed. Bars 391-392 had meanwhile been corrected the same way by the first thread."
  },
  "statements": [
   {
@@ -838,7 +889,7 @@
    ],
    "singers": "Klingsor (bass)",
    "german": "Sie helfen dir nicht; feil sind sie Alle, biet' ich den rechten Preis: der festeste fällt, sinkt er dir in die Arme, und so verfällt er dem Speer, den ihrem Meister selbst ich entwandt.",
-   "english": "They do not help you; they are all for sale, if I offer the right price: the firmest falls, if he sinks into your arms, and so he falls to the spear, which I myself wrested from their master.",
+   "english": "They do not help you; they are all for sale, if I offer the right price: the firmest falls, if he sinks into your arms, and so he falls to the spear, which I myself stole from their master.",
    "words": [
     [
      "Sie helfen dir nicht",
@@ -902,7 +953,7 @@
     ],
     [
      "entwandt",
-     "(have) wrested, taken away"
+     "(have) stolen, taken away"
     ]
    ],
    "older": {
@@ -1510,7 +1561,7 @@
    ],
    "singers": "Klingsor (bass)",
    "german": "Haha! Gefiel er dir wohl, Amfortas der Held den ich zur Wonne dir gesellt?",
-   "english": "Haha! Did he please you, then, Amfortas the hero, whom I gave you as company for your delight?",
+   "english": "Haha! Did he please you, then, Amfortas the hero, whom I gave you as company for your bliss?",
    "words": [
     [
      "Haha",
@@ -1871,7 +1922,7 @@
    ],
    "singers": "Klingsor (bass)",
    "german": "Ha! Wie zur Mauer sie stürmen, die bethörten Eigenholde zum Schutz ihres schönen Geteufel's!",
-   "english": "Ha! How they storm to the wall, the besotted vassals, to protect their lovely devil-pack!",
+   "english": "Ha! How they storm to the wall, the besotted vassals, to protect their beautiful devil-pack!",
    "words": [
     [
      "Ha",

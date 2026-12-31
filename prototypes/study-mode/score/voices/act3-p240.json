@@ -247,7 +247,7 @@
     ],
     [
      "des Grales Huld",
-     "the Grail's grace, favor"
+     "the Grail's grace, favour"
     ],
     [
      "zu erschauen",
@@ -272,7 +272,7 @@
    ],
    "singers": "Knights of the second procession, with Titurel's body (tenors and basses)",
    "german": "Den dort ihr geleitet, der sündige Hüter.",
-   "english": "The one you are escorting there, the sinful guardian.",
+   "english": "The one you are escorting there, the sinful keeper.",
    "words": [
     [
      "Den dort ihr geleitet",
@@ -280,7 +280,7 @@
     ],
     [
      "der sündige Hüter",
-     "the sinful guardian: Amfortas, keeper of the Grail"
+     "the sinful keeper: Amfortas, who has the Grail in his care"
     ]
    ],
    "notes": [
@@ -384,7 +384,7 @@
    ],
    "singers": "First procession, basses",
    "german": "Wehe! Du Hüter des Gral's, zum letzten Mal sei des Amtes gemahnt! Zum letzten Mal!",
-   "english": "Woe! You guardian of the Grail, for the last time be reminded of your office! For the last time!",
+   "english": "Woe! You keeper of the Grail, for the last time be reminded of your office! For the last time!",
    "words": [
     [
      "Wehe",
@@ -392,7 +392,7 @@
     ],
     [
      "Du Hüter des Gral's",
-     "you guardian of the Grail"
+     "you keeper of the Grail"
     ],
     [
      "zum letzten Mal",
@@ -452,7 +452,7 @@
    ],
    "singers": "Second procession, basses",
    "german": "Wehe! Du Hüter des Gral's! Sei deines Amtes gemahnt, zum letzten Mal sei des Amtes gemahnt! Zum letzten Mal!",
-   "english": "Woe! You guardian of the Grail! Be reminded of your office; for the last time be reminded of the office! For the last time!",
+   "english": "Woe! You keeper of the Grail! Be reminded of your office; for the last time be reminded of the office! For the last time!",
    "words": [
     [
      "Wehe",
@@ -460,7 +460,7 @@
     ],
     [
      "Du Hüter des Gral's",
-     "you guardian of the Grail"
+     "you keeper of the Grail"
     ],
     [
      "Sei deines Amtes gemahnt",
@@ -664,7 +664,7 @@
    ],
    "singers": "Amfortas (baritone)",
    "german": "Oh! Der du jetzt in göttlichem Glanz den Erlöser selbst erschau'st, erflehe von ihm dass sein heiliges Blut, wenn noch einmal heut' sein Segen die Brüder soll erquicken, wie ihnen neues Leben mir endlich spende den Tod!",
-   "english": "Oh! You who now, in divine radiance, behold the Redeemer himself, beg of him that his holy blood, if once more today its blessing is to revive the brothers, may, as it gives them new life, at last give me death!",
+   "english": "Oh! You who now, in divine radiance, behold the Redeemer himself, beg of him that his holy blood, if once more today its blessing is to refresh the brothers, may, as it gives them new life, at last give me death!",
    "words": [
     [
      "Der du",
@@ -738,7 +738,7 @@
    ],
    "singers": "Amfortas (baritone)",
    "german": "Tod! Sterben: einz'ge Gnade!",
-   "english": "Death! To die: the only mercy!",
+   "english": "Death! To die: the only grace!",
    "words": [
     [
      "Tod",
@@ -1205,7 +1205,7 @@
    ],
    "singers": "Amfortas (baritone)",
    "german": "heraus die Waffen! Taucht eure Schwerte",
-   "english": "out with your weapons! Plunge your swords …",
+   "english": "out with your weapons! Plunge your swords deep, deep, up to the hilt!",
    "words": [
     [
      "heraus",
@@ -1278,7 +1278,7 @@
   },
   "hueter": {
    "flag": "who is meant",
-   "text": "The guardian of the Grail is Amfortas, Titurel's son and successor. By refusing to uncover the Grail he has caused his father's death."
+   "text": "The keeper of the Grail is Amfortas, Titurel's son and successor. By refusing to uncover the Grail he has caused his father's death."
   },
   "walten": {
    "flag": "old wording",
@@ -1298,7 +1298,7 @@
   },
   "gral-heil": {
    "flag": "score and poem differ",
-   "text": "The score has \"Hüter des Gral's\", the 1877 poem \"Hüter des Heil's\" (guardian of salvation). Forman's \"guard of our weal\" follows the poem."
+   "text": "The score has \"Hüter des Gral's\", the 1877 poem \"Hüter des Heil's\" (keeper of salvation). Forman's \"guard of our weal\" follows the poem."
   },
   "chorus-overlap": {
    "flag": "how the voices are split",

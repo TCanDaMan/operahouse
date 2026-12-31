@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 117-132 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 117-132 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "own_check": {
   "by": "the first reader, so not an independent error rate",
   "note": "All 95 bars, voices and piano, were compared with the scan a second time after typing; no wrong notes were found in that pass. Lines of music counted on every page: 19 printed, 19 typed."
@@ -25,7 +29,9 @@
     ]
    ],
    "older": {},
-   "notes": []
+   "notes": [
+    "poem-0"
+   ]
   },
   {
    "passage": "The maidens rush in",
@@ -50,7 +56,10 @@
      "the raging, the din"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here was the tumult;",
+    "forman": "Here was the uproar,"
+   },
    "notes": [
     "tosen"
    ]
@@ -78,7 +87,10 @@
      "the raging, the din"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Here was the tumult;",
+    "forman": "Here was the uproar,"
+   },
    "notes": [
     "tosen"
    ]
@@ -98,7 +110,10 @@
      "weapons"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Weapons,",
+    "forman": "weapons,"
+   },
    "notes": []
   },
   {
@@ -123,7 +138,10 @@
      "calls, cries"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "wild exclaimings!",
+    "forman": "frantic noises!"
+   },
    "notes": [
     "ruefe"
    ]
@@ -143,7 +161,10 @@
      "woe, alas"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Horror!",
+    "forman": "Woe"
+   },
    "notes": []
   },
   {
@@ -157,7 +178,7 @@
    ],
    "singers": "Second choir; First group, 1st maiden; Second group, 1st maiden",
    "german": "Wer ist der Frevler?",
-   "english": "Who is the offender?",
+   "english": "Who is the evildoer?",
    "words": [
     [
      "Wer",
@@ -169,7 +190,7 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
    "older": {},
@@ -187,7 +208,7 @@
    ],
    "singers": "First group, 2nd maiden; Second group, 2nd maiden; First group, 3rd maiden; Second group, 3rd maiden",
    "german": "Wo ist der Frevler?",
-   "english": "Where is the offender?",
+   "english": "Where is the evildoer?",
    "words": [
     [
      "Wo",
@@ -199,10 +220,13 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where is the culprit?",
+    "forman": "Where is the spoiler?"
+   },
    "notes": [
     "frevler"
    ]
@@ -216,7 +240,7 @@
    ],
    "singers": "First group, 2nd maiden; Second group, 1st maiden; Second group, 2nd maiden",
    "german": "Wo ist der Frevler?",
-   "english": "Where is the offender?",
+   "english": "Where is the evildoer?",
    "words": [
     [
      "Wo",
@@ -228,10 +252,13 @@
     ],
     [
      "der Frevler",
-     "the offender, one who commits an outrage"
+     "the evildoer, one who commits an outrage"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where is the culprit?",
+    "forman": "Where is the spoiler?"
+   },
    "notes": [
     "frevler"
    ]
@@ -263,7 +290,10 @@
      "vengeance, revenge"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Vengeance! Up!",
+    "forman": "vengeance! Up!"
+   },
    "notes": []
   },
   {
@@ -281,7 +311,10 @@
      "vengeance, revenge"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Vengeance!",
+    "forman": "vengeance!"
+   },
    "notes": []
   },
   {
@@ -302,7 +335,10 @@
      "wounded"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My beloved is wounded!",
+    "forman": "My beloved he has wounded."
+   },
    "notes": []
   },
   {
@@ -327,8 +363,13 @@
      "my own (man)"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Where is my lover?",
+    "forman": "Mine too is missing!"
+   },
+   "notes": [
+    "poem-12"
+   ]
   },
   {
    "passage": "The maidens rush in",
@@ -348,7 +389,10 @@
      "alone"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I wakened alone!",
+    "forman": "I awakened alone,"
+   },
    "notes": [
     "erwachte"
    ]
@@ -376,8 +420,13 @@
      "did they flee, escape"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Where hath he fled to?",
+    "forman": "where has he fled to?"
+   },
+   "notes": [
+    "poem-14"
+   ]
   },
   {
    "passage": "The maidens rush in",
@@ -422,8 +471,13 @@
      "my own (man)"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Where is my lover?",
+    "forman": "Mine too is missing!"
+   },
+   "notes": [
+    "poem-12"
+   ]
   },
   {
    "passage": "The maidens rush in",
@@ -443,7 +497,10 @@
      "alone"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I wakened alone!",
+    "forman": "I awakened alone,"
+   },
    "notes": [
     "erwachte"
    ]
@@ -516,7 +573,10 @@
      "in the hall"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "There in the palace?",
+    "forman": "There in the building?"
+   },
    "notes": []
   },
   {
@@ -721,7 +781,10 @@
      "our enemy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where is the foe?",
+    "forman": "Who is the foe?"
+   },
    "notes": []
   },
   {
@@ -744,7 +807,10 @@
      "our enemy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where is the foe?",
+    "forman": "Who is the foe?"
+   },
    "notes": []
   },
   {
@@ -766,7 +832,10 @@
      "the enemy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Where is the foe?",
+    "forman": "Who is the foe?"
+   },
    "notes": []
   },
   {
@@ -813,7 +882,10 @@
      "he stands"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "There stands he!",
+    "forman": "There stands he!"
+   },
    "notes": []
   },
   {
@@ -857,7 +929,10 @@
      "he stands"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "There stands he!",
+    "forman": "There stands he!"
+   },
    "notes": []
   },
   {
@@ -972,7 +1047,10 @@
      "saw it"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I saw't,",
+    "forman": "I saw it,"
+   },
    "notes": []
   },
   {
@@ -997,7 +1075,10 @@
      "in his hand"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "See 'Tis my Ferris' sword",
+    "forman": "With my Ferris's sword?"
+   },
    "notes": [
     "ferris"
    ]
@@ -1020,7 +1101,10 @@
      "saw it"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I saw't,",
+    "forman": "I saw it,"
+   },
    "notes": []
   },
   {
@@ -1041,7 +1125,10 @@
      "saw it"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I saw't,",
+    "forman": "I saw it,"
+   },
    "notes": []
   },
   {
@@ -1067,9 +1154,13 @@
      "the castle"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "he took us by storm.",
+    "forman": "the castle he stormed."
+   },
    "notes": [
-    "der-that-one"
+    "der-that-one",
+    "poem-46"
    ]
   },
   {
@@ -1079,7 +1170,7 @@
    ],
    "singers": "First group, 2nd maiden",
    "german": "Meines Liebsten Blut hab' ich erkannt.",
-   "english": "I recognized the blood of my dearest.",
+   "english": "I recognised the blood of my dearest.",
    "words": [
     [
      "Meines Liebsten",
@@ -1091,7 +1182,7 @@
     ],
     [
      "hab' ich erkannt",
-     "I have recognized"
+     "I have recognised"
     ]
    ],
    "older": {},
@@ -1119,7 +1210,10 @@
      "horn"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I heard too the master's horn.",
+    "forman": "I heard the master's horn."
+   },
    "notes": [
     "meister"
    ]
@@ -1174,9 +1268,13 @@
      "the castle"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "he took us by storm.",
+    "forman": "the castle he stormed."
+   },
    "notes": [
-    "der-that-one"
+    "der-that-one",
+    "poem-46"
    ]
   },
   {
@@ -1198,7 +1296,10 @@
      "came running up"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My hero rushed on:",
+    "forman": "My hero hither ran,"
+   },
    "notes": []
   },
   {
@@ -1245,9 +1346,13 @@
      "the castle"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "he took us by storm.",
+    "forman": "the castle he stormed."
+   },
    "notes": [
-    "der-that-one"
+    "der-that-one",
+    "poem-46"
    ]
   },
   {
@@ -1268,7 +1373,10 @@
      "came running up"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My hero rushed on:",
+    "forman": "My hero hither ran,"
+   },
    "notes": []
   },
   {
@@ -1352,10 +1460,14 @@
      "his weapon, his defence"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "They all assailed him, but each one Encountered a bloody repulse.",
+    "forman": "the others followed, but each he met with a welcome of wounds."
+   },
    "notes": [
     "jeden",
-    "wehr"
+    "wehr",
+    "poem-57"
    ]
   },
   {
@@ -1410,7 +1522,8 @@
    ],
    "older": {},
    "notes": [
-    "schlug-mir"
+    "schlug-mir",
+    "poem-59"
    ]
   },
   {
@@ -1709,7 +1822,10 @@
      "there"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou there!",
+    "forman": "Thou there!"
+   },
    "notes": []
   },
   {
@@ -1734,7 +1850,10 @@
      "such distress"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why shape for us such distress?",
+    "forman": "Why work for us all such a harm?"
+   },
    "notes": [
     "was-why",
     "noth"
@@ -1781,7 +1900,10 @@
      "there"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou there!",
+    "forman": "Thou there!"
+   },
    "notes": []
   },
   {
@@ -1806,7 +1928,10 @@
      "such distress"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why shape for us such distress?",
+    "forman": "Why work for us all such a harm?"
+   },
    "notes": [
     "was-why",
     "noth"
@@ -1862,7 +1987,7 @@
    ],
    "singers": "Second choir, 3rd sopranos",
    "german": "Was schufst du uns solche Noth, ach! welche Noth!",
-   "english": "Why did you bring us such distress, ah! what distress!",
+   "english": "Why did you bring about such distress for us, ah! what distress!",
    "words": [
     [
      "Was",
@@ -1889,7 +2014,10 @@
      "what distress"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why shape for us such distress?",
+    "forman": "Why work for us all such a harm?"
+   },
    "notes": [
     "was-why",
     "noth"
@@ -1917,7 +2045,10 @@
      "there"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thou there!",
+    "forman": "Thou there!"
+   },
    "notes": []
   },
   {
@@ -2092,7 +2223,10 @@
      "such distress"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why shape for us such distress?",
+    "forman": "Why work for us all such a harm?"
+   },
    "notes": [
     "was-why",
     "noth"
@@ -2127,7 +2261,10 @@
      "you shall be"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Accurst, accurst mayst thou be!",
+    "forman": "Our curse, our curse on thy head!"
+   },
    "notes": [
     "verwuenscht-sein"
    ]
@@ -2157,7 +2294,10 @@
      "ha"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ha!",
+    "forman": "Ha!"
+   },
    "notes": []
   },
   {
@@ -2185,7 +2325,10 @@
      "bold one, daring man"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "bold one!",
+    "forman": "Undoer!"
+   },
    "notes": [
     "kuehner"
    ]
@@ -2210,8 +2353,13 @@
      "to approach"
     ]
    ],
-   "older": {},
-   "notes": []
+   "older": {
+    "corder": "Dar'st thou approach us?",
+    "forman": "Dar'st thou to face us?"
+   },
+   "notes": [
+    "poem-92"
+   ]
   },
   {
    "passage": "Parsifal comes down into the garden",
@@ -2237,7 +2385,10 @@
      "our beloved ones"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Why hast thou slaughtered our lovers?",
+    "forman": "Why hurt'st thou so our beloveds?"
+   },
    "notes": [
     "was-why"
    ]
@@ -2249,7 +2400,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Ihr schönen Kinder, musst' ich sie nicht schlagen?",
-   "english": "You lovely children, did I not have to strike them?",
+   "english": "You beautiful children, did I not have to strike them?",
    "words": [
     [
      "Ihr schönen Kinder",
@@ -2272,7 +2423,10 @@
      "strike, beat"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Ye lovely maidens, had I not to slay them,",
+    "forman": "You winsome children, to hurt them was I not bounden?"
+   },
    "notes": [
     "kinder"
    ]
@@ -2311,10 +2465,14 @@
      "the way"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "When they endeavoured to check approach to your charms?",
+    "forman": "To your sweetness they struggled to bar my way."
+   },
    "notes": [
     "hold",
-    "ja"
+    "ja",
+    "poem-95"
    ]
   },
   {
@@ -2335,7 +2493,10 @@
      "did you want (to come)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "To us camest thou?",
+    "forman": "For us did'st thou seek?"
+   },
    "notes": []
   },
   {
@@ -2360,7 +2521,10 @@
      "already"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Sawest thou us?",
+    "forman": "Hast thou seen us before?"
+   },
    "notes": [
     "schon"
    ]
@@ -2407,7 +2571,10 @@
      "that right"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I've seen nowhere yet beings so bright: If I said fair, would it seem right?",
+    "forman": "I never beheld yet so dainty a throng; fair if I call you, deem you me wrong?"
+   },
    "notes": [
     "zier",
     "geschlecht",
@@ -2448,7 +2615,10 @@
      "strike"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Then wilt thou not treat us badly?",
+    "forman": "So art thou not come to harm us?"
+   },
    "notes": []
   },
   {
@@ -2502,7 +2672,10 @@
      "not"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "I could not so.",
+    "forman": "Believe me, no."
+   },
    "notes": []
   },
   {
@@ -2543,10 +2716,14 @@
      "our playmates"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "But sadly What thou hast done has annoyed us; Our playmates thou hast destroyed us;",
+    "forman": "But the evil thou did'st us is not to be meted, our playmates so to have treated:"
+   },
    "notes": [
     "gespielen",
-    "vielen"
+    "vielen",
+    "poem-102"
    ]
   },
   {
@@ -2576,7 +2753,8 @@
    ],
    "older": {},
    "notes": [
-    "vielen"
+    "vielen",
+    "poem-102"
    ]
   },
   {
@@ -2597,7 +2775,10 @@
      "our playmates"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Our playmates thou hast destroyed us;",
+    "forman": "our playmates so to have treated:"
+   },
    "notes": [
     "gespielen"
    ]
@@ -2639,7 +2820,10 @@
      "with us"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Who'll sport with us now?",
+    "forman": "who plays with us now?"
+   },
    "notes": [
     "spielt"
    ]
@@ -2683,7 +2867,10 @@
      "gladly"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "That well will I.",
+    "forman": "With gladness I."
+   },
    "notes": [
     "spielt"
    ]
@@ -2785,6 +2972,42 @@
   "spielt": {
    "flag": "turning point",
    "text": "With this question the anger turns into a game. Parsifal's answer means that he will gladly play with them."
+  },
+  "poem-0": {
+   "flag": "about the text",
+   "text": "The printed poem gives this whole alarm in about twenty short lines. The score spreads them over the two choirs, repeats them and adds cries, so many lines here have no counterpart in the poem or in the older versions."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Wo ist der Meine?, \"where is mine?\"; the score has Wo find' ich den meinen?, \"where shall I find mine?\""
+  },
+  "poem-14": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wohin entfloh er?, \"where did he flee to?\", one man; the score has entfloh'n sie, \"they\"."
+  },
+  "poem-46": {
+   "flag": "sung text differs",
+   "text": "The printed poem has er stürmte die Burg, \"he stormed the castle\"; the score has der, \"that one\"."
+  },
+  "poem-57": {
+   "flag": "sung text differs",
+   "text": "The printed poem has doch Jeden empfing er mit blutiger Wehr, \"but he received each one with a bloody weapon\". The score's empfing seine Wehr, \"his weapon received\", says the same more briefly. Corder and Forman translated the poem."
+  },
+  "poem-59": {
+   "flag": "sung text differs",
+   "text": "After \"Jeden empfing\" the printed poem goes on Der Kühne! Der Feindliche! Alle sie flohen ihm, \"The bold one! The hostile one! All of them fled from him\". The score leaves this out and has cries of woe and complaints instead."
+  },
+  "poem-92": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Wag'st du zu trotzen?, \"do you dare to defy us?\"; the score has zu nahen, \"to come near\". Corder's \"approach\" fits the score."
+  },
+  "poem-95": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Zu euch Holden ja; the score has Zu euch, ihr Holden, ja. Same sense. In both, ja, \"after all\", goes with wehrten."
+  },
+  "poem-102": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Doch Schaden schuf'st du uns grossen und vielen, \"but you have done us great and manifold harm\". In the score one group sings so vielen, \"so much\", and another grossen und vielen."
   }
  },
  "stage": [
@@ -2798,7 +3021,7 @@
    "bar": 1,
    "beat": 0.5,
    "german": "(Auf der Mauer steht PARSIFAL, staunend in den Garten hinabblickend. Von allen Seiten her, zuerst aus dem Garten, dann aus dem Palaste, stürzen, wirr durcheinander, einzeln, dann zugleich immer mehre, schöne MÄDCHEN herein; sie sind mit flüchtig übergeworfenen, zartfarbigen Schleiern verhüllt, wie soeben aus dem Schlafe aufgeschreckt.)",
-   "english": "(On the wall stands Parsifal, looking down into the garden in astonishment. From all sides, first from the garden, then from the palace, lovely maidens rush in, in wild confusion, singly at first, then more and more at once; they are wrapped in lightly thrown-on, delicately coloured veils, as if just startled out of sleep.)"
+   "english": "(On the wall stands Parsifal, looking down into the garden in astonishment. From all sides, first from the garden, then from the palace, beautiful maidens rush in, in wild confusion, singly at first, then more and more at once; they are wrapped in lightly thrown-on, delicately coloured veils, as if just startled out of sleep.)"
   },
   {
    "bar": 34,

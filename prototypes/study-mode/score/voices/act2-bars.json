@@ -1,0 +1,77 @@
+{
+ "about": "Act-long bar number = bar in the stretch + add.",
+ "total": 1539,
+ "gaps": [],
+ "stretches": [
+  {
+   "name": "act2-p094",
+   "page": 94,
+   "add": 0,
+   "bars": 426,
+   "act": [
+    1,
+    426
+   ]
+  },
+  {
+   "name": "act2-p117",
+   "page": 117,
+   "add": 426,
+   "bars": 95,
+   "act": [
+    427,
+    521
+   ]
+  },
+  {
+   "name": "act2-p133",
+   "page": 133,
+   "add": 521,
+   "bars": 139,
+   "act": [
+    522,
+    660
+   ]
+  },
+  {
+   "name": "act2-p147",
+   "page": 147,
+   "add": 660,
+   "bars": 125,
+   "act": [
+    661,
+    785
+   ]
+  },
+  {
+   "name": "act2-p163",
+   "page": 163,
+   "add": 785,
+   "bars": 230,
+   "act": [
+    786,
+    1015
+   ]
+  },
+  {
+   "name": "act2-p175",
+   "page": 175,
+   "add": 1015,
+   "bars": 265,
+   "act": [
+    1016,
+    1280
+   ]
+  },
+  {
+   "name": "act2-p189",
+   "page": 189,
+   "add": 1280,
+   "bars": 259,
+   "act": [
+    1281,
+    1539
+   ]
+  }
+ ]
+}

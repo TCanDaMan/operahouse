@@ -10,7 +10,41 @@
  },
  "poem_checked": true,
  "older_checked": true,
- "second_reading": {"by": "Transcribe Parsifal Act III ending", "bars": [12, 15, 48, 64, 81, 83, 87, 90, 102, 116, 120, 124, 133, 154, 178, 187, 197, 200, 204, 205, 211, 215, 227], "differences": [{"bar": 200, "what": "trombone chord: G sharp (first) or G (second). The print has no sharp; bar 202 repeats the chord with G sharp, and bar 199 opens with the same chord spelled F, A flat, C flat, E flat. The first reader had noted it as a misprint.", "right": "first"}]},
+ "second_reading": {
+  "by": "Transcribe Parsifal Act III ending",
+  "bars": [
+   12,
+   15,
+   48,
+   64,
+   81,
+   83,
+   87,
+   90,
+   102,
+   116,
+   120,
+   124,
+   133,
+   154,
+   178,
+   187,
+   197,
+   200,
+   204,
+   205,
+   211,
+   215,
+   227
+  ],
+  "differences": [
+   {
+    "bar": 200,
+    "what": "trombone chord: G sharp (first) or G (second). The print has no sharp; bar 202 repeats the chord with G sharp, and bar 199 opens with the same chord spelled F, A flat, C flat, E flat. The first reader had noted it as a misprint.",
+    "right": "first"
+   }
+  ]
+ },
  "statements": [
   {
    "passage": "The name",
@@ -1026,7 +1060,7 @@
    ],
    "singers": "Kundry (soprano)",
    "german": "Hei! was ihr das Lust und Lachen schuf, wann sie suchend dann dich ereilt;",
-   "english": "Ah! what joy and laughter it gave her, when in her searching she then caught up with you;",
+   "english": "Hey! what joy and laughter it gave her, when in her searching she then caught up with you;",
    "words": [
     [
      "Hei!",
@@ -1725,7 +1759,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Ha! Was Alles vergass ich wohl noch?",
-   "english": "Ah! What else may I have forgotten?",
+   "english": "Ha! What else may I have forgotten?",
    "words": [
     [
      "Ha!",

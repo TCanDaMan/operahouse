@@ -1,0 +1,1034 @@
+{
+ "status": "draft, not reviewed",
+ "older_checked": true,
+ "poem_checked": true,
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 251-261 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn; read from the scan's machine text",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn; read from the scan's machine text",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft); read from the scan's machine text, which is broken by the music; a line that was not clear is left out",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, pp. 80-81 (archive.org/details/11359925bsb); read from the scan's machine text, not from the page image"
+ },
+ "second_reading": {
+  "by": "the act1-p056 thread",
+  "bars": [
+   5,
+   13,
+   23,
+   25,
+   32,
+   36,
+   39,
+   46,
+   47,
+   49,
+   50,
+   58,
+   61,
+   62,
+   64,
+   65,
+   69,
+   71,
+   75,
+   78,
+   80,
+   88,
+   90,
+   99,
+   101,
+   102,
+   104,
+   108,
+   111,
+   118,
+   120
+  ],
+  "differences": [
+   {
+    "bar": 78,
+    "what": "left hand, low F3: a dotted whole note (6 beats), not a whole note; one of the two dots belongs to it",
+    "right": "second"
+   },
+   {
+    "bar": 26,
+    "what": "outside the sample: right hand, top note B5, not A5 (it stands above the ledger line)",
+    "right": "second"
+   },
+   {
+    "bar": 74,
+    "what": "outside the sample: left hand, lowest note of the first chord F3, not E flat 3",
+    "right": "second"
+   }
+  ],
+  "note": "25 bars drawn at random and the 6 doubtful bars, typed again from the scan (voices, words, piano): 1 of 31 wrong, a length, no wrong pitch. Then the piano of every bar on pages 252 and 255-261 (bars 16-35 and 72-122) was compared with an enlarged scan, note by note: 2 more bars wrong (26, 74), each one step off in a chord with ledger lines or squeezed heads. The choir lines of bars outside the sample, and pages 251, 253 and 254 outside the sample, were not read a second time. Bars 5, 61, 62, 80, 101 and 120 were read the same way as the first reader and stay doubtful until the full score is compared."
+ },
+ "statements": [
+  {
+   "passage": "plunge them deep",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "tief, tief, bis an's Heft!",
+   "english": "(Plunge your swords) deep, deep, up to the hilt!",
+   "words": [
+    [
+     "tief",
+     "deep"
+    ],
+    [
+     "bis an's Heft",
+     "up to the hilt (of the sword)"
+    ]
+   ],
+   "notes": [
+    "starts-before",
+    "hinein"
+   ],
+   "older": {
+    "corder": "Deep, deep in me, to the hilts!",
+    "forman": "deep, deep in it, over the hilt!"
+   }
+  },
+  {
+   "passage": "kill the sinner",
+   "lines": [
+    "amf"
+   ],
+   "singers": "Amfortas (baritone)",
+   "german": "Auf! Ihr Helden: tödtet den Sünder mit seiner Qual, von selbst dann leuchtet euch wohl der Gral!..",
+   "english": "Up! You heroes: kill the sinner together with his torment; then of its own accord the Grail will surely shine for you!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "Ihr Helden",
+     "you heroes"
+    ],
+    [
+     "tödtet",
+     "kill (old spelling of tötet)"
+    ],
+    [
+     "den Sünder",
+     "the sinner"
+    ],
+    [
+     "mit seiner Qual",
+     "with his torment, agony"
+    ],
+    [
+     "von selbst",
+     "by itself, of its own accord"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "leuchtet euch",
+     "shines for you"
+    ],
+    [
+     "wohl",
+     "surely, no doubt"
+    ],
+    [
+     "der Gral",
+     "the Grail"
+    ]
+   ],
+   "notes": [
+    "auf-order",
+    "von-selbst"
+   ],
+   "older": {
+    "corder": "Ye heroes, up! Kill both the sinner and all his pain; The Grail's delight will ye then regain!",
+    "forman": "You heroes, up! Slaughter the sinner here in his woe: of itself the Grail to you then will glow!",
+    "glyn": "slay ye the sinner with all his bale, … and clear will shine for you then the Grail!"
+   }
+  },
+  {
+   "passage": "only one weapon",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nur eine Waffe taugt: die Wunde schliesst der Speer nur, der sie schlug.",
+   "english": "Only one weapon serves: only the spear that struck the wound closes it.",
+   "words": [
+    [
+     "Nur eine Waffe",
+     "only one weapon"
+    ],
+    [
+     "taugt",
+     "is fit, serves, is of use"
+    ],
+    [
+     "die Wunde",
+     "the wound (the object)"
+    ],
+    [
+     "schliesst",
+     "closes"
+    ],
+    [
+     "der Speer nur",
+     "only the spear (the subject)"
+    ],
+    [
+     "der sie schlug",
+     "that struck it"
+    ]
+   ],
+   "notes": [
+    "taugt",
+    "speer-wunde"
+   ],
+   "older": {
+    "corder": "One weapon only serves: The one that struck Can staunch thy wounded side.",
+    "forman": "One only weapon fits: the spear alone, that made it, shuts the wound.",
+    "glyn": "One only weapon serves: the Spear that smote must heal thee of thy wound."
+   }
+  },
+  {
+   "passage": "be whole",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Sei heil, entsündigt und gesühnt! Denn ich verwalte nun dein Amt.",
+   "english": "Be whole, cleansed of sin and atoned for! For I now hold your office.",
+   "words": [
+    [
+     "Sei",
+     "be"
+    ],
+    [
+     "heil",
+     "whole, healed; also saved"
+    ],
+    [
+     "entsündigt",
+     "cleansed of sin"
+    ],
+    [
+     "gesühnt",
+     "atoned for"
+    ],
+    [
+     "Denn",
+     "for, because"
+    ],
+    [
+     "ich verwalte",
+     "I administer, have charge of"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "dein Amt",
+     "your office"
+    ]
+   ],
+   "notes": [
+    "heil",
+    "suehne",
+    "verwalte"
+   ],
+   "older": {
+    "corder": "Be whole, unsullied and absolved! For I now govern in thy place.",
+    "forman": "Be whole, forgiven and unstained! For now thy charge from thee I take."
+   }
+  },
+  {
+   "passage": "blessed be your suffering",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Gesegnet sei dein Leiden, das Mitleid's höchste Kraft, und reinsten Wissens Macht dem zagen Thoren gab!",
+   "english": "Blessed be your suffering, which gave compassion's highest strength, and the might of purest knowledge, to the timid fool!",
+   "words": [
+    [
+     "Gesegnet sei",
+     "blessed be"
+    ],
+    [
+     "dein Leiden",
+     "your suffering"
+    ],
+    [
+     "das",
+     "which"
+    ],
+    [
+     "Mitleid's höchste Kraft",
+     "compassion's highest strength"
+    ],
+    [
+     "und reinsten Wissens Macht",
+     "and purest knowledge's might"
+    ],
+    [
+     "dem zagen Thoren",
+     "to the timid, faltering fool (himself)"
+    ],
+    [
+     "gab",
+     "gave"
+    ]
+   ],
+   "notes": [
+    "mitleid",
+    "thor"
+   ],
+   "older": {
+    "corder": "Oh, blessed be thy sorrows, For Pity's potent might And Knowledge' purest power They taught a timid Fool.",
+    "forman": "Thy suffering be hallowed, by which the highest strength of fellow-pain and sheerest wisdom's might were taught the backward fool."
+   }
+  },
+  {
+   "passage": "the spear comes home",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Den heil'gen Speer, ich bring' ihn euch zurück!",
+   "english": "The holy spear, I bring it back to you!",
+   "words": [
+    [
+     "Den heil'gen Speer",
+     "the holy spear (the object, put first)"
+    ],
+    [
+     "ich bring' ihn",
+     "I bring it"
+    ],
+    [
+     "euch",
+     "to you all"
+    ],
+    [
+     "zurück",
+     "back"
+    ]
+   ],
+   "notes": [],
+   "older": {
+    "corder": "The holy Spear Once more behold in this.",
+    "forman": "The holy spear I bring you home again.",
+    "glyn": "bring I back to you!"
+   }
+  },
+  {
+   "passage": "the highest joy of a wonder",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Oh! Welchen Wunder's höchstes Glück!",
+   "english": "Oh! What a wonder's highest joy!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Welchen Wunder's",
+     "of what a wonder"
+    ],
+    [
+     "höchstes Glück",
+     "highest happiness, joy"
+    ]
+   ],
+   "notes": [
+    "wunder",
+    "apostrophe"
+   ],
+   "older": {
+    "corder": "Oh mighty miracle of bliss!",
+    "forman": "Oh! Blessed wonder, great and plain!"
+   }
+  },
+  {
+   "passage": "blood on the spear",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Der deine Wunde durfte schliessen, ihm seh' ich heil'ges Blut entfliessen in Sehnsucht nach dem verwandten Quelle, der dort fliesst in des Grales Welle.",
+   "english": "From the spear that was allowed to close your wound I see holy blood flow, in longing for the kindred spring that flows there in the Grail's wave.",
+   "words": [
+    [
+     "Der",
+     "the one which (the spear)"
+    ],
+    [
+     "deine Wunde",
+     "your wound"
+    ],
+    [
+     "durfte schliessen",
+     "was allowed to close"
+    ],
+    [
+     "ihm",
+     "from it (the spear)"
+    ],
+    [
+     "seh' ich",
+     "I see"
+    ],
+    [
+     "heil'ges Blut",
+     "holy blood"
+    ],
+    [
+     "entfliessen",
+     "flow out, flow from"
+    ],
+    [
+     "in Sehnsucht nach",
+     "in longing for"
+    ],
+    [
+     "dem verwandten Quelle",
+     "the kindred, related spring"
+    ],
+    [
+     "der dort fliesst",
+     "which flows there"
+    ],
+    [
+     "in des Grales Welle",
+     "in the Grail's wave, its surging blood"
+    ]
+   ],
+   "notes": [
+    "der-die",
+    "quelle",
+    "welle",
+    "durfte"
+   ],
+   "older": {
+    "corder": "This that through me thy wound restoreth. With holy blood behold it poureth, Which yearns to join the fountain glowing, Whose pure tide in the Grail is flowing!",
+    "forman": "The point, that on thy wound had power, … unearthly blood behold it shower, which yearns its kindred stream to follow into the Grail's all-holy hollow!",
+    "glyn": "This same that wounding also healed, hereon is Holy Blood …"
+   }
+  },
+  {
+   "passage": "open the shrine",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nicht soll der mehr verschlossen sein: Enthüllet den Gral, öffnet den Schrein!",
+   "english": "No longer shall it be shut away: uncover the Grail, open the shrine!",
+   "words": [
+    [
+     "Nicht … mehr",
+     "no longer"
+    ],
+    [
+     "soll",
+     "shall, is to"
+    ],
+    [
+     "der",
+     "that one, it (the Grail)"
+    ],
+    [
+     "verschlossen sein",
+     "be locked, shut away"
+    ],
+    [
+     "Enthüllet",
+     "uncover (to several people)"
+    ],
+    [
+     "den Gral",
+     "the Grail"
+    ],
+    [
+     "öffnet",
+     "open"
+    ],
+    [
+     "den Schrein",
+     "the shrine"
+    ]
+   ],
+   "notes": [
+    "enthuellet",
+    "der-gral"
+   ],
+   "older": {
+    "corder": "Hid be no more that shape divine: Uncover the Grail! Open the shrine!",
+    "forman": "No more shall it forbear to shine: unwrap the Grail! Open the shrine!",
+    "glyn": "This let the veil no more confine: Reveal ye the Grail, open the shrine!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "t1",
+    "t1b"
+   ],
+   "singers": "Knights, first choir, tenors",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "b1",
+    "b1b"
+   ],
+   "singers": "Knights, first choir, basses",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "a1"
+   ],
+   "singers": "Voices from the middle height, first altos",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "a2"
+   ],
+   "singers": "Voices from the middle height, second altos",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "s1"
+   ],
+   "singers": "Voices from the full height, first sopranos",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, the wonder",
+   "lines": [
+    "s2"
+   ],
+   "singers": "Voices from the full height, second sopranos",
+   "german": "Höchsten Heiles Wunder!",
+   "english": "Wonder of the highest salvation!",
+   "words": [
+    [
+     "Höchsten Heiles",
+     "of highest salvation, healing"
+    ],
+    [
+     "Wunder",
+     "wonder, miracle"
+    ]
+   ],
+   "notes": [
+    "heiles",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Wondrous work of mercy:",
+    "glyn": "Highest holy wonder!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "t2"
+   ],
+   "singers": "Knights, second choir, tenors",
+   "german": "Erlösung dem Erlöser dem Erlöser, dem Erlöser!",
+   "english": "Redemption to the Redeemer, to the Redeemer, to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "b2",
+    "b2b"
+   ],
+   "singers": "Knights, second choir, basses; divided at times",
+   "german": "Erlösung dem Erlöser! dem Erlöser, dem Erlöser!",
+   "english": "Redemption to the Redeemer! To the Redeemer, to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "t1",
+    "t1b"
+   ],
+   "singers": "Knights, first choir, tenors; divided at times",
+   "german": "Erlösung dem Erlöser, dem Erlöser!",
+   "english": "Redemption to the Redeemer, to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "b1"
+   ],
+   "singers": "Knights, first choir, basses, upper part",
+   "german": "dem Erlöser! dem Erlöser!",
+   "english": "to the Redeemer! To the Redeemer!",
+   "words": [
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "b1b"
+   ],
+   "singers": "Knights, first choir, basses, lower part",
+   "german": "dem Erlöser, dem Erlöser!",
+   "english": "to the Redeemer, to the Redeemer!",
+   "words": [
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "a2"
+   ],
+   "singers": "Voices from the middle height, second altos",
+   "german": "Erlösung dem Erlöser! dem Erlöser!",
+   "english": "Redemption to the Redeemer! To the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "s1"
+   ],
+   "singers": "Voices from the full height, first sopranos",
+   "german": "Erlösung dem Erlöser! Erlösung dem Erlöser!",
+   "english": "Redemption to the Redeemer! Redemption to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "s2"
+   ],
+   "singers": "Voices from the full height, second sopranos",
+   "german": "Erlösung dem Erlöser!",
+   "english": "Redemption to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  },
+  {
+   "passage": "closing chorus, redemption",
+   "lines": [
+    "a1"
+   ],
+   "singers": "Voices from the middle height, first altos",
+   "german": "Erlösung dem Erlöser, dem Erlöser!",
+   "english": "Redemption to the Redeemer, to the Redeemer!",
+   "words": [
+    [
+     "Erlösung",
+     "redemption, release"
+    ],
+    [
+     "dem Erlöser",
+     "to the Redeemer, for the Redeemer"
+    ]
+   ],
+   "notes": [
+    "erloesung",
+    "chorus-overlap"
+   ],
+   "older": {
+    "corder": "Salvation to the Saviour!",
+    "glyn": "Redeemed our Redeemer!"
+   }
+  }
+ ],
+ "notes": {
+  "starts-before": {
+   "flag": "starts in the stretch before",
+   "text": "The sentence starts on page 250: \"Taucht eure Schwerte\" (plunge your swords). Join the two halves and translate them as one."
+  },
+  "hinein": {
+   "flag": "score and poem differ",
+   "text": "The 1877 poem has \"tief, tief hinein, bis an's Heft\" (deep, deep in, up to the hilt). The score leaves out \"hinein\" (in)."
+  },
+  "auf-order": {
+   "flag": "score and poem differ",
+   "text": "The poem has \"Ihr Helden, auf!\", the score \"Auf! Ihr Helden\". The meaning is the same."
+  },
+  "von-selbst": {
+   "flag": "loaded word",
+   "text": "wohl can mean \"surely\" or \"no doubt\", and also \"well\". The sentence is bitter: with the sinner gone, the Grail will shine for them without any service. The score ends it with an exclamation mark and two dots."
+  },
+  "taugt": {
+   "flag": "older versions differ",
+   "text": "taugen is to be of use, to be fit for the job. Amfortas has just called for all the swords; Parsifal answers that only one weapon is any use."
+  },
+  "speer-wunde": {
+   "flag": "hard word order",
+   "text": "In plain order: nur der Speer, der sie schlug, schliesst die Wunde. The wound is the object. Corder's \"wounded side\" is added."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "heil is whole or healed, and it also carries das Heil, salvation. Parsifal heals the body and frees from guilt in one word. The chorus takes up the same word: \"Höchsten Heiles Wunder\"."
+  },
+  "suehne": {
+   "flag": "loaded word",
+   "text": "gesühnt is \"atoned for\". Amfortas had asked for death as the \"mildeste Sühne\", the mildest atonement; here he gets the atonement without dying. Forman's \"unstained\" and Corder's \"absolved\" lose this link."
+  },
+  "verwalte": {
+   "flag": "loaded word",
+   "text": "verwalten is to administer or have charge of an office in someone's place. It echoes the knights' \"Walte des Amtes!\". Corder's \"govern\" is too much like a ruler."
+  },
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid is compassion, literally \"suffering with\". The line sets it beside Leiden, suffering, and beside Wissen, knowledge: together they answer the old prophecy \"durch Mitleid wissend, der reine Thor\". \"Pity\" is weaker today than it was. The poem has \"reinstes Wissens\", the score \"reinsten Wissens\"."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Parsifal speaks of himself: Thor is a fool, someone who does not know. zag is timid or faltering. Forman's \"backward\" is freer."
+  },
+  "apostrophe": {
+   "flag": "as printed",
+   "text": "The apostrophe in \"Wunder's\" and \"Mitleid's\" is as printed. It is not used in German today."
+  },
+  "wunder": {
+   "flag": "loaded word",
+   "text": "Wunder is a wonder and also a miracle. The chorus sings the same word a little later."
+  },
+  "der-die": {
+   "flag": "score and poem differ",
+   "text": "The score has \"Der deine Wunde … ihm\" (masculine, the spear, der Speer). The 1877 poem has \"Die deine Wunde … ihr\" (feminine, the weapon, die Waffe). Both mean the spear."
+  },
+  "quelle": {
+   "flag": "hard word",
+   "text": "\"dem verwandten Quelle\" uses an old masculine form, der Quell; today it is die Quelle, the spring. verwandt is kindred: the blood on the spear and the blood in the Grail are the same blood. The poem has \"dem verwandten Quelle\" without \"nach\"."
+  },
+  "welle": {
+   "flag": "picture",
+   "text": "Welle is a wave. The Grail holds the blood as a moving, surging water. Forman's \"all-holy hollow\" is made for the rhyme."
+  },
+  "durfte": {
+   "flag": "loaded word",
+   "text": "durfte is \"was allowed to\": the healing is a favour given to the spear, and not only something it can do. Forman's \"had power\" loses this."
+  },
+  "der-gral": {
+   "flag": "who is meant",
+   "text": "der is \"that one\" and points ahead to the Grail. Corder and Glyn write \"shape divine\" and \"veil\"."
+  },
+  "enthuellet": {
+   "flag": "repeated word",
+   "text": "The knights had shouted \"Enthüllet den Gral\" at Amfortas. Parsifal now gives the same order calmly. The poem has \"enthüllt\" without the e."
+  },
+  "heiles": {
+   "flag": "loaded word",
+   "text": "Heil is salvation and also healing, wholeness. \"Höchsten Heiles Wunder\" is a cry without a verb: wonder of the highest salvation. Corder's \"work of mercy\" is freer. The poem ends it with a colon, the score with an exclamation mark."
+  },
+  "erloesung": {
+   "flag": "disputed line",
+   "text": "\"Erlösung dem Erlöser\" has no verb, and people have argued about it since 1882: redemption is given to the Redeemer, or wished for him. It may mean Christ, whose Grail is freed from guilty hands, or Parsifal, the redeemer who is himself redeemed. We leave it as open as the German. Glyn's \"Redeemed our Redeemer\" settles it as something that has happened."
+  },
+  "chorus-overlap": {
+   "flag": "how the voices are split",
+   "text": "The chorus is shared out among voices at three heights: the knights in the hall, voices from the middle height, and voices from the full height of the dome. They sing over one another. Each group's words are given in the order it sings them. The poem has the two lines only once."
+  }
+ },
+ "stage": [
+  {
+   "bar": 8,
+   "beat": 0,
+   "german": "(Alles ist scheu vor Amfortas gewichen, welcher, in furchtbarer Ekstase, einsam steht.)",
+   "english": "(All have shrunk back from Amfortas, who stands alone in a terrible ecstasy.)",
+   "note": "The 1877 poem also has Titurel, alive again for this moment, raise himself in his coffin in blessing. The score does not print this."
+  },
+  {
+   "bar": 11,
+   "beat": 0,
+   "german": "(Parsifal ist, von Gurnemanz und Kundry begleitet, unvermerkt unter den Rittern erschienen, tritt jetzt hervor, und streckt den Speer aus, mit dessen Spitze er Amfortas' Seite berührt.)",
+   "english": "(Parsifal, accompanied by Gurnemanz and Kundry, has appeared unnoticed among the knights; he now steps forward and stretches out the spear, with whose point he touches Amfortas's side.)"
+  },
+  {
+   "bar": 16,
+   "beat": 1,
+   "german": "(Amfortas' Miene leuchtet in heiliger Entzückung auf; er scheint vor grosser Ergriffenheit zu schwanken: Gurnemanz stützt ihn.)",
+   "english": "(Amfortas's face lights up in holy rapture; he seems to sway, so deeply is he moved: Gurnemanz supports him.)"
+  },
+  {
+   "bar": 38,
+   "beat": 0,
+   "german": "(Parsifal schreitet nach der Mitte, den Speer hoch vor sich erhebend.)",
+   "english": "(Parsifal walks to the middle, raising the spear high before him.)"
+  },
+  {
+   "bar": 45,
+   "beat": 2,
+   "german": "(Alles blickt in höchster Entzückung auf den emporgehaltenen Speer, zu dessen Spitze aufschauend Parsifal in Begeistrung fortfährt.)",
+   "english": "(All look in the highest rapture at the spear held aloft; looking up to its point, Parsifal goes on, inspired.)"
+  },
+  {
+   "bar": 69,
+   "beat": 2,
+   "german": "(Parsifal besteigt die Stufen des Weihtisches, entnimmt dem von den Knaben geöffneten Schreine den „Gral“, und versenkt sich, unter stummem Gebete knieend in seinen Anblick.)",
+   "english": "(Parsifal climbs the steps of the altar table, takes the \"Grail\" out of the shrine, which the boys have opened, and, kneeling in silent prayer, loses himself in the sight of it.)"
+  },
+  {
+   "bar": 78,
+   "beat": 3,
+   "german": "(Allmähliche sanfte Erleuchtung des „Grales“.)",
+   "english": "(Gradual, gentle lighting up of the \"Grail\".)"
+  },
+  {
+   "bar": 81,
+   "beat": 2,
+   "german": "(Zunehmende Dämmerung in der Tiefe bei wachsendem Lichtscheine aus der Höhe.)",
+   "english": "(Growing dusk below, with growing light from above.)"
+  },
+  {
+   "bar": 101,
+   "beat": 2,
+   "german": "(Lichtstrahl: hellstes Erglühen des Grales. Aus der Kuppel schwebt eine weisse Taube herab und verweilt über Parsifal's Haupte. Kundry sinkt mit dem Blicke zu ihm auf, langsam vor Parsifal entseelt zu Boden. Amfortas und Gurnemanz huldigen kniend Parsifal, welcher den Gral segnend über die anbetende Ritterschaft schwingt.)",
+   "english": "(A ray of light: the Grail glows at its brightest. A white dove floats down from the dome and stays above Parsifal's head. Kundry, looking up at him, sinks slowly, lifeless, to the ground before Parsifal. Amfortas and Gurnemanz, kneeling, pay homage to Parsifal, who swings the Grail in blessing over the worshipping knights.)"
+  },
+  {
+   "bar": 108,
+   "beat": 0,
+   "german": "(Der Bühnenvorhang wird langsam geschlossen.)",
+   "english": "(The stage curtain is slowly closed.)"
+  }
+ ]
+}
