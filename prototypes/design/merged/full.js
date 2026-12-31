@@ -194,10 +194,11 @@ const about=()=>ABOUTS.length?`<section class="fabout" aria-label="What happens 
 const meaning=()=>word===null?'Tap a word to see what it means.':(([a,b])=>`<i lang="de">${a}</i>: ${b}`)(SCORE.text[word/100|0].words[word%100])
 function sayWord(w){word=word===w?null:w;ver++;const m=$('fmean');if(m)m.innerHTML=meaning();document.querySelectorAll('[data-do^="fword:"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='fword:'+word));told=word===null?'':meaning();stage.need();cap()}
 let told='',front=[],lastBar=-1,lastWin=''
+const lift=l=>{front=front.includes(l.id)?front.filter(x=>x!==l.id):[...front,l.id];balance();told=front.length?front.map(id=>byId[id].name).join(' and ')+' in front, everyone else softer. Tap the name to put '+(front.length>1?'one':'it')+' back.':'';stage.need();cap();cfg.scene?.need()}
 const stage=Stage({...cfg.stage,first,B,LN,T,colour:col,clefAt,keyOf,tempo:SCORE.tempo,places:PLACES,state:{
  shown:lines,look:()=>look,pos:()=>pos,on:()=>on&&!loading,bar:barAt,
  pause(){if(on)stop()},done:bits,nudge:s=>seek(B[Math.max(0,Math.min(B.length-1,barAt(pos)+s))][4]),
- front:()=>front,lift(l){front=front.includes(l.id)?front.filter(x=>x!==l.id):[...front,l.id];balance();told=front.length?front.map(id=>byId[id].name).join(' and ')+' in front, everyone else softer. Tap the name to put '+(front.length>1?'one':'it')+' back.':'';stage.need();cap()},
+ front:()=>front,lift,
  pulled:gripAt,bending:()=>bending,pick:()=>pick,ver:()=>ver,wordOn:()=>word,word:w=>sayWord(w),bend:bendNote,key:bendKey,
  solo(l){const s=secOf(l.id);act('fsec',s.id)},
  touch(t,notes){if(on&&notes===undefined)return;if(on)stop();pos=t;if(notes){if(!rec)wake();notes.forEach(([l,n])=>pluck(l.id,n[3],n));const [l,n]=notes[0];told=`${l.name}: ${NAMES(barAt(n.at))[n[3]%12]}, bar ${n[0]+first-1}`}sweepF();bits()}}})
@@ -219,7 +220,7 @@ function wordsHere(a,b){
  return w.slice(0,innerWidth<=760?2:4).map(t=>`<i lang="de">${t.replace(/\.$/,'')}</i> ${SAYS[t]||SAYS[t.replace(/\.$/,'')]||''}`).join('; ')
 }
 function sweepF(){
- stage.need();const m=document.querySelector('.fmap.strip');if(m){m.querySelector('i').style.left=pos/T*100+'%'}
+ stage.need();cfg.scene?.need();const m=document.querySelector('.fmap.strip');if(m){m.querySelector('i').style.left=pos/T*100+'%'}
  for(const s of SEC){let loud=0;for(const id of s.lines){const n=byId[id].s.findLast(n=>n.at<=pos+1e-3);if(n&&n.at+n[8]>pos+1e-3)loud=Math.max(loud,.35+n[9]*.75)}const b=document.querySelector(`[data-do="fsec:${s.id}"]`);if(b)b.style.setProperty('--on',Math.min(1,loud))}
  if(ABOUTS.length&&aboutAt(barAt(pos)+first)!==told2){const e=$('fabout');if(e)e.innerHTML=aboutHtml()}
  const b=barAt(pos);if(auto&&here()&&segAt(b+1)!==seg)setTimeout(()=>part(segAt(barAt(pos)+1)))
@@ -237,11 +238,11 @@ function part(i,quiet){
  if(!quiet&&here()){const y=scrollY,f=document.activeElement?.dataset?.do,c=document.activeElement?.id;render();scrollTo(0,y);(c?$(c):f&&document.querySelector(`[data-do="${f}"]`))?.focus({preventScroll:true});if(rec?.playing)rec.setLines(hear())}
 }
 function sceneHead(){
- return cfg.parts?`<div class="fsong"><h1>${cfg.head[0]}</h1><p>${cfg.head[1]}</p>${cfg.scene?cfg.scene.html():''}<div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||cfg.parts.findLastIndex((q,k)=>k<=seg&&q.tab)===i)}">${p.tab}</button>`:'').join('')}</div></div>`:''
+ return cfg.parts?`<div class="fsong"><h1>${cfg.head[0]}</h1><p>${cfg.head[1]}</p>${cfg.scene?cfg.scene.html():''}${cfg.parts.length<2?'':`<div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||cfg.parts.findLastIndex((q,k)=>k<=seg&&q.tab)===i)}">${p.tab}</button>`:'').join('')}</div>`}</div>`:''
 }
 function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
 function bits(){
- const t=$('fplay');if(t){t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')}
+ document.querySelectorAll('.full [data-do="fplay"]').forEach(t=>{t.innerHTML=icon(on?'pause':'play');t.setAttribute('aria-label',on?'Pause':'Play')})
  const p=$('fbar');if(p)p.textContent=loading||'Bar '+(barAt(pos)+first);lastBar=barAt(pos)
 }
 function parts(){const s=SEC.find(s=>sel.has(s.id));return sel.size===1&&s.lines.length>1?tabs(['All',...s.lines.map((_,i)=>s.id==='tb'&&i===2?'Bass':String(i+1))],one,'fone','Which player'):''}
@@ -261,7 +262,7 @@ function html(){
 }
 let boxes=0
 function after(){
- if(here()){lastWin='';const tb=document.querySelector('.fsong .tabs [aria-pressed=true]');if(tb)tb.parentElement.scrollLeft=tb.offsetLeft-tb.parentElement.offsetLeft-60;stage.load();stage.attach($('fcv'));grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(!here())return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
+ if(here()){lastWin='';const tb=document.querySelector('.fsong .tabs [aria-pressed=true]');if(tb)tb.parentElement.scrollLeft=tb.offsetLeft-tb.parentElement.offsetLeft-60;stage.load();stage.attach($('fcv'));cfg.scene?.attach({lines:LN,pos:()=>pos,front:()=>front,words:SCORE.text[0].words,lift:id=>lift(byId[id])});grip();bits();sweepF();cancelAnimationFrame(boxes);const f=()=>{if(!here())return;windowBox();boxes=requestAnimationFrame(f)};f()}wire()
 }
 function open(bar=1,s){halt();if(s){sel=new Set([s]);one=0}told='';if(FULL!==self){FULL.stop();FULL=self}if(cfg.parts){auto=false;part(segAt(bar),true)}view='full';pos=B[bar-1][4];render();scrollTo(0,0);$('app').focus({preventScroll:true});stage.arrange();stage.whole();clearTimeout(open.t);open.t=setTimeout(()=>{if(here())stage.visit(pos,2200)},650)}
 function act(cmd,arg){
@@ -273,6 +274,7 @@ function act(cmd,arg){
  switch(cmd){
   case 'full':PRELUDE.open(i||1);break
   case 'fsit':PRELUDE.open(1,arg);break
+  case 'garden':gardenScore().open(i||1);break
   case 'vox':sungScore().open(i);break
   case 'fpart':{const b=cfg.parts[i].to||cfg.parts[i].from;if(on)stop();pos=B[b-1][4];auto=false;part(i);bits();stage.visit(pos,1200);break}
   case 'fauto':part(segAt(barAt(pos)+1));stage.visit(pos,700);break
@@ -314,3 +316,12 @@ let SUNG=null;const sungScore=()=>SUNG??=makeScore({score:GRAIL,
  stage:{engraving:'engraving-grail.json',left:1594,wide:140875,wash:GLOW},wash:GLOW,all:'Voices and piano',places:[[1,'Altos, tenors'],[20,'Boys'],[30,'Light'],[36,'Titurel'],[54,'Bread and wine']],
  kind:{alto:'women',ten1:'men',boyS:'boys',boyA:'boys',tit:'solo',boyU:'boys'},sound:{alto:['choir',-.3,2.4],ten1:['choir',.3,2.4],boyS:['choir',-.3,2.4],boyA:['choir',.3,2.4],tit:['choir',0,2.4],boyU:['choir',0,2.4],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
  credit:'The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the 1882 piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})
+
+/** The Flower Maidens' waltz, Act II, 24 bars, under a drawn garden that moves with it (garden.js). */
+let WALTZ=null;const gardenScore=()=>WALTZ??=makeScore({score:GARDEN,alone:true,scene:Garden,
+ sections:[['f1','Flower 1','s','f1'],['f2','Flower 2','b','f2'],['f3','Flower 3','w','f3'],['c1','Chorus, high','v','c1'],['c2','Chorus, middle','v','c2'],['c3','Chorus, low','v','c3'],['piano','Piano','t','pianoR pianoL']],rows:[[0,3],[3,6],[6,7]],
+ head:['Klingsor’s garden','Act II. The Flower Maidens try to charm Parsifal with a waltz. Each one opens while she sings. Tap one to bring her voice forward.'],
+ parts:[{from:1,show:['f1','f2','f3','c1','piano'],title:'Flower Maidens and piano',text:0}],
+ stage:{engraving:'engraving-garden.json',left:1041,wide:13818,wash:[[0,'#fae3c0'],[.5,'#f6cdb4'],[1,'#efb9b0']]},wash:[[0,'#fae3c0'],[.5,'#f6cdb4'],[1,'#efb9b0']],all:'All the voices and piano',
+ kind:{f1:'women',f2:'women',f3:'women',c1:'women',c2:'women',c3:'women'},sound:{f1:['choir',-.45,2.6],f2:['choir',.45,2.6],f3:['choir',0,2.6],c1:['choir',-.25,1.5],c2:['choir',.25,1.5],c3:['choir',0,1.5],pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2]},
+ credit:'These are 24 bars of the waltz, entered by hand from the 1882 vocal score. The speed is our choice: the score says only “Leicht bewegt”, lightly moving. The end of the garden is drawn without its music, which is not in the app yet. The singers are a computer stand-in that sings vowels, not words. The orchestra is played here from the piano arrangement by Joseph Rubinstein. Piano: Salamander Grand by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Notes engraved with Verovio.'})

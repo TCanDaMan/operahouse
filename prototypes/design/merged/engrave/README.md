@@ -18,3 +18,7 @@ Source: `parsifal-grail-voices.json` and the whole-scene MusicXML from the voice
 2. `node engrave.cjs OUT/score.musicxml DIR`, then `python3 pack.py DIR OUT/score.js > ../engraving-grail.json`; it must report 0 unmatched notes
 
 The viewer draws the sung words itself, from the note data. `choir.js` is a synthetic stand-in that sings vowels only.
+
+## Klingsor's garden (24 bars of the waltz)
+1. `python3 build_garden.py DIR` writes garden-data.js, DIR/score.musicxml and DIR/score.js (the notes are typed in build_garden.py, from the 1882 vocal score, pp. 137 to 138)
+2. `node engrave.cjs DIR/score.musicxml DIR`, then `python3 pack.py DIR DIR/score.js > ../engraving-garden.json`; it must report 0 unmatched notes
