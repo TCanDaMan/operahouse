@@ -32,10 +32,11 @@ U1 5 | 0+4:Bb3,Eb4,Gb4
 S1 5 | 0+0.5:Bb1,Bb2 0.5+0.5:Ab1,Ab2 1+0.75:Gb1,Gb2 1.75+0.25:Ab1,Ab2 2+0.5:Bb1,Bb2 2.5+0.5:Ab1,Ab2 3+0.75:Gb1,Gb2 3.75+0.25:Ab1,Ab2
 S 240 2 6 10
 # bar 6 beat 4: the note is printed without a flat, so B natural, although the wind notes in the next bars are B flat
-U1 6 | 0+2:^Gb4 2+2:F4
+U1 6 | 0+2:Gb4 2+2:F4
 D1 6 | 0+4:Ab3,D4
 I1 6 | 2+1:r 3+1:B3
 S1 6 | 0+0.5:Bb1,Bb2 0.5+0.5:Ab1,Ab2 1+0.75:Gb1,Gb2 1.75+0.25:Ab1,Ab2 2+0.5:Bb1,Bb2 2.5+0.5:Ab1,Ab2 3+0.75:Gb1,Gb2 3.75+0.25:F1,F2
+# ? bars 76-78: curves join repeated top notes that also carry dashes; entered as slurs, could be ties. Compare the full score.
 # ? bars 7-10 G1: the bell staff has no "8" below it; it starts at bar 11. Entered an octave down like the bars around them.
 U1 7 | 0+2:E3,G3,Bb3,Db4,E4 2+.5:~E3,G3,Bb3,Db4,E4 2.5+.5:r 3+1:Bb3,Bb4
 S1 7 | 0+0.5:Fb1,Fb2 0.5+0.5:Eb1,Eb2 1+0.75:Db1,Db2 1.75+0.25:Eb1,Eb2 2+0.5:Fb1,Fb2 2.5+0.5:Eb1,Eb2 3+0.75:Db1,Db2 3.75+0.25:Eb1,Eb2
@@ -235,17 +236,17 @@ S1 52 | 0+1:Eb3 1+1:Db3 2+1:Eb3 3+.5:F3 3.5+.5:Gb3
 T1 52 | 0+1:Cb2,Cb3 1+.75:Bb1,Bb2 1.75+.25:Bb1,Bb2 2+1:Ab1,Ab2 3+1:Gb1,Gb2
 V t2 53 | 0+2:Db3=gab: 2+2:r
 V b2 53 | 0+2:Db3=gab: 2+2:r
-U1 53 | 0+1:Cb4,Db4 1+1:Cb4,Eb4 2+1:^Cb4,Db4,F4 3+.5:F4 3.5+.5:F3,F4
+U1 53 | 0+1:Cb4,Db4 1+1:Cb4,Eb4 2+1:^Cb4,Db4,F4 3+.5:^F4 3.5+.5:F3,F4
 D1 53 | 0+3:Ab3 3+1:A3,Eb4
 S1 53 | 0+1:F2,Db3,F3 1+.75:Eb2,Eb3 1.75+.25:Eb2,Eb3 2+1:Db2,Db3 3+1:C2,C3
 V t2 54 | 0+1:r 1+1.5:Bb3=Ti- 2.5+.5:F3=tu- 3+1:F3=rel
 V b2 54 | 0+1:r 1+1.5:Bb3=Ti- 2.5+.5:F3=tu- 3+1:F3=rel
-U1 54 | 0+1:F3,Bb3,D4,F4 1+1:Gb3,Bb3,Db4,Gb4 2+1:F3,Bb3,D4,F4 3+1:r
+U1 54 | 0+1:F3,Bb3,D4,F4 1+1:Gb3,^Bb3,Db4,Gb4 2+1:F3,^Bb3,D4,F4 3+1:r
 S1 54 | 0+.5:Bb1,Bb2 .5+.5:Ab1,Ab2 1+.75:Gb1,Gb2 1.75+.25:Ab1,Ab2 2+1:Bb1,Bb2 3+1:r
 S 242 3 55 59
 V t2 55 | 0+1:r 1+1.5:F3=füh- 2.5+.5:F3=ren 3+1:F3=wir
 V b2 55 | 0+1:r 1+1.5:F3=füh- 2.5+.5:F3=ren 3+1:F3=wir
-U1 55 | 0+1:A3,C4 1+1:Ab3,Db4 2+1:F3,A3,C4,F4 3+1:r
+U1 55 | 0+1:A3,C4 1+1:Ab3,Db4 2+1:^F3,A3,C4,^F4 3+1:r
 D1 55 | 0+2:F3,F4
 S1 55 | 0+.5:F2 .5+.5:Eb2 1+.75:Db2 1.75+.25:Eb2 2+1:F2 3+1:r
 V t2 56 | 0+2:F3=her. 2+2:r
@@ -378,7 +379,7 @@ S1 80 | 0+.5:G1,G2 .5+.5:Ab1,Ab2 1+.75:A1,A2 1.75+.25:Bb1,Bb2 2+.5:G1,G2 2.5+.5:
 S 244 2 81 85
 V t1 81 | 0+1.5:Bb3=will 1.5+.5:C4=des 2+.5:Eb4=Am- 2.5+1:Db4=tes 3.5+.5:C4=er
 V b1 81 | 0+1.5:Bb3=will 1.5+.5:C4=des 2+.5:Eb4=Am- 2.5+1:Db4=tes 3.5+.5:C4=er
-U1 81 | 0+1.5:~Bb4 1.5+.5:C5 2+.5:Eb5 2.5+1:Db5 3.5+.5:C5
+U1 81 | 0+1.5:Bb4 1.5+.5:C5 2+.5:Eb5 2.5+1:Db5 3.5+.5:C5
 D1 81 | 0+2:D4,Eb4 2+1:F4 3+1:Gb4
 I1 81 | 2+2:Bb4
 S1 81 | 0+.5:Gb1,Gb2 .5+.5:Ab1,Ab2 1+.75:A1,A2 1.75+.25:Bb1,Bb2 2+.5:F1,F2 2.5+.5:G1,G2 3+.75:A1,A2 3.75+.25:Bb1,Bb2
@@ -469,7 +470,7 @@ G1 93 | 0+1:E1 1+1:C2 2+1:G1 3+1:A1
 V amf 94 | 0+3:r 3+.5:Bb3=Ja 3.5+.5:r
 U1 94 | 0+1:~B3,D#4 1+3:Bb3,D4
 S1 94 | 0+1:~F#3 1+3:G3
-T1 94 | 0+1:~E3 1+3:~E3
+T1 94 | 0+1:~E3 1+3:E3
 G1 94 | 0+1:E1 1+1:r 2+1:E1 3+1:r
 V amf 95 | 0+1:r 1+1:Bb3=We- 2+.5:Bb3=~ 2.5+.5:E3=he! 3+1:r
 U1 95 | 0+3:~Bb3,D4 3+1:G3,Bb3
@@ -961,6 +962,7 @@ M 4 0 S1 slur 4 1.75
 M 4 0 L dim.
 M 4 2 D1 slur 4 3
 M 4 2 S1 slur 4 3.75
+M 4 0 U1 slur 4 2
 M 5 0 U1 slur 6 2
 M 5 0 S1 slur 5 1.75
 M 5 2 S1 slur 5 3.75
@@ -1160,6 +1162,7 @@ M 39 2 L >
 W 39 2 (Tromp.)
 M 39 3.75 U !
 M 39 3.75 L !
+M 39 2 U1 slur 40 0
 M 40 0 S1 slur 40 1.75
 M 40 0 U1 slur 40 3.5
 W 40 0 (Hr.Vl.)
@@ -1243,10 +1246,10 @@ M 53 3.5 U !
 M 54 0 U1 slur 54 2
 M 54 0 S1 slur 54 2
 M 54 0 U p
-M 55 0 U1 slur 55 2
 M 55 0 S1 slur 55 2
 M 55 0 U più p
 M 55 0 L più p
+M 55 0 U1 slur 55 1
 M 56 0 S1 slur 56 2
 M 56 0 U pp
 M 56 0 L pp
@@ -1282,6 +1285,7 @@ M 60 0 U poco cresc.
 M 60 2 U1 slur 60 3.5
 M 60 2 t1 slur 60 2.5
 M 60 2 b1 slur 60 2.5
+M 60 2 D1 slur 60 3
 M 61 3 U1 tenuto
 M 61 3.75 U1 wedge
 W 62 3 (Tr.)
@@ -1290,11 +1294,11 @@ M 63 0 U fp
 M 63 1 S1 slur 64 2
 M 63 1 S1 stacc-3
 M 63 1 L p
-M 64 0 D1 slur 64 3
 M 64 0 I1 slur 64 3.5
 M 64 0 S1 stacc-2
 M 64 0 U <
 M 64 3.75 U !
+M 64 0 D1 slur 64 3.5
 M 65 0 U1 slur 66 0
 M 65 0 S1 slur 65 3
 M 65 0 S1 stacc-3
@@ -1326,12 +1330,14 @@ M 67 2 L cresc.
 M 67 2.5 U !
 W 67 3 (Hlzbl.)
 M 67 3.75 L !
+M 67 3 D1 slur 67 3.75
 M 68 0 S1 slur 68 1.75
 M 68 0 U1 accent
 M 68 0 U f
 M 68 0 L f
 M 68 2 S1 slur 68 3.75
 M 68 3 U1 accent
+M 68 0 D1 slur 68 2
 M 69 0 D1 slur 70 0
 M 69 0 S1 slur 69 1.75
 M 69 2 S1 slur 69 3.75
@@ -1349,6 +1355,7 @@ M 71 1 L <
 M 71 2 S1 slur 71 3.75
 W 71 3 (Tromp.)
 M 71 3.75 L !
+M 71 3 D1 slur 71 3.75
 M 72 0 S1 slur 72 1.75
 M 72 0 U f
 M 72 0 L f
@@ -1371,6 +1378,7 @@ M 75 1.5 U cresc.
 M 75 2 S1 slur 75 3.75
 M 75 3 U1 slur 75 3.5
 W 75 3 (Vl.)
+M 75 3.5 U1 slur 76 0
 M 76 0 U1 tenuto
 M 76 0 S1 slur 76 1.75
 M 76 0 U sfp
@@ -1381,12 +1389,14 @@ M 76 2 L cresc.
 M 76 3 U1 slur 76 3.5
 M 76 3 U1 tenuto
 M 76 3.5 U1 tenuto
+M 76 3.5 U1 slur 77 0
 M 77 0 U1 tenuto
 M 77 0 S1 slur 77 1.75
 M 77 2 S1 slur 77 3.75
 M 77 3 U1 slur 77 3.5
 M 77 3 U1 tenuto
 M 77 3.5 U1 tenuto
+M 77 3.5 U1 slur 78 0
 M 78 0 U1 tenuto
 M 78 0 S1 slur 78 1.75
 M 78 2 S1 slur 78 3.75
@@ -1407,6 +1417,7 @@ M 80 0 U1 ^
 M 80 1 U dim.
 M 80 2 S1 slur 80 3.75
 M 80 3 U1 ^
+M 80 3 U1 slur 81 0
 M 81 0 U1 slur 81 3.5
 M 81 0 D1 slur 81 3
 M 81 0 S1 slur 81 1.75
@@ -1481,23 +1492,28 @@ M 96 0 U <
 M 96 0 L <
 M 96 3 U !
 M 96 3 L !
+M 96 3 S1 slur 97 0
 M 97 0 U >
 M 97 0 L >
 M 97 3 U !
 M 97 3 L !
+M 97 0 D1 slur 97 2
 M 98 0 U1 slur 99 3
 M 98 1.5 U più p
+M 98 0 S1 slur 99 0
 M 100 0 T1 slur 101 0
 W 100 0 Mässig. (Saiten.)
 M 100 0 L p
-M 100 0.5 U1 slur 101 1.75
 M 100 0.5 U p
+M 100 .5 U1 slur 101 2
+M 100 2 S1 slur 101 0
 M 101 0 T1 slur 101 3
 M 101 2 S1 slur 101 3
 M 101 2 U <
 M 101 2.5 U1 slur 102 3.75
 M 101 2.5 U p
 M 101 3.75 U !
+M 101 0 S1 slur 101 2
 M 102 0 S1 slur 102 3
 M 102 0 T1 slur 102 3
 M 102 0 U >
@@ -1530,7 +1546,6 @@ M 105 0.25 S1 ^
 M 105 0.5 U1 ^
 M 105 0.5 S1 ^
 M 105 0.75 S1 ^
-M 105 1 S1 slur 105 1.25
 M 105 1 S1 accent
 M 105 1.25 S1 tenuto
 M 105 1.5 U1 wedge-11/6
@@ -1542,6 +1557,8 @@ W 105 2 (Tr.)
 M 105 2 U ff sempre
 M 105 2 S1 ^
 M 105 3 D1 wedge-10/3
+M 105 1 S1 slur 105 11/6
+M 105 3.5 D1 slur 106 0
 M 106 0 U1 slur 107 0
 M 106 0 S1 slur 107 0
 M 106 0 T1 slur 107 0
@@ -1552,6 +1569,7 @@ M 106 0 U dim.
 M 107 0 D1 slur 107 3.75
 W 107 0 (Vl.)
 M 108 0 U più p
+M 108 0 U1 slur 109 2
 M 109 2 U1 slur 110 0
 M 109 3 U p
 M 110 0 U1 slur 112 0
@@ -1567,12 +1585,16 @@ M 110 3.75 U !
 M 110 3.75 L !
 M 111 0 U p
 M 111 0 L p
+M 111 0 S1 slur 111 2
 M 112 0 D1 slur 112 2
 M 112 0.5 U <
 M 112 1.75 U !
 M 112 2 U >
 M 112 3 U p
 M 112 3.5 U !
+M 112 0 S1 slur 112 2
+M 112 0 T1 slur 113 0
+M 112 2 D1 slur 113 0
 M 113 0 U1 slur 113 2
 M 113 0 S1 slur 113 3
 M 113 0.5 U <
@@ -1621,7 +1643,6 @@ M 121 0.5 U2 <
 M 121 2 U2 cresc.
 M 121 3.75 U2 !
 M 122 0 U1 slur 125 0
-M 122 0 I1 slur 122 2
 W 122 0 (1e Vl.)
 M 122 0 U2 poco f
 M 122 0 U poco f
@@ -1629,30 +1650,33 @@ M 122 1.5 U2 >
 M 122 1.5 U >
 M 122 3.5 U2 !
 M 122 3.75 U !
+M 122 0 U2 slur 123 0
+M 122 0 I1 slur 123 0
 M 123 0 T1 slur 125 2
 M 123 0 D1 slur 124 3.5
 M 123 0 amf slur 123 1.5
 M 123 0 U p
 M 124 0 amf slur 124 1.5
 M 124 0 U più p
-M 124 2 S1 slur 125 0
-M 125 0 U1 slur 125 3.5
 M 126 0 U p
-M 126 1.5 U1 slur 126 1.875
 W 126 2 (Hb.)
 M 126 2 U cresc.
-M 126 3.5 U1 slur 126 3.875
+M 126 1.5 U1 slur 126 2
+M 126 3.5 U1 slur 127 0
 M 127 0 D1 slur 127 3
 M 127 1.5 U1 slur 127 1.875
+M 127 2 D1 slur 127 3
 M 128 0 S1 slur 130 0
 M 128 0 D1 slur 129 0
 M 128 0 U1 ^
 M 128 0 S1 ^
 M 128 0 U f
+M 128 0 S1 slur 129 0
 M 129 0 U1 slur 130 0
 M 129 0 D1 slur 129 2
 W 129 0 (Tromp.) (Pos.)
 M 129 0 U dim.
+M 129 0 S1 slur 130 0
 M 130 0 U1 slur 131 0
 M 130 0 D1 slur 130 2
 M 130 0 U p
@@ -1662,14 +1686,16 @@ W 131 0 (Holzbl.)
 M 131 1/3 S1 slur 131 3.5
 M 132 0 S1 slur 133 2
 M 132 0 D1 slur 133 2
-M 134 0 U1 slur 136 3
 W 134 0 (Vl.)
 M 134 0 U pp
 M 134 2 L >
 M 134 3.75 L !
+M 134 0 U1 slur 137 5/3
 M 135 0 S1 slur 136 2
 M 135 0 D1 slur 136 2
+M 135 0 S1 slur 135 2
 M 136 0 T1 slur 136 3
+M 136 2 D1 slur 136 3.5
 M 137 0 S1 slur 137 1
 M 137 1 U <
 M 137 5/3 U !
@@ -1682,6 +1708,7 @@ M 137 2.5 U p
 M 137 2.5 U >
 M 137 3.25 L !
 M 137 3.75 U !
+M 137 0 D1 slur 137 1
 M 138 0 U poco f
 M 138 0 L poco f
 M 138 0 L >
@@ -1698,15 +1725,15 @@ M 138 3.5 U1 slur 139 3.5
 W 138 3.5 (Vl.)
 M 138 3.5 U dim.
 M 139 0 S1 slur 139 2
+M 139 2.5 D1 slur 140 0
 M 140 0 U1 slur 140 2
 M 140 0 S1 slur 140 2
 M 140 0 U p
 M 141 0 U pp
 M 141 0 L pp
-M 141 1 D1 slur 141 3.5
 W 141 1 (Clar.)
 M 141 1 D1 p
-M 142 0 U1 slur 143 0
+M 141 1 D1 slur 143 0
 M 142 0 amf slur 142 0.75
 M 142 0 U <
 M 142 2 L pp
@@ -1720,6 +1747,7 @@ M 144 2 U1 slur 145 3
 M 144 2 U sf
 W 144 2 (Saiten.)
 M 145 0 U dim.
+M 145 0 S1 slur 145 2
 M 146 0 U1 slur 146 2
 M 146 0 S1 slur 146 2
 M 147 0 L p
@@ -1748,8 +1776,6 @@ M 151 0 U1 slur 151 1
 M 151 2 T1 slur 152 0
 M 151 2.5 U1 slur 151 3.75
 M 151 2.5 U p
-M 151 3 D1 slur 152 0
-M 151 3 S1 slur 152 0
 M 152 0 U1 slur 152 1
 M 152 2 T1 slur 153 0
 M 152 2.5 U1 slur 152 3.75
@@ -1780,7 +1806,6 @@ M 156 1 U1 slur 157 0
 M 157 2 U1 slur 158 0
 W 157 2 (Vl.)
 M 157 2 U <
-M 157 3 D1 slur 158 0
 M 157 3.75 U !
 M 158 0 D1 slur 158 1.5
 M 158 0 T1 slur 158 2
@@ -1797,8 +1822,6 @@ M 159 0 U1 slur 159 1
 M 159 2 T1 slur 160 0
 M 159 2.5 U1 slur 159 3.75
 M 159 2.5 U p
-M 159 3 D1 slur 160 0
-M 159 3 S1 slur 160 0
 M 160 0 U1 slur 160 1
 M 160 2 T1 slur 161 0
 M 160 2.5 U1 slur 160 3.75
@@ -1809,7 +1832,6 @@ M 161 0 S1 slur 161 0.5
 M 161 0 amf slur 161 1
 M 161 1.5 S1 slur 161 2.5
 M 161 2 U1 slur 161 3.75
-M 161 3.5 S1 slur 162 0
 M 162 0 U1 slur 162 2
 M 162 0 U poco f
 M 162 0.5 S1 slur 162 2.5
@@ -1825,19 +1847,27 @@ M 164 1.5 U più p
 W 165 0 Etwas beschleunigend.
 M 165 1 L p
 W 165 1 (Bässe marcato.)
-M 166 0 U1 slur 166 2.5
 W 166 0 (Saiten.)
 M 166 2.5 U cresc.
+M 166 0 U1 slur 166 3
 M 167 0 U1 slur 168 3
 W 167 0 (Pos.)
 M 168 2 U sempre cresc.
+M 168 2.5 D1 slur 168 3
 M 169 0 U1 slur 170 0
+M 169 .5 D1 slur 169 1
+M 169 2.5 D1 slur 169 3
 M 170 0 U1 wedge
 M 170 1 U1 slur 171 0
 W 170 1 (Hr.)
+M 170 .5 U1 slur 170 1
+M 170 .5 D1 slur 170 1
 M 171 0 U1 wedge
 M 171 1 U1 slur 172 0
 M 171 1 U più f
+M 171 .5 U1 slur 171 1
+M 171 .5 D1 slur 171 1
+M 171 2.5 D1 slur 171 3
 M 172 0 S1 slur 172 0.75
 W 172 0 Lebhaft. (Vl.)
 M 172 0 U f
@@ -1988,3 +2018,8 @@ M 191 2.5 D1 wedge
 M 191 3 S1 tenuto
 M 191 3 D1 tenuto
 M 191 3.75 S1 wedge
+M 94 0 S1 slur 94 1
+M 99 0 T1 slur 99 2
+M 125 0 U1 slur 126 0
+M 133 0 S1 slur 133 3.5
+M 149 0 S1 slur 150 0
