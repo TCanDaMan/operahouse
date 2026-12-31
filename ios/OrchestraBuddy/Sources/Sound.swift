@@ -6,14 +6,14 @@ import QuartzCore
 final class Sound {
     enum Version: String, CaseIterable { case orchestra = "orchestra", piano = "piano" }
 
-    private let engine = AVAudioEngine()
-    private let main = AVAudioPlayerNode()
+    private var engine = AVAudioEngine()
+    private var main = AVAudioPlayerNode()
     /// The music after the recording: sampled instruments, in files of their own. See tools/scene.
-    private let later = AVAudioPlayerNode()
+    private var later = AVAudioPlayerNode()
     private var laterFile: AVAudioFile?
     private let seam: Score.Seam
     private var crossing: Timer?
-    private struct Lead { let node: AVAudioPlayerNode; var gain: Float; var target: Float }
+    private struct Lead { let node: AVAudioPlayerNode; let feed: Feed; var gain: Float; var target: Float }
     private var leads: [String: Lead] = [:]
     private var idle: [AVAudioPlayerNode] = []
     private var tasters: [AVAudioPlayerNode] = []
@@ -22,10 +22,16 @@ final class Sound {
     private var tasterFiles: [String: AVAudioFile] = [:]
     private var file: AVAudioFile?
     private var from = 0.0, begun = 0.0
+    /// Where the music was at the last look, for when the engine is gone before anyone asks.
+    private var last = 0.0
+    /// Counts what makes a taste on its way out of date.
+    private var tastes = 0
+    private var rest: DispatchWorkItem?
     private var mainGain: Float = 1
     private(set) var playing = false
     private(set) var version = Version.orchestra
     var interrupted: (() -> Void)?
+    var ended: (() -> Void)?
 
     static func url(_ name: String) -> URL? {
         for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
@@ -39,13 +45,7 @@ final class Sound {
     static func has(_ v: Version) -> Bool { url(v.rawValue) != nil }
 
     init(seam: Score.Seam) {
-        self.seam = seam
-        engine.attach(later); engine.connect(later, to: engine.mainMixerNode, format: AVAudioFormat(standardFormatWithSampleRate: 48000, channels: 2))
-        engine.attach(main); engine.connect(main, to: engine.mainMixerNode, format: AVAudioFormat(standardFormatWithSampleRate: 48000, channels: 2))
-        let one = AVAudioFormat(standardFormatWithSampleRate: 48000, channels: 2)
-        for _ in 0..<5 { let n = AVAudioPlayerNode(); engine.attach(n); engine.connect(n, to: engine.mainMixerNode, format: one); idle.append(n) }
-        for _ in 0..<6 { let n = AVAudioPlayerNode(); engine.attach(n); engine.connect(n, to: engine.mainMixerNode, format: one); tasters.append(n) }
-        use(.orchestra)
+        self.seam = seam; build()
         let hear = NotificationCenter.default
         hear.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] n in
             if n.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt == AVAudioSession.InterruptionType.began.rawValue { self?.interrupted?() }
@@ -54,9 +54,23 @@ final class Sound {
             // headphones pulled out: stop, as every player does
             if n.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue { self?.interrupted?() }
         }
-        hear.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main) { [weak self] _ in
-            if self?.playing == true { self?.interrupted?() }
+        hear.addObserver(forName: .AVAudioEngineConfigurationChange, object: nil, queue: .main) { [weak self] n in
+            if let self, n.object as? AVAudioEngine === engine, playing { interrupted?() }
         }
+        // the system's audio service was started anew: nothing made before works any more
+        hear.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in
+            guard let self else { return }
+            interrupted?(); hush(); silence(); build()
+        }
+    }
+    private func add(_ f: AVAudioFormat?) -> AVAudioPlayerNode { let n = AVAudioPlayerNode(); engine.attach(n); engine.connect(n, to: engine.mainMixerNode, format: f); return n }
+    private func build() {
+        engine = AVAudioEngine()
+        let two = AVAudioFormat(standardFormatWithSampleRate: 48000, channels: 2)
+        later = add(two); main = add(two); leads = [:]
+        idle = (0..<5).map { _ in add(two) }; tasters = (0..<6).map { _ in add(two) }
+        reader.async { [self] in tasterFiles = [:] }
+        use(version)
     }
     func use(_ v: Version) {
         guard let u = Sound.url(v.rawValue), let f = try? AVAudioFile(forReading: u) else { return }
@@ -65,12 +79,19 @@ final class Sound {
         engine.disconnectNodeOutput(main); engine.connect(main, to: engine.mainMixerNode, format: f.processingFormat)
     }
     @discardableResult private func wake() -> Bool {
+        doze()
         if engine.isRunning { return true }
         let s = AVAudioSession.sharedInstance()
         do {
             try s.setCategory(.playback, mode: .default); try s.setPreferredIOBufferDuration(0.01); try s.setActive(true)
             engine.prepare(); try engine.start(); return true
         } catch { print("sound:", error); return false }
+    }
+    /// Half a minute after the last sound the engine goes to sleep: running on in silence costs battery.
+    private func doze() {
+        rest?.cancel()
+        let w = DispatchWorkItem { [weak self] in if let self, !playing { engine.pause() } }
+        rest = w; DispatchQueue.main.asyncAfter(deadline: .now() + 30, execute: w)
     }
     /// Opens the way to the loudspeaker ahead of time, so the first tap sounds at once.
     func warm() { wake() }
@@ -83,16 +104,20 @@ final class Sound {
         #if PROBE
         record()
         #endif
-        silence()
+        silence(); hush()
         let rate = f.processingFormat.sampleRate, frame = AVAudioFramePosition(max(0, second) * rate)
         // the recording goes on into its concert ending, so it is stopped once it has faded
-        let last = laterFile == nil ? f.length : min(f.length, AVAudioFramePosition((fade.upperBound + 0.2) * rate))
-        guard frame < last || laterFile != nil && second < length else { return false }
-        from = Double(frame) / rate; begun = now() + 0.04
-        if frame < last {
-            main.scheduleSegment(f, startingFrame: frame, frameCount: AVAudioFrameCount(last - frame), at: nil)
+        let goal = laterFile == nil ? f.length : min(f.length, AVAudioFramePosition((fade.upperBound + 0.2) * rate))
+        guard frame < goal || laterFile != nil && second < length else { return false }
+        from = Double(frame) / rate; last = from
+        // opening the files of many players takes a while, so the start is set once they are ready
+        let ready = (version == .orchestra ? front : []).compactMap { id in feed(id).map { (id, $0) } }
+        for (id, f) in ready { lead(id, f, from: from) }
+        if frame < goal {
+            main.scheduleSegment(f, startingFrame: frame, frameCount: AVAudioFrameCount(goal - frame), at: nil)
             main.prepare(withFrameCount: 8192)
         }
+        begun = now() + 0.04
         if let l = laterFile {
             let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.start) * r)
             if skip < l.length {
@@ -103,11 +128,20 @@ final class Sound {
             }
         }
         main.play(at: host(begun)); playing = true
-        lean(front, at: begun); settle(1)
+        for l in leads.values { l.node.play(at: host(begun)) }
+        settle(1)
         // frames stop when the app is in the background; the crossing must not
-        crossing = Timer(timeInterval: 0.02, repeats: true) { [weak self] _ in self?.cross() }
+        crossing = Timer(timeInterval: 0.02, repeats: true) { [weak self] _ in self?.beat() }
         RunLoop.main.add(crossing!, forMode: .common)
         return true
+    }
+    /// Fifty times a second while the music plays, also when the screen is locked.
+    private func beat() {
+        cross()
+        guard engine.isRunning else { return }
+        last = heard; let t = position(at: now())
+        for l in leads.values { l.feed.fill(l.node, to: t + 10) }
+        if last >= length { ended?() }
     }
     /// When the recording and the sampled instruments cross. The piano recording's harmony turns to its ending exactly at the cut, and the sampled piano begins there: a short crossing.
     private var fade: ClosedRange<Double> { version == .piano ? seam.cut - 0.4...seam.cut - 0.02 : seam.fade[0]...seam.fade[1] }
@@ -119,7 +153,9 @@ final class Sound {
         }
         main.volume = mainGain * a; later.volume = mainGain * b
     }
-    func stop() { silence(); playing = false }
+    func stop() { silence(); playing = false; doze() }
+    /// Tastes still sounding, or still being read, are over.
+    private func hush() { tastes += 1; for n in tasters { n.volume = 0 } }
     #if PROBE
     /// For measuring only: everything sent to the loudspeaker, in Documents/heard.caf, to hold against the recordings.
     private var tape: AVAudioFile?
@@ -146,40 +182,33 @@ final class Sound {
     /// What is being heard right now, in seconds: the way to the loudspeaker (longer over Bluetooth) is taken off.
     var heard: Double { max(from, position(at: now() - AVAudioSession.sharedInstance().outputLatency)) }
 
+    /// The same, also just after the engine was taken away.
+    var place: Double { engine.isRunning ? heard : last }
+
     /// These lines come forward; the rest goes back.
-    func lean(_ ids: [String], at start: Double? = nil) {
+    func lean(_ ids: [String]) {
         guard playing else { return }
         let want = version == .orchestra ? ids : []
         for (id, l) in leads where !want.contains(id) && l.target > 0 { leads[id]!.target = 0 }
-        for id in want {
-            if leads[id] != nil { leads[id]!.target = 1; continue }
-            let one = Sound.line(id), two = Sound.line(id, later: true)
-            guard !idle.isEmpty, let f = one ?? two else { continue }
-            let node = idle.removeLast(), t = start ?? now() + 0.06
-            engine.disconnectNodeOutput(node); engine.connect(node, to: engine.mainMixerNode, format: f.processingFormat)
-            node.volume = 0
-            inPieces(one, two, on: node, from: start == nil ? position(at: t) : from)
-            node.prepare(withFrameCount: 4096); node.play(at: host(t))
-            leads[id] = Lead(node: node, gain: 0, target: 1)
+        for id in want where leads[id] != nil { leads[id]!.target = 1 }
+        // open first, then set the start: the files of many players take a while
+        let new = want.filter { leads[$0] == nil }.compactMap { id in feed(id).map { (id, $0) } }
+        for (id, f) in new {
+            let t = now() + 0.06
+            lead(id, f, from: position(at: t)); leads[id]!.node.play(at: host(t))
         }
     }
-    /// Reading a line straight through, Apple's decoder silently skips packets it dislikes, and the line creeps ahead of the orchestra (up to a tenth of a second),
-    /// or goes silent for good. A jump always lands right. So the line is read in short pieces, each with its own place in time, from two readers in turn:
-    /// one reader alone would see nothing to jump over.
-    /// A player has one file from the recording and one for the music after it, or only one of the two.
-    private func inPieces(_ one: AVAudioFile?, _ two: AVAudioFile?, on node: AVAudioPlayerNode, from second: Double) {
-        func run(_ f: AVAudioFile, _ a: Double, _ z: Double, zero: Double) {
-            let rate = f.processingFormat.sampleRate, piece = AVAudioFramePosition(rate * 2), readers = [f, (try? AVAudioFile(forReading: f.url)) ?? f]
-            let shift = AVAudioFramePosition(((zero - second) * rate).rounded()), end = z.isFinite ? min(f.length, AVAudioFramePosition((z - zero) * rate)) : f.length
-            var at = AVAudioFramePosition(max(0, a - zero) * rate), turn = 0
-            while at < end {
-                let n = min(piece, end - at)
-                node.scheduleSegment(readers[turn], startingFrame: at, frameCount: AVAudioFrameCount(n), at: AVAudioTime(sampleTime: at + shift, atRate: rate))
-                at += n; turn = 1 - turn
-            }
-        }
-        if let one, second < seam.line || laterFile == nil { run(one, second, laterFile == nil ? .infinity : seam.line, zero: 0) }
-        if let two { run(two, max(second, seam.line), .infinity, zero: seam.start) }
+    private func feed(_ id: String) -> Feed? {
+        let one = Sound.line(id), two = Sound.line(id, later: true)
+        return one == nil && two == nil ? nil : Feed(one, two, seam: laterFile == nil ? nil : seam)
+    }
+    /// As many players as are asked for: there is always a node, a new one if need be.
+    private func lead(_ id: String, _ f: Feed, from second: Double) {
+        let node = idle.popLast() ?? add(f.format)
+        engine.disconnectNodeOutput(node); engine.connect(node, to: engine.mainMixerNode, format: f.format)
+        node.volume = 0
+        f.start(second); f.fill(node, to: second + 10); node.prepare(withFrameCount: 4096)
+        leads[id] = Lead(node: node, feed: f, gain: 0, target: 1)
     }
     private static func line(_ id: String, later: Bool = false) -> AVAudioFile? {
         (later ? url("scene/lines/\(id)") : url("lines/\(id)") ?? url(id)).flatMap { try? AVAudioFile(forReading: $0) }
@@ -196,7 +225,7 @@ final class Sound {
     /// A short taste of one player's line, for touching a note or moving through the music by hand.
     func taste(_ id: String, at second: Double, for length: Double, loud: Float = 0.8) {
         guard wake(), version == .orchestra else { return }
-        let node = tasters[nextTaster]; nextTaster = (nextTaster + 1) % tasters.count
+        let turn = tastes, node = tasters[nextTaster]; nextTaster = (nextTaster + 1) % tasters.count
         let after = second >= seam.line && laterFile != nil, key = after ? id + ", later" : id, begin = after ? second - seam.start : second
         reader.async { [self] in
             if tasterFiles[key] == nil { tasterFiles[key] = Sound.line(id, later: after) }
@@ -211,9 +240,50 @@ final class Sound {
                 for i in 0..<fall { d[c][count - 1 - i] *= Float(i) / Float(fall) }
             }
             DispatchQueue.main.async { [self] in
-                guard engine.isRunning, b.format.channelCount == node.outputFormat(forBus: 0).channelCount, b.format.sampleRate == node.outputFormat(forBus: 0).sampleRate else { return }
+                guard turn == tastes, engine.isRunning, b.format.channelCount == node.outputFormat(forBus: 0).channelCount, b.format.sampleRate == node.outputFormat(forBus: 0).sampleRate else { return }
                 node.stop(); node.volume = loud; node.scheduleBuffer(b, at: nil); node.play()
             }
+        }
+    }
+}
+
+/// One player's line on its way to the loudspeaker, a few seconds ahead of the music.
+/// Reading a line straight through, Apple's decoder silently skips packets it dislikes, and the line creeps ahead of the orchestra (up to a tenth of a second),
+/// or goes silent for good. A jump always lands right. So the line is read in short pieces, each with its own place in time, from two readers in turn:
+/// one reader alone would see nothing to jump over.
+/// A player has one file from the recording and one for the music after it, or only one of the two.
+private final class Feed {
+    private struct Run { let readers: [AVAudioFile]; let zero: Double; var at, end: AVAudioFramePosition; var turn = 0 }
+    let format: AVAudioFormat
+    private let one, two: [AVAudioFile], seam: Score.Seam?
+    private var runs: [Run] = [], second = 0.0
+
+    init?(_ one: AVAudioFile?, _ two: AVAudioFile?, seam: Score.Seam?) {
+        guard let f = one ?? two else { return nil }
+        func pair(_ f: AVAudioFile?) -> [AVAudioFile] { f.map { [$0, (try? AVAudioFile(forReading: $0.url)) ?? $0] } ?? [] }
+        format = f.processingFormat; self.one = pair(one); self.two = seam == nil ? [] : pair(two); self.seam = seam
+    }
+    func start(_ s: Double) {
+        second = s; runs = []
+        func run(_ r: [AVAudioFile], _ a: Double, _ z: Double, zero: Double) {
+            guard let f = r.first else { return }
+            let rate = f.processingFormat.sampleRate
+            runs.append(Run(readers: r, zero: zero, at: AVAudioFramePosition(max(0, a - zero) * rate), end: z.isFinite ? min(f.length, AVAudioFramePosition((z - zero) * rate)) : f.length))
+        }
+        if let seam {
+            if s < seam.line { run(one, s, seam.line, zero: 0) }
+            run(two, max(s, seam.line), .infinity, zero: seam.start)
+        } else { run(one, s, .infinity, zero: 0) }
+    }
+    /// Hands over the pieces that begin before this moment of the recording.
+    func fill(_ node: AVAudioPlayerNode, to limit: Double) {
+        while var r = runs.first {
+            let rate = r.readers[0].processingFormat.sampleRate
+            if r.at >= r.end { runs.removeFirst(); continue }
+            if r.zero + Double(r.at) / rate >= limit { return }
+            let n = min(AVAudioFramePosition(rate * 2), r.end - r.at), shift = AVAudioFramePosition(((r.zero - second) * rate).rounded())
+            node.scheduleSegment(r.readers[r.turn], startingFrame: r.at, frameCount: AVAudioFrameCount(n), at: AVAudioTime(sampleTime: r.at + shift, atRate: rate))
+            r.at += n; r.turn = 1 - r.turn; runs[0] = r
         }
     }
 }

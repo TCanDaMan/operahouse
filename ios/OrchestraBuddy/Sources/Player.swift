@@ -43,7 +43,8 @@ import SwiftUI
         look = kept.object(forKey: "look").flatMap { $0 as? Int }.flatMap(Look.init) ?? .both
         depth = min(2, max(0, kept.integer(forKey: "depth")))
         stage.look = look; stage.every = every
-        sound.interrupted = { [weak self] in self?.stop() }
+        sound.interrupted = { [weak self] in self?.halt() }
+        sound.ended = { [weak self] in self?.finish() }
         remote()
     }
 
@@ -59,16 +60,23 @@ import SwiftUI
     }
     func stop() {
         guard playing else { return }
+        // no frames are drawn while the screen is locked, so the place is taken from the sound
+        pos = score.time(seconds: sound.place)
         sound.stop(); playing = false; stage.on = false
         UIApplication.shared.isIdleTimerDisabled = false
         card(); surface?.need()
     }
+    /// Counts every stop that a hand moving through the music must not undo.
+    @ObservationIgnored private(set) var halts = 0
+    /// Headphones pulled out, a call, or pause on the lock screen: stop, and stay stopped when the finger leaves the glass.
+    private func halt() { halts += 1; stop() }
+    /// The notes are over before the hall is: the last chord rings out.
+    private func finish() { guard playing else { return }; stop(); pos = score.total; card() }
     /// Called before every frame.
     func tick(now: Double, dt: Double) {
         if playing {
             let s = sound.heard
-            // the notes are over before the hall is: the last chord rings out
-            if s >= max(score.lastSecond, sound.length) { stop(); pos = score.total } else { pos = score.time(seconds: s) }
+            if s >= max(score.lastSecond, sound.length) { finish() } else { pos = score.time(seconds: s) }
             sound.settle(dt)
         }
         regroup()
@@ -108,11 +116,17 @@ import SwiftUI
 
     private func ids(_ s: Set<Int>) -> [String] { s.map { score.lines[$0].id } }
     @ObservationIgnored private var around: [Bool] = []
+    /// What the answer below depends on. It is worked out again only when one of these changes.
+    private struct Asked: Equatable { let block, scene: Int; let wide, every, phone: Bool; let pins, front: Set<Int> }
+    @ObservationIgnored private var asked: Asked?
     /// All players: everyone this scene needs. Playing now: whoever plays in these four bars or the next one. The page changes only where four new bars begin, and someone who has stopped stays for four more.
     func regroup() {
         if !held.isEmpty, held.allSatisfy({ stage.shown[$0] }) { return }
+        let bar = score.bar(pos), scene = score.scene(bar: bar), passage = stage.passage
+        let ask = Asked(block: bar & ~3, scene: scene, wide: wide, every: every, phone: stage.phone, pins: pins, front: front)
+        if ask == asked { return }
+        asked = ask
         var want = [Bool](repeating: true, count: score.lines.count)
-        let scene = score.scene(bar: score.bar(pos)), passage = stage.passage
         if !wide, every {
             want = score.scenes[scene].has.enumerated().map { $1 || front.contains($0) || pins.contains($0) }
             stage.passage = score.bars(ofScene: scene)
@@ -129,8 +143,9 @@ import SwiftUI
                 around = want
             }
         }
+        // the space between the rows follows the music, also when the players stay the same
+        if !every, !wide { let b = bar & ~3; stage.passage = max(0, b - 4)..<min(score.bars.count, b + 13) }
         if want != stage.shown || stage.passage != passage {
-            if !every || wide { let b = score.bar(pos) & ~3; stage.passage = max(0, b - 4)..<min(score.bars.count, b + 13) }
             stage.shown = want; stage.arrange()
             // a new scene has its own rows: go where the music is
             if every, !wide, stage.passage != passage, !passage.isEmpty { stage.focus(pos, stage.dragging ? 0 : 0.9, now: CACurrentMediaTime()) }
@@ -138,9 +153,8 @@ import SwiftUI
         }
     }
     private func playersChanged() {
-        stage.every = every; stage.auto = true; around = []
+        stage.every = every; stage.auto = true; around = []; asked = nil
         if wide { dive() } else { regroup(); stage.arrange(); stage.visit(pos, 0.7, now: CACurrentMediaTime()) }
-        say(every ? "All players: everyone keeps one place. Drag up and down to see them all." : "Playing now: only the players of this moment.", 3.6)
         surface?.need()
     }
     func hold(_ lines: Set<Int>) { guard lines != held else { return }; held = lines; lead() }
@@ -154,7 +168,7 @@ import SwiftUI
 
     // MARK: going in and out
 
-    func setWide(_ w: Bool) { guard w != wide else { return }; wide = w; stage.wide = w; around = []; regroup(); stage.arrange() }
+    func setWide(_ w: Bool) { guard w != wide else { return }; wide = w; stage.wide = w; around = []; asked = nil; regroup(); stage.arrange() }
     func dive() { stage.auto = true; setWide(false); stage.visit(pos, 1.5, now: CACurrentMediaTime()); surface?.need() }
     func out() { pins = []; lead(); stage.auto = true; setWide(true); stage.whole(1.3, now: CACurrentMediaTime()); surface?.need() }
     /// After a pinch: far enough out is the whole piece, far enough in is the page.
@@ -167,6 +181,8 @@ import SwiftUI
     func seek(_ t: Double, resume: Bool = true) {
         let was = playing && resume; stop(); pos = t; regroup(); if was { start() }; card(); surface?.need()
     }
+    /// After a jump: the page goes to whoever plays there.
+    func arrive() { if every, !wide { stage.focus(pos, 0.7, now: CACurrentMediaTime()); surface?.need() } }
     func show(_ i: Int, up: Bool) { stage.scroll(to: i, up: up, now: CACurrentMediaTime()); surface?.need() }
     /// A tap on the music.
     func tap(x: Double) {
@@ -189,17 +205,17 @@ import SwiftUI
     private func remote() {
         let c = MPRemoteCommandCenter.shared()
         c.playCommand.addTarget { [weak self] _ in self?.start(); return .success }
-        c.pauseCommand.addTarget { [weak self] _ in self?.stop(); return .success }
-        c.togglePlayPauseCommand.addTarget { [weak self] _ in self?.toggle(); return .success }
+        c.pauseCommand.addTarget { [weak self] _ in self?.halt(); return .success }
+        c.togglePlayPauseCommand.addTarget { [weak self] _ in if self?.playing == true { self?.halt() } else { self?.toggle() }; return .success }
         c.changePlaybackPositionCommand.addTarget { [weak self] e in
             guard let self, let e = e as? MPChangePlaybackPositionCommandEvent else { return .commandFailed }
-            self.seek(self.score.time(seconds: e.positionTime)); return .success
+            self.seek(self.score.time(seconds: e.positionTime)); self.arrive(); return .success
         }
     }
     private func card() {
         MPNowPlayingInfoCenter.default().nowPlayingInfo = [
             MPMediaItemPropertyTitle: "\(score.work): \(score.title)", MPMediaItemPropertyArtist: score.composer,
-            MPMediaItemPropertyPlaybackDuration: score.lastSecond, MPNowPlayingInfoPropertyElapsedPlaybackTime: score.seconds(pos),
+            MPMediaItemPropertyPlaybackDuration: max(score.lastSecond, sound.length), MPNowPlayingInfoPropertyElapsedPlaybackTime: score.seconds(pos),
             MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0]
         MPNowPlayingInfoCenter.default().playbackState = playing ? .playing : .paused
     }

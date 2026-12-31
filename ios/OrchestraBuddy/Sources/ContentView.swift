@@ -99,6 +99,7 @@ private struct Hint: View {
 private struct Strip: View {
     let player: Player
     @State private var was: Bool?
+    @State private var halts = 0
     var body: some View {
         GeometryReader { g in
             ZStack(alignment: .leading) {
@@ -108,11 +109,15 @@ private struct Strip: View {
             .clipShape(.rect(cornerRadius: 9)).overlay(RoundedRectangle(cornerRadius: 9).stroke(Color.ink.opacity(0.12)))
             .contentShape(.rect.inset(by: -7))
             .gesture(DragGesture(minimumDistance: 0).onChanged { d in
-                if was == nil { was = player.playing; player.stop() }
+                if was == nil { was = player.playing; halts = player.halts; player.stop() }
                 player.seek(clamp(d.location.x / g.size.width, 0, 1) * player.score.total, resume: false)
-            }.onEnded { _ in if was == true { player.start() }; was = nil })
+            }.onEnded { _ in player.arrive(); if was == true, halts == player.halts { player.start() }; was = nil })
         }
         .accessibilityElement().accessibilityLabel("Place in the piece").accessibilityValue("Bar \(player.score.bar(player.progress * player.score.total) + 1)")
+        .accessibilityAdjustableAction { d in
+            let p = player.score.passages, i = player.passage + (d == .increment ? 1 : -1)
+            if p.indices.contains(i) { player.seek(player.score.bars[p[i].bar - 1].start); player.arrive() }
+        }
     }
 }
 private struct Picture: View, Equatable {
@@ -125,7 +130,7 @@ private struct Picture: View, Equatable {
             for l in score.lines {
                 var p = Path()
                 for n in l.notes {
-                    let x = n.at / score.total * s.width, y = s.height - 5 - (n.midi - 28) / 66 * (s.height - 10)
+                    let x = n.at / score.total * s.width, y = s.height - 5 - (n.midi - score.low) / (score.high - score.low) * (s.height - 10)
                     p.move(to: CGPoint(x: x + 0.6, y: y)); p.addLine(to: CGPoint(x: max(x + 1, n.stop / score.total * s.width - 0.8), y: y))
                 }
                 c.stroke(p, with: .color(Color(Stage.colours[l.kind]!).opacity(0.5)), style: StrokeStyle(lineWidth: 0.9, lineCap: .round))

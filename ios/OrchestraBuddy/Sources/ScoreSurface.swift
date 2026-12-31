@@ -112,6 +112,8 @@ final class ScoreSurface: UIView {
     private var fingers: [UITouch: Finger] = [:]
     private var mode = Mode.none
     private var start = CGPoint.zero, moved = false, rolled = CGPoint.zero, was = false, far = false, struck = ""
+    /// How many times the music had been halted when the hand took it: one more, and it stays silent.
+    private var halts = 0
     private var speed = 0.0, lastMove = 0.0, holdTurn = 0, lastTaste = 0.0
     /// After the finger has left: the music runs on a little and slows down.
     private struct Coast { let across: Bool; var speed: Double }
@@ -168,7 +170,7 @@ final class ScoreSurface: UIView {
         }
         need()
     }
-    private func startAcross() { mode = .across; stage.dragging = true; was = was || player.playing; player.stop(); player.sound.warm() }
+    private func startAcross() { mode = .across; stage.dragging = true; if player.playing { was = true; halts = player.halts }; player.stop(); player.sound.warm() }
     private func measure(_ d: Double) {
         let now = CACurrentMediaTime(); speed = 0.75 * speed + 0.25 * d / max(0.001, now - lastMove); lastMove = now
     }
@@ -195,7 +197,7 @@ final class ScoreSurface: UIView {
         if coasting, !far, !stage.still, abs(speed) > 120 { coast = Coast(across: true, speed: speed) } else { resume() }
     }
     /// The music goes on if a hand had stopped it, also when a new touch cut the running-on short.
-    private func resume() { if was { was = false; player.start() } }
+    private func resume() { if was { was = false; if halts == player.halts { player.start() } } }
     private func coastEnds(resume again: Bool) { guard let c = coast else { return }; coast = nil; if c.across { if again { resume() } } }
     private func glide(_ now: Double, _ dt: Double) {
         guard var c = coast else { return }

@@ -14,11 +14,11 @@ enum Look: Int, CaseIterable { case notes, both, ribbons }
 final class Stage {
     struct Row { var y = 0.0, target = 0.0, show = 0.0, wanted = 0.0, opacity = 0.0, up = -1, down = -1, words = 8.0 }
     struct Camera { var t, ry, sx, sy, sp: Double }
-    struct View { var sp = 1.0, k = 1.0, a = 0.0, n = 0.0, left = 0.0, ox = 0.0, oy = 0.0 }
+    struct View { var sp = 1.0, k = 1.0, a = 0.0, n = 0.0, left = 0.0, ox = 0.0, oy = 0.0, sign = 1.0 }
     private struct Flight { let from, to: Camera; let began, length: Double }
 
     static let colours: [String: Ink] = ["s": Ink(0xbe3b21), "w": Ink(0x17728a), "b": Ink(0xc27a0a), "t": Ink(0x182e2b), "v": Ink(0x6b559c)]
-    private let unit = 40.0, light = 0.34, high = 94.0, low = 28.0
+    private let unit = 40.0, light = 0.34
     private let left: Double
 
     let score: Score
@@ -54,7 +54,7 @@ final class Stage {
     // MARK: sizes
 
     var phone: Bool { min(W, H) <= 500 || W <= 760 }
-    var anchor: Double { W * (phone ? 0.32 : 0.38) }
+    var anchor: Double { W * (phone && W <= 700 ? 0.32 : 0.38) }
     private var ruler: Double { safeTop + 26 }
     private var head: Double { safeTop + (wide ? 30 : 82) }
     private var inset: Double { foot + 56 }
@@ -155,21 +155,23 @@ final class Stage {
         return names + side
     }
     private weak var painter: Painter?
-    private func headWidth(_ n: Double) -> Double {
+    /// Clef and key grow with the staff only until the music beside them would reach the red line; from there on they are drawn smaller than the staff.
+    private func headWidth(_ n: Double) -> (wide: Double, sign: Double) {
         let b = score.bar(cam.t), gut = column(painter); var f = 0
         for (i, l) in score.lines.enumerated() where rows[i].wanted > 0 { f = max(f, abs(score.key(l, bar: b))) }
-        return gut + lerp(W < 600 ? 64 : gut > 0 ? 6 : 78, cam.sp * (4 + Double(f) * 1.05), n)
+        let full = cam.sp * (4 + Double(f) * 1.05), room = min(full, max(40, anchor - gut - 42))
+        return (gut + lerp(W < 600 ? 64 : gut > 0 ? 6 : 78, room, n), room / full)
     }
     private func ux(_ t: Double, _ a: Double) -> Double { lerp(left + t / score.total * (score.end - left), score.x(t), a) }
     func settleView() {
         let sp = cam.sp, k = sp / unit, a = spread, room = anchor * a
-        let n = look == .ribbons ? 0 : a * step(sp, 2.9, 3.4), pl = lerp(8 + side, headWidth(n) + 10, a), u = ux(cam.t, a)
+        let n = look == .ribbons ? 0 : a * step(sp, 2.9, 3.4), first = headWidth(n), pl = lerp(8 + side, first.wide + 10, a), u = ux(cam.t, a)
         let ox = clamp2(cam.sx - u * k, W - 8 - lerp(side, 0, a) - score.end * k - room, pl - left * k + room); cam.sx = ox + u * k
         let h = rowsH * sp, L = bottom
         var oy = cam.sy - cam.ry * sp
         oy = h <= L - head ? head + (L - head - h) / 2 : clamp(oy, L - h, head)
         cam.sy = oy + cam.ry * sp
-        v = View(sp: sp, k: k, a: a, n: n, left: pl, ox: ox, oy: oy)
+        v = View(sp: sp, k: k, a: a, n: n, left: pl, ox: ox, oy: oy, sign: first.sign)
     }
     // the lower bound wins when the two cross, as in the web player
     private func clamp2(_ x: Double, _ a: Double, _ b: Double) -> Double { max(a, min(b, x)) }
@@ -180,7 +182,7 @@ final class Stage {
         for _ in 0..<30 { let m = (a + b) / 2; if xAt(m) < x { a = m } else { b = m } }
         return a
     }
-    private func pitchY(_ m: Double) -> Double { bottom - 14 - (m - low) / (high - low) * (bottom - 46 - safeTop) }
+    private func pitchY(_ m: Double) -> Double { bottom - 14 - (m - score.low) / (score.high - score.low) * (bottom - 46 - safeTop) }
     private func noteX(_ n: Score.Note) -> Double { v.ox + lerp(left + n.at / score.total * (score.end - left), n.x, v.a) * v.k }
     private func endX(_ n: Score.Note) -> Double { v.ox + lerp(left + min(score.total, n.stop) / score.total * (score.end - left), n.end, v.a) * v.k }
     private func noteY(_ n: Score.Note, _ i: Int) -> Double { lerp(pitchY(n.midi), v.oy + (rows[i].y + n.y / unit) * v.sp, v.a) }
@@ -478,7 +480,7 @@ final class Stage {
     }
 
     private func edges(_ p: Painter, _ seen: [Seen], _ b0: Int, _ b1: Int, _ barX: (Int) -> Double) {
-        let sp = v.sp, a = v.a, n = v.n, pl = v.left, gut = column(p)
+        let sp = v.sp, a = v.a, n = v.n, pl = v.left, gut = column(p), small = sp * v.sign
         if a > 0.3 {
             let o = (a - 0.3) / 0.7
             p.alpha = o; p.rect(0, ruler, pl - 6, H, .paper); p.fade(pl - 6, ruler, 18, H, .paper, 1, .paper, 0)
@@ -495,12 +497,12 @@ final class Stage {
                     case "treble8": ("E052", 3, 0)
                     default: ("E050", 3, 0)
                     }
-                    if let g = score.glyph(sign) { p.glyph(g, max(gut + sp * 0.5, 5), y + at * sp, sp, .ink) }
+                    if let g = score.glyph(sign) { p.glyph(g, max(gut + small * 0.5, 5), y + at * sp, small, .ink) }
                     let f = score.key(l, bar: bar)
                     if f != 0, let g = score.glyph(f < 0 ? "E260" : "E262") {
                         for j in 0..<min(7, abs(f)) {
                             var h = (f < 0 ? [4, 7, 3, 6, 2, 5, 1] : [8, 5, 9, 6, 3, 7, 4])[j] + shift; if h > 9 { h -= 7 }
-                            p.glyph(g, gut + sp * (3.5 + Double(j) * 1.02), y + Double(8 - h) * sp / 2, sp, .ink)
+                            p.glyph(g, gut + small * (3.5 + Double(j) * 1.02), y + Double(8 - h) * sp / 2, small, .ink)
                         }
                     }
                 }

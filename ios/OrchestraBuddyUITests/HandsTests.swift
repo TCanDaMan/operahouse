@@ -133,6 +133,31 @@ final class HandsTests: XCTestCase {
         XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
     }
+    func again(unplugAfter s: Int) { app.terminate(); app.launchArguments += ["-unplug-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
+    /// Headphones pulled out while a finger moves the music: letting go must not start it through the loudspeaker.
+    func testUnpluggedWhileDragging() {
+        again(unplugAfter: 16); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing)
+        at(0.8, 0.4).press(forDuration: 0.02, thenDragTo: at(0.3, 0.4), withVelocity: 700, thenHoldForDuration: 16)
+        wait(1.5); XCTAssertFalse(playing, "it stays silent")
+        app.buttons["Play"].tap(); wait(1); XCTAssert(playing, "and plays again when asked")
+    }
+    /// Stopped while the app is in the background, where no frames are drawn: the place is where the sound was.
+    func testStoppedInTheBackground() {
+        again(unplugAfter: 40); open(0.4); at(0.6, 0.4).tap(); wait(1); XCTAssert(playing); let b = bar
+        XCUIDevice.shared.press(.home); wait(42); app.activate(); wait(1)
+        XCTAssertFalse(playing); XCTAssertGreaterThan(bar, b + 1, "the music heard in the background counts"); shot("after-background")
+    }
+    /// More players in front than the app keeps ready: every one of them plays. With PROBE, hold heard.caf against their lines.
+    func testManyInFront() throws {
+        open(0.45); try XCTSkipUnless(app.buttons["Horns"].exists)
+        for name in ["Horns", "Trombones", "Trumpets"] where app.buttons[name].exists { app.buttons[name].tap(); wait(0.5); XCTAssert(app.buttons[name].isSelected) }
+        app.buttons["Play"].tap(); wait(14); XCTAssert(playing); shot("many-in-front")
+    }
+    /// At the closest, clef and key leave the red line and the note on it free.
+    func testClosest() {
+        open(0.5); for _ in 0..<3 { score.pinch(withScale: 3, velocity: 3); wait(0.6) }; shot("closest")
+        app.buttons["Play"].tap(); wait(2); shot("closest-playing")
+    }
     func testLandscape() {
         XCUIDevice.shared.orientation = .landscapeLeft; wait(1.5); shot("landscape-whole")
         at(0.62, 0.4).tap(); wait(3.5); shot("landscape-playing")

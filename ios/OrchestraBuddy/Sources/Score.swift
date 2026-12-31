@@ -55,6 +55,40 @@ private struct Raw: Decodable {
     let seats: [[Seat]]
 }
 
+/// What is wrong with a music file, and where.
+struct Faulty: Error, CustomStringConvertible { let description: String }
+
+extension Raw {
+    /// Everything the app takes for granted later on, looked at once, so that a faulty file gives a message and not a crash.
+    func check() throws {
+        func must(_ ok: Bool, _ what: @autoclosure () -> String) throws { if !ok { throw Faulty(description: what()) } }
+        func rising(_ a: [[Double]]) -> Bool { a.count > 1 && a.allSatisfy { $0.count == 2 } && zip(a, a.dropFirst()).allSatisfy { $0[0] < $1[0] } }
+        let ids = Set(lines.map(\.id)), known = 1...max(1, bars.count)
+        try must(!bars.isEmpty && total > 0 && end > bars[0].x, "no bars, or no length")
+        try must(rising(map) && rising(clock), "the tables of places and times must rise")
+        try must(zip(clock, clock.dropFirst()).allSatisfy { $0[1] < $1[1] }, "the seconds must rise")
+        try must(ids.count == lines.count && !lines.isEmpty, "two players share one id")
+        try must(Set(glyphs.map(\.name)).count == glyphs.count, "a sign is there twice")
+        try must(seam.fade.count == 2 && seam.fade[0] < seam.fade[1], "the crossing needs a beginning and an end")
+        try must(scenes.first?.bar == 1 && scenes.allSatisfy { known.contains($0.bar) && ids.isSuperset(of: $0.lines) }, "scenes: a bar or a player that is not there")
+        try must(passages.first?.bar == 1 && passages.allSatisfy { known.contains($0.bar) && $0.text.count == 3 }, "passages: three texts each, the first at bar 1")
+        try must(places.allSatisfy { known.contains($0.bar) } && tempo.allSatisfy { known.contains($0.bar) }, "a place or tempo at a bar that is not there")
+        for s in seats.joined() { try must(!s.lines.isEmpty && ids.isSuperset(of: s.lines), "seat \(s.name): a player that is not there") }
+        for l in lines {
+            func ok(_ o: Bool, _ what: String) throws { try must(o, "\(l.id): \(what)") }
+            func sign(_ d: Double) -> Bool { d >= 0 && Int(d) < glyphs.count }
+            try ok(Stage.colours[l.kind] != nil, "unknown family \(l.kind)")
+            try ok(!l.shifts.isEmpty && l.shifts.allSatisfy { $0.count == 2 }, "key")
+            try ok(l.reach.count == 4 && l.reach.allSatisfy { $0.count == bars.count }, "reach, one number for every bar")
+            for (i, n) in l.notes.enumerated() { try ok(n.count == 8 && sign(n[3]) && n[6] < Double(l.notes.count) && (i == 0 || l.notes[i - 1][0] <= n[0]), "note \(i)") }
+            try ok(l.glyphs.allSatisfy { $0.count == 3 && sign($0[0]) }, "signs")
+            try ok(l.strokes.allSatisfy { $0.count == 4 } && l.beams.allSatisfy { $0.count == 5 } && l.dots.allSatisfy { $0.count == 2 }, "strokes, beams or dots")
+            try ok((l.slurs + l.hairpins).allSatisfy { !$0.isEmpty && $0.count % 2 == 0 }, "slurs or hairpins")
+            try ok(l.sung.allSatisfy { l.notes.indices.contains($0.note) && $0.over < l.notes.count }, "sung words")
+        }
+    }
+}
+
 /// First index whose key is not below v. The list is sorted by that key.
 @inline(__always)
 func seek<T>(_ a: [T], _ v: Double, _ key: (T) -> Double) -> Int {
@@ -134,6 +168,8 @@ final class Score {
     let seam: Seam
     /// The colours behind the picture of the whole piece, by place from 0 to 1.
     let wash: [(Double, Ink)]
+    /// The pitches the picture of the whole piece has room for.
+    let low, high: Double
     let scenes: [Scene]
     let bars: [Bar]
     let lines: [Line]
@@ -148,8 +184,10 @@ final class Score {
     private let glyphIndex: [String: Int]
 
     init(url: URL) throws {
-        let r = try JSONDecoder().decode(Raw.self, from: Data(contentsOf: url))
+        let r = try JSONDecoder().decode(Raw.self, from: Data(contentsOf: url)); try r.check()
         title = r.title; work = r.work; composer = r.composer; about = r.about; seam = r.seam; wash = r.wash.map { ($0.at, Ink($0.colour)) }; total = r.total; end = r.end
+        let pitches = r.lines.flatMap { $0.notes.filter { $0[1] > 0 }.map { $0[2] } }
+        low = min(28, (pitches.min() ?? 28) - 1); high = max(94, (pitches.max() ?? 94) + 1)
         bars = r.bars.map { Bar(num: $0.num, den: $0.den, key: $0.key, bpm: $0.bpm, start: $0.start, x: $0.x) }
         glyphs = r.glyphs.map { ($0.name, $0.path) }
         loudness = r.glyphs.map { $0.name.hasPrefix("E52") }
