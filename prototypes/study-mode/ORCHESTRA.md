@@ -98,6 +98,7 @@ Rehearsal numbers in act1-p089: 121 at bar 1, 122 at 15, 123 at 24, 124 at 37, 1
 In act1-p089 type `score/orchestra/work/act1-p089/notes.src` (a note without a length is a quarter; one line can serve several players), then run its make.py before orchestra_build.py.
 
 Second reading of act1-p007 and act1-p008, all 283 bars, by another thread (2026-12-31): 3 wrong. Bar 113 lacked the cello's pizzicato D2, and bars 216-217 had a contrabass line that is not printed (only the cello plays). Corrected.
+Second reading of act1-p022, all 348 bars, by another thread (2026-12-31, about 15 minutes for 64 pages): 1 wrong note (bar 19, violins 1, C natural, not C sharp). 40 loudness signs in 10 bars corrected from sf to fp or sfp. Slurs and written words not second-read (slurs are not typed yet).
 
 ## Pages of act1-p022 (vol. 1, image = bars)
 82 = act1-p008's last 2, then 1-2; 83 = 3-6; 84 = 7-11; 85 = 12-18; 86 = 19-21; 87 = 22-28; 88 = 29-31; 89 = 32-34; 90 = 35-43; 91 = 44-52; 92 = 53-58; 93 = 59-67; 94 = 68-75; 95 = 76-81; 96 = 82-87; 97 = 88-90; 98 = 91-100; 99 = 101-107;
