@@ -4,6 +4,7 @@
 T 1 4/4
 K 1 -1
 K 11 3
+# octave checked: amf
 N amf bass A2 G4 | Amfortas (baritone)
 N par tenor C3 A4 | Parsifal (tenor)
 N s1 treble D4 A5 | Voices from the full height, first sopranos
