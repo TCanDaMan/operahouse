@@ -10,7 +10,7 @@ final class HandsTests: XCTestCase {
     override func setUp() {
         continueAfterFailure = true
         XCUIDevice.shared.orientation = .portrait
-        app.launchArguments = ["-playing-now", "NO", "-look", "1", "-depth", "0"]
+        app.launchArguments = ["-straight-in", "YES", "-playing-now", "NO", "-look", "1", "-depth", "0"]
         app.launch()
         XCTAssert(score.waitForExistence(timeout: 20)); wait(1)
         // the simulator can lose the very first touch of a run: spend one on the empty foot of the panel
