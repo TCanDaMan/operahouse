@@ -1,0 +1,22 @@
+< tb1 tb2 tb3 | 2:3
+> tb3 | 3:1
+< tp1 tb2 tb3 | 7:1
+< tp2 | 7:3
+# tb1 has the same swell inside one held note in bar 7; all five players a wedge > over the held notes of bar 8
+< vn1 vn2 va | 41:2
+< vc cb | 41:4
+# violins and violas swell inside the held notes of bars 56 and 57, cellos inside a triplet in 56
+> vn1 va | 59:1
+# violins 2 and cellos: the same wedge inside their held notes
+< bn1 | 59:3
+> bn1 | 60:3
+> vc cb | 63:4
+< vn1 vn2 va vc | 71:3
+> vn1 vn2 va vc | 72:1
+< vn1 vn2 va vc | 73:2
+> bn1 | 75:1
+< vn1 va | 81:1
+< cl2 cl3 vn1 vc | 91:1 92:1
+# violas (divided) have the same swell in bars 91 and 92
+# the divided basses swell under their half note in bar 97
+< vn1 vn2 va | 107:2.75
