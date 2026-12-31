@@ -317,7 +317,7 @@ function names(seen,b0,b1,barX,t0){
  const said=[];if(sp>1.6)for(const [b,t,eq] of tempo){const i=b-1;if(i<b0||i>b1)continue;const x=Math.max(barX(i)+26,said.length?said.at(-1)[1]+4:-1e9);c.globalAlpha=1;c.fillStyle=INK;c.font=`700 14px Baskerville,"Times New Roman",serif`;c.fillText(t,x,v.R-9);let e=x+(t?c.measureText(t).width+10:0);if(eq){e=equal(eq,e,v.R-10)}said.push([x-4,e+8])}
  c.font=`600 12px ${sans}`;c.fillStyle='#53615a'
  for(let b=b0;b<=b1;b++){const no=act?act.num(b):b+first;if(no===null||no%by&&!(no===1&&by<10))continue;const x=barX(b)+3;if(x<2||x>W-14||said.some(s=>x+20>s[0]&&x<s[1]))continue;c.globalAlpha=lerp(.8,1,a);c.fillText(no,x,v.R-9)}
- if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;const ends=[];places.forEach(([b,t])=>{const x=barX(b-1);let j=0;while(ends[j]>x-6)j++;ends[j]=x+5+c.measureText(t).width;const y=H-inset()-8-j*18;c.fillRect(x,y-12,1.5,14+j*18);c.fillText(t,x+5,y)})}
+ if(a<.75){c.globalAlpha=1-a/.75;c.fillStyle=INK;c.font=`600 ${innerWidth<760?12:14}px ${sans}`;const ends=[];places.forEach(([b,t])=>{const x=barX(b-1);let j=0;while(ends[j]>x-6)j++;ends[j]=x+5+c.measureText(t).width;const y=H-inset()-8-j*18;c.fillRect(x,y-12,1.5,14);c.fillText(t,x+5,y)})}
  c.globalAlpha=1
 }
 function equal([p,q],x,y){
