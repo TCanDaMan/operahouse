@@ -65,11 +65,11 @@ if __name__=='__main__':
     import mido, multiprocessing as mp
     out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int((W.secs(z+1)-W.secs(a)+3)*SR); v=np.zeros((N,2)); jobs=[]
     for name,ls in W.LINES.items():
-        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln in('tit','rit1B','rit2B') else ln in('ten1','rit1T','rit2T'),1 if ln=='tit' else 7))   # Titurel is one voice
+        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln in('tit','rit1B','rit2B','rB1','rB2','rB3') else ln in('ten1','rit1T','rit2T','jT','rT1','rT2'),1 if ln=='tit' else 7))   # Titurel is one voice
     pool=mp.Pool(); tr=pool.starmap_async(cached,jobs)
     mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); pp=pool.apply_async(RP.render,('/tmp/pianoonly.mid',)); tr=tr.get()
     for (name,ln,k,_,_),y in zip(jobs,tr):
-        s=int((W.secs(next(p[1] for p in W.pas if p[0]==name))-W.secs(a))*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*np.array((.5,.5) if ln in('tit','boyU','youth') else (.75,.45) if ln in('alto','boyS','rit1T','rit1B') else (.45,.75))*(.62 if name=='knights' else 1)
+        s=int((W.secs(next(p[1] for p in W.pas if p[0]==name))-W.secs(a))*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*np.array((.5,.5) if ln in('tit','boyU','youth') else (.75,.45) if ln in('alto','boyS','rit1T','rit1B','kS','rT1','rB1') else (.45,.75))*dict(knights=.62,selig=.5).get(name,1)
     v=hall(v,4.2,.62)
     p=pp.get()
     n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); q=int(20*SR); v/=np.sqrt((v[:q]**2).mean()); p/=np.sqrt((p[:q]**2).mean())

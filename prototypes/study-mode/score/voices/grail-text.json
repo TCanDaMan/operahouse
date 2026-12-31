@@ -1,7 +1,7 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-88 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-89 (archive.org/details/parsifaleinbhn00wage), read from the page image",
   "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
   "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
   "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
@@ -434,6 +434,153 @@
     "wein-poem",
     "bass-skip"
    ]
+  },
+  {
+   "passage": "selig",
+   "singers": "Knights, basses 2 and 3 (Alle Ritter)",
+   "lines": {
+    "rB2": null,
+    "rB3": null
+   },
+   "german": "Selig im Glauben!",
+   "english": "Blessed in the faith!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "im Glauben",
+     "in the faith (im = in dem, \"in the\")"
+    ]
+   ],
+   "older": {
+    "corder": "Blessed Believing! Blessed in Loving!",
+    "forman": "Blessed in faith! Blessed in love!",
+    "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "selig",
+    "selig-poem"
+   ]
+  },
+  {
+   "passage": "selig",
+   "singers": "Knights, basses 1",
+   "lines": {
+    "rB1": null
+   },
+   "german": "Selig im Glauben und Liebe!",
+   "english": "Blessed in the faith and in love!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "im Glauben",
+     "in the faith (im = in dem, \"in the\")"
+    ],
+    [
+     "und Liebe",
+     "and love"
+    ]
+   ],
+   "older": {
+    "corder": "Blessed Believing! Blessed in Loving!",
+    "forman": "Blessed in faith! Blessed in love!",
+    "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "selig-poem"
+   ]
+  },
+  {
+   "passage": "selig",
+   "singers": "Knights, tenors 1",
+   "lines": {
+    "rT1": null
+   },
+   "german": "Selig in Lieb' und Glaube!",
+   "english": "Blessed in love and faith!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "in Lieb'",
+     "in love"
+    ],
+    [
+     "und Glaube",
+     "and faith"
+    ]
+   ],
+   "older": {
+    "corder": "Blessed Believing! Blessed in Loving!",
+    "forman": "Blessed in faith! Blessed in love!",
+    "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "glaube"
+   ]
+  },
+  {
+   "passage": "selig",
+   "singers": "Knights, tenors 2; youths, tenors (Jünglinge, mittlere Höhe der Kuppel); boys, altos (Knaben, volle Höhe der Kuppel)",
+   "lines": {
+    "rT2": null,
+    "jT": null,
+    "kA": null
+   },
+   "german": "Selig in Liebe!",
+   "english": "Blessed in love!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "in Liebe",
+     "in love (no \"the\" here)"
+    ]
+   ],
+   "older": {
+    "corder": "Blessed Believing! Blessed in Loving!",
+    "forman": "Blessed in faith! Blessed in love!",
+    "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "selig"
+   ]
+  },
+  {
+   "passage": "selig",
+   "singers": "Boys, all sopranos, from the full height of the dome",
+   "lines": {
+    "kS": null
+   },
+   "german": "Selig im Glauben!",
+   "english": "Blessed in the faith!",
+   "words": [
+    [
+     "Selig",
+     "blessed, and also blissful"
+    ],
+    [
+     "im Glauben",
+     "in the faith (im = in dem, \"in the\")"
+    ]
+   ],
+   "older": {
+    "corder": "Blessed Believing! Blessed in Loving!",
+    "forman": "Blessed in faith! Blessed in love!",
+    "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+   },
+   "notes": [
+    "selig"
+   ]
   }
  ],
  "notes": {
@@ -528,6 +675,18 @@
   "bass-skip": {
    "flag": "who sings what",
    "text": "When the first half of the knights joins in, its basses sing \"Froh im Verein\" and its tenors \"Brudergetreu\", so neither sings the whole line. From zu kämpfen all sing together."
+  },
+  "selig": {
+   "flag": "loaded word",
+   "text": "selig joins two things English keeps apart: blessed by God, and blissfully happy. Der Glaube is both faith and belief. The German has \"the\" with faith (im Glauben) and none with love, so we write \"in the faith\"; Forman's \"in faith\" is close too."
+  },
+  "selig-poem": {
+   "flag": "sung text differs",
+   "text": "The printed poem gives the knights both lines in turn, \"Selig im Glauben! Selig in Liebe!\", then one to the youths and one to the boys. In the score the voices sing different words at the same time and climb from the lowest knights to the boys in the dome."
+  },
+  "glaube": {
+   "flag": "odd in the print",
+   "text": "The first tenors have \"Glau-be!\" where ordinary grammar wants Glauben. We keep what is printed; check it against the full score."
   }
  },
  "stage": [
@@ -560,6 +719,12 @@
    "beat": 0,
    "german": "Die 4 Knaben, nachdem sie den Schrein verschlossen, nehmen nun die zwei Weinkrüge, sowie die zwei Brodkörbe, welche Amfortas zuvor durch das Schwenken des Grals-Kelches über sie gesegnet hatte, von dem Altartische, vertheilen das Brod an die Ritter und füllen die vor ihnen stehenden Becher mit Wein. Die Ritter lassen sich zum Mahle nieder, so auch Gurnemanz, welcher einen Platz neben sich leer hält und Parsifal durch ein Zeichen zur Theilnehmung am Mahle einlädt: Parsifal bleibt aber, starr und stumm, wie gänzlich entrückt, zur Seite stehen.",
    "english": "The four boys, having locked the shrine, now take from the altar table the two wine jugs and the two bread baskets, which Amfortas had blessed by moving the Grail cup over them; they share out the bread to the knights and fill the cups in front of them with wine. The knights sit down to the meal, and so does Gurnemanz, who keeps a place empty beside him and invites Parsifal with a sign to take part; but Parsifal stays standing to one side, stiff and silent, as if wholly carried away."
+  },
+  {
+   "bar": 131,
+   "beat": 0,
+   "german": "Die Ritter haben sich erhoben und schreiten von beiden Seiten auf sich zu, um während des Folgenden sich feierlich zu umarmen.",
+   "english": "The knights have risen and walk towards each other from both sides, to embrace solemnly during what follows."
   }
  ],
  "second_reading": {

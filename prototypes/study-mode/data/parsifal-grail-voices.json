@@ -1,7 +1,7 @@
 {
  "section": "act1-grail-nehmet-hin",
  "title": "Parsifal, Act I: the uncovering of the Grail, \"Nehmet hin\"",
- "source": "Vocal score, Rubinstein, Schott 1882, pp. 78-88, archive.org/details/parsifaleinbhn00wage",
+ "source": "Vocal score, Rubinstein, Schott 1882, pp. 78-89, archive.org/details/parsifaleinbhn00wage",
  "barNote": "Bars count from \"Sehr langsam\". Bars 7-19 (passage \"link\") are the orchestra alone, nobody sings, and so are 26-35 (\"light\") and 41-53 (\"fade\"); bar 88 is orchestra too. preludeBar is the prelude bar with the same music; after bar 30 the scene leaves the prelude and it is null. For piano notes, staff is the printed staff (1 upper, 2 lower). statement is the number of the statement in text.statements (from 0), word the number of the entry in its words.",
  "bars": [
   {
@@ -1356,6 +1356,138 @@
    "keyFifths": -3,
    "quarterBpm": 56,
    "preludeBar": null
+  },
+  {
+   "bar": 124,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 125,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 126,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 127,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 128,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 129,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 130,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 131,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 132,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 133,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 134,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
+  },
+  {
+   "bar": 135,
+   "passage": "selig",
+   "time": [
+    4,
+    4
+   ],
+   "keyFifths": -4,
+   "quarterBpm": 50,
+   "preludeBar": null
   }
  ],
  "tempoWords": [
@@ -1383,6 +1515,11 @@
    "bar": 123,
    "beat": 0,
    "text": "poco riten."
+  },
+  {
+   "bar": 124,
+   "beat": 0,
+   "text": "Langsam."
   }
  ],
  "stage": [
@@ -1415,6 +1552,12 @@
    "beat": 0,
    "german": "Die 4 Knaben, nachdem sie den Schrein verschlossen, nehmen nun die zwei Weinkrüge, sowie die zwei Brodkörbe, welche Amfortas zuvor durch das Schwenken des Grals-Kelches über sie gesegnet hatte, von dem Altartische, vertheilen das Brod an die Ritter und füllen die vor ihnen stehenden Becher mit Wein. Die Ritter lassen sich zum Mahle nieder, so auch Gurnemanz, welcher einen Platz neben sich leer hält und Parsifal durch ein Zeichen zur Theilnehmung am Mahle einlädt: Parsifal bleibt aber, starr und stumm, wie gänzlich entrückt, zur Seite stehen.",
    "english": "The four boys, having locked the shrine, now take from the altar table the two wine jugs and the two bread baskets, which Amfortas had blessed by moving the Grail cup over them; they share out the bread to the knights and fill the cups in front of them with wine. The knights sit down to the meal, and so does Gurnemanz, who keeps a place empty beside him and invites Parsifal with a sign to take part; but Parsifal stays standing to one side, stiff and silent, as if wholly carried away."
+  },
+  {
+   "bar": 131,
+   "beat": 0,
+   "german": "Die Ritter haben sich erhoben und schreiten von beiden Seiten auf sich zu, um während des Folgenden sich feierlich zu umarmen.",
+   "english": "The knights have risen and walk towards each other from both sides, to embrace solemnly during what follows."
   }
  ],
  "lines": [
@@ -7180,6 +7323,1027 @@
      "wordGoesOn": false,
      "statement": 6,
      "word": 10
+    }
+   ]
+  },
+  {
+   "id": "kS",
+   "name": "Boys, all sopranos",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "treble",
+   "notes": [
+    {
+     "id": "b130.kS.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 11,
+     "word": 0
+    },
+    {
+     "id": "b131.kS.1",
+     "bar": 131,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 70,
+     "pitch": "Bb4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.kS.2",
+     "bar": 131,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 72,
+     "pitch": "C5",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.kS.3",
+     "bar": 131,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 11,
+     "word": 0
+    },
+    {
+     "id": "b131.kS.4",
+     "bar": 131,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "dyn": 0.4,
+     "dynEnd": 0.38,
+     "syllable": "im",
+     "wordGoesOn": false,
+     "statement": 11,
+     "word": 1
+    },
+    {
+     "id": "b132.kS.1",
+     "bar": 132,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "dyn": 0.38,
+     "dynEnd": 0.32,
+     "syllable": "Glau",
+     "wordGoesOn": true,
+     "statement": 11,
+     "word": 1
+    },
+    {
+     "id": "b133.kS.1",
+     "bar": 133,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 77,
+     "pitch": "F5",
+     "dyn": 0.32,
+     "dynEnd": 0.25,
+     "melisma": true
+    },
+    {
+     "id": "b134.kS.1",
+     "bar": 134,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 77,
+     "pitch": "F5",
+     "dyn": 0.25,
+     "dynEnd": 0.18,
+     "tied": true
+    },
+    {
+     "id": "b135.kS.1",
+     "bar": 135,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 77,
+     "pitch": "F5",
+     "dyn": 0.18,
+     "dynEnd": 0.14,
+     "tied": true
+    },
+    {
+     "id": "b135.kS.2",
+     "bar": 135,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "dyn": 0.14,
+     "dynEnd": 0.12,
+     "syllable": "ben!",
+     "wordGoesOn": false,
+     "statement": 11,
+     "word": 1
+    }
+   ]
+  },
+  {
+   "id": "kA",
+   "name": "Boys, altos",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "treble",
+   "notes": [
+    {
+     "id": "b128.kA.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b129.kA.1",
+     "bar": 129,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b129.kA.2",
+     "bar": 129,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "in",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b130.kA.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "Lie",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b131.kA.1",
+     "bar": 131,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.kA.2",
+     "bar": 131,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.kA.3",
+     "bar": 131,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.kA.4",
+     "bar": 131,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 67,
+     "pitch": "G4",
+     "dyn": 0.4,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b132.kA.1",
+     "bar": 132,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.38,
+     "dynEnd": 0.36,
+     "syllable": "be!",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    }
+   ]
+  },
+  {
+   "id": "jT",
+   "name": "Youths, tenors",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "treble8",
+   "notes": [
+    {
+     "id": "b128.jT.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b129.jT.1",
+     "bar": 129,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b129.jT.2",
+     "bar": 129,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "in",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b130.jT.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "Lie",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b131.jT.1",
+     "bar": 131,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 65,
+     "pitch": "F4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "tied": true
+    },
+    {
+     "id": "b131.jT.2",
+     "bar": 131,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.4,
+     "dynEnd": 0.4,
+     "melisma": true
+    },
+    {
+     "id": "b131.jT.3",
+     "bar": 131,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.4,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b132.jT.1",
+     "bar": 132,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.38,
+     "dynEnd": 0.36,
+     "syllable": "be!",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    }
+   ]
+  },
+  {
+   "id": "rT1",
+   "name": "Knights, tenors 1",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "treble8",
+   "notes": [
+    {
+     "id": "b126.rT1.1",
+     "bar": 126,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 9,
+     "word": 0
+    },
+    {
+     "id": "b127.rT1.1",
+     "bar": 127,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b127.rT1.2",
+     "bar": 127,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b127.rT1.3",
+     "bar": 127,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 9,
+     "word": 0
+    },
+    {
+     "id": "b127.rT1.4",
+     "bar": 127,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "in",
+     "wordGoesOn": false,
+     "statement": 9,
+     "word": 1
+    },
+    {
+     "id": "b128.rT1.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 2.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "Lieb'",
+     "wordGoesOn": false,
+     "statement": 9,
+     "word": 1
+    },
+    {
+     "id": "b128.rT1.2",
+     "bar": 128,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b129.rT1.1",
+     "bar": 129,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "tied": true
+    },
+    {
+     "id": "b129.rT1.2",
+     "bar": 129,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "und",
+     "wordGoesOn": false,
+     "statement": 9,
+     "word": 2
+    },
+    {
+     "id": "b130.rT1.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.39,
+     "dynEnd": 0.4,
+     "syllable": "Glau",
+     "wordGoesOn": true,
+     "statement": 9,
+     "word": 2
+    },
+    {
+     "id": "b131.rT1.1",
+     "bar": 131,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.4,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b132.rT1.1",
+     "bar": 132,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.38,
+     "dynEnd": 0.36,
+     "syllable": "be!",
+     "wordGoesOn": false,
+     "statement": 9,
+     "word": 2
+    }
+   ]
+  },
+  {
+   "id": "rT2",
+   "name": "Knights, tenors 2",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "treble8",
+   "notes": [
+    {
+     "id": "b126.rT2.1",
+     "bar": 126,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b127.rT2.1",
+     "bar": 127,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 58,
+     "pitch": "Bb3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b127.rT2.2",
+     "bar": 127,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b127.rT2.3",
+     "bar": 127,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 0
+    },
+    {
+     "id": "b127.rT2.4",
+     "bar": 127,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 63,
+     "pitch": "Eb4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "in",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b128.rT2.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 60,
+     "pitch": "C4",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "Lie",
+     "wordGoesOn": true,
+     "statement": 10,
+     "word": 1
+    },
+    {
+     "id": "b129.rT2.1",
+     "bar": 129,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b129.rT2.2",
+     "bar": 129,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b130.rT2.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "be!",
+     "wordGoesOn": false,
+     "statement": 10,
+     "word": 1
+    }
+   ]
+  },
+  {
+   "id": "rB1",
+   "name": "Knights, basses 1",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "bass",
+   "notes": [
+    {
+     "id": "b124.rB1.1",
+     "bar": 124,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "dyn": 0.6,
+     "dynEnd": 0.49,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 8,
+     "word": 0
+    },
+    {
+     "id": "b125.rB1.1",
+     "bar": 125,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.49,
+     "dynEnd": 0.41,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 8,
+     "word": 0
+    },
+    {
+     "id": "b125.rB1.2",
+     "bar": 125,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.41,
+     "dynEnd": 0.38,
+     "syllable": "im",
+     "wordGoesOn": false,
+     "statement": 8,
+     "word": 1
+    },
+    {
+     "id": "b126.rB1.1",
+     "bar": 126,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "syllable": "Glau",
+     "wordGoesOn": true,
+     "statement": 8,
+     "word": 1
+    },
+    {
+     "id": "b127.rB1.1",
+     "bar": 127,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "melisma": true
+    },
+    {
+     "id": "b127.rB1.2",
+     "bar": 127,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b127.rB1.3",
+     "bar": 127,
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "ben",
+     "wordGoesOn": false,
+     "statement": 8,
+     "word": 1
+    },
+    {
+     "id": "b127.rB1.4",
+     "bar": 127,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 55,
+     "pitch": "G3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "und",
+     "wordGoesOn": false,
+     "statement": 8,
+     "word": 2
+    },
+    {
+     "id": "b128.rB1.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "Lie",
+     "wordGoesOn": true,
+     "statement": 8,
+     "word": 2
+    },
+    {
+     "id": "b129.rB1.1",
+     "bar": 129,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b129.rB1.2",
+     "bar": 129,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b130.rB1.1",
+     "bar": 130,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "be!",
+     "wordGoesOn": false,
+     "statement": 8,
+     "word": 2
+    }
+   ]
+  },
+  {
+   "id": "rB2",
+   "name": "Knights, basses 2",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "bass",
+   "notes": [
+    {
+     "id": "b124.rB2.1",
+     "bar": 124,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "dyn": 0.6,
+     "dynEnd": 0.49,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 7,
+     "word": 0
+    },
+    {
+     "id": "b125.rB2.1",
+     "bar": 125,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.49,
+     "dynEnd": 0.41,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 0
+    },
+    {
+     "id": "b125.rB2.2",
+     "bar": 125,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.41,
+     "dynEnd": 0.38,
+     "syllable": "im",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 1
+    },
+    {
+     "id": "b126.rB2.1",
+     "bar": 126,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "syllable": "Glau",
+     "wordGoesOn": true,
+     "statement": 7,
+     "word": 1
+    },
+    {
+     "id": "b127.rB2.1",
+     "bar": 127,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "tied": true
+    },
+    {
+     "id": "b127.rB2.2",
+     "bar": 127,
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b127.rB2.3",
+     "bar": 127,
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b128.rB2.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 48,
+     "pitch": "C3",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "ben!",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 1
+    }
+   ]
+  },
+  {
+   "id": "rB3",
+   "name": "Knights, basses 3",
+   "kind": "voice",
+   "passage": "selig",
+   "clef": "bass",
+   "notes": [
+    {
+     "id": "b124.rB3.1",
+     "bar": 124,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "dyn": 0.6,
+     "dynEnd": 0.49,
+     "syllable": "Se",
+     "wordGoesOn": true,
+     "statement": 7,
+     "word": 0
+    },
+    {
+     "id": "b125.rB3.1",
+     "bar": 125,
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 53,
+     "pitch": "F3",
+     "dyn": 0.49,
+     "dynEnd": 0.41,
+     "syllable": "lig",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 0
+    },
+    {
+     "id": "b125.rB3.2",
+     "bar": 125,
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "dyn": 0.41,
+     "dynEnd": 0.38,
+     "syllable": "im",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 1
+    },
+    {
+     "id": "b126.rB3.1",
+     "bar": 126,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "dyn": 0.38,
+     "dynEnd": 0.38,
+     "syllable": "Glau",
+     "wordGoesOn": true,
+     "statement": 7,
+     "word": 1
+    },
+    {
+     "id": "b127.rB3.1",
+     "bar": 127,
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 46,
+     "pitch": "Bb2",
+     "dyn": 0.38,
+     "dynEnd": 0.39,
+     "melisma": true
+    },
+    {
+     "id": "b128.rB3.1",
+     "bar": 128,
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "dyn": 0.39,
+     "dynEnd": 0.39,
+     "syllable": "ben!",
+     "wordGoesOn": false,
+     "statement": 7,
+     "word": 1
     }
    ]
   },
@@ -37686,6 +38850,352 @@
      "midi": 73,
      "pitch": "Db5",
      "id": "b123.pianoR.19"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b124.pianoR.1"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b124.pianoR.2"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b124.pianoR.3"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 87,
+     "pitch": "Eb6",
+     "tied": true,
+     "id": "b124.pianoR.4"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 80,
+     "pitch": "Ab5",
+     "tied": true,
+     "id": "b124.pianoR.5"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 72,
+     "pitch": "C5",
+     "tied": true,
+     "id": "b124.pianoR.6"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 53,
+     "pitch": "F3",
+     "id": "b125.pianoR.1"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "D",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b125.pianoR.2"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b125.pianoR.3"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "D",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "id": "b125.pianoR.4"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 56,
+     "pitch": "Ab3",
+     "id": "b126.pianoR.1"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "D",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 49,
+     "pitch": "Db3",
+     "id": "b126.pianoR.2"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 56,
+     "pitch": "Ab3",
+     "tied": true,
+     "id": "b126.pianoR.3"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "D",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 49,
+     "pitch": "Db3",
+     "tied": true,
+     "id": "b126.pianoR.4"
+    },
+    {
+     "bar": 132,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b132.pianoR.1"
+    },
+    {
+     "bar": 132,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b132.pianoR.2"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b133.pianoR.1"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 72,
+     "pitch": "C5",
+     "id": "b133.pianoR.2"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b133.pianoR.3"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b133.pianoR.4"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 80,
+     "pitch": "Ab5",
+     "id": "b134.pianoR.1"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b134.pianoR.2"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b134.pianoR.3"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 82,
+     "pitch": "Bb5",
+     "id": "b135.pianoR.1"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b135.pianoR.2"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 84,
+     "pitch": "C6",
+     "id": "b135.pianoR.3"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b135.pianoR.4"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 85,
+     "pitch": "Db6",
+     "id": "b135.pianoR.5"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 2.0,
+     "len": 1.0,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b135.pianoR.6"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 87,
+     "pitch": "Eb6",
+     "id": "b135.pianoR.7"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 1,
+     "voice": "U",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 79,
+     "pitch": "G5",
+     "id": "b135.pianoR.8"
     }
    ]
   },
@@ -55080,6 +56590,274 @@
      "midi": 39,
      "pitch": "Eb2",
      "id": "b123.pianoL.10"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 51,
+     "pitch": "Eb3",
+     "id": "b124.pianoL.1"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 48,
+     "pitch": "C3",
+     "id": "b124.pianoL.2"
+    },
+    {
+     "bar": 124,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b124.pianoL.3"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 44,
+     "pitch": "Ab2",
+     "id": "b125.pianoL.1"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 41,
+     "pitch": "F2",
+     "id": "b125.pianoL.2"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 41,
+     "pitch": "F2",
+     "id": "b125.pianoL.3"
+    },
+    {
+     "bar": 125,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 37,
+     "pitch": "Db2",
+     "id": "b125.pianoL.4"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 41,
+     "pitch": "F2",
+     "id": "b126.pianoL.1"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 37,
+     "pitch": "Db2",
+     "id": "b126.pianoL.2"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 41,
+     "pitch": "F2",
+     "tied": true,
+     "id": "b126.pianoL.3"
+    },
+    {
+     "bar": 126,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 37,
+     "pitch": "Db2",
+     "tied": true,
+     "id": "b126.pianoL.4"
+    },
+    {
+     "bar": 132,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b132.pianoL.1"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 68,
+     "pitch": "Ab4",
+     "id": "b133.pianoL.1"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 3.0,
+     "midi": 65,
+     "pitch": "F4",
+     "id": "b133.pianoL.2"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 65,
+     "pitch": "F4",
+     "id": "b133.pianoL.3"
+    },
+    {
+     "bar": 133,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 3.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "id": "b133.pianoL.4"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 65,
+     "pitch": "F4",
+     "id": "b134.pianoL.1"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 61,
+     "pitch": "Db4",
+     "id": "b134.pianoL.2"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 65,
+     "pitch": "F4",
+     "tied": true,
+     "id": "b134.pianoL.3"
+    },
+    {
+     "bar": 134,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 1.0,
+     "len": 0.5,
+     "midi": 61,
+     "pitch": "Db4",
+     "tied": true,
+     "id": "b134.pianoL.4"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 0.0,
+     "len": 1.0,
+     "midi": 77,
+     "pitch": "F5",
+     "id": "b135.pianoL.1"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "T",
+     "beat": 0.0,
+     "len": 4.0,
+     "midi": 70,
+     "pitch": "Bb4",
+     "id": "b135.pianoL.2"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 1.0,
+     "len": 1.0,
+     "midi": 75,
+     "pitch": "Eb5",
+     "id": "b135.pianoL.3"
+    },
+    {
+     "bar": 135,
+     "passage": "selig",
+     "staff": 2,
+     "voice": "S",
+     "beat": 2.0,
+     "len": 2.0,
+     "midi": 73,
+     "pitch": "Db5",
+     "id": "b135.pianoL.4"
     }
    ]
   }
@@ -55087,7 +56865,7 @@
  "text": {
   "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
   "sources": {
-   "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-88 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+   "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-89 (archive.org/details/parsifaleinbhn00wage), read from the page image",
    "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
    "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
    "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
@@ -55520,6 +57298,153 @@
      "wein-poem",
      "bass-skip"
     ]
+   },
+   {
+    "passage": "selig",
+    "singers": "Knights, basses 2 and 3 (Alle Ritter)",
+    "lines": {
+     "rB2": null,
+     "rB3": null
+    },
+    "german": "Selig im Glauben!",
+    "english": "Blessed in the faith!",
+    "words": [
+     [
+      "Selig",
+      "blessed, and also blissful"
+     ],
+     [
+      "im Glauben",
+      "in the faith (im = in dem, \"in the\")"
+     ]
+    ],
+    "older": {
+     "corder": "Blessed Believing! Blessed in Loving!",
+     "forman": "Blessed in faith! Blessed in love!",
+     "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+    },
+    "notes": [
+     "selig",
+     "selig-poem"
+    ]
+   },
+   {
+    "passage": "selig",
+    "singers": "Knights, basses 1",
+    "lines": {
+     "rB1": null
+    },
+    "german": "Selig im Glauben und Liebe!",
+    "english": "Blessed in the faith and in love!",
+    "words": [
+     [
+      "Selig",
+      "blessed, and also blissful"
+     ],
+     [
+      "im Glauben",
+      "in the faith (im = in dem, \"in the\")"
+     ],
+     [
+      "und Liebe",
+      "and love"
+     ]
+    ],
+    "older": {
+     "corder": "Blessed Believing! Blessed in Loving!",
+     "forman": "Blessed in faith! Blessed in love!",
+     "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+    },
+    "notes": [
+     "selig-poem"
+    ]
+   },
+   {
+    "passage": "selig",
+    "singers": "Knights, tenors 1",
+    "lines": {
+     "rT1": null
+    },
+    "german": "Selig in Lieb' und Glaube!",
+    "english": "Blessed in love and faith!",
+    "words": [
+     [
+      "Selig",
+      "blessed, and also blissful"
+     ],
+     [
+      "in Lieb'",
+      "in love"
+     ],
+     [
+      "und Glaube",
+      "and faith"
+     ]
+    ],
+    "older": {
+     "corder": "Blessed Believing! Blessed in Loving!",
+     "forman": "Blessed in faith! Blessed in love!",
+     "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+    },
+    "notes": [
+     "glaube"
+    ]
+   },
+   {
+    "passage": "selig",
+    "singers": "Knights, tenors 2; youths, tenors (Jünglinge, mittlere Höhe der Kuppel); boys, altos (Knaben, volle Höhe der Kuppel)",
+    "lines": {
+     "rT2": null,
+     "jT": null,
+     "kA": null
+    },
+    "german": "Selig in Liebe!",
+    "english": "Blessed in love!",
+    "words": [
+     [
+      "Selig",
+      "blessed, and also blissful"
+     ],
+     [
+      "in Liebe",
+      "in love (no \"the\" here)"
+     ]
+    ],
+    "older": {
+     "corder": "Blessed Believing! Blessed in Loving!",
+     "forman": "Blessed in faith! Blessed in love!",
+     "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+    },
+    "notes": [
+     "selig"
+    ]
+   },
+   {
+    "passage": "selig",
+    "singers": "Boys, all sopranos, from the full height of the dome",
+    "lines": {
+     "kS": null
+    },
+    "german": "Selig im Glauben!",
+    "english": "Blessed in the faith!",
+    "words": [
+     [
+      "Selig",
+      "blessed, and also blissful"
+     ],
+     [
+      "im Glauben",
+      "in the faith (im = in dem, \"in the\")"
+     ]
+    ],
+    "older": {
+     "corder": "Blessed Believing! Blessed in Loving!",
+     "forman": "Blessed in faith! Blessed in love!",
+     "glyn": "Blessed … the Faithful! Blessed the Loving! (partly unreadable in the scan's machine text)"
+    },
+    "notes": [
+     "selig"
+    ]
    }
   ],
   "notes": {
@@ -55614,6 +57539,18 @@
    "bass-skip": {
     "flag": "who sings what",
     "text": "When the first half of the knights joins in, its basses sing \"Froh im Verein\" and its tenors \"Brudergetreu\", so neither sings the whole line. From zu kämpfen all sing together."
+   },
+   "selig": {
+    "flag": "loaded word",
+    "text": "selig joins two things English keeps apart: blessed by God, and blissfully happy. Der Glaube is both faith and belief. The German has \"the\" with faith (im Glauben) and none with love, so we write \"in the faith\"; Forman's \"in faith\" is close too."
+   },
+   "selig-poem": {
+    "flag": "sung text differs",
+    "text": "The printed poem gives the knights both lines in turn, \"Selig im Glauben! Selig in Liebe!\", then one to the youths and one to the boys. In the score the voices sing different words at the same time and climb from the lowest knights to the boys in the dome."
+   },
+   "glaube": {
+    "flag": "odd in the print",
+    "text": "The first tenors have \"Glau-be!\" where ordinary grammar wants Glauben. We keep what is printed; check it against the full score."
    }
   },
   "stage": [
@@ -55646,6 +57583,12 @@
     "beat": 0,
     "german": "Die 4 Knaben, nachdem sie den Schrein verschlossen, nehmen nun die zwei Weinkrüge, sowie die zwei Brodkörbe, welche Amfortas zuvor durch das Schwenken des Grals-Kelches über sie gesegnet hatte, von dem Altartische, vertheilen das Brod an die Ritter und füllen die vor ihnen stehenden Becher mit Wein. Die Ritter lassen sich zum Mahle nieder, so auch Gurnemanz, welcher einen Platz neben sich leer hält und Parsifal durch ein Zeichen zur Theilnehmung am Mahle einlädt: Parsifal bleibt aber, starr und stumm, wie gänzlich entrückt, zur Seite stehen.",
     "english": "The four boys, having locked the shrine, now take from the altar table the two wine jugs and the two bread baskets, which Amfortas had blessed by moving the Grail cup over them; they share out the bread to the knights and fill the cups in front of them with wine. The knights sit down to the meal, and so does Gurnemanz, who keeps a place empty beside him and invites Parsifal with a sign to take part; but Parsifal stays standing to one side, stiff and silent, as if wholly carried away."
+   },
+   {
+    "bar": 131,
+    "beat": 0,
+    "german": "Die Ritter haben sich erhoben und schreiten von beiden Seiten auf sich zu, um während des Folgenden sich feierlich zu umarmen.",
+    "english": "The knights have risen and walk towards each other from both sides, to embrace solemnly during what follows."
    }
   ],
   "second_reading": {

@@ -472,3 +472,70 @@ T1 122 | 0+1:D4,D3 1+1:Db4,Db3 2+1:C4,C3 3+0.75:Bb3,Bb2 3.75+0.25:Bb3,Bb2
 U1 123 | 0+2:Ab5 2+0.5:Bb5 2.5+0.5:C6 3+0.5:Db6 3.5+0.5:Eb6
 D1 123 | 0+1.5:F5,Db5,Bb4 1.5+0.5:Eb5,C5 2+0.5:F5,Db5 2.5+0.5:G5,Eb5 3+0.5:Ab5,F5 3.5+0.5:Bb5,G5,Db5
 T1 123 | 0+1:Ab3,Ab2 1+1:G3,G2 2+1:F3,F2 3+0.75:Eb3,Eb2 3.75+0.25:Eb3,Eb2
+# ---- p. 89, to the double bar before 6/4. "Langsam", four flats. The choirs sing alone for five bars (127-131).
+# Youths' and knights' tenors are printed an octave higher. Tenor 1 bar 132: the print has "Glau-be!", without n.
+P selig 124 135
+V kS 130 | 0+4:Ab4=Se-
+V kS 131 | 0+1:Bb4=_ 1+1:C5=_ 2+1:Db5=lig 3+1:Eb5=im
+V kS 132 | 0+4:Eb5=Glau-
+V kS 133 | 0+4:F5=_
+V kS 134 | 0+4:F5=~
+V kS 135 | 0+3:F5=~ 3+1:Eb5=ben!
+V kA 128 | 0+4:Eb4=Se-
+V kA 129 | 0+3:F4=lig 3+1:Ab4=in
+V kA 130 | 0+4:Ab4=Lie-
+V kA 131 | 0+1:Db4=_ 1+1:Eb4=_ 2+1:F4=_ 3+1:G4=_
+V kA 132 | 0+1:Ab4=be!
+V jT 128 | 0+4:Eb4=Se-
+V jT 129 | 0+3:F4=lig 3+1:Ab4=in
+V jT 130 | 0+4:F4=Lie-
+V jT 131 | 0+1:F4=~ 1+1:Eb4=_ 2+2:Db4=_
+V jT 132 | 0+1:C4=be!
+V rT1 126 | 0+4:Ab3=Se-
+V rT1 127 | 0+1:Bb3=_ 1+1:C4=_ 2+1:Db4=lig 3+1:Eb4=in
+V rT1 128 | 0+2:Eb4=Lieb' 2+2:C4=_
+V rT1 129 | 0+3:C4=~ 3+1:Db4=und
+V rT1 130 | 0+4:Db4=Glau-
+V rT1 131 | 0+4:Bb3=_
+V rT1 132 | 0+1:Ab3=be!
+V rT2 126 | 0+4:Ab3=Se-
+V rT2 127 | 0+1:Bb3=_ 1+1:C4=_ 2+1:Db4=lig 3+1:Eb4=in
+V rT2 128 | 0+4:C4=Lie-
+V rT2 129 | 0+3:Ab3=_ 3+1:F3=_
+V rT2 130 | 0+1:F3=be!
+V rB1 124 | 0+4:Eb3=Se-
+V rB1 125 | 0+3:F3=lig 3+1:Ab3=im
+V rB1 126 | 0+4:Ab3=Glau-
+V rB1 127 | 0+1:Db3=_ 1+1:Eb3=_ 2+1:F3=ben 3+1:G3=und
+V rB1 128 | 0+4:Ab3=Lie-
+V rB1 129 | 0+3:F3=_ 3+1:Db3=_
+V rB1 130 | 0+1:Db3=be!
+V rB2 124 | 0+4:Eb3=Se-
+V rB2 125 | 0+3:F3=lig 3+1:Ab3=im
+V rB2 126 | 0+4:F3=Glau-
+V rB2 127 | 0+1:F3=~ 1+1:Eb3=_ 2+2:Db3=_
+V rB2 128 | 0+1:C3=ben!
+V rB3 124 | 0+4:Eb3=Se-
+V rB3 125 | 0+3:F3=lig 3+1:Ab3=im
+V rB3 126 | 0+4:Db3=Glau-
+V rB3 127 | 0+4:Bb2=_
+V rB3 128 | 0+1:Ab2=ben!
+U1 124 | 0+1:Eb6,Ab5,C5 1+0.5:^Eb6,^Ab5,^C5
+T1 124 | 0+4:Eb3,C3,Ab2
+U1 125 | 0+3:F3 3+1:Ab3
+D1 125 | 0+3:C3 3+1:Db3
+S1 125 | 0+3:Ab2 3+1:F2
+T1 125 | 0+3:F2 3+1:Db2
+U1 126 | 0+1:Ab3 1+0.5:^Ab3
+D1 126 | 0+1:Db3 1+0.5:^Db3
+S1 126 | 0+1:F2 1+0.5:^F2
+T1 126 | 0+1:Db2 1+0.5:^Db2
+U1 132 | 0+4:Eb5,C5
+T1 132 | 0+4:Ab4
+U1 133 | 0+3:F5,C5 3+1:Ab5,Db5
+T1 133 | 0+3:Ab4,F4 3+1:F4,Db4
+U1 134 | 0+4:Ab5,F5,Db5
+T1 134 | 0+1:F4,Db4 1+0.5:^F4,^Db4
+U1 135 | 0+1:Bb5,Db5 1+1:C6,Eb5 2+1:Db6,F5 3+1:Eb6,G5
+S1 135 | 0+1:F5 1+1:Eb5 2+2:Db5
+T1 135 | 0+4:Bb4
