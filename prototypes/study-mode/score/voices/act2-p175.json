@@ -1176,7 +1176,7 @@
    ],
    "singers": "Parsifal (tenor)",
    "german": "Ha! dieser Kuss!...",
-   "english": "Ah! This kiss!",
+   "english": "Ha! This kiss!",
    "words": [
     [
      "Ha!",
@@ -1363,7 +1363,7 @@
    ],
    "singers": "Kundry (soprano)",
    "german": "Seit Ewigkeiten harre ich deiner, des Heiland's_ ach! so spät! den einst ich kühn geschmäh't.",
-   "english": "For eternities I have waited for you, the saviour, ah! so late! whom once I boldly reviled.",
+   "english": "For eternities I have waited for you, the Saviour, ah! so late! whom once I boldly reviled.",
    "words": [
     [
      "Seit Ewigkeiten",
@@ -1418,7 +1418,8 @@
     "harren",
     "heiland",
     "heiland-who",
-    "poem-schmaeht"
+    "poem-schmaeht",
+    "heiland-capital"
    ]
   },
   {
@@ -1850,7 +1851,7 @@
    ],
    "singers": "Kundry (soprano)",
    "german": "Den ich ersehnt in Todesschmachten, den ich erkannt, den blöd' Verlachten: lass' mich an seinem Busen weinen, nur eine Stunde mich dir vereinen, und ob mich Gott und Welt verstösst, in dir entsündigt sein und erlös't!",
-   "english": "Him for whom I longed in deathly yearning, him whom I recognised, the one I dully laughed to scorn: let me weep on his breast, for one hour only unite myself with you, and though God and world cast me out, in you be cleansed of sin and redeemed!",
+   "english": "Him for whom I longed in deathly languishing, him whom I recognised, the one I dully laughed to scorn: let me weep on his breast, for one hour only unite myself with you, and though God and world cast me out, in you be cleansed of sin and redeemed!",
    "words": [
     [
      "Den",
@@ -2215,6 +2216,10 @@
   "print-auge": {
    "flag": "print",
    "text": "The score prints Aug- at the foot of one page and ge on the next. We read Auge."
+  },
+  "heiland-capital": {
+   "flag": "a choice",
+   "text": "Kundry gives Parsifal the title of the one she once reviled: des Heiland's, \"the Saviour\". German writes every noun with a capital, so it cannot show whether she takes him for that Saviour come again or for a saviour of her own. We write \"the Saviour\", as everywhere else. A German scholar should decide."
   }
  },
  "stage": [

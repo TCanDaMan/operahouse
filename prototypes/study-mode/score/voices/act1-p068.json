@@ -1,10 +1,14 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 68-78 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 68-78 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
  },
- "older_checked": false,
- "poem_checked": false,
+ "older_checked": true,
+ "poem_checked": true,
  "second_reading": {
   "by": "Transcribe Parsifal's walk to the Grail",
   "bars": [
@@ -87,7 +91,10 @@
      "not guided, without his escort"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "unguided by my Saver?",
+    "forman": "unguided by the Saver?"
+   },
    "notes": [
     "retter-start",
     "retter"
@@ -107,7 +114,10 @@
      "woe, a cry of pain"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Woe's me!",
+    "forman": "Woe to me, woe!"
+   },
    "notes": []
   },
   {
@@ -128,7 +138,10 @@
      "for the torment (\"of\" form)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Woe, alas, the pain!",
+    "forman": "The throb! The sting!"
+   },
    "notes": [
     "qual-of"
    ]
@@ -163,7 +176,10 @@
      "the office, the sacred duty"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "My father, oh once again Assume the office thou!",
+    "forman": "My father, oh! once further do thou the holy work!"
+   },
    "notes": [
     "amt"
    ]
@@ -190,7 +206,10 @@
      "die"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Live on! Live and let me perish.",
+    "forman": "Live! oh, live and let me die!"
+   },
    "notes": []
   },
   {
@@ -235,7 +254,10 @@
      "to serve him"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Entombed I live still, by the Grace of God; Too feeble am I now to serve Him:",
+    "forman": "The grave I live in by the Saver's name; but old and weak am I to serve him;"
+   },
    "notes": [
     "heiland",
     "huld",
@@ -264,7 +286,10 @@
      "your guilt, your debt"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "In works for Him thy guilt efface!",
+    "forman": "by service wipe away thy blame!"
+   },
    "notes": [
     "buess",
     "schuld"
@@ -288,7 +313,10 @@
      "the Grail"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Uncover the Grail!",
+    "forman": "Unmuffle the Grail!"
+   },
    "notes": []
   },
   {
@@ -305,7 +333,10 @@
      "no"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "No!",
+    "forman": "No!"
+   },
    "notes": []
   },
   {
@@ -330,7 +361,10 @@
      "un-uncovered, not unveiled"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Leave it unrevealed!",
+    "forman": "Leave it from me shut!"
+   },
    "notes": [
     "ihn-gral"
    ]
@@ -349,7 +383,10 @@
      "oh"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh!",
+    "forman": "Oh!"
+   },
    "notes": []
   },
   {
@@ -406,7 +443,10 @@
      "delights, enraptures"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "May no one, no one know the anguish dire Awaked in me by that which raptures ye!",
+    "forman": "By none, by none can measured be the pang I suffer at the sight that feeds your souls!"
+   },
    "notes": [
     "entzueckt"
    ]
@@ -453,10 +493,14 @@
      "to be condemned, damned"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "What is the wound and all its torture wild, 'Gainst the distress, the pangs of hell, In this high post, accurst to dwell!",
+    "forman": "What is the wound and what its burning bite beside this hell that harrows me, to such a work so ... cursed to be!"
+   },
    "notes": [
     "noth",
-    "amt"
+    "amt",
+    "poem-12"
    ]
   },
   {
@@ -513,7 +557,10 @@
      "its blessing"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Woeful inheritance on me pressed, I, only sinner 'mid the blessed, The holy house to guard for others And pray for blessings upon my purer brothers!",
+    "forman": "Woefullest guerdon to me its winner! I, only of all, the single sinner, to serve the shrine before my brothers and pray its blessing down on sinless others!"
+   },
    "notes": [
     "verfallen",
     "heiligthum",
@@ -539,7 +586,10 @@
      "punishment"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Oh chast'ning",
+    "forman": "Oh, stroke"
+   },
    "notes": []
   },
   {
@@ -576,7 +626,10 @@
      "one rich in grace"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "chast'ning dire! descended From, ah! the Almighty One offended.",
+    "forman": "more dread than ever yet did spring from heav'n's at length offended Mercy-King!"
+   },
    "notes": [
     "gnadenreich",
     "gekraenkt"
@@ -632,7 +685,10 @@
      "I must come, must reach"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "For grace and for compassion yearning My panting heart is riven; In deepest soul's repentance burning By Him to be forgiven.",
+    "forman": "For Him and for his holy greeting I yearn with thirst like fire; by penance only comes the meeting ... and deepest heart's-desire:"
+   },
    "notes": [
     "weihegruss",
     "michs-verlangen",
@@ -682,10 +738,14 @@
      "falls"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The hour is nigh, The ray descends upon the vessel divine; The veil is raised,",
+    "forman": "the hour is near: the gleam floats down upon the holy work; the veil is dropped:"
+   },
    "notes": [
     "werk",
-    "vision"
+    "vision",
+    "poem-17"
    ]
   },
   {
@@ -934,7 +994,10 @@
      "stills, staunches"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "The sacred stream that in the crystal flows With strength and radiant lustre glows; By this delight but filled with anguish sore, The heavenly fount of blood Into my heart I feel to pour; My own life current's iniquitous flood In delirious flight Backward within me rushes: Toward the world where sin has might With wildest dread it gushes. Again it forces the door From which now the stream doth pour, Here through the wound, like His 'tis here, Inflicted by a stroke of that same spear. As in our Redeemer, the selfsame place, From which with tears of blood burning The Son of Man wept over man's disgrace With sacred pity yearning; And from which in me, in this sacred mountain, While holding high gifts beyond measure, Our redemption's healing treasure, The hot and sinful blood doth surge, Ever renewed from my yearnings' fountain, Which no expiation yet can purge.",
+    "forman": "the blood of heav'n within the vessel's deep in flame is lifted from its sleep; pierced with the smart of joy's all-blessed taste, the flush of the holy flood into my heart I feel it haste: the wave of my body's own sinful blood to flight headlong is hurled, in whirl-streams back it is given to the sin-ward-yearning world, in wild unwillingness driven; afresh it forces the door whence now it begins to pour, here from the wound, the like of His, which doing of the selfsame weapon is that gave the Redeemer his gaping bane, from which in bloody rivers He wept with the fulness of fellow-pain for men his murder-givers; and from which in me, at holiest hour, the God-sent chattels' guarder, the salvation-balsam's warder, the burning sinner-blood is launched, fresh from the seething well whose shower is, ah! by no penance to be staunched!"
+   },
    "notes": [
     "vision",
     "weihegruss",
@@ -954,7 +1017,8 @@
     "sehnen",
     "pflegen",
     "des-balsams",
-    "stillt"
+    "stillt",
+    "poem-18"
    ]
   },
   {
@@ -971,7 +1035,10 @@
      "mercy, pity that helps"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Have mercy!",
+    "forman": "Have mercy!"
+   },
    "notes": [
     "erbarmen"
    ]
@@ -990,7 +1057,10 @@
      "mercy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Have mercy!",
+    "forman": "Have mercy!"
+   },
    "notes": [
     "erbarmen"
    ]
@@ -1013,10 +1083,14 @@
      "one who has mercy on all"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "God of pity,",
+    "forman": "Fount of mercy,"
+   },
    "notes": [
     "all-er",
-    "erbarmen"
+    "erbarmen",
+    "poem-21"
    ]
   },
   {
@@ -1037,7 +1111,10 @@
      "mercy"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "oh! have mercy!",
+    "forman": "show me mercy!"
+   },
    "notes": [
     "erbarmen"
    ]
@@ -1092,7 +1169,10 @@
      "may become well (a verb)"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Take all I cherish. Give me but healing, That pure I may perish, Holiness feeling.",
+    "forman": "From my birthright unbind me, healed let me die, that pure thou may find me when brought to thine eye!"
+   },
    "notes": [
     "gesunde"
    ]
@@ -1131,7 +1211,10 @@
      "I chose"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "\"By pity 'lightened, The guileless Fool, Wait for him, My chosen tool.\"",
+    "forman": "\"The spotless fool by fellow-pain who knows; wait for him, whom I forechose.\""
+   },
    "notes": [
     "mitleid",
     "wissend",
@@ -1184,7 +1267,8 @@
     "harren",
     "harre-sein",
     "erkor",
-    "two-wordings"
+    "two-wordings",
+    "poem-25"
    ]
   },
   {
@@ -1261,11 +1345,15 @@
      "today"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Thus came to thee the fiat. Wait on in hope: Fulfil thy duty now!",
+    "forman": "So sent thee was the message, wait without fear; the service do to-day!"
+   },
    "notes": [
     "harren",
     "amt",
-    "walte"
+    "walte",
+    "poem-27"
    ]
   },
   {
@@ -1286,7 +1374,10 @@
      "the Grail"
     ]
    ],
-   "older": {},
+   "older": {
+    "corder": "Uncover the Grail!",
+    "forman": "Unmuffle the Grail!"
+   },
    "notes": []
   }
  ],
@@ -1494,6 +1585,30 @@
   "walte": {
    "flag": "loaded word",
    "text": "walten takes the \"of\" form here, des Amtes: to preside over, to carry out with authority."
+  },
+  "poem-12": {
+   "flag": "sung text differs",
+   "text": "The printed poem has verflucht zu sein, \"to be cursed\"; the score has verdammt, \"damned, condemned\". Corder and Forman translated the poem."
+  },
+  "poem-17": {
+   "flag": "sung text differs",
+   "text": "The printed poem has die Hülle sinkt, \"the veil sinks\", and der Lichtstrahl, \"the beam of light\"; the score has fällt, \"falls\", and ein, \"a\"."
+  },
+  "poem-18": {
+   "flag": "sung text differs",
+   "text": "The last word is stillt, \"stills\", in the score. The printed poem has the older stille, \"may still\". Same sense."
+  },
+  "poem-21": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Allerbarmer, ach! Erbarmen!; the score has Du All-Erbarmer!, addressing God directly as \"you\"."
+  },
+  "poem-25": {
+   "flag": "sung text differs",
+   "text": "The printed poem gives the prophecy here once, sung by the boys: Durch Mitleid wissend, der reine Thor: harre sein, den ich erkor. The wording Der mitleidvoll reine Thor, \"the pure fool full of compassion\", is not in it."
+  },
+  "poem-27": {
+   "flag": "sung text differs",
+   "text": "The printed poem has So ward es dir verkündet, \"announced to you\"; the score has verhiessen, \"promised\"."
   }
  },
  "stage": [
@@ -1537,7 +1652,7 @@
    "bar": 175,
    "beat": 0,
    "german": "(Die Knaben nehmen die Decke vom goldenen Schreine, entnehmen ihm eine antike Krystall-Schale, von welcher sie ebenfalls eine Verhüllung hinwegnehmen und setzen diese vor AMFORTAS hin.)",
-   "english": "(The boys take the cover from the golden shrine, take out of it an ancient crystal bowl, from which they likewise remove a covering, and set it down in front of Amfortas.)"
+   "english": "(The boys take the cover from the golden shrine, take out of it an ancient crystal cup, from which they likewise remove a covering, and set it down in front of Amfortas.)"
   }
  ]
 }

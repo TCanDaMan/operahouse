@@ -1,0 +1,1860 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 133-146 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed. A line left without an older version has no counterpart there, or repeats another."
+ },
+ "poem_checked": true,
+ "older_checked": true,
+ "second_reading": {"by": "Transcribe swan scene and first Flowermaidens", "bars": [11, 16, 23, 26, 27, 32, 41, 42, 64, 67, 73, 76, 77, 78, 79, 88, 93, 96, 99, 104, 111, 118, 121, 123, 128, 129, 131, 134], "differences": [], "note": "0 of 28 bars wrong (23 drawn, 5 chosen as doubtful: 23, 121, 128, 129, 134). Not fully blind: the first reader's S1 lines were seen before typing. Differences were the second reader's own slips (names of singers' lines, a clef in bar 32) or two ways of writing the same tie. The doubtful places were read the same way: no flat printed before G3 in bars 128 and 129, E natural 4 in bar 134, no dot on the first trilled note in bar 23. Outside the sample, every bar with two neighbouring notes in a chord with a sharp or flat, or with a note altered and altered back, was also compared with the scan: nothing wrong. Then every slur and tie of all 139 bars was compared with the scan by another reader (one reader): 29 ties missing, 25 of them the short ties inside the maidens' turns, 3 ties too many (bars 12, 87, 130), 11 slurs missing, 10 wrong; all corrected. Doubtful: bar 13, last beat, and bar 87, beats 2 to 3."},
+ "statements": [
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "c2b",
+    "c2bb",
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Bist du uns hold bleib' nicht fern von uns.",
+   "english": "If you are fond of us, do not stay away from us.",
+   "words": [
+    [
+     "Bist du",
+     "if you are"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "hold",
+     "fond, kindly disposed"
+    ],
+    [
+     "bleib' nicht",
+     "do not stay"
+    ],
+    [
+     "fern",
+     "far, away"
+    ],
+    [
+     "von uns",
+     "from us"
+    ]
+   ],
+   "older": {
+    "corder": "If thou art friendly come more nigh.",
+    "forman": "If us thou art fain for, pass not by:",
+    "glyn": "Art thou our friend, stay not afar"
+   },
+   "notes": [
+    "hold",
+    "bist-if",
+    "poem-0"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group",
+   "german": "So bleib' nicht fern!",
+   "english": "Then do not stay away!",
+   "words": [
+    [
+     "So",
+     "so, then"
+    ],
+    [
+     "bleib' nicht",
+     "do not stay"
+    ],
+    [
+     "fern",
+     "far, away"
+    ]
+   ],
+   "older": {
+    "glyn": "Stay not afar"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "c2a",
+    "c2ab"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "bleib' nicht fern von uns.",
+   "english": "Do not stay away from us.",
+   "words": [
+    [
+     "bleib' nicht",
+     "do not stay"
+    ],
+    [
+     "fern",
+     "far, away"
+    ],
+    [
+     "von uns",
+     "from us"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Und willst du uns nicht schelten",
+   "english": "And if you will not scold us,",
+   "words": [
+    [
+     "Und",
+     "and"
+    ],
+    [
+     "willst du",
+     "if you will, if you want"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "schelten",
+     "(to) scold"
+    ]
+   ],
+   "older": {
+    "corder": "Let kindness be accorded,",
+    "forman": "and of blame if thou spare us the burden,",
+    "glyn": "And so thou wilt not chide us,"
+   },
+   "notes": [
+    "shared",
+    "bist-if"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "wir werden dir's entgelten:",
+   "english": "we will repay you for it:",
+   "words": [
+    [
+     "wir werden",
+     "we will"
+    ],
+    [
+     "dir's",
+     "you … for it"
+    ],
+    [
+     "entgelten",
+     "(to) repay, make good"
+    ]
+   ],
+   "older": {
+    "corder": "And thou shalt be rewarded:",
+    "forman": "we have for thee thy guerdon;",
+    "glyn": "reward wilt find beside us."
+   },
+   "notes": [
+    "shared",
+    "entgelten"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group",
+   "german": "Wir spielen nicht um Gold.",
+   "english": "We do not play for gold.",
+   "words": [
+    [
+     "Wir spielen",
+     "we play"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "um",
+     "for (a stake)"
+    ],
+    [
+     "Gold",
+     "gold"
+    ]
+   ],
+   "older": {
+    "corder": "For gold we do not play,",
+    "forman": "for gold we do not play,",
+    "glyn": "'Tis not for gold we play."
+   },
+   "notes": [
+    "um"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Wir spielen um Minne's Sold.",
+   "english": "We play for love's wages.",
+   "words": [
+    [
+     "Wir spielen",
+     "we play"
+    ],
+    [
+     "um",
+     "for"
+    ],
+    [
+     "Minne's",
+     "love's"
+    ],
+    [
+     "Sold",
+     "pay, wages, reward"
+    ]
+   ],
+   "older": {
+    "corder": "But only for love's sweet pay.",
+    "forman": "we look but to love for pay;"
+   },
+   "notes": [
+    "minne",
+    "sold",
+    "um"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "Willst auf Trost du uns sinnen,",
+   "english": "If you would think of comfort for us,",
+   "words": [
+    [
+     "Willst … du",
+     "if you want"
+    ],
+    [
+     "auf Trost",
+     "of comfort"
+    ],
+    [
+     "uns",
+     "for us"
+    ],
+    [
+     "sinnen",
+     "(to) think of, plan for"
+    ]
+   ],
+   "older": {
+    "corder": "Wouldst thou console us rightly",
+    "forman": "with it if thou soothe our trouble,"
+   },
+   "notes": [
+    "shared",
+    "trost",
+    "poem-7"
+   ]
+  },
+  {
+   "passage": "Do not stay away",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "sollst den du uns abgewinnen!",
+   "english": "that you shall win from us!",
+   "words": [
+    [
+     "sollst … du",
+     "you shall"
+    ],
+    [
+     "den",
+     "that (Trost, comfort, or Sold, wages)"
+    ],
+    [
+     "uns",
+     "from us"
+    ],
+    [
+     "abgewinnen",
+     "win (in play) from"
+    ]
+   ],
+   "older": {
+    "corder": "Then win it from us, and lightly.",
+    "forman": "we back will yield it thee double."
+   },
+   "notes": [
+    "shared",
+    "den",
+    "poem-7"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Lasset den Knaben!",
+   "english": "Leave the boy alone!",
+   "words": [
+    [
+     "Lasset",
+     "let (go), leave alone"
+    ],
+    [
+     "den Knaben",
+     "the boy"
+    ]
+   ],
+   "older": {
+    "corder": "Touch not the stripling!",
+    "forman": "Back from the boy, thou!",
+    "glyn": "Leave ye our playmate!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Er gehöret mir",
+   "english": "He belongs to me",
+   "words": [
+    [
+     "Er gehöret",
+     "he belongs"
+    ],
+    [
+     "mir",
+     "to me"
+    ]
+   ],
+   "older": {
+    "corder": "He's for none but me.",
+    "forman": "To me he belongs.",
+    "glyn": "He is mine alone!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g1a",
+    "g1c"
+   ],
+   "singers": "First group, 1st maiden; First group, 3rd maiden",
+   "german": "Nein!",
+   "english": "No!",
+   "words": [
+    [
+     "Nein!",
+     "no!"
+    ]
+   ],
+   "older": {
+    "corder": "No!",
+    "forman": "No!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c"
+   ],
+   "singers": "First choir",
+   "german": "Nein! Mir!",
+   "english": "No! To me!",
+   "words": [
+    [
+     "Nein!",
+     "no!"
+    ],
+    [
+     "Mir!",
+     "to me!"
+    ]
+   ],
+   "older": {
+    "corder": "No! Me!",
+    "forman": "No! To me!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group",
+   "german": "Ha! die Falschen!",
+   "english": "Ha! the false ones!",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "die Falschen",
+     "the false ones, the cheats"
+    ]
+   ],
+   "older": {
+    "corder": "Ah, the minxes!",
+    "forman": "Ah, the tricksters!"
+   },
+   "notes": [
+    "falschen",
+    "poem-13"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "c2a",
+    "c2ab"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "Ha! die Falschen! Sie schmückten heimlich sich! Die Falschen!",
+   "english": "Ha! the false ones! They decked themselves out in secret! The false ones!",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "die Falschen",
+     "the false ones, the cheats"
+    ],
+    [
+     "Sie schmückten",
+     "they adorned, decked out"
+    ],
+    [
+     "heimlich",
+     "secretly"
+    ],
+    [
+     "sich",
+     "themselves"
+    ],
+    [
+     "Die Falschen",
+     "the false ones"
+    ]
+   ],
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
+   "notes": [
+    "falschen",
+    "schmuecken",
+    "poem-13"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "c2b",
+    "c2bb"
+   ],
+   "singers": "Second choir, 2nd sopranos",
+   "german": "Ha! die Falschen! Sie schmückten heimlich sich, sie schmückten heimlich sich.",
+   "english": "Ha! the false ones! They decked themselves out in secret, they decked themselves out in secret.",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "die Falschen",
+     "the false ones, the cheats"
+    ],
+    [
+     "Sie schmückten",
+     "they adorned, decked out"
+    ],
+    [
+     "heimlich",
+     "secretly"
+    ],
+    [
+     "sich",
+     "themselves"
+    ],
+    [
+     "sie schmückten",
+     "they adorned"
+    ],
+    [
+     "heimlich",
+     "secretly"
+    ],
+    [
+     "sich",
+     "themselves"
+    ]
+   ],
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
+   "notes": [
+    "falschen",
+    "schmuecken",
+    "poem-13"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Ha! die Falschen! Sie schmückten heimlich sich.",
+   "english": "Ha! the false ones! They decked themselves out in secret.",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "die Falschen",
+     "the false ones, the cheats"
+    ],
+    [
+     "Sie schmückten",
+     "they adorned, decked out"
+    ],
+    [
+     "heimlich",
+     "secretly"
+    ],
+    [
+     "sich",
+     "themselves"
+    ]
+   ],
+   "older": {
+    "corder": "Ah, the minxes! They've slily adorned them.",
+    "forman": "Ah, the tricksters! To deck without telling!"
+   },
+   "notes": [
+    "falschen",
+    "schmuecken",
+    "poem-13"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g2a",
+    "g2b"
+   ],
+   "singers": "Second group, 1st maiden; Second group, 2nd maiden",
+   "german": "Sie schmückten sich heimlich.",
+   "english": "They decked themselves out in secret.",
+   "words": [
+    [
+     "Sie schmückten",
+     "they adorned, decked out"
+    ],
+    [
+     "sich",
+     "themselves"
+    ],
+    [
+     "heimlich",
+     "secretly"
+    ]
+   ],
+   "older": {
+    "corder": "They've slily adorned them.",
+    "forman": "To deck without telling!"
+   },
+   "notes": [
+    "schmuecken"
+   ]
+  },
+  {
+   "passage": "The first maidens return as flowers",
+   "lines": [
+    "g2c"
+   ],
+   "singers": "Second group, 3rd maiden",
+   "german": "Ha! die Falschen!",
+   "english": "Ha! the false ones!",
+   "words": [
+    [
+     "Ha!",
+     "ha!"
+    ],
+    [
+     "die Falschen",
+     "the false ones, the cheats"
+    ]
+   ],
+   "older": {
+    "corder": "Ah, the minxes!",
+    "forman": "Ah, the tricksters!"
+   },
+   "notes": [
+    "falschen",
+    "poem-13"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c"
+   ],
+   "singers": "First choir",
+   "german": "Komm'! Komm'! Holder Knabe!",
+   "english": "Come! Come! Lovely boy!",
+   "words": [
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Komm'! Oh holder Knabe!",
+   "english": "Come! O lovely boy!",
+   "words": [
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c"
+   ],
+   "singers": "First choir",
+   "german": "Komm'! Komm'! Lass' mich dir blühen!",
+   "english": "Come! Come! Let me blossom for you!",
+   "words": [
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Lass' mich",
+     "let me"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "blühen",
+     "(to) blossom, bloom"
+    ]
+   ],
+   "older": {
+    "corder": "Come! Come! I'll be thy flower!",
+    "forman": "Be mine! Be mine! in bloom before thee,"
+   },
+   "notes": [
+    "erbluehen"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Holder Knabe, dir zur Wonn' und Labe gilt mein minniges Mühen!",
+   "english": "Lovely boy, my loving toil is all for your bliss and refreshment!",
+   "words": [
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "zur Wonn'",
+     "for bliss, delight"
+    ],
+    [
+     "und Labe",
+     "and refreshment"
+    ],
+    [
+     "gilt",
+     "is meant for, is aimed at"
+    ],
+    [
+     "mein minniges",
+     "my loving"
+    ],
+    [
+     "Mühen",
+     "toil, taking pains"
+    ]
+   ],
+   "older": {
+    "corder": "Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
+   "notes": [
+    "hold",
+    "wonne",
+    "labe",
+    "gelten",
+    "minnig",
+    "poem-22"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1c"
+   ],
+   "singers": "First group, 3rd maiden",
+   "german": "dir zur Labe gilt mein minniges Mühen!",
+   "english": "my loving toil is all for your refreshment!",
+   "words": [
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "zur Labe",
+     "for refreshment"
+    ],
+    [
+     "gilt",
+     "is meant for, is aimed at"
+    ],
+    [
+     "mein minniges",
+     "my loving"
+    ],
+    [
+     "Mühen",
+     "toil, taking pains"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "labe",
+    "gelten",
+    "minnig",
+    "poem-22"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c"
+   ],
+   "singers": "First choir",
+   "german": "Komm'! Dir zur Wonn' und Labe gilt mein minniges Mühen!",
+   "english": "Come! My loving toil is all for your bliss and refreshment!",
+   "words": [
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Dir",
+     "for you"
+    ],
+    [
+     "zur Wonn'",
+     "for bliss, delight"
+    ],
+    [
+     "und Labe",
+     "and refreshment"
+    ],
+    [
+     "gilt",
+     "is meant for, is aimed at"
+    ],
+    [
+     "mein minniges",
+     "my loving"
+    ],
+    [
+     "Mühen",
+     "toil, taking pains"
+    ]
+   ],
+   "older": {
+    "corder": "Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
+   "notes": [
+    "wonne",
+    "labe",
+    "gelten",
+    "minnig",
+    "poem-22"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Komm', holder Knabe!",
+   "english": "Come, lovely boy!",
+   "words": [
+    [
+     "Komm'",
+     "come"
+    ],
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Holder Knabe!",
+   "english": "Lovely boy!",
+   "words": [
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {
+    "corder": "Handsome stripling,",
+    "forman": "Thou sweet new-comer,"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c",
+    "c2a",
+    "c2ab",
+    "c2b",
+    "c2bb",
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "First choir; Second choir",
+   "german": "Komm'! Komm'! holder Knabe!",
+   "english": "Come! Come! lovely boy!",
+   "words": [
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "Komm'!",
+     "come!"
+    ],
+    [
+     "holder",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {
+    "corder": "Come! Come! Handsome stripling,",
+    "forman": "Be mine! Be mine! Thou sweet new-comer,"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1a",
+    "g2a"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden",
+   "german": "Lass' mich dir erblühen, dir zu wonniger Labe gilt unser minniges Müh'n!",
+   "english": "Let me bloom for you; our loving toil is all for your blissful refreshment!",
+   "words": [
+    [
+     "Lass' mich",
+     "let me"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "erblühen",
+     "burst into bloom"
+    ],
+    [
+     "dir",
+     "for you"
+    ],
+    [
+     "zu wonniger",
+     "for blissful"
+    ],
+    [
+     "Labe",
+     "refreshment"
+    ],
+    [
+     "gilt",
+     "is meant for, is aimed at"
+    ],
+    [
+     "unser minniges",
+     "our loving"
+    ],
+    [
+     "Müh'n",
+     "toil, taking pains"
+    ]
+   ],
+   "older": {
+    "corder": "I'll be thy flower! Sweetly dancing and rippling Bliss unshadowed I'll shower.",
+    "forman": "in bloom before thee, with breath like fresh'ning summer, I waft my love-balm o'er thee."
+   },
+   "notes": [
+    "erbluehen",
+    "wonne",
+    "labe",
+    "gelten",
+    "minnig",
+    "poem-22"
+   ]
+  },
+  {
+   "passage": "Come, lovely boy",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c",
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c",
+    "c2a",
+    "c2ab",
+    "c2b",
+    "c2bb",
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden; First choir; Second choir",
+   "german": "Wonn' und Labe gilt unser minniges Müh'n!",
+   "english": "Our loving toil is all for bliss and refreshment!",
+   "words": [
+    [
+     "Wonn'",
+     "bliss, delight"
+    ],
+    [
+     "und Labe",
+     "and refreshment"
+    ],
+    [
+     "gilt",
+     "is meant for, is aimed at"
+    ],
+    [
+     "unser minniges",
+     "our loving"
+    ],
+    [
+     "Müh'n",
+     "toil, taking pains"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wonne",
+    "labe",
+    "gelten",
+    "minnig",
+    "poem-22"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wie duftet ihr hold!",
+   "english": "How sweetly you smell!",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "duftet ihr",
+     "you smell, give out scent"
+    ],
+    [
+     "hold",
+     "lovely, sweetly"
+    ]
+   ],
+   "older": {
+    "corder": "How sweet is your scent!",
+    "forman": "How sweetly you smell!"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Seid ihr denn Blumen?",
+   "english": "Are you flowers, then?",
+   "words": [
+    [
+     "Seid ihr",
+     "are you"
+    ],
+    [
+     "denn",
+     "then (asking in wonder)"
+    ],
+    [
+     "Blumen",
+     "flowers"
+    ]
+   ],
+   "older": {
+    "corder": "Are ye then flowers?",
+    "forman": "Are you then flowers?"
+   },
+   "notes": [
+    "blumen"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Des Garten's Zier,",
+   "english": "The garden's adornment,",
+   "words": [
+    [
+     "Des Garten's",
+     "the garden's"
+    ],
+    [
+     "Zier",
+     "adornment, ornament"
+    ]
+   ],
+   "older": {
+    "corder": "The garden's pride",
+    "forman": "The garden we deck"
+   },
+   "notes": [
+    "shared2",
+    "zier"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "und duftende Geister,",
+   "english": "and fragrant spirits,",
+   "words": [
+    [
+     "und",
+     "and"
+    ],
+    [
+     "duftende",
+     "fragrant"
+    ],
+    [
+     "Geister",
+     "spirits"
+    ]
+   ],
+   "older": {
+    "corder": "And odour we've given.",
+    "forman": "and scent to it bring,"
+   },
+   "notes": [
+    "shared2",
+    "geister"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g1a",
+    "g2a"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden",
+   "german": "im Lenz pflückt uns der Meister!",
+   "english": "in spring the master plucks us!",
+   "words": [
+    [
+     "im Lenz",
+     "in spring"
+    ],
+    [
+     "pflückt",
+     "plucks, picks"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "der Meister",
+     "the master"
+    ]
+   ],
+   "older": {
+    "corder": "In spring time we were riven;",
+    "forman": "by the master plucked in the spring;"
+   },
+   "notes": [
+    "lenz",
+    "meister"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g1b",
+    "g2b"
+   ],
+   "singers": "First group, 2nd maiden; Second group, 2nd maiden",
+   "german": "Wir wachsen hier,",
+   "english": "We grow here,",
+   "words": [
+    [
+     "Wir wachsen",
+     "we grow"
+    ],
+    [
+     "hier",
+     "here"
+    ]
+   ],
+   "older": {
+    "corder": "We here abide,",
+    "forman": "we ripen"
+   },
+   "notes": [
+    "shared3"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g1a",
+    "g2a"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden",
+   "german": "in Sommer und Sonne, für dich erblühend in Wonne.",
+   "english": "in summer and sun, blooming for you in bliss.",
+   "words": [
+    [
+     "in Sommer",
+     "in summer"
+    ],
+    [
+     "und Sonne",
+     "and sun"
+    ],
+    [
+     "für dich",
+     "for you"
+    ],
+    [
+     "erblühend",
+     "bursting into bloom"
+    ],
+    [
+     "in Wonne",
+     "in bliss"
+    ]
+   ],
+   "older": {
+    "corder": "Through sunlight and summer, To bloom still on each comer.",
+    "forman": "at beck of summer and sun, in bliss for thee blooming, each one."
+   },
+   "notes": [
+    "shared3",
+    "wonne",
+    "poem-36"
+   ]
+  },
+  {
+   "passage": "Are you flowers?",
+   "lines": [
+    "g1b",
+    "g2b"
+   ],
+   "singers": "First group, 2nd maiden; Second group, 2nd maiden",
+   "german": "für dich erblühend in Wonne.",
+   "english": "blooming for you in bliss.",
+   "words": [
+    [
+     "für dich",
+     "for you"
+    ],
+    [
+     "erblühend",
+     "bursting into bloom"
+    ],
+    [
+     "in Wonne",
+     "in bliss"
+    ]
+   ],
+   "older": {
+    "corder": "To bloom still on each comer.",
+    "forman": "in bliss for thee blooming, each one."
+   },
+   "notes": [
+    "wonne",
+    "poem-36"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 3rd maiden; Second group, 3rd maiden",
+   "german": "Nun sei uns freund und hold!",
+   "english": "Now be friendly and kind to us!",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "sei",
+     "be"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "freund",
+     "friendly, a friend"
+    ],
+    [
+     "und hold",
+     "and fond, kind"
+    ]
+   ],
+   "older": {
+    "corder": "Oh be but kind and true,",
+    "forman": "Be good to us here to-day,"
+   },
+   "notes": [
+    "freund",
+    "hold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "c1b",
+    "c1bb"
+   ],
+   "singers": "First choir, 2nd sopranos",
+   "german": "Nun sei freund uns und hold!",
+   "english": "Now be friendly to us and kind!",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "sei",
+     "be"
+    ],
+    [
+     "freund",
+     "friendly, a friend"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "und hold",
+     "and fond, kind"
+    ]
+   ],
+   "older": {
+    "corder": "Oh be but kind and true,",
+    "forman": "Be good to us here to-day,"
+   },
+   "notes": [
+    "freund",
+    "hold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "c1a",
+    "c1c"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 3rd sopranos",
+   "german": "Sei freund uns und hold!",
+   "english": "Be friendly to us and kind!",
+   "words": [
+    [
+     "Sei",
+     "be"
+    ],
+    [
+     "freund",
+     "friendly, a friend"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "und hold",
+     "and fond, kind"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "freund",
+    "hold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "g1b",
+    "g2b"
+   ],
+   "singers": "First group, 2nd maiden; Second group, 2nd maiden",
+   "german": "Nicht karge den Blumen den Sold!",
+   "english": "Do not stint the flowers their wages!",
+   "words": [
+    [
+     "Nicht karge",
+     "do not stint, do not be miserly"
+    ],
+    [
+     "den Blumen",
+     "(to) the flowers"
+    ],
+    [
+     "den Sold",
+     "the wages, the reward"
+    ]
+   ],
+   "older": {
+    "corder": "And grudge not the flowers their due:",
+    "forman": "begrudge not the flowers their pay:"
+   },
+   "notes": [
+    "kargen",
+    "sold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "c2b",
+    "c2bb"
+   ],
+   "singers": "Second choir, 2nd sopranos",
+   "german": "Oh! Nicht karge den Sold!",
+   "english": "Oh! Do not stint the wages!",
+   "words": [
+    [
+     "Oh!",
+     "oh!"
+    ],
+    [
+     "Nicht karge",
+     "do not stint"
+    ],
+    [
+     "den Sold",
+     "the wages, the reward"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "kargen",
+    "sold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "c2a",
+    "c2ab",
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 3rd sopranos",
+   "german": "Nicht karge den Sold!",
+   "english": "Do not stint the wages!",
+   "words": [
+    [
+     "Nicht karge",
+     "do not stint"
+    ],
+    [
+     "den Sold",
+     "the wages, the reward"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "kargen",
+    "sold"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "g1a",
+    "g2a",
+    "c1a",
+    "c1b",
+    "c1bb",
+    "c1c",
+    "c2a",
+    "c2ab",
+    "c2b",
+    "c2bb",
+    "c2c",
+    "c2cb"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden; First choir; Second choir",
+   "german": "Kannst du uns nicht lieben und minnen, wir welken und sterben dahinnen.",
+   "english": "If you cannot love and cherish us, we wither and die away.",
+   "words": [
+    [
+     "Kannst du",
+     "if you can"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "lieben",
+     "(to) love"
+    ],
+    [
+     "und minnen",
+     "and love, woo tenderly"
+    ],
+    [
+     "wir welken",
+     "we wither, fade"
+    ],
+    [
+     "und sterben",
+     "and die"
+    ],
+    [
+     "dahinnen",
+     "away, hence"
+    ]
+   ],
+   "older": {
+    "corder": "If thou wilt not fondle and cherish, We swiftly must wither and perish.",
+    "forman": "for bring'st thou not love to us hither, away we shall dwindle and wither."
+   },
+   "notes": [
+    "bist-if",
+    "lieben-minnen",
+    "dahinnen"
+   ]
+  },
+  {
+   "passage": "Do not stint the flowers",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Kannst du uns nicht minnen, wir welken und sterben dahinnen.",
+   "english": "If you cannot cherish us, we wither and die away.",
+   "words": [
+    [
+     "Kannst du",
+     "if you can"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "minnen",
+     "love, woo tenderly"
+    ],
+    [
+     "wir welken",
+     "we wither, fade"
+    ],
+    [
+     "und sterben",
+     "and die"
+    ],
+    [
+     "dahinnen",
+     "away, hence"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bist-if",
+    "lieben-minnen",
+    "dahinnen"
+   ]
+  }
+ ],
+ "notes": {
+  "hold": {
+   "flag": "loaded word",
+   "text": "hold is an old, poetic word: lovely, gracious, kind, dear. Someone can be hold to look at, and one can be hold to someone, well disposed to them. These pages use it both ways. No single English word covers it."
+  },
+  "bist-if": {
+   "flag": "grammar",
+   "text": "The verb comes first and there is no wenn: \"are you fond of us\" here means \"if you are fond of us\". The maidens speak this way all through the scene."
+  },
+  "shared": {
+   "flag": "shared sentence",
+   "text": "Two maidens share this rhyming sentence, one line each. The English of the two lines is meant to be read together."
+  },
+  "entgelten": {
+   "flag": "loaded word",
+   "text": "entgelten is to pay back. It can be a reward or a punishment, so there is a small tease in it: we will make it worth your while."
+  },
+  "um": {
+   "flag": "easy to get wrong",
+   "text": "um here names the stake, as in a game of cards: for gold, for wages."
+  },
+  "minne": {
+   "flag": "loaded word",
+   "text": "Minne is the medieval word for love, above all the courtly love of knights and minnesingers. In 1882 it already sounded old. The print writes Minne's with an apostrophe."
+  },
+  "sold": {
+   "flag": "loaded word",
+   "text": "Sold is a soldier's pay, wages for service. Minnesold is the reward a knight hopes for from his lady. It is money and favour at once, and the maidens ask for it again when they beg him not to stint."
+  },
+  "trost": {
+   "flag": "loaded word",
+   "text": "Trost is comfort, consolation. They have just lost their lovers in the fight, and he is to make up for it."
+  },
+  "den": {
+   "flag": "a choice",
+   "text": "den, \"that\", goes most naturally with Trost, comfort, in the line before. It could also go back to Sold, the wages they play for. Either way he wins it by playing."
+  },
+  "falschen": {
+   "flag": "context",
+   "text": "The false ones are the first group and first choir, who slipped away to put on their flowers while the others were still talking to Parsifal."
+  },
+  "schmuecken": {
+   "flag": "loaded word",
+   "text": "schmücken is to adorn. They come back dressed as flowers, or as the flowers they are."
+  },
+  "erbluehen": {
+   "flag": "loaded word",
+   "text": "blühen is to bloom, erblühen to burst into bloom. The maidens are flowers and speak as flowers."
+  },
+  "wonne": {
+   "flag": "loaded word",
+   "text": "Wonne is bliss, delight, a poetic word. Kundry uses it when she calls him: Wonne and Heil together."
+  },
+  "labe": {
+   "flag": "old word",
+   "text": "Labe is refreshment, what restores someone who is thirsty or faint. In Act I Kundry brings balsam and Amfortas is refreshed by the bath; here it is an offer of pleasure."
+  },
+  "gelten": {
+   "flag": "hard to parse",
+   "text": "gelten with \"to\" or \"for\" means to be aimed at, to be meant for. All their effort is directed at his bliss. The sung text runs on from line to line without punctuation, so the sentence can be cut in more than one place."
+  },
+  "minnig": {
+   "flag": "made-up word",
+   "text": "minniges Mühen is effort made out of Minne, love. minnig is an old or newly made short form; the usual word is minniglich."
+  },
+  "blumen": {
+   "flag": "turning point",
+   "text": "He half guesses what they are. The question is naive and right: Klingsor's garden has made them, and by the end of the act it withers."
+  },
+  "shared2": {
+   "flag": "shared sentence",
+   "text": "Garden's adornment, fragrant spirits: the two first maidens answer his question between them and then sing the rest together."
+  },
+  "zier": {
+   "flag": "old word",
+   "text": "Zier is adornment, that which makes something beautiful."
+  },
+  "geister": {
+   "flag": "loaded word",
+   "text": "Geister are spirits. duftende Geister are spirits made of scent. It leaves open what kind of being they are."
+  },
+  "lenz": {
+   "flag": "old word",
+   "text": "Lenz is a poetic word for spring."
+  },
+  "meister": {
+   "flag": "context",
+   "text": "The master is Klingsor, who picks them as one picks flowers."
+  },
+  "shared3": {
+   "flag": "shared sentence",
+   "text": "The second maidens begin, \"we grow here\", and the first ones finish the sentence, \"in summer and sun\"."
+  },
+  "freund": {
+   "flag": "easy to get wrong",
+   "text": "freund with a small f is an adjective here, \"well disposed\", and not the noun \"friend\". It takes the \"to\" form uns."
+  },
+  "kargen": {
+   "flag": "old word",
+   "text": "kargen is to be miserly, to hold back what one should give."
+  },
+  "lieben-minnen": {
+   "flag": "no English word",
+   "text": "lieben and minnen both mean to love. minnen is the old courtly word and more tender or amorous. English has no second word, so our line says \"love and cherish\"."
+  },
+  "dahinnen": {
+   "flag": "hard to parse",
+   "text": "dahinnen is a rare word. It sounds like von hinnen, \"from hence\", and dahin, \"gone, away\", and we read it so: die away. By its parts it could also mean \"in here\"."
+  },
+  "poem-0": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Bist du uns hold, so bleib' nicht fern, \"if you are fond of us, then do not stay away\". The score at first drops so and adds von uns, \"from us\". The poem's comma confirms that the first half is a condition."
+  },
+  "poem-7": {
+   "flag": "sung text differs",
+   "text": "The printed poem has willst du auf Trost uns sinnen, sollst den du uns abgewinnen; the score has Willst auf Trost du uns sinnen. Same sense. In the poem a comma sets den right after Trost, which supports \"that comfort\" rather than \"that pay\"."
+  },
+  "poem-13": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Ah, die Schlimmen!, \"ah, the bad ones!\"; the score has Ha! die Falschen!, \"ha! the false ones!\""
+  },
+  "poem-22": {
+   "flag": "sung text differs",
+   "text": "The printed poem has one line, Dir zu wonniger Labe gilt mein minniges Mühen. The score shares it out and varies it: zur Wonn' und Labe, \"for delight and refreshment\", and unser, \"our\", for mein, \"my\"."
+  },
+  "poem-36": {
+   "flag": "sung text differs",
+   "text": "The printed poem has blühend, \"blooming\"; the score has erblühend, \"coming into bloom\"."
+  }
+ },
+ "stage": [
+  {
+   "bar": 28,
+   "beat": 0,
+   "german": "(Die Mädchen der 1n Gruppe und des 1n Chores kommen, mit dem Folgenden, ganz in Blumengewändern selbst Blumen erscheinend, zurück und stürzen sich sofort auf PARSIFAL.)",
+   "english": "(With the following, the maidens of the first group and the first choir come back, dressed all in flowers, looking like flowers themselves, and at once throw themselves upon Parsifal.)"
+  },
+  {
+   "bar": 34,
+   "beat": 0,
+   "german": "(Während die Zurückgekommenen sich an PARSIFAL herandrängen, verlassen die Mädchen der zweiten Gruppe und des zweiten Chores hastig die Scene, um sich ebenfalls zu schmücken.)",
+   "english": "(While those who have come back press up to Parsifal, the maidens of the second group and the second choir hastily leave the stage to adorn themselves too.)"
+  },
+  {
+   "bar": 62,
+   "beat": 0,
+   "german": "(Die 2e Gruppe kommt, ebenfalls geschmückt, zurück.)",
+   "english": "(The second group comes back, adorned as well.)"
+  },
+  {
+   "bar": 62,
+   "beat": 0.5,
+   "german": "(Der 2e Chor kommt, ebenfalls geschmückt, zurück und gesellt sich zum Spiele.)",
+   "english": "(The second choir comes back, adorned as well, and joins in the game.)"
+  },
+  {
+   "bar": 84,
+   "beat": 0,
+   "german": "(heiter ruhig in der Mitte der Mädchen).",
+   "english": "(serenely calm in the midst of the maidens)."
+  }
+ ]
+}

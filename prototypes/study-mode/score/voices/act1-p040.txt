@@ -239,7 +239,7 @@ V gur 12 | 0+3:r
 V kn4 12 | 0+1.5:r 1.5+.5:Eb4=Ein 2+.5:Eb4=wil- 2.5+.5:Eb4=der
 V kn3 12 | 0+3:r
 V kn2 12 | 0+1:C5=Schwan! 1+2:r
-R1 12 | 0+.5:C5,Gb5 .5+.5:A4,Eb5 1+.5:Gb4,C5 1.5+.5:Eb4,A4 2+.5:C4,Gb4 2.5+.5:Eb4
+R1 12 | 0+.5:^C5,Gb5 .5+.5:A4,Eb5 1+.5:Gb4,C5 1.5+.5:Eb4,A4 2+.5:C4,Gb4 2.5+.5:Eb4
 L1 12 | 0+.5:Eb4,A4 .5+.5:C4 1+.5:A3 1.5+.5:Gb3 2+.5:Eb3 2.5+.5:C3
 M 13 0 U f
 M 13 0 R1 ^
@@ -358,7 +358,7 @@ V alT1 20 | 0+3:r
 V alT2 20 | 0+3:r
 V alB 20 | 0+3:r
 R1 20 | 0+1:~G4,C5,G5 1+.5:Fb4,G4,Bb4,Db5 1.5+1.5:r
-L1 20 | 0+1:Eb2,A2,Eb3 1+2*8:Eb2,Eb3
+L1 20 | 0+1:Eb2,A2,^Eb3 1+2*8:Eb2,Eb3
 M 21 0 L (Pauken.)
 M 21 1 U dim.
 M 21 1 R1 slur 22 2
@@ -429,6 +429,7 @@ V alB 27 | 0+3:r
 V rit1 27 | 0+.5:r .5+.5:Bb3=Der 1+1.5:Bb3=Kö- 2.5+.5:D4=nig
 R1 27 | 0+3:~G3,Bb3,D4,G4
 L1 27 | 0+3~3:Bb1,Bb2
+M 27 0 R1 slur 28 0
 V ritT 28 | 0+3:r
 V ritB 28 | 0+3:r
 V gur 28 | 0+3:r
@@ -439,6 +440,8 @@ V rit1 28 | 0+.75:D4=grü- .75+.25:F3=ste 1+.5:F3=ihn 1.5+.5:F3=als 2+.75:Bb3=gu
 R1 28 | 0+3:^Bb3,^D4,F4
 L1 28 | 0+3*18:Bb1,Bb2
 M 29 0 R1 slur 30 2
+M 29 0 R1 slur 30 0
+M 30 0 S1 slur 30 2
 V ritT 29 | 0+3:r
 V ritB 29 | 0+3:r
 V gur 29 | 0+3:r
@@ -659,6 +662,7 @@ R1 46 | 0+1:~Eb4 1+1.5:D4 2.5+.5:C4
 D1 46 | 0+1:~G3 1+2:Gb3
 I1 46 | 0+3:~Bb3
 L1 46 | 0+3:~Eb2,Eb3
+M 46 0 D1 slur 46 1
 M 47 0 U p tremolando.
 M 47 0 L p
 V ritT 47 | 0+3:r
@@ -788,11 +792,12 @@ V gur 63 | 0+1:Bb2=fing? 1+2:r
 V par 63 | 0+3:r
 R1 63 | 0+3:G3,Bb3
 L1 63 | 0+3:Bb2,Db3
+M 63 0 R1 slur 64 0
 M 64 0 L1 slur 67 0
 V gur 64 | 0+2:r 2+1:Eb3=Des
 V par 64 | 0+3:r
 R1 64 | 0+2:Db4 2+1:Eb4
-D1 64 | 0+3:~Bb3
+D1 64 | 0+3:Bb3
 L1 64 | 0+3:Ab2,F3
 V gur 65 | 0+2:F3=Hai- 2+1:G3=nes
 V par 65 | 0+3:r
@@ -803,7 +808,7 @@ S1 65 | 0+3:Db3
 V gur 66 | 0+1:Ab3=Thie- 1+1:G3=_ 2+1:F3=re
 V par 66 | 0+3:r
 R1 66 | 0+1:Ab4 1+1:G4 2+1:F4
-D1 66 | 0+3:~Bb3
+D1 66 | 0+3:Bb3
 L1 66 | 0+2:F2 2+1:G2
 S1 66 | 0+3:~Db3
 M 67 0 L1 slur 70 2
@@ -829,6 +834,7 @@ V gur 69 | 0+3:Bb3=zahm?
 V par 69 | 0+3:r
 R1 69 | 0+3:Ab3,D4,Bb4
 L1 69 | 0+1:E2 1+1:F2 2+1:D2
+M 69 0 R1 slur 70 0
 M 70 0 U >
 M 70 2.5 U !
 M 70 0 L >
@@ -836,9 +842,10 @@ M 70 2 L !
 V gur 70 | 0+3:r
 V par 70 | 0+3:r
 R1 70 | 0+2:Ab4 2+.5:G4 2.5+.5:F4
-D1 70 | 0+2:~D4 2+1:Bb3
+D1 70 | 0+2:D4 2+1:Bb3
 L1 70 | 0+1:C3 1+1:Bb2 2+1:Ab2
 S1 70 | 0+2:F3 2+1:r
+M 70 0 S1 slur 70 2
 # ---- page 44, system 3
 M 71 0 U p
 M 71 0 L p
@@ -855,6 +862,9 @@ R1 72 | 0+2:Eb4 2+1:G4
 D1 72 | 0+3:G3,Bb3
 L1 72 | 0+1:Eb2 1+1:D2 2+1:C2
 M 73 0 R1 slur 77 0
+M 73 0 I1 slur 74 0
+M 73 0 D1 slur 74 0
+M 74 0 I1 slur 74 2
 V gur 73 | 0+3:D3=freund-
 V par 73 | 0+3:r
 R1 73 | 0+3:Bb4
@@ -912,6 +922,8 @@ R1 79 | 0+.5:C6 .5+1:Bb5 1.5+.5:G5 2+.75:Eb5 2.75+.25:F5
 D1 79 | 0+1:Eb5 1+2:Db5
 L1 79 | 0+1:G3,Eb4 1+1:Bb3,G4 2+1:Db4,Bb4
 T1 79 | 0+3:~Eb3
+M 79 0 D1 slur 79 1
+M 79 0 L1 slur 79 2
 M 80 1 U <
 M 80 2.75 U !
 V gur 80 | 0+2:Bb3=dir? 2+1:r
@@ -920,9 +932,10 @@ R1 80 | 0+.5:Ab5 .5+1:G5 1.5+.5:Fb5 2+.75:Eb5 2.75+.25:Db5
 D1 80 | 0+1:~Db5 1+2:r
 L1 80 | 0+1:~Db4,Bb4 1+1:Db4,Bb4 2+1:Bb3,G4
 T1 80 | 0+2:Eb3 2+1:r
+M 80 1 L1 slur 80 2
 M 81 1 U cresc.
 M 81 1 L cresc.
-M 81 0 I1 slur 81 2.75
+M 81 0 I1 slur 82 0
 M 81 0 D1 slur 82 0
 V gur 81 | 0+3:Cb4=Was
 V par 81 | 0+3:r
@@ -956,6 +969,7 @@ V par 84 | 0+3:r
 R1 84 | 0+3:G3,Bb3
 L1 84 | 0+1:Eb3 1+1:D3 2+1:Db3
 T1 84 | 0+3:Eb2
+M 84 0 R1 slur 85 0
 M 85 1 U <
 M 85 1 L <
 M 85 2 U !
@@ -981,6 +995,7 @@ R1 86 | 0+3:E4,G#4,C#5
 A1 86 | 0+1%:x,G#3,C#4 1+1%:/E4,G#4,C#5 2+1%:/E5,G#5,C#6
 L1 86 | 0+3:C#3,E3
 S1 86 | 0+1:r 1+2:^G#3,^C#4
+M 86 0 L1 slur 87 0
 M 87 0 L1 tr
 V gur 87 | 0+2:r 2+1:G#3=Sein
 V par 87 | 0+3:r
@@ -998,6 +1013,7 @@ R1 88 | 0+3:E4,G#4,C#5
 A1 88 | 0+1%:x,G#3,C#4 1+1%:/E4,G#4,C#5 2+1%:/E5,G#5,C#6
 L1 88 | 0+3:C#3,E3
 S1 88 | 0+1:r 1+2:^G#3,^C#4
+M 88 0 L1 slur 89 0
 M 89 0 L1 tr
 V gur 89 | 0+1:C#4=~ 1+1.5:E3=chen 2.5+.5:F#3=zu
 V par 89 | 0+3:r
@@ -1042,7 +1058,7 @@ M 93 1 S1 slur 94 0
 V gur 93 | 0+2:F#3=ihm 2+1:E3=zu
 V par 93 | 0+3:r
 R1 93 | 0+3:B5 3+g:A#5,B5
-L1 93 | 0+1:E4,G#4 1+1:G#4,B4 2+1:G#4,C#5
+L1 93 | 0+1:E4,G#4 1+1:G#4,B4 2+1:^G#4,C#5
 S1 93 | 0+1%:x,B4,E5 1+1%:x,E5,G#5 2+1:r
 M 94 0 L1 tr
 M 94 1 U >
@@ -1123,6 +1139,7 @@ V par 101 | 0+3:r
 R1 101 | 0+1:~F#5 1+2:F#4,A#4,C#5,E5
 U1 101 | 0+2:A#5 2+g:G#5,A#5 2+1:G#5 3+g:F#5,G#5
 L1 101 | 0+3:B2,F#3,C#4
+M 101 0 R1 slur 101 1
 M 102 1 D1 slur 102 8/3
 M 102 8/3 D1 accent
 M 102 1 S1 slur 102 8/3
@@ -1145,6 +1162,7 @@ R1 103 | 0+1:~F#5 1+2:r
 U1 103 | 0+2:A#5 2+g:G#5,A#5 2+1:G#5 3+g:F#5,G#5
 L1 103 | 0+3:B2,F#3,C#4
 S1 103 | 0+1:r 1+2:F#4,A#4,C#5,E5
+M 103 0 R1 slur 103 1
 M 104 0 U1 tr
 M 104 0 U dim.
 M 104 2 U1 tr
@@ -1154,6 +1172,7 @@ R1 104 | 0+1:F#5 1+2:r
 U1 104 | 0+2:A#5 2+g:G#5,A#5 2+1:G#5 3+g:F#5,G#5
 L1 104 | 0+3:B2,F#3,C#4
 S1 104 | 0+1:r 1+2:F#4,A#4,C#5,E5
+M 104 0 R1 slur 104 1
 M 105 0 U1 tr
 M 105 0 U più p
 M 105 0 L pp
@@ -1163,6 +1182,7 @@ R1 105 | 0+1:F#5 1+2:r
 U1 105 | 0+3:A#5
 L1 105 | 0+3:B2,F#3,C#4
 S1 105 | 0+1:r 1+2:F#4,A#4,C#5,E5
+M 105 0 R1 slur 105 1
 M 106 0 R1 tr
 M 106 0 L pp
 M 106 0 L1 slur 106 1/3
@@ -1284,6 +1304,8 @@ V par 117 | 0+3:r
 R1 117 | 0+1:r 1+2:Ab4
 D1 117 | 0+1:Db3 1+1:r 2+1:Cb4
 L1 117 | 0+3~3:F3,Ab2
+# 117: slur ends on the right hand's Ab4
+M 117 0 D1 slur 117 1
 M 118 0 U f
 M 118 0 L f
 M 118 2 U dim.
@@ -1453,6 +1475,8 @@ V par 137 | 0+3:r
 R1 137 | 0+1:~Bb3,Db4,G4 1+2:Bb3,G4
 D1 137 | 0+1:r 1+1:E4 2+1:Eb4
 L1 137 | 0+1*6:F#2,Bb2 1+1*6:F#2,Bb2 2+1*6:G2,Eb3
+M 137 1 D1 slur 137 2
+M 137 1 R1 slur 138 0
 # ---- page 46, system 5
 M 138 0 D1 slur 138 2
 V gur 138 | 0+3:r
@@ -1488,13 +1512,13 @@ R1 141 | 0+1:~Bb4 1+1:Bb4 2+1:A4
 D1 141 | 0+1*8:G4,Db4 1+1*8:Gb4,Db4 2+1%:F4,D4,F4,D4,F4,C4,F4,C4
 L1 141 | 0+2:Bb2,E3 2+1:B2,F3
 # ---- page 47, system 1
-M 142 .5 R1 slur 143 0
+M 142 .5 R1 slur 143 1
 V gur 142 | 0+3:r
 V par 142 | 0+3:r
 R1 142 | 0+.5:~A4 .5+.5:Ab4 1+1.5:~Ab4 2.5+.5:G4
 D1 142 | 0+1*8:F4,B3 1+1~3:F4,Bb3 2+1~3:E4,Bb3
 L1 142 | 0+3:C2,C3
-M 143 0 R1 slur 144 .75
+M 143 1 R1 slur 144 .75
 V gur 143 | 0+1:r 1+1:F3=Sag' 2+1:Ab3=Knab',
 V par 143 | 0+3:r
 R1 143 | 0+1:E4 1+2:F4
@@ -1538,7 +1562,7 @@ M 148 0 S1 slur 149 0
 V gur 148 | 0+1:Bb3=geh'n? 1+2:r
 V par 148 | 0+3:r
 R1 148 | 0+2:A4 2+1:B3
-L1 148 | 0+1~3:D#3,Bb3 1+2:E3,Bb3
+L1 148 | 0+1~3:D#3,Bb3 1+2:E3,^Bb3
 S1 148 | 0+3:C3
 # bar 149: the C4 on beat 2 has no dot in the print, but the bar needs one; entered with the dot
 M 149 0 U (Saiten.)
@@ -1625,7 +1649,7 @@ D1 158 | 0+3:~A3
 L1 158 | 0+1:D3 1+1.5:C#3 2.5+.5:D3
 S1 158 | 0+3:~F2
 M 159 0 R1 slur 160 2.5
-M 159 0 L1 slur 159 2
+M 159 0 L1 slur 160 0
 V gur 159 | 0+.5:C4=We- .5+.5:C3=ges? 1+2:r
 V par 159 | 0+2:r 2+.5:r 2.5+.5:Bb3=Das
 R1 159 | 0+1:A4 1+1:B3 2+1:C4
@@ -1685,6 +1709,7 @@ R1 167 | 0+1:E4 1+1:D4 2+.5:Bb3 2.5+.5:A3
 D1 167 | 0+3:F3
 L1 167 | 0+3:D3
 S1 167 | 0+3:D2
+M 167 0 S1 slur 168 0
 M 168 0 U più p
 M 168 0 D1 slur 168 2
 M 168 0 L1 slur 168 2
@@ -1722,15 +1747,18 @@ M 172 0 R1 tenuto
 V gur 172 | 0+.5:r .5+.5:G3=So 1+1:G3=dumm 2+1:G3=wie
 V par 172 | 0+3:r
 R1 172 | 0+3:Bb3,D4,G4
-L1 172 | 0+1:F1,F2 1+2:F2
+L1 172 | 0+1:F1,^F2 1+2:F2
+# 172: F2 is tied from bar 171 while F1 is struck again, as printed
+M 172 0 R1 slur 173 0
 M 173 0 U (Hörn.)
 M 173 2 L <
 M 173 0 R1 slur 175 0
 M 173 0 L1 slur 174 0
 V gur 173 | 0+1:Gb3=den 1+.5:r 1.5+.5:Gb3=er- 2+.5:Gb3=fand 2.5+.5:Gb3=bis-
 V par 173 | 0+3:r
-R1 173 | 0+3:Bb3,Db4,Gb4
+R1 173 | 0+3:^Bb3,Db4,Gb4
 L1 173 | 0+2:~F2 2+1:Eb2
+M 173 0 R1 slur 174 0
 M 174 1 U <
 M 174 1 L !
 M 174 0 I1 slur 175 0
@@ -1768,7 +1796,7 @@ M 176 0 R1 slur 176 .5
 M 176 1.5 R1 slur 176 2.5
 M 176 3 R1 stacc
 M 176 3.5 R1 stacc
-M 176 1.5 L1 slur 176 3
+M 176 0 L1 slur 176 3
 V gur 176 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Ab3=Jetzt
 V par 176 | 0+4:r
 R1 176 | 0+.5:Ab4 .5+1:Gb4 1.5+1:Eb4 2.5+.5:C4 3+.5:Bb3 3.5+.5:Ab3
@@ -1824,7 +1852,7 @@ M 180 2 L1 wedge
 M 180 3 L1 wedge
 V gur 180 | 0+4:r
 V par 180 | 0+4:r
-R1 180 | 0+1:Ab3,Cb4,Eb4,Ab4 1+2:Cb4,Eb4,Gb4 3+.5:~Cb4,Eb4,Gb4 3.5+.5:r
+R1 180 | 0+1:Ab3,Cb4,Eb4,Ab4 1+2:^Cb4,Eb4,Gb4 3+.5:~Cb4,Eb4,Gb4 3.5+.5:r
 L1 180 | 0+1.5:~Eb2,Eb3 1.5+1/6:Eb2 5/3+1/6:Eb3 11/6+1/6:Eb2 2+.5:Eb3 2.5+.5:r 3+.5:Eb2,Eb3 3.5+.5:r
 M 181 0 U >
 M 181 0 L p
@@ -1843,7 +1871,7 @@ M 182 2 L1 wedge
 M 182 3 L1 wedge
 V gur 182 | 0+4:r
 V par 182 | 0+4:r
-R1 182 | 0+1:Ab3,Cb4,Eb4,Ab4 1+2:Cb4,Eb4,Gb4 3+.5:~Cb4,Eb4,Gb4 3.5+.5:r
+R1 182 | 0+1:Ab3,Cb4,Eb4,Ab4 1+2:Cb4,^Eb4,Gb4 3+.5:~Cb4,Eb4,Gb4 3.5+.5:r
 L1 182 | 0+1.5:~Cb2,Cb3 1.5+1/6:Eb2 5/3+1/6:Eb3 11/6+1/6:Eb2 2+.5:Eb3 2.5+.5:r 3+.5:Eb2,Eb3 3.5+.5:r
 M 183 2 U p
 M 183 2 U <
@@ -1890,6 +1918,9 @@ V par 186 | 0+3:r
 R1 186 | 0+1:Ab4,Db5 1+1.5:Bbb4,Fb5 2.5+.5:Fb4,Cb5
 L1 186 | 0+1:Db4,Fb4 1+1.5:Bbb3,Db4 2.5+.5:r
 S1 186 | 0+1:r 1+1/3:Db4 4/3+1/3:Eb4 5/3+1/3:Fb4 2+1/3:Gb4 7/3+2/3:Ab4
+# 186: the lower slur ends on the right hand's Fb4
+M 186 0 L1 slur 186 1
+M 186 1 L1 slur 186 2.5
 M 187 0 L (Hrn.)
 M 187 1 U pp (Viol. sehr zart.)
 M 187 1 R1 slur 187 2.5
@@ -1901,6 +1932,8 @@ V par 187 | 0+3:r
 R1 187 | 0+1:~Cb5 1+1.5:Bbb3,Fb4 2.5+.5:Ab3
 D1 187 | 0+2:r 2+1:Fb3
 L1 187 | 0+1:Fb3,Ab3,Cb4 1+2:Db3
+# 187: a second slur goes from this chord up to the right hand's Fb4
+M 187 0 L1 slur 187 1
 M 188 0 L pp
 V gur 188 | 0+3:r
 V par 188 | 0+3:r
@@ -1908,6 +1941,7 @@ R1 188 | 0+1:G3 1+1.5:F4 2.5+.5:D4
 D1 188 | 0+3:G3
 L1 188 | 0+2:~Db3 2+1:B2
 S1 188 | 0+3:Eb2
+M 188 0 D1 slur 189 0
 V gur 189 | 0+3:r
 V par 189 | 0+3:r
 R1 189 | 0+1:~D4 1+1.5:Eb4 2.5+.5:Ab3
@@ -1921,6 +1955,7 @@ R1 190 | 0+1:Eb4 1+1:Db4 2+.5:Cb4 2.5+.5:Bbb3
 D1 190 | 0+3:Fb3
 L1 190 | 0+3:Db3
 S1 190 | 0+3:Db2
+M 190 0 S1 slur 191 0
 V gur 191 | 0+3:r
 V par 191 | 0+3:r
 R1 191 | 0+2:Ab3 2+.5:G3 2.5+.5:r
@@ -1989,6 +2024,8 @@ D1 200 | 0+1:F#3 1+1:C#3 2+2:r
 L1 200 | 0+4:E3
 S1 200 | 0+4:F#2
 T1 200 | 0+2:r 2+1:B2 3+1:A#2
+# 200: slur ends on the left hand's A#2
+M 200 0 D1 slur 200 3
 W 201 0 Etwas belebter.
 M 201 0 U p (Hörn.)
 M 201 1.5 L p
@@ -2037,6 +2074,7 @@ R1 204 | 0+1:F#3,A#3,C#4 1+.75:~F#3,A#3,C#4 1.75+.25:G#3,D#4 2+.75:D#4 2.75+.25:
 D1 204 | 0+2:r 2+1:G#3 3+.75:A3 3.75+.25:A#3
 L1 204 | 0+1:r 1+.75:r 1.75+.25:E#3 2+.75:E#3 2.75+.25:E3 3+1:E3
 S1 204 | 0+1:F#2 1+.75:~F#2 1.75+.25:B2 2+.75:B2 2.75+.25:B#2 3+.75:B#2 3.75+.25:C#3
+M 204 3 D1 slur 204 3.75
 M 205 0 U >
 M 205 0 L >
 M 205 1.5 U p (Hrn.)
@@ -2098,10 +2136,11 @@ V par 210 | 0+3:r
 R1 210 | 0+.75:F#3,A#3,C#4 .75+.25:F#3,B3,D#4 1+.75:F#3,B3,D#4 1.75+.25:G#3,B3,E4 2+1:G#3,B3,E4
 L1 210 | 0+.75:F#2,C#3 .75+.25:B2 1+.75:B2 1.75+.25:E2 2+1:E2
 W 211 0 poco rall.
-M 211 0 U p
 M 211 1 U dim.
 M 211 0 D1 slur 211 1
-M 211 0 S1 slur 211 1
+M 210 2 L1 slur 211 1
+M 210 2 L1 slur 211 0
+# bars 210-211: two slurs from beat 2 of the lower staff, the inner one G#3 to G3, the outer one the bass E2 to G2
 M 211 0 L1 slur 211 2.5
 V gur 211 | 0+3:r
 V par 211 | 0+3:r
@@ -2115,7 +2154,7 @@ M 212 2 L p
 M 212 0 R1 slur 212 2
 V gur 212 | 0+1:r 1+1:E3=Doch 2+.75:A3=a- 2.75+.25:C#3=de- 3+1:C#3=lig
 V par 212 | 0+4:r
-R1 212 | 0+2:E3,G3,D4 2+1:E3,G3,C#4 3+1:r
+R1 212 | 0+2:E3,G3,D4 2+1:^E3,^G3,C#4 3+1:r
 L1 212 | 0+2:A2 2+1:~A2 3+1:r
 # ---- page 50, system 1
 M 213 0 U (Saiten.)
@@ -2264,7 +2303,7 @@ M 226 3.5 R1 slur 227 0
 V gur 226 | 0+4:r
 V par 226 | 0+2:r 2+1:r 3+.5:D4=Ja! 3.5+.5:r
 V kun 226 | 0+4:r
-R1 226 | 0+2:Eb4 2+1.5:D4 3.5+.125:D4 3.625+.125:C4 3.75+.125:Bb3 3.875+.125:Ab3
+R1 226 | 0+2:Eb4 2+1.5:D4 3.5+.125:~D4 3.625+.125:C4 3.75+.125:Bb3 3.875+.125:Ab3
 L1 226 | 0+4:r
 W 227 0 Mässig belebt.
 M 227 0 U p (Saiten.)
@@ -2719,7 +2758,7 @@ R1 258 | 0+.5:r .5+.125:E4 .625+.125:D4 .75+.125:C#4 .875+.125:B3 1+1:A#3 2+.75:
 D1 258 | 0+1:A#3 1+1:r 2+2:r
 L1 258 | 0+1:~E3,G3 1+1:D3,E3,G3 2+.75:~D3,E3,G3 2.75+.25:C#3,E3 3+.75:C#3,E3 3.75+.25:C3,E3
 S1 258 | 0+.5:~F#2 .5+.5:r 1+1:r 2+2:r
-# ? bar 259 R1: the scan is smudged on beat 2; read as D4 E4, then C4 with G4 (the upper note could be A flat 4, and has a sign in front of it)
+# ? bar 259 R1: the scan is smudged on beat 2; read as D4 E4, then C#4 with G4 (the sharp on C just before still holds, no natural is printed) (the upper note could be A flat 4, and has a sign in front of it)
 M 259 2 U f (Hb.)
 M 259 0 R1 slur 259 .75
 M 259 1 R1 wedge-5/3
@@ -2729,10 +2768,11 @@ M 259 1 L1 wedge-2
 V gur 259 | 0+4:r
 V par 259 | 0+4:r
 V kun 259 | 0+1:r 1+.5:r 1.5+.5:Bb4=Zu 2+1.5:D5=End' 3.5+.5:D5=ihr
-R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,E4 4/3+1/3:C4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
+R1 259 | 0+.75:C4 .75+.25:C#4 1+1/3:D4,E4 4/3+1/3:C#4,G4 5/3+1/3:Bb4 2+2:D4,Bb4,D5
 D1 259 | 0+1:G3 1+1:r 2+2:r
 L1 259 | 0+.75:C3 .75+.25:B2 1+.5:Bb2 1.5+.5:G2 2+.5:E2 2.5+.5:r 3+1:r
 S1 259 | 0+1:E3 1+1:r 2+2:r
+# 259: a slur also goes from the right hand's D4 down to the left-hand chord of bar 260
 M 260 0 L f (Fg.)
 M 260 2 U f
 M 260 2 L f pizz.
@@ -2788,6 +2828,7 @@ V gur 263 | 0+4:r
 V par 263 | 0+4:r
 V kun 263 | 0+2:r 2+.5:r 2.5+.5:D5=Ich 3+.5:D5=ritt 3.5+.5:D5=vor-
 R1 263 | 0+1:r 1+1:F3,G#3 2+.75:~F3,G#3 2.75+.25:F3,A3 3+.75:F3,A3 3.75+.25:F3,Bb3
+# ? bar 263 L1: C#3 as printed (two sharps in the key); the same chord in bars 249 and 250 has C natural. Compare with the full score
 L1 263 | 0+.5:A3 .5+.5:r 1+1:C#3,D3 2+.75:~C#3,D3 2.75+.25:B2,D3 3+.75:B2,D3 3.75+.25:Bb2,D3
 M 264 1 U <
 M 264 1 L <
@@ -2809,6 +2850,7 @@ R1 264 | 0+.5:Bb3 .5+.5:B3 1+1/3:D4 4/3+1/3:F4 5/3+1/3:G#4 2+2:C4,Ab4,C5
 D1 264 | 0+1:F3 1+1:r 2+2:r
 L1 264 | 0+.5:Bb2 .5+.5:A2 1+.5:G#2 1.5+.5:F2 2+.5:D2 2.5+.5:r 3+1:r
 S1 264 | 0+1:D3 1+1:r 2+2:r
+# 264: a slur also goes from the right hand's C4 down to the left hand's Bb3 in bar 265
 # ---- page 53, system 2
 M 265 0 U sf
 M 265 0 L sf (Hrn. Fg.)
@@ -2955,7 +2997,7 @@ R1 277 | 0+3:Bb2 3+1:A2
 L1 277 | 0+4~3:E1,E2
 M 278 0 U p (Bass Clarinette.)
 M 278 0 L p
-M 278 0 R1 slur 280 3.5
+M 278 0 R1 slur 281 0
 V gur 278 | 0+4:r
 V par 278 | 0+4:r
 V kun 278 | 0+4:r
@@ -3008,6 +3050,7 @@ V kun 283 | 0+4:r
 R1 283 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Bb3
 D1 283 | 0+4:^F3,Ab3
 L1 283 | 0+4:^D2,Bb2
+M 283 0 D1 slur 284 0
 M 284 0 L pp
 V gur 284 | 0+.5:r .5+.5:Bb2=denn 1+1:Gb3=nie 2+1:F3=lügt 3+.5:F3=Kun- 3.5+.5:Bb2=dry,
 V par 284 | 0+4:r
@@ -3015,6 +3058,7 @@ V kun 284 | 0+4:r
 R1 284 | 0+2:Gb4 2+1.5:F4 3.5+.5:Eb4
 D1 284 | 0+4:Gb3
 L1 284 | 0+4:Eb2,Bb2
+M 284 0 L1 slur 285 0
 M 285 0 L1 slur 286 0
 V gur 285 | 0+.5:r .5+.5:Gb3=doch 1+.75:Gb3=sah 1.75+.25:Cb4=sie 2+.5:Cb3=viel. 2.5+.5:r 3+1:r
 V par 285 | 0+4:r
@@ -3023,6 +3067,8 @@ R1 285 | 0+3:Db4 3+1:C4
 D1 285 | 0+4:~Gb3
 L1 285 | 0+3.5:Cb3 3.5+.5:C3
 S1 285 | 0+4:~Eb2
+M 285 0 D1 slur 286 0
+M 285 0 S1 slur 286 0
 M 286 0 U pp (Saiten.)
 M 286 0 L pp
 M 286 0 R1 stacc
@@ -3077,6 +3123,7 @@ R1 290 | 0+.75:E#3,B3,D4 .75+.25:E#4 1+.75:E#4 1.75+.25:F#4 2+.75:G4 2.75+.25:G#
 D1 290 | 0+.75:r .75+.25:B3 1+1:B3 2+1:~B3 3+1:D4,G#4
 L1 290 | 0+2:F#2 2+2~2:F2,D3
 S1 290 | 0+.75:r .75+.25:D3 1+1:D3 2+2:r
+M 290 0 L1 slur 290 2
 # ? bar 291 on the last beat no natural is printed before G4 or E5 after the G sharp and E flat earlier in the bar; entered as printed (G sharp, E flat). The harmony (C sharp, G, B flat in the left hand) suggests G natural and E natural. Check against the orchestral score.
 M 291 0 R1 slur 291 .75
 M 291 1 R1 slur 291 1.5
@@ -3113,6 +3160,8 @@ V kun 293 | 0+4:r
 R1 293 | 0+2:F5,A5,E6 2+.75:~F5,A5,E6 2.75+.25:D6 3+.25:B5 3.25+.25:G5 3.5+1/6:F#5 11/3+1/6:F5 23/6+1/6:E5
 L1 293 | 0+1/3:G2 1/3+1/3:D3 2/3+1/3:F3 1+1/3:B3 4/3+1/3:D4 5/3+1/3:F4 2+.5:B4 2.5+.5:r 3+1:r
 S1 293 | 0+2:G2 2+2:r
+# 293: slur ends on the upper left-hand B4
+M 293 0 S1 slur 293 2
 M 294 0 U f (Vl.)
 M 294 0 R1 ^
 M 294 0 R1 slur 294 23/6
@@ -3143,6 +3192,8 @@ V gur 297 | 0+1:r 1+1:Ab3=So 2+1:F3=recht! 3+1:r
 V kun 297 | 0+4:r
 R1 297 | 0+2:r 2+1:r 3+.5:r 3.5+.5:Ab4
 L1 297 | 0+2:Ab3,C4 2+1.5:F3,Ab3 3.5+.5:F4
+# 297: a second slur goes from F3/Ab3 up to the right hand's Ab4
+M 297 2 L1 slur 297 3.5
 M 298 0 U (Hob.)
 M 298 0 L (zart)
 M 298 0 R1 slur 299 3
@@ -3192,7 +3243,9 @@ V kun 302 | 0+4:r
 R1 302 | 0+3:Ab4,Eb5 3+.5:~Ab4,Eb5 3.5+.5:r
 D1 302 | 0+4:r
 L1 302 | 0+2:Ab3,C4 2+1.5:C4,Eb4 3.5+.5:/Ab4,C5
-S1 302 | 0+4:Ab3
+S1 302 | 0+4:~Ab3
+# 302: one long tie is printed from bar 301 to bar 303, passing under this bar's Ab3
+M 302 0 L1 slur 302 2
 M 303 0 U (Horn.)
 M 303 0 R1 slur 304 0
 V gur 303 | 0+2:C4=Gu- 2+1.5:F3=tem 3.5+.5:G3=ver-
@@ -3200,7 +3253,7 @@ V kun 303 | 0+4:r
 R1 303 | 0+3:C5 3+1:Bb4
 D1 303 | 0+4:F4
 L1 303 | 0+4:Db4
-S1 303 | 0+4:Ab3
+S1 303 | 0+4:~Ab3
 W 304 0 Noch etwas langsamer.
 M 304 0 U p (Clar.)
 M 304 0 R1 slur 304 3.5
@@ -3234,6 +3287,7 @@ V kun 308 | 0+2:r 2+1:r 3+.5:r 3.5+.5:D4=nur
 R1 308 | 0+1.5:G3 1.5+.5:Bb3 2+1.5:C#4 3.5+.5:D4
 D1 308 | 0+4:G3
 L1 308 | 0+4:E2,Bb2,D3
+M 308 0 L1 slur 309 0
 V kun 309 | 0+1.5:Eb4=Ru- 1.5+.5:D4=he 2+1.5:Db4=will 3.5+.5:Bb3=ich,
 R1 309 | 0+1.5:Eb4 1.5+.5:D4 2+1.5:Db4 3.5+.5:Bb3
 D1 309 | 0+4:G3
@@ -3245,6 +3299,8 @@ V kun 310 | 0+2:r 2+1:r 3+.5:r 3.5+.5:D4=nur
 R1 310 | 0+1.5:G3 1.5+.5:Bb3 2+1.5:C#4 3.5+.5:D4
 D1 310 | 0+4:G3
 L1 310 | 0+4:Fb2,Bb2,D3
+M 310 0 D1 slur 311 0
+M 310 0 L1 slur 311 0
 # ---- page 55, system 2
 V kun 311 | 0+2:Eb4=Ru- 2+.5:Bb3=he 2.5+.5:r 3+.5:Bb3=ach! 3.5+.25:r 3.75+.25:Bb3=der
 R1 311 | 0+1.5:Eb4 1.5+.5:F4 2+1.5:Gb4 3.5+.5:Gb3
@@ -3258,6 +3314,7 @@ V kun 312 | 0+1:D4=Mü- 1+.5:G3=den. 1.5+.5:r 2+2:r
 R1 312 | 0+1.5:G3 1.5+.5:Bb3 2+1.5:C#4 3.5+.5:D4
 D1 312 | 0+4:G3
 L1 312 | 0+4:E2,Bb2,D3
+M 312 0 L1 slur 313 0
 M 313 0 U pp
 V kun 313 | 0+4:r
 R1 313 | 0+1.5:Eb4 1.5+.5:E4 2+1.5:G4 3.5+.5:F4
@@ -3376,6 +3433,7 @@ V kun 328 | 0+1:D4=Schla- 1+.5:A3=fen 1.5+.5:r 2+2:r
 R1 328 | 0+1.5:D3 1.5+.5:F3 2+1.5:G#3 3.5+.5:A3
 D1 328 | 0+1.5:D3 1.5+.5:~D3 2+2:~D3,F3
 L1 328 | 0+4:B1,A2
+M 328 0 L1 slur 329 0
 V kun 329 | 0+1.5:Bb3=schla- 1.5+.5:A3=fen: 2+2:r
 R1 329 | 0+1.5:Bb3 1.5+.5:A3 2+1.5:Ab3 3.5+.5:F3
 D1 329 | 0+3:~D3,F3 3+.5:~D3,F3 3.5+.5:r
@@ -3386,3 +3444,4 @@ M 330 0 L pp
 V kun 330 | 0+.5:r .5+.5:D4=ich 1+.5:A3=muss! 1.5+.5:r 2+2:r
 R1 330 | 0+1.5:D3 1.5+.5:F3 2+2:G#3
 L1 330 | 0+2:B2,D3 2+.5:~B2,D3 2.5+.5:r 3+1:r
+# 330: the slur from D3 goes on into the next stretch

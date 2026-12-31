@@ -34,24 +34,32 @@
           <line>2</line>
         </clef>
       </attributes>
-      <note>
-        <rest/>
-        <duration>240</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
       <direction placement="above">
         <direction-type>
           <dynamics>
             <p/>
           </dynamics>
         </direction-type>
+        <offset>240</offset>
       </direction>
       <direction placement="above">
         <direction-type>
           <wedge type="crescendo"/>
         </direction-type>
+        <offset>360</offset>
       </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
+      <note>
+        <rest/>
+        <duration>240</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
       <note>
         <pitch>
           <step>C</step>
@@ -129,6 +137,17 @@
       </note>
     </measure>
     <measure number="21">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -176,11 +195,6 @@
           <text>met</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="22">
       <direction placement="above">
@@ -194,6 +208,13 @@
         <direction-type>
           <wedge type="diminuendo"/>
         </direction-type>
+        <offset>240</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
       </direction>
       <note>
         <pitch>
@@ -257,13 +278,22 @@
           <extend/>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="23">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+        <offset>960</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+        <offset>1056</offset>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -323,18 +353,6 @@
           <text>ihr</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <dynamics>
-            <p/>
-          </dynamics>
-        </direction-type>
-      </direction>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="crescendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -357,6 +375,24 @@
       </note>
     </measure>
     <measure number="24">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>912</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+        <offset>960</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -390,16 +426,6 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -426,13 +452,15 @@
           <text>ge</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="25">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -464,24 +492,32 @@
           <line>2</line>
         </clef>
       </attributes>
-      <note>
-        <rest/>
-        <duration>240</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-      </note>
       <direction placement="above">
         <direction-type>
           <dynamics>
             <p/>
           </dynamics>
         </direction-type>
+        <offset>240</offset>
       </direction>
       <direction placement="above">
         <direction-type>
           <wedge type="crescendo"/>
         </direction-type>
+        <offset>360</offset>
       </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
+      <note>
+        <rest/>
+        <duration>240</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
       <note>
         <pitch>
           <step>C</step>
@@ -559,6 +595,17 @@
       </note>
     </measure>
     <measure number="21">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -606,11 +653,6 @@
           <text>met</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="22">
       <direction placement="above">
@@ -624,6 +666,13 @@
         <direction-type>
           <wedge type="diminuendo"/>
         </direction-type>
+        <offset>240</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
       </direction>
       <note>
         <pitch>
@@ -687,13 +736,22 @@
           <extend/>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="23">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+        <offset>960</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo"/>
+        </direction-type>
+        <offset>1056</offset>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
@@ -753,18 +811,6 @@
           <text>ihr</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <dynamics>
-            <p/>
-          </dynamics>
-        </direction-type>
-      </direction>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="crescendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -787,6 +833,24 @@
       </note>
     </measure>
     <measure number="24">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>912</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo"/>
+        </direction-type>
+        <offset>960</offset>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop"/>
+        </direction-type>
+        <offset>1872</offset>
+      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -820,16 +884,6 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo"/>
-        </direction-type>
-      </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -856,13 +910,15 @@
           <text>ge</text>
         </lyric>
       </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop"/>
-        </direction-type>
-      </direction>
     </measure>
     <measure number="25">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <p/>
+          </dynamics>
+        </direction-type>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -905,7 +961,7 @@
             <pp/>
           </dynamics>
         </direction-type>
-        <staff>1</staff>
+        <staff>2</staff>
       </direction>
       <note>
         <rest measure="yes"/>
@@ -997,6 +1053,14 @@
       </note>
     </measure>
     <measure number="21">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <pp/>
+          </dynamics>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -1007,6 +1071,9 @@
         <voice>1</voice>
         <type>whole</type>
         <staff>1</staff>
+        <notations>
+          <slur type="start" number="1"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -1137,9 +1204,14 @@
           <octave>2</octave>
         </pitch>
         <duration>1920</duration>
+        <tie type="start"/>
         <voice>1</voice>
         <type>whole</type>
         <staff>1</staff>
+        <notations>
+          <tied type="start"/>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -1236,9 +1308,14 @@
           <octave>2</octave>
         </pitch>
         <duration>960</duration>
+        <tie type="stop"/>
         <voice>1</voice>
         <type>half</type>
         <staff>1</staff>
+        <notations>
+          <tied type="stop"/>
+          <slur type="start" number="1"/>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1471,6 +1548,9 @@
         <voice>1</voice>
         <type>half</type>
         <staff>1</staff>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
       </note>
       <backup>
         <duration>1920</duration>
@@ -1525,6 +1605,14 @@
       </note>
     </measure>
     <measure number="25">
+      <direction placement="above">
+        <direction-type>
+          <dynamics>
+            <pp/>
+          </dynamics>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
       <note>
         <pitch>
           <step>C</step>
