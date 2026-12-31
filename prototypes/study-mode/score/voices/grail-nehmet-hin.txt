@@ -1,6 +1,6 @@
 # Act I, the uncovering of the Grail: the two sung statements of "Nehmet hin".
 # Source for notes, words and piano: vocal score by Joseph Rubinstein, B. Schott's Soehne, Mainz 1882 (plate 23406),
-# archive.org/details/parsifaleinbhn00wage, printed pages 78-81 (image n = page + 3). Read by eye from the scan.
+# archive.org/details/parsifaleinbhn00wage, printed pages 78-82 (image n = page + 3). Read by eye from the scan.
 #
 # Bars are counted from "Sehr langsam" (page 78, last line, 4th bar) = 1. Bars 7-19 are the orchestra alone.
 # These numbers match the prelude's own bar numbers for the same music (checked in voices.py). Act-long numbers are still to be made.
@@ -78,3 +78,68 @@ R1 24 | 0+2:Ab2 2+2:G2
 L1 24 | 0+2~4:F1,F2 2+2:G1
 # bar 25, third beat: the print really has 11 notes, not 12 (no C before the top Eb)
 L1 25 | 0+2~4:C2,C3 2+.5%:C2,G2,C3/Eb3,G3 2.5+.5%:Eb4,C4,G3,Eb3\C3,G2 3+.5%:C2,G2,Eb3/G3,C4,Eb4 3.5+.5%:G4,Eb4,C4,G3\Eb3,C3
+
+# ---- pages 81-82. A ray of light falls on the cup (bars 26-35, orchestra alone), then Titurel sings from the tomb (36-40).
+# Up to bar 30 beat 3 this is still the prelude's music; there the scene leaves the prelude and goes its own way.
+# More piano voices from bar 31:  U, I, D = upper staff (top, inner, lower voice)   S, T = lower staff (upper, lower voice)
+#   *n after the length: n quick notes going back and forth between the two (& = together)
+#   x = this slot is the held note of another voice (print shares the notehead)   ^ before a note: tied from the same sound before
+P light 26 35
+A1 26 | 0+.5%:Eb2,C3,G3/C4,Eb4,G4 .5+.5%:/C5,G4,Eb4,C4\G3,Eb3 1+.5%:G2,Eb3,C4/Eb4,G4,C5 1.5+.5%:/Eb5,C5,G4,Eb4\C4,G3 2+.5%:C3,G3,Eb4/G4,C5,Eb5 2.5+.5%:/G5,Eb5,C5,G4\Eb4,C4 3+.5%:Eb3,C4,G4/C5,Eb5,G5 3.5+.5%:/C6,G5,Eb5,C5\G4,Eb4
+A1 27 | 0+.5%:G3,Eb4,C5/Eb5,G5,C6 .5+.5%:/Eb6,C6,G5,Eb5\C5,G4 1+.5%:C4,G4,Eb5/G5,C6,Eb6 1.5+.5%:/G6,Eb6,C6,G5\Eb5,C5 2+.5%:Eb4,C5,Eb5/G5,C6,Eb6 2.5+.5%:/G6,Eb6,C6,G5\Eb5,C5 3+.5%:Eb4,C5,G5/C6,Eb6,G6 3.5+.5%:/C7,G6,Eb6,C6\G5,Eb5
+A1 28 | 0+.5%:G4,Eb5,G5/C6,Eb6,G6 .5+.5%:/C7,G6,Eb6,C6\G5,Eb5 1+.5%:G5,C6/Eb6,G6,C7 1.5+.5%:/Eb7,C7,G6,Eb6\C6,G5 2+.5%:/C6,Eb6,G6,C7 2.5+.5%:/Eb7,C7,G6,Eb6,C6 3+.5%:/G5,C6,Eb6,G6,C7 3.5+.5%:/Eb7,C7,G6,Eb6,C6
+M1 28 | 1+1:C5 2+.5:~C5 2.5+1:Eb5 3.5+.5:G5
+B1 28 | 2+2:C5
+A1 29 | 0+.5%:r,Ab4,C5,F5/C6,F6 .5+.5%:/Ab6,F6,C6\r,F5,C5 1+.5%:Ab4,C5,F5/C6,F6 1.5+.5%:/Ab6,F6,C6\F5,C5,Ab4 2+.5%:r,Ab4,B4,F5/Ab6,F6 2.5+.5%:r,F5,B4,Ab4,r 3+.5%:r,Ab4,B4,F5/Ab6,F6 3.5+.5%:r,F5,C5,Ab4,r
+M1 29 | 0+.75:~G5 .75+.25:Ab5 1+1:Ab5 2+.5:~Ab5 2.5+1:B5 3.5+.5:C6
+B1 29 | 0+2:D4 2+1:D4 3+1:Eb4
+A1 30 | 0+.5%:r,G4,B4,E5/G5 .5+.5%:/E6,G6,E6,G5,E6,G6 1+.5%:/r,r,G5,B5,E6 1.5+.5%:/G6,E6,B5,x,B5,E6 2+.5%:r,G4,B4,E5/B5 2.5+.5%:/G6,B5,G5,B5,G6 3+.5%:/G5&Bb5&C#6,G6,G5&Bb5&C#6,G6,G5&Bb5&C#6,G6 3.5+.5%:/G5&Bb5&C#6,G6,G5&Bb5&C#6,G6,G5&Bb5&C#6,G6
+M1 30 | 0+1:B5 1+.75:E5 1.75+.25:F#5 2+2:G5
+B1 30 | 0+2:E4 2+1:E4 3+1:E2,Bb2,C#3,E3
+# bar 31: the low note of each group at beats .5, 1 and 1.5 is also printed as an accented eighth (C#, D, E: the climb to the trumpet's F)
+U1 31 | 0+.5*6:G5&Bb5&C#6,G6 .5+.5*6:C#5,C#6 1+.5*6:D5,D6 1.5+.5*6:E5,E6 2+1.5:F5 3.5+.5:E5
+D1 31 | 2+1:F4,A4 3+1:Ab4
+T1 31 | 0+1:G2,Bb2,C#3,E3,G3 1+1:Bb2,C#3,E3,G3,Bb3 2+.5*8:D2&A2,D3 2.5+.5*8:D2&A2,D3 3+.5*8:F2&Db3,F3 3.5+.5*8:F2&C3,F3
+U1 32 | 0+.5:^E5 .5+1:Eb5 1.5+.5:D5 2+.5*8:B4,B3 2.5+.5*8:B4,B3 3+.5*8:C5,C4 3.5+.5*8:C5,C4
+D1 32 | 0+1:G4 1+.5:F#4 1.5+.5:F4 2.5+.5:Eb4 3+.5:F4 3.5+.5:G4
+S1 32 | 0+.5*8:G2&B2,G3 .5+.5*8:G2&B2,G3 1+.5*8:G2&B2,F#3 1.5+.5*8:G2&B2,F3 2+2:Eb3
+T1 32 | 2+1:Ab2 3+1:Ab2
+U1 33 | 0+.5%:x,C4,C5,C4,C5,C4,C5,C4 .5+.5*8:C5,C4 1+.5*8:B4,B3 1.5+.5%:x,B3,B4,B3,B4,B3,B4,B3 2+.5*8:Bb4,Bb3 2.5+.5%:x,Bb3,Bb4,Bb3,Bb4,Bb3,Bb4,Bb3 3+.5*8:A4,A3 3.5+.5%:x,Ab3,Ab4,Ab3,Ab4,Ab3,Ab4,Ab3
+D1 33 | 0+1.5:Ab4 1.5+.5:G4 2+.5:^G4 2.5+1:Gb4 3.5+.5:F4
+S1 33 | 0+1:^Eb3 1+2:D3 3+1:D3
+T1 33 | 0+2:F2 2+2:Bb2
+U1 34 | .5+.5:Gb4 1+.5:Ab3,Ab4 1.5+.5:Bb3,Bb4 2+1.5:Cb5 3.5+.5:Bb4
+I1 34 | 2+1:Eb4 3+.5:F4 3.5+.5:Gb4
+D1 34 | 0+1:D4 1+1:Eb4 2+2:Cb4
+T1 34 | 0+2~4:Cb3,Gb3 2+1~4:Ab1,Ab2 3+1~4:Gb1,Gb2
+U1 35 | 0+.5:Gb4,Bb4 .5+1:F4,A4 1.5+.5:Fb4,Ab4 2+.5:^Fb4,^Ab4 2.5+.5:Eb4,G4 3+.5:^G4 3.5+.25:G4 3.75+1/16:Ab4 61/16+1/16:G4 31/8+1/16:F4 63/16+1/16:G4
+D1 35 | 0+.5:C4,Eb4 .5+1/6:Eb4 2/3+1/6:Db4 5/6+1/6:C4 1+.5:C4 1.5+.5:Db4 2+.5:^Db4 2.5+.25:^Db4 2.75+1/8:C4 23/8+1/8:Cb4 3+.5:Bb3,D4 3.5+.5:^Bb3,Db4
+T1 35 | 0+1~4:F1,F2 1+1~4:Bb1,Bb2 2+1~4:Eb2,Eb3 3+1~4:E2,E3
+
+P titurel 36 40
+V tit 36 | 3.5+.5:B3=Oh,
+V tit 37 | 0+1:B3=hei- 1+1/3:Bb3=_ 4/3+1/3:A3=li- 5/3+1/3:G3=ge 2+.5:G3=Won- 2.5+.5:F3=ne, 3.5+.5:F3=wie
+V tit 38 | 0+1:C4=hell 1+2:B3=grüsst 3+.75:B3=uns 3.75+.25:C4=_
+V tit 39 | 0+2:C4=heu- 2+.5:C4=~ 2.5+.5:E3=te 3.5+.5:E3=der
+V tit 40 | 0+2:E3=Herr!
+# bar 36 changes from flats to sharps in the middle: G flat is held as F sharp, B double flat as A
+U1 36 | 0+.5:C4,Bb4 .5+.5:C4,Ab4 1+.75:Gb4 1.75+.25:F4 2+.5:F4 2.5+.5:Gb4 3+1/3:^F#4 10/3+1/3:E4 11/3+1/3:D#4
+D1 36 | 0+1:F4 1+1:Ab3,Cb4 2+.5:Cb4,Ebb4 2.5+.5:Bbb3,Db4 3+.5:^A3,C4
+S1 36 | 3.5+.5:F#3,B3
+T1 36 | 0+1:F2,F3 1+1:Db2,Db3 2+1:Gb1,Gb2 3+1:B1,B2
+U1 37 | 0+.5:F#4 .5+.5:E4 1+.75:D4 1.75+.25:C#4 2+.5:^C#4 2.5+.5:D4 3+1/3:^D4 10/3+1/3:Db4 11/3+1/3:C4
+D1 37 | 0+1:B3 1+1/3:Bb3 4/3+1/3:A3 5/3+1/3:G3 2+.5:G3,Bb3 2.5+.5:F3,A3 3+1:Ab3
+S1 37 | 0+1:G3 1+1:E3 3+1/3:C3 10/3+1/3:Db3 11/3+1/3:D3
+T1 37 | 0+1:E2 1+1:A2 2+1:Db2 3+1:F2
+U1 38 | 0+1:C4 1+2:B3 3+.75:^B3 3.75+.25:C4
+S1 38 | 0+1.5:G3 1.5+.5:Ab3 2+1:A3 3+1:G3
+I2 38 | 0+2:D3 2+2:D3,F3
+T1 38 | 0+1~3:G1,G2 1+3~3:G1,G2
+U1 39 | 0+2:C4 2+.5:^C4 2.5+1:E4 3.5+.5:G4
+D1 39 | 3.5+.5*6:C4,E4
+S1 39 | 0+.5*6:E3,G3 .5+.5*6:E3,G3 1+.5*6:E3,G3 1.5+.5*6:E3,G3 2+.5*6:E3,G3 2.5+.5*6:G3,C4 3+.5*6:G3,C4
+T1 39 | 0+4:C2,C3
+U1 40 | 0+.75:^G4 .75+.25:A4 1+1:A4 2+.5%:C4&^E4&^A4,A4,C4,A4,C4,A4,C4,A4 2.5+.5*8:D4,B4 3+.5%:E4,C5,E4,C5,E4,C5,E4,C5 3.5+.5*8:F#4,D5
+D1 40 | 0+.5*8:C4,E4 .5+.5*8:C4,E4 1+1~4:C4,E4 3+1:C4
+S1 40 | 0+2:C2,C3 2.5+.5:B3 3+1:A3
+T1 40 | 1+2:A2

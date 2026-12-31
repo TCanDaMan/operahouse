@@ -3,8 +3,8 @@ Made from nothing but sine waves shaped to the vowels of the words, one small gr
 It is a learning aid, not a recording of singers: consonants are only dips, so the words are not intelligible."""
 import sys, subprocess, numpy as np, voices as W, render_piano as RP
 SR=44100; SPB=60/W.BPM
-FM={'e':(430,2250,3000),'@':(540,1600,2700),'I':(440,2100,2900),'a':(820,1250,2800),'u':(340,760,2600),'U':(450,950,2650),'i':(310,2500,3200),'E':(600,1950,2850)}
-VOW={'Neh':'e','neh':'e','met':'E','hin':'I','mei':'aI','nen':'@','Leib,':'aI','Leib':'aI','mein':'aI','mein\'':'aI','Blut':'u','Blut,':'u','um':'U','uns\'':'U','rer':'@','Lie':'i','be':'@','Wil':'I','len!':'@','auf':'aU','dass':'a','ihr':'i','ge':'@','denkt!':'E'}
+FM={'e':(430,2250,3000),'@':(540,1600,2700),'I':(440,2100,2900),'a':(820,1250,2800),'u':(340,760,2600),'U':(450,950,2650),'i':(310,2500,3200),'E':(600,1950,2850),'o':(420,800,2600),'O':(570,950,2600),'y':(320,1700,2300)}
+VOW={'Oh,':'o','hei':'aI','li':'I','Won':'O','ne,':'@','wie':'i','hell':'E','grüsst':'y','uns':'U','heu':'OI','te':'@','der':'e','Herr!':'E','Neh':'e','neh':'e','met':'E','hin':'I','mei':'aI','nen':'@','Leib,':'aI','Leib':'aI','mein':'aI','mein\'':'aI','Blut':'u','Blut,':'u','um':'U','uns\'':'U','rer':'@','Lie':'i','be':'@','Wil':'I','len!':'@','auf':'aU','dass':'a','ihr':'i','ge':'@','denkt!':'E'}
 def track(name,ln,seed,down,singers):
     a,z=next((a,z) for n,a,z in W.pas if n==name); rnd=np.random.default_rng(seed); N=int(((z-a+1)*4*SPB+3)*SR)
     T=lambda b,q:((b-a)*4+float(q))*SPB
@@ -36,7 +36,7 @@ def track(name,ln,seed,down,singers):
         wob=np.convolve(rnd.normal(0,1,K+40),np.hanning(41)/20,'valid')*6
         f+=(vd*np.sin(2*np.pi*vr*tk+ph)+wob)/100; hz=440*2**((f-69)/12)
         amp=amp*(.25+.75*lev)*(1+.06*np.convolve(rnd.normal(0,1,K+40),np.hanning(41)/20,'valid')); t=np.arange(N)/SR
-        hzs=np.interp(t,tk,hz); phase=2*np.pi*np.cumsum(hzs)/SR; shift=1 if not down else .88   # men: longer throats
+        hzs=np.interp(t,tk,hz); phase=2*np.pi*np.cumsum(hzs)/SR; shift={0:1,1:.88,2:.8}[int(down)]   # men: longer throats
         y=np.zeros(N)
         for h in range(1,int(5600/hz.min())+1):
             fr=h*hz; env=np.zeros(K)
@@ -58,10 +58,10 @@ if __name__=='__main__':
     import mido, multiprocessing as mp
     out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int(((z-a+1)*4*SPB+3)*SR); v=np.zeros((N,2)); jobs=[]
     for name,ls in W.LINES.items():
-        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,name=='first' and k==1,7))
+        for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln=='tit' else name=='first' and k==1,1 if ln=='tit' else 7))   # Titurel is one voice
     with mp.Pool() as pool: tr=pool.starmap(track,jobs)
     for (name,ln,k,_,_),y in zip(jobs,tr):
-        s=int((next(p[1] for p in W.pas if p[0]==name)-a)*4*SPB*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.75,.45) if k==1 else (.45,.75))
+        s=int((next(p[1] for p in W.pas if p[0]==name)-a)*4*SPB*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.5,.5) if ln=='tit' else (.75,.45) if k==1 else (.45,.75))
     v=hall(v,4.2,.62)
     mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); p=RP.render('/tmp/pianoonly.mid')
     n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); q=int(20*SR); v/=np.sqrt((v[:q]**2).mean()); p/=np.sqrt((p[:q]**2).mean())

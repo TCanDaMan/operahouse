@@ -1,32 +1,219 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-81 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-82 (archive.org/details/parsifaleinbhn00wage), read from the page image",
   "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
   "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
   "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
   "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)"
  },
- "poem": ["Nehmet hin mein Blut", "um unsrer Liebe Willen!", "Nehmet hin meinen Leib", "auf dass ihr mein' gedenkt!"],
+ "poem": [
+  "Nehmet hin mein Blut",
+  "um unsrer Liebe Willen!",
+  "Nehmet hin meinen Leib",
+  "auf dass ihr mein' gedenkt!"
+ ],
  "statements": [
-  {"passage": "first", "singers": "Altos and first tenors, voices from above (Stimmen aus der Höhe)",
+  {
+   "passage": "first",
+   "singers": "Altos and first tenors, voices from above (Stimmen aus der Höhe)",
    "german": "Nehmet hin meinen Leib, nehmet hin mein Blut um uns'rer Liebe Willen!",
    "english": "Take my body, take my blood, for the sake of our love!",
-   "words": [["Nehmet hin","take, accept (said to several people)"],["meinen Leib","my body"],["nehmet hin","take, accept"],["mein Blut","my blood"],["um … Willen","for the sake of"],["uns'rer","our, of our"],["Liebe","love"]],
-   "older": {"forman": "for sake of love between us", "corder": "Thus be our love remembered", "glyn": "so be our love betoken'd"},
-   "notes": ["unsrer-liebe","no-eat-drink","leib","poem-vs-sung"]},
-  {"passage": "second", "singers": "Boys, sopranos and altos, from above (Knaben aus der Höhe)",
+   "words": [
+    [
+     "Nehmet hin",
+     "take, accept (said to several people)"
+    ],
+    [
+     "meinen Leib",
+     "my body"
+    ],
+    [
+     "nehmet hin",
+     "take, accept"
+    ],
+    [
+     "mein Blut",
+     "my blood"
+    ],
+    [
+     "um … Willen",
+     "for the sake of"
+    ],
+    [
+     "uns'rer",
+     "our, of our"
+    ],
+    [
+     "Liebe",
+     "love"
+    ]
+   ],
+   "older": {
+    "forman": "for sake of love between us",
+    "corder": "Thus be our love remembered",
+    "glyn": "so be our love betoken'd"
+   },
+   "notes": [
+    "unsrer-liebe",
+    "no-eat-drink",
+    "leib",
+    "poem-vs-sung"
+   ]
+  },
+  {
+   "passage": "second",
+   "singers": "Boys, sopranos and altos, from above (Knaben aus der Höhe)",
    "german": "Nehmet hin mein Blut, nehmet hin meinen Leib, auf dass ihr mein' gedenkt!",
    "english": "Take my blood, take my body, so that you remember me!",
-   "words": [["Nehmet hin","take, accept (said to several people)"],["mein Blut","my blood"],["nehmet hin","take, accept"],["meinen Leib","my body"],["auf dass","so that (old, Bible-like)"],["ihr","you (several people)"],["mein'","of me (NOT \"my\")"],["gedenkt","remember, keep in mind"]],
-   "older": {"forman": "and so forget me never", "corder": "Do this and think of me", "glyn": "hereby remember Me"},
-   "notes": ["mein-genitive","no-eat-drink","leib","poem-vs-sung"]}
+   "words": [
+    [
+     "Nehmet hin",
+     "take, accept (said to several people)"
+    ],
+    [
+     "mein Blut",
+     "my blood"
+    ],
+    [
+     "nehmet hin",
+     "take, accept"
+    ],
+    [
+     "meinen Leib",
+     "my body"
+    ],
+    [
+     "auf dass",
+     "so that (old, Bible-like)"
+    ],
+    [
+     "ihr",
+     "you (several people)"
+    ],
+    [
+     "mein'",
+     "of me (NOT \"my\")"
+    ],
+    [
+     "gedenkt",
+     "remember, keep in mind"
+    ]
+   ],
+   "older": {
+    "forman": "and so forget me never",
+    "corder": "Do this and think of me",
+    "glyn": "hereby remember Me"
+   },
+   "notes": [
+    "mein-genitive",
+    "no-eat-drink",
+    "leib",
+    "poem-vs-sung"
+   ]
+  },
+  {
+   "passage": "titurel",
+   "singers": "Titurel, Amfortas's father, heard from the tomb (bass)",
+   "german": "Oh, heilige Wonne, wie hell grüsst uns heute der Herr!",
+   "english": "O holy joy, how brightly the Lord greets us today!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "heilige",
+     "holy"
+    ],
+    [
+     "Wonne",
+     "bliss, deep joy"
+    ],
+    [
+     "wie hell",
+     "how brightly, how clearly"
+    ],
+    [
+     "grüsst",
+     "greets"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "heute",
+     "today"
+    ],
+    [
+     "der Herr",
+     "the Lord"
+    ]
+   ],
+   "older": {
+    "forman": "Oh! Holiest bliss! How clearly greets us the Master to-day!",
+    "corder": "Celestial rapture! How light now the looks of the Lord!",
+    "glyn": "Oh! Heavenly wonder … our God! (the middle is garbled in the scan's machine text, still to be read from the page)"
+   },
+   "notes": [
+    "wonne",
+    "hell",
+    "herr",
+    "greets"
+   ]
+  }
  ],
  "notes": {
-  "unsrer-liebe": {"flag": "disputed", "text": "The German only says \"for the sake of our love\". It does not say whose love for whom. Forman chooses \"love between us\"; Corder and Glyn turn it into a love that is remembered or shown by a sign, which the German does not say."},
-  "mein-genitive": {"flag": "easy to get wrong", "text": "mein' looks like \"my\" but is a shortened old \"meiner\", \"of me\", which gedenken requires. All three older versions agree on the sense."},
-  "no-eat-drink": {"flag": "older versions add", "text": "Corder and Forman add eating and drinking. Wagner wrote only nehmet hin, \"take\". Glyn also keeps to \"take\"."},
-  "leib": {"flag": "loaded word", "text": "Leib is the word for the body in the German Communion words, not the everyday Körper."},
-  "poem-vs-sung": {"flag": "sung text differs", "text": "The printed poem has one verse, for boys only: blood for love's sake, then body for remembrance. In the score each statement names both, body first and then blood first, and altos with tenors sing the first."}
- }
+  "unsrer-liebe": {
+   "flag": "disputed",
+   "text": "The German only says \"for the sake of our love\". It does not say whose love for whom. Forman chooses \"love between us\"; Corder and Glyn turn it into a love that is remembered or shown by a sign, which the German does not say."
+  },
+  "mein-genitive": {
+   "flag": "easy to get wrong",
+   "text": "mein' looks like \"my\" but is a shortened old \"meiner\", \"of me\", which gedenken requires. All three older versions agree on the sense."
+  },
+  "no-eat-drink": {
+   "flag": "older versions add",
+   "text": "Corder and Forman add eating and drinking. Wagner wrote only nehmet hin, \"take\". Glyn also keeps to \"take\"."
+  },
+  "leib": {
+   "flag": "loaded word",
+   "text": "Leib is the word for the body in the German Communion words, not the everyday Körper."
+  },
+  "poem-vs-sung": {
+   "flag": "sung text differs",
+   "text": "The printed poem has one verse, for boys only: blood for love's sake, then body for remembrance. In the score each statement names both, body first and then blood first, and altos with tenors sing the first."
+  },
+  "wonne": {
+   "flag": "loaded word",
+   "text": "Wonne is stronger and more old-fashioned than the everyday Freude, \"joy\". Bliss, delight, rapture are all close."
+  },
+  "hell": {
+   "flag": "a choice",
+   "text": "hell means bright, of light, and also clear, of sound. The Grail has just been glowing in the light from above, so we use \"brightly\". Corder also takes it as light; Forman uses \"clearly\"."
+  },
+  "herr": {
+   "flag": "a choice",
+   "text": "der Herr can be the Lord (God or Christ) or a master. We read it as the Lord, because the Communion words have just been sung. Corder has \"the Lord\", Glyn \"God\", Forman \"the Master\"."
+  },
+  "greets": {
+   "flag": "older versions change",
+   "text": "grüsst is plainly \"greets\". Corder replaces the greeting with the Lord's \"looks\"."
+  }
+ },
+ "stage": [
+  {
+   "bar": 30,
+   "beat": 0,
+   "german": "Hier dringt ein blendender Lichtstrahl von oben auf die Krystallschale herab; diese erglüht sodann immer stärker in leuchtender Purpurfarbe, Alles sanft bestrahlend.",
+   "english": "Here a dazzling ray of light breaks in from above onto the crystal cup; the cup then glows ever more strongly in a luminous crimson, shedding a gentle light on everything."
+  },
+  {
+   "bar": 32,
+   "beat": 0,
+   "german": "Amfortas, mit verklärter Miene, erhebt den „Gral“ hoch und schwenkt ihn sanft nach allen Seiten, worauf er dann Brod und Wein segnet. Alles ist auf den Knieen.",
+   "english": "Amfortas, his face transfigured, lifts the Grail high and moves it gently to every side, after which he blesses bread and wine. Everyone is on their knees."
+  }
+ ]
 }
