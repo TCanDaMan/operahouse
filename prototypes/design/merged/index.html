@@ -624,12 +624,12 @@ const observe=new ResizeObserver(entries=>entries.forEach(({target})=>illustrate
 const MC={tune:'#be3b21',grail:'#17728a',faith:'#b5760f'},MN={tune:'Tune',grail:'Grail',faith:'Faith'}
 const SCENES=[
  {k:'Prelude',w:21,m:['tune','grail','faith']},
- {k:'The forest',w:50,m:['tune','grail','faith'],t:'A boy shoots a swan',s:'He does not know his own name. The old knight makes him look at what he has done.'},
- {k:'The Grail hall',w:45,m:['tune','grail','faith'],t:'The king who cannot heal',s:'The knights live by the Grail. Each time the king uncovers it, his wound opens. The boy watches and says nothing.'},
- {k:'Klingsor',w:25,m:['grail'],t:'The same music, bent',s:'He was turned away from the Grail, so he stole the spear. Even its music sounds wrong here.'},
- {k:'The garden',w:44,m:['tune'],t:'One kiss',s:'He pulls away and cries out the king’s name. For the first time he feels someone else’s pain.'},
- {k:'Good Friday',w:45,m:['tune','grail','faith'],t:'He comes back tired',s:'Years have gone by. He brings the spear, and the meadow seems to shine.'},
- {k:'Healing',w:31,m:['tune','grail','faith'],t:'The tune learns to stay up',s:''}]
+ {k:'The forest',w:50,m:['tune','grail','faith'],t:'Act I: the forest',s:'He does not know his own name. The old knight makes him look at what he has done.'},
+ {k:'The Grail hall',w:45,m:['tune','grail','faith'],t:'Act I: the Grail ceremony',s:'The knights live by the Grail. Each time the king uncovers it, his wound opens. The boy watches and says nothing.'},
+ {k:'Klingsor',w:25,m:['grail'],t:'Act II: Klingsor’s castle',s:'Klingsor was turned away by the Grail knights and took the spear. The Grail music returns here with its harmony distorted.'},
+ {k:'The garden',w:44,m:['tune'],t:'Act II: Kundry’s kiss',s:'Kundry kisses Parsifal. He pulls away and cries out the king’s name. For the first time he feels someone else’s pain.'},
+ {k:'Good Friday',w:45,m:['tune','grail','faith'],t:'Act III: Good Friday',s:'Years have passed. Parsifal returns with the spear on Good Friday, and the meadow is in flower.'},
+ {k:'Healing',w:31,m:['tune','grail','faith'],t:'Act III: the ending',s:''}]
 const CONT={tune:[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60],last:[56,56,58,58,60,61,63,63,63],grail:[63,65,68,68,70,72,73,75,75],bent:[63,65,68,67,71,69,74,72,70],faith:[63,68,67,65,63,65,67]}
 const steps=(p,x,y,W,H)=>{const lo=Math.min(...p),hi=Math.max(...p),g=W/p.length,Y=m=>y+H*(1-(m-lo)/(hi-lo||1)),k=Math.min(7,g*.45);return p.map((m,i)=>(i?'':'M'+x+' '+Y(m))+'H'+(x+g*(i+1)-k)+(i<p.length-1?'C'+(x+g*(i+1))+' '+Y(m)+' '+(x+g*(i+1))+' '+Y(p[i+1])+' '+(x+g*(i+1)+k)+' '+Y(p[i+1]):'')).join('')}
 let only=''
@@ -674,7 +674,7 @@ function mini(k){
  return '<svg viewBox="0 0 214 96" aria-hidden="true" fill="#182e2b">'+o+'</svg>'
 }
 function door(){
- return '<div class="door">'+art('hero')+'<div class="doorIn"><h1>Do you read music?</h1><p>It only changes how you see it first. You can switch at any time.</p><div class="ways">'+[['Yes','Start with the score'],['A little','The score, with its shapes lit up'],['Not yet','Start with the shape of the sound']].map(([a,b],i)=>'<button data-do="reads:'+i+'">'+mini(i)+'<span><b>'+a+'</b>'+b+'</span></button>').join('')+'</div></div></div>'
+ return '<div class="door">'+art('hero')+'<div class="doorIn"><h1>Do you read music?</h1><p>It only changes how you see it first. You can switch at any time.</p><div class="ways">'+[['Yes','Start with the score'],['A little','The score, with its shapes lit up'],['Not yet','Start with ribbons of sound']].map(([a,b],i)=>'<button data-do="reads:'+i+'">'+mini(i)+'<span><b>'+a+'</b>'+b+'</span></button>').join('')+'</div></div></div>'
 }
 function home(){
  return '<div class="poster">'+art('hero')+'<div><div class="kicker">Richard Wagner</div><h1>Parsifal</h1><div class="split"><button data-do="open:0" class="pill hot">'+icon(source?'arrow':'play')+['Start with the tune','Follow my recording','Follow silently'][source]+'</button><button aria-label="Listening mode" title="Listening mode" data-do="source">'+icon('down')+'</button></div></div></div>'+
@@ -795,7 +795,7 @@ function render(){
   else root.RoomAudio=api;
 })(globalThis);
 
-const SEATS=[{"name": "Orchestra, row M", "note": "45 feet from the pit. Close and clear.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 59.2}, "pit": {"t0": 40.0, "d": [0.00643, 0.00864, 1, -8], "r": [[46.5, 0.00659, 0.00749, -79, -4, "W", [], [0.00730824, 0.00668326, 0.0065036, 0.00748502]], [47.3, 0.00653, 0.00741, 50, -4, "W", [], [0.00724366, 0.00662414, 0.0064442, 0.00741295]], [47.4, 0.00652, 0.0074, 43, -4, "W", [], [0.00723121, 0.00661274, 0.00643274, 0.00739905]], [47.7, 0.0065, 0.00737, 31, -4, "W", [], [0.00720491, 0.00658866, 0.00640855, 0.00736971]], [94.8, 0.00431, 0.00363, 1, 73, "C", [], [0.00571163, 0.00465539, 0.00395836, 0.00362751]], [113.8, 0.00473, 0.00399, 35, 57, "WC", [], [0.00508308, 0.00493172, 0.00452477, 0.00398852]], [115.6, 0.00353, 0.00377, 62, -2, "WW", [], [0.00385294, 0.00361675, 0.0034473, 0.00377396]], [118.1, 0.0046, 0.00386, -79, 55, "CW", [], [0.00494717, 0.00479959, 0.00439656, 0.00386491]]], "bands": [0.0078249, 0.00648325, 0.00638664, 0.0086415], "tail_energy": [0.0012541992020192057, 0.0012251337478497398, 0.0010658537943696836, 0.0008526959685028508], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Dress Circle, row L", "note": "125 feet away, tucked under the balcony. The room goes quiet on you.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 126.2}, "pit": {"t0": 110.8, "d": [0.00785, 0.00715, 0, -24], "r": [[1.3, 0.00379, 0.00344, 0, -6, "S", [], [0.00376355, 0.00386107, 0.0037214, 0.00344289]], [95.4, 0.00395, 0.00331, -53, -13, "WW", [], [0.0038788, 0.00408336, 0.00381875, 0.00330648]], [96.1, 0.00394, 0.00329, -56, -13, "WW", [], [0.00386617, 0.00407004, 0.00380533, 0.00329342]]], "bands": [0.00802384, 0.00801233, 0.00768578, 0.0071537], "tail_energy": [0.00033745132776292184, 0.00030555387719230883, 0.0002478370247261566, 0.0002018136628080641], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Balcony, row A", "note": "128 feet away with open air above. Nearly the same distance, about 3 decibels louder.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 127.3}, "pit": {"t0": 113.4, "d": [0.00767, 0.00697, 0, -30], "r": [[11.5, 0.00678, 0.00609, 179, -27, "R", [], [0.00674975, 0.0069235, 0.00664079, 0.00609267]], [14.8, 0.00661, 0.00592, 0, 18, "C", [], [0.00658017, 0.00674927, 0.00646585, 0.00591982]], [94.7, 0.00391, 0.00327, -57, -16, "WW", [], [0.00384332, 0.00404592, 0.00378103, 0.00326979]], [98.6, 0.00339, 0.00272, 28, -15, "WW", [], [0.00368796, 0.00357544, 0.00320948, 0.00272446]]], "bands": [0.00783975, 0.00782825, 0.00750186, 0.00697076], "tail_energy": [0.0007119701836356378, 0.0006452435713757167, 0.000519231356384896, 0.0004183273944833528], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}];
+const SEATS=[{"name": "Orchestra, row M", "note": "45 feet from the pit. Close and clear.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 59.2}, "pit": {"t0": 40.0, "d": [0.00643, 0.00864, 1, -8], "r": [[46.5, 0.00659, 0.00749, -79, -4, "W", [], [0.00730824, 0.00668326, 0.0065036, 0.00748502]], [47.3, 0.00653, 0.00741, 50, -4, "W", [], [0.00724366, 0.00662414, 0.0064442, 0.00741295]], [47.4, 0.00652, 0.0074, 43, -4, "W", [], [0.00723121, 0.00661274, 0.00643274, 0.00739905]], [47.7, 0.0065, 0.00737, 31, -4, "W", [], [0.00720491, 0.00658866, 0.00640855, 0.00736971]], [94.8, 0.00431, 0.00363, 1, 73, "C", [], [0.00571163, 0.00465539, 0.00395836, 0.00362751]], [113.8, 0.00473, 0.00399, 35, 57, "WC", [], [0.00508308, 0.00493172, 0.00452477, 0.00398852]], [115.6, 0.00353, 0.00377, 62, -2, "WW", [], [0.00385294, 0.00361675, 0.0034473, 0.00377396]], [118.1, 0.0046, 0.00386, -79, 55, "CW", [], [0.00494717, 0.00479959, 0.00439656, 0.00386491]]], "bands": [0.0078249, 0.00648325, 0.00638664, 0.0086415], "tail_energy": [0.0012541992020192057, 0.0012251337478497398, 0.0010658537943696836, 0.0008526959685028508], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Dress Circle, row L", "note": "125 feet away, tucked under the balcony. The sound is quieter here.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 126.2}, "pit": {"t0": 110.8, "d": [0.00785, 0.00715, 0, -24], "r": [[1.3, 0.00379, 0.00344, 0, -6, "S", [], [0.00376355, 0.00386107, 0.0037214, 0.00344289]], [95.4, 0.00395, 0.00331, -53, -13, "WW", [], [0.0038788, 0.00408336, 0.00381875, 0.00330648]], [96.1, 0.00394, 0.00329, -56, -13, "WW", [], [0.00386617, 0.00407004, 0.00380533, 0.00329342]]], "bands": [0.00802384, 0.00801233, 0.00768578, 0.0071537], "tail_energy": [0.00033745132776292184, 0.00030555387719230883, 0.0002478370247261566, 0.0002018136628080641], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}, {"name": "Balcony, row A", "note": "128 feet away with open air above. Nearly the same distance, about 3 decibels louder.", "aur": {"version": 2, "rt": [1.59, 1.53, 1.39, 1.26], "singer": {"t0": 127.3}, "pit": {"t0": 113.4, "d": [0.00767, 0.00697, 0, -30], "r": [[11.5, 0.00678, 0.00609, 179, -27, "R", [], [0.00674975, 0.0069235, 0.00664079, 0.00609267]], [14.8, 0.00661, 0.00592, 0, 18, "C", [], [0.00658017, 0.00674927, 0.00646585, 0.00591982]], [94.7, 0.00391, 0.00327, -57, -16, "WW", [], [0.00384332, 0.00404592, 0.00378103, 0.00326979]], [98.6, 0.00339, 0.00272, 28, -15, "WW", [], [0.00368796, 0.00357544, 0.00320948, 0.00272446]]], "bands": [0.00783975, 0.00782825, 0.00750186, 0.00697076], "tail_energy": [0.0007119701836356378, 0.0006452435713757167, 0.000519231356384896, 0.0004183273944833528], "tail_start_ms": 0.0, "tail_rise_s": 0.002}}}];
 const P=[[1,1,-4,0,1],[2,.5,-4,0],[2.5,1,-2,1],[3.5,.5,0,2,1],[4,.75,0,2],[4.75,.25,1,3],[5,1,1,4,1],[6,.5,1,4],[6.5,1,2,5],[7.5,.5,3,6],[8,1,2,7],[9,.75,-2,8],[9.75,.25,-1,9],[10,2,0,10,1],[12,.5,0,10],[12.5,.5,-4,11],[13,.5,-3,12],[13.5,.5,-2,13],[14,2,-1,14,1],[16,.5,-1,14],[16.5,1,-2,15],[17.5,.5,-3,16,1],[18,1.5,-3,16],[19.5,.5,-2,17],[20,4,-2,18]];
 const BEAMS=[[4,5],[11,12],[14,15,16,17]];
 const M=[56,60,63,65,65,67,68,67,60,62,63,56,58,60,61,60,58,60,60];
@@ -811,7 +811,7 @@ const music=[EV.map(e=>[e.t,e.d,[e.m]]),EX.grail,EX.faith]
 const first=[1,39,44],end=[24,12,13],BARS=[[0,4,8,12,16,20],[0,4,8],[0,1,7]],tempo=[42,50,62]
 const parts=['Violin','Cello','Clarinet','Bassoon','Bass trombone']
 const instruments=['vn','vc','cl','bn']
-const depths=['New here','Curious','Deep end']
+const depths=['New to it','More detail','For musicians']
 const topics=['Music','Story','Words','Players','Staging','History']
 const modes=['Study','Listen','Silent']
 const levels=['Opera','Act','Scene','Phrase','Bar']
@@ -950,7 +950,7 @@ function practice(){
 }
 function chair(){
  if(piece)return 'Follow the guide with your own part or compare recordings.'
- if(part===4)return 'Count six bars of rest. When the tune returns, the low brass will put a floor under it.'
+ if(part===4)return 'Six bars of rest. The trombones come in with soft chords when the tune returns.'
  return ['Keep the bow moving across the barlines.','Blend the start of each note with the violins.','Match the strings’ soft attack.','Listen for the cello inside your sound.'][part]+' '+(look<2?'Written at sounding pitch.':'')
 }
 const RC=['#cf8512','#be3b21','#17728a','#6b559c'],RN=['Violins','Cellos','Clarinet','Bassoon']
@@ -1022,10 +1022,10 @@ function playShape(a,z){if(source===1)return seek(BARS[piece][at0(music[piece][a
 function hands(){
  if(isPractice()||source||zoom<3)return ''
  if(piece)return '<p class="hint">'+(look===1?'Tap a shape to hear it.':'Run a finger along it.')+'</p>'
- if(bend)return `<p class="hint">Drag any note up or down. Same rhythm as Wagner, your notes.</p><div class="hands"><button class="pill line" data-do="putback" ${bent()?'':'disabled'}>Put it back</button><button class="pill line" data-do="bend">Done</button></div>`
+ if(bend)return `<p class="hint">Drag any note up or down. The rhythm stays the same.</p><div class="hands"><button class="pill line" data-do="putback" ${bent()?'':'disabled'}>Put it back</button><button class="pill line" data-do="bend">Done</button></div>`
  return `${look===2?'<label id="apartRow">Together<input id="apart" type="range" min="0" max="1" step=".02" value="'+apart+'" aria-label="Pull the instruments apart">Apart</label>':look?'<p class="hint">Tap a shape to hear it.</p>':'<p class="hint">Run a finger along the notes to hear them.</p>'}
  <div class="voices">${RN.map((n,i)=>`<button style="--c:${RC[i]}" data-do="voice:${i}" aria-pressed="${!muted.has(i)}">${n}</button>`).join('')}</div>
- <div class="hands"><button class="pill" data-do="bend">Bend it</button><button class="pill line" data-do="return">Hear it come back</button></div>`
+ <div class="hands"><button class="pill" data-do="bend">Bend the notes</button><button class="pill line" data-do="return">Compare with the ending</button></div>`
 }
 // The first climb and the last one, in semitones above the first note
 const CL={first:[[0,1.25,0],[1.25,.25,2],[1.5,1.5,2],[3,1,4],[4,.5,5],[4.5,1,4],[5.5,.75,-3]],last:[[0,.5,0],[.5,.75,0],[1.25,.25,2],[1.5,1.5,2],[3,1,4],[4,.5,5],[4.5,3,7]]}
@@ -1037,7 +1037,7 @@ function two(on){
 }
 function sheetReturn(){
  halt();update()
- show('The tune learns to stay up',`<svg class="two" role="img" aria-label="Two rising lines. The first falls back. The last keeps climbing."></svg><div class="hands"><button class="pill line" data-do="climb:first">Hear the first time</button><button class="pill hot" data-do="climb:last">Hear the last time</button></div><p class="hint">Bars 1 to 3, then the last words of the opera, hours later. In the theatre a chorus sings it.</p>`)
+ show('The opening tune, first and last',`<svg class="two" role="img" aria-label="Two rising lines. The first falls back. The last keeps climbing."></svg><div class="hands"><button class="pill line" data-do="climb:first">Hear the first time</button><button class="pill hot" data-do="climb:last">Hear the last time</button></div><p class="hint">Bars 1 to 3 of the prelude, then the last words of the opera, which a chorus sings.</p>`)
  two()
 }
 function playClimb(k){halt();const dest=wake(),b=60/46,t0=ctx.currentTime+.08;for(const [t,d,m] of CL[k])for(const v of k==='last'?['br','cl']:instruments)note(v,(k==='last'?69:63)+m,t0+t*b,d*b,dest,1);two(k)}
@@ -1127,7 +1127,7 @@ function drawScore(el){
  sweep()
 }
 const b_=()=>bend&&!piece
-const cueTitles=['A breath before the tune','The climb','The ache','The spear','A small fall','Still waiting','The Grail','Faith']
+const cueTitles=['The first rest','Bars 1–3','Bars 2–4','Bars 4–6','The falling notes','The Grail motif','The Grail motif','The Faith motif']
 const cues=[
  ['Wait through the silence. Now listen for one warm sound. Four different instruments have to agree on exactly when it starts.',
  'Wagner lets the orchestra sing the tune first. Much later, when voices give it words, you’ll already know how to sing along.',
@@ -1170,19 +1170,19 @@ function reading(){
  const nk=piece?null:i<2?'climb':i===2?'ache':'spear'
  let title=piece?cueTitles[i]:{climb:'The climb',ache:'The ache',spear:'The spear'}[nk],text=depth<0?'':nk?NEON[nk][['new','curious','deep'][depth]]:cues[i][depth]
  if(topic===1){
-  title=piece===1?'A cup and a king':piece===2?'Who can help?':i<2?'The knights are waiting':i===2?'The wounded king':'The missing spear'
-  text=piece===1?'The Grail sustains a brotherhood of knights. Each time their king uncovers it, his wound opens again.':piece===2?'The knights have been promised someone who will learn through compassion. The first time Parsifal sees the king in pain, he says nothing.':i<2?'A community depends on a king who can barely stand. Before you see either of them, listen to how carefully four instruments hold one another up.':i===2?'Klingsor struck Amfortas with a sacred spear. The king can neither heal nor die. That sudden drop is a first glimpse of his pain.':'Parsifal must bring back the very weapon that hurt the king. Listen for the little upward steps that will travel with it.'
+  title=piece===1?'The Grail and Amfortas':piece===2?'The prophecy':i<2?'The Grail knights':i===2?'Amfortas’s wound':'The spear'
+  text=piece===1?'The Grail sustains a brotherhood of knights. Each time their king uncovers it, his wound opens again.':piece===2?'The knights have been promised someone who will learn through compassion. The first time Parsifal sees the king in pain, he says nothing.':i<2?'The knights of the Grail depend on Amfortas, their king, who is badly wounded.':i===2?'Klingsor struck Amfortas with a sacred spear. The king can neither heal nor die. The falling notes here are linked with his pain.':'Parsifal must bring back the very weapon that hurt the king. These rising steps become the spear’s music.'
  }else if(topic===2){
-  title='No voices yet'
+  title='Words'
   text=piece?'The prelude is entirely instrumental. The knights and their unseen choir come later, in Act I.':i<2?'“Erlösung dem Erlöser” — “Redemption to the redeemer.” The last words of Act III will follow the rise you hear here.':'“Nehmet hin meinen Leib” — “Take my body.” Unseen voices will sing the opening tune during the Grail ceremony in Act I.'
  }else if(topic===3){
-  title=piece?'The brass':'Four players, one line'
-  text=piece?(piece===1?'Track the highest voice as the harmonies change beneath it.':'Horns and trumpets carry the descent. The guide plays the tune alone.'):'Violins and cellos play with mutes on their bridges. Clarinet and bassoon soften the seam between bow and breath.'
+  title=piece?'The brass':'The instruments in bars 1–6'
+  text=piece?(piece===1?'Track the highest voice as the harmonies change beneath it.':'Horns and trumpets carry the descent. The guide plays the tune alone.'):'Violins and cellos play with mutes on their bridges. One clarinet and one bassoon play the same notes with them.'
  }else if(topic===4){
-  title='Before the curtain rises'
-  text=piece===1?'Imagine a temple taking shape with each step up. The Grail ceremony will turn this sound into a place.':piece===2?'Wagner pictured a dove. Would you show it on stage or let the brass draw it?':'There’s no action to follow yet. Imagine how late you could let the first light fall on the forest.'
+  title='On stage'
+  text=piece===1?'Nothing happens on stage yet. This music returns in the Grail ceremony.':piece===2?'Nothing happens on stage yet. In the last scene a dove hovers over Parsifal.':'The curtain is down. It opens on a forest after the prelude.'
  }else if(topic===5){
-  title=piece?'Love, faith, hope?':'August 1877'
+  title=piece?'Wagner’s note to King Ludwig':'Cosima’s diary, August 1877'
   text=piece?'Writing to King Ludwig, Wagner divided the prelude into three ideas. This is the second, Faith. He put a question mark after the third, Hope.':'Cosima’s diary catches Wagner in his hat and coat, stopping to write the tune down before going out. He later changed the words of the ceremony to fit it.'
  }
  return `<h2>${title}</h2><p>${text}</p>`
@@ -1196,7 +1196,7 @@ const item=(name,action,meta='')=>`<button class="item" data-do="${action}">${na
 function overview(level){
  if(level===0)return item('Act I','level:1','The Grail')+item('Act II','act:1','Klingsor’s castle')+item('Act III','act:2','The return')
  if(level===1)return item('Prelude','level:2')+item('The forest','act:0')+item('The ceremony','act:3')
- return titles.map((title,i)=>item(title,'jump:'+i,'Bars '+ranges[i])).join('')+item('Love, faith, hope?','structure')
+ return titles.map((title,i)=>item(title,'jump:'+i,'Bars '+ranges[i])).join('')+item('Structure of the prelude','structure')
 }
 function update(force=false){
  const toggle=$('toggle')
@@ -1250,29 +1250,29 @@ function choices(labels,selected,action){
 }
 const entry=(label,title,text)=>`<section><div class="kicker">${label}</div><h3>${title}</h3><p class="prose">${text}</p></section>`
 const acts=[
- ['Act I · The forest','A swan falls','A stranger has shot a swan. Gurnemanz shows him what he’s done. Watch for the moment the young man breaks his bow. This is Parsifal’s first lesson in feeling another creature’s pain.'],
- ['Act II · Klingsor’s castle','A familiar sound, twisted','Just twenty bars into the act, the Grail music comes back distorted. The castle belongs to Klingsor, who wounded the king. Listen for how quickly a place can sound wrong.'],
- ['Act III · The return','The last words','Parsifal touches the wound with the spear and heals Amfortas. “Erlösung dem Erlöser” means “Redemption to the redeemer.” The voices reach back to the very beginning for their tune.'],
- ['Act I · The ceremony','The tune finds words','“Nehmet hin meinen Leib” means “Take my body.” The singers are hidden. You heard their tune in the orchestra before you knew who it belonged to.']
+ ['Act I · The forest','Parsifal shoots a swan','A stranger has shot a swan. Gurnemanz shows him what he’s done. Watch for the moment the young man breaks his bow. It is the first time he feels sorry for another creature.'],
+ ['Act II · Klingsor’s castle','The Grail music, distorted','Just twenty bars into the act, the Grail music comes back distorted. The castle belongs to Klingsor, who wounded the king. '],
+ ['Act III · The return','The last chorus','Parsifal touches the wound with the spear and heals Amfortas. “Erlösung dem Erlöser” means “Redemption to the redeemer.” The voices reach back to the very beginning for their tune.'],
+ ['Act I · The ceremony','The opening tune, with words','“Nehmet hin meinen Leib” means “Take my body.” The singers are out of sight. Their tune is the one that opened the prelude.']
 ]
 function path(n,short=false){
  returnPath=n;quickPrep=short
  const back=`<button class="pill hot" data-do="open:0">${icon('play')}Hear the opening</button>`
  const content=[
  tabs(['20 minutes','5 minutes'],+short,'prep','Time available')+
- (short?entry('1 minute','Meet Amfortas','The knights need their king to uncover the Grail. Each time he does, his wound opens. Parsifal must learn what the king feels.')+
- entry('4 minutes · Bars 1–6','Carry one tune inside','Play the opening twice. Hum the rise, then the drop. Listen for invisible voices singing that tune later tonight. Now turn your phone off.')+back:
- entry('4 minutes','Meet the king','Amfortas must uncover the Grail to keep the knights alive. It costs him terrible pain. Whose side are you on when he refuses?')+
- entry('6 minutes','Learn the tune','Play the opening, sing back its rise, then try each pair of bars on its own. The first act gives this tune words.')+passage(0)+
- entry('5 minutes','Tell two sounds apart','Play these in turn, then close your eyes. Can you tell the Grail’s climb from Faith’s descent?')+passage(1)+passage(2)+
- entry('5 minutes','Picture the ending','Read the three acts. Then turn your phone off. Save one question for the journey home. Who needed rescuing?')+overview(0)),
- entry('Act I · Prelude','Follow a sound','A motif is a musical idea you can recognise when it comes back.')+titles.map((_,i)=>passage(i)).join('')+item('The tune finds words','act:3','Act I')+item('The Grail changes shape','act:1','Act II')+item('The last words','return','Act III'),
- entry('Bars 1–6','Bass trombone','Your part is six bars of listening. Find the four instruments holding the line together.')+item('Hear the players','players')+
- entry('The next statement','Under the trumpet','When the tune comes back, you join the horns and bassoons on soft chords. Listen up through the flutes and clarinets for the trumpet, oboes and violins.')+item('See the trombone parts','fsit:tb'),
- entry('Bars 3–5','Can pain teach compassion?','The tune falls, then reaches up again. The spear that made the wound will have to heal it. Does the music let you separate hurt from healing?')+item('Hear the fall','hear:2','Bar 3')+
- entry('Act I → Act III','What changes?','Parsifal sees the king in agony long before he knows how to help. Listen for the same music when looking finally becomes acting.')+item('The last words','return'),
- entry('Bayreuth · 1882','Make a place','Imagine building the Grail’s temple as the top voice climbs. The premiere put the knights in a richly detailed hall.')+passage(1)+
- entry('Bayreuth · 1951','Take the walls away','Wieland Wagner stripped back the scenery. Klingsor appeared caught in lines of light. What would the same rising chords build in an empty space?')+
+ (short?entry('1 minute','Amfortas','The knights need their king to uncover the Grail. Each time he does, his wound opens. Parsifal must learn what the king feels.')+
+ entry('4 minutes · Bars 1–6','The opening tune','Play it twice and hum along. In Act I, hidden voices sing it.')+back:
+ entry('4 minutes','Amfortas','Amfortas must uncover the Grail to keep the knights alive. Each time, his wound opens, and in Act I he begs not to do it.')+
+ entry('6 minutes','The opening tune','Play it, then try each pair of bars on its own. In Act I it is sung.')+passage(0)+
+ entry('5 minutes','The Grail and Faith motifs','The Grail motif climbs. The Faith motif starts high and comes down.')+passage(1)+passage(2)+
+ entry('5 minutes','The three acts','A short summary of each.')+overview(0)),
+ entry('Act I · Prelude','Motifs in the prelude','A motif is a musical idea you can recognise when it comes back.')+titles.map((_,i)=>passage(i)).join('')+item('The opening tune, with words','act:3','Act I')+item('The Grail motif in Klingsor’s castle','act:1','Act II')+item('The last chorus','return','Act III'),
+ entry('Bars 1–6','Bass trombone','The trombones rest for the first six bars.')+item('Hear the players','players')+
+ entry('The next statement','Low brass chords','When the tune comes back, you join the horns and bassoons on soft chords. Listen up through the flutes and clarinets for the trumpet, oboes and violins.')+item('See the trombone parts','fsit:tb'),
+ entry('Bars 3–5','Amfortas’s wound','The falling part of the tune is linked with Amfortas. The spear that wounded him is also what heals him.')+item('Hear the fall','hear:2','Bar 3')+
+ entry('Act I → Act III','Compassion','In Act I Parsifal sees the king in pain and says nothing. In Act III he comes back and heals him.')+item('The last chorus','return'),
+ entry('Bayreuth · 1882','The first production','The premiere set the ceremony in a richly detailed hall.')+passage(1)+
+ entry('Bayreuth · 1951','Wieland Wagner','Wieland Wagner stripped back the scenery. Klingsor appeared caught in lines of light.')+
  '<a href="https://www.wagnersociety.ie/Bayreuth%20Tim%20King.pdf#page=12" target="_blank" rel="noopener">Read about New Bayreuth ↗</a>'
  ]
  show(paths[n],content[n])
@@ -1342,7 +1342,7 @@ function act(action,button){
  switch(cmd){
   case 'only':only=only===arg?'':arg;document.querySelectorAll('.pan').forEach(p=>p.dataset.only=only);button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do==='only:'+only));if(only)playMotif(only);break
   case 'motif':playMotif(arg);break
-  case 'scene':{const s=SCENES[i];if(!i)openPiece(0);else if(i===6)sheetReturn();else show(s.t,'<p class="prose">'+s.s+'</p><div class="hands">'+s.m.map(m=>'<button class="pill line" data-do="motif:'+(i===3?'bent':m)+'">'+(i===3?'Hear it bent':'Hear '+(m==='tune'?'the tune':m==='grail'?'the Grail':'Faith'))+'</button>').join('')+(i===3?'<button class="pill line" data-do="motif:grail">Hear it straight</button>':'')+'</div>');break}
+  case 'scene':{const s=SCENES[i];if(!i)openPiece(0);else if(i===6)sheetReturn();else show(s.t,'<p class="prose">'+s.s+'</p><div class="hands">'+s.m.map(m=>'<button class="pill line" data-do="motif:'+(i===3?'bent':m)+'">'+(i===3?'Hear it distorted':'Hear '+(m==='tune'?'the tune':m==='grail'?'the Grail':'Faith'))+'</button>').join('')+(i===3?'<button class="pill line" data-do="motif:grail">Hear the original</button>':'')+'</div>');break}
   case 'voice':if(muted.has(i))muted.delete(i);else muted.add(i);if(playing)play();update(true);document.querySelector('[data-do="'+action+'"]').focus({preventScroll:true});break
   case 'bend':halt();bend=!bend;if(bend){zoom=3;pick=0}render();break
   case 'putback':halt();O0.forEach((o,j)=>setNote(j,o.s));update(true);break

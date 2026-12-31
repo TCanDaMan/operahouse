@@ -181,7 +181,7 @@ let word=null
 const SHELF={corder:'H. L. and F. Corder, about 1880',forman:'Alfred Forman, 1899',glyn:'M. H. Glyn, 1904'}
 function sungPanel(){
  if(!cfg.parts)return'';const p=cfg.parts[seg],t=SCORE.text[p.text]
- if(!t)return `<section class="fsung" aria-label="On stage">${p.stage?SCORE.stage.map(d=>`<p class="fdir"><b>Bar ${d.bar}, on stage</b><br>${d.english}</p><details><summary>Wagner’s German</summary><p lang="de">${d.german}</p></details>`).join(''):'<p class="fdir">No one sings here. The orchestra carries the tune on.</p>'}</section>`
+ if(!t)return `<section class="fsung" aria-label="On stage">${p.stage?SCORE.stage.map(d=>`<p class="fdir"><b>Bar ${d.bar}, on stage</b><br>${d.english}</p><details><summary>Wagner’s German</summary><p lang="de">${d.german}</p></details>`).join(''):'<p class="fdir">No one sings here. The orchestra plays alone.</p>'}</section>`
  const ids=t.ids
  return `<section class="fsung" aria-label="The words"><p class="fde" lang="de">${t.german.split(' ').map((w,i)=>`<button data-do="fword:${ids[i]}" aria-pressed="${word===ids[i]}">${w}</button>`).join(' ')}</p><p class="fmean" id="fmean" aria-live="polite">${meaning()}</p><p class="fen">${t.english}</p><p class="hint">Our English is a draft guide to the meaning. No Wagner scholar has checked it yet.</p>
  <details><summary>Where translators disagree</summary>${t.notes.map(n=>`<p><b>${n.flag[0].toUpperCase()+n.flag.slice(1)}.</b> ${n.text}</p>`).join('')}<p><b>${p.text===2?'The same words':'The last line'} in older versions.</b> ${Object.entries(t.older).map(([k,v])=>`“${v.replace(/ \(the middle.*/,'')}” (${SHELF[k]}${/\(the middle/.test(v)?', partly unreadable in the scan':''})`).join('. ')}.</p></details></section>`
@@ -231,7 +231,7 @@ function part(i,quiet){
  if(!quiet&&here()){const y=scrollY,f=document.activeElement?.dataset?.do,c=document.activeElement?.id;render();scrollTo(0,y);(c?$(c):f&&document.querySelector(`[data-do="${f}"]`))?.focus({preventScroll:true});if(rec?.playing)rec.setLines(hear())}
 }
 function sceneHead(){
- return cfg.parts?`<div class="fsong"><h1>The Grail is uncovered</h1><p>Act I. Unseen voices sing the tune that opened the evening, and then the cup begins to glow.</p><div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||seg===1&&i===0)}">${p.tab}</button>`:'').join('')}</div></div>`:''
+ return cfg.parts?`<div class="fsong"><h1>The Grail is uncovered</h1><p>Act I. Hidden voices sing the tune that opened the prelude. Then the Grail lights up, and Titurel sings.</p><div class="tabs" role="group" aria-label="Go to">${cfg.parts.map((p,i)=>p.tab?`<button data-do="fpart:${i}" aria-pressed="${auto&&(i===seg||seg===1&&i===0)}">${p.tab}</button>`:'').join('')}</div></div>`:''
 }
 function windowBox(){const w=document.querySelector('.strip b');if(!w)return;const [a,b]=stage.window;w.style.left=a/T*100+'%';w.style.width=Math.max(1,(b-a)/T*100)+'%';$('fgrip').hidden=stage.info.a<.6;cap()}
 function bits(){
@@ -275,7 +275,7 @@ function act(cmd,arg){
   case 'look':if(!here())return false;look=i;save_();redo();break
   case 'fplay':if(on)stop();else{const [a,b]=stage.window;if(pos<a-.01||pos>b){pos=Math.min(T-1,B[Math.min(B.length-1,barAt(a+.01)+(a>.5?1:0))][4])}if(!front.length)told='';start();stage.need()}break
   case 'fzoom':stage.zoom(i>0?1.9:1/1.9);break
-  case 'fbend':bending=!bending;pick=null;told=bending?'Drag any note up or down. Same rhythm as Wagner, your notes.':'';if(bending&&stage.info.sp<6){const t=Math.max(pos,stage.window[0]);stage.visit(B[barAt(t+.01)][4],900,9)}bendRow('fbend');stage.need();cap();break
+  case 'fbend':bending=!bending;pick=null;told=bending?'Drag any note up or down. The rhythm stays the same.':'';if(bending&&stage.info.sp<6){const t=Math.max(pos,stage.window[0]);stage.visit(B[barAt(t+.01)][4],900,9)}bendRow('fbend');stage.need();cap();break
   case 'fwag':{asW=!asW;showBends();const t=B[Math.min(...[...bends.values()].map(b=>b.n[0]))-1][4];told=asW?'As Wagner wrote it.':'Your version.';bendRow('fwag');if(!on){const [a,b]=stage.window,near=[...bends.values()].map(b=>B[b.n[0]-1][4]).filter(x=>x>=a-6&&x<b);seek(near.length?Math.min(...near):t);start()}stage.need();cap();break}
   case 'fback':for(const b of bends.values()){setBend(b.l,b.n,0);b.n.acc=null}bends.clear();asW=false;ver++;told='Every note is Wagner’s again.';bendRow('fbend');stage.need();cap();break
   case 'fwhole':stage.whole(1400);break
