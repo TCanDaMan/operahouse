@@ -10,10 +10,10 @@ cl2 in B [4/4]@104 | !p g5/1 | !f f#5/1 | !p g5/2~ g5/8 r8 r4
 cl3 in B [4/4]@104 | !p eb5/1 | !f d5/1 | !p eb5/2~ eb5/8 r8 r4
 eh [4/4]@104 | !p eb5/1 | !f e=5/1 | !p eb5/1 | f5/2~ f5/8 r8 r4
 hn1 in F [4/4]@104 | !p eb5/1 | !f e=5/1 | !p eb5/2.~ eb5/8 r8
-hn2 in F [4/4]@104 | !p ab4/1 | !f g4/1 | !p ab4/1 | bb4/8 r8 r4 r2
+hn2 in F [4/4]@104 | !p ab4/1 | !f g4/1 | !p ab4/1 | c5/8 r8 r4 r2
 hn3 in F [4/4]@104 | !p c5/1 | !f b=4/1 | !p c5/2.~ c5/8 r8
 hn4 in F [4/4]@104 | !p eb4/1 | !f e=4/1 | !p eb4/2 c4/2 | f4/2.~ f4/8 r8
-bn1 [4/4]@104 | !p f3/1 | !f e=3/1 | !p f3/1~ | f3/2 ab3/4~ ab3/8 r8
+bn1 [4/4]@104 | !p f3/1 | !f e=3/1 | !p f3/1~ | f3/2 bb3/4~ bb3/8 r8
 bn2 [4/4]@104 | !p db3/1 | !f c3/1 | !p db3/1~ | db3/2 bb2/4~ bb2/8 r8
 bn3 [4/4]@104 | !p db3/1 | !f a=2/1 | !p db3/1 | bb2/2.~ bb2/8 r8
 bcl in B [4/4]@104 | !p eb3/1 | !f cb3/1 | !p eb3/1 | c=3/1
