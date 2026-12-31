@@ -2303,6 +2303,7 @@ M 219 0 L più p
 M 219 1 U1 slur 220 2
 M 219 1 D1 slur 220 2
 M 219 0 S1 slur 220 2
+# ? bar 219: the vocal score prints D (no flat) in the upper line on beat 4 and E flat in the lower line on beat 2; the full score, one reader, has D flat (clarinet 1) and D (clarinet 2). Print looked at again. To be settled by the second reading of the orchestra.
 U1 219 | 0+1:r 1+1:Eb5 2+1:Bb4 3+1:D5
 D1 219 | 0+1:r 1+2:Eb4 3+1:E4
 S1 219 | 0+4:Bb3
@@ -3091,6 +3092,7 @@ M 318 2 U1 slur 321 0
 M 318 0 L p
 M 318 0 L (2 Fag.)
 M 318 0 L1 slur 321 0
+# ? bar 318 U1: F natural, sign printed (also in bar 319); the full score, one reader, has F sharp (clarinet 1). Print looked at again. To be settled by the second reading of the orchestra.
 U1 318 | 0+2:F5 2+1:E5
 D1 318 | 0+2:A4 2+1:G#4
 L1 318 | 0+2:B3,D#4 2+1:B3,D4
