@@ -33,15 +33,15 @@
       </attributes>
       <note>
         <rest/>
-        <duration>960</duration>
-        <voice>1</voice>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
         <duration>480</duration>
         <voice>1</voice>
         <type>quarter</type>
+      </note>
+      <note>
+        <rest/>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
       </note>
       <note>
         <rest/>

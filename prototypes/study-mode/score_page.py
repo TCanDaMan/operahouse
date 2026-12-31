@@ -12,15 +12,18 @@ def music(n,h):   # verovio drops a clef change at the very start of a bar on a 
     v=verovio.toolkit(); v.setOptions(dict(pageWidth=2700,pageHeight=h,scale=40,adjustPageHeight=True,footer='none',header='none',pageMarginTop=30,breaks='auto',svgViewBox=True)); v.loadData(etree.tostring(t).decode())
     return [v.renderToSVG(i+1) for i in range(v.getPageCount())]
 def section(title,sub,svg,rest=''): return f'<section><h1>{title}</h1><p class=w>{sub}</p>{svg}{rest}</section>'
+AT=dict(light=(26,35),titurel=(0,0),fade=(36,53),bread=(54,70))
+def stage(n): lo,hi=AT.get(n,(0,0)); return ''.join(f'<p class=dir><b>Bar {x["bar"]}.</b> <i>{e(x["german"])}</i><br>{e(x["english"])}</p>' for x in d['stage'] if lo<=x['bar']<=hi)
 st={s['passage']:s for s in d['statements']}; big={}
-for n,title,sub in(('first','“Nehmet hin”, first statement',''),('link','Between the statements, bars 7 to 19','Orchestra alone'),('second','“Nehmet hin”, second statement',''),('light','The light falls on the cup, bars 26 to 35','Orchestra alone'),('titurel','Titurel, bars 36 to 40','')):
+for n,title,sub in(('first','“Nehmet hin”, first statement',''),('link','Between the statements, bars 7 to 19','Orchestra alone'),('second','“Nehmet hin”, second statement',''),('light','The light falls on the cup, bars 26 to 35','Orchestra alone'),('titurel','Titurel, bars 36 to 40',''),('fade','The light fades, bars 41 to 53','Orchestra alone'),('bread','“Wein und Brod”, bars 54 to 70','')):
     if n in st:
-        s=st[n]; pg=music(n,3000); assert len(pg)==1,(n,len(pg))
+        s=st[n]; pg=music(n,3000 if n!='bread' else 2000); assert len(pg)==1 or n=='bread',(n,len(pg)); dirs=stage(n)
+        for p in pg[:-1]: body+=section(title,e(s['singers'])+'.',dirs+p); dirs=''; title+=' (continued)'
         w=''.join(f'<span><b>{e(a)}</b><i>{e(b)}</i></span>' for a,b in s['words'])
         nt=''.join(f'<li><b>{d["notes"][k]["flag"].capitalize()}.</b> {e(d["notes"][k]["text"])}</li>' for k in s['notes'] if n!='second' or k=='mein-genitive')
-        body+=section(title,e(s['singers'])+'. Bars count from “Sehr langsam” in the Grail scene.',pg[0],f'<p class=g>{e(s["german"])}</p><p class=e>{e(s["english"])} <small>a guide to the meaning, draft</small></p><div class=ws>{w}</div><ul>{nt}</ul>')
+        body+=section(title,e(s['singers'])+'. Bars count from “Sehr langsam” in the Grail scene.',pg[-1],f'<p class=g>{e(s["german"])}</p><p class=e>{e(s["english"])} <small>a guide to the meaning, draft</small></p><div class=ws>{w}</div><ul>{nt}</ul>')
     else:
         for i,p in enumerate(music(n,1650 if n=='light' else 1900)):
-            dirs=''.join(f'<p class=dir><b>Bar {x["bar"]}.</b> <i>{e(x["german"])}</i><br>{e(x["english"])}</p>' for x in d['stage']) if n=='light' and i==0 else ''
+            dirs=stage(n) if i==0 else ''
             body+=section(title+(' (continued)' if i else ''),sub+', in Rubinstein\'s piano version.',dirs+p)
 open(sys.argv[1] if len(sys.argv)>1 else 'grail-score.html','w').write('<meta charset=utf8><style>@page{size:Letter landscape;margin:11mm}body{font:10.5pt Georgia,serif;margin:0;color:#1c1a17}section{break-after:page;height:190mm;overflow:hidden}section:last-child{break-after:auto}h1{font-size:16pt;margin:0}.w{margin:2px 0 4px;color:#555}svg{width:100%;max-height:106mm;display:block}.dir{font-size:9pt;margin:3px 0}section:not(:has(>.g))>svg{max-height:170mm}section:has(>.dir)>svg{max-height:148mm}.g{font-size:13pt;font-style:italic;margin:6px 0 0}.e{font-size:12pt;margin:2px 0 6px}small{color:#777}.ws span{display:inline-block;margin:0 14px 4px 0}.ws i{display:block;font-size:9pt;color:#555}ul{margin:4px 0;padding-left:16px;font-size:9pt}</style>'+body)

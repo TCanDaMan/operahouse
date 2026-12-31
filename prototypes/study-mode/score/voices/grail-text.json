@@ -1,7 +1,7 @@
 {
  "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
  "sources": {
-  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-82 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 78-85 (archive.org/details/parsifaleinbhn00wage), read from the page image",
   "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb and 11360097bsb (same in the 1879 printing, 11390194bsb); read from the scans' machine text, not yet from the page image",
   "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
   "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
@@ -162,6 +162,77 @@
     "herr",
     "greets"
    ]
+  },
+  {
+   "passage": "bread",
+   "singers": "Boys, sopranos and some altos, from above (Knaben aus der Höhe)",
+   "german": "Wein und Brod des letzten Mahles wandelt' einst der Herr des Grales, durch des Mitleid's Liebesmacht, in das Blut, das er vergoss, in den Leib, den dar er bracht'.",
+   "english": "The Lord of the Grail once changed the wine and bread of the last supper, through compassion's power of love, into the blood that he shed, into the body that he offered up.",
+   "words": [
+    [
+     "Wein und Brod",
+     "wine and bread (Brod is the old spelling of Brot)"
+    ],
+    [
+     "des letzten Mahles",
+     "of the last meal, the Last Supper"
+    ],
+    [
+     "wandelt'",
+     "changed, transformed (short for wandelte)"
+    ],
+    [
+     "einst",
+     "once, long ago"
+    ],
+    [
+     "der Herr",
+     "the Lord"
+    ],
+    [
+     "des Grales",
+     "of the Grail"
+    ],
+    [
+     "durch",
+     "through, by"
+    ],
+    [
+     "des Mitleid's",
+     "of compassion"
+    ],
+    [
+     "Liebesmacht",
+     "power of love"
+    ],
+    [
+     "in das Blut",
+     "into the blood"
+    ],
+    [
+     "das er vergoss",
+     "that he shed"
+    ],
+    [
+     "in den Leib",
+     "into the body"
+    ],
+    [
+     "den dar er bracht'",
+     "that he offered up (darbrachte, split and turned round)"
+    ]
+   ],
+   "older": {
+    "forman": "Wine and bread of his last board once the Grail's belovèd Lord, by might of love and fellow-pain, turned to blood he yielded up, to flesh he offered, for our gain.",
+    "corder": "Wine and Bread the Grail's Lord changed Which at that Last Meal were ranged, Through His pity's loving tide When He shed for you His gore And His Body crucified.",
+    "glyn": "… bread of consecration once the Lord of our salvation changed for love and pity's sake, to the blood which then He shed, to the body which He brake. (the opening words are missing from the scan's machine text)"
+   },
+   "notes": [
+    "mitleid",
+    "wandeln",
+    "herr-des-grales",
+    "darbracht"
+   ]
   }
  ],
  "notes": {
@@ -200,6 +271,22 @@
   "greets": {
    "flag": "older versions change",
    "text": "grüsst is plainly \"greets\". Corder replaces the greeting with the Lord's \"looks\"."
+  },
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work: the promised fool is made wise durch Mitleid, \"through compassion\". Corder and Glyn say \"pity\", which can sound like looking down on someone. Forman's \"fellow-pain\" is the literal sense."
+  },
+  "wandeln": {
+   "flag": "easy to get wrong",
+   "text": "wandelt' has an apostrophe: it is the past, \"changed\", and the Lord did it once, long ago. The youths who answer sing wandelt heut', \"changes today\". The wine and bread are what is changed, though they come first in the sentence. All three older versions agree."
+  },
+  "herr-des-grales": {
+   "flag": "older versions change",
+   "text": "The German says \"the Lord of the Grail\". Glyn has \"the Lord of our salvation\", and leaves out both the Grail and the last meal."
+  },
+  "darbracht": {
+   "flag": "older versions add",
+   "text": "den dar er bracht' only says that he offered his body. Corder makes it \"crucified\", Glyn has him break it, and Forman adds \"for our gain\"."
   }
  },
  "stage": [
@@ -214,6 +301,24 @@
    "beat": 0,
    "german": "Amfortas, mit verklärter Miene, erhebt den „Gral“ hoch und schwenkt ihn sanft nach allen Seiten, worauf er dann Brod und Wein segnet. Alles ist auf den Knieen.",
    "english": "Amfortas, his face transfigured, lifts the Grail high and moves it gently to every side, after which he blesses bread and wine. Everyone is on their knees."
+  },
+  {
+   "bar": 40,
+   "beat": 0,
+   "german": "Amfortas setzt den „Gral“ wieder nieder, welcher nun, während die tiefe Dämmerung wieder entweicht, immer mehr erblasst: hierauf schliessen die Knaben das Gefäss wieder in den Schrein und bedecken diesen wie zuvor.",
+   "english": "Amfortas sets the Grail down again, which now grows paler and paler as the deep dusk gives way: then the boys lock the vessel in the shrine again and cover it as before."
+  },
+  {
+   "bar": 46,
+   "beat": 0,
+   "german": "Hier tritt die frühere Tageshelle wieder ein.",
+   "english": "Here the earlier daylight returns."
+  },
+  {
+   "bar": 61,
+   "beat": 0,
+   "german": "Die 4 Knaben, nachdem sie den Schrein verschlossen, nehmen nun die zwei Weinkrüge, sowie die zwei Brodkörbe, welche Amfortas zuvor durch das Schwenken des Grals-Kelches über sie gesegnet hatte, von dem Altartische, vertheilen das Brod an die Ritter und füllen die vor ihnen stehenden Becher mit Wein. Die Ritter lassen sich zum Mahle nieder, so auch Gurnemanz, welcher einen Platz neben sich leer hält und Parsifal durch ein Zeichen zur Theilnehmung am Mahle einlädt: Parsifal bleibt aber, starr und stumm, wie gänzlich entrückt, zur Seite stehen.",
+   "english": "The four boys, having locked the shrine, now take from the altar table the two wine jugs and the two bread baskets, which Amfortas had blessed by moving the Grail cup over them; they share out the bread to the knights and fill the cups in front of them with wine. The knights sit down to the meal, and so does Gurnemanz, who keeps a place empty beside him and invites Parsifal with a sign to take part; but Parsifal stays standing to one side, stiff and silent, as if wholly carried away."
   }
  ]
 }

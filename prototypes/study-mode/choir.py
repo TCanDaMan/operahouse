@@ -2,19 +2,19 @@
 Made from nothing but sine waves shaped to the vowels of the words, one small group of simulated singers per line.
 It is a learning aid, not a recording of singers: consonants are only dips, so the words are not intelligible."""
 import sys, subprocess, numpy as np, voices as W, render_piano as RP
-SR=44100; SPB=60/W.BPM
+SR=44100
 FM={'e':(430,2250,3000),'@':(540,1600,2700),'I':(440,2100,2900),'a':(820,1250,2800),'u':(340,760,2600),'U':(450,950,2650),'i':(310,2500,3200),'E':(600,1950,2850),'o':(420,800,2600),'O':(570,950,2600),'y':(320,1700,2300)}
-VOW={'Oh,':'o','hei':'aI','li':'I','Won':'O','ne,':'@','wie':'i','hell':'E','grüsst':'y','uns':'U','heu':'OI','te':'@','der':'e','Herr!':'E','Neh':'e','neh':'e','met':'E','hin':'I','mei':'aI','nen':'@','Leib,':'aI','Leib':'aI','mein':'aI','mein\'':'aI','Blut':'u','Blut,':'u','um':'U','uns\'':'U','rer':'@','Lie':'i','be':'@','Wil':'I','len!':'@','auf':'aU','dass':'a','ihr':'i','ge':'@','denkt!':'E'}
+VOW={'Oh,':'o','hei':'aI','li':'I','Won':'O','ne,':'@','wie':'i','hell':'E','grüsst':'y','uns':'U','heu':'OI','te':'@','der':'e','Herr!':'E','Neh':'e','neh':'e','met':'E','hin':'I','mei':'aI','nen':'@','Leib,':'aI','Leib':'aI','mein':'aI','mein\'':'aI','Blut':'u','Blut,':'u','um':'U','uns\'':'U','rer':'@','Lie':'i','be':'@','Wil':'I','len!':'@','auf':'aU','dass':'a','ihr':'i','ge':'@','denkt!':'E','Wein':'aI','und':'U','Brod':'o','des':'E','letz':'E','ten':'@','Mah':'a','les':'@','les,':'@','wan':'a',"delt'":'@','einst':'aI','Herr':'E','Gra':'a','durch':'U','Mit':'I',"leid's":'aI','bes':'@','macht,':'a','in':'I','das':'a','er':'e','ver':'E','goss,':'O','den':'e','dar':'a',"bracht'.":'a'}
 def track(name,ln,seed,down,singers):
-    a,z=next((a,z) for n,a,z in W.pas if n==name); rnd=np.random.default_rng(seed); N=int(((z-a+1)*4*SPB+3)*SR)
-    T=lambda b,q:((b-a)*4+float(q))*SPB
+    a,z=next((a,z) for n,a,z in W.pas if n==name); rnd=np.random.default_rng(seed); N=int((W.secs(z+1)-W.secs(a)+3)*SR)
+    T=lambda b,q:W.secs(b,q)-W.secs(a)
     # phrases: runs of notes with no rest between
     ns=[]
     for n in W.V[ln]:
         if n['syl']=='~': ns[-1]['e']=T(n['bar'],n['beat']+n['len']); continue
         ns.append(dict(s=T(n['bar'],n['beat']),e=T(n['bar'],n['beat']+n['len']),m=W.midi(n['pitch']),syl=n['syl'].rstrip('-')))
     R=441; K=N//R+1; tk=np.arange(K)*R/SR       # control points, 100 a second
-    lev=np.array([W.level(name,a+int(x/SPB//4),(x/SPB)%4) for x in tk]); out=np.zeros(N)
+    g=np.arange(0,(z-a+3)*4+.1,.25); at=np.interp(tk,[T(a,x) for x in g],g); lev=np.array([W.level(name,a+int(x//4),x%4) for x in at]); out=np.zeros(N)
     for s in range(singers):
         late=rnd.normal(0,.022); f=np.full(K,np.nan); amp=np.zeros(K); fo=np.zeros((K,3)); last='e'; cents=rnd.normal(0,7); vr=rnd.uniform(4.9,5.8); vd=rnd.uniform(9,20); ph=rnd.uniform(0,6.3)
         for i,n in enumerate(ns):
@@ -56,15 +56,17 @@ def write(y,fn,title):
     print(fn,round(len(y)/SR,1),'s; loudness per 4 s',[round(20*np.log10(np.sqrt((y[i:i+4*SR]**2).mean())+1e-9)) for i in range(0,len(y)-SR,4*SR)])
 if __name__=='__main__':
     import mido, multiprocessing as mp
-    out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int(((z-a+1)*4*SPB+3)*SR); v=np.zeros((N,2)); jobs=[]
+    out=sys.argv[1]; _,a,z,ids=W.WHOLE; N=int((W.secs(z+1)-W.secs(a)+3)*SR); v=np.zeros((N,2)); jobs=[]
     for name,ls in W.LINES.items():
         for k,ln in enumerate(ls): jobs.append((name,ln,k+1,2 if ln=='tit' else name=='first' and k==1,1 if ln=='tit' else 7))   # Titurel is one voice
-    with mp.Pool() as pool: tr=pool.starmap(track,jobs)
+    pool=mp.Pool(); tr=pool.starmap_async(track,jobs)
+    mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); pp=pool.apply_async(RP.render,('/tmp/pianoonly.mid',)); tr=tr.get()
     for (name,ln,k,_,_),y in zip(jobs,tr):
-        s=int((next(p[1] for p in W.pas if p[0]==name)-a)*4*SPB*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.5,.5) if ln=='tit' else (.75,.45) if k==1 else (.45,.75))
+        s=int((W.secs(next(p[1] for p in W.pas if p[0]==name))-W.secs(a))*SR); y=y[:N-s]; v[s:s+len(y)]+=y[:,None]*((.5,.5) if ln in('tit','boyU') else (.75,.45) if k==1 else (.45,.75))
     v=hall(v,4.2,.62)
-    mf=mido.MidiFile(f'{W.HERE}/midi/passages/parsifal-grail-whole.mid'); mf.tracks=[mf.tracks[0]]+mf.tracks[1+len(ids):]; mf.save('/tmp/pianoonly.mid'); p=RP.render('/tmp/pianoonly.mid')
+    p=pp.get()
     n=max(len(v),len(p)); f=lambda x:np.vstack([x,np.zeros((n-len(x),2))]); v,p=f(v),f(p); q=int(20*SR); v/=np.sqrt((v[:q]**2).mean()); p/=np.sqrt((p[:q]**2).mean())
-    keep=int(((z-a+1)*4*SPB+2.6)*SR); k=int(1.6*SR); v,p=v[:keep],p[:keep]
+    keep=int((W.secs(z+1)-W.secs(a)+2.6)*SR); k=int(1.6*SR); v,p=v[:keep],p[:keep]
     for x in(v,p): x[-k:]*=np.linspace(1,0,k)[:,None]
-    for y,t in((v+.42*p,'stand-in voices with piano'),(p,'piano only'),(v,'stand-in voices only')): write(y,f'{out}/Nehmet hin - {t}.mp3','Parsifal, Nehmet hin, '+t)
+    from concurrent.futures import ThreadPoolExecutor as TP
+    with TP() as ex: list(ex.map(lambda a:write(a[0],f'{out}/Nehmet hin - {a[1]}.mp3','Parsifal, Nehmet hin, '+a[1]),((v+.42*p,'stand-in voices with piano'),(p,'piano only'),(v,'stand-in voices only'))))

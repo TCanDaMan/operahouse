@@ -5,13 +5,19 @@ from fractions import Fraction as F
 from lxml import etree as E
 import mido
 HERE=os.path.dirname(os.path.abspath(__file__)); BPM=42
+def bpm(b): return 42 if b<46 else 42+2*(b-45) if b<54 else 60   # ours: the print only says "very gradually a little faster" (46) and "Mässig", moderate (54)
+def secs(b,q=0):   # seconds from bar 1
+    q=float(q); b+=int(q//4); q%=4; return sum(240/bpm(x) for x in range(1,b))+q*60/bpm(b)
+TW=[(1,'Sehr langsam.'),(46,'Sehr allmählich das Zeitmaass etwas bewegter.'),(54,'Mässig.')]
+fifths=lambda b:-4 if b<54 else -3
 PC=dict(C=0,D=2,E=4,F=5,G=7,A=9,B=11)
 def midi(s): m=re.match(r'([A-G])(#|bb|b)?(\d)$',s.lstrip('^')); return 12*(int(m[3])+1)+PC[m[1]]+{'#':1,'b':-1,'bb':-2,None:0}[m[2]]
-NAMES=dict(alto='Altos',ten1='Tenors 1',boyS='Boys, sopranos',boyA='Boys, altos',tit='Titurel',pianoR='Piano, right hand',pianoL='Piano, left hand')
+NAMES=dict(alto='Altos',ten1='Tenors 1',boyS='Boys, sopranos',boyA='Boys, altos',tit='Titurel',boyU='Boys, sopranos and some altos',pianoR='Piano, right hand',pianoL='Piano, left hand')
 # printed loudness for the voices: (bar, beat, level), straight lines between. Levels where the print has only a hairpin are ours.
 # Titurel's part has no printed loudness; his levels are ours.
-DYN={'titurel':[(36,3.5,.45),(38,0,.6),(39,0,.55),(39,3.5,.4),(40,0,.45),(40,2,.25)],'first':[(1,0,.3),(2,3.9,.5),(3,1,.5),(4,1.9,.3),(4,2,.3),(6,1,.25)],'second':[(20,0,.35),(21,3.9,.65),(22,0,.7),(23,1.9,.4),(23,2,.35),(24,2,.45),(24,3.9,.32),(25,0,.3),(25,4,.22)]}
-MARKS={'titurel':[],'first':[(1,.5,'<'),(2,4,'!'),(3,0,'>'),(4,2,'!'),(4,2,'p')],'second':[(20,.5,'p'),(20,.5,'<'),(21,4,'!'),(22,0,'f'),(22,0,'>'),(22,4,'!'),(23,.5,'dim.'),(23,2,'p'),(23,2,'<'),(24,2.5,'!'),(24,2.5,'>'),(24,4,'!')]}
+DYN={'bread':[(54,0,.35),(62,0,.42),(63,0,.42),(63,3.9,.62),(64,0,.62),(64,1,.5),(65,0,.5),(66,0,.38),(66,4,.28),(67,1,.32),(70,2,.25)],'titurel':[(36,3.5,.45),(38,0,.6),(39,0,.55),(39,3.5,.4),(40,0,.45),(40,2,.25)],'first':[(1,0,.3),(2,3.9,.5),(3,1,.5),(4,1.9,.3),(4,2,.3),(6,1,.25)],'second':[(20,0,.35),(21,3.9,.65),(22,0,.7),(23,1.9,.4),(23,2,.35),(24,2,.45),(24,3.9,.32),(25,0,.3),(25,4,.22)]}
+ACCENT={('boyU',64,0),('U1',41,2),('T1',41,2),('U1',42,2),('T1',42,2),('U1',44,2),('T1',44,2)}; ROLL={('T1',42,2),('U1',43,1),('U1',43,2),('U1',43,3),('S1',45,2),('T1',45,2)}
+MARKS={'bread':[(63,0,'<'),(64,0,'!')],'titurel':[],'first':[(1,.5,'<'),(2,4,'!'),(3,0,'>'),(4,2,'!'),(4,2,'p')],'second':[(20,.5,'p'),(20,.5,'<'),(21,4,'!'),(22,0,'f'),(22,0,'>'),(22,4,'!'),(23,.5,'dim.'),(23,2,'p'),(23,2,'<'),(24,2.5,'!'),(24,2.5,'>'),(24,4,'!')]}
 def load():
     V={}; P=[]; pas=[]; cur=None
     for l in open(HERE+'/score/voices/grail-nehmet-hin.txt'):
@@ -20,13 +26,15 @@ def load():
         if h[0]=='P': cur=(h[1],int(h[2]),int(h[3])); pas.append(cur); continue
         if h[0]=='C': V[h[1]]=[dict(n) for n in V[h[2]]]; continue
         for tok in body.split():
-            m=re.match(r'([\d./]+)\+([\d./]+)(~\d|%|\*\d)?:(.+)$',tok); q,d=F(m[1]),F(m[2])
+            m=re.match(r'([\d./]+)\+([\d./]+)(~\d|%|\*\d|@\d)?:(.+)$',tok); q,d=F(m[1]),F(m[2])
             if h[0]=='V':
                 p,_,w=m[4].partition('='); V.setdefault(h[1],[]).append(dict(bar=int(h[2]),beat=q,len=d,pitch=p,syl=w))
             else: 
                 tied=m[4][0]=='~'; raw=m[4].lstrip('~'); k=(m[3] or '-'); 
                 if k[0]=='*': x,y=raw.split(','); raw=','.join([x,y]*(int(k[1:])//2)); m=[0,0,0,'%',raw]
+                if k[0]=='@': raw=','.join([raw]*int(k[1:])); m=[0,0,0,'%',raw]
                 P.append(dict(hand=h[0][0],bar=int(h[1]),beat=q,len=d,kind=(m[3] or '-')[0],beams=int((m[3] or '-0')[1:] or 0),raw=raw,tied=tied,sub=h[0][1],notes=[x for x in re.split(r'[,/\\]',raw) if x]))
+                P[-1]['notes']=[x.replace("'",'') for x in P[-1]['notes']]
     return pas,V,P
 def staff(e):
     if e['hand'] in'RL': return e['hand']
@@ -40,9 +48,10 @@ def split(e):   # hands of a run of notes: [(note, 'L'/'R')]
         elif x=='\\': side='L'
         else: out.append((x,side))
     return out
+side=lambda z,s:'R' if z[-1]=="'" else s   # a note of a chord printed on the upper staff
 pas,V,P=load()
 which=lambda b:next(n for n,a,z in pas if a<=b<=z)
-LINES={'first':['alto','ten1'],'link':[],'second':['boyS','boyA'],'light':[],'titurel':['tit']}
+LINES={'first':['alto','ten1'],'link':[],'second':['boyS','boyA'],'light':[],'titurel':['tit'],'fade':[],'bread':['boyU']}
 WHOLE=('whole',min(p[1] for p in pas),max(p[2] for p in pas),[l for v in LINES.values() for l in v])
 def check():
     text=json.load(open(HERE+'/score/voices/grail-text.json')); pre=json.load(open(HERE+'/data/parsifal-prelude.json')); vn={l['id']:l['notes'] for l in pre['lines']}
@@ -51,7 +60,7 @@ def check():
         for b in range(a,z+1):
             bn=[n for n in ns if n['bar']==b]; end=F(0)
             for n in bn: assert n['beat']>=end,(ln,b,n); end=n['beat']+n['len']
-            assert end==4 or b in(6,40),(ln,b,end)
+            assert end==4 or b in(6,40,57,70),(ln,b,end)
         for x,y in zip(ns,ns[1:]):
             if y['syl']=='~': assert x['pitch']==y['pitch'],(ln,y)
         words=''.join(n['syl'][:-1] if n['syl'].endswith('-') else n['syl']+' ' for n in ns if n['syl'] not in'_~').strip()
@@ -61,6 +70,12 @@ def check():
             sung=[(n['bar'],n['beat'],n['len'],midi(n['pitch'])) for n in ns if n['bar']==38 or (n['bar']==39 and n['beat']<2.5)]
             top=[(e['bar'],e['beat'],e['len'],midi(e['notes'][0])) for e in P if e['hand']=='U' and (e['bar']==38 or (e['bar']==39 and e['beat']<2.5))]
             assert sung==top,(sung,top); print(f'tit: {len(ns)} notes, bars full, words match the text file, bars 38-39 = the piano top voice'); continue
+        if ln=='boyU':   # no prelude to compare with: every sung note must sit in the piano's chord at some point while it lasts, or be listed
+            odd=[]
+            for n in ns:
+                t,u=n['beat'],n['beat']+n['len']; pc={midi(z)%12 for e in P if e['bar']==n['bar'] for i,x in enumerate(e['notes']) for z in x.split('&') if z not in'rx' and (lambda s,l:s<u and s+l>t)(*((e['beat']+e['len']/len(e['notes'])*i,e['len']/len(e['notes'])) if e['kind']=='%' else (e['beat'],e['len'])))}
+                if midi(n['pitch'])%12 not in pc: odd.append(f"bar {n['bar']} beat {float(n['beat'])+1:g} {n['pitch']} ({n['syl']})")
+            print(f'boyU: {len(ns)} notes, bars full, words match the text file; outside the piano chord:',odd or 'none'); continue
         # the tune, repeated notes joined, must be the prelude's tune in the same bars (violins 1 or English horn)
         join=lambda ps:[p for i,p in enumerate(ps) if i==0 or ps[i-1]!=p]
         mine=join([midi(n['pitch']) for n in ns])
@@ -102,7 +117,9 @@ def check():
             es=[e for e in P if e['hand']==h and e['sub']==sb]
             for x,y in zip(es,es[1:]): assert (x['bar'],x['beat']+x['len'])<=(y['bar'],y['beat']) or x['bar']<y['bar'],(x,y)
             for e in es: assert e['beat']+e['len']<=4,e
-    for b in range(31,41):
+    for b in range(41,71):
+        fill=lambda h:sum(e['len'] for e in P if e['bar']==b and e['hand']==h); assert fill('A')==(0 if b==43 or b>53 else 2 if b<46 else 4) and (b in range(46,54) or fill('U')==4),b
+    for b in [*range(31,46),*range(54,71)]:
         for st in'RL':
             for q in range(4): assert any(staff(e)==st and e['beat']<q+1 and e['beat']+e['len']>q for e in P if e['bar']==b) or False,(b,st,q)
     for e in P:   # ties must have something to hold on to
@@ -149,26 +166,28 @@ def data():
             base=dict(bar=e['bar'],passage=which(e['bar']),staff={'R':1,'L':2}[h],voice=e['hand'])
             if e['kind']=='%':
                 sp=split(e); u=e['len']/len(sp)
-                out+=[dict(base,beat=r(e['beat']+u*i),len=r(u),midi=midi(z),pitch=z.lstrip('^'),**({'tied':True} if z[0]=='^' else {})) for i,(x,s) in enumerate(sp) if s==h and x not in'rx' for z in x.split('&')]
-            elif staff(e)==h: out+=[dict(base,beat=r(e['beat']),len=r(e['len']),midi=midi(x),pitch=x.lstrip('^'),**({'tied':True} if e['tied'] or x[0]=='^' else {}),**({'tune':True} if e['hand']=='M' else {}),**({'marks':['trem']} if e['kind']=='~' else {})) for x in e['notes']]
+                out+=[dict(base,beat=r(e['beat']+u*i),len=r(u),midi=midi(z.strip("'")),pitch=z.strip("^'"),**({'tied':True} if z[0]=='^' else {})) for i,(x,s) in enumerate(sp) for z in x.split('&') if x not in'rx' and side(z,s)==h]
+            elif staff(e)==h: out+=[dict(base,beat=r(e['beat']),len=r(e['len']),midi=midi(x),pitch=x.lstrip('^'),**({'tied':True} if e['tied'] or x[0]=='^' else {}),**({'tune':True} if e['hand']=='M' else {}),**({'marks':['trem']} if e['kind']=='~' else {'marks':['roll']} if (e['hand']+e['sub'],e['bar'],e['beat']) in ROLL else {})) for x in e['notes']]
         c={}; out.sort(key=lambda o:(o['bar'],o['beat'],-o['midi']))
         for o in out: c[o['bar']]=c.get(o['bar'],0)+1; o['id']=f"b{o['bar']}.piano{h}.{c[o['bar']]}"
         lines.append(dict(id='piano'+h,name=NAMES['piano'+h],kind='piano',notes=out))
     text=json.load(open(HERE+'/score/voices/grail-text.json'))
-    d=dict(section='act1-grail-nehmet-hin',title='Parsifal, Act I: the uncovering of the Grail, "Nehmet hin"',source='Vocal score, Rubinstein, Schott 1882, pp. 78-82, archive.org/details/parsifaleinbhn00wage',
-      barNote='Bars count from "Sehr langsam". Bars 7-19 (passage "link") are the orchestra alone, nobody sings, and so are 26-35 ("light"). preludeBar is the prelude bar with the same music; after bar 30 the scene leaves the prelude and it is null. For piano notes, staff is the printed staff (1 upper, 2 lower). word points into text.statements[passage].words.',
-      bars=[dict(bar=b,passage=n,time=[4,4],keyFifths=-4,quarterBpm=BPM,preludeBar=b if b<=30 else None) for n,a,z in pas for b in range(a,z+1)],tempoWords=[dict(bar=1,beat=0,text='Sehr langsam')],stage=text['stage'],lines=lines,text=text)
+    d=dict(section='act1-grail-nehmet-hin',title='Parsifal, Act I: the uncovering of the Grail, "Nehmet hin"',source='Vocal score, Rubinstein, Schott 1882, pp. 78-85, archive.org/details/parsifaleinbhn00wage',
+      barNote='Bars count from "Sehr langsam". Bars 7-19 (passage "link") are the orchestra alone, nobody sings, and so are 26-35 ("light") and 41-53 ("fade"). preludeBar is the prelude bar with the same music; after bar 30 the scene leaves the prelude and it is null. For piano notes, staff is the printed staff (1 upper, 2 lower). word points into text.statements[passage].words.',
+      bars=[dict(bar=b,passage=n,time=[4,4],keyFifths=fifths(b),quarterBpm=bpm(b),preludeBar=b if b<=30 else None) for n,a,z in pas for b in range(a,z+1)],tempoWords=[dict(bar=b,beat=0,text=t) for b,t in TW],stage=text['stage'],lines=lines,text=text)
     json.dump(d,open(HERE+'/data/parsifal-grail-voices.json','w'),ensure_ascii=False,indent=1)
 TREM=F(1,8)
 # loudness of the piano from bar 26, from the printed pp p cresc. f dim. (bar, beat, key speed)
-PV=[(26,0,30),(28,0,30),(28,1,36),(29,2,38),(30,0,56),(30,2,52),(31,0,56),(31,2,64),(31,3,56),(32,0,50),(32,2,36),(33,0,58),(33,1,52),(33,4,36),(34,0,36),(34,2,54),(35,0,60),(35,3,60),(36,0,52),(36,4,38),(37,2,36),(37,3,31),(38,0,30),(39,0,26),(40,4,28)]
+PV=[(26,0,30),(28,0,30),(28,1,36),(29,2,38),(30,0,56),(30,2,52),(31,0,56),(31,2,64),(31,3,56),(32,0,50),(32,2,36),(33,0,58),(33,1,52),(33,4,36),(34,0,36),(34,2,54),(35,0,60),(35,3,60),(36,0,52),(36,4,38),(37,2,36),(37,3,31),(38,0,30),(39,0,26),(40,4,28),(41,0,34),(41,2,50),(42,0,40),(42,2,54),(43,0,48),(43,4,36),(44,0,34),(44,2,50),(45,0,36),(45,2,28),(46,0,24),(53,4,20),(54,0,28),(64,0,28),(64,4,38),(65,0,38),(65,4,28),(66,0,26),(70,1,26),(70,4,34)]
 def pv(b,q):
     t=b*4+float(q); L=[(x*4+y,v) for x,y,v in PV]; lo=[p for p in L if p[0]<=t][-1]; hi=next((p for p in L if p[0]>t),lo)
     return lo[1] if hi==lo else lo[1]+(hi[1]-lo[1])*(t-lo[0])/(hi[0]-lo[0])
 def make_midi():
     os.makedirs(HERE+'/midi/passages',exist_ok=True)
     for name,a,z,lines in [(n,a,z,LINES[n]) for n,a,z in pas if LINES[n]]+[WHOLE]:
-        mf=mido.MidiFile(ticks_per_beat=960,type=1); hd=mido.MidiTrack(); mf.tracks.append(hd); hd+=[mido.MetaMessage('set_tempo',tempo=int(6e7/BPM)),mido.MetaMessage('time_signature',numerator=4,denominator=4)]
+        mf=mido.MidiFile(ticks_per_beat=960,type=1); hd=mido.MidiTrack(); mf.tracks.append(hd); hd+=[mido.MetaMessage('time_signature',numerator=4,denominator=4)]; now=0
+        for b in range(a,z+1):
+            if b==a or bpm(b)!=bpm(b-1): hd.append(mido.MetaMessage('set_tempo',tempo=round(6e7/bpm(b)),time=(b-a)*3840-now)); now=(b-a)*3840
         def track(nm,ch,ns):   # (start,end,midi,vel,syllable)
             t=mido.MidiTrack(); mf.tracks.append(t); t.append(mido.MetaMessage('track_name',name=nm)); ev=[]
             for s,e,m,v,w in ns:
@@ -207,7 +226,7 @@ def make_midi():
                 elif e['hand']=='B': v=52
                 elif b in(17,18): v=34-(b-17)*4
                 elif b==19: v=26-2*q
-                if b>25: v=pv(b,q)+(18 if e['hand']=='M' or (e['hand']=='U' and b<40) or (e['hand']=='D' and b in(32,33)) else 6)
+                if b>25: v=pv(b,q)+(18 if e['hand']=='M' or (e['hand']=='U' and b<40) or (e['hand']=='T' and 45<b<54) or (e['hand']=='D' and b in(32,33)) else 6)
                 ns+=[(s,s+e['len'],midi(x),round(v),'') for x in e['notes'] if x[0]!='^' or not hold(x,s,s+e['len'])]
         track('Piano',2,ns)
         t=mf.tracks[-1]; ped=[]     # pedal: fresh at each new bass note
@@ -223,14 +242,13 @@ def make_midi():
         mf.save(f'{HERE}/midi/passages/parsifal-grail-{name}.mid')
 # ---- notation
 DIV=480
-TYPES={F(4):('whole',0),F(3):('half',1),F(2):('half',0),F(3,2):('quarter',1),F(1):('quarter',0),F(3,4):('eighth',1),F(1,2):('eighth',0),F(1,4):('16th',0),F(1,8):('32nd',0),F(1,16):('64th',0),F(1,3):('eighth',0),F(1,6):('16th',0)}
-trip=lambda d:(3,2) if d in(F(1,3),F(1,6)) else None
+TYPES={F(4):('whole',0),F(3):('half',1),F(2):('half',0),F(3,2):('quarter',1),F(1):('quarter',0),F(3,4):('eighth',1),F(1,2):('eighth',0),F(1,4):('16th',0),F(1,8):('32nd',0),F(1,16):('64th',0),F(2,3):('quarter',0),F(1,3):('eighth',0),F(1,6):('16th',0)}
+trip=lambda d:(3,2) if d in(F(2,3),F(1,3),F(1,6)) else None
 def sub(p,tag,text=None,**k):
     e=E.SubElement(p,tag,{a.replace('_','-'):str(v) for a,v in k.items()})
     if text is not None: e.text=str(text)
     return e
-FLATS={'B','E','A','D'}
-def note(m,pitch,dur,voice=1,staff=None,chord=False,typ=None,dots=0,tm=None,tie=(),acc=None,beam=(),notations=(),lyric=None,hide=False):
+def note(m,pitch,dur,voice=1,staff=None,chord=False,typ=None,dots=0,tm=None,tie=(),acc=None,beam=(),notations=(),lyric=None,hide=False,stem=None):
     n=sub(m,'note',**({'print_object':'no'} if hide else {}))
     if pitch: pitch=pitch.lstrip('^')
     if chord: sub(n,'chord')
@@ -245,6 +263,7 @@ def note(m,pitch,dur,voice=1,staff=None,chord=False,typ=None,dots=0,tm=None,tie=
     for _ in range(dots): sub(n,'dot')
     if acc: sub(n,'accidental',acc)
     if tm: t=sub(n,'time-modification'); sub(t,'actual-notes',tm[0]); sub(t,'normal-notes',tm[1])
+    if stem: sub(n,'stem',stem)
     if staff: sub(n,'staff',staff)
     for i,b in enumerate(beam): sub(n,'beam',b,number=i+1)
     if tie or notations:
@@ -254,9 +273,9 @@ def note(m,pitch,dur,voice=1,staff=None,chord=False,typ=None,dots=0,tm=None,tie=
     if lyric: l=sub(n,'lyric',number=1); sub(l,'syllabic',lyric[0]); sub(l,'text',lyric[1]); lyric[2] and sub(l,'extend')
     return n
 class Acc:   # which accidentals to print, bar by bar
-    def __init__(s): s.st={}
+    def __init__(s,b=1): s.st={}; s.fl={'B','E','A','D'} if b<54 else {'B','E','A'}
     def __call__(s,p):
-        g=re.match(r'([A-G])(#|bb|b)?(\d)',p); k=g[1]+g[3]; now=g[2] or ''; key='b' if g[1] in FLATS else ''
+        g=re.match(r'([A-G])(#|bb|b)?(\d)',p); k=g[1]+g[3]; now=g[2] or ''; key='b' if g[1] in s.fl else ''
         was=s.st.get(k,key); s.st[k]=now
         return None if was==now else {'':'natural','b':'flat','bb':'flat-flat','#':'sharp'}[now]
 CL={'treble':('G',2,0),'treble8':('G',2,-1),'bass':('F',4,0)}
@@ -267,28 +286,33 @@ def mark(m,k,staff=None):
     d=sub(m,'direction',placement='above'); t=sub(d,'direction-type')
     if k in'<>!': sub(t,'wedge',type={'<':'crescendo','>':'diminuendo','!':'stop'}[k])
     elif k in('p','f','pp','ppp'): sub(sub(t,'dynamics'),k)
-    else: sub(t,'words',k,font_style='normal' if k=='Sehr langsam' else 'italic',font_weight='bold' if k=='Sehr langsam' else 'normal')
+    else: sub(t,'words',k,font_style='normal' if k[:4] in('Sehr','Mäss') else 'italic',font_weight='bold' if k[:4] in('Sehr','Mäss') else 'normal')
     if staff: sub(d,'staff',staff)
 # printed clef changes and octave lines: (bar, beat, what, staff)
 CH=((6,F(3),'treble',1),(8,F(0),'treble',2),(14,F(2),'bass',2),(15,F(2),'bass',1),(16,F(3,2),'treble',1),(16,F(5,2),'bass',1),(17,F(1,4),'treble',1),(18,F(3,2),'treble',2),(20,F(0),'bass',1),(20,F(0),'bass',2),(26,F(0),'treble',1),(27,F(0),'treble',2),(30,F(3),'bass',2),(27,F(5,4),'8va',1),(31,F(1,2),'8end',1),
-            (8,F(1,2),'8va',1),(11,F(0),'8end',1),(18,F(9,4),'8va',1),(20,F(0),'8end',1))
+            (8,F(1,2),'8va',1),(11,F(0),'8end',1),(46,F(0),'8va',1),(46,F(9,8),'8end',1),(47,F(0),'8va',1),(47,F(7,6),'8end',1),(48,F(0),'8va',1),(48,F(7,6),'8end',1),(18,F(9,4),'8va',1),(20,F(0),'8end',1))
 def xml(name,a,z,ids):
     hiB=z
-    R=E.Element('score-partwise',version='4.0'); sub(sub(R,'work'),'work-title','Parsifal, Act I: “Nehmet hin”'+('' if name=='whole' else ' ('+{'first':'first statement','second':'second statement','link':'between the statements','light':'the light falls','titurel':'Titurel'}[name]+')'))
+    R=E.Element('score-partwise',version='4.0'); sub(sub(R,'work'),'work-title','Parsifal, Act I: “Nehmet hin”'+('' if name=='whole' else ' ('+{'first':'first statement','second':'second statement','link':'between the statements','light':'the light falls','titurel':'Titurel','fade':'the light fades','bread':'Wein und Brod'}[name]+')'))
     I=sub(R,'identification'); sub(I,'creator','Richard Wagner',type='composer'); sub(I,'creator','Piano reduction: Joseph Rubinstein, 1882',type='arranger')
     pl=sub(R,'part-list'); 
     for i,l in enumerate(ids+['piano']): sp=sub(pl,'score-part',id=f'P{i+1}'); sub(sp,'part-name',NAMES.get(l,'Piano'))
     for i,l in enumerate(ids):
         pt=sub(R,'part',id=f'P{i+1}'); ns=V[l]
         for b in range(a,z+1):
-            m=sub(pt,'measure',number=b); acc=Acc()
+            m=sub(pt,'measure',number=b); acc=Acc(b)
+            if b==54>a: k=sub(sub(m,'attributes'),'key'); sub(k,'cancel',-4); sub(k,'fifths',-3)
             if b==a:
-                at=sub(m,'attributes'); sub(at,'divisions',DIV); sub(sub(at,'key'),'fifths',-4); t=sub(at,'time'); sub(t,'beats',4); sub(t,'beat-type',4); clef(at,{'ten1':'treble8','tit':'bass'}.get(l,'treble'))
-                if i==0 and b==1: mark(m,'Sehr langsam.')
+                at=sub(m,'attributes'); sub(at,'divisions',DIV); sub(sub(at,'key'),'fifths',fifths(b)); t=sub(at,'time'); sub(t,'beats',4); sub(t,'beat-type',4); clef(at,{'ten1':'treble8','tit':'bass'}.get(l,'treble'))
+            if i==0:
+                for B,w in TW: B==b and mark(m,w)
             own=next(k for k in LINES if l in LINES[k]); pend=[(q,k) for x,q,k in MARKS[own] if x==b]; t=F(0)
             def flush(upto):
                 while pend and pend[0][0]<=upto: mark(m,pend.pop(0)[1])
             def rest(d):
+                if d%1: note(m,None,F(1,2),typ='eighth') if (t+d)%1==0 else None
+                if d%1 and (t+d)%1==0: d-=F(1,2)
+                if d>2: note(m,None,F(1),typ='quarter'); d-=1
                 for u in(F(2),F(1),F(1,2)):
                     while d>=u: note(m,None,u,typ=TYPES[u][0]); d-=u
             bn=[(j,n) for j,n in enumerate(ns) if n['bar']==b]
@@ -309,6 +333,7 @@ def xml(name,a,z,ids):
                     goes=s.endswith('-'); prev=next((q['syl'] for q in reversed(ns[:j]) if q['syl'] not in'_~'),''); mid=prev.endswith('-')
                     lyr=({(0,1):'begin',(1,1):'middle',(1,0):'end',(0,0):'single'}[(int(mid),int(goes))],s.rstrip('-'),(not goes) and more(nx))
                 ty,do=TYPES[n['len']]; beam=()
+                if (l,b,n['beat']) in ACCENT: nots.append(lambda N:sub(sub(N,'articulations'),'accent'))
                 if n['len']==F(1,3) and n['beat']%1 in(0,F(2,3)): nots.append(lambda N,q=n['beat']%1:sub(N,'tuplet',type='start' if q==0 else 'stop',number=1,bracket='yes'))
                 if n['len']==F(3,4) and nx['syl']=='_': beam=('begin',)
                 if n['len']==F(1,4) and s=='_': beam=('end','backward hook')
@@ -316,21 +341,25 @@ def xml(name,a,z,ids):
             if t==0: note(m,None,F(4),typ='whole')
             elif t<4: rest(4-t)
             flush(4)
+            if b==53<z: sub(sub(m,'barline',location='right'),'bar-style','light-light')
     pt=sub(R,'part',id=f'P{len(ids)+1}')
     for b in range(a,z+1):
         m=sub(pt,'measure',number=b)
+        if b==54>a: k=sub(sub(m,'attributes'),'key'); sub(k,'cancel',-4); sub(k,'fifths',-3)
         if b==a:
-            at=sub(m,'attributes'); sub(at,'divisions',DIV); sub(sub(at,'key'),'fifths',-4); t=sub(at,'time'); sub(t,'beats',4); sub(t,'beat-type',4); sub(at,'staves',2); 
+            at=sub(m,'attributes'); sub(at,'divisions',DIV); sub(sub(at,'key'),'fifths',fifths(b)); t=sub(at,'time'); sub(t,'beats',4); sub(t,'beat-type',4); sub(at,'staves',2); 
             for x in(1,2): clef(at,([k for B,q,k,y in CH if y==x and k[0]!='8' and (B,q)<=(a,0)] or ['bass'])[-1],x)
             if a in(1,20,26): mark(m,'pp',1)
-        accs={1:Acc(),2:Acc()}
+        if not ids:
+            for B,w in TW: B==b and mark(m,w,1)
+        accs={1:Acc(b),2:Acc(b)}
         ch=[(q,k,x) for B,q,k,x in CH if B==b and b>a]
         def changes(t):
             while ch and ch[0][0]<=t:
                 q,k,x=ch.pop(0)
                 if k[0]=='8': d=sub(m,'direction',placement='above'); sub(sub(d,'direction-type'),'octave-shift',type='down' if k=='8va' else 'stop',size=8); sub(d,'staff',x)
                 else: clef(sub(m,'attributes'),k,x)
-        for q,k,x in {9:[(0,'pp',1),(1,'p',2),(1,'sehr ausdrucksvoll',2)],10:[(0,'cresc.',2)],11:[(0,'f',2),(1,'dim.',2)],12:[(0,'p',2),(1,'dim.',2)],13:[(0,'più p',2)],14:[(0,'p',2),(0,'pp',1)],19:[(0,'ppp',1)],28:[(1,'p',2),(1,'ausdrucksvoll',2)],29:[(2,'cresc.',1)],30:[(0,'f',1),(3,'f',2)],31:[(0,'cresc.',2),(2,'f',1),(3,'dim.',1)],32:[(2,'p',1)],33:[(0,'f',1),(1.5,'dim.',1)],34:[(0,'p',1),(2,'cresc.',2),(3,'più f',1)],35:[(0,'più f',2)],36:[(0,'dim.',1)],37:[(3,'più p',1)],39:[(0,'pp',1)]}.get(b,[]): mark(m,k,x) if q==0 else (mark(m,k,x),m.findall('direction')[-1].insert(1,off(q)))
+        for q,k,x in {9:[(0,'pp',1),(1,'p',2),(1,'sehr ausdrucksvoll',2)],10:[(0,'cresc.',2)],11:[(0,'f',2),(1,'dim.',2)],12:[(0,'p',2),(1,'dim.',2)],13:[(0,'più p',2)],14:[(0,'p',2),(0,'pp',1)],19:[(0,'ppp',1)],28:[(1,'p',2),(1,'ausdrucksvoll',2)],29:[(2,'cresc.',1)],30:[(0,'f',1),(3,'f',2)],31:[(0,'cresc.',2),(2,'f',1),(3,'dim.',1)],32:[(2,'p',1)],33:[(0,'f',1),(1.5,'dim.',1)],34:[(0,'p',1),(2,'cresc.',2),(3,'più f',1)],35:[(0,'più f',2)],36:[(0,'dim.',1)],37:[(3,'più p',1)],39:[(0,'pp',1)],41:[(.5,'<',2),(2,'!',2)],42:[(.5,'<',2),(2,'!',2)],43:[(1,'dim.',1)],44:[(0,'p',1),(.5,'<',2),(2,'!',2)],45:[(0,'p',1),(2,'più p',1)],46:[(0,'pp',1),(1,'p',2),(1,'(etwas markirt.)',2)],48:[(0,'immer möglichst piano.',1)],52:[(0,'più p',1)],53:[(1,'più p',2)],54:[(0,'pp',1)],58:[(0,'pp',1)],64:[(0,'pp',2),(0,'<',1),(3.9,'!',1)],65:[(0,'>',1),(1,'(zart.)',2),(3.5,'!',1)],66:[(0,'pp',1)],67:[(0,'pp',2)],70:[(1,'<',1),(3.9,'!',1)]}.get(b,[]): mark(m,k,x) if q==0 else (mark(m,k,x),m.findall('direction')[-1].insert(1,off(q)))
         ch.sort(key=lambda c:c[0]); wrote=False
         def back(): k=sub(m,'backup'); sub(k,'duration',4*DIV)
         def fwd(d,vo,st):
@@ -340,10 +369,10 @@ def xml(name,a,z,ids):
         lead='A' if 'A' in has else 'L' if b in(6,18,25) else 'R'      # the voice that carries clef changes
         if 'A' in has: order=['A']+[h for h in'MB' if h in has]
         else: order=['L','R'] if b in(6,18,25) else ['R','L']
-        if many: lead='U1'; order=[h for h in('U1','I1','D1','S1','I2','T1') if any(e['bar']==b and e['hand']+e['sub']==h for e in P)]
+        if many: order=[h for h in('U1','A1','I1','D1','S1','I2','T1') if any(e['bar']==b and e['hand']+e['sub']==h for e in P)]; lead=order[0]
         for h in order:
             if wrote: back()
-            wrote=True; st,vo={'R':(1,1),'L':(2,5),'A':(2,5),'M':(2,6),'B':(2,7),'U1':(1,1),'D1':(1,2),'I1':(1,3),'S1':(2,5),'I2':(2,7),'T1':(2,6)}[h]
+            wrote=True; st,vo={'R':(1,1),'L':(2,5),'A':(2,5),'M':(2,6),'B':(2,7),'U1':(1,1),'D1':(1,2),'I1':(1,3),'S1':(2,5),'I2':(2,7),'T1':(2,6),'A1':(2,8)}[h]
             es=sorted((e for e in P if e['bar']==b and (e['hand']+e['sub'] if many else e['hand'])==h),key=lambda e:e['beat']); t=F(0)
             if h=='R' and not es:
                 if b in(6,25): note(m,None,F(2),voice=1,staff=1,typ='half'); fwd(F(2),1,1)
@@ -359,23 +388,24 @@ def xml(name,a,z,ids):
                     ty,do=TYPES[e['len']]
                     for i,x in enumerate(e['notes']): note(m,x,e['len']/2,voice=vo,staff=st,typ=ty,dots=do,tm=(2,1),acc=accs[st](x),notations=[lambda N,i=i,e=e:sub(sub(N,'ornaments'),'tremolo',min(e['beams'],4),type='start' if i==0 else 'stop')])
                 elif e['kind']=='%':
-                    sp=split(e); k=len(sp); u=e['len']/k; tm={3:(3,2),4:None,8:None}.get(k,(k,4)); ty={3:'16th',8:'64th'}.get(k,'32nd'); nb={3:2,8:4}.get(k,3)
+                    sp=split(e); k=len(sp); u=e['len']/k; ty,tm,nb={F(1,4):('16th',None,2),F(1,6):('16th',(3,2),2),F(1,3):('eighth',(3,2),1),F(1,8):('32nd',None,3),F(1,16):('64th',None,4)}.get(u,('32nd',(k,4),3))
                     snd=[i for i,(x,_) in enumerate(sp) if x not in'rx']
                     for i,(x,sd) in enumerate(sp):
                         s2=1 if sd=='R' else 2; nt=[]; h==lead and b!=18 and changes(e['beat']+u*i)
-                        if tm and i in(0,k-1): nt=[lambda N,i=i:sub(N,'tuplet',type='start' if i==0 else 'stop',number=1,bracket='no',show_number='actual' if b in(6,25) else 'none')]
+                        if tm and i in(0,k-1): nt=[lambda N,i=i:sub(N,'tuplet',type='start' if i==0 else 'stop',number=1,bracket='no',show_number='actual' if b in(6,25,41,42,44,45,47,54) else 'none')]
                         if x in'rx': note(m,None,u,voice=vo,staff=s2,typ=ty,tm=tm,notations=nt,hide=x=='x'); continue
                         w='begin' if i==snd[0] else 'end' if i==snd[-1] else 'continue'
-                        for c,z in enumerate(x.split('&')): note(m,z.lstrip('^'),u,voice=vo,staff=s2,chord=c>0,typ=ty,tm=tm,acc=accs[s2](z.lstrip('^')),beam=(w,)*nb if c==0 else (),notations=nt if c==0 else [])
+                        for c,z in enumerate(x.split('&')): note(m,z.strip("^'"),u,voice=vo,staff=1 if side(z,sd)=='R' else 2,chord=c>0,typ=ty,tm=tm,acc=accs[s2](z.strip("^'")),beam=(w,)*nb if c==0 else (),notations=nt if c==0 else [],stem='up' if h=='A1' and (e['beat']>=1 or b>50) else None)
                 else:
                     ty,do=TYPES[e['len']]; s2={'R':1,'L':2}[staff(e)] if h=='M' else st
                     allp=[x for x in P if x['hand']+x['sub']==e['hand']+e['sub']]; nxt=allp[allp.index(e)+1] if allp.index(e)+1<len(allp) else None; prv=allp[allp.index(e)-1] if allp.index(e) else None
                     nots=[]; bm=()
                     if trip(e['len']): 
-                        w=(e['beat']%(3*e['len']))/e['len']
+                        c_=F(1,2) if e['len']==F(1,6) else F(1); w=0 if e['beat']%c_==0 else 2 if (e['beat']+e['len'])%c_==0 else 1
                         if w in(0,2): nots.append(lambda N,w=w:sub(N,'tuplet',type='start' if w==0 else 'stop',number=1,bracket='no'))
+                    if (h,b,e['beat']) in ACCENT: nots.append(lambda N:sub(sub(N,'articulations'),'accent'))
                     if many and e['len']<1:   # beam what falls inside one beat
-                        cell=[x for x in es if int(x['beat'])==int(e['beat']) and x['len']<1 and x['kind']=='-']; c=cell.index(e); lv=lambda x:{'eighth':1,'16th':2,'32nd':3,'64th':4}[TYPES[x['len']][0]]
+                        cell=[x for x in es if int(x['beat'])==int(e['beat']) and x['len']<1 and x['kind']=='-']; c=cell.index(e); lv=lambda x:{'quarter':0,'eighth':1,'16th':2,'32nd':3,'64th':4}[TYPES[x['len']][0]]
                         if len(cell)>1:
                             for g in range(1,lv(e)+1):
                                 p_=c>0 and lv(cell[c-1])>=g; n__=c+1<len(cell) and lv(cell[c+1])>=g; bm+=('continue' if p_ and n__ else 'begin' if n__ else 'end' if p_ else 'backward hook' if c else 'forward hook',)
@@ -383,12 +413,12 @@ def xml(name,a,z,ids):
                         y=x.lstrip('^'); held=e['tied'] or x[0]=='^'
                         same=lambda o:o and o['kind']=='-' and y in[w.lstrip('^') for w in o['notes']]
                         tie=(['stop'] if held and same(prv) and e['bar']>a or held and same(prv) and e['beat']>0 else [])+(['start'] if same(nxt) and (nxt['tied'] or '^'+y in nxt['notes']) and nxt['bar']<=hiB else [])
-                        note(m,y,e['len'],voice=vo,staff=s2,chord=i>0,typ=ty,dots=do,tm=trip(e['len']),acc=None if held and same(prv) else accs[s2](y),tie=tie,beam=bm if i==0 else (),notations=nots if i==0 else [])
+                        note(m,y,e['len'],voice=vo,staff=s2,chord=i>0,typ=ty,dots=do,tm=trip(e['len']),acc=None if held and same(prv) else accs[s2](y),tie=tie,beam=bm if i==0 else (),notations=(nots if i==0 else [])+([lambda N:sub(N,'arpeggiate')] if (h,b,e['beat']) in ROLL else []))
                 t=e['beat']+e['len']
             if t<4 and h in('R','L'): note(m,None,4-t,voice=vo,staff=st,typ=TYPES[4-t][0])
             elif t<4: fwd(4-t,vo,st)
         # accidentals again, now in the order the notes sound, since the voices of a bar were written one after another
-        t=0; last=0; L=[]; accs={'1':Acc(),'2':Acc()}
+        t=0; last=0; L=[]; accs={'1':Acc(b),'2':Acc(b)}
         for x in m:
             d=int(x.findtext('duration') or 0)
             if x.tag=='backup': t-=d

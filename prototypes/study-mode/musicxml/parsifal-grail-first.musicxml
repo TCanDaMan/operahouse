@@ -36,7 +36,7 @@
       </attributes>
       <direction placement="above">
         <direction-type>
-          <words font-style="italic" font-weight="normal">Sehr langsam.</words>
+          <words font-style="normal" font-weight="bold">Sehr langsam.</words>
         </direction-type>
       </direction>
       <note>
@@ -421,15 +421,15 @@
       </note>
       <note>
         <rest/>
-        <duration>960</duration>
-        <voice>1</voice>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
         <duration>480</duration>
         <voice>1</voice>
         <type>quarter</type>
+      </note>
+      <note>
+        <rest/>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
       </note>
     </measure>
   </part>
@@ -832,15 +832,15 @@
       </note>
       <note>
         <rest/>
-        <duration>960</duration>
-        <voice>1</voice>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
         <duration>480</duration>
         <voice>1</voice>
         <type>quarter</type>
+      </note>
+      <note>
+        <rest/>
+        <duration>960</duration>
+        <voice>1</voice>
+        <type>half</type>
       </note>
     </measure>
   </part>
