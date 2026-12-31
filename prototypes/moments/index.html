@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famous moments</title>
+<meta name="claude:search" content="A wall of drawn pictures for opera and symphony music that people know from films, television, adverts and sport. Tap a picture to hear the tune and see which opera or symphony it comes from, in which act or movement, and what is happening there. Below it, an illustrated history of why opera mattered and three things to try. Orchestra Buddy.">
+<style>
+:root{color-scheme:light;--paper:#fbf8f0;--ink:#182e2b;--dim:#4c5a54;--red:#be3b21;--serif:Baskerville,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.45 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.open{overflow:hidden}
+h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.03em;line-height:1.05}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;min-height:44px;cursor:pointer;touch-action:manipulation}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid #195ea3;outline-offset:2px}
+svg{display:block}[hidden]{display:none!important}
+.wrap{width:min(1240px,100% - 2*clamp(16px,4vw,56px));margin:auto}
+header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;min-height:44px;padding-top:16px}header b{font:400 25px/1 var(--serif);letter-spacing:-.04em;margin-right:auto}header a{display:inline-flex;align-items:center;min-height:44px}
+h1{font-size:clamp(44px,6.4vw,78px);margin:18px 0 10px}.lead{font-size:19px;max-width:56ch}
+#tools{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 24px}
+.seg{display:flex;background:#182e2b0f;border-radius:14px;padding:4px}.seg button{padding:0 14px;border-radius:11px;font-size:16px;white-space:nowrap}.seg button[aria-pressed=true]{background:var(--ink);color:#fffaf0}
+#find{flex:1 1 220px;max-width:380px;min-height:52px;border:1px solid #182e2b33;background:#fffdf6;border-radius:14px;padding:0 16px;font-size:17px}
+#wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 16px;grid-auto-flow:dense}
+.tile{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;align-self:start;text-align:left;width:100%}.pic{position:relative;display:block;border-radius:15px;overflow:hidden;aspect-ratio:10/7;background:#e7dcc0;isolation:isolate}.pic svg{width:100%;height:100%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.tile:hover .pic>svg{transform:scale(1.045)}}
+.grain::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.5;mix-blend-mode:overlay;pointer-events:none}
+.tile strong{display:block;font:400 23px/1.12 var(--serif);letter-spacing:-.025em;margin-top:11px;text-wrap:balance}.tile span.of{display:block;color:var(--dim);font-size:15px;line-height:1.35;margin-top:3px}
+.tile.big{grid-column:span 2;grid-row:span 2}.tile.big .pic{aspect-ratio:10/7.55}.tile.big strong{font-size:34px}
+.go{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#fffdf6;display:grid;place-items:center;box-shadow:0 1px 8px #0003;z-index:1}.go svg{width:16px;height:16px;fill:var(--ink);transform:none!important}
+#none{font-size:19px;padding:20px 0 40px}
+/* one moment */
+#one{position:fixed;inset:0;z-index:5;background:var(--paper);overflow-y:auto;overscroll-behavior:contain}
+#one nav{position:sticky;top:0;z-index:3;display:flex;gap:8px;align-items:center;padding:12px 0;background:linear-gradient(var(--paper) 78%,#fbf8f000)}#one nav button{display:flex;align-items:center;gap:8px;padding:0 17px;border-radius:22px;background:#182e2b10}#one nav button:first-child{margin-right:auto}#one nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px clamp(24px,4vw,56px);align-items:center}.top .pic{border-radius:18px}
+.top h2{font-size:clamp(38px,5vw,64px);text-wrap:balance}.top .from{font-size:19px;margin:12px 0 0}.top .from i{font-style:italic}
+.words{font:400 25px/1.25 var(--serif);letter-spacing:-.015em;margin-top:20px}.words small{display:block;font:400 16px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:var(--dim);margin-top:3px}
+.band{border-radius:18px;background:color-mix(in srgb,var(--c) 14%,var(--paper));margin-top:24px;padding:18px clamp(16px,2.4vw,28px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;align-items:center}
+.play{width:68px;height:68px;border-radius:50%;background:var(--c);display:grid;place-items:center}.play svg{width:26px;height:26px;fill:#fffaf0}.play.wait svg{animation:w .8s infinite alternate}@keyframes w{to{opacity:.25}}
+.tune{width:100%;height:clamp(110px,15vw,170px);cursor:pointer;touch-action:pan-y;overflow:visible}.tune rect{fill:var(--c);opacity:.5}.tune .u{opacity:.16}.tune rect.now{opacity:1}.band p{grid-column:2;font-size:15px;color:var(--dim)}.band.mute{grid-template-columns:minmax(0,1fr)}.band.mute p{grid-column:1;font-size:17px}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px clamp(24px,4vw,56px);margin:34px 0 56px}.two h3{font-size:30px;margin-bottom:12px}.two p{font-size:18px;max-width:58ch}
+.uses{list-style:none}.uses li{padding:13px 0;border-top:1px solid #182e2b22}.uses li:first-child{border:0;padding-top:0}.uses b{font:400 22px/1.15 var(--serif);letter-spacing:-.02em}.uses em{font-style:normal;color:var(--dim);font-size:16px;margin-left:8px;white-space:nowrap}.uses p{font-size:17px}.uses a{font-size:15px;color:var(--dim);display:inline-block;padding:6px 12px 6px 0}
+.map{display:flex;gap:4px;margin:16px 0 42px}.map div{flex:1;height:30px;border-radius:7px;background:#182e2b14;position:relative;font-size:15px;color:var(--dim)}.map span{position:absolute;top:38px;left:2px;white-space:nowrap}.map div.in{background:color-mix(in srgb,var(--c) 30%,var(--paper));color:var(--ink)}.map i{position:absolute;top:-7px;bottom:-7px;width:5px;margin-left:-2px;border-radius:3px;background:var(--c)}.map i::before{content:"";position:absolute;left:-5px;top:-5px;width:15px;height:15px;border-radius:50%;background:var(--c)}
+.about{margin-top:12px}.more{margin-top:12px;color:var(--dim)}.pill{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:30px;background:var(--ink);color:#fffaf0;font-weight:600;font-size:16px;text-decoration:none;margin-top:18px}
+/* the story */
+#story{margin-top:clamp(56px,8vw,104px);background:#21343a;color:#fbf0d6;padding:clamp(40px,6vw,76px) 0}#story h2,#try h2{font-size:clamp(38px,5vw,62px);margin-bottom:24px}
+#stops{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(clamp(16px,4vw,56px),(100vw - 1240px)/2);scroll-padding:0 max(clamp(16px,4vw,56px),(100vw - 1240px)/2);overscroll-behavior-x:contain}
+.stop{flex:0 0 min(420px,82vw);scroll-snap-align:start}.stop .pic{border-radius:18px}.stop h3{font-size:34px;margin:16px 0 8px}.stop h3 small{font:400 17px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:#c9d2c4;margin-left:10px;white-space:nowrap}.stop p{font-size:17px}.stop a{color:#c9d2c4;font-size:15px;display:inline-block;padding:9px 14px 9px 0}
+.arrows{display:flex;gap:10px;margin-top:18px}.arrows button{width:52px;height:52px;border-radius:50%;background:#fbf0d61f;display:grid;place-items:center}.arrows svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* things to try */
+#try{padding:clamp(44px,6vw,80px) 0 40px}.do{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(40px,6vw,72px)}.do h3{font-size:34px;margin-bottom:10px}.do p{font-size:18px;max-width:52ch}.do a{color:var(--dim);font-size:15px;display:inline-block;padding:9px 0}
+.panel{border-radius:18px;background:#f2e7ca;padding:clamp(16px,2.4vw,26px)}.voices{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.voices button{padding:0 18px;border-radius:22px;background:#182e2b12}.voices button[aria-pressed=true]{background:var(--v);color:#fffaf0}.voices .play{width:48px;height:48px;min-height:48px;padding:0;background:var(--red);border-radius:50%}.voices .play svg{width:18px;height:18px}
+.duet{width:100%;height:auto}.duet rect{opacity:.6;transition:opacity .15s}.duet rect.now{opacity:1}.duet g.off{opacity:.18}
+#crowd{width:100%;display:block}#curve{width:100%;height:auto;font:15px "Helvetica Neue",Arial,sans-serif}#curve path{transition:d .6s}
+footer{color:var(--dim);font-size:15px;padding:0 0 60px}footer p{max-width:80ch;margin-top:8px}
+@media(max-width:999px){#wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#curve{font-size:24px}#wall{grid-template-columns:1fr 1fr;gap:20px 12px}.tile strong{font-size:19px;margin-top:8px}.tile span.of{font-size:14px}.tile.big{grid-row:auto}.tile.big strong{font-size:27px}.go{width:34px;height:34px;right:7px;bottom:7px}.top,.two,.do{grid-template-columns:minmax(0,1fr)}.seg button{padding:0 11px;font-size:15px}.lead{font-size:18px}.band{gap:8px 14px}.play{width:56px;height:56px}.do .panel{order:-1}#find{max-width:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><b id="brand"></b><a href="#story">Why opera mattered</a></header>
+<h1>Famous moments</h1>
+<p class="lead">Music you may know from films, television and sport, and the opera or symphony it comes from.</p>
+<div id="tools"><div class="seg" id="kind" role="group" aria-label="Which music"></div><div class="seg" id="from" role="group" aria-label="Where you heard it"></div><input id="find" type="search" placeholder="Film, song, tune or composer" aria-label="Search by film, song, tune or composer" autocomplete="off"></div>
+<div id="wall"></div><p id="none" role="status" hidden></p>
+</div>
+<section id="story"><div class="wrap"><h2>Why opera mattered</h2></div><div id="stops" tabindex="0" role="group" aria-label="Eight moments in the history of opera, sideways"></div><div class="wrap arrows"><button data-by="-1" aria-label="Earlier"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-by="1" aria-label="Later"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></section>
+<section id="try"><div class="wrap">
+<h2>What opera can do</h2>
+<div class="do"><div class="panel"><div class="voices" id="voices"></div><svg class="duet" id="duet" viewBox="0 0 640 230" role="img" aria-label="The two voices of the Flower Duet, drawn as notes side by side"></svg></div>
+<div><h3>Two people at once</h3><p>In a play, two people talking at the same time is noise. In an opera you can follow both. This is the Flower Duet from Lakmé. Turn one voice off, then bring it back.</p></div></div>
+<div class="do"><div class="panel"><div class="voices" id="peak"></div><svg id="curve" viewBox="0 0 640 300" role="img" aria-label="How loud an orchestra and a voice are from low sounds to high. A trained voice has an extra peak between 2,000 and 3,000 hertz, above the orchestra."></svg></div>
+<div><h3>No microphone</h3><p>One voice has to reach the back of the house over a full orchestra. Trained singers shape the throat to add a peak between about 2,000 and 3,000 hertz, where the orchestra is already getting quieter. UNESCO put Italian opera singing on its heritage list in 2023.</p><a href="https://hyperphysics.gsu.edu/hbase/Music/singfor.html">Source: HyperPhysics</a> &nbsp; <a href="https://ich.unesco.org/en/RL/the-practice-of-opera-singing-in-italy-01980">Source: UNESCO</a></div></div>
+<div class="do"><div class="panel"><canvas id="crowd" role="img" aria-label="383 small figures: 238 performers in red and 145 technicians in blue"></canvas></div>
+<div><h3>Everyone at the same moment</h3><p>One performance of La bohème at the Metropolitan Opera takes 238 performers on stage, in red, and 145 stage technicians, in blue. The orchestra comes on top of that. All of them do it live, together, in one go.</p><a href="https://metopera.org/discover/articles/passport-to-paris">Source: Metropolitan Opera</a></div></div>
+</div></section>
+<footer class="wrap"><p id="credits"></p></footer>
+<div id="one" role="dialog" aria-modal="true" aria-labelledby="oneName" hidden></div>
+<script src="scenes.js"></script><script src="story.js"></script><script src="page.js"></script>
+</body>
+</html>

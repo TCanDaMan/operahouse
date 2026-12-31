@@ -11,3 +11,8 @@ Passages people may already know from films, television, adverts and sport, each
 - Ids match `prototypes/finder/pieces.txt` where both have the passage.
 
 Not in the list because no source confirmed them: Mendelssohn's "Italian" in Breaking Away, Schubert's Unfinished in The Smurfs, the Symphonie fantastique in Sleeping with the Enemy.
+
+## The page
+
+`index.html`, `page.js` (wall, one moment, sound), `scenes.js` (every picture, drawn in code), `story.js` (why opera mattered, with sources). `python3 build.py OUT_DIR PACKAGE_DIR` puts the folder to publish together; the sounds are npm tiny-orchestra 0.2.0 (CC0). Published at the artifact named in project memory. A moment has its own address: `#bizet-carmen-habanera`.
+The words are Claude's first draft.

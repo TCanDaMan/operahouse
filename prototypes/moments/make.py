@@ -161,9 +161,8 @@ add('verdi-traviata-libiamo', 'The drinking song', VER, 'La traviata', 1853, OPE
       under=[('celliPizz', 'r/.5 | ' + ' | '.join(['Bb2/.5 F3/.5 F3/.5'] * 6 + ['F2/.5 F3/.5 F3/.5'] * 3) + ' | Bb2/.5')]))
 add('verdi-traviata-sempre', 'Sempre libera', VER, 'La traviata', 1853, OPERA, 'Act I, the end, Violetta alone', ('Act', 3, 1, .97),
     'The guests have gone. Violetta nearly lets herself believe in love, then talks herself out of it at the top of her voice: always free, party to party. His voice comes in from the street anyway.',
-    [('Pretty Woman', 1990, 'film', 'He flies her to San Francisco for her first opera. It is this one, about a woman like her.', ENO, GLY),
-     ('The Adventures of Priscilla, Queen of the Desert', 1994, 'film', 'Mimed on the roof of the bus, a silver train flying behind.', OA)],
-    lang='it', words='Sempre libera', means='Always free', sung=['woman', 'man'], lead=['voice'], speed='fast', meter='6/8', mood=['happy', 'restless'])
+    [('The Adventures of Priscilla, Queen of the Desert', 1994, 'film', 'Mimed on the roof of the bus, a silver train flying behind.', OA),
+     ('Pretty Woman', 1990, 'film', 'He flies her to San Francisco for her first opera. It is this one, about a woman like her.', ENO, GLY)],    lang='it', words='Sempre libera', means='Always free', sung=['woman', 'man'], lead=['voice'], speed='fast', meter='6/8', mood=['happy', 'restless'])
 add('verdi-traviata-amami', 'Amami, Alfredo', VER, 'La traviata', 1853, OPERA, 'Act II, first scene, Violetta’s goodbye', ('Act', 3, 2, .45),
     'She has promised his father that she will leave him, and can’t tell him why. She only says: love me as much as I love you. Then she goes.',
     [('Pretty Woman', 1990, 'film', 'It comes back at the end, from the car, as he climbs the fire escape.', ENO, GLY)],
