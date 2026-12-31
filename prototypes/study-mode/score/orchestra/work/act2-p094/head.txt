@@ -9,3 +9,4 @@
 # ? 251: clarinets 2 and 3, third note printed without a natural; typed A natural to match the bassoons and bass clarinet
 # ? 371: oboe 1 is printed with F5 as last note, flutes, clarinet 1 and violin 1 have G
 # ? 348: double basses printed p where everyone else has f
+# 268: cellos, first note of the triplet is printed without a sharp; typed G sharp, because the second note has a natural and the vocal score prints the sharp

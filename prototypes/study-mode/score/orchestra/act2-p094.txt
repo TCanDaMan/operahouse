@@ -9,6 +9,7 @@
 # ? 251: clarinets 2 and 3, third note printed without a natural; typed A natural to match the bassoons and bass clarinet
 # ? 371: oboe 1 is printed with F5 as last note, flutes, clarinet 1 and violin 1 have G
 # ? 348: double basses printed p where everyone else has f
+# 268: cellos, first note of the triplet is printed without a sharp; typed G sharp, because the second note has a natural and the vocal score prints the sharp
 @bars 1-123 4/4 key=2
 fl1@89 | !p !< f5/8 g5 g#5 a5 a#5 b5 b#5 c6 | !> d6 c6 c=6 b5 bb5 a5 g#5 g=5 | !p !< f5/8 g5 g#5 a5 a#5 b5 b#5 c6 | !> d6 c6 c=6 b5 bb5 a5 g#5 g=5
 fl1@93 | !p !< g#5/8 a5 a#5 b5 b#5 c6 d6 d#6 | !> e6 d#6 d=6 c6 c=6 b5 bb5 a5 | !p a#5/8 b5 b#5 c6 d6 d#6 e6 e#6 | f6 e#6 e=6 d#6 d=6 c6 b5 a#5 | f6 e#6 e=6 d#6 d=6 c6 b5 a#5 | f6 e#6 e=6 d#6 d=6 c6 b5 a#5 | f6 e#6 e=6 d#6 d=6 c6 b#5 c6
@@ -737,7 +738,7 @@ vn2@297 | !p !< <bb4,bb3>:trem/1 | <bb4,bb3>:trem/1
 va@268 | !p c4:trem/1 | <c4,a3>:trem/1 | !p <d#4,f3>/1~ | <d#4,f3>/1 | <c4,e3>/1~ | !< <c4,e3>/1 | e3/1 | e3/1~ | !p <e3,c3>/1
 va@281 | r4 !sf e4/2 !p d#4/4~ | d#4/4 e4/8t f4 g4 g4/16t e4 c4 bb3 g3 e3 c3/8 r8
 va@283 | r4 r8 !< g3/32 a3 bb3 c=4 !> c#4/2~ | c#4/4 !p c=4/2 b3/4~ | b3/2 !< bb3/4. g4/8 | !> f4/4 f=4/2 e4/4~ | e4/2 eb4/2 | d4/4 !p c4/2 c=4/8 b3 | r2 !< f3:tr/4. e#3/16 f3 | !sf g3/4 c3 r4 !p g3/8 c3 | a3/4 d3 r4 a3:tr/4 | b3/4 e3 r4 b3/8 e3 | r4 !p !< g3/32 g#3 a3 b3 c=4/8 r2 | !sf <d4,ab3>/8 r8 r4 r2 | r4 !f <b4,b3>:trem/2. | <b4,b3>:trem/1
-vc@267 | !p f#2/2~ f2/8 r8 r4 | c4/4 a3/2 g3/8t g=3 f3 | f=3/4 c3/2 c=3/8t bb2 a2 | !p g#2/1~ | g#2/1 | g=2/1 | !< f2/1 | f2/1~ | f2/1~ | !p f2/1
+vc@267 | !p f#2/2~ f2/8 r8 r4 | c4/4 a3/2 g#3/8t g=3 f3 | f=3/4 c3/2 c=3/8t bb2 a2 | !p g#2/1~ | g#2/1 | g=2/1 | !< f2/1 | f2/1~ | f2/1~ | !p f2/1
 vc@281 | !sf f2/8 r8 r4 r2 | g2/8 r8 r4 a2/8 r8 r4
 vc@284 | !p f2/4~ f2/8 r8 d3/4~ d3/8 r8 | e2/4~ e2/8 r8 g=2/2 | b2/4~ b2/8 r8 g3/4~ g3/8 r8 | a2/4~ a2/8 r8 c=3/4~ c3/8 r8 | !p eb3/2 e=3/2
 vc@293 | !p !< c=3/32 d3 e3 f3 g3/8 r4 r2 | !sf f=3/8 r8 r4 r2
