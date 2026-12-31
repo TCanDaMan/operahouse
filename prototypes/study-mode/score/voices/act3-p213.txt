@@ -751,8 +751,8 @@ M 43 1.5 L !
 M 43 2 L >
 M 43 3 L !
 U1 43 | 0+1.5:Gb4 1.5+.5:F4 2+.75:Fb4 2.75+.25:Eb4 3+1:D4
-# ? bar 43 D1, last note: A natural by the sign of beat 1; second violins and violas were typed as A flat. For another look at the full score.
-D1 43 | 0+.5:A3 .5+.5:Bb3 1+.75:B3 1.75+.25:C4 2+1:Cb4 3+.5:Bb3 3.5+.5:A3
+# bar 43 D1: last A with no new sign in print. FULL SCORE: A flat, sign printed (second violins, violas).
+D1 43 | 0+.5:A3 .5+.5:Bb3 1+.75:B3 1.75+.25:C4 2+1:Cb4 3+.5:Bb3 3.5+.5:Ab3
 S1 43 | 0+2:Eb3 2+.5:Fb3 2.5+.5:F3 3+1:~F3
 T1 43 | 0+1:Bb2 1+1:A2 2+1:Ab2 3+1:F2
 M 44 0.5 U (ausdrucksvoll.)
@@ -2256,8 +2256,8 @@ M 211 0 L dim.
 M 211 0 L1 slur 211 23/6
 M 211 1 U1 slur 215 0
 U1 211 | 0+1:~Cb6 1+1:Gb5 2+1.5:G5 3.5+.5:Ab5
-# ? bar 211 L1, beats 3 and 4: C flat by the sign of beat 1; the second violins were typed as C natural. For another look at the full score.
-L1 211 | 0+2*8:Ab4,Cb5 2+1*4:A4,Cb5 3+1*6:Bb4,Db5
+# bar 211 L1 beat 3: C with no new sign in print. FULL SCORE: C natural, sign printed (second violins).
+L1 211 | 0+2*8:Ab4,Cb5 2+1*4:A4,C5 3+1*6:Bb4,Db5
 M 212 0 L1 slur 214 0
 U1 212 | 0+3:D5 3+1:F5
 L1 212 | 0+2*12:F4,Ab4 2+2*12:F4,Ab4
@@ -2307,8 +2307,8 @@ M 219 0 L più p
 M 219 1 U1 slur 220 2
 M 219 1 D1 slur 220 2
 M 219 0 S1 slur 220 2
-# ? bar 219: the vocal score prints D (no flat) in the upper line on beat 4 and E flat in the lower line on beat 2; the full score, one reader, has D flat (clarinet 1) and D (clarinet 2). Print looked at again. To be settled by the second reading of the orchestra.
-U1 219 | 0+1:r 1+1:Eb5 2+1:Bb4 3+1:D5
+# bar 219 U1: D on beat 4 with no flat in print. FULL SCORE: D flat, sign printed (clarinet 1, two readers), as the sequence with bar 217 asks. D1 beat 2: E flat here; clarinet 2 is printed as D there, the pattern suggests E flat.
+U1 219 | 0+1:r 1+1:Eb5 2+1:Bb4 3+1:Db5
 D1 219 | 0+1:r 1+2:Eb4 3+1:E4
 S1 219 | 0+4:Bb3
 T1 219 | 0+3:G3 3+1:Gb3
@@ -3096,8 +3096,8 @@ M 318 2 U1 slur 321 0
 M 318 0 L p
 M 318 0 L (2 Fag.)
 M 318 0 L1 slur 321 0
-# ? bar 318 U1: F natural, sign printed (also in bar 319); the full score, one reader, has F sharp (clarinet 1). Print looked at again. To be settled by the second reading of the orchestra.
-U1 318 | 0+2:F5 2+1:E5
+# bar 318 U1: the vocal score prints F natural. FULL SCORE: F sharp (clarinet 1, written A with a natural, two readers), in a chord of B, D sharp, F sharp, A; taken as a misprint of the vocal score.
+U1 318 | 0+2:F#5 2+1:E5
 D1 318 | 0+2:A4 2+1:G#4
 L1 318 | 0+2:B3,D#4 2+1:B3,D4
 U1 319 | 0+1:~E5 1+2:F5
