@@ -33,16 +33,20 @@ import SwiftUI
     var depth: Int { didSet { kept.set(depth, forKey: "depth") } }
     var piano = false { didSet { if piano != oldValue { let was = playing; stop(); sound.use(piano ? .piano : .orchestra); if was { start() } } } }
 
+    /// Off until it is asked for: the full recording in lossless instead of 320 kbps.
+    var lossless: Bool { didSet { if lossless != oldValue { kept.set(lossless, forKey: "lossless"); let was = playing; stop(); sound.lossless = lossless; sound.use(piano ? .piano : .orchestra); if was { start() } } } }
+
     var front: Set<Int> { held.isEmpty ? pins : held }
     @ObservationIgnored var pos = 0.0 { didSet { pos = clamp(pos, 0, score.total - 0.01); stage.pos = pos } }
 
     init(score: Score) {
         self.score = score; stage = Stage(score: score); sound = Sound(seam: score.seam)
         lights = score.lines.map { _ in 0 }
-        every = !kept.bool(forKey: "playing-now")
+        every = !kept.bool(forKey: "playing-now"); lossless = kept.bool(forKey: "lossless")
         look = kept.object(forKey: "look").flatMap { $0 as? Int }.flatMap(Look.init) ?? .both
         depth = min(2, max(0, kept.integer(forKey: "depth")))
         stage.look = look; stage.every = every
+        if lossless { sound.lossless = true; sound.use(.orchestra) }
         sound.interrupted = { [weak self] in self?.halt() }
         sound.ended = { [weak self] in self?.finish() }
         remote()

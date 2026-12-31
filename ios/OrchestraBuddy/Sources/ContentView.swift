@@ -227,6 +227,12 @@ private struct Details: View {
                     }
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
                     if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
+                    if Sound.hasLossless(player.piano ? .piano : .orchestra) {
+                        VStack(alignment: .leading, spacing: 8) {
+                            row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
+                            Text("Lossless covers the full recording, up to bar 110. Most Bluetooth headphones cannot carry the difference.").font(.system(size: 14)).foregroundStyle(Color.dim)
+                        }
+                    }
                     row("Players", slides: false) { Seats(player: player).frame(maxWidth: 430) }
                     Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 18, verticalSpacing: 8) {
                         help("Tap", "Play or stop")

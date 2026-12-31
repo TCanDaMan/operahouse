@@ -34,7 +34,7 @@ final class Sound {
     var ended: (() -> Void)?
 
     static func url(_ name: String) -> URL? {
-        for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
+        for ext in ["m4a", "flac", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
         return nil
     }
     /// How long the recording is, with the last chord dying away.
@@ -43,6 +43,10 @@ final class Sound {
         return laterFile == nil ? seconds(file) : seam.start + seconds(laterFile)
     }
     static func has(_ v: Version) -> Bool { url(v.rawValue) != nil }
+    /// The same recording with nothing thrown away, where the app has it. What follows it, and the single lines, stay as they are.
+    static func hasLossless(_ v: Version) -> Bool { url("lossless/\(v.rawValue)") != nil }
+    /// Takes effect with the next `use`.
+    var lossless = false
 
     init(seam: Score.Seam) {
         self.seam = seam; build()
@@ -73,7 +77,7 @@ final class Sound {
         use(version)
     }
     func use(_ v: Version) {
-        guard let u = Sound.url(v.rawValue), let f = try? AVAudioFile(forReading: u) else { return }
+        guard let u = (lossless ? Sound.url("lossless/\(v.rawValue)") : nil) ?? Sound.url(v.rawValue), let f = try? AVAudioFile(forReading: u) else { return }
         version = v; file = f; laterFile = Sound.url("scene/\(v.rawValue)").flatMap { try? AVAudioFile(forReading: $0) }
         if let l = laterFile { engine.disconnectNodeOutput(later); engine.connect(later, to: engine.mainMixerNode, format: l.processingFormat) }
         engine.disconnectNodeOutput(main); engine.connect(main, to: engine.mainMixerNode, format: f.processingFormat)

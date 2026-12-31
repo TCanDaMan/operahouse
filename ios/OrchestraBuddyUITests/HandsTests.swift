@@ -176,4 +176,17 @@ final class HandsTests: XCTestCase {
         at(0.62, 0.4).tap(); wait(3.5); shot("landscape-playing")
         XCUIDevice.shared.orientation = .portrait; wait(1.5); XCTAssert(playing); shot("back-to-portrait")
     }
+    /// The setting starts the music anew where it was, and is remembered. Needs the lossless recording in Audio.
+    func testLossless() {
+        func quality(_ name: String) -> XCUIElement {
+            app.buttons.matching(NSPredicate(format: "label CONTAINS 'Bars '")).firstMatch.tap(); wait(1.2)
+            let b = app.buttons[name]; for _ in 0..<6 where !(b.exists && b.isHittable) { app.swipeUp(velocity: 900); wait(0.5) }
+            XCTAssert(b.exists && b.isHittable, name); return b
+        }
+        at(0.4, 0.4).tap(); wait(4); let b = bar
+        var it = quality("Lossless"); it.tap(); wait(2); XCTAssert(it.isSelected); shot("sound-quality")
+        app.buttons["Done"].tap(); wait(1.2); XCTAssert(playing, "it plays on"); XCTAssert((b...b + 6).contains(bar), "bar \(b), then \(bar)")
+        app.terminate(); app.launch(); XCTAssert(score.waitForExistence(timeout: 20)); wait(1); at(0.4, 0.4).tap(); wait(4)
+        it = quality("Lossless"); XCTAssert(it.isSelected, "remembered"); app.buttons["320 kbps"].tap(); wait(1); XCTAssertFalse(it.isSelected)
+    }
 }
