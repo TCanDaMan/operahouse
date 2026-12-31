@@ -91,6 +91,12 @@ body:has(#next:not([hidden])) #hint{margin-bottom:64px}
  #who{font-size:27px}#knob{width:58px;height:58px;margin-left:-29px}.ways{grid-template-columns:1fr;gap:12px}.ways button{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;padding:12px 16px}.ways b{font-size:26px;margin:0}#door p{font-size:17px;margin:10px 0 18px}.strip b{font-size:25px}#hint{font-size:17px}#gcv{height:40%}}
 @media(max-height:480px){:root{--foot:calc(120px + env(safe-area-inset-bottom,0px))}#say p{font-size:15px}#say h2{font-size:22px}}
 @media(max-width:760px){#page .rows{grid-auto-rows:minmax(86px,1fr);gap:9px}.act-row h2{font-size:19px}.act-row p{font-size:13px}.lane .at{font-size:13px;padding:6px 7px 6px 5px}#page header p{font-size:15px}#where{font-size:14px;line-height:17px;padding:5px 14px;flex-direction:column;justify-content:center;align-items:flex-start;gap:1px}#where em{border:0;margin:0;padding:0;font-size:13px}#where svg{height:13px}}
+/* the glossary */
+.g{cursor:help;text-decoration:underline dotted #182e2b80 1.5px;text-underline-offset:.2em;position:relative}.g::after{content:"";position:absolute;inset:-9px -3px}@media(hover:hover){.g:hover{text-decoration-color:var(--red);color:#8a3a12}}
+#gloss{position:fixed;z-index:9;width:min(370px,100vw - 24px);max-height:calc(100% - 24px);overflow:auto;background:#fffdf6;border-radius:18px;padding:16px 18px 12px;box-shadow:0 8px 40px #182e2b40,0 0 0 1px #182e2b14}#gloss[hidden]{display:none}#gloss p{font-size:17px;line-height:1.45;margin:10px 0 6px}
+.gh{display:flex;align-items:center;gap:13px}#gloss h3,.words_ h3{font:400 27px/1.1 var(--serif);letter-spacing:-.03em;margin:0}.em{flex:none;border-radius:50%;width:64px;height:64px}.ga{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:8px}#gloss .pill{min-height:44px;padding:0 18px 0 15px}#gloss .tl{display:flex;align-items:center;gap:10px}#gloss .tl svg{fill:var(--red)}
+.people{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-bottom:10px}.people button{display:flex;flex-direction:column;align-items:center;gap:10px}.people .em{width:min(100%,116px);height:auto}.people b{font:400 20px/1.1 var(--serif);letter-spacing:-.02em}@media(max-width:900px){.people{grid-template-columns:repeat(4,1fr);gap:16px 8px}.people b{font-size:17px}}
+.words_{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:26px 40px}.words_>div{display:flex;gap:16px;align-items:flex-start}.words_>div[hidden],.wordset[hidden]{display:none}.words_ p{font-size:17px;margin-top:4px}#shelf .words_ h3{margin:0}.find input{font:inherit;font-size:19px;width:min(420px,100%);min-height:50px;border:1.5px solid #182e2b55;border-radius:25px;padding:0 22px;background:#fffdf6;color:inherit;margin-top:20px;-webkit-user-select:text;user-select:text;-webkit-appearance:none;appearance:none}#none{margin-top:24px}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
 </style>
 </head>
@@ -102,7 +108,7 @@ body:has(#next:not([hidden])) #hint{margin-bottom:64px}
 <div id="who" aria-hidden="true"></div>
 <div id="top"><button id="back" class="pillb"></button><button id="where" aria-expanded="false" aria-controls="extra" hidden></button><div id="tools"></div></div><button id="above" class="away" tabindex="-1"></button><button id="below" class="away" tabindex="-1"></button>
 <section id="foot" aria-label="What is happening"><div id="say" role="button" tabindex="0" aria-expanded="false" aria-controls="extra"></div><div id="pit" role="group" aria-label="The players. Hold a seat to bring it forward, tap it to keep it there."></div><div id="extra"></div></section></main>
-<div id="shelf" hidden></div><div id="page" hidden></div><div id="door" hidden></div>
+<div id="shelf" hidden></div><div id="page" hidden></div><div id="door" hidden></div><div id="gloss" role="dialog" aria-label="What this means" hidden></div>
 <script>
 const NAME='Orchestra Buddy' // the working title lives here and in the title tag only
 const SURFACE=true;globalThis.SURFACE=true

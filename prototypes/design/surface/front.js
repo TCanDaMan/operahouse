@@ -20,13 +20,13 @@ function storyBar(f){let x=0;f=Math.max(0,Math.min(.9999,f))*SUM;for(const d of 
 
 /* ---------- going from place to place, and back the way you came */
 let trail=[],at_='parsifal',chosen=-1,lit_='',ringing=0
-const titleOf=v=>v==='player'?'Back to the music':v==='home'?'Composers':v==='parsifal'?'Parsifal':v.startsWith('motif:')?TUNES[v.slice(6)][0]:v.startsWith('path:')?PATHS[v.slice(5)]:pieceOf(v)?.name||v
+const titleOf=v=>v==='player'?'Back to the music':v==='home'?'Composers':v==='parsifal'?'Parsifal':v.startsWith('motif:')?TUNES[v.slice(6)][0]:v.startsWith('words')?'Names and words':v.startsWith('path:')?PATHS[v.slice(5)]:pieceOf(v)?.name||v
 const mark=()=>({v:$('shelf').hidden?$('page').hidden?'player':P.id:at_,y:$('shelf').scrollTop,x:$('shelf').querySelector('.panwrap')?.scrollLeft||0})
 function visit_(v){trail.push(mark());show_({v,y:0})}
 function show_({v,y=0,x=0}){
  hush();if(v==='player'){$('shelf').hidden=$('page').hidden=true;bits();P.s.stage.resize();return}
  P?.s.stop();quiet();shut();if(pieceOf(v)){$('shelf').hidden=true;return enter(pieceOf(v))}
- at_=v;$('page').hidden=true;const el=$('shelf');el.hidden=false;front();el.scrollTop=y;const w=el.querySelector('.panwrap');if(w)w.scrollLeft=x;el.querySelector('button')?.focus({preventScroll:true})
+ at_=v;$('page').hidden=true;const el=$('shelf');el.hidden=false;front();el.scrollTop=y;if(v.startsWith('words:')&&!y)el.querySelector(`[data-e="${v.slice(6)}"]`)?.scrollIntoView({block:'center'});const w=el.querySelector('.panwrap');if(w)w.scrollLeft=x;el.querySelector('button')?.focus({preventScroll:true})
 }
 function leave(){if(!$('shelf').hidden||!$('page').hidden);else if(P){const K=P.s.core;mem.set('last',P.id+':'+(K.barAt(K.pos)+1))}show_(trail.pop()||{v:at_==='home'?'home':'parsifal'})}
 /** Open the player at one bar, and play. */
@@ -68,6 +68,7 @@ const VIEWS={
   <div class="poster"><canvas class="art" data-art="hero" aria-hidden="true"></canvas><div><p>Richard Wagner</p><h1>Parsifal</h1><div class="acts"><button class="pill hot" data-to="at:act1:1">${PLAY}Play from the beginning</button>${ls?`<button class="pill" data-to="at:${last[0]}:${last[1]}">Go on: ${ls.name}</button>`:''}</div></div></div>
   <section><div class="between"><h2>The whole opera</h2><div class="keys" role="group" aria-label="Show one tune">${['open','grail','faith'].map(k=>`<button style="--c:${TINTS[k]}" data-lit="${k}" aria-pressed="${lit_===k}">${TUNES[k][0]}</button>`).join('')}</div></div>${story()}<div id="placeCard">${placeCard()}</div></section>
   <section><h2>Tunes</h2><div class="tuneGrid">${Object.keys(TUNES).map(k=>`<button data-to="motif:${k}" style="--c:${TINTS[k]}">${shape(k,44)}<b>${TUNES[k][0]}</b></button>`).join('')}</div></section>
+  <section><h2>Who is who</h2>${people()}</section>
   <section><h2>Listening paths</h2><div class="paths">${PATHS.map((p,i)=>`<button class="path" data-to="path:${i}"><canvas class="art" data-art="${i}" aria-hidden="true"></canvas>${p}</button>`).join('')}</div></section>
   <section><h2>All the music</h2><div class="strips">${pieces.map(p=>`<button class="strip" data-to="${p.act?p.id:`at:${p.id}:1`}"><canvas data-strip="${p.id}" aria-hidden="true"></canvas><span><b>${p.name}</b>${p.sub}</span></button>`).join('')}</div></section>`},
  motif(k){
