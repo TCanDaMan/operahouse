@@ -1,0 +1,11 @@
+# Act III, Good Friday scene: full orchestra, act3-p229 (act bars 561-830).
+# Written pitch as printed, in the prelude's format (see parse.py). Read with: python3 orchestra.py act3-p229
+# Source: Schott study score, plate 27200c, pages 92-142, archive.org/details/parsifaleinbhnen03wagn (image = page + 7).
+# Horns and trumpets in E or F, clarinets and bass clarinet in A or B flat, as printed at each place.
+# Horn notes printed in the bass clef the old way (sounding a fourth higher) are entered an octave up, so that they sound right:
+# bars 18-20, 107-109 and 137-139, horn 4.
+# "vc.a" and "vc.b": the two staves of the divided cellos; "vn2a" and "vn2b", "va.a", "cb.a" and so on likewise.
+# "bell1" and "bell2": the two staves of the stage bells (Glocken auf dem Theater), as printed. The vocal score has them an octave lower.
+# ? bar 34, horn 3: the tied note sounds D natural against the C sharp of the others. As printed.
+# ? bar 183, cello 1, 7th note: printed B2, the chord is D major. As printed.
+# ? bar 256 beat 3, clarinet 3, and bar 260 beat 3, clarinet 2: printed without a natural (A flat); entered A natural, like the other players' chord.
