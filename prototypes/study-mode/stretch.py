@@ -47,4 +47,20 @@ def load(path):
             except ValueError as e: bad.append(f'line {no}: {e}')
     for a,b in same: o['V'][a]=list(o['V'][b])
     o['size']=lambda b:o['T'][max(x for x in o['T'] if x<=b)]
-    return o
+    snap(o); return o
+def snap(o):   # a mark typed at 1.33 or 3.8 belongs to the note at 4/3 or 23/6: move it to the nearest note of its voice (or hand) within a tenth of a beat
+    on={}
+    for p in o['P']:
+        for q,d,n in p.notes(): on.setdefault((p.k,p.b),set()).add(q); on.setdefault(('U' if p.k[0] in UPPER else 'L',p.b),set()).add(q)
+    for v,ns in o['V'].items():
+        for n in ns: on.setdefault((v,n[0]),set()).add(n[1])
+    def near(t,b,q):
+        for k in [(t,b)]+([('U' if t[0] in UPPER else 'L',b)] if t and t not in o['V'] else []):
+            z=on.get(k,())
+            if q in z: return q
+            c=min(z,key=lambda x:abs(x-q),default=None)
+            if c is not None and abs(c-q)<F(1,10): return c
+        return q
+    for i,(b,q,t,w) in enumerate(o['M']):
+        if re.search(r'(?<!\S)(accent|\^|stacc|wedge|tenuto|tr|slur)(?![\w])',w):
+            w=re.sub(r'slur (\d+) ([\d./]+)',lambda g:f'slur {g[1]} {near(t,int(g[1]),F(g[2]))}',w); o['M'][i]=(b,near(t,b,q),t,w)

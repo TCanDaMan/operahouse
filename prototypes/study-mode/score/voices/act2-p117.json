@@ -1,0 +1,2916 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 117-132 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "own_check": {
+  "by": "the first reader, so not an independent error rate",
+  "note": "All 95 bars, voices and piano, were compared with the scan a second time after typing; no wrong notes were found in that pass. Lines of music counted on every page: 19 printed, 19 typed."
+ },
+ "statements": [
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2c"
+   ],
+   "singers": "Second group, 3rd maiden",
+   "german": "Hier!",
+   "english": "Here!",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Hier war das Tosen!",
+   "english": "Here was the uproar!",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "war",
+     "was"
+    ],
+    [
+     "das Tosen",
+     "the raging, the din"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "tosen"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1c",
+    "g1b"
+   ],
+   "singers": "First group, 3rd maiden; First group, 2nd maiden",
+   "german": "Hier hier war das Tosen!",
+   "english": "Here, here was the uproar!",
+   "words": [
+    [
+     "Hier hier",
+     "here, here"
+    ],
+    [
+     "war",
+     "was"
+    ],
+    [
+     "das Tosen",
+     "the raging, the din"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "tosen"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a",
+    "g2a"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden",
+   "german": "Waffen!",
+   "english": "Weapons!",
+   "words": [
+    [
+     "Waffen",
+     "weapons"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1b",
+    "g2b",
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir; First group, 2nd maiden; Second group, 2nd maiden",
+   "german": "Wilde Rüfe!",
+   "english": "Wild cries!",
+   "words": [
+    [
+     "Wilde",
+     "wild, savage"
+    ],
+    [
+     "Rüfe",
+     "calls, cries"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "ruefe"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 3rd maiden; Second group, 3rd maiden",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a",
+    "g2a",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir; First group, 1st maiden; Second group, 1st maiden",
+   "german": "Wer ist der Frevler?",
+   "english": "Who is the offender?",
+   "words": [
+    [
+     "Wer",
+     "who"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "der Frevler",
+     "the offender, one who commits an outrage"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frevler"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1b",
+    "g2b",
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; Second group, 2nd maiden; First group, 3rd maiden; Second group, 3rd maiden",
+   "german": "Wo ist der Frevler?",
+   "english": "Where is the offender?",
+   "words": [
+    [
+     "Wo",
+     "where"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "der Frevler",
+     "the offender, one who commits an outrage"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frevler"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1b",
+    "g2a",
+    "g2b"
+   ],
+   "singers": "First group, 2nd maiden; Second group, 1st maiden; Second group, 2nd maiden",
+   "german": "Wo ist der Frevler?",
+   "english": "Where is the offender?",
+   "words": [
+    [
+     "Wo",
+     "where"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "der Frevler",
+     "the offender, one who commits an outrage"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frevler"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir; Second choir",
+   "german": "Auf zur Rache!",
+   "english": "Up, to vengeance!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "zur",
+     "to the"
+    ],
+    [
+     "Rache",
+     "vengeance, revenge"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1ab",
+    "c2ab"
+   ],
+   "singers": "First and second choirs, 1st sopranos (lower part)",
+   "german": "Rache!",
+   "english": "vengeance!",
+   "words": [
+    [
+     "Rache",
+     "vengeance, revenge"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Mein Geliebter verwundet!",
+   "english": "My beloved wounded!",
+   "words": [
+    [
+     "Mein Geliebter",
+     "my beloved"
+    ],
+    [
+     "verwundet",
+     "wounded"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Wo find' ich den meinen?",
+   "english": "Where do I find mine?",
+   "words": [
+    [
+     "Wo",
+     "where"
+    ],
+    [
+     "find' ich",
+     "do I find"
+    ],
+    [
+     "den meinen",
+     "my own (man)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Ich erwachte alleine!",
+   "english": "I awoke alone!",
+   "words": [
+    [
+     "Ich erwachte",
+     "I awoke"
+    ],
+    [
+     "alleine",
+     "alone"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erwachte"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir; Second choir",
+   "german": "Wohin entfloh'n sie?",
+   "english": "Where did they flee?",
+   "words": [
+    [
+     "Wohin",
+     "where to"
+    ],
+    [
+     "entfloh'n sie",
+     "did they flee, escape"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Wo ist mein Geliebter?",
+   "english": "Where is my beloved?",
+   "words": [
+    [
+     "Wo ist",
+     "where is"
+    ],
+    [
+     "mein Geliebter",
+     "my beloved"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1c"
+   ],
+   "singers": "First group, 3rd maiden",
+   "german": "Wo find' ich den meinen?",
+   "english": "Where do I find mine?",
+   "words": [
+    [
+     "Wo",
+     "where"
+    ],
+    [
+     "find' ich",
+     "do I find"
+    ],
+    [
+     "den meinen",
+     "my own (man)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "Ich erwachte alleine!",
+   "english": "I awoke alone!",
+   "words": [
+    [
+     "Ich erwachte",
+     "I awoke"
+    ],
+    [
+     "alleine",
+     "alone"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erwachte"
+   ]
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir",
+   "german": "Wo sind unsre Liebsten?",
+   "english": "Where are our dearest ones?",
+   "words": [
+    [
+     "Wo sind",
+     "where are"
+    ],
+    [
+     "unsre Liebsten",
+     "our dearest ones, our sweethearts"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Oh! Weh'! Ach wehe!",
+   "english": "Oh! Woe! Ah, woe!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Weh'",
+     "woe"
+    ],
+    [
+     "Ach wehe",
+     "ah, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1a",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir",
+   "german": "Drinnen im Saale!",
+   "english": "Inside, in the hall!",
+   "words": [
+    [
+     "Drinnen",
+     "inside, within"
+    ],
+    [
+     "im Saale",
+     "in the hall"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir",
+   "german": "Wo sind unsre Liebsten?",
+   "english": "Where are our dearest ones?",
+   "words": [
+    [
+     "Wo sind",
+     "where are"
+    ],
+    [
+     "unsre Liebsten",
+     "our dearest ones, our sweethearts"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Wir sah'n sie im Saale.",
+   "english": "We saw them in the hall.",
+   "words": [
+    [
+     "Wir sah'n sie",
+     "we saw them"
+    ],
+    [
+     "im Saale",
+     "in the hall"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c1a"
+   ],
+   "singers": "First choir, 1st sopranos",
+   "german": "Wir sah'n sie mit blutender Wunde.",
+   "english": "We saw them with bleeding wound.",
+   "words": [
+    [
+     "Wir sah'n sie",
+     "we saw them"
+    ],
+    [
+     "mit blutender Wunde",
+     "with bleeding wound"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c2a",
+    "c2b"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Auf, zur Hilfe!",
+   "english": "Up, to help!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "zur Hilfe",
+     "to the aid"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Auf, ihnen zur Hilfe!",
+   "english": "Up, to help them!",
+   "words": [
+    [
+     "Auf",
+     "up"
+    ],
+    [
+     "ihnen",
+     "(to) them"
+    ],
+    [
+     "zur Hilfe",
+     "to the aid"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The maidens rush in",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Wehe!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Wer ist unser Feind?",
+   "english": "Who is our enemy?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "unser Feind",
+     "our enemy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1b",
+    "c1c",
+    "c2b"
+   ],
+   "singers": "First choir, 2nd sopranos; First choir, 3rd sopranos; Second choir, 2nd sopranos",
+   "german": "Wer ist unser Feind?",
+   "english": "Who is our enemy?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "unser Feind",
+     "our enemy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a",
+    "c2a"
+   ],
+   "singers": "First choir, 1st sopranos; Second choir, 1st sopranos",
+   "german": "Wer ist der Feind?",
+   "english": "Who is the enemy?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "der Feind",
+     "the enemy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Wo ist der Feind?",
+   "english": "Where is the enemy?",
+   "words": [
+    [
+     "Wo ist",
+     "where is"
+    ],
+    [
+     "der Feind",
+     "the enemy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c",
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group; Second group",
+   "german": "Da steht er!",
+   "english": "There he stands!",
+   "words": [
+    [
+     "Da",
+     "there"
+    ],
+    [
+     "steht er",
+     "he stands"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Seht ihn dort, seht ihn dort!",
+   "english": "See him there, see him there!",
+   "words": [
+    [
+     "Seht ihn",
+     "see him, look at him"
+    ],
+    [
+     "dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a",
+    "c1b"
+   ],
+   "singers": "First choir, 1st sopranos; First choir, 2nd sopranos",
+   "german": "Da steht er!",
+   "english": "There he stands!",
+   "words": [
+    [
+     "Da",
+     "there"
+    ],
+    [
+     "steht er",
+     "he stands"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2a"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "Wo?",
+   "english": "Where?",
+   "words": [
+    [
+     "Wo",
+     "where"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a"
+   ],
+   "singers": "First choir, 1st sopranos",
+   "german": "Dort dort!",
+   "english": "There, there!",
+   "words": [
+    [
+     "Dort dort",
+     "there, there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Dort!",
+   "english": "There!",
+   "words": [
+    [
+     "Dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2b",
+    "c2c"
+   ],
+   "singers": "Second choir, 2nd sopranos; Second choir, 3rd sopranos",
+   "german": "Seht ihn dort, seht ihn dort!",
+   "english": "See him there, see him there!",
+   "words": [
+    [
+     "Seht ihn",
+     "see him, look at him"
+    ],
+    [
+     "dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2a"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "Ha!",
+   "english": "Ha!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1c",
+    "g2c",
+    "g1b",
+    "g2b"
+   ],
+   "singers": "First group, 3rd maiden; Second group, 3rd maiden; First group, 2nd maiden; Second group, 2nd maiden",
+   "german": "Ich sah's!",
+   "english": "I saw it!",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "sah's",
+     "saw it"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Meines Ferris Schwert in seiner Hand!",
+   "english": "My Ferris's sword in his hand!",
+   "words": [
+    [
+     "Meines Ferris",
+     "of my Ferris (a knight's name)"
+    ],
+    [
+     "Schwert",
+     "sword"
+    ],
+    [
+     "in seiner Hand",
+     "in his hand"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "ferris"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a"
+   ],
+   "singers": "First choir, 1st sopranos",
+   "german": "Ich sah's.",
+   "english": "I saw it.",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "sah's",
+     "saw it"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2a"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "Ich sah's!",
+   "english": "I saw it!",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "sah's",
+     "saw it"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1c",
+    "c1b"
+   ],
+   "singers": "First choir, 3rd sopranos; First choir, 2nd sopranos",
+   "german": "Der stürmte die Burg!",
+   "english": "He stormed the castle!",
+   "words": [
+    [
+     "Der",
+     "that one, he"
+    ],
+    [
+     "stürmte",
+     "stormed, took by assault"
+    ],
+    [
+     "die Burg",
+     "the castle"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "der-that-one"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Meines Liebsten Blut hab' ich erkannt.",
+   "english": "I recognized the blood of my dearest.",
+   "words": [
+    [
+     "Meines Liebsten",
+     "of my dearest"
+    ],
+    [
+     "Blut",
+     "blood"
+    ],
+    [
+     "hab' ich erkannt",
+     "I have recognized"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2c"
+   ],
+   "singers": "Second group, 3rd maiden",
+   "german": "Ich hörte des Meister's Horn.",
+   "english": "I heard the master's horn.",
+   "words": [
+    [
+     "Ich hörte",
+     "I heard"
+    ],
+    [
+     "des Meister's",
+     "of the master (Klingsor)"
+    ],
+    [
+     "Horn",
+     "horn"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "meister"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1c",
+    "g2b"
+   ],
+   "singers": "First group, 3rd maiden; Second group, 2nd maiden",
+   "german": "Ja, wir hörten sein Horn.",
+   "english": "Yes, we heard his horn.",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ],
+    [
+     "wir hörten",
+     "we heard"
+    ],
+    [
+     "sein Horn",
+     "his horn"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "meister"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Der stürmte die Burg.",
+   "english": "He stormed the castle.",
+   "words": [
+    [
+     "Der",
+     "that one, he"
+    ],
+    [
+     "stürmte",
+     "stormed, took by assault"
+    ],
+    [
+     "die Burg",
+     "the castle"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "der-that-one"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2a",
+    "g2c"
+   ],
+   "singers": "Second group, 1st maiden; Second group, 3rd maiden",
+   "german": "Mein Held lief herzu.",
+   "english": "My hero ran to the spot.",
+   "words": [
+    [
+     "Mein Held",
+     "my hero"
+    ],
+    [
+     "lief herzu",
+     "came running up"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a",
+    "c2a"
+   ],
+   "singers": "First choir, 1st sopranos; Second choir, 1st sopranos",
+   "german": "Der war's.",
+   "english": "It was him.",
+   "words": [
+    [
+     "Der",
+     "that one"
+    ],
+    [
+     "war's",
+     "it was"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2b"
+   ],
+   "singers": "Second choir, 2nd sopranos",
+   "german": "Der stürmte die Burg.",
+   "english": "He stormed the castle.",
+   "words": [
+    [
+     "Der",
+     "that one, he"
+    ],
+    [
+     "stürmte",
+     "stormed, took by assault"
+    ],
+    [
+     "die Burg",
+     "the castle"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "der-that-one"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Mein Held lief herzu.",
+   "english": "My hero ran to the spot.",
+   "words": [
+    [
+     "Mein Held",
+     "my hero"
+    ],
+    [
+     "lief herzu",
+     "came running up"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1b",
+    "g1c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden",
+   "german": "Sie kamen Alle herzu.",
+   "english": "They all came to the spot.",
+   "words": [
+    [
+     "Sie kamen",
+     "they came"
+    ],
+    [
+     "Alle",
+     "all"
+    ],
+    [
+     "herzu",
+     "here, up to this place"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1a"
+   ],
+   "singers": "First choir, 1st sopranos",
+   "german": "Oh Weh'!",
+   "english": "Oh, woe!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Weh'",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Sie Alle kamen, doch Jeden empfing seine Wehr!",
+   "english": "They all came, but his weapon received each one!",
+   "words": [
+    [
+     "Sie Alle",
+     "they all"
+    ],
+    [
+     "kamen",
+     "came"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "Jeden",
+     "each one (receives the action)"
+    ],
+    [
+     "empfing",
+     "received, met"
+    ],
+    [
+     "seine Wehr",
+     "his weapon, his defence"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "jeden",
+    "wehr"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2b",
+    "c1c",
+    "c2a",
+    "c2b"
+   ],
+   "singers": "Second group, 2nd maiden; First choir, 3rd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1c"
+   ],
+   "singers": "First choir, 3rd sopranos",
+   "german": "Weh' ihm, der sie uns schlug!",
+   "english": "Woe to him who struck them down for us!",
+   "words": [
+    [
+     "Weh' ihm",
+     "woe to him"
+    ],
+    [
+     "der",
+     "who"
+    ],
+    [
+     "sie",
+     "them"
+    ],
+    [
+     "uns",
+     "to us, to our loss"
+    ],
+    [
+     "schlug",
+     "struck, struck down"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schlug-mir"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2a",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "Second group",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1b"
+   ],
+   "singers": "First choir, 2nd sopranos",
+   "german": "Ach!",
+   "english": "Ah!",
+   "words": [
+    [
+     "Ach",
+     "ah, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c1b"
+   ],
+   "singers": "First choir, 2nd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Der schlug mir den Liebsten.",
+   "english": "He struck down my dearest.",
+   "words": [
+    [
+     "Der",
+     "that one, he"
+    ],
+    [
+     "schlug",
+     "struck, struck down"
+    ],
+    [
+     "mir",
+     "to me, to my loss"
+    ],
+    [
+     "den Liebsten",
+     "the dearest one"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schlug-mir",
+    "der-that-one"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "c2a"
+   ],
+   "singers": "Second choir, 1st sopranos",
+   "german": "Er schlug meinen Liebsten.",
+   "english": "He struck down my dearest.",
+   "words": [
+    [
+     "Er",
+     "he"
+    ],
+    [
+     "schlug",
+     "struck, struck down"
+    ],
+    [
+     "meinen Liebsten",
+     "my dearest one"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2c",
+    "c2b"
+   ],
+   "singers": "Second group, 3rd maiden; Second choir, 2nd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1a",
+    "c1a"
+   ],
+   "singers": "First group, 1st maiden; First choir, 1st sopranos",
+   "german": "Mir traf er den Freund.",
+   "english": "He hit my friend.",
+   "words": [
+    [
+     "Mir",
+     "to me, to my loss"
+    ],
+    [
+     "traf er",
+     "he hit"
+    ],
+    [
+     "den Freund",
+     "the friend, the lover"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schlug-mir"
+   ]
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g1c",
+    "c1b"
+   ],
+   "singers": "First group, 3rd maiden; First choir, 2nd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2b",
+    "c2a"
+   ],
+   "singers": "Second group, 2nd maiden; Second choir, 1st sopranos",
+   "german": "Noch blutet die Waffe!",
+   "english": "The weapon is still bleeding!",
+   "words": [
+    [
+     "Noch",
+     "still"
+    ],
+    [
+     "blutet",
+     "bleeds"
+    ],
+    [
+     "die Waffe",
+     "the weapon"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2c",
+    "c2c"
+   ],
+   "singers": "Second group, 3rd maiden; Second choir, 3rd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They find Parsifal",
+   "lines": [
+    "g2a",
+    "c1a"
+   ],
+   "singers": "Second group, 1st maiden; First choir, 1st sopranos",
+   "german": "Meines Liebsten Feind!",
+   "english": "My dearest's enemy!",
+   "words": [
+    [
+     "Meines Liebsten",
+     "of my dearest"
+    ],
+    [
+     "Feind",
+     "enemy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1c",
+    "c1c"
+   ],
+   "singers": "First group, 3rd maiden; First choir, 3rd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c2a",
+    "c2b"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Du dort!",
+   "english": "You there!",
+   "words": [
+    [
+     "Du",
+     "you (familiar)"
+    ],
+    [
+     "dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Was schuf'st du solche Noth?",
+   "english": "Why did you bring about such distress?",
+   "words": [
+    [
+     "Was",
+     "what for, why"
+    ],
+    [
+     "schuf'st du",
+     "did you make, bring about"
+    ],
+    [
+     "solche Noth",
+     "such distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why",
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "Oh Weh'! Ach Weh!",
+   "english": "Oh, woe! Ah, woe!",
+   "words": [
+    [
+     "Oh Weh'",
+     "oh, woe"
+    ],
+    [
+     "Ach Weh",
+     "ah, woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g2c",
+    "c1a",
+    "c1b"
+   ],
+   "singers": "Second group, 3rd maiden; First choir, 1st sopranos; First choir, 2nd sopranos",
+   "german": "Du dort!",
+   "english": "You there!",
+   "words": [
+    [
+     "Du",
+     "you (familiar)"
+    ],
+    [
+     "dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c1c"
+   ],
+   "singers": "First choir, 3rd sopranos",
+   "german": "Was schufst du solche Noth?",
+   "english": "Why did you bring about such distress?",
+   "words": [
+    [
+     "Was",
+     "what for, why"
+    ],
+    [
+     "schufst du",
+     "did you make, bring about"
+    ],
+    [
+     "solche Noth",
+     "such distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why",
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c2a",
+    "c2b"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Oh Weh! Ach! Wehe!",
+   "english": "Oh, woe! Ah! Woe!",
+   "words": [
+    [
+     "Oh Weh",
+     "oh, woe"
+    ],
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c2c"
+   ],
+   "singers": "Second choir, 3rd sopranos",
+   "german": "Was schufst du uns solche Noth, ach! welche Noth!",
+   "english": "Why did you bring us such distress, ah! what distress!",
+   "words": [
+    [
+     "Was",
+     "what for, why"
+    ],
+    [
+     "schufst du",
+     "did you make, bring about"
+    ],
+    [
+     "uns",
+     "to us, for us"
+    ],
+    [
+     "solche Noth",
+     "such distress"
+    ],
+    [
+     "ach",
+     "ah"
+    ],
+    [
+     "welche Noth",
+     "what distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why",
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1c",
+    "c1a",
+    "c1b",
+    "c2a",
+    "c2b"
+   ],
+   "singers": "First group, 3rd maiden; First choir, 1st sopranos; First choir, 2nd sopranos; Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Du dort!",
+   "english": "You there!",
+   "words": [
+    [
+     "Du",
+     "you (familiar)"
+    ],
+    [
+     "dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "Oh Weh! Ach! Wehe!",
+   "english": "Oh, woe! Ah! Woe!",
+   "words": [
+    [
+     "Oh Weh",
+     "oh, woe"
+    ],
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "Oh! Weh! Ach! Wehe!",
+   "english": "Oh! Woe! Ah! Woe!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Weh",
+     "woe"
+    ],
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Oh Weh! Ach! Weh!",
+   "english": "Oh, woe! Ah! Woe!",
+   "words": [
+    [
+     "Oh Weh",
+     "oh, woe"
+    ],
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "Weh",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Oh Weh! Ach Weh!",
+   "english": "Oh, woe! Ah, woe!",
+   "words": [
+    [
+     "Oh Weh",
+     "oh, woe"
+    ],
+    [
+     "Ach Weh",
+     "ah, woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1c",
+    "g2c",
+    "c1b",
+    "c1c"
+   ],
+   "singers": "First group, 3rd maiden; Second group, 3rd maiden; First choir, 2nd sopranos; First choir, 3rd sopranos",
+   "german": "Oh! Welche Noth!",
+   "english": "Oh! What distress!",
+   "words": [
+    [
+     "Oh",
+     "oh"
+    ],
+    [
+     "Welche Noth",
+     "what distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c1a"
+   ],
+   "singers": "First choir, 1st sopranos",
+   "german": "Ach! Welche Noth!",
+   "english": "Ah! What distress!",
+   "words": [
+    [
+     "Ach",
+     "ah"
+    ],
+    [
+     "Welche Noth",
+     "what distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "c2a",
+    "c2b"
+   ],
+   "singers": "Second choir, 1st sopranos; Second choir, 2nd sopranos",
+   "german": "Was schufst du solche Noth!",
+   "english": "Why did you bring about such distress!",
+   "words": [
+    [
+     "Was",
+     "what for, why"
+    ],
+    [
+     "schufst du",
+     "did you make, bring about"
+    ],
+    [
+     "solche Noth",
+     "such distress"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why",
+    "noth"
+   ]
+  },
+  {
+   "passage": "They reproach and curse him",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c",
+    "g2a",
+    "g2b",
+    "g2c",
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "All the maidens: both groups and both choirs",
+   "german": "Verwünscht sollst du sein!",
+   "english": "Cursed shall you be!",
+   "words": [
+    [
+     "Verwünscht",
+     "cursed, wished ill"
+    ],
+    [
+     "sollst du sein",
+     "you shall be"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "verwuenscht-sein"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c",
+    "g2a",
+    "g2b",
+    "g2c",
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "All the maidens: both groups and both choirs",
+   "german": "Ha!",
+   "english": "Ha!",
+   "words": [
+    [
+     "Ha",
+     "ha"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1a",
+    "g1b",
+    "g1c",
+    "g2a",
+    "g2b",
+    "g2c",
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "All the maidens: both groups and both choirs",
+   "german": "Kühner!",
+   "english": "Bold one!",
+   "words": [
+    [
+     "Kühner",
+     "bold one, daring man"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "kuehner"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1a",
+    "g2a",
+    "g2b"
+   ],
+   "singers": "First group, 1st maiden; Second group, 1st maiden; Second group, 2nd maiden",
+   "german": "Wag'st du zu nahen?",
+   "english": "Do you dare to come near?",
+   "words": [
+    [
+     "Wag'st du",
+     "do you dare"
+    ],
+    [
+     "zu nahen",
+     "to approach"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 3rd maiden",
+   "german": "Was schlug'st du uns're Geliebten?",
+   "english": "Why did you strike down our beloved ones?",
+   "words": [
+    [
+     "Was",
+     "what for, why"
+    ],
+    [
+     "schlug'st du",
+     "did you strike, strike down"
+    ],
+    [
+     "uns're Geliebten",
+     "our beloved ones"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "was-why"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ihr schönen Kinder, musst' ich sie nicht schlagen?",
+   "english": "You lovely children, did I not have to strike them?",
+   "words": [
+    [
+     "Ihr schönen Kinder",
+     "you beautiful children"
+    ],
+    [
+     "musst' ich",
+     "did I have to"
+    ],
+    [
+     "sie",
+     "them (the knights)"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "schlagen",
+     "strike, beat"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "kinder"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Zu euch, ihr Holden, ja wehrten sie mir den Weg.",
+   "english": "To you, you lovely ones, they barred my way, after all.",
+   "words": [
+    [
+     "Zu euch",
+     "to you"
+    ],
+    [
+     "ihr Holden",
+     "you gracious, lovely ones"
+    ],
+    [
+     "ja",
+     "indeed, after all"
+    ],
+    [
+     "wehrten sie",
+     "they barred"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "den Weg",
+     "the way"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "hold",
+    "ja"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Zu uns wolltest du?",
+   "english": "You wanted to come to us?",
+   "words": [
+    [
+     "Zu uns",
+     "to us"
+    ],
+    [
+     "wolltest du",
+     "did you want (to come)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Sah'st du uns schon?",
+   "english": "Have you seen us before?",
+   "words": [
+    [
+     "Sah'st du",
+     "did you see"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "schon",
+     "already"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schon"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Noch nie sah' ich solch' zieres Geschlecht: nenn' ich euch schön, dünkt euch das recht?",
+   "english": "Never yet did I see so graceful a race: if I call you beautiful, does that seem right to you?",
+   "words": [
+    [
+     "Noch nie",
+     "never yet"
+    ],
+    [
+     "sah' ich",
+     "did I see"
+    ],
+    [
+     "solch' zieres",
+     "such dainty, graceful"
+    ],
+    [
+     "Geschlecht",
+     "race, kind of being"
+    ],
+    [
+     "nenn' ich euch",
+     "if I call you"
+    ],
+    [
+     "schön",
+     "beautiful"
+    ],
+    [
+     "dünkt euch",
+     "does it seem to you"
+    ],
+    [
+     "das recht",
+     "that right"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zier",
+    "geschlecht",
+    "duenkt"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1b"
+   ],
+   "singers": "First group, 2nd maiden",
+   "german": "So willst du uns wohl nicht schlagen?",
+   "english": "Then you do not mean to strike us?",
+   "words": [
+    [
+     "So",
+     "then, in that case"
+    ],
+    [
+     "willst du",
+     "do you want to"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "wohl",
+     "surely, I suppose"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "schlagen",
+     "strike"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g2b"
+   ],
+   "singers": "Second group, 2nd maiden",
+   "german": "Willst uns nicht schlagen?",
+   "english": "You do not want to strike us?",
+   "words": [
+    [
+     "Willst",
+     "(you) want to"
+    ],
+    [
+     "uns",
+     "us"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "schlagen",
+     "strike"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das möcht' ich nicht.",
+   "english": "That I would not like to do.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "möcht' ich",
+     "I would like"
+    ],
+    [
+     "nicht",
+     "not"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g2a"
+   ],
+   "singers": "Second group, 1st maiden",
+   "german": "Doch Schaden schufst du uns so vielen, du schlugest uns're Gespielen!",
+   "english": "Yet you have done us so much harm, you struck down our playmates!",
+   "words": [
+    [
+     "Doch",
+     "yet, but"
+    ],
+    [
+     "Schaden",
+     "harm, damage"
+    ],
+    [
+     "schufst du",
+     "you made, caused"
+    ],
+    [
+     "uns",
+     "to us"
+    ],
+    [
+     "so vielen",
+     "so much (goes with Schaden)"
+    ],
+    [
+     "du schlugest",
+     "you struck, struck down"
+    ],
+    [
+     "uns're Gespielen",
+     "our playmates"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gespielen",
+    "vielen"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c"
+   ],
+   "singers": "First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Grossen und vielen!",
+   "english": "Great and much!",
+   "words": [
+    [
+     "Grossen",
+     "great"
+    ],
+    [
+     "und",
+     "and"
+    ],
+    [
+     "vielen",
+     "much (both go with Schaden, harm)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "vielen"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1a"
+   ],
+   "singers": "First group, 1st maiden",
+   "german": "Du schlugest uns're Gespielen!",
+   "english": "You struck down our playmates!",
+   "words": [
+    [
+     "Du schlugest",
+     "you struck, struck down"
+    ],
+    [
+     "uns're Gespielen",
+     "our playmates"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gespielen"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1b",
+    "g1c",
+    "g2b",
+    "g2c",
+    "c1ab",
+    "c2ab",
+    "c1a",
+    "c1b",
+    "c1c",
+    "c2a",
+    "c2b",
+    "c2c"
+   ],
+   "singers": "First choir; Second choir; First group, 2nd maiden; First group, 3rd maiden; Second group, 2nd maiden; Second group, 3rd maiden",
+   "german": "Wer spielt nun mit uns?",
+   "english": "Who will play with us now?",
+   "words": [
+    [
+     "Wer",
+     "who"
+    ],
+    [
+     "spielt",
+     "plays, will play"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "mit uns",
+     "with us"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "spielt"
+   ]
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "g1cb"
+   ],
+   "singers": "First group, 3rd maiden (lower note)",
+   "german": "uns?",
+   "english": "us?",
+   "words": [
+    [
+     "uns",
+     "us"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal comes down into the garden",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das thu' ich gern.",
+   "english": "That I gladly do.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "thu' ich",
+     "I do"
+    ],
+    [
+     "gern",
+     "gladly"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "spielt"
+   ]
+  }
+ ],
+ "notes": {
+  "tosen": {
+   "flag": "loaded word",
+   "text": "Tosen is the roar of a storm, a waterfall or a battle. The maidens were woken by the fight on the castle wall."
+  },
+  "ruefe": {
+   "flag": "old form",
+   "text": "Rüfe is an older plural of Ruf, \"call\". Today it is Rufe. The score prints the older form."
+  },
+  "frevler": {
+   "flag": "loaded word",
+   "text": "Frevler comes from Frevel, an outrage, above all one against something holy. It is stronger than \"culprit\" and does not mean simply \"criminal\". The knights already treat the shot as a crime against the holy place."
+  },
+  "erwachte": {
+   "flag": "context",
+   "text": "She woke to find her lover gone: the knights had left the maidens asleep and run to the wall to fight."
+  },
+  "ferris": {
+   "flag": "name",
+   "text": "Ferris is the name of one of the knights who fight for Klingsor. He appears nowhere else on these pages."
+  },
+  "der-that-one": {
+   "flag": "easy to get wrong",
+   "text": "Der standing alone is stronger than er, \"he\": that one there, said while pointing at him."
+  },
+  "meister": {
+   "flag": "context",
+   "text": "The master is Klingsor, lord of the castle, who has called his knights to fight the intruder. \"His horn\" in the reply is most likely the same horn."
+  },
+  "jeden": {
+   "flag": "easy to get wrong",
+   "text": "Jeden is the one the action falls on, and the weapon is what acts: each man who came was met by it. It does not say that each man received a weapon."
+  },
+  "wehr": {
+   "flag": "loaded word",
+   "text": "Wehr can be a defence or the weapon one defends with. Here it is what met the knights, so the sword Parsifal took. In Act I Kundry uses the word for resistance."
+  },
+  "schlug-mir": {
+   "flag": "easy to get wrong",
+   "text": "mir and uns here mean \"to my loss\", \"to our loss\". English has no such form, so our line says \"my dearest\" or \"for us\"."
+  },
+  "was-why": {
+   "flag": "easy to get wrong",
+   "text": "Was at the head of such a question means \"why\", \"what for\", and not \"what\"."
+  },
+  "noth": {
+   "flag": "loaded word",
+   "text": "Noth (now Not) is need, distress, extreme hardship. \"Need\" alone would be too weak in English."
+  },
+  "verwuenscht-sein": {
+   "flag": "loaded word",
+   "text": "verwünscht is cursed, and in fairy tales also bewitched. Here it is a plain curse, hurled at Parsifal by all the voices together."
+  },
+  "kuehner": {
+   "flag": "tone",
+   "text": "Kühn is bold, daring. It is half reproach and half admiration, and the maidens draw back as they sing it."
+  },
+  "kinder": {
+   "flag": "tone",
+   "text": "Kinder is \"children\". It is friendly here, as one says \"you dear girls\", and Parsifal hardly knows how to speak to them."
+  },
+  "hold": {
+   "flag": "loaded word",
+   "text": "hold is an old, poetic word: lovely, gracious, kind, dear. No single English word covers it."
+  },
+  "ja": {
+   "flag": "hard to put into English",
+   "text": "ja is not \"yes\" here. It appeals to what the hearer already knows: they were, after all, in my way."
+  },
+  "schon": {
+   "flag": "easy to get wrong",
+   "text": "schon is \"already\": had he seen them before he fought his way in? The question fits the line before it, that he wanted to come to them."
+  },
+  "zier": {
+   "flag": "old word",
+   "text": "zier is an old, poetic adjective: dainty, graceful, pretty. It lives on in zierlich and Zierde."
+  },
+  "geschlecht": {
+   "flag": "loaded word",
+   "text": "Geschlecht can be race, family, kind or sex. Parsifal has met nothing like these beings before, so \"race\" in the old wide sense, \"kind of being\", comes nearest."
+  },
+  "duenkt": {
+   "flag": "old word",
+   "text": "dünken is an old word for \"to seem\". The person it seems so to stands in the \"to\" form or, as often in Wagner, cannot be told apart: euch is both."
+  },
+  "gespielen": {
+   "flag": "loaded word",
+   "text": "Gespielen are playmates, companions in play. The word prepares the question that follows, who will play with them now, and shows how lightly the maidens take the loss."
+  },
+  "vielen": {
+   "flag": "hard to parse",
+   "text": "so vielen belongs to Schaden: \"so much harm\". The other maidens then add their own two words to the same sentence, \"great, and much\"."
+  },
+  "spielt": {
+   "flag": "turning point",
+   "text": "With this question the anger turns into a game. Parsifal's answer means that he will gladly play with them."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0.0,
+   "german": "(Der Zaubergarten erfüllt die Bühne gänzlich. Tropische Vegetation, üppigste Blumenpracht; nach dem Hintergrunde zu Abgrenzung durch die Zinne der Burgmauer, an welche sich seitwärts Vorsprünge des Schlossbaues selbst (arabischen reichen Styles) mit Terrassen anlehnen.)",
+   "english": "(The magic garden fills the whole stage. Tropical vegetation, the most luxuriant splendour of flowers; towards the back it is bounded by the battlement of the castle wall, against which projections of the castle building itself (in a rich Arabian style) rest at the sides, with terraces.)"
+  },
+  {
+   "bar": 1,
+   "beat": 0.5,
+   "german": "(Auf der Mauer steht PARSIFAL, staunend in den Garten hinabblickend. Von allen Seiten her, zuerst aus dem Garten, dann aus dem Palaste, stürzen, wirr durcheinander, einzeln, dann zugleich immer mehre, schöne MÄDCHEN herein; sie sind mit flüchtig übergeworfenen, zartfarbigen Schleiern verhüllt, wie soeben aus dem Schlafe aufgeschreckt.)",
+   "english": "(On the wall stands Parsifal, looking down into the garden in astonishment. From all sides, first from the garden, then from the palace, lovely maidens rush in, in wild confusion, singly at first, then more and more at once; they are wrapped in lightly thrown-on, delicately coloured veils, as if just startled out of sleep.)"
+  },
+  {
+   "bar": 34,
+   "beat": 1.5,
+   "german": "(Sie gewahren PARSIFAL und zeigen auf ihn.)",
+   "english": "(They catch sight of Parsifal and point at him.)"
+  },
+  {
+   "bar": 59,
+   "beat": 0.0,
+   "german": "(Er springt etwas tiefer in den Garten herab. Die Mädchen weichen jäh zurück. Jetzt hält er voll Verwunderung an.)",
+   "english": "(He leaps down somewhat further into the garden. The maidens draw back abruptly. Now he stops, full of wonder.)"
+  },
+  {
+   "bar": 94,
+   "beat": 0.0,
+   "german": "(Die Mädchen, von Verwunderung in Heiterkeit übergegangen, brechen jetzt in ein lustiges Gelächter aus. Während PARSIFAL immer näher zu den aufgeregten Gruppen tritt, entweichen unmerklich die Mädchen der ersten Gruppe und des ersten Chores hinter die Blumenhäge, um ihren Blumenschmuck zu vollenden.)",
+   "english": "(The maidens, having passed from wonder to merriment, now break out into gay laughter. While Parsifal steps closer and closer to the excited groups, the maidens of the first group and of the first choir slip away unnoticed behind the flower hedges, to complete their adornment of flowers.)"
+  }
+ ],
+ "second_reading": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "bars": [
+   8,
+   24,
+   30,
+   32,
+   37,
+   38,
+   39,
+   44,
+   47,
+   48,
+   51,
+   56,
+   57,
+   59,
+   60,
+   61,
+   69,
+   74,
+   79,
+   80,
+   81,
+   87,
+   90,
+   91,
+   92,
+   93
+  ],
+  "drawn_at_random": [
+   8,
+   30,
+   37,
+   38,
+   39,
+   44,
+   47,
+   48,
+   51,
+   59,
+   60,
+   69,
+   74,
+   79,
+   80,
+   81,
+   87,
+   90,
+   93
+  ],
+  "doubtful_added": [
+   24,
+   32,
+   56,
+   57,
+   61,
+   91,
+   92
+  ],
+  "result": "no wrong pitch or word in 26 bars; one wrong length (bar 81); a few wedges and one accent were missing in bars 56-58 and 92, now added",
+  "differences": [
+   {
+    "bar": 81,
+    "what": "left hand, beat 3: the lower A flat is printed as a quarter note of its own, it had been left out; corrected",
+    "right": "second"
+   },
+   {
+    "bar": 24,
+    "what": "2nd sopranos of the second choir: the print does have A sharp, the first reader's comment is right about it; A natural kept for the full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 32,
+    "what": "3rd sopranos of the first choir: D printed without a flat; D flat kept, full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 56,
+    "what": "E without a sharp in bars 56 and 57, but bars 55 and 58 print E sharp in the same figure; E sharp kept",
+    "right": "first"
+   },
+   {
+    "bar": 61,
+    "what": "left hand's run is half a beat too long as printed; the right hand's three eighths have no 3, so the first reader's timing fits; full score to settle",
+    "right": "first"
+   },
+   {
+    "bar": 87,
+    "what": "D after D sharp in the left hand, no natural printed; D natural kept, full score to settle",
+    "right": "first"
+   }
+  ]
+ }
+}
