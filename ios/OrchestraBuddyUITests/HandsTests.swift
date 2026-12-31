@@ -108,11 +108,20 @@ final class HandsTests: XCTestCase {
         app.buttons.matching(NSPredicate(format: "label CONTAINS 'Bars '")).firstMatch.tap(); wait(1.2); shot("details")
         XCTAssert(app.buttons["Done"].exists); app.buttons["Ribbons"].firstMatch.tap(); wait(0.5); app.buttons["Done"].tap(); wait(1.5); shot("ribbons")
     }
+    /// The prelude runs on into the first scene: the recording ends in bar 110, the sampled instruments take over, and the singers' rows come in at bar 114.
+    func testRunsOnIntoTheScene() {
+        open(0.2)
+        let strip = app.descendants(matching: .any)["Place in the piece"]
+        strip.coordinate(withNormalizedOffset: CGVector(dx: 0.2775, dy: 0.5)).tap(); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
+        app.buttons["Play"].tap(); wait(12); shot("crossing"); wait(26); XCTAssert(playing); XCTAssertGreaterThan(bar, 114); shot("first-scene")
+        strip.coordinate(withNormalizedOffset: CGVector(dx: 0.345, dy: 0.5)).tap(); wait(3); XCTAssert(playing); shot("singers")
+        at(0.6, 0.4).tap(); wait(1); shot("singers-stopped")
+    }
     func testStopsAtTheEnd() {
         open(0.5)
         let strip = app.descendants(matching: .any)["Place in the piece"]
         // it can be touched 7 points beyond its ends
-        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.005 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertEqual(bar, 116)
+        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.001 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertGreaterThan(bar, 391)
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
         XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")

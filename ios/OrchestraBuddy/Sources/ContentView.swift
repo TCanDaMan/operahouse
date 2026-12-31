@@ -120,8 +120,7 @@ private struct Picture: View, Equatable {
     static func == (a: Picture, b: Picture) -> Bool { a.score === b.score }
     var body: some View {
         Canvas { c, s in
-            let stops = [(0, 0xf9e8c4), (0.17, 0xf6dcaf), (0.2, 0xccd2d0), (0.32, 0xc3ccd0), (0.36, 0xf8ebc6), (0.62, 0xfbe6b4), (0.7, 0xe7d3c4), (1, 0xd9d8d2)]
-            c.fill(Path(CGRect(origin: .zero, size: s)), with: .linearGradient(Gradient(stops: stops.map { .init(color: Color(Ink(UInt32($0.1))), location: $0.0) }),
+            c.fill(Path(CGRect(origin: .zero, size: s)), with: .linearGradient(Gradient(stops: score.wash.map { .init(color: Color($0.1), location: $0.0) }),
                                                                                startPoint: .zero, endPoint: CGPoint(x: s.width, y: 0)))
             for l in score.lines {
                 var p = Path()
@@ -149,7 +148,7 @@ private struct Foot: View {
                         Spacer(minLength: 0)
                         Image(systemName: "chevron.up").font(.system(size: 16, weight: .semibold)).frame(width: 44, height: 44).background(Color.ink.opacity(0.06), in: .circle)
                     }
-                    Text(player.wide ? "\(player.score.work). On its own, with its concert ending. Orchestra, 12 minutes" : p.text[player.depth])
+                    Text(player.wide ? player.score.about : p.text[player.depth])
                         .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 4).multilineTextAlignment(.leading)
                 }.contentShape(.rect)
             }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits")
@@ -175,7 +174,7 @@ struct Seats: View {
             HStack(spacing: 4) { ForEach(s.lines, id: \.self) { Light(player: player, line: $0) } }.frame(height: 7)
             Text(s.name).font(.system(size: 13)).lineLimit(1).minimumScaleFactor(0.8)
         }
-        .foregroundStyle(on ? Color(Ink(0x211917)) : Color(Ink(0xefe0cd))).frame(maxWidth: .infinity, minHeight: 36)
+        .foregroundStyle(on ? Color(Ink(0x211917)) : Color(Ink(0xefe0cd))).frame(maxWidth: .infinity, minHeight: player.score.seats.count > 4 ? 29 : 36)
         .background(on ? Color(Ink(0xfff6e4)) : Color(Ink(0x362a26)), in: .rect(cornerRadius: 9))
         .overlay(RoundedRectangle(cornerRadius: 9).strokeBorder(c, lineWidth: on ? 3 : 0)).contentShape(.rect)
         .onLongPressGesture(minimumDuration: 0.26, maximumDistance: 60) { down = s.id; player.hold(Set(s.lines)) } onPressingChanged: { if !$0, down == s.id { down = nil; player.hold([]) } }
@@ -218,8 +217,10 @@ private struct Details: View {
                         help("Tap a name or a seat", "Keep that player in front")
                     }.font(.system(size: 16))
                     Text("""
-                    The recordings were made in Logic Pro with its own instruments, from notes entered by hand from the 1923 Philharmonia score. \
-                    The piano version is by Joseph Rubinstein, 1882. Its last bars, 111 to 116, are our own arrangement, because his goes on into the opera there. \
+                    In the prelude you hear our recording, made in Logic Pro with its own instruments. From bar 111 on, free sampled instruments play until that music is recorded too: \
+                    Versilian Studios Chamber Orchestra 2. There the oboe stands in for the English horn, the clarinet for the bass clarinet and the bassoon for the contrabassoon, \
+                    and instruments play the sung lines: a clarinet for Kundry and the first two squires, cellos for everyone else. \
+                    All notes and words were entered by hand from the printed scores. The piano version is by Joseph Rubinstein, 1882. \
                     Piano: Salamander Grand by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Notes engraved with Verovio.
                     """).font(.system(size: 14)).foregroundStyle(Color.dim).tint(.ink)
                 }.padding(24).frame(maxWidth: 720, alignment: .leading).frame(maxWidth: .infinity)

@@ -16,16 +16,35 @@ private struct Raw: Decodable {
     struct Line: Decodable {
         let id, name, kind, clef: String
         let clefs: [Clef]
-        let shift: Int?
+        let shifts: [[Int?]]
         let reach: [[Int]]
         let notes, glyphs, strokes, beams, slurs, hairpins, dots: [[Double]]
         let words: [Word]
+        let sung: [Syllable]
     }
+    struct Syllable: Decodable {
+        let note: Int, text: String, goesOn: Bool, over: Int
+        init(from d: Decoder) throws {
+            var c = try d.unkeyedContainer()
+            note = try c.decode(Int.self); text = try c.decode(String.self); goesOn = try c.decode(Bool.self); over = try c.decode(Int.self)
+        }
+    }
+    struct Wash: Decodable {
+        let at: Double, colour: UInt32
+        init(from d: Decoder) throws {
+            var c = try d.unkeyedContainer()
+            at = try c.decode(Double.self); colour = UInt32(try c.decode(String.self), radix: 16) ?? 0xffffff
+        }
+    }
+    struct Scene: Decodable { let bar: Int; let name: String; let lines: [String] }
     struct Seat: Decodable { let name: String; let lines: [String] }
     struct Place: Decodable { let bar: Int; let name: String }
     struct Passage: Decodable { let bar: Int; let name: String; let text: [String] }
-    let title, work, composer: String
+    let title, work, composer, about: String
     let total, end: Double
+    let seam: Score.Seam
+    let wash: [Wash]
+    let scenes: [Scene]
     let bars: [Bar]
     let map, clock: [[Double]]
     let tempo: [Tempo]
@@ -66,12 +85,19 @@ final class Score {
     struct Tempo { let bar: Int; let text: String; let equal: [String]? }
     struct Place { let bar: Int; let name: String }
     struct Passage { let bar: Int; let name: String; let text: [String] }
+    /// One syllable of the sung text under its note. `over`: the last note it is held over.
+    struct Syllable { let head: Int; let text: String; let goesOn: Bool; let over: Int }
+    /// A part of the piece, with the players and singers it needs.
+    struct Scene { let bar: Int; let name: String; let has: [Bool] }
+    /// Where the recording hands over to the sampled instruments, in seconds. Their files begin at `start`; the two cross between the ends of `fade`; a single line changes over at `line`.
+    struct Seam: Decodable { let start, cut: Double; let fade: [Double]; let line: Double }
     struct Seat: Identifiable { let id: String; let name: String; let lines: [Int] }
 
     final class Line {
         let id, name, kind, clef: String
         let clefs: [(bar: Int, beat: Double, name: String)]
-        let shift: Int?
+        /// How a line writes its key: steps added to the key from a bar on, or none for one that writes no key signature.
+        let shifts: [(bar: Int, by: Int?)]
         /// How far the engraving reaches above and below the staff in each bar, in half staff spaces: notes alone, and with words and loudness marks.
         fileprivate(set) var notesUp: [Int]
         let marksUp, notesDown, marksDown: [Int]
@@ -79,9 +105,10 @@ final class Score {
         var notes: [Note] = []
         var longest = 0.0
         let marks: [Mark], stems: [Stroke], flats: [Stroke], beams: [Beam], slurs: [Curve], hairpins: [Curve]
-        let dots: [Stroke], words: [Word]
+        let dots: [Stroke], words: [Word], sung: [Syllable]
+        var sings: Bool { !sung.isEmpty }
         fileprivate init(_ r: Raw.Line) {
-            id = r.id; name = r.name; kind = r.kind; clef = r.clef; shift = r.shift
+            id = r.id; name = r.name; kind = r.kind; clef = r.clef; shifts = r.shifts.map { ($0[0] ?? 1, $0[1]) }
             clefs = r.clefs.map { ($0.bar, $0.beat, $0.name) }
             notesUp = r.reach[0]; marksUp = r.reach[1]; notesDown = r.reach[2]; marksDown = r.reach[3]
             marks = r.glyphs.map { Mark(glyph: Int($0[0]), x: $0[1], y: $0[2]) }
@@ -95,14 +122,19 @@ final class Score {
             slurs = r.slurs.map(curve); hairpins = r.hairpins.map(curve)
             dots = r.dots.map { Stroke(x0: $0[0], y0: $0[1], x1: 0, y1: 0) }
             words = r.words.map { Word(x: $0.x, y: $0.y, s: $0.s) }
+            sung = r.sung.map { Syllable(head: $0.note, text: $0.text, goesOn: $0.goesOn, over: $0.over) }
         }
         func clef(bar: Int, beat: Double) -> String {
             clefs.last { $0.bar < bar || $0.bar == bar && $0.beat <= beat + 0.002 }?.name ?? clef
         }
     }
 
-    let title, work, composer: String
+    let title, work, composer, about: String
     let total, end: Double
+    let seam: Seam
+    /// The colours behind the picture of the whole piece, by place from 0 to 1.
+    let wash: [(Double, Ink)]
+    let scenes: [Scene]
     let bars: [Bar]
     let lines: [Line]
     let glyphs: [(name: String, path: String)]
@@ -117,7 +149,7 @@ final class Score {
 
     init(url: URL) throws {
         let r = try JSONDecoder().decode(Raw.self, from: Data(contentsOf: url))
-        title = r.title; work = r.work; composer = r.composer; total = r.total; end = r.end
+        title = r.title; work = r.work; composer = r.composer; about = r.about; seam = r.seam; wash = r.wash.map { ($0.at, Ink($0.colour)) }; total = r.total; end = r.end
         bars = r.bars.map { Bar(num: $0.num, den: $0.den, key: $0.key, bpm: $0.bpm, start: $0.start, x: $0.x) }
         glyphs = r.glyphs.map { ($0.name, $0.path) }
         loudness = r.glyphs.map { $0.name.hasPrefix("E52") }
@@ -127,6 +159,7 @@ final class Score {
         places = r.places.map { Place(bar: $0.bar, name: $0.name) }
         passages = r.passages.map { Passage(bar: $0.bar, name: $0.name, text: $0.text) }
         lines = r.lines.map(Line.init)
+        scenes = r.scenes.map { s in Scene(bar: s.bar, name: s.name, has: r.lines.map { s.lines.contains($0.id) }) }
         let index = Dictionary(uniqueKeysWithValues: r.lines.enumerated().map { ($1.id, $0) })
         seats = r.seats.map { $0.map { s in Seat(id: s.name, name: s.name, lines: s.lines.compactMap { index[$0] }) } }
         for (line, raw) in zip(lines, r.lines) {
@@ -166,6 +199,9 @@ final class Score {
     var lastSecond: Double { clock.last!.1 }
     /// The bar at a moment, counted from 0.
     func bar(_ t: Double) -> Int { max(0, seek(bars, t + 1e-6) { $0.start } - 1) }
-    func key(_ line: Line, bar: Int) -> Int { line.shift.map { bars[bar].key + $0 } ?? 0 }
+    func key(_ line: Line, bar: Int) -> Int { ((line.shifts.last { $0.bar <= bar + 1 } ?? line.shifts[0]).by).map { bars[bar].key + $0 } ?? 0 }
+    func scene(bar: Int) -> Int { scenes.lastIndex { $0.bar <= bar + 1 } ?? 0 }
+    /// The bars of a scene, counted from 0.
+    func bars(ofScene i: Int) -> Range<Int> { scenes[i].bar - 1..<(i + 1 < scenes.count ? scenes[i + 1].bar - 1 : bars.count) }
     func glyph(_ name: String) -> Int? { glyphIndex[name] }
 }

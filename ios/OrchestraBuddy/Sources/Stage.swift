@@ -12,14 +12,12 @@ enum Look: Int, CaseIterable { case notes, both, ribbons }
 /// Far out it is a picture (time across, pitch up). Closer, every line slides to its own row as a ribbon. Closer still come the engraved notes.
 /// The red line stays put and the music moves under it.
 final class Stage {
-    struct Row { var y = 0.0, target = 0.0, show = 0.0, wanted = 0.0, opacity = 0.0, up = -1, down = -1 }
+    struct Row { var y = 0.0, target = 0.0, show = 0.0, wanted = 0.0, opacity = 0.0, up = -1, down = -1, words = 8.0 }
     struct Camera { var t, ry, sx, sy, sp: Double }
     struct View { var sp = 1.0, k = 1.0, a = 0.0, n = 0.0, left = 0.0, ox = 0.0, oy = 0.0 }
     private struct Flight { let from, to: Camera; let began, length: Double }
 
     static let colours: [String: Ink] = ["s": Ink(0xbe3b21), "w": Ink(0x17728a), "b": Ink(0xc27a0a), "t": Ink(0x182e2b), "v": Ink(0x6b559c)]
-    private static let wash: [(Double, Ink)] = [(0, Ink(0xf9e8c4)), (0.17, Ink(0xf6dcaf)), (0.2, Ink(0xccd2d0)), (0.32, Ink(0xc3ccd0)),
-                                                (0.36, Ink(0xf8ebc6)), (0.62, Ink(0xfbe6b4)), (0.7, Ink(0xe7d3c4)), (1, Ink(0xd9d8d2))]
     private let unit = 40.0, light = 0.34, high = 94.0, low = 28.0
     private let left: Double
 
@@ -83,17 +81,23 @@ final class Stage {
 
     // MARK: rows
 
-    /// The bars the spacing is worked out for: the whole piece when everyone keeps one place, else those around the moment.
+    /// The bars the spacing is worked out for: the whole scene when everyone keeps one place, else those around the moment.
     var passage = 0..<0
-    private var gaps: [[Int]: Double] = [:]
+    private var gaps: [[Int]: (gap: Double, words: Double)] = [:]
     /// The space two neighbours need between their staves over a passage: enough for what both have there, but for a rare bar, where a mark gives way instead (see fits).
-    private func apart(_ p: Int, _ k: Int) -> Double {
-        let bars = fixed || passage.isEmpty ? 0..<score.bars.count : passage, key = [p, k, bars.lowerBound, bars.upperBound]
+    /// Under a singer it also holds the row of sung words; `words` is how far below the staff's top that row stands.
+    private func apart(_ p: Int, _ k: Int) -> (gap: Double, words: Double) {
+        let bars = passage.isEmpty ? 0..<score.bars.count : passage, key = [p, k, bars.lowerBound, bars.upperBound]
         if let g = gaps[key] { return g }
         let v = bars.map { (p < 0 ? 0 : score.lines[p].marksDown[$0]) + (k < 0 ? 0 : score.lines[k].marksUp[$0]) }.sorted()
         // the notes themselves never give way
         let notes = bars.map { (p < 0 ? 0 : score.lines[p].notesDown[$0]) + (k < 0 ? 0 : score.lines[k].notesUp[$0]) }.max() ?? 0
-        let g = max(Double(v[Int(0.965 * Double(v.count - 1))]) / 2 + 0.8, Double(notes) / 2 + 0.4, 3.4)
+        func most(_ a: [Int]) -> Double { Double(a[Int(0.965 * Double(a.count - 1))]) / 2 }
+        var g = (gap: max(most(v) + 0.8, Double(notes) / 2 + 0.4, 3.4), words: 0.0)
+        if p >= 0, score.lines[p].sings {
+            let under = max(most(bars.map { score.lines[p].notesDown[$0] }.sorted()) + 2.3, 3.6)
+            g = (under + max(k < 0 ? 0 : most(bars.map { score.lines[k].marksUp[$0] }.sorted()), 1) + 1.1, 4 + under)
+        }
         gaps[key] = g; return g
     }
     /// Is there room for a mark of line k at this height? Words give way first, to a neighbour's notes or marks; loudness only to a neighbour's notes.
@@ -109,13 +113,14 @@ final class Stage {
         for i in rows.indices {
             rows[i].up = -1; rows[i].down = -1
             if shown[i] {
-                y = prev < 0 ? max(2, apart(-1, i)) : y + 4 + apart(prev, i)
+                y = prev < 0 ? max(2, apart(-1, i).gap) : y + 4 + apart(prev, i).gap
                 rows[i].up = prev; if prev >= 0 { rows[prev].down = i }
+                if score.lines[i].sings { rows[i].words = apart(i, -1).words }
                 prev = i
             }
             rows[i].target = y; rows[i].wanted = shown[i] ? 1 : 0
         }
-        rowsH = prev < 0 ? 4 : y + 4 + apart(prev, -1) + 0.6; squeezed = false
+        rowsH = prev < 0 ? 4 : y + 4 + apart(prev, -1).gap + 0.6; squeezed = false
         let fits = (bottom - head - 4) / small
         if !fixed, H > 0, auto, !wide, !dragging, rowsH > fits {
             squeezed = true; let q = fits / rowsH; rowsH = fits
@@ -196,7 +201,7 @@ final class Stage {
         let busy = score.lines.indices.filter { i in shown[i] && score.lines[i].notes.contains { $0.at < t + 16 && $0.stop > t } }
         for r in rows where r.wanted > 0 {
             let a = r.target - 3
-            let s = busy.reduce(0.0) { $0 + (rows[$1].target >= a + 2 && rows[$1].target + 5 <= a + L / sp ? (front.contains($1) ? 20 : 1) : 0) }
+            let s = busy.reduce(0.0) { $0 + (rows[$1].target >= a + 2 && rows[$1].target + 5 <= a + L / sp ? (front.contains($1) ? 20 : score.lines[$1].sings ? 4 : 1) : 0) }
             if s > best.0 { best = (s, a) }
         }
         let fits = rowsH * sp <= L
@@ -326,8 +331,8 @@ final class Stage {
         // the wash of colour behind the picture, paler behind the rows
         p.alpha = 1 - a * (1 - light)
         let x0 = xAt(0), x1 = xAt(score.total)
-        p.rect(0, 0, max(0, x0), H, Stage.wash[0].1); p.rect(x1, 0, max(0, W - x1), H, Stage.wash.last!.1)
-        for (s, e) in zip(Stage.wash, Stage.wash.dropFirst()) {
+        p.rect(0, 0, max(0, x0), H, score.wash[0].1); p.rect(x1, 0, max(0, W - x1), H, score.wash.last!.1)
+        for (s, e) in zip(score.wash, score.wash.dropFirst()) {
             let xs = lerp(x0, x1, s.0), xe = lerp(x0, x1, e.0)
             if xe > 0, xs < W { p.fade(xs, 0, xe - xs, H, s.1, 1, e.1, 1) }
         }
@@ -358,6 +363,7 @@ final class Stage {
             } }
         }
         if n > 0.01 { for s in seen where rows[s.i].show >= 0.05 { engraved(p, s, t0, t1) } }
+        for s in seen where score.lines[s.i].sings { sung(p, s, t0, t1, live: on || dragging || now < glowUntil) }
         sounding(p, seen, width, now)
         edges(p, seen, b0, b1, barX)
     }
@@ -397,6 +403,37 @@ final class Stage {
                 let row = Int((w.y / 50).rounded()); if let e = ends[row], e > w.x { continue }
                 p.text(w.s, .italic, sp * 2, X(w.x), Y(w.y), .ink); ends[row] = w.x + p.width(w.s, .italic, 20) * sp / 10 / k + 16
             }
+        }
+    }
+
+    /// The sung words, in a row under each singer's staff. The syllable being sung is red.
+    private func sung(_ p: Painter, _ s: Seen, _ t0: Double, _ t1: Double, live: Bool) {
+        let l = score.lines[s.i], r = rows[s.i], sp = v.sp
+        guard r.show >= 0.5, sp >= (front.contains(s.i) ? 1.5 : 3), v.a > 0.3 else { return }
+        let size = clamp(sp * 1.95, 12, 24), row = v.oy + (r.y + r.words) * sp
+        func X(_ h: Score.Head) -> Double { v.ox + lerp(left + h.at / score.total * (score.end - left), h.x + 24, v.a) * v.k }
+        var lit = -1
+        if live {
+            var z = seek(l.notes, pos + 0.004) { $0.at } - 1
+            while z >= 0, l.notes[z].at > pos - l.longest { if l.notes[z].stop > pos + 0.004 { lit = l.notes[z].head; break }; z -= 1 }
+        }
+        var end = -99.0, q = seek(l.sung, t0 - 4) { l.heads[$0.head].at }
+        p.alpha = min(r.show, s.o)
+        while q < l.sung.count {
+            let w = l.sung[q], h = l.heads[w.head]; if h.at > t1 { break }
+            let next = q + 1 < l.sung.count ? l.sung[q + 1] : nil, wide = p.width(w.text, .serif, size)
+            // crowded words move along, none is ever left out
+            let gap = q > 0 && l.sung[q - 1].goesOn ? 1 : sp * 0.7, x = max(X(h), end + gap + wide / 2), y = lerp(row - sp * 2, row, v.a)
+            p.text(w.text, .serif, size, x - wide / 2, y, lit >= w.head && lit < next?.head ?? .max ? .red : .ink)
+            end = x + wide / 2
+            if w.goesOn, let next {
+                let to = X(l.heads[next.head]) - p.width(next.text, .serif, size) / 2
+                if to - end > sp * 0.9 { p.text("-", .serif, size, (end + to) / 2 - p.width("-", .serif, size) / 2, y, .ink) }
+            } else if w.over >= 0 {
+                let to = X(l.heads[w.over]) + sp * 0.6
+                if to - end > 8 { p.rect(end + 4, y, to - end - 4, 1, .ink); end = to }
+            }
+            q += 1
         }
     }
 
@@ -493,7 +530,7 @@ final class Stage {
             p.alpha = 1 - a / 0.75; let size = phone ? 12.0 : 14.0
             // from the right: a name that would touch later ones stands above them, so no upright runs through a name
             var placed: [(x: Double, j: Int)] = []
-            for s in score.places.reversed() {
+            for s in (phone ? score.scenes.map { Score.Place(bar: $0.bar, name: $0.name) } : score.places).reversed() {
                 let x = barX(s.bar - 1), e = x + 11 + p.width(s.name, .sans, size), j = placed.filter { $0.x < e }.map { $0.j + 1 }.max() ?? 0
                 placed.append((x, j))
                 let y = bottom - 8 - Double(j) * 18

@@ -4,7 +4,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "0.1"
-    CURRENT_PROJECT_VERSION: "2"
+    CURRENT_PROJECT_VERSION: "3"
     CODE_SIGN_STYLE: Automatic
 targets:
   OrchestraBuddy:
@@ -13,7 +13,7 @@ targets:
     sources:
       - OrchestraBuddy/Sources
       - OrchestraBuddy/Assets.xcassets
-      - OrchestraBuddy/Resources/prelude.json
+      - OrchestraBuddy/Resources/music.json
       - OrchestraBuddy/PrivacyInfo.xcprivacy
       - { path: OrchestraBuddy/Audio, type: folder, buildPhase: resources }
     settings:

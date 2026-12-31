@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main struct OrchestraBuddyApp: App {
-    @State private var player: Player? = Bundle.main.url(forResource: "prelude", withExtension: "json").flatMap { try? Score(url: $0) }.map(Player.init)
+    @State private var player: Player? = Bundle.main.url(forResource: "music", withExtension: "json").flatMap { try? Score(url: $0) }.map(Player.init)
     var body: some Scene {
         WindowGroup {
             Group {

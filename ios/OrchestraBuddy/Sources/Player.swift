@@ -8,7 +8,7 @@ import SwiftUI
 
     @ObservationIgnored let score: Score
     @ObservationIgnored let stage: Stage
-    @ObservationIgnored let sound = Sound()
+    @ObservationIgnored let sound: Sound
     @ObservationIgnored weak var surface: ScoreSurface?
     @ObservationIgnored private let kept = UserDefaults.standard
     @ObservationIgnored private var fresh = true
@@ -37,7 +37,7 @@ import SwiftUI
     @ObservationIgnored var pos = 0.0 { didSet { pos = clamp(pos, 0, score.total - 0.01); stage.pos = pos } }
 
     init(score: Score) {
-        self.score = score; stage = Stage(score: score)
+        self.score = score; stage = Stage(score: score); sound = Sound(seam: score.seam)
         lights = score.lines.map { _ in 0 }
         every = !kept.bool(forKey: "playing-now")
         look = kept.object(forKey: "look").flatMap { $0 as? Int }.flatMap(Look.init) ?? .both
@@ -96,11 +96,15 @@ import SwiftUI
 
     private func ids(_ s: Set<Int>) -> [String] { s.map { score.lines[$0].id } }
     @ObservationIgnored private var around: [Bool] = []
-    /// Whoever plays in these four bars or the next one. The page changes only where four new bars begin, and someone who has stopped stays for four more.
+    /// All players: everyone this scene needs. Playing now: whoever plays in these four bars or the next one. The page changes only where four new bars begin, and someone who has stopped stays for four more.
     func regroup() {
         if !held.isEmpty, held.allSatisfy({ stage.shown[$0] }) { return }
         var want = [Bool](repeating: true, count: score.lines.count)
-        if !wide, !every {
+        let scene = score.scene(bar: score.bar(pos)), passage = stage.passage
+        if !wide, every {
+            want = score.scenes[scene].has.enumerated().map { $1 || front.contains($0) || pins.contains($0) }
+            stage.passage = score.bars(ofScene: scene)
+        } else if !wide {
             if !pins.isEmpty { want = want.indices.map { front.contains($0) || pins.contains($0) } }
             else {
                 let b = score.bar(pos) & ~3, a = score.bars[b].start, z = score.bars[min(score.bars.count - 1, b + (stage.phone ? 4 : 5))].start + 0.01
@@ -113,9 +117,13 @@ import SwiftUI
                 around = want
             }
         }
-        if want != stage.shown {
-            let b = score.bar(pos) & ~3; stage.passage = max(0, b - 4)..<min(score.bars.count, b + 13)
-            stage.shown = want; stage.arrange(); surface?.need() }
+        if want != stage.shown || stage.passage != passage {
+            if !every || wide { let b = score.bar(pos) & ~3; stage.passage = max(0, b - 4)..<min(score.bars.count, b + 13) }
+            stage.shown = want; stage.arrange()
+            // a new scene has its own rows: go where the music is
+            if every, !wide, stage.passage != passage, !passage.isEmpty { stage.focus(pos, stage.dragging ? 0 : 0.9, now: CACurrentMediaTime()) }
+            surface?.need()
+        }
     }
     private func playersChanged() {
         stage.every = every; stage.auto = true; around = []
