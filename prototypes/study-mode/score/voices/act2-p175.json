@@ -1,0 +1,2205 @@
+{
+ "status": "draft, not reviewed",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 175-188 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
+ },
+ "poem_checked": true,
+ "older_checked": true,
+ "second_reading": {},
+ "statements": [
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Die Wunde seh' ich bluten, nun blutet sie in mir!",
+   "english": "I see the wound bleed; now it bleeds in me!",
+   "words": [
+    [
+     "Die Wunde",
+     "the wound"
+    ],
+    [
+     "seh' ich",
+     "I see"
+    ],
+    [
+     "bluten",
+     "bleed"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "blutet sie",
+     "it bleeds (Wunde is feminine)"
+    ],
+    [
+     "in mir",
+     "in me"
+    ]
+   ],
+   "older": {
+    "corder": "I saw thy wound a-bleeding: It bleeds now in myself",
+    "forman": "The wound, I saw it streaming: now bleeds it in myself",
+    "glyn": "Thy wound do I see bleeding, aye bleeding now in"
+   },
+   "notes": [
+    "wunde",
+    "poem-seh"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Hier hier!",
+   "english": "Here, here!",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "hier",
+     "here"
+    ]
+   ],
+   "older": {
+    "corder": "Here, here!",
+    "forman": "here, here!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nein! Nein! Nicht die Wunde ist es.",
+   "english": "No! No! It is not the wound.",
+   "words": [
+    [
+     "Nein!",
+     "no!"
+    ],
+    [
+     "Nein!",
+     "no!"
+    ],
+    [
+     "Nicht",
+     "not"
+    ],
+    [
+     "die Wunde",
+     "the wound"
+    ],
+    [
+     "ist es",
+     "it is"
+    ]
+   ],
+   "older": {
+    "corder": "No, no! This is not the spearwound:",
+    "forman": "No, no! It is not the wound:",
+    "glyn": "No! No! Not the spear-wound is it."
+   },
+   "notes": [
+    "wunde",
+    "poem-nicht"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Fliesse ihr Blut in Strömen dahin!",
+   "english": "Let its blood flow away in streams!",
+   "words": [
+    [
+     "Fliesse",
+     "let flow, may flow"
+    ],
+    [
+     "ihr Blut",
+     "its blood (the blood of the wound)"
+    ],
+    [
+     "in Strömen",
+     "in streams"
+    ],
+    [
+     "dahin",
+     "away"
+    ]
+   ],
+   "older": {
+    "corder": "Let it gush blood in streams if it list.",
+    "forman": "shed be its blood in fiery streams!",
+    "glyn": "Thence in a stream let life-blood outflow!"
+   },
+   "notes": [
+    "fliesse"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Hier! Hier, im Herzen der Brand!",
+   "english": "Here! Here, in the heart, the fire!",
+   "words": [
+    [
+     "Hier!",
+     "here!"
+    ],
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "im Herzen",
+     "in the heart"
+    ],
+    [
+     "der Brand",
+     "the fire, the burning"
+    ]
+   ],
+   "older": {
+    "corder": "Here! here! My heart is ablaze!",
+    "forman": "Here! Here, the blaze in my heart!",
+    "glyn": "Here! Here, my heart is aflame!"
+   },
+   "notes": [
+    "brand"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das Sehnen, das furchtbare Sehnen, das alle Sinne mir fasst und zwingt!",
+   "english": "The longing, the terrible longing that seizes and overpowers all my senses!",
+   "words": [
+    [
+     "Das Sehnen",
+     "the longing"
+    ],
+    [
+     "das furchtbare",
+     "the terrible"
+    ],
+    [
+     "Sehnen",
+     "longing"
+    ],
+    [
+     "das",
+     "that, which"
+    ],
+    [
+     "alle Sinne mir",
+     "all my senses"
+    ],
+    [
+     "fasst",
+     "seizes, grips"
+    ],
+    [
+     "und zwingt",
+     "and forces, overpowers"
+    ]
+   ],
+   "older": {
+    "corder": "The passion, the terrible passion, That all my senses doth seize and sway!",
+    "forman": "The yearning, the merciless yearning, that all my senses at once has seized!",
+    "glyn": "The longing, the terrible longing, that all my senses doth hold and sway!"
+   },
+   "notes": [
+    "sehnen"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Oh! Qual der Liebe!",
+   "english": "Oh! Torment of love!",
+   "words": [
+    [
+     "Oh!",
+     "oh!"
+    ],
+    [
+     "Qual",
+     "torment, agony"
+    ],
+    [
+     "der Liebe",
+     "of love"
+    ]
+   ],
+   "older": {
+    "corder": "Oh! Love's delirium!",
+    "forman": "Oh! Pang of love!"
+   },
+   "notes": [
+    "qual"
+   ]
+  },
+  {
+   "passage": "The wound",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wie Alles schauert, bebt und zuckt in sündigem Verlangen!",
+   "english": "How everything shudders, quivers and twitches in sinful desire!",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "Alles",
+     "everything, all"
+    ],
+    [
+     "schauert",
+     "shudders"
+    ],
+    [
+     "bebt",
+     "quivers, trembles"
+    ],
+    [
+     "und zuckt",
+     "and twitches, jerks"
+    ],
+    [
+     "in sündigem",
+     "in sinful"
+    ],
+    [
+     "Verlangen",
+     "desire, craving"
+    ]
+   ],
+   "older": {
+    "corder": "How all things tremble, heave and quake With longings that are sinful!",
+    "forman": "How all upheaves and quails and quakes in surge of sinful longing!"
+   },
+   "notes": [
+    "verlangen"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Es starrt der Blick dumpf auf das Heilsgefäss:",
+   "english": "The gaze stares dully at the vessel of salvation:",
+   "words": [
+    [
+     "Es starrt",
+     "(there) stares"
+    ],
+    [
+     "der Blick",
+     "the gaze, the look"
+    ],
+    [
+     "dumpf",
+     "dully, numbly"
+    ],
+    [
+     "auf",
+     "at, upon"
+    ],
+    [
+     "das Heilsgefäss",
+     "the vessel of salvation"
+    ]
+   ],
+   "older": {
+    "corder": "My frozen glance stares on the sacred Cup:",
+    "forman": "The hollow look is fixed upon the cup:",
+    "glyn": "My gaze is fixed now on the Holy Cup:"
+   },
+   "notes": [
+    "blick",
+    "heilsgefaess"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das heil'ge Blut erglüht:",
+   "english": "The holy blood glows:",
+   "words": [
+    [
+     "Das heil'ge",
+     "the holy"
+    ],
+    [
+     "Blut",
+     "blood"
+    ],
+    [
+     "erglüht",
+     "begins to glow"
+    ]
+   ],
+   "older": {
+    "corder": "The Holy One's blood doth glow;",
+    "forman": "the holy blood within it glows;",
+    "glyn": "The Holy Blood doth glow:"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Erlösung'swonne, göttlich mild, durchzittert weithin alle Seelen:",
+   "english": "the bliss of redemption, divinely gentle, trembles far and wide through all souls:",
+   "words": [
+    [
+     "Erlösung'swonne",
+     "bliss of redemption"
+    ],
+    [
+     "göttlich mild",
+     "divinely gentle"
+    ],
+    [
+     "durchzittert",
+     "trembles through"
+    ],
+    [
+     "weithin",
+     "far and wide"
+    ],
+    [
+     "alle Seelen",
+     "all souls"
+    ]
+   ],
+   "older": {
+    "corder": "Redemption's rapture, sweet and mild, Is trembling far through ev'ry spirit;",
+    "forman": "redemption-bliss as soft as heaven abroad through every soul is shaken:",
+    "glyn": "redemption's joy, divinely mild, trembling afar fills every spirit:"
+   },
+   "notes": [
+    "wonne"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "nur hier im Herzen will die Qual nicht weichen.",
+   "english": "only here, in the heart, the torment will not give way.",
+   "words": [
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "im Herzen",
+     "in the heart"
+    ],
+    [
+     "will … nicht",
+     "will not"
+    ],
+    [
+     "die Qual",
+     "the torment"
+    ],
+    [
+     "weichen",
+     "give way, yield"
+    ]
+   ],
+   "older": {
+    "corder": "But in this heart will the pangs not lessen.",
+    "forman": "but here will wane not in my heart the wildness."
+   },
+   "notes": [
+    "qual"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Des Heiland's Klage da vernehm' ich, die Klage, ach die Klage um das entweih'te Heiligthum:",
+   "english": "Then I hear the Saviour's lament, the lament, ah, the lament for the desecrated holy thing:",
+   "words": [
+    [
+     "Des Heiland's",
+     "the Saviour's"
+    ],
+    [
+     "Klage",
+     "lament"
+    ],
+    [
+     "da",
+     "there, then"
+    ],
+    [
+     "vernehm' ich",
+     "I hear, I perceive"
+    ],
+    [
+     "die Klage",
+     "the lament"
+    ],
+    [
+     "ach",
+     "ah"
+    ],
+    [
+     "die Klage",
+     "the lament"
+    ],
+    [
+     "um",
+     "over, for"
+    ],
+    [
+     "das entweih'te",
+     "the desecrated"
+    ],
+    [
+     "Heiligthum",
+     "holy thing, sanctuary"
+    ]
+   ],
+   "older": {
+    "corder": "The Saviour's wailing I distinguished. The wailing, ah! the wailing For His polluted sanctuary:",
+    "forman": "Aloud I hear the Saver's sorrow, the groan to which it gathered about the shrine so sore betrayed:"
+   },
+   "notes": [
+    "heiland",
+    "klage",
+    "heiligthum",
+    "poem-entweihte"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "„Erlöse, rette mich aus schuldbefleckten Händen!“",
+   "english": "\"Redeem me, rescue me from guilt-stained hands!\"",
+   "words": [
+    [
+     "„Erlöse",
+     "redeem"
+    ],
+    [
+     "rette mich",
+     "rescue, save me"
+    ],
+    [
+     "aus",
+     "out of, from"
+    ],
+    [
+     "schuldbefleckten",
+     "stained with guilt"
+    ],
+    [
+     "Händen!“",
+     "hands"
+    ]
+   ],
+   "older": {
+    "corder": "\"Recover, save me from The hands that guilt has sullied!\"",
+    "forman": "\"redeem and loose me out from hands that sin has sullied!\"",
+    "glyn": "\"Deliver, rescue me from hands defiled and guilty.\""
+   },
+   "notes": [
+    "erloese"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "So rief die Gottesklage furchtbar laut mir in die Seele.",
+   "english": "So God's lament cried, terribly loud, into my soul.",
+   "words": [
+    [
+     "So",
+     "so, thus"
+    ],
+    [
+     "rief",
+     "cried, called"
+    ],
+    [
+     "die Gottesklage",
+     "God's lament"
+    ],
+    [
+     "furchtbar laut",
+     "terribly loud"
+    ],
+    [
+     "mir in die Seele",
+     "into my soul"
+    ]
+   ],
+   "older": {
+    "corder": "Thus rang the lamentation Through my soul with fearful loudness:",
+    "forman": "So rang the groan of godhood loud and dreadly in my soul."
+   },
+   "notes": [
+    "gottesklage"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Und ich_ der Thor, der Feige, zu wilden Knabenthaten floh ich hin!",
+   "english": "And I, the fool, the coward, I fled away to wild boyish deeds!",
+   "words": [
+    [
+     "Und ich",
+     "and I"
+    ],
+    [
+     "der Thor",
+     "the fool"
+    ],
+    [
+     "der Feige",
+     "the coward"
+    ],
+    [
+     "zu",
+     "to"
+    ],
+    [
+     "wilden",
+     "wild"
+    ],
+    [
+     "Knabenthaten",
+     "boyish deeds"
+    ],
+    [
+     "floh ich hin",
+     "I fled away"
+    ]
+   ],
+   "older": {
+    "corder": "And I, oh, Fool! oh, coward! To wild and childish exploits hither fled.",
+    "forman": "And I? The fool, the coward? To witless deeds of boyhood forth I fled!",
+    "glyn": "And I, the fool, the coward, to deeds of childish folly hither fled!"
+   },
+   "notes": [
+    "thor"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Erlöser! Heiland! Herr der Hulden!",
+   "english": "Redeemer! Saviour! Lord of graces!",
+   "words": [
+    [
+     "Erlöser!",
+     "redeemer!"
+    ],
+    [
+     "Heiland!",
+     "saviour!"
+    ],
+    [
+     "Herr",
+     "lord"
+    ],
+    [
+     "der Hulden",
+     "of graces, of favours"
+    ]
+   ],
+   "older": {
+    "corder": "Redeemer! Saviour! Gracious Lord!",
+    "forman": "Redeemer! Saver! Healing name!"
+   },
+   "notes": [
+    "heiland",
+    "huld",
+    "poem-hulden"
+   ]
+  },
+  {
+   "passage": "The Grail remembered",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wie büss' ich Sünder meine Schuld?",
+   "english": "How shall I, a sinner, atone for my guilt?",
+   "words": [
+    [
+     "Wie",
+     "how"
+    ],
+    [
+     "büss' ich",
+     "do I atone for"
+    ],
+    [
+     "Sünder",
+     "(a) sinner"
+    ],
+    [
+     "meine Schuld",
+     "my guilt"
+    ]
+   ],
+   "older": {
+    "corder": "What can retrieve my crime abhorred?",
+    "forman": "Amends how make I for the blame?"
+   },
+   "notes": [
+    "buessen",
+    "schuld",
+    "poem-solche"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Gelobter Held! Entflieh' dem Wahn!",
+   "english": "Promised hero! Flee from this delusion!",
+   "words": [
+    [
+     "Gelobter",
+     "promised, or praised"
+    ],
+    [
+     "Held",
+     "hero"
+    ],
+    [
+     "Entflieh'",
+     "flee, escape"
+    ],
+    [
+     "dem Wahn",
+     "(from) the delusion"
+    ]
+   ],
+   "older": {
+    "corder": "My noble knight! fling off this spell!",
+    "forman": "From-high-sent hero! Away thy dream!",
+    "glyn": "O honoured Knight! Delusion fly!"
+   },
+   "notes": [
+    "gelobt",
+    "wahn"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Blick' auf, sei hold der Huldin Nah'n!",
+   "english": "Look up, be gracious to the approach of the gracious one!",
+   "words": [
+    [
+     "Blick' auf",
+     "look up"
+    ],
+    [
+     "sei",
+     "be"
+    ],
+    [
+     "hold",
+     "gracious, well disposed"
+    ],
+    [
+     "der Huldin",
+     "of the gracious lady"
+    ],
+    [
+     "Nah'n",
+     "(to the) drawing near"
+    ]
+   ],
+   "older": {
+    "corder": "Look up! nor Love's delights repel!",
+    "forman": "Look up and let thy Healer welcome seem",
+    "glyn": "Look up, and see thy lady nigh!"
+   },
+   "notes": [
+    "huldin"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ja! Diese Stimme! So rief sie ihm;",
+   "english": "Yes! This voice! So she called to him;",
+   "words": [
+    [
+     "Ja!",
+     "yes!"
+    ],
+    [
+     "Diese Stimme!",
+     "this voice!"
+    ],
+    [
+     "So",
+     "so, like this"
+    ],
+    [
+     "rief sie",
+     "she called"
+    ],
+    [
+     "ihm",
+     "(to) him"
+    ]
+   ],
+   "older": {
+    "corder": "Aye! Thus it called him! This voice it was;",
+    "forman": "Yes! so it sounded when him she called;"
+   },
+   "notes": [
+    "ihm"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "und diesen Blick, deutlich erkenn' ich ihn, auch diesen, der ihm so friedlos lachte;",
+   "english": "and this look, clearly I recognise it, this one too, that laughed at him so without peace;",
+   "words": [
+    [
+     "und",
+     "and"
+    ],
+    [
+     "diesen Blick",
+     "this look, glance"
+    ],
+    [
+     "deutlich",
+     "clearly"
+    ],
+    [
+     "erkenn' ich",
+     "I recognise"
+    ],
+    [
+     "ihn",
+     "it (Blick is masculine)"
+    ],
+    [
+     "auch diesen",
+     "this one too"
+    ],
+    [
+     "der",
+     "that, which"
+    ],
+    [
+     "ihm",
+     "to him, at him"
+    ],
+    [
+     "so friedlos",
+     "so without peace, restlessly"
+    ],
+    [
+     "lachte",
+     "laughed"
+    ]
+   ],
+   "older": {
+    "corder": "And this the glance; surely I know it well, The eyeglance which smiled away his quiet.",
+    "forman": "and such the look, plainly to me the same, and this the smile that so goadingly held him."
+   },
+   "notes": [
+    "blick",
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "die Lippe ja... so zuckte sie ihm;",
+   "english": "the lip, yes, so it quivered for him;",
+   "words": [
+    [
+     "die Lippe",
+     "the lip"
+    ],
+    [
+     "ja",
+     "yes"
+    ],
+    [
+     "so",
+     "so, like this"
+    ],
+    [
+     "zuckte sie",
+     "it twitched, quivered"
+    ],
+    [
+     "ihm",
+     "for him"
+    ]
+   ],
+   "older": {
+    "corder": "These lips too, aye, they tempted him thus;",
+    "forman": "The lip ... ah! yes ... so dimpled it at him;"
+   },
+   "notes": [
+    "ihm"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "so neigte sich der Nacken, so hob sich kühn das Haupt;_",
+   "english": "so the neck bent down, so the head rose boldly;",
+   "words": [
+    [
+     "so",
+     "so, like this"
+    ],
+    [
+     "neigte sich",
+     "bent, bowed"
+    ],
+    [
+     "der Nacken",
+     "the neck"
+    ],
+    [
+     "so",
+     "so"
+    ],
+    [
+     "hob sich",
+     "rose, lifted itself"
+    ],
+    [
+     "kühn",
+     "boldly"
+    ],
+    [
+     "das Haupt",
+     "the head"
+    ]
+   ],
+   "older": {
+    "corder": "So bowed this neck above him, So high was raised this head;",
+    "forman": "so bent to him the bosom, so heaved itself the head;"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "so flatterten lachend die Locken,_ so schlang um den Hals_ sich der Arm;",
+   "english": "so the locks fluttered, laughing, so the arm wound round his neck;",
+   "words": [
+    [
+     "so",
+     "so, like this"
+    ],
+    [
+     "flatterten",
+     "fluttered"
+    ],
+    [
+     "lachend",
+     "laughing"
+    ],
+    [
+     "die Locken",
+     "the locks, curls"
+    ],
+    [
+     "so",
+     "so"
+    ],
+    [
+     "schlang … sich",
+     "wound itself"
+    ],
+    [
+     "um den Hals",
+     "round the neck"
+    ],
+    [
+     "der Arm",
+     "the arm"
+    ]
+   ],
+   "older": {
+    "corder": "So fluttered these locks as though laughing, So circled this arm round his neck",
+    "forman": "so floated the hair in flashes; so ringed was his neck with the arm"
+   },
+   "notes": [
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "so schmeichelte weich die Wange;",
+   "english": "so softly the cheek caressed;",
+   "words": [
+    [
+     "so",
+     "so, like this"
+    ],
+    [
+     "schmeichelte",
+     "caressed, coaxed, flattered"
+    ],
+    [
+     "weich",
+     "softly"
+    ],
+    [
+     "die Wange",
+     "the cheek"
+    ]
+   ],
+   "older": {
+    "corder": "So softened each feature in fondness,",
+    "forman": "so swept him the cheek with its softness!"
+   },
+   "notes": [
+    "schmeicheln"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "mit aller Schmerzen Qual im Bunde, das Heil der Seele entküsste ihm der Mund!_",
+   "english": "in league with the torment of all pains, the mouth kissed away from him the salvation of his soul!",
+   "words": [
+    [
+     "mit",
+     "with"
+    ],
+    [
+     "aller Schmerzen",
+     "of all pains"
+    ],
+    [
+     "Qual",
+     "torment"
+    ],
+    [
+     "im Bunde",
+     "in league"
+    ],
+    [
+     "das Heil",
+     "the salvation"
+    ],
+    [
+     "der Seele",
+     "of the soul"
+    ],
+    [
+     "entküsste ihm",
+     "kissed away from him"
+    ],
+    [
+     "der Mund",
+     "the mouth"
+    ]
+   ],
+   "older": {
+    "corder": "In league with Sorrow's dismal weight, This mouth took from him His soul's salvation straight!",
+    "forman": "In league with every pang of burning dole, from heavenly weal she kissed away his soul!"
+   },
+   "notes": [
+    "entkuesste",
+    "heil",
+    "poem-mund"
+   ]
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ha! dieser Kuss!...",
+   "english": "Ah! This kiss!",
+   "words": [
+    [
+     "Ha!",
+     "ha!, ah!"
+    ],
+    [
+     "dieser",
+     "this"
+    ],
+    [
+     "Kuss",
+     "kiss"
+    ]
+   ],
+   "older": {
+    "corder": "Ha! with this kiss!",
+    "forman": "Ha! with this kiss!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Kundry comes near",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Verderberin! Weiche von mir! Ewig, ewig von mir!",
+   "english": "Corrupter! Away from me! For ever, for ever away from me!",
+   "words": [
+    [
+     "Verderberin!",
+     "(woman) who corrupts, who brings to ruin"
+    ],
+    [
+     "Weiche",
+     "give way, begone"
+    ],
+    [
+     "von mir",
+     "from me"
+    ],
+    [
+     "Ewig",
+     "for ever, eternally"
+    ],
+    [
+     "ewig",
+     "for ever"
+    ],
+    [
+     "von mir",
+     "from me"
+    ]
+   ],
+   "older": {
+    "corder": "Pernicious one! Get thee from me! Leave me, leave me, for aye!",
+    "forman": "Undoer! From me begone! For ever, for ever, away!"
+   },
+   "notes": [
+    "verderberin"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Grausamer! Fühlst du im Herzen nur And'rer Schmerzen, so fühle jetzt auch die meinen!",
+   "english": "Cruel one! If in your heart you feel only the pains of others, then feel mine now too!",
+   "words": [
+    [
+     "Grausamer!",
+     "cruel one!"
+    ],
+    [
+     "Fühlst du",
+     "if you feel"
+    ],
+    [
+     "im Herzen",
+     "in the heart"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "And'rer",
+     "of others"
+    ],
+    [
+     "Schmerzen",
+     "pains"
+    ],
+    [
+     "so fühle",
+     "then feel"
+    ],
+    [
+     "jetzt",
+     "now"
+    ],
+    [
+     "auch",
+     "also"
+    ],
+    [
+     "die meinen",
+     "mine"
+    ]
+   ],
+   "older": {
+    "corder": "Cruel one! Ha! Felt e'er thy nature For one fellow creature, Then feel now my desolation!",
+    "forman": "Torturer! Ha! Feel'st thou alone, forgetting thy own, of others the smart, in thy god-filled heart mine too let me teach thee to feel!"
+   },
+   "notes": [
+    "mitleid-other"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Bist du Erlöser, was bannt dich, Böser, nicht mir auch zum Heil dich zu einen?",
+   "english": "If you are a redeemer, what holds you spellbound, wicked one, from uniting with me too for my salvation?",
+   "words": [
+    [
+     "Bist du",
+     "if you are"
+    ],
+    [
+     "Erlöser",
+     "(a) redeemer"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "bannt dich",
+     "holds you as by a spell"
+    ],
+    [
+     "Böser",
+     "wicked one, hard one"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "mir",
+     "with me"
+    ],
+    [
+     "auch",
+     "too"
+    ],
+    [
+     "zum Heil",
+     "for salvation"
+    ],
+    [
+     "dich zu einen",
+     "to unite yourself"
+    ]
+   ],
+   "older": {
+    "corder": "Wert thou the Saver, Thou wouldst not waver, But with me unite for salvation?",
+    "forman": "Art thou a Saver, what makes thee waver with me to be one for my weal?"
+   },
+   "notes": [
+    "erloeser",
+    "heil"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Seit Ewigkeiten harre ich deiner, des Heiland's_ ach! so spät! den einst ich kühn geschmäh't.",
+   "english": "For eternities I have waited for you, the saviour, ah! so late! whom once I boldly reviled.",
+   "words": [
+    [
+     "Seit Ewigkeiten",
+     "since eternities"
+    ],
+    [
+     "harre ich",
+     "I wait"
+    ],
+    [
+     "deiner",
+     "for you"
+    ],
+    [
+     "des Heiland's",
+     "for the saviour"
+    ],
+    [
+     "ach!",
+     "ah!"
+    ],
+    [
+     "so spät!",
+     "so late!"
+    ],
+    [
+     "den",
+     "whom"
+    ],
+    [
+     "einst",
+     "once"
+    ],
+    [
+     "ich",
+     "I"
+    ],
+    [
+     "kühn",
+     "boldly"
+    ],
+    [
+     "geschmäh't",
+     "(have) reviled, scorned"
+    ]
+   ],
+   "older": {
+    "corder": "Through endless ages for thee I've waited, The Saviour, ah, so late! At whom I scoffed in hate.",
+    "forman": "From ere all time for thee I wait, the Saver, ah! so late, on whose thorn-goaded head I scorn once dared to shed."
+   },
+   "notes": [
+    "harren",
+    "heiland",
+    "heiland-who",
+    "poem-schmaeht"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh! Kenntest du den Fluch, der mich durch Schlaf und Wachen, durch Tod und Leben, Pein und Lachen zu neuem Leiden neu gestählt, endlos durch das Dasein quält!_",
+   "english": "Oh! If you knew the curse that through sleep and waking, through death and life, pain and laughter, newly steeled for new suffering, torments me endlessly through existence!",
+   "words": [
+    [
+     "Oh!",
+     "oh!"
+    ],
+    [
+     "Kenntest du",
+     "if you knew"
+    ],
+    [
+     "den Fluch",
+     "the curse"
+    ],
+    [
+     "der",
+     "which"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "durch",
+     "through"
+    ],
+    [
+     "Schlaf",
+     "sleep"
+    ],
+    [
+     "und Wachen",
+     "and waking"
+    ],
+    [
+     "durch",
+     "through"
+    ],
+    [
+     "Tod",
+     "death"
+    ],
+    [
+     "und Leben",
+     "and life"
+    ],
+    [
+     "Pein",
+     "pain"
+    ],
+    [
+     "und Lachen",
+     "and laughter"
+    ],
+    [
+     "zu neuem Leiden",
+     "for new suffering"
+    ],
+    [
+     "neu gestählt",
+     "newly steeled, hardened"
+    ],
+    [
+     "endlos",
+     "endlessly"
+    ],
+    [
+     "durch das Dasein",
+     "through existence"
+    ],
+    [
+     "quält",
+     "torments"
+    ]
+   ],
+   "older": {
+    "corder": "Oh! Couldst thou know the curse, Which through me, waking, sleeping, Through death and lifetime, Joy or weeping, While ever steeled to bear fresh woes, Endless through my being flows!",
+    "forman": "Oh! Knew'st thou but the curse, with sleep and with waking after, with death and life, and pain and laughter which, still to suffer strong and new, the gulphs of being goads me through!"
+   },
+   "notes": [
+    "fluch",
+    "lachen",
+    "gestaehlt"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich sah_ Ihn_ Ihn_ und lachte...",
+   "english": "I saw Him, Him, and laughed …",
+   "words": [
+    [
+     "Ich",
+     "I"
+    ],
+    [
+     "sah",
+     "saw"
+    ],
+    [
+     "Ihn",
+     "Him"
+    ],
+    [
+     "Ihn",
+     "Him"
+    ],
+    [
+     "und",
+     "and"
+    ],
+    [
+     "lachte",
+     "laughed"
+    ]
+   ],
+   "older": {
+    "corder": "I saw Him, Him, And mocked Him!",
+    "forman": "I looked on Him, Him, with laughter"
+   },
+   "notes": [
+    "ihn-capital",
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "da traf mich sein Blick._",
+   "english": "then his look fell upon me.",
+   "words": [
+    [
+     "da",
+     "then"
+    ],
+    [
+     "traf mich",
+     "struck me, met me"
+    ],
+    [
+     "sein",
+     "his"
+    ],
+    [
+     "Blick",
+     "look, gaze"
+    ]
+   ],
+   "older": {
+    "corder": "I caught then His glance,",
+    "forman": "then smote me his gaze."
+   },
+   "notes": [
+    "blick"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nun such' ich ihn von Welt zu Welt, ihm wieder zu begegnen.",
+   "english": "Now I seek him from world to world, to meet him again.",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "such' ich",
+     "I seek"
+    ],
+    [
+     "ihn",
+     "him"
+    ],
+    [
+     "von Welt",
+     "from world"
+    ],
+    [
+     "zu Welt",
+     "to world"
+    ],
+    [
+     "ihm",
+     "him"
+    ],
+    [
+     "wieder",
+     "again"
+    ],
+    [
+     "zu begegnen",
+     "to meet"
+    ]
+   ],
+   "older": {
+    "corder": "I seek Him now from world to world, Once more to stand before Him;",
+    "forman": "Now seek I him from world to world, till once again I meet him:"
+   },
+   "notes": [
+    "welt"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "In höchster Noth wähn' ich sein Auge schon nah',_ den Blick schon auf mir ruh'n:_",
+   "english": "In utmost distress I fancy his eye already near, his look already resting on me:",
+   "words": [
+    [
+     "In höchster Noth",
+     "in highest distress"
+    ],
+    [
+     "wähn' ich",
+     "I fancy, I believe (wrongly)"
+    ],
+    [
+     "sein Auge",
+     "his eye"
+    ],
+    [
+     "schon",
+     "already"
+    ],
+    [
+     "nah'",
+     "near"
+    ],
+    [
+     "den Blick",
+     "the look"
+    ],
+    [
+     "schon",
+     "already"
+    ],
+    [
+     "auf mir",
+     "on me"
+    ],
+    [
+     "ruh'n",
+     "(to) rest"
+    ]
+   ],
+   "older": {
+    "corder": "In deepest woe Sometimes His eye doth seem near, His glance resting on me.",
+    "forman": "when worst my need already he seems to be near, his eyelight on me I feel:"
+   },
+   "notes": [
+    "noth",
+    "waehnen",
+    "print-auge"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "da_ kehrt mir das verfluchte Lachen wieder,_ ein Sünder sinkt mir in die Arme!",
+   "english": "then the accursed laughter comes back to me; a sinner sinks into my arms!",
+   "words": [
+    [
+     "da",
+     "then"
+    ],
+    [
+     "kehrt … wieder",
+     "comes back, returns"
+    ],
+    [
+     "mir",
+     "to me"
+    ],
+    [
+     "das verfluchte",
+     "the accursed"
+    ],
+    [
+     "Lachen",
+     "laughter"
+    ],
+    [
+     "ein Sünder",
+     "a sinner"
+    ],
+    [
+     "sinkt",
+     "sinks"
+    ],
+    [
+     "mir in die Arme",
+     "into my arms"
+    ]
+   ],
+   "older": {
+    "corder": "Returns then th' accursed laughter on me, A sinner sinks in my embraces!",
+    "forman": "then back upon me comes the cursed laughter, a sinner sinks upon my bosom!"
+   },
+   "notes": [
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Da lach' ich, lache, kann nicht weinen, nur schreien, wüthen, toben, rasen in stets erneueter Wahnsinn'sNacht, aus der ich büssend kaum erwacht.",
+   "english": "Then I laugh, laugh, cannot weep, only scream, storm, rage, rave in an ever renewed night of madness, from which I, doing penance, have scarcely awakened.",
+   "words": [
+    [
+     "Da",
+     "then"
+    ],
+    [
+     "lach' ich",
+     "I laugh"
+    ],
+    [
+     "lache",
+     "laugh"
+    ],
+    [
+     "kann nicht",
+     "cannot"
+    ],
+    [
+     "weinen",
+     "weep"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "schreien",
+     "scream"
+    ],
+    [
+     "wüthen",
+     "rage, storm"
+    ],
+    [
+     "toben",
+     "rage, be frantic"
+    ],
+    [
+     "rasen",
+     "rave"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "stets",
+     "ever, constantly"
+    ],
+    [
+     "erneueter",
+     "renewed"
+    ],
+    [
+     "Wahnsinn'sNacht",
+     "night of madness"
+    ],
+    [
+     "aus der",
+     "out of which"
+    ],
+    [
+     "ich",
+     "I"
+    ],
+    [
+     "büssend",
+     "doing penance, atoning"
+    ],
+    [
+     "kaum",
+     "scarcely"
+    ],
+    [
+     "erwacht",
+     "awakened"
+    ]
+   ],
+   "older": {
+    "corder": "Then laughter, laughter, Weep I cannot; But only shriek And rage and wallow In night and madness never slaked, From which, repentant, scarce I'd waked.",
+    "forman": "Then laugh I, laugh I, weep I cannot: I can but shriek, and rave and riot in still fresh-falling madness-night whence scarce I had woke by penance-might."
+   },
+   "notes": [
+    "lachen",
+    "weinen",
+    "buessen",
+    "erwacht"
+   ]
+  },
+  {
+   "passage": "Kundry's plea",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Den ich ersehnt in Todesschmachten, den ich erkannt, den blöd' Verlachten: lass' mich an seinem Busen weinen, nur eine Stunde mich dir vereinen, und ob mich Gott und Welt verstösst, in dir entsündigt sein und erlös't!",
+   "english": "Him for whom I longed in deathly yearning, him whom I recognised, the one I dully laughed to scorn: let me weep on his breast, for one hour only unite myself with you, and though God and world cast me out, in you be cleansed of sin and redeemed!",
+   "words": [
+    [
+     "Den",
+     "him whom"
+    ],
+    [
+     "ich ersehnt",
+     "I (have) longed for"
+    ],
+    [
+     "in Todesschmachten",
+     "in deathly yearning"
+    ],
+    [
+     "den",
+     "him whom"
+    ],
+    [
+     "ich erkannt",
+     "I (have) recognised"
+    ],
+    [
+     "den",
+     "him"
+    ],
+    [
+     "blöd'",
+     "dully, stupidly"
+    ],
+    [
+     "Verlachten",
+     "(the one) laughed to scorn"
+    ],
+    [
+     "lass' mich",
+     "let me"
+    ],
+    [
+     "an seinem Busen",
+     "on his breast"
+    ],
+    [
+     "weinen",
+     "weep"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "eine Stunde",
+     "one hour"
+    ],
+    [
+     "mich dir vereinen",
+     "unite myself with you"
+    ],
+    [
+     "und ob",
+     "and even if"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "Gott",
+     "God"
+    ],
+    [
+     "und Welt",
+     "and world"
+    ],
+    [
+     "verstösst",
+     "casts out"
+    ],
+    [
+     "in dir",
+     "in you"
+    ],
+    [
+     "entsündigt",
+     "cleansed of sin"
+    ],
+    [
+     "sein",
+     "be"
+    ],
+    [
+     "und erlös't",
+     "and redeemed"
+    ]
+   ],
+   "older": {
+    "corder": "Thou for whom shamed to death I've bided, Thou whom I knew and, fool, derided, Let me upon thy breast lie sobbing, But for one hour together throbbing; Though forced from God and man to flee, Be yet redeemed and pardoned by thee!",
+    "forman": "Whom, faint for death, I yearned to light on, whom straight I knew by saving power, whom fell such blind and mocking slight on, tears on his bosom let me shower, with thee be one for a single hour, and, ev'n by God and world off-cast, in thee from sin be saved at last!"
+   },
+   "notes": [
+    "schmachten",
+    "bloede",
+    "seinem-dir",
+    "entsuendigt",
+    "erloesen",
+    "poem-mich"
+   ]
+  },
+  {
+   "passage": "Parsifal's answer",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Auf Ewigkeit wär'st du verdammt mit",
+   "english": "For eternity you would be damned with … (the sentence goes on in the next stretch, p. 189)",
+   "words": [
+    [
+     "Auf Ewigkeit",
+     "for eternity"
+    ],
+    [
+     "wär'st du",
+     "you would be"
+    ],
+    [
+     "verdammt",
+     "damned"
+    ],
+    [
+     "mit",
+     "with: goes on in the next stretch"
+    ]
+   ],
+   "older": {
+    "corder": "Eternally Should I be damned with thee,",
+    "forman": "For evermore would'st thou with me be lost,",
+    "glyn": "For evermore wert thou condemned with"
+   },
+   "notes": [
+    "cut-off",
+    "poem-auf"
+   ]
+  }
+ ],
+ "notes": {
+  "wunde": {
+   "flag": "loaded word",
+   "text": "The wound is Amfortas's, which Parsifal watched in Act I without understanding it. He now feels it in himself, in the heart, and says in the next breath that it is not the wound but the longing."
+  },
+  "fliesse": {
+   "flag": "hard to parse",
+   "text": "Fliesse is a wish or a dismissal, \"let it flow\": the blood does not matter, the fire in the heart does. ihr goes back to die Wunde, the wound."
+  },
+  "brand": {
+   "flag": "loaded word",
+   "text": "Brand is a fire that burns something down. In older medical language it is also gangrene, the dying of flesh round a wound. All three older versions have fire."
+  },
+  "sehnen": {
+   "flag": "loaded word",
+   "text": "Sehnen is longing, a key word for Wagner. Amfortas used it in Act I both for the Redeemer's holy longing and for his own sinful one. Parsifal now feels the second kind."
+  },
+  "qual": {
+   "flag": "loaded word",
+   "text": "Qual is torment, agony. It is Amfortas's word in Act I. Here it is the torment of love, a few lines later what will not give way in the heart, and later still it is in league with the kiss."
+  },
+  "verlangen": {
+   "flag": "loaded word",
+   "text": "Verlangen is desire, wanting. In Act I Amfortas used it for the blood of sinful longing in his own wound."
+  },
+  "blick": {
+   "flag": "loaded word",
+   "text": "Blick is a look, a glance, a gaze. It runs through the scene: Parsifal's gaze on the Grail, the seductive look he recognises in Kundry, and the look of the Saviour that struck her."
+  },
+  "heilsgefaess": {
+   "flag": "no English word",
+   "text": "Heilsgefäss joins Heil, healing and salvation, and Gefäss, vessel. It is the Grail, which he saw uncovered in Act I."
+  },
+  "wonne": {
+   "flag": "old word",
+   "text": "Wonne is bliss, deep delight. The print writes Erlösung'swonne with an apostrophe inside the compound, as Wagner does elsewhere."
+  },
+  "heiland": {
+   "flag": "loaded word",
+   "text": "Heiland is the Saviour, literally the one who heals. The healing matters in this story."
+  },
+  "klage": {
+   "flag": "loaded word",
+   "text": "Klage is a lament spoken or cried aloud. Before this passage it was Amfortas's lament that cried out in Parsifal; now he hears the Saviour's behind it."
+  },
+  "heiligthum": {
+   "flag": "loaded word",
+   "text": "Heiligthum is a holy thing or a holy place. Here it is the Grail, held by hands stained with guilt."
+  },
+  "erloese": {
+   "flag": "loaded word",
+   "text": "The one who redeems asks to be redeemed: the Saviour, in the Grail, begs Parsifal for rescue. The last words of the whole work, Erlösung dem Erlöser, \"redemption to the Redeemer\", take this up."
+  },
+  "gottesklage": {
+   "flag": "no English word",
+   "text": "Gottesklage can be God's lament or a lament over God. The words just before, spoken by the Saviour, make the first the natural sense."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world: the word of the prophecy, der reine Thor, \"the pure fool\". Here he uses it as a reproach to himself."
+  },
+  "huld": {
+   "flag": "loaded word",
+   "text": "Huld is an old, courtly word for the favour or grace that a lord shows to someone who serves him. Here it stands in the plural: Lord of graces. Kundry answers by calling herself Huldin."
+  },
+  "buessen": {
+   "flag": "loaded word",
+   "text": "büssen is to do penance, to atone. Parsifal asks how he can do it; Kundry says later that she has done it in vain."
+  },
+  "schuld": {
+   "flag": "loaded word",
+   "text": "Schuld is both guilt and debt. His guilt is that he saw Amfortas suffer, did not understand and went away."
+  },
+  "gelobt": {
+   "flag": "two meanings",
+   "text": "gelobt is \"praised\", from loben, or \"promised\", \"vowed\", from geloben. We take \"promised\": Kundry has been waiting for him. \"Praised\" is possible too. Corder and Glyn take it as praise (\"noble\", \"honoured\"); Forman has \"From-high-sent\"."
+  },
+  "wahn": {
+   "flag": "loaded word",
+   "text": "Wahn is delusion, one of Wagner's great words. Kundry calls Parsifal's vision a delusion; wähnen, the verb, is what she uses of herself later. Glyn has \"delusion\"; Corder writes \"spell\" and Forman \"dream\"."
+  },
+  "huldin": {
+   "flag": "wordplay",
+   "text": "hold and Huldin belong to Huld, grace or favour. Parsifal has just called on the Herr der Hulden, and Kundry turns the word to herself: Huldin is an old, courtly word for a gracious or lovely lady."
+  },
+  "ihm": {
+   "flag": "easy to miss",
+   "text": "ihm, \"to him\", is Amfortas. Parsifal does not name him: he sees in Kundry's gestures how she once seduced the king."
+  },
+  "lachen": {
+   "flag": "loaded word",
+   "text": "Laughter is Kundry's curse. She laughed at the suffering Saviour, and since then she laughs where she wants to weep."
+  },
+  "schmeicheln": {
+   "flag": "loaded word",
+   "text": "schmeicheln today is mostly \"to flatter\". The older sense is to stroke and coax with tenderness. Both fit."
+  },
+  "entkuesste": {
+   "flag": "no English word",
+   "text": "entküssen is Wagner's own word: to take away by kissing. das Heil der Seele, \"the salvation of the soul\", is what is taken."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "Heil is wholeness, health and salvation. The kiss took it from Amfortas; Kundry then asks for it, for herself."
+  },
+  "verderberin": {
+   "flag": "no English word",
+   "text": "Verderberin is a woman who brings to ruin, body and soul. verderben is to spoil, corrupt, destroy."
+  },
+  "mitleid-other": {
+   "flag": "loaded word",
+   "text": "She turns his Mitleid, the \"suffering with\" Amfortas, into a claim of her own: if you feel the pains of others, feel mine."
+  },
+  "erloeser": {
+   "flag": "a choice",
+   "text": "Erlöser has no article: \"if you are redeemer\". bannen is to hold by a spell or to banish. The word order is knotted: what spell keeps you from uniting with me, for my salvation too?"
+  },
+  "harren": {
+   "flag": "old word",
+   "text": "harren is an old, solemn word for waiting, and takes the \"of\" form: deiner, des Heiland's."
+  },
+  "heiland-who": {
+   "flag": "easy to miss",
+   "text": "Kundry mixes the two: she has waited for Parsifal as if he were the Saviour whom she once mocked. That is why she says \"whom once I reviled\". We write a small s for \"saviour\" because the German does not decide."
+  },
+  "fluch": {
+   "flag": "loaded word",
+   "text": "The curse: Kundry laughed at the suffering Christ, and must live again and again, laughing where she wants to weep. In Act II Klingsor calls her Herodias, one of her earlier lives."
+  },
+  "gestaehlt": {
+   "flag": "hard to parse",
+   "text": "gestählt, \"steeled\", most naturally goes with mich: she is hardened again for each new suffering. It can also be read of the curse."
+  },
+  "ihn-capital": {
+   "flag": "print",
+   "text": "The score prints Ihn, \"Him\", with a capital, both times. The person is not named: it is Christ on the way to the cross or on it."
+  },
+  "welt": {
+   "flag": "two meanings",
+   "text": "von Welt zu Welt can be through many lands or, more literally, from world to world, through many lives."
+  },
+  "noth": {
+   "flag": "loaded word",
+   "text": "Noth (now Not) is need, distress, danger."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen is to believe something that is not so. It answers the Wahn, delusion, that she told Parsifal to flee."
+  },
+  "weinen": {
+   "flag": "loaded word",
+   "text": "Kundry can laugh but not weep. In the Good Friday scene in Act III she weeps at last."
+  },
+  "erwacht": {
+   "flag": "a choice",
+   "text": "A verb is left out: aus der ich … kaum erwacht (bin), \"from which I have scarcely awakened\". It could also be a present, erwach't, \"from which I scarcely wake\"."
+  },
+  "schmachten": {
+   "flag": "no English word",
+   "text": "schmachten is to waste away with thirst or longing. Todesschmachten is a longing like dying, or a longing for death."
+  },
+  "bloede": {
+   "flag": "easy to get wrong",
+   "text": "blöde today is \"stupid\" or \"silly\". The older sense is weak, dull, slow of sight or mind: she laughed at him because she did not see who he was."
+  },
+  "seinem-dir": {
+   "flag": "easy to miss",
+   "text": "She passes from \"his\" to \"you\" within one sentence: the Saviour she mocked and Parsifal in front of her become one."
+  },
+  "entsuendigt": {
+   "flag": "loaded word",
+   "text": "entsündigt is \"un-sinned\", cleansed of sin. The word comes back in the Good Friday scene for nature itself, die entsündigte Natur."
+  },
+  "erloesen": {
+   "flag": "loaded word",
+   "text": "erlösen is to set free and to redeem. She asks to be redeemed through the embrace; Parsifal answers that it would damn them both."
+  },
+  "cut-off": {
+   "flag": "goes on",
+   "text": "The page ends in the middle of the sentence. The translation has to be made together with the first words of the next stretch, act2-p189."
+  },
+  "poem-seh": {
+   "flag": "sung text differs",
+   "text": "The printed poem has sah' ich bluten, \"I saw it bleed\", which looks back to Act I, and nun blutet sie mir selbst. The score prints seh', \"I see\", and in mir. Glyn's score of 1904 prints seh' too. Our line follows the score."
+  },
+  "poem-nicht": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Nicht ist es die Wunde; same sense."
+  },
+  "poem-entweihte": {
+   "flag": "sung text differs",
+   "text": "The printed poem has das verrath'ne Heiligthum, \"the betrayed holy thing\"; the score has entweih'te, \"desecrated\". Forman translated the poem: \"so sore betrayed\"."
+  },
+  "poem-hulden": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Herr der Huld, \"Lord of grace\", in the singular, to rhyme with Schuld."
+  },
+  "poem-solche": {
+   "flag": "sung text differs",
+   "text": "The printed poem has solche Schuld, \"such guilt\"; the score has meine Schuld, \"my guilt\"."
+  },
+  "poem-mund": {
+   "flag": "sung text differs",
+   "text": "The printed poem has ihm ihr Mund, \"her mouth\"; the score has der Mund, \"the mouth\"."
+  },
+  "poem-schmaeht": {
+   "flag": "sung text differs",
+   "text": "The printed poem has verschmäht, \"spurned, rejected\". The score has geschmäh't, \"reviled, abused in words\", which is stronger."
+  },
+  "poem-mich": {
+   "flag": "sung text differs",
+   "text": "The printed poem has nur eine Stunde dir vereinen, without mich. It also has stets erneu'ten Wahnsinn's Nacht in the sentence before (score: erneueter)."
+  },
+  "poem-auf": {
+   "flag": "sung text differs",
+   "text": "The printed poem has In Ewigkeit; the score has Auf Ewigkeit. Same sense."
+  },
+  "print-auge": {
+   "flag": "print",
+   "text": "The score prints Aug- at the foot of one page and ge on the next. We read Auge."
+  }
+ },
+ "stage": [
+  {
+   "bar": 29,
+   "beat": 2,
+   "german": "(Während KUNDRY in Schrecken und Verwunderung auf PARSIFAL hinstarrt, geräth dieser in völlige Entrücktheit.)",
+   "english": "(While Kundry stares at Parsifal in terror and amazement, he falls into a complete trance.)"
+  },
+  {
+   "bar": 35,
+   "beat": 0,
+   "german": "(Schauerlich leise.)",
+   "english": "(With eerie quietness.)"
+  },
+  {
+   "bar": 65,
+   "beat": 0,
+   "german": "(Er stürzt verzweiflungsvoll auf die Kniee.)",
+   "english": "(He throws himself on his knees in despair.)"
+  },
+  {
+   "bar": 75,
+   "beat": 1,
+   "german": "(KUNDRY, deren Erstaunen in leidenschaftliche Bewunderung übergangen, sucht schüchtern sich PARSIFAL zu nähern.)",
+   "english": "(Kundry, whose astonishment has passed into passionate admiration, shyly tries to come near Parsifal.)"
+  },
+  {
+   "bar": 84,
+   "beat": 0,
+   "german": "(immer in gebeugter Stellung, starr zu KUNDRY aufblickend, während diese sich zu ihm neigt und die liebkosenden Bewegungen ausführt, die er mit dem Folgenden bezeichnet).",
+   "english": "(still bent down, looking up fixedly at Kundry, while she leans over him and makes the caressing movements that he describes in what follows)."
+  },
+  {
+   "bar": 105,
+   "beat": 0,
+   "german": "(PARSIFAL hatte sich allmählich erhoben und stösst KUNDRY von sich.)",
+   "english": "(Parsifal had gradually risen and pushes Kundry away from him.)"
+  },
+  {
+   "bar": 110,
+   "beat": 0,
+   "german": "(in höchster Leidenschaft).",
+   "english": "(in the utmost passion)."
+  }
+ ]
+}

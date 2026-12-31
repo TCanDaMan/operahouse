@@ -1,0 +1,3221 @@
+{
+ "status": "draft, not yet reviewed by a Wagner or German scholar; do not publish as final",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 40-55 (archive.org/details/parsifaleinbhn00wage), read from the page image"
+ },
+ "older_checked": false,
+ "poem_checked": false,
+ "own_check": {
+  "by": "the first reader, so not an independent error rate",
+  "note": "All 330 bars were compared with the scan a second time after typing and wrong notes and ties were corrected. Lines of music counted on every page: 64 printed, 64 typed. Dashes printed after words are left out."
+ },
+ "statements": [
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kna1",
+    "kna2",
+    "kna3",
+    "kna4"
+   ],
+   "singers": "Squires (tenors), unseen, behind the scene",
+   "german": "Weh'!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh'",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kna5",
+    "kna6",
+    "kna7",
+    "kna8"
+   ],
+   "singers": "Squires (tenors), unseen, behind the scene",
+   "german": "Weh!",
+   "english": "Woe!",
+   "words": [
+    [
+     "Weh",
+     "woe"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "ritT",
+    "ritB"
+   ],
+   "singers": "Knights (tenors and basses), unseen, behind the scene",
+   "german": "Hoho!",
+   "english": "Hoho!",
+   "words": [
+    [
+     "Hoho",
+     "a shout"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kna1",
+    "kna2",
+    "kna3",
+    "kna4",
+    "kna5",
+    "kna6",
+    "kna7",
+    "kna8"
+   ],
+   "singers": "Squires (tenors), unseen, behind the scene",
+   "german": "Auf!",
+   "english": "Up!",
+   "words": [
+    [
+     "Auf",
+     "up, rouse yourselves"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "ritT",
+    "ritB"
+   ],
+   "singers": "Knights (tenors and basses), unseen, behind the scene",
+   "german": "Wer ist der Frevler?",
+   "english": "Who is the offender?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "der Frevler",
+     "the offender, one who commits an outrage"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frevler"
+   ]
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Was giebt's?",
+   "english": "What is it?",
+   "words": [
+    [
+     "Was giebt's",
+     "what is there, what is the matter"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "Fourth Squire (tenor)",
+   "german": "Dort!",
+   "english": "There!",
+   "words": [
+    [
+     "Dort",
+     "there"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "Third Squire (tenor)",
+   "german": "Hier!",
+   "english": "Here!",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kn2"
+   ],
+   "singers": "Second Squire",
+   "german": "Ein Schwan!",
+   "english": "A swan!",
+   "words": [
+    [
+     "Ein Schwan",
+     "a swan"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kn4"
+   ],
+   "singers": "Fourth Squire (tenor)",
+   "german": "Ein wilder Schwan!",
+   "english": "A wild swan!",
+   "words": [
+    [
+     "Ein wilder Schwan",
+     "a wild swan"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "kn3"
+   ],
+   "singers": "Third Squire (tenor)",
+   "german": "Er ist verwundet!",
+   "english": "He is wounded!",
+   "words": [
+    [
+     "Er ist",
+     "he is (the swan, masculine in German)"
+    ],
+    [
+     "verwundet",
+     "wounded"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "alT1",
+    "alT2",
+    "alB"
+   ],
+   "singers": "All the knights and squires (tenors 1 and 2, basses)",
+   "german": "Ha, wehe! Wehe!",
+   "english": "Ha, woe! Woe!",
+   "words": [
+    [
+     "Ha",
+     "ha, a cry of horror"
+    ],
+    [
+     "wehe! Wehe",
+     "woe, alas"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wer schoss den Schwan?",
+   "english": "Who shot the swan?",
+   "words": [
+    [
+     "Wer schoss",
+     "who shot"
+    ],
+    [
+     "den Schwan",
+     "the swan"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "rit1"
+   ],
+   "singers": "First Knight (tenor)",
+   "german": "Der König grüste ihn als gutes Zeichen, als über'm See kreis'te der Schwan, da flog ein Pfeil...",
+   "english": "The King greeted him as a good sign, when the swan was circling over the lake, then an arrow flew...",
+   "words": [
+    [
+     "Der König",
+     "the King (Amfortas)"
+    ],
+    [
+     "grüste ihn",
+     "greeted him"
+    ],
+    [
+     "als gutes Zeichen",
+     "as a good sign"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "über'm See",
+     "over the lake"
+    ],
+    [
+     "kreis'te der Schwan",
+     "the swan circled"
+    ],
+    [
+     "da flog",
+     "then flew"
+    ],
+    [
+     "ein Pfeil",
+     "an arrow"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gruesten"
+   ]
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "alB"
+   ],
+   "singers": "Squires and knights (basses)",
+   "german": "Der war's!",
+   "english": "It was him!",
+   "words": [
+    [
+     "Der",
+     "that one"
+    ],
+    [
+     "war's",
+     "it was"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "alT2"
+   ],
+   "singers": "Squires and knights (tenors 2)",
+   "german": "Der schoss!",
+   "english": "He shot!",
+   "words": [
+    [
+     "Der",
+     "that one"
+    ],
+    [
+     "schoss",
+     "shot"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "alT1"
+   ],
+   "singers": "Squires and knights (tenors 1)",
+   "german": "Diess der Bogen!",
+   "english": "This is the bow!",
+   "words": [
+    [
+     "Diess",
+     "this"
+    ],
+    [
+     "der Bogen",
+     "the bow"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "The wounded swan",
+   "lines": [
+    "rit2"
+   ],
+   "singers": "Second Knight (bass)",
+   "german": "Hier der Pfeil, den seinen gleich.",
+   "english": "Here is the arrow, like his.",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "der Pfeil",
+     "the arrow"
+    ],
+    [
+     "den seinen",
+     "to his own (arrows, several)"
+    ],
+    [
+     "gleich",
+     "alike, equal"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "den-seinen"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Bist du's, der diesen Schwan erlegte?",
+   "english": "Is it you who killed this swan?",
+   "words": [
+    [
+     "Bist du's",
+     "is it you"
+    ],
+    [
+     "der",
+     "who"
+    ],
+    [
+     "diesen Schwan",
+     "this swan"
+    ],
+    [
+     "erlegte",
+     "killed, brought down (a hunter's word)"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "erlegen"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Gewiss! Im Fluge treff' ich, was fliegt!",
+   "english": "Certainly! In flight I hit whatever flies!",
+   "words": [
+    [
+     "Gewiss",
+     "certainly"
+    ],
+    [
+     "Im Fluge",
+     "in flight, on the wing"
+    ],
+    [
+     "treff' ich",
+     "I hit"
+    ],
+    [
+     "was fliegt",
+     "what flies"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "im-fluge"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du thatest das?",
+   "english": "You did that?",
+   "words": [
+    [
+     "Du thatest",
+     "you did"
+    ],
+    [
+     "das",
+     "that"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Und bangt' es dich nicht vor der That?",
+   "english": "And did you not feel dread at the deed?",
+   "words": [
+    [
+     "Und",
+     "and"
+    ],
+    [
+     "bangt' es dich nicht",
+     "did it not make you afraid"
+    ],
+    [
+     "vor der That",
+     "before, at the deed"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bangen"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "ritT",
+    "ritB",
+    "knSA",
+    "knT"
+   ],
+   "singers": "Squires (sopranos and altos, tenors) and knights (tenors and basses)",
+   "german": "Strafe den Frevler!",
+   "english": "Punish the offender!",
+   "words": [
+    [
+     "Strafe",
+     "punish"
+    ],
+    [
+     "den Frevler",
+     "the offender"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frevler"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Unerhörtes Werk!",
+   "english": "Unheard-of work!",
+   "words": [
+    [
+     "Unerhörtes",
+     "unheard-of, outrageous"
+    ],
+    [
+     "Werk",
+     "work, deed"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "werk"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du konntest morden, hier, im heil'gen Walde, dess' stiller Friede dich umfing?",
+   "english": "You could murder, here, in the holy forest, whose quiet peace enfolded you?",
+   "words": [
+    [
+     "Du konntest",
+     "you could, you were able to"
+    ],
+    [
+     "morden",
+     "murder"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "im heil'gen Walde",
+     "in the holy forest"
+    ],
+    [
+     "dess'",
+     "whose"
+    ],
+    [
+     "stiller Friede",
+     "quiet, still peace"
+    ],
+    [
+     "dich umfing",
+     "embraced, enfolded you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "morden",
+    "heilger-wald"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Des Haines Thiere nahten dir nicht zahm?",
+   "english": "Did not the animals of the grove come near you, tame?",
+   "words": [
+    [
+     "Des Haines",
+     "of the grove"
+    ],
+    [
+     "Thiere",
+     "animals"
+    ],
+    [
+     "nahten dir",
+     "came near you"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "zahm",
+     "tame"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "hain",
+    "thier"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "grüsten dich freundlich und fromm?",
+   "english": "greeted you, friendly and gentle?",
+   "words": [
+    [
+     "grüsten dich",
+     "greeted you (\"did they not\" carries on)"
+    ],
+    [
+     "freundlich",
+     "friendly, kindly"
+    ],
+    [
+     "und fromm",
+     "and gentle, without harm"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "fromm",
+    "gruesten"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Aus den Zweigen was sangen die Vög'lein dir?",
+   "english": "From the branches, what did the little birds sing to you?",
+   "words": [
+    [
+     "Aus den Zweigen",
+     "out of the branches"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "sangen",
+     "sang"
+    ],
+    [
+     "die Vög'lein",
+     "the little birds"
+    ],
+    [
+     "dir",
+     "to you"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Was that dir der treue Schwan?",
+   "english": "What did the faithful swan do to you?",
+   "words": [
+    [
+     "Was that dir",
+     "what did ... do to you"
+    ],
+    [
+     "der treue Schwan",
+     "the faithful swan"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "treuer-schwan"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Sein Weibchen zu suchen, flog der auf, mit ihm zu kreisen über dem See, den so er herrlich weihte zum Bad.",
+   "english": "To seek his mate he flew up, to circle with her over the lake, which he so gloriously hallowed for the bath.",
+   "words": [
+    [
+     "Sein Weibchen",
+     "his little wife, his mate"
+    ],
+    [
+     "zu suchen",
+     "to seek"
+    ],
+    [
+     "flog der auf",
+     "he flew up"
+    ],
+    [
+     "mit ihm",
+     "with her (Weibchen is neuter, so \"it\")"
+    ],
+    [
+     "zu kreisen",
+     "to circle"
+    ],
+    [
+     "über dem See",
+     "over the lake"
+    ],
+    [
+     "den",
+     "which"
+    ],
+    [
+     "so er herrlich",
+     "he so gloriously"
+    ],
+    [
+     "weihte",
+     "consecrated, hallowed"
+    ],
+    [
+     "zum Bad",
+     "for the bath"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bad",
+    "weihte"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dem stauntest du nicht?..",
+   "english": "At that you did not marvel?..",
+   "words": [
+    [
+     "Dem",
+     "at that"
+    ],
+    [
+     "stauntest du",
+     "you marvelled"
+    ],
+    [
+     "nicht",
+     "not"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "dem-stauntest"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dich lockt' es nur zu wild kindischem Bogengeschoss?",
+   "english": "It only tempted you to a wild, childish shot with your bow?",
+   "words": [
+    [
+     "Dich lockt' es",
+     "it lured, tempted you"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "zu",
+     "to"
+    ],
+    [
+     "wild kindischem",
+     "wildly childish"
+    ],
+    [
+     "Bogengeschoss",
+     "shot from a bow"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bogengeschoss"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Er war uns hold: was ist er nun dir?",
+   "english": "He was dear to us: what is he now to you?",
+   "words": [
+    [
+     "Er war",
+     "he was"
+    ],
+    [
+     "uns hold",
+     "dear, gracious to us"
+    ],
+    [
+     "was ist er",
+     "what is he"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "dir",
+     "to you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Hier, schau' her! hier traf'st du ihn;",
+   "english": "Here, look here! here you hit him;",
+   "words": [
+    [
+     "Hier",
+     "here"
+    ],
+    [
+     "schau' her",
+     "look here"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "traf'st du ihn",
+     "you hit him"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "da starrt noch das Blut, matt hängen die Flügel;",
+   "english": "there the blood still stands stiff, limply hang the wings;",
+   "words": [
+    [
+     "da",
+     "there"
+    ],
+    [
+     "starrt",
+     "is stiff, congealed"
+    ],
+    [
+     "noch",
+     "still"
+    ],
+    [
+     "das Blut",
+     "the blood"
+    ],
+    [
+     "matt",
+     "limp, faint"
+    ],
+    [
+     "hängen",
+     "hang"
+    ],
+    [
+     "die Flügel",
+     "the wings"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "starrt"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "das Schneegefieder dunkel befleckt, gebrochen das Aug', siehst du den Blick?",
+   "english": "the snowy plumage darkly stained, the eye broken, do you see the look?",
+   "words": [
+    [
+     "das Schneegefieder",
+     "the snow-white plumage"
+    ],
+    [
+     "dunkel befleckt",
+     "darkly stained"
+    ],
+    [
+     "gebrochen",
+     "broken, gone dim"
+    ],
+    [
+     "das Aug'",
+     "the eye"
+    ],
+    [
+     "siehst du",
+     "do you see"
+    ],
+    [
+     "den Blick",
+     "the look, the gaze"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gebrochen",
+    "blick"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wirst deiner Sündenthat du inne?",
+   "english": "Do you become aware of your sinful deed?",
+   "words": [
+    [
+     "Wirst ... du inne",
+     "do you become aware, grow conscious of"
+    ],
+    [
+     "deiner Sündenthat",
+     "your deed of sin"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "inne"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Sag' Knab', erkennst du deine grosse Schuld?",
+   "english": "Say, boy, do you recognise your great guilt?",
+   "words": [
+    [
+     "Sag' Knab'",
+     "say, boy"
+    ],
+    [
+     "erkennst du",
+     "do you recognise"
+    ],
+    [
+     "deine grosse Schuld",
+     "your great guilt"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schuld"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wie konntest du sie begeh'n?",
+   "english": "How could you commit it?",
+   "words": [
+    [
+     "Wie konntest du",
+     "how could you"
+    ],
+    [
+     "sie",
+     "it (the guilt, feminine)"
+    ],
+    [
+     "begeh'n",
+     "commit"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schuld"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich wusste sie nicht.",
+   "english": "I did not know of it.",
+   "words": [
+    [
+     "Ich wusste",
+     "I knew"
+    ],
+    [
+     "sie",
+     "it, the guilt"
+    ],
+    [
+     "nicht",
+     "not"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wusste"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wo bist du her!",
+   "english": "Where are you from!",
+   "words": [
+    [
+     "Wo ... her",
+     "where from"
+    ],
+    [
+     "bist du",
+     "are you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "print-her"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das weiss ich nicht.",
+   "english": "That I do not know.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "weiss ich nicht",
+     "I do not know"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weiss-nicht"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wer ist dein Vater?",
+   "english": "Who is your father?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "dein Vater",
+     "your father"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das weiss ich nicht.",
+   "english": "That I do not know.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "weiss ich nicht",
+     "I do not know"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weiss-nicht"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wer sandte dich dieses Weges?",
+   "english": "Who sent you this way?",
+   "words": [
+    [
+     "Wer sandte dich",
+     "who sent you"
+    ],
+    [
+     "dieses Weges",
+     "(by) this way, an old \"of\" form"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Das weiss ich nicht.",
+   "english": "That I do not know.",
+   "words": [
+    [
+     "Das",
+     "that"
+    ],
+    [
+     "weiss ich nicht",
+     "I do not know"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "weiss-nicht"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Dein Name denn?",
+   "english": "Your name, then?",
+   "words": [
+    [
+     "Dein Name",
+     "your name"
+    ],
+    [
+     "denn",
+     "then"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich hatte viele, doch weiss ich ihrer keinen mehr.",
+   "english": "I had many, but I no longer know any of them.",
+   "words": [
+    [
+     "Ich hatte viele",
+     "I had many"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "weiss ich",
+     "I know"
+    ],
+    [
+     "ihrer keinen",
+     "none of them"
+    ],
+    [
+     "mehr",
+     "any more"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "names"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das weisst du Alles nicht?",
+   "english": "All that you do not know?",
+   "words": [
+    [
+     "Das ... Alles",
+     "all that"
+    ],
+    [
+     "weisst du ... nicht",
+     "you do not know"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So dumm wie den erfand bisher ich Kundry nur!",
+   "english": "As stupid as this one I have so far found only Kundry!",
+   "words": [
+    [
+     "So dumm wie",
+     "as stupid as"
+    ],
+    [
+     "den",
+     "that one"
+    ],
+    [
+     "erfand ... ich",
+     "I found (old use of erfinden)"
+    ],
+    [
+     "bisher",
+     "until now"
+    ],
+    [
+     "Kundry nur",
+     "only Kundry"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "dumm",
+    "erfand"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Jetzt geht!",
+   "english": "Now go!",
+   "words": [
+    [
+     "Jetzt",
+     "now"
+    ],
+    [
+     "geht",
+     "go (to several people)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Versäumt den König im Bade nicht!",
+   "english": "Do not neglect the King at his bath!",
+   "words": [
+    [
+     "Versäumt ... nicht",
+     "do not neglect, do not fail"
+    ],
+    [
+     "den König",
+     "the King"
+    ],
+    [
+     "im Bade",
+     "in the bath"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "bad"
+   ]
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Helft!",
+   "english": "Help!",
+   "words": [
+    [
+     "Helft",
+     "help (a command to the squires)"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Gurnemanz questions Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Nun sag': nichts weisst du, was ich dich frage; jetzt meld', was du weisst; denn etwas musst du doch wissen.",
+   "english": "Now say: you know nothing that I ask you; now report what you do know; for something you must surely know.",
+   "words": [
+    [
+     "Nun sag'",
+     "now say"
+    ],
+    [
+     "nichts weisst du",
+     "you know nothing"
+    ],
+    [
+     "was ich dich frage",
+     "(of) what I ask you"
+    ],
+    [
+     "jetzt meld'",
+     "now report, tell"
+    ],
+    [
+     "was du weisst",
+     "what you know"
+    ],
+    [
+     "denn",
+     "for"
+    ],
+    [
+     "etwas",
+     "something"
+    ],
+    [
+     "musst du doch",
+     "you must surely"
+    ],
+    [
+     "wissen",
+     "know"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich hab' eine Mutter; Herzeleide sie heisst.",
+   "english": "I have a mother; Herzeleide she is called.",
+   "words": [
+    [
+     "Ich hab'",
+     "I have"
+    ],
+    [
+     "eine Mutter",
+     "a mother"
+    ],
+    [
+     "Herzeleide",
+     "her name, \"sorrow of the heart\""
+    ],
+    [
+     "sie heisst",
+     "she is called"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "herzeleide"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Im Wald und auf wilder Aue waren wir heim.",
+   "english": "In the forest and on wild meadow land we were at home.",
+   "words": [
+    [
+     "Im Wald",
+     "in the forest"
+    ],
+    [
+     "und",
+     "and"
+    ],
+    [
+     "auf wilder Aue",
+     "on wild meadow land"
+    ],
+    [
+     "waren wir",
+     "we were"
+    ],
+    [
+     "heim",
+     "at home"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "aue"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wer gab dir den Bogen?",
+   "english": "Who gave you the bow?",
+   "words": [
+    [
+     "Wer gab dir",
+     "who gave you"
+    ],
+    [
+     "den Bogen",
+     "the bow"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Den schuf ich mir selbst, vom Forst die wilden Adler zu verscheuchen.",
+   "english": "That I made for myself, to scare the wild eagles away from the forest.",
+   "words": [
+    [
+     "Den",
+     "that (the bow)"
+    ],
+    [
+     "schuf ich",
+     "I made, created"
+    ],
+    [
+     "mir selbst",
+     "for myself, on my own"
+    ],
+    [
+     "vom Forst",
+     "from the forest"
+    ],
+    [
+     "die wilden Adler",
+     "the wild eagles"
+    ],
+    [
+     "zu verscheuchen",
+     "to scare away"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Doch adelig schein'st du selbst und hochgeboren, warum nicht liess deine Mutter bessere Waffen dich lehren?",
+   "english": "Yet you yourself seem noble and high-born; why did your mother not have you taught better weapons?",
+   "words": [
+    [
+     "Doch",
+     "yet"
+    ],
+    [
+     "adelig",
+     "noble"
+    ],
+    [
+     "schein'st du",
+     "you seem"
+    ],
+    [
+     "selbst",
+     "yourself"
+    ],
+    [
+     "und hochgeboren",
+     "and high-born"
+    ],
+    [
+     "warum nicht",
+     "why not"
+    ],
+    [
+     "liess deine Mutter",
+     "did your mother have, let"
+    ],
+    [
+     "bessere Waffen",
+     "better weapons"
+    ],
+    [
+     "dich lehren",
+     "(someone) teach you"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "lehren"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Den Vaterlosen gebar die Mutter, als im Kampf erschlagen Gamuret;",
+   "english": "Fatherless his mother bore him, when Gamuret had been slain in battle;",
+   "words": [
+    [
+     "Den Vaterlosen",
+     "the fatherless one"
+    ],
+    [
+     "gebar",
+     "gave birth to"
+    ],
+    [
+     "die Mutter",
+     "the mother"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "im Kampf",
+     "in battle"
+    ],
+    [
+     "erschlagen",
+     "slain (\"was\" is left out)"
+    ],
+    [
+     "Gamuret",
+     "his father"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gamuret"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "vor gleichem frühen Heldentod den Sohn zu wahren, waffenfremd in Oeden erzog sie ihn zum Thoren:",
+   "english": "to guard her son from the same early hero's death, in the wilds, a stranger to weapons, she brought him up to be a fool:",
+   "words": [
+    [
+     "vor gleichem",
+     "from the same"
+    ],
+    [
+     "frühen Heldentod",
+     "early hero's death"
+    ],
+    [
+     "den Sohn",
+     "the son"
+    ],
+    [
+     "zu wahren",
+     "to guard, keep"
+    ],
+    [
+     "waffenfremd",
+     "a stranger to weapons"
+    ],
+    [
+     "in Oeden",
+     "in waste places, wildernesses"
+    ],
+    [
+     "erzog sie ihn",
+     "she brought him up"
+    ],
+    [
+     "zum Thoren",
+     "to be a fool"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "waffenfremd",
+    "oeden",
+    "thor"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "die Thörin!",
+   "english": "the fool, she!",
+   "words": [
+    [
+     "die Thörin",
+     "the foolish woman"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thoerin"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ja!",
+   "english": "Yes!",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Und einst am Waldessaume vorbei, auf schönen Thieren sitzend, kamen glänzende Männer;",
+   "english": "And once, past the edge of the forest, sitting on beautiful animals, came shining men;",
+   "words": [
+    [
+     "Und einst",
+     "and once"
+    ],
+    [
+     "am Waldessaume vorbei",
+     "past the edge of the forest"
+    ],
+    [
+     "auf schönen Thieren",
+     "on beautiful animals"
+    ],
+    [
+     "sitzend",
+     "sitting"
+    ],
+    [
+     "kamen",
+     "came"
+    ],
+    [
+     "glänzende Männer",
+     "shining men"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "glaenzend"
+   ]
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "ihnen wollt' ich gleichen: sie lachten und jagten davon.",
+   "english": "I wanted to be like them: they laughed and raced away.",
+   "words": [
+    [
+     "ihnen",
+     "them"
+    ],
+    [
+     "wollt' ich gleichen",
+     "I wanted to be like, resemble"
+    ],
+    [
+     "sie lachten",
+     "they laughed"
+    ],
+    [
+     "und jagten davon",
+     "and raced away"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nun lief ich nach, doch konnte sie nicht erreichen;",
+   "english": "Now I ran after, but could not reach them;",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "lief ich nach",
+     "I ran after"
+    ],
+    [
+     "doch",
+     "but"
+    ],
+    [
+     "konnte ... nicht",
+     "could not"
+    ],
+    [
+     "sie",
+     "them"
+    ],
+    [
+     "erreichen",
+     "reach"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "durch Wildnisse kam ich, bergauf thalab;",
+   "english": "through wild places I came, uphill, down dale;",
+   "words": [
+    [
+     "durch Wildnisse",
+     "through wildernesses"
+    ],
+    [
+     "kam ich",
+     "I came"
+    ],
+    [
+     "bergauf",
+     "uphill"
+    ],
+    [
+     "thalab",
+     "down into the valley"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "oft ward es Nacht, dann wieder Tag:",
+   "english": "often it became night, then day again:",
+   "words": [
+    [
+     "oft",
+     "often"
+    ],
+    [
+     "ward es",
+     "it became (old past of werden)"
+    ],
+    [
+     "Nacht",
+     "night"
+    ],
+    [
+     "dann wieder Tag",
+     "then day again"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Parsifal tells of his childhood",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "mein Bogen musste mir frommen gegen Wild und grosse Männer...",
+   "english": "my bow had to serve me against wild beasts and big men...",
+   "words": [
+    [
+     "mein Bogen",
+     "my bow"
+    ],
+    [
+     "musste",
+     "had to"
+    ],
+    [
+     "mir frommen",
+     "be of use to me"
+    ],
+    [
+     "gegen",
+     "against"
+    ],
+    [
+     "Wild",
+     "game, wild animals"
+    ],
+    [
+     "und grosse Männer",
+     "and big men"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "frommen"
+   ]
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ja!",
+   "english": "Yes!",
+   "words": [
+    [
+     "Ja",
+     "yes"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Schächer und Riesen traf seine Kraft; den freislichen Knaben fürchten sie Alle.",
+   "english": "Robbers and giants his strength struck; the fearsome boy they all fear.",
+   "words": [
+    [
+     "Schächer",
+     "robbers"
+    ],
+    [
+     "und Riesen",
+     "and giants"
+    ],
+    [
+     "traf",
+     "hit, struck"
+    ],
+    [
+     "seine Kraft",
+     "his strength (the subject)"
+    ],
+    [
+     "den freislichen Knaben",
+     "the fearsome boy (the object)"
+    ],
+    [
+     "fürchten",
+     "fear"
+    ],
+    [
+     "sie Alle",
+     "they all"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "schaecher",
+    "freislich"
+   ]
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wer fürchtet mich?",
+   "english": "Who fears me?",
+   "words": [
+    [
+     "Wer",
+     "who"
+    ],
+    [
+     "fürchtet",
+     "fears"
+    ],
+    [
+     "mich",
+     "me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Sag'!",
+   "english": "Say!",
+   "words": [
+    [
+     "Sag'",
+     "say, tell me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Die Bösen.",
+   "english": "The wicked.",
+   "words": [
+    [
+     "Die Bösen",
+     "the wicked, the bad people"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "boese"
+   ]
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Die mich bedrohten, waren sie bös'?",
+   "english": "Those who threatened me, were they wicked?",
+   "words": [
+    [
+     "Die",
+     "those who"
+    ],
+    [
+     "mich bedrohten",
+     "threatened me"
+    ],
+    [
+     "waren sie",
+     "were they"
+    ],
+    [
+     "bös'",
+     "wicked, bad"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "boese"
+   ]
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wer ist gut?",
+   "english": "Who is good?",
+   "words": [
+    [
+     "Wer ist",
+     "who is"
+    ],
+    [
+     "gut",
+     "good"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry speaks of Parsifal",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Deine Mutter, der du entlaufen, und die um dich sich nun härmt und grämt.",
+   "english": "Your mother, from whom you ran away, and who now grieves and pines for you.",
+   "words": [
+    [
+     "Deine Mutter",
+     "your mother"
+    ],
+    [
+     "der du entlaufen",
+     "from whom you ran away (\"have\" is left out)"
+    ],
+    [
+     "und die",
+     "and who"
+    ],
+    [
+     "um dich",
+     "for you, over you"
+    ],
+    [
+     "sich nun härmt",
+     "now grieves"
+    ],
+    [
+     "und grämt",
+     "and pines, frets"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "haermt"
+   ]
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Zu End' ihr Gram: seine Mutter ist todt.",
+   "english": "Ended is her grief: his mother is dead.",
+   "words": [
+    [
+     "Zu End'",
+     "at an end"
+    ],
+    [
+     "ihr Gram",
+     "her grief"
+    ],
+    [
+     "seine Mutter",
+     "his mother"
+    ],
+    [
+     "ist todt",
+     "is dead"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gram"
+   ]
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Todt?",
+   "english": "Dead?",
+   "words": [
+    [
+     "Todt",
+     "dead"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Meine Mutter?",
+   "english": "My mother?",
+   "words": [
+    [
+     "Meine Mutter",
+     "my mother"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wer sagt's?",
+   "english": "Who says so?",
+   "words": [
+    [
+     "Wer",
+     "who"
+    ],
+    [
+     "sagt's",
+     "says it"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich ritt vorbei und sah sie sterben: dich Thoren hiess sie mich grüssen.",
+   "english": "I rode past and saw her die: you, fool, she bade me greet.",
+   "words": [
+    [
+     "Ich ritt vorbei",
+     "I rode past"
+    ],
+    [
+     "und sah sie sterben",
+     "and saw her die"
+    ],
+    [
+     "dich Thoren",
+     "you, the fool (the one to be greeted)"
+    ],
+    [
+     "hiess sie mich",
+     "she bade me"
+    ],
+    [
+     "grüssen",
+     "greet"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "thor",
+    "dich-thoren"
+   ]
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Verrückter Knabe!",
+   "english": "Mad boy!",
+   "words": [
+    [
+     "Verrückter",
+     "mad, crazy"
+    ],
+    [
+     "Knabe",
+     "boy"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wieder Gewalt?",
+   "english": "Violence again?",
+   "words": [
+    [
+     "Wieder",
+     "again"
+    ],
+    [
+     "Gewalt",
+     "violence, force"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Was that dir das Weib?",
+   "english": "What did the woman do to you?",
+   "words": [
+    [
+     "Was that dir",
+     "what did ... do to you"
+    ],
+    [
+     "das Weib",
+     "the woman"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Es sagte wahr;",
+   "english": "She spoke the truth;",
+   "words": [
+    [
+     "Es",
+     "it, that is she (das Weib is neuter)"
+    ],
+    [
+     "sagte wahr",
+     "spoke truly"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "liegts"
+   ]
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "denn nie lügt Kundry, doch sah sie viel.",
+   "english": "for Kundry never lies, yet she has seen much.",
+   "words": [
+    [
+     "denn",
+     "for"
+    ],
+    [
+     "nie",
+     "never"
+    ],
+    [
+     "lügt Kundry",
+     "Kundry lies"
+    ],
+    [
+     "doch",
+     "yet, but"
+    ],
+    [
+     "sah sie",
+     "she saw"
+    ],
+    [
+     "viel",
+     "much"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "doch-sah"
+   ]
+  },
+  {
+   "passage": "Kundry's news of his mother's death",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich verschmachte!",
+   "english": "I am fainting away!",
+   "words": [
+    [
+     "Ich verschmachte",
+     "I am perishing (from thirst or heat), fainting away"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "verschmachte"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So recht!",
+   "english": "That is right!",
+   "words": [
+    [
+     "So recht",
+     "just so, that is right"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So nach des Grales Gnade: das Böse bannt, wer's mit Gutem vergilt.",
+   "english": "So it is, after the Grail's grace: evil is banished by the one who repays it with good.",
+   "words": [
+    [
+     "So",
+     "so, thus"
+    ],
+    [
+     "nach des Grales Gnade",
+     "according to the Grail's grace"
+    ],
+    [
+     "das Böse",
+     "evil (the object)"
+    ],
+    [
+     "bannt",
+     "banishes, puts under a spell"
+    ],
+    [
+     "wer's",
+     "he who ... it"
+    ],
+    [
+     "mit Gutem",
+     "with good"
+    ],
+    [
+     "vergilt",
+     "repays"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "gnade",
+    "bannt"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nie thu' ich Gutes:",
+   "english": "Never do I do good:",
+   "words": [
+    [
+     "Nie",
+     "never"
+    ],
+    [
+     "thu' ich",
+     "do I do"
+    ],
+    [
+     "Gutes",
+     "good"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "nur Ruhe will ich, nur Ruhe ach! der Müden.",
+   "english": "only rest I want, only rest, ah! for the weary one.",
+   "words": [
+    [
+     "nur Ruhe",
+     "only rest"
+    ],
+    [
+     "will ich",
+     "I want"
+    ],
+    [
+     "ach",
+     "ah, alas"
+    ],
+    [
+     "der Müden",
+     "for the weary woman, that is herself"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "muede",
+    "der-mueden"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Schlafen!",
+   "english": "Sleep!",
+   "words": [
+    [
+     "Schlafen",
+     "to sleep"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "muede"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Oh, dass mich keiner wecke!",
+   "english": "Oh, that no one may wake me!",
+   "words": [
+    [
+     "Oh, dass",
+     "oh, that"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "keiner",
+     "no one"
+    ],
+    [
+     "wecke",
+     "may wake"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nein!",
+   "english": "No!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nicht schlafen!",
+   "english": "Not sleep!",
+   "words": [
+    [
+     "Nicht",
+     "not"
+    ],
+    [
+     "schlafen",
+     "to sleep"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Grausen fasst mich!",
+   "english": "Horror seizes me!",
+   "words": [
+    [
+     "Grausen",
+     "horror, dread"
+    ],
+    [
+     "fasst mich",
+     "seizes me"
+    ]
+   ],
+   "older": {},
+   "notes": []
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Machtlose Wehr!",
+   "english": "Powerless resistance!",
+   "words": [
+    [
+     "Machtlose",
+     "powerless"
+    ],
+    [
+     "Wehr",
+     "defence, resistance"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "wehr"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Die Zeit ist da.",
+   "english": "The time has come.",
+   "words": [
+    [
+     "Die Zeit",
+     "the time"
+    ],
+    [
+     "ist da",
+     "is here"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zeit"
+   ]
+  },
+  {
+   "passage": "Kundry falls asleep",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Schlafen schlafen: ich muss!",
+   "english": "Sleep, sleep: I must!",
+   "words": [
+    [
+     "Schlafen schlafen",
+     "to sleep, to sleep"
+    ],
+    [
+     "ich muss",
+     "I must"
+    ]
+   ],
+   "older": {},
+   "notes": [
+    "zeit"
+   ]
+  }
+ ],
+ "notes": {
+  "frevler": {
+   "flag": "loaded word",
+   "text": "Frevler comes from Frevel, an outrage, above all one against something holy. It is stronger than \"culprit\" and does not mean simply \"criminal\". The knights already treat the shot as a crime against the holy place."
+  },
+  "gruesten": {
+   "flag": "print",
+   "text": "The score prints grüste and grüsten with one s, where grüsste, \"greeted\", is meant. We keep what is printed."
+  },
+  "den-seinen": {
+   "flag": "grammar",
+   "text": "den seinen gleich is \"like his own ones\": the arrow matches those that Parsifal carries."
+  },
+  "erlegen": {
+   "flag": "loaded word",
+   "text": "erlegen is what a hunter says of game: to bring down. Gurnemanz uses the hunter's word here and says morden, \"murder\", a few bars later."
+  },
+  "im-fluge": {
+   "flag": "a choice",
+   "text": "im Fluge, \"in flight\", goes with the thing that flies: I hit on the wing whatever flies. It can also be heard as \"in a flash\"."
+  },
+  "bangen": {
+   "flag": "loaded word",
+   "text": "bang and bangen are anxious fear, a tightness of the heart. The form here is impersonal: es bangt dich, \"it makes you afraid\". The word comes back in Kundry's story of his mother in Act II."
+  },
+  "werk": {
+   "flag": "loaded word",
+   "text": "Werk is \"work\" and also \"deed\". Amfortas later speaks of das heilige Werk, \"the holy work\". Here it is an outrage."
+  },
+  "morden": {
+   "flag": "loaded word",
+   "text": "Gurnemanz says \"murder\", as of a human being, not töten, \"kill\". In the realm of the Grail the animals are holy."
+  },
+  "heilger-wald": {
+   "flag": "stage",
+   "text": "The forest belongs to the realm of the Grail, and the lake in it is the one where Amfortas bathes his wound."
+  },
+  "hain": {
+   "flag": "old word",
+   "text": "Hain is a poetic word for a small wood, often a sacred one: a grove."
+  },
+  "thier": {
+   "flag": "loaded word",
+   "text": "Thier (now Tier) is an animal, or a beast. Kundry has already said that in the Grail's land the animals are holy; now Parsifal has shot one."
+  },
+  "fromm": {
+   "flag": "easy to get wrong",
+   "text": "fromm today means pious. The older sense, used of animals too, is gentle, harmless, well-behaved. Both can be heard here. The verb frommen, which Parsifal uses later of his bow, is related: to be of use."
+  },
+  "treuer-schwan": {
+   "flag": "loaded word",
+   "text": "treu is loyal, faithful. The swan is spoken of like a companion of the knights, not like game."
+  },
+  "bad": {
+   "flag": "loaded word",
+   "text": "Das Bad is Amfortas's morning bath in the holy lake, which eases his wound for a while. Gurnemanz comes back to it several times, partly to avoid a question."
+  },
+  "weihte": {
+   "flag": "loaded word",
+   "text": "weihen is to consecrate, to make holy, the same word as in the solemn acts of the Grail. den so er herrlich means \"which he so gloriously\"; the word order is unusual."
+  },
+  "dem-stauntest": {
+   "flag": "grammar",
+   "text": "Dem is a \"to\" form, \"at that\", an old use with staunen. Gurnemanz means the flight of the swan and its mate over the lake."
+  },
+  "bogengeschoss": {
+   "flag": "a choice",
+   "text": "Geschoss is today the thing that is shot, a missile. Here Bogengeschoss is the act, shooting with the bow. zu wild kindischem can also be heard as \"to all too wildly childish\"."
+  },
+  "hold": {
+   "flag": "loaded word",
+   "text": "hold is an old, poetic word: lovely, gracious, kind, dear. No single English word covers it."
+  },
+  "starrt": {
+   "flag": "a choice",
+   "text": "starren is to be stiff and also to stare. The blood stands stiff, congealed; the sense of something staring at Parsifal can be heard as well."
+  },
+  "gebrochen": {
+   "flag": "easy to get wrong",
+   "text": "A broken eye is the German image for the eye of someone who has died: das Auge bricht, the light goes out of it."
+  },
+  "blick": {
+   "flag": "loaded word",
+   "text": "Blick is a look or gaze. Gurnemanz does not point to the wound here but to the look of the dying creature, and after this Parsifal breaks his bow."
+  },
+  "inne": {
+   "flag": "grammar",
+   "text": "einer Sache inne werden, with an \"of\" form, is to become inwardly aware of something. It is more than \"do you see\"."
+  },
+  "schuld": {
+   "flag": "loaded word",
+   "text": "Schuld is both guilt and debt. One commits (begeht) a deed, not a guilt, so Wie konntest du sie begehn is unusual in German too: guilt stands for the guilty deed."
+  },
+  "wusste": {
+   "flag": "grammar",
+   "text": "sie is the guilt. Parsifal does not say that he did not mean it, but that he did not know of it."
+  },
+  "print-her": {
+   "flag": "print",
+   "text": "The score prints an exclamation mark, though the sentence is a question. We keep what is printed."
+  },
+  "weiss-nicht": {
+   "flag": "loaded word",
+   "text": "Parsifal gives this answer three times. Not knowing is the mark of the fool in the prophecy, whom compassion makes wissend, \"knowing\"."
+  },
+  "names": {
+   "flag": "loaded word",
+   "text": "ihrer keinen is \"none of them\", with an old \"of\" form. In Act II Kundry gives Parsifal the name that he does not know here."
+  },
+  "dumm": {
+   "flag": "loaded word",
+   "text": "Gurnemanz says dumm, \"stupid\", and not Thor, \"fool\", the word of the prophecy. He has not yet thought of it in connection with this boy."
+  },
+  "erfand": {
+   "flag": "old word",
+   "text": "erfinden today is to invent. Here it has the old sense: to find someone to be so."
+  },
+  "herzeleide": {
+   "flag": "name",
+   "text": "Herzeleide means \"sorrow of the heart\". Kundry plays on the name in Act II. English cannot keep the play, so we leave the name as it is."
+  },
+  "aue": {
+   "flag": "old word",
+   "text": "Aue is a poetic word for meadow land, properly low ground near water."
+  },
+  "lehren": {
+   "flag": "hard to parse",
+   "text": "liess ... dich lehren is \"had (someone) teach you\". Gurnemanz is asking why his mother let him grow up with only a home-made bow."
+  },
+  "gamuret": {
+   "flag": "name",
+   "text": "Gamuret is Parsifal's father, a knight who died fighting before his son was born. The name comes from Wolfram's Parzival (Gahmuret). The verb war, \"was\", is left out: als ... erschlagen Gamuret."
+  },
+  "waffenfremd": {
+   "flag": "no English word",
+   "text": "waffenfremd is Wagner's compound: a stranger to weapons, knowing nothing of them."
+  },
+  "oeden": {
+   "flag": "old word",
+   "text": "Oeden is the plural of Öde, a waste, a deserted place. The score prints Oe for the capital Ö."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. It is the word of the prophecy, der reine Thor, \"the pure fool\", and Kundry is the first to use it of Parsifal. It has nothing to do with Tor, a gate."
+  },
+  "thoerin": {
+   "flag": "loaded word",
+   "text": "Thörin is the feminine of Thor. Kundry throws the word back at the mother: the one who raised a fool was a fool herself. She laughs as she says it."
+  },
+  "glaenzend": {
+   "flag": "how it is said",
+   "text": "glänzend is gleaming, shining. The men are knights in armour on horseback. Parsifal does not know the words and says only \"beautiful animals\" and \"shining men\"."
+  },
+  "frommen": {
+   "flag": "old word",
+   "text": "frommen is to be of use, to profit. It belongs to the same family as fromm, which Gurnemanz used of the animals."
+  },
+  "schaecher": {
+   "flag": "old word",
+   "text": "Schächer is an old word for a robber or murderer. It is best known from the German Bible, for the two thieves crucified beside Christ."
+  },
+  "freislich": {
+   "flag": "old word",
+   "text": "freislich is an old word for terrible, dreadful, fearsome. It has nothing to do with frei, \"free\"."
+  },
+  "boese": {
+   "flag": "loaded word",
+   "text": "böse is evil, wicked, and in everyday speech also just bad or angry. Parsifal takes the word up like a child who has never thought about it: then who is good?"
+  },
+  "haermt": {
+   "flag": "loaded word",
+   "text": "sich härmen and sich grämen both mean to wear oneself out with grief, and sound alike. Kundry's Gram, \"grief\", in the next line takes up the second word. The verb bist, \"have\", is left out after entlaufen."
+  },
+  "gram": {
+   "flag": "loaded word",
+   "text": "Gram is slow, silent grief. Zu End' ihr Gram answers Gurnemanz's grämt: her grieving is over, because she is dead."
+  },
+  "dich-thoren": {
+   "flag": "hard to parse",
+   "text": "dich Thoren is the one to be greeted: \"you, the fool, she told me to greet\". It could also be heard as Kundry's own word for him, put into the message."
+  },
+  "liegts": {
+   "flag": "easy to get wrong",
+   "text": "Gurnemanz says \"it\" because das Weib, \"the woman\", is neuter in German."
+  },
+  "doch-sah": {
+   "flag": "a choice",
+   "text": "doch can be \"but\" or \"yet, after all\". The sense is that what Kundry says can be believed: she does not lie, and she has seen a great deal."
+  },
+  "verschmachte": {
+   "flag": "loaded word",
+   "text": "verschmachten is to perish of thirst, heat or longing. Kundry brings Parsifal water."
+  },
+  "gnade": {
+   "flag": "loaded word",
+   "text": "Gnade is grace, mercy, favour freely given. nach here is \"according to\", in the spirit of."
+  },
+  "bannt": {
+   "flag": "easy to get wrong",
+   "text": "bannen is to drive out by a spell, and also to hold fast by one. das Böse is what is banished, and wer, \"whoever\", is the subject: he who repays it with good."
+  },
+  "muede": {
+   "flag": "loaded word",
+   "text": "Kundry's tiredness is more than tiredness from the ride. Her longing for sleep and her fear of it are both heard here."
+  },
+  "der-mueden": {
+   "flag": "easy to get wrong",
+   "text": "der Müden is a \"to\" form of the feminine: rest for the weary woman. It is not \"the rest of the weary people\"."
+  },
+  "wehr": {
+   "flag": "loaded word",
+   "text": "Wehr is defence, resistance. Kundry struggles against the sleep that comes over her and knows that it is useless."
+  },
+  "zeit": {
+   "flag": "stage",
+   "text": "Kundry does not say what the time is for. The sleep is a power over her: in Act II Klingsor calls her up out of it."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "(Vom See her vernimmt man Geschrei und das Rufen der Ritter und Knappen. — GURNEMANZ und die 4 Knappen fahren auf und wenden sich erschrocken um.)",
+   "english": "(From the lake are heard shouts and the calling of the knights and squires. Gurnemanz and the four squires start up and turn round in alarm.)"
+  },
+  {
+   "bar": 4,
+   "beat": 0,
+   "german": "KNAPPEN (hinter der Scene).",
+   "english": "Squires (behind the scene)."
+  },
+  {
+   "bar": 6,
+   "beat": 0,
+   "german": "RITTER (hinter der Scene).",
+   "english": "Knights (behind the scene)."
+  },
+  {
+   "bar": 8,
+   "beat": 0,
+   "german": "(Ein wilder Schwan flattert matten Fluges vom See daher: die Knappen und Ritter folgen ihm nach auf die Scene.)",
+   "english": "(A wild swan flutters in from the lake with weak flight: the squires and knights follow it onto the stage.)"
+  },
+  {
+   "bar": 10,
+   "beat": 0,
+   "german": "Auf der Bühne.",
+   "english": "On the stage (the squires)."
+  },
+  {
+   "bar": 20,
+   "beat": 0,
+   "german": "(Der Schwan sinkt, nach mühsamem Fluge, matt zu Boden; der zweite Ritter zieht ihm den Pfeil aus der Brust.)",
+   "english": "(The swan, after a laborious flight, sinks faintly to the ground; the second knight draws the arrow from its breast.)"
+  },
+  {
+   "bar": 32,
+   "beat": 0,
+   "german": "Knappen und Ritter (PARSIFAL hereinführend.)",
+   "english": "Squires and knights (leading Parsifal in)."
+  },
+  {
+   "bar": 33,
+   "beat": 0,
+   "german": "(auf PARSIFAL'S Bogen weisend.)",
+   "english": "(pointing to Parsifal's bow.)"
+  },
+  {
+   "bar": 34,
+   "beat": 1,
+   "german": "(den Pfeil aufweisend).",
+   "english": "(showing the arrow.)"
+  },
+  {
+   "bar": 134,
+   "beat": 0,
+   "german": "(PARSIFAL hat GURNEMANZ mit wachsender Ergriffenheit zugehört: jetzt zerbricht er seinen Bogen und schleudert die Pfeile von sich.)",
+   "english": "(Parsifal has listened to Gurnemanz with growing emotion: now he breaks his bow and flings the arrows from him.)"
+  },
+  {
+   "bar": 142,
+   "beat": 0,
+   "german": "(PARSIFAL führt die Hand über die Augen).",
+   "english": "(Parsifal passes his hand over his eyes.)"
+  },
+  {
+   "bar": 172,
+   "beat": 0,
+   "german": "(Für sich.)",
+   "english": "(To himself.)"
+  },
+  {
+   "bar": 176,
+   "beat": 0,
+   "german": "(Zu den Knappen, deren sich immer mehre versammelt haben.)",
+   "english": "(To the squires, of whom more and more have gathered.)"
+  },
+  {
+   "bar": 179,
+   "beat": 0,
+   "german": "(Die Knappen heben den todten Schwan ehrerbietig auf eine Bahre von frischen Zweigen und entfernen sich mit ihm dann nach dem See zu. — Schliesslich bleiben GURNEMANZ, PARSIFAL und — abseits — KUNDRY allein zurück.)",
+   "english": "(The squires reverently lift the dead swan onto a bier of fresh branches and then go off with it towards the lake. In the end Gurnemanz, Parsifal and, to one side, Kundry are left alone.)"
+  },
+  {
+   "bar": 192,
+   "beat": 0,
+   "german": "(wendet sich wieder zu PARSIFAL).",
+   "english": "(turns to Parsifal again.)"
+  },
+  {
+   "bar": 213,
+   "beat": 0,
+   "german": "(KUNDRY, welche während der Erzählung des GURNEMANZ von AMFORTAS' Schicksal oft in wüthender Unruhe heftig sich umgewendet hatte, nun aber, immer in der Waldecke gelagert, den Blick scharf auf PARSIFAL gerichtet hat, ruft jetzt, da PARSIFAL schweigt, mit rauher Stimme daher:)",
+   "english": "(Kundry, who during Gurnemanz's account of Amfortas's fate had often turned over violently in raging unrest, but now, still lying in the corner of the forest, has fixed her eyes sharply on Parsifal, now calls across in a harsh voice, as Parsifal is silent:)"
+  },
+  {
+   "bar": 225,
+   "beat": 0,
+   "german": "(Sie lacht.)",
+   "english": "(She laughs.)"
+  },
+  {
+   "bar": 226,
+   "beat": 0,
+   "german": "PARSIFAL (der mit jäher Aufmerksamkeit zugehört):",
+   "english": "Parsifal (who has listened with sudden attention):"
+  },
+  {
+   "bar": 228,
+   "beat": 0,
+   "german": "(lebhaft.)",
+   "english": "(lively.)"
+  },
+  {
+   "bar": 240,
+   "beat": 0,
+   "german": "KUNDRY (hat sich erhoben und ist zu den Männern getreten).",
+   "english": "Kundry (has risen and come up to the men)."
+  },
+  {
+   "bar": 242,
+   "beat": 0,
+   "german": "(Eifrig.)",
+   "english": "(Eagerly.)"
+  },
+  {
+   "bar": 247,
+   "beat": 0,
+   "german": "PARSIFAL (verwundert).",
+   "english": "Parsifal (astonished)."
+  },
+  {
+   "bar": 253,
+   "beat": 0,
+   "german": "GURNEMANZ (lacht).",
+   "english": "Gurnemanz (laughs)."
+  },
+  {
+   "bar": 254,
+   "beat": 0,
+   "german": "(wieder ernst)",
+   "english": "(serious again)"
+  },
+  {
+   "bar": 261,
+   "beat": 0,
+   "german": "PARSIFAL (in furchtbarem Schrecken).",
+   "english": "Parsifal (in terrible shock)."
+  },
+  {
+   "bar": 267,
+   "beat": 0,
+   "german": "(PARSIFAL springt wüthend auf KUNDRY zu und fasst sie bei der Kehle. GURNEMANZ hält ihn zurück.)",
+   "english": "(Parsifal springs furiously at Kundry and seizes her by the throat. Gurnemanz holds him back.)"
+  },
+  {
+   "bar": 275,
+   "beat": 0,
+   "german": "(Nachdem GURNEMANZ KUNDRY befreit, steht PARSIFAL lange wie erstarrt.)",
+   "english": "(After Gurnemanz has freed Kundry, Parsifal stands for a long time as if turned to stone.)"
+  },
+  {
+   "bar": 284,
+   "beat": 0,
+   "german": "(KUNDRY ist sogleich, als sie PARSIFAL'S Zustand gewahrte, nach einem Waldquell geeilt, bringt jetzt Wasser in einem Horne, besprengt damit zunächst PARSIFAL und reicht ihm dann zu trinken.)",
+   "english": "(Kundry, as soon as she noticed Parsifal's state, has hurried to a spring in the forest; she now brings water in a horn, first sprinkles Parsifal with it and then gives him to drink.)"
+  },
+  {
+   "bar": 287,
+   "beat": 0,
+   "german": "PARSIFAL (geräth in ein heftiges Zittern).",
+   "english": "Parsifal (falls into violent trembling)."
+  },
+  {
+   "bar": 305,
+   "beat": 0,
+   "german": "KUNDRY (duster).",
+   "english": "Kundry (darkly)."
+  },
+  {
+   "bar": 307,
+   "beat": 0,
+   "german": "(Sie wendet sich traurig ab, und während GURNEMANZ sich väterlich um PARSIFAL bemüht, schleppt sie sich, von Beiden unbeachtet, einem Waldgebüsche zu.)",
+   "english": "(She turns sadly away, and while Gurnemanz attends to Parsifal like a father, she drags herself, unnoticed by them both, towards a thicket in the forest.)"
+  },
+  {
+   "bar": 317,
+   "beat": 0,
+   "german": "(scheu auffahrend).",
+   "english": "(starting up in fear.)"
+  },
+  {
+   "bar": 323,
+   "beat": 0,
+   "german": "(Sie verfällt in heftiges Zittern und lässt die Arme matt sinken.)",
+   "english": "(She falls into violent trembling and lets her arms sink limply.)"
+  },
+  {
+   "bar": 327,
+   "beat": 0,
+   "german": "Vom See her gewahrt man Bewegung und endlich den im Hintergrunde sich heimwendenden Zug der Ritter und Knappen mit der Sänfte. (Der Satz geht auf Seite 56 zu Ende.)",
+   "english": "From the lake, movement is seen, and at last, in the background, the train of knights and squires with the litter turning homeward. (The sentence ends on page 56.)"
+  }
+ ],
+ "second_reading": {
+  "by": "Transcribe Parsifal opening and Klingsor scene",
+  "bars": [
+   7,
+   8,
+   24,
+   27,
+   38,
+   41,
+   58,
+   68,
+   77,
+   79,
+   102,
+   105,
+   113,
+   117,
+   125,
+   138,
+   158,
+   169,
+   171,
+   200,
+   212,
+   218,
+   220,
+   224,
+   228,
+   234,
+   252,
+   261,
+   288,
+   292,
+   304,
+   305,
+   318
+  ],
+  "differences": [
+   {
+    "bar": 228,
+    "what": "D3 on beats 1.75 and 2: the first reader has D sharp as in bar 227, the print has no sharp for it here",
+    "right": "print has D natural, D sharp likely; now marked as doubtful"
+   },
+   {
+    "bar": 292,
+    "what": "tremolo written two ways, same notes",
+    "right": "first"
+   },
+   {
+    "bar": 304,
+    "what": "D flat 4 in the left hand is tied over from bar 303, second reader had D natural",
+    "right": "first"
+   }
+  ]
+ }
+}
