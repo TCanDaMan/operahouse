@@ -39,7 +39,7 @@ const HAND='The singers are a computer stand-in that sings vowels, not words. Th
 function actPiece(D,tape){
  const A=Act(D,`${D.id}/${D.id}`),seats=[...[...PIT_SEATS,['hp','Harp','s','hp'],['band','Stage band','b','stp stb1 stb2 drum']].map(([i,n,f,l])=>[i,n,f,({cl:l+' bcl',tb:l+' tb4',timp:l+' timp2'}[i]||l).split(' ').filter(x=>D.lines.some(q=>q.id===x)).join(' ')]).filter(g=>g[3]),...D.groups],col=id=>COL[seats.find(g=>g[3].split(' ').includes(id))[2]],missing=A.scenes.some(s=>!s.ok)
  const about=A.scenes.flatMap(s=>{const a=(s.about&&ABOUT[s.about]||[]).map(p=>s.about==='prelude'?p.map(runsOn):p.map(inAct(s.a-1))).filter(p=>p[0]<=s.z-s.a+1).map(p=>[p[0]+s.a-1,...p.slice(1)]);return a.length?a:s.moments.length?[...(s.moments[0][0]>s.a?[[s.a,s.name]]:[]),...s.moments.map(([b,t])=>[b,t])]:[[s.a,s.name]]})
- const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?2.4:/^kna/.test(l.id)?1:1.5]]))
+ const sound=Object.fromEntries(D.lines.filter(l=>A.sings.has(l.id)).map(l=>[l.id,['choir',{gur:0,kun:.2,amf:-.15,pars:.1,tit:0,kli:-.1}[l.id]??(l.id.length*7+l.id.charCodeAt(l.id.length-1))%9/12-.33,SOLO.test(l.id)?.95:/^kna/.test(l.id)?.45:.6]]))
  const full=()=>A.scenes.flatMap(s=>D.orch.filter(([a,z])=>a<=s.z&&z>=s.a&&!(tape&&s.z<=113)).map(([a,z])=>a<=s.a&&z>=s.z?s.name:`${s.name}, bars ${A.num(Math.max(a,s.a)-1)} to ${A.num(Math.min(z,s.z)-1)}`)).join(', and in ')
  const cfg=()=>own({score:A.score,act:A,sections:seats,rows:[],kind:Object.fromEntries(D.lines.map(l=>[l.id,actKind(l.id)])),sound:{...sound,pianoR:['piano',.1,.2],pianoL:['piano',-.1,.2],bells:['piano',.3,.5],bell1:['piano',.25,.5],bell2:['piano',.35,.5],bcl:['clarinet',-.05,.6],tb4:['trombone',.4,.55],timp2:['timpani',.1,.6],stp:['trumpet',-.1,.7],stb1:['trombone',0,.7],stb2:['trombone',.1,.7],drum:['snareRoll',0,.5],hp:['harp',-.45,.7]},wash:A.wash,all:'Everyone',paint:cv=>A.picture(cv,A.scenes,col),stage:{left:965,wide:D.x.at(-1),wash:A.wash}},{engine:tape?A.engine(PRELUDE_CLOCK,{orchestra:'tape/orch-',piano:'tape/piano-'},111):A.engine([[0,0],[1,1]],{},1),places:A.scenes.map(s=>[s.a,s.name]),
   stage:{fams:[['Single voices',[...A.sings].filter(l=>SOLO.test(l)).join(' ')],['Choirs',[...A.sings].filter(l=>!SOLO.test(l)).join(' ')],['Woodwinds','fl ob eh cl bcl bn cbn'],['Brass','hn tp tb tu stp stb'],['Timpani','timp drum'],['Strings','vn1 vn2 va vc cb'],['Harp','hp'],['Piano','pianoR pianoL bells bell']].filter(f=>f[1])},
@@ -148,23 +148,27 @@ function enter(p,from,stay){
  mem.set('piece',p.id);cv.focus({preventScroll:true});setTimeout(()=>nudge(),700)
 }
 
-/* ---------- the act on one page: a row for every scene, as long as it lasts. Slide along a row to see where you are, let go to start there */
+/* ---------- the act on one page: a row for every scene, as long as it lasts. A tap on a row starts at the scene's first bar, a tap on a moment's name starts there, and only a drag along the row starts anywhere else */
 const clockOf=s=>s<90?'1 minute':Math.round(s/60)+' minutes'
 function page(show){
  const el=$('page');if(!show){el.hidden=true;return}
  P.s.stop();quiet();shut();const len=P.secs,most=Math.max(...len),K=P.s.core;mem.set('at-'+P.id,K.pos.toFixed(1))
- el.innerHTML=`<header><button class="pillb" id="pback">${BACK}All music</button><h1>${P.name}</h1><p>${P.sub.split('.')[0]}. Tap anywhere in a scene to start there.</p></header><div class="rows">`+P.act.scenes.map((s,i)=>`<div class="act-row"><h2>${s.name}</h2><p>${s.ok?`<strong>${playedBy(s)}</strong>, ${clockOf(len[i])}`+(s.read?'':', <b>unchecked</b>'):'Not ready yet'}</p><button data-i="${i}" ${s.ok?'':'disabled'} style="width:${Math.max(22,len[i]/most*100).toFixed(1)}%" aria-label="${s.name}. Start here"><canvas aria-hidden="true"></canvas>${s.moments.map(([b,t])=>`<span style="left:${((K.B[b-1][4]-s.t0)/(s.t1-s.t0)*100).toFixed(2)}%">${t}</span>`).join('')}<i></i></button></div>`).join('')+`</div><p class="fine">Orchestra or piano: who plays under the singers. A piano scene waits for its orchestra to be entered. Typed from the 1882 vocal score and the full score. A second reading checked samples, so a few wrong notes may remain.${P.act.scenes.some(s=>s.ok&&!s.read)?' Unchecked means no second reading yet.':''}${P.act.scenes.some(s=>!s.ok)?' Striped parts are still being typed, and the music stops there.':''}</p>`
+ el.innerHTML=`<header><button class="pillb" id="pback">${BACK}All music</button><h1>${P.name}</h1><p>${P.sub.split('.')[0]}. Tap a scene to play it from the beginning, or a label to start there. Drag along a scene to start anywhere else.</p></header><div class="rows">`+P.act.scenes.map((s,i)=>`<div class="act-row"><h2>${s.name}</h2><p>${s.ok?`<strong>${playedBy(s)}</strong>, ${clockOf(len[i])}`+(s.read?'':', <b>unchecked</b>'):'Not ready yet'}</p><div class="lane" data-i="${i}" style="width:${Math.max(22,len[i]/most*100).toFixed(1)}%"><button class="all" ${s.ok?'':'disabled'} aria-label="Play ${s.name} from the beginning"><canvas aria-hidden="true"></canvas></button>${s.moments.map(([b,t])=>`<button class="at" data-bar="${b}" style="left:${((K.B[b-1][4]-s.t0)/(s.t1-s.t0)*100).toFixed(2)}%">${t}</button>`).join('')}<i></i></div></div>`).join('')+`</div><p class="fine">Orchestra or piano: who plays under the singers. A piano scene waits for its orchestra to be entered. Typed from the 1882 vocal score and the full score. A second reading checked samples, so a few wrong notes may remain.${P.act.scenes.some(s=>s.ok&&!s.read)?' Unchecked means no second reading yet.':''}${P.act.scenes.some(s=>!s.ok)?' Striped parts are still being typed, and the music stops there.':''}</p>`
  el.hidden=false;$('pback').onclick=()=>shelf(true)
- el.querySelectorAll('.act-row>button').forEach(b=>{
+ el.querySelectorAll('.lane').forEach(b=>{
   const s=P.act.scenes[b.dataset.i],mark=b.querySelector('i'),tm=e=>{const r=b.getBoundingClientRect();return s.t0+Math.max(0,Math.min(.999,(e.clientX-r.left)/r.width))*(s.t1-s.t0)}
-  P.act.picture(b.querySelector('canvas'),[s],P.col,phone()?0:20);if(K.pos>=s.t0&&K.pos<s.t1&&K.pos>0){mark.style.left=(K.pos-s.t0)/(s.t1-s.t0)*100+'%';mark.className='on'}
+  P.act.picture(b.querySelector('canvas'),[s],P.col,24);if(K.pos>=s.t0&&K.pos<s.t1&&K.pos>0){mark.style.left=(K.pos-s.t0)/(s.t1-s.t0)*100+'%';mark.className='on'}
   // moment names that would run into each other wait until a finger is near them
-  let end=-9;b.querySelectorAll('span').forEach(x=>{const l=x.offsetLeft,w=x.offsetWidth;if(l<end||l+w>b.clientWidth)x.className='no';else end=l+w+8})
+  let end=-9;b.querySelectorAll('.at').forEach(x=>{const l=x.offsetLeft,w=x.offsetWidth;if(l<end||l+w>b.clientWidth)x.classList.add('no');else end=l+w+8})
   if(!s.ok)return
-  let on=false,x0=0,y0=0;const see=e=>{const t=tm(e),bar=P.act.barAt(t)+1,m=s.moments.findLast(m=>m[0]<=bar);mark.className='on';mark.style.left=(t-s.t0)/(s.t1-s.t0)*100+'%';const w=$('who');w.textContent=m?m[1]:s.name;w.style.background='#182e2b';const r=b.getBoundingClientRect();w.style.transform=`translate(${Math.max(10,Math.min(innerWidth-w.offsetWidth-10,e.clientX-w.offsetWidth/2))}px,${Math.max(8,r.top-w.offsetHeight-6)}px)`;w.classList.add('on')}
-  b.onpointerdown=e=>{on=true;x0=e.clientX;y0=e.clientY;b.setPointerCapture(e.pointerId);see(e)};b.onpointermove=e=>{if(on)see(e)}
-  b.onpointercancel=()=>{on=false;$('who').classList.remove('on')}
-  b.onpointerup=e=>{if(!on)return;on=false;$('who').classList.remove('on');go(tm(e))};b.onclick=e=>{if(!e.detail)go(s.t0)}
+  let on=false,x0=0;const see=e=>{const t=tm(e),bar=P.act.barAt(t)+1,m=s.moments.findLast(m=>m[0]<=bar);mark.className='on';mark.style.left=(t-s.t0)/(s.t1-s.t0)*100+'%';const w=$('who');w.textContent=m?m[1]:s.name;w.style.background='#182e2b';const r=b.getBoundingClientRect();w.style.transform=`translate(${Math.max(10,Math.min(innerWidth-w.offsetWidth-10,e.clientX-w.offsetWidth/2))}px,${Math.max(8,r.top-w.offsetHeight-6)}px)`;w.classList.add('on')}
+  // under 10 pixels of movement is a tap, and the buttons answer it; more is a drag along the scene
+  let far=false,id=0;b.onpointerdown=e=>{if(!e.isPrimary||e.button)return;on=true;far=false;id=e.pointerId;x0=e.clientX}
+  b.onpointermove=e=>{if(!on||e.pointerId!==id)return;if(!far&&Math.abs(e.clientX-x0)>10){far=true;b.setPointerCapture(id)}if(far)see(e)}
+  b.onpointercancel=()=>{on=far=false;$('who').classList.remove('on')}
+  b.onpointerup=e=>{if(!on)return;on=false;$('who').classList.remove('on');if(far)go(tm(e))}
+  b.onclick=e=>{if(far){far=false;return}const m=e.target.closest('.at');go(m?K.B[m.dataset.bar-1][4]:s.t0)}
+  b.parentNode.querySelector('h2').onclick=()=>go(s.t0)
   const go=t=>{K.warm().then(()=>K.rec.pianoIn()).catch(()=>{});const from=b;enter(P,from,true);K.pos=t;landed=[P.id,t];P.act.ready(t).then(()=>{regroup();P.s.stage.need()}).catch(lost);dive(0);go_()}
  })
 }
