@@ -96,3 +96,5 @@ grail-nehmet-hin: 284 = 1-5; 285 = 6-7; 286 = 8-9; 287 = 10-11; 288 = 12-13; 289
 act1-p089: 320 = 1-5; 321 = 6-10; 322 = 11-14; 323 = 15-19; 324 = 20-24; 325 = 25-28; 326 = 29-31; 327 = 32-36; 328 = 37-41; 329 = 42-46; 330 = 47-50; 331 = 51-54; 332 = 55-59; 333 = 60-63; 334 = 64-71; 335 = 72-75; 336 = 76-86; 337 = 87-92.
 Rehearsal numbers in act1-p089: 121 at bar 1, 122 at 15, 123 at 24, 124 at 37, 125 at 52, 126 at 61, 127 at 72, 128 at 81.
 In act1-p089 type `score/orchestra/work/act1-p089/notes.src` (a note without a length is a quarter; one line can serve several players), then run its make.py before orchestra_build.py.
+
+Second reading of act1-p007 and act1-p008, all 283 bars, by another thread (2026-12-31): 3 wrong. Bar 113 lacked the cello's pizzicato D2, and bars 216-217 had a contrabass line that is not printed (only the cello plays). Corrected.
