@@ -210,6 +210,7 @@ def marks(bars,cells,problems=problems):
         for i in range(len(n)-7):
             g=n[i:i+8]
             if sc==1 and all(e[3]=='32' and e[1]==g[0][1]+F(k,8) for k,e in enumerate(g)) and g[0][1].denominator==1:
+                if all(g[k][2]==g[k+2][2] for k in range(6)): continue        # a tremolo between two notes, not a run
                 if any(q['part']==p and q['div']==h and (q['bar'],q['beat'])<=(b,g[7][1]) and (q['toBar'],q['toBeat'])>=(b,g[0][1]) for q in own): continue
                 for a in(0,4): out['slurs'].append(dict(part=p,bar=b,div=h,beat=g[a][1],toBar=b,toDiv=h,toBeat=g[a+3][1]))
     # a line's slurs should not overlap except by sharing a note
