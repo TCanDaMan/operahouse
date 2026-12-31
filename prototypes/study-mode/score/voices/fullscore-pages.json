@@ -1,6 +1,7 @@
 {
  "about": "Which page of the full orchestral score (Schott, plate 23571, archive.org wagner23571parsifal) holds which of our bars. image = number of the picture on archive.org, page = printed page number, bars = first and last bar of the act (act1-bars.json and so on), stretch = the same bars counted in our files, rehearsal = printed rehearsal numbers seen on that page (not every one was noted). Made by counting bar lines and checking against the sung words; the first bar of a page in passages without words is a little less certain.",
  "gaps": [
+  "ALL MISSING PAGES are in the Schott study score of 1906 (plate 27200, archive.org parsifaleinbhnen01wagn, 02, 03, one volume per act): Act II bars 459-463 at volume 2 image 102, Act III bars 1-21 at volume 3 images 8-10, the end of Act III at volume 3 images 206-240. In volume 3 the printed page is the image minus 7.",
   "Page 177 (Act II, bars 459-463) is missing from the scan.",
   "Page 277 (Act III, bars 1-21) is missing; image 289 is blank.",
   "Everything after page 364 is missing: Act III, from the bar after the last one listed to 1143.",
