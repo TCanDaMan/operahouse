@@ -9,40 +9,6 @@
   "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
  },
  "poem_checked": true,
- "second_reading": {
-  "bars": [
-   11,
-   19,
-   31,
-   32,
-   37,
-   43,
-   51,
-   53,
-   61,
-   70,
-   82,
-   98,
-   107,
-   111,
-   112,
-   118,
-   128,
-   141,
-   155,
-   158,
-   185,
-   187,
-   224,
-   225,
-   227,
-   231,
-   244,
-   249
-  ],
-  "differences": [],
-  "note": "Same reader as the first reading, some bars seen shortly before. Not an independent error rate."
- },
  "statements": [
   {
    "passage": "Waking",
@@ -2371,5 +2337,95 @@
    "german": "(AMFORTAS giebt das Zeichen zum Aufbruch; der Zug entfernt sich nach dem tieferen Hintergrunde zu. GURNEMANZ, schwermüthig nachblickend, und KUNDRY, fortwährend auf dem Boden gelagert, sind zurückgeblieben. Knappen gehen ab und zu.)",
    "english": "(Amfortas gives the sign to set off; the procession moves away towards the far background. Gurnemanz, looking after it sorrowfully, and Kundry, still lying on the ground, have stayed behind. Squires come and go.)"
   }
- ]
+ ],
+ "self_check": {
+  "bars": [
+   11,
+   19,
+   31,
+   32,
+   37,
+   43,
+   51,
+   53,
+   61,
+   70,
+   82,
+   98,
+   107,
+   111,
+   112,
+   118,
+   128,
+   141,
+   155,
+   158,
+   185,
+   187,
+   224,
+   225,
+   227,
+   231,
+   244,
+   249
+  ],
+  "differences": [],
+  "note": "Same reader as the first reading, some bars seen shortly before. Not an independent error rate."
+ },
+ "second_reading": {
+  "by": "Add singers to Parsifal score",
+  "bars": [
+   2,
+   3,
+   5,
+   6,
+   10,
+   17,
+   23,
+   33,
+   71,
+   75,
+   79,
+   91,
+   92,
+   103,
+   125,
+   172,
+   182,
+   203,
+   211,
+   226,
+   233,
+   248,
+   251,
+   254,
+   255,
+   264,
+   271,
+   277
+  ],
+  "differences": [
+   {
+    "bar": 2,
+    "what": "left hand, first note: Cb4 (first), C4 (second); the flat is tied over from bar 1",
+    "right": "first"
+   },
+   {
+    "bar": 33,
+    "what": "left hand, low Ab3: tied quarter (first), new half note (second)",
+    "right": "second"
+   },
+   {
+    "bar": 71,
+    "what": "right hand, lower note: Fb4 (first), Eb4 (second)",
+    "right": "second"
+   },
+   {
+    "bar": 233,
+    "what": "right hand, first chord: F4 G#4 (first), F#4 G4 (second)",
+    "right": "first"
+   }
+  ],
+  "note": "The first reader's singer lines for bars 3, 5, 6 and 10 had come on screen before the reread, so those four are not fully independent. Marks were not compared. Outside the draw, a false tie in bar 72 was also corrected."
+ }
 }

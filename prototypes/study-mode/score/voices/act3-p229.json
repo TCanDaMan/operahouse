@@ -1,0 +1,1226 @@
+{
+ "status": "draft, not reviewed",
+ "older_checked": true,
+ "poem_checked": true,
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 229-239 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn; read from the scan's machine text",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn; read from the scan's machine text",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft); read from the scan's machine text, which is broken by the music; a line that was not clear is left out",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, pp. 74-76 (archive.org/details/11359925bsb); read from the scan's machine text, not from the page image"
+ },
+ "self_check": {
+  "bars": [
+   5,
+   15,
+   21,
+   38,
+   45,
+   51,
+   70,
+   75,
+   84,
+   93,
+   102,
+   111,
+   125,
+   136,
+   149,
+   159,
+   170,
+   174,
+   186,
+   199,
+   202,
+   219,
+   223,
+   231,
+   248,
+   253,
+   263
+  ],
+  "method": "Bars drawn at random, one from each ten, before looking; read from the scan and then compared. Same reader as the first time, so this is not an independent check.",
+  "differences": [
+   "Notes, lengths, ties, words: none in 27 bars.",
+   "Marks: hairpins or accents left out in bars 159, 231 and 263. The whole stretch was then gone through again for marks only and about 130 were added. Where a hairpin ends is not marked."
+  ]
+ },
+ "statements": [
+  {
+   "passage": "anointing, Parsifal asks",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Du salbtest mir die Füsse, das Haupt nun salbe Titurel's Genoss, dass heute noch als König er mich grüsse!",
+   "english": "You anointed my feet; now let Titurel's companion anoint my head, so that this very day he may greet me as king!",
+   "words": [
+    [
+     "Du salbtest mir",
+     "you anointed for me (said to Kundry)"
+    ],
+    [
+     "die Füsse",
+     "the feet, my feet"
+    ],
+    [
+     "das Haupt",
+     "the head (a raised word for Kopf)"
+    ],
+    [
+     "nun salbe",
+     "now let … anoint (a wish, not a command to Kundry)"
+    ],
+    [
+     "Titurel's Genoss",
+     "Titurel's companion, comrade: Gurnemanz (the subject)"
+    ],
+    [
+     "dass",
+     "so that"
+    ],
+    [
+     "heute noch",
+     "this very day"
+    ],
+    [
+     "als König",
+     "as king"
+    ],
+    [
+     "er mich grüsse",
+     "he may greet me"
+    ]
+   ],
+   "notes": [
+    "salbe",
+    "genoss",
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "Now that my feet thou'st anointed, my head the friend of Titurel must lave; for I to-day as king shall be appointed.",
+    "forman": "The feet she washed, behold, she now has ointed; my head the mate of Titurel shall balm, that yet to-day as King he here may hail me."
+   }
+  },
+  {
+   "passage": "anointing, Gurnemanz blesses",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "So ward es uns verhiessen; so segne ich dein Haupt, als König dich zu grüsen.",
+   "english": "So it was promised to us; so I bless your head, to greet you as king.",
+   "words": [
+    [
+     "So",
+     "so, in this way"
+    ],
+    [
+     "ward",
+     "was, became (old form of wurde)"
+    ],
+    [
+     "es uns verhiessen",
+     "it promised to us (solemn word, used of prophecy)"
+    ],
+    [
+     "so segne ich",
+     "so I bless"
+    ],
+    [
+     "dein Haupt",
+     "your head"
+    ],
+    [
+     "als König",
+     "as king"
+    ],
+    [
+     "dich zu grüssen",
+     "to greet you"
+    ]
+   ],
+   "notes": [
+    "verhiessen",
+    "gruesen"
+   ],
+   "older": {
+    "corder": "Aye, thus it was foretold me, my blessing on thy head: our king indeed behold we.",
+    "forman": "So promised was it we should treat thee; so hallow I thy head, as King that I may greet thee."
+   }
+  },
+  {
+   "passage": "anointing, the titles",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du Reiner! Mitleidsvoll Duldender, heilthatvoll Wissender!",
+   "english": "You pure one! Enduring one, full of compassion; knowing one, full of healing deeds!",
+   "words": [
+    [
+     "Du Reiner",
+     "you pure one"
+    ],
+    [
+     "Mitleidsvoll",
+     "full of compassion"
+    ],
+    [
+     "Duldender",
+     "one who endures, who bears suffering"
+    ],
+    [
+     "heilthatvoll",
+     "full of healing or saving deeds (Wagner's own compound)"
+    ],
+    [
+     "Wissender",
+     "one who knows"
+    ]
+   ],
+   "notes": [
+    "mitleid",
+    "titles",
+    "heilthatvoll",
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "Thou, pure one, allpitying sufferer, allknowing rescuer!",
+    "forman": "Thou, Spotless! Sufferer of fellow-pain, learner of the healing deed!",
+    "glyn": "… pure one! Patient endur'dst thou, pitying knowest thou!"
+   }
+  },
+  {
+   "passage": "anointing, the last burden",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Wie des Erlös'ten Leiden du gelitten, die letzte Last entnimm nun seinem Haupt!",
+   "english": "As you have suffered the sufferings of the redeemed one, now take the last burden from his head!",
+   "words": [
+    [
+     "Wie",
+     "as, just as"
+    ],
+    [
+     "des Erlös'ten",
+     "of the redeemed one (not \"of the Redeemer\")"
+    ],
+    [
+     "Leiden",
+     "sufferings (the object)"
+    ],
+    [
+     "du gelitten",
+     "you have suffered (hast is left out)"
+    ],
+    [
+     "die letzte Last",
+     "the last burden"
+    ],
+    [
+     "entnimm",
+     "take from, take away"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "seinem Haupt",
+     "from his head"
+    ]
+   ],
+   "notes": [
+    "erloesten"
+   ],
+   "older": {
+    "corder": "Thou who the sinner's sorrows thus hast suffered, assist his soul to cast one burden more.",
+    "forman": "Since thou hast felt his pangs whom thou redeemest, the latest load now loosen from his head.",
+    "glyn": "As the redeemed one's suff'rings thou hast …"
+   }
+  },
+  {
+   "passage": "baptism",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Mein erstes Amt verricht' ich so: Die Taufe nimm, und glaub' an den Erlöser!",
+   "english": "My first office I carry out thus: take baptism, and believe in the Redeemer!",
+   "words": [
+    [
+     "Mein erstes Amt",
+     "my first office, duty (the object)"
+    ],
+    [
+     "verricht' ich",
+     "I perform, carry out"
+    ],
+    [
+     "so",
+     "thus, like this"
+    ],
+    [
+     "Die Taufe",
+     "baptism"
+    ],
+    [
+     "nimm",
+     "take, receive (said to Kundry)"
+    ],
+    [
+     "und glaub'",
+     "and believe"
+    ],
+    [
+     "an den Erlöser",
+     "in the Redeemer"
+    ]
+   ],
+   "notes": [
+    "amt"
+   ],
+   "older": {
+    "corder": "I first fulfil my duty thus: Be thou baptised, and trust in the Redeemer!",
+    "forman": "My foremost charge fulfil I so: be thou baptised, believe in the Redeemer!",
+    "glyn": "… baptized be, and trust in the Redeemer"
+   }
+  },
+  {
+   "passage": "the meadow",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wie dünkt mich doch die Aue heut' so schön!",
+   "english": "How beautiful the meadow seems to me today!",
+   "words": [
+    [
+     "Wie … so schön",
+     "how … so beautiful"
+    ],
+    [
+     "dünkt mich",
+     "seems to me (old word)"
+    ],
+    [
+     "doch",
+     "adds feeling: really, after all"
+    ],
+    [
+     "die Aue",
+     "the meadow, water-meadow (poetic)"
+    ],
+    [
+     "heut'",
+     "today"
+    ]
+   ],
+   "notes": [
+    "aue"
+   ],
+   "older": {
+    "corder": "How fair the fields and meadows seem to-day!",
+    "forman": "How fair to-day the fields before me seem!",
+    "glyn": "Meseems to-day the meadow-land so fair!"
+   }
+  },
+  {
+   "passage": "the wonder-flowers",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wohl traf ich Wunderblumen an, die bis zum Haupte süchtig mich umrankten; doch sah' ich nie so mild und zart die Halme, Blüthen und Blumen, noch duftet' all so kindisch hold, und sprach so lieblich traut zu mir.",
+   "english": "I did once meet with wondrous flowers that twined around me, craving, right up to my head; but I never saw the stalks, blossoms and flowers so mild and tender, nor did it all smell so childlike and lovely, and speak to me so sweetly and familiarly.",
+   "words": [
+    [
+     "Wohl",
+     "indeed, it is true (not \"well\")"
+    ],
+    [
+     "traf ich … an",
+     "I met with, came upon"
+    ],
+    [
+     "Wunderblumen",
+     "wonder-flowers, magic flowers"
+    ],
+    [
+     "die",
+     "which"
+    ],
+    [
+     "bis zum Haupte",
+     "up to the head"
+    ],
+    [
+     "süchtig",
+     "craving, with sick longing"
+    ],
+    [
+     "mich umrankten",
+     "twined around me, as vines do"
+    ],
+    [
+     "doch sah' ich nie",
+     "but I never saw"
+    ],
+    [
+     "so mild und zart",
+     "so mild and tender"
+    ],
+    [
+     "die Halme",
+     "the stalks, blades of grass"
+    ],
+    [
+     "Blüthen und Blumen",
+     "blossoms and flowers"
+    ],
+    [
+     "noch duftet' all",
+     "nor did everything give off scent"
+    ],
+    [
+     "so kindisch hold",
+     "so lovely in a childlike way"
+    ],
+    [
+     "und sprach",
+     "and spoke"
+    ],
+    [
+     "so lieblich traut",
+     "so sweetly, familiarly"
+    ],
+    [
+     "zu mir",
+     "to me"
+    ]
+   ],
+   "notes": [
+    "suechtig",
+    "kindisch",
+    "wunderblumen"
+   ],
+   "older": {
+    "corder": "Many a magic flow'r I've seen, which sought to clasp me in its baneful twinings; but none I've seen so sweet as here, these tendrils bursting with blossom, whose scent recals my childhood's days and speaks of loving trust to me.",
+    "forman": "With wonder-flowers once I met that wound me to the head in clinging garlands; yet never looked so soft and still the grass, the blossoms and flowers, nor sent me so childhoodlike a smell, nor spoke so heart-to-heart with me.",
+    "glyn": "Once upon magic flowers I chanced, up to my head in baneful tendrils twining; … nor spake with charm so dear to me."
+   }
+  },
+  {
+   "passage": "Good Friday magic",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das ist Charfreitags-Zauber, Herr!",
+   "english": "That is Good Friday magic, lord!",
+   "words": [
+    [
+     "Das ist",
+     "that is"
+    ],
+    [
+     "Charfreitags-",
+     "of Good Friday"
+    ],
+    [
+     "Zauber",
+     "magic, spell, enchantment"
+    ],
+    [
+     "Herr",
+     "lord, sir"
+    ]
+   ],
+   "notes": [
+    "charfreitag",
+    "herr-parsifal"
+   ],
+   "older": {
+    "corder": "That is Good-Friday's spell, my lord!",
+    "forman": "That is Good-Friday's-wonder, Lord!"
+   }
+  },
+  {
+   "passage": "day of pain",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Oh, Wehe, des höchsten Schmerzentag's!",
+   "english": "Oh, woe, for the day of highest pain!",
+   "words": [
+    [
+     "Oh, Wehe",
+     "oh, woe, alas"
+    ],
+    [
+     "des höchsten",
+     "for the highest, greatest (the of-form after Wehe)"
+    ],
+    [
+     "Schmerzentag's",
+     "day of pains, of sorrows"
+    ]
+   ],
+   "notes": [
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "Alas, that day of agony!",
+    "forman": "Alas, the day of every grief!",
+    "glyn": "Alas then, the day of woe and pain!"
+   }
+  },
+  {
+   "passage": "should not all mourn",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Da sollte, wähn' ich, was da blüht, was athmet, lebt und wiederlebt, nur trauern, ach! und weinen?",
+   "english": "Then, I would think, should not whatever blooms, whatever breathes, lives and lives again, only mourn, ah! and weep?",
+   "words": [
+    [
+     "Da",
+     "then, on such a day"
+    ],
+    [
+     "sollte",
+     "should, ought to"
+    ],
+    [
+     "wähn' ich",
+     "I suppose, I imagine (perhaps wrongly)"
+    ],
+    [
+     "was da blüht",
+     "whatever blooms"
+    ],
+    [
+     "was athmet",
+     "whatever breathes"
+    ],
+    [
+     "lebt und wiederlebt",
+     "lives and lives again"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "trauern",
+     "mourn"
+    ],
+    [
+     "ach",
+     "ah, alas"
+    ],
+    [
+     "und weinen",
+     "and weep"
+    ]
+   ],
+   "notes": [
+    "waehnen",
+    "question"
+   ],
+   "older": {
+    "corder": "Now surely everything that thrives, that breathes and lives and lives again, should only mourn and sorrow?",
+    "forman": "The day, meseems, when all that blooms, that breathes, and lives and lives again, should weep and show but sadness?"
+   }
+  },
+  {
+   "passage": "not so",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Du sieh'st, das ist nicht so.",
+   "english": "You see, it is not so.",
+   "words": [
+    [
+     "Du sieh'st",
+     "you see"
+    ],
+    [
+     "das ist nicht so",
+     "that is not so"
+    ]
+   ],
+   "notes": [],
+   "older": {
+    "corder": "Thou see'st, that is not so.",
+    "forman": "Thou see'st it is not so.",
+    "glyn": "Thou seest, that is not so."
+   }
+  },
+  {
+   "passage": "tears of repentance",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Des Sünder's Reuethränen sind es, die heut' mit heil'gem Thau beträufet Flur und Au': der liess sie so gedeihen.",
+   "english": "It is the sinner's tears of repentance that have today sprinkled field and meadow with holy dew: this made them flourish so.",
+   "words": [
+    [
+     "Des Sünder's",
+     "the sinner's"
+    ],
+    [
+     "Reuethränen",
+     "tears of remorse, of repentance"
+    ],
+    [
+     "sind es, die",
+     "it is … that"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "mit heil'gem Thau",
+     "with holy dew"
+    ],
+    [
+     "beträufet",
+     "have sprinkled, dripped on (haben is left out)"
+    ],
+    [
+     "Flur und Au'",
+     "field and meadow (the object)"
+    ],
+    [
+     "der",
+     "this, meaning the dew"
+    ],
+    [
+     "liess sie so gedeihen",
+     "let them flourish so"
+    ]
+   ],
+   "notes": [
+    "reue",
+    "der-thau"
+   ],
+   "older": {
+    "corder": "The sad repentant tears of sinners have here with holy rain besprinkled field and plain, and made them glow with beauty.",
+    "forman": "The sinner's tears of sorrow is it that sprinkle field and plain to-day with holy rain, in which they thus have thriven.",
+    "glyn": "… the sinner's tear repentant, that now with holy dew … field and mead bestrew …"
+   }
+  },
+  {
+   "passage": "creation rejoices",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Nun freu't sich alle Kreatur auf des Erlöser's holder Spur, will ihr Gebet ihm weihen.",
+   "english": "Now every creature rejoices on the Redeemer's lovely track, and wants to dedicate its prayer to him.",
+   "words": [
+    [
+     "Nun",
+     "now"
+    ],
+    [
+     "freu't sich",
+     "rejoices, is glad"
+    ],
+    [
+     "alle Kreatur",
+     "every creature, all creation"
+    ],
+    [
+     "auf … holder Spur",
+     "on the lovely, gracious track or trace"
+    ],
+    [
+     "des Erlöser's",
+     "of the Redeemer"
+    ],
+    [
+     "will",
+     "wants to (not \"will\")"
+    ],
+    [
+     "ihr Gebet",
+     "its prayer (Kreatur is feminine)"
+    ],
+    [
+     "ihm weihen",
+     "dedicate to him"
+    ]
+   ],
+   "notes": [
+    "spur",
+    "kreatur"
+   ],
+   "older": {
+    "corder": "All earthly creatures in delight at the Redeemer's trace so bright uplift their pray'rs of duty.",
+    "forman": "Each living thing upon its place is glad at the Redeemer's trace, to whom in prayer its thanks are given;",
+    "glyn": "Now all creation doth rejoice herein the Saviour's love to trace …"
+   }
+  },
+  {
+   "passage": "looks up to man",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Ihn selbst am Kreuze kann sie nicht erschauen: da blickt sie zum erlös'ten Menschen auf; der fühlt sich frei von Sündenlast und Grauen, durch Gottes Liebesopfer rein und heil:",
+   "english": "Him himself, on the cross, it cannot see: so it looks up to redeemed man, who feels free from the burden of sin and from dread, pure and whole through God's sacrifice of love:",
+   "words": [
+    [
+     "Ihn selbst",
+     "him himself (the Redeemer; the object)"
+    ],
+    [
+     "am Kreuze",
+     "on the cross"
+    ],
+    [
+     "kann sie nicht",
+     "it (creation) cannot"
+    ],
+    [
+     "erschauen",
+     "see, behold (raised word)"
+    ],
+    [
+     "da",
+     "so, then"
+    ],
+    [
+     "blickt sie … auf",
+     "it looks up"
+    ],
+    [
+     "zum erlös'ten Menschen",
+     "to redeemed man, the redeemed human being"
+    ],
+    [
+     "der fühlt sich frei",
+     "he feels free"
+    ],
+    [
+     "von Sündenlast",
+     "from the burden of sin"
+    ],
+    [
+     "und Grauen",
+     "and dread, horror"
+    ],
+    [
+     "durch Gottes Liebesopfer",
+     "through God's sacrifice of love"
+    ],
+    [
+     "rein und heil",
+     "pure and whole, healed"
+    ]
+   ],
+   "notes": [
+    "mensch",
+    "heil",
+    "suendenlast"
+   ],
+   "older": {
+    "corder": "To see Him on the Cross they have no power: and so they smile upon redeemed man, who, feeling freed, with dread no more doth cower, through God's love-sacrifice made clean and pure:",
+    "forman": "to see him on the cross is not its dower: so looks it up to man whom he redeemed, who feels himself unyoked from sin's and terror's power, by God's love-offering unstained and whole:",
+    "glyn": "… it therefore looketh up to man redeemed; who thus set free, from evil doing fleeth, by Love's great Sacrifice made pure and whole:"
+   }
+  },
+  {
+   "passage": "stalk and flower",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "das merkt nun Halm und Blume auf den Auen, dass heut' des Menschen Fuss sie nicht zertritt, doch wohl wie Gott mit himmlischer Geduld sich sein erbarmt' und für ihn litt der Mensch auch heut' in frommer Huld sie schont mit sanftem Schritt.",
+   "english": "stalk and flower in the meadows now notice this, that today man's foot does not trample them, but that, just as God with heavenly patience took pity on him and suffered for him, man too today, in devout kindness, spares them with a gentle step.",
+   "words": [
+    [
+     "das merkt",
+     "notice this (das is the object)"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "Halm und Blume",
+     "stalk (blade) and flower"
+    ],
+    [
+     "auf den Auen",
+     "in the meadows"
+    ],
+    [
+     "dass heut'",
+     "that today"
+    ],
+    [
+     "des Menschen Fuss",
+     "man's foot"
+    ],
+    [
+     "sie nicht zertritt",
+     "does not trample them"
+    ],
+    [
+     "doch wohl",
+     "but surely, but rather"
+    ],
+    [
+     "wie Gott",
+     "as God"
+    ],
+    [
+     "mit himmlischer Geduld",
+     "with heavenly patience"
+    ],
+    [
+     "sich sein erbarmt'",
+     "took pity on him (sein = of him, NOT \"his\")"
+    ],
+    [
+     "und für ihn litt",
+     "and suffered for him"
+    ],
+    [
+     "der Mensch auch heut'",
+     "man too today"
+    ],
+    [
+     "in frommer Huld",
+     "in devout, reverent kindness"
+    ],
+    [
+     "sie schont",
+     "spares them"
+    ],
+    [
+     "mit sanftem Schritt",
+     "with a gentle step"
+    ]
+   ],
+   "notes": [
+    "sein-genitive",
+    "mensch"
+   ],
+   "older": {
+    "corder": "And now perceives each blade and meadow-flower that mortal foot to-day it need not dread; for, as the Lord in pity man did spare, and in His mercy for him bled, all men will keep, with pious care, to-day a tender tread.",
+    "forman": "now feel, upon the meadows, grass and flower that foot of man to-day they need not dread; but lo, as God in his long-suffering had thought of man and for him bled, so man to-day has care for everything, and tender makes his tread."
+   }
+  },
+  {
+   "passage": "thanks",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Das dankt dann alle Kreatur, was all' da blüht und bald erstirbt, da sie entsündigte Natur heut' ihren Unschuld'stag erwirbt.",
+   "english": "For this, then, every creature gives thanks, all that blooms there and soon dies, since it, nature cleansed of sin, today gains its day of innocence.",
+   "words": [
+    [
+     "Das dankt",
+     "gives thanks for this (das is the object)"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "alle Kreatur",
+     "every creature, all creation"
+    ],
+    [
+     "was all' da blüht",
+     "all that blooms there"
+    ],
+    [
+     "und bald erstirbt",
+     "and soon dies away"
+    ],
+    [
+     "da",
+     "since, because"
+    ],
+    [
+     "sie",
+     "it, she (as printed in the score)"
+    ],
+    [
+     "entsündigte Natur",
+     "nature cleansed of sin"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "ihren Unschuld'stag",
+     "its day of innocence"
+    ],
+    [
+     "erwirbt",
+     "earns, gains"
+    ]
+   ],
+   "notes": [
+    "da-sie",
+    "kreatur"
+   ],
+   "older": {
+    "corder": "Then thanks the whole creation makes, with all that flow'rs and fast goes hence, that trespass-pardoned Nature wakes now to her day of Innocence.",
+    "forman": "Thankful are things of every name that bloom and fleetly fade away, the world, unburdened of its blame, of sinlessness has earned its day."
+   }
+  },
+  {
+   "passage": "I saw them wither",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ich sah' sie welken, die einst mir lachten: ob heut' sie nach Erlösung schmachten?",
+   "english": "I saw them wither, they who once laughed to me: do they, I wonder, long for redemption today?",
+   "words": [
+    [
+     "Ich sah' sie welken",
+     "I saw them wither, fade"
+    ],
+    [
+     "die einst",
+     "who once"
+    ],
+    [
+     "mir lachten",
+     "laughed to me, smiled at me (not \"laughed at me\")"
+    ],
+    [
+     "ob",
+     "whether, I wonder if"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "sie nach Erlösung",
+     "they … for redemption"
+    ],
+    [
+     "schmachten",
+     "languish, thirst, long"
+    ]
+   ],
+   "notes": [
+    "lachen",
+    "wunderblumen",
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "I saw my scornful mockers wither: now look they for forgiveness hither?",
+    "forman": "Who smiled on me, I saw them wither: to-day for healing yearn they hither?",
+    "glyn": "I saw them wither, once bright in laughter: deliv'rance do they now yearn …"
+   }
+  },
+  {
+   "passage": "the meadow laughs",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Auch deine Thräne ward zum Segensthaue: du weinest, sieh, es lacht die Aue!",
+   "english": "Your tear too became a dew of blessing: you weep, and see, the meadow laughs!",
+   "words": [
+    [
+     "Auch deine Thräne",
+     "your tear too (said to Kundry)"
+    ],
+    [
+     "ward zum",
+     "became, turned into the"
+    ],
+    [
+     "Segensthaue",
+     "dew of blessing"
+    ],
+    [
+     "du weinest",
+     "you weep"
+    ],
+    [
+     "sieh",
+     "see, look"
+    ],
+    [
+     "es lacht die Aue",
+     "the meadow laughs (es only fills the first place)"
+    ]
+   ],
+   "notes": [
+    "lachen",
+    "aue"
+   ],
+   "older": {
+    "corder": "Like blessed sweet dew a tear from thee too floweth: thou weepest, see! the landscape gloweth.",
+    "forman": "Thy eyes, as well, a dew of blessing yield: thou weepest, lo! how laughs the field.",
+    "glyn": "And thine the tear that dew of blessing showers: thou weepest, … how smile the flowers!"
+   }
+  },
+  {
+   "passage": "noon",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Mittag: die Stund' ist da.",
+   "english": "Noon: the hour has come.",
+   "words": [
+    [
+     "Mittag",
+     "midday, noon"
+    ],
+    [
+     "die Stund'",
+     "the hour"
+    ],
+    [
+     "ist da",
+     "is here, has come"
+    ]
+   ],
+   "notes": [],
+   "older": {
+    "corder": "Mid-day. The hour has come:",
+    "forman": "Mid-day. The hour is here:"
+   }
+  },
+  {
+   "passage": "to the castle",
+   "lines": [
+    "gur"
+   ],
+   "singers": "Gurnemanz (bass)",
+   "german": "Gestatte, Herr, dass dein Knecht dich geleite!",
+   "english": "Allow, lord, that your servant escort you!",
+   "words": [
+    [
+     "Gestatte",
+     "permit, allow"
+    ],
+    [
+     "Herr",
+     "lord"
+    ],
+    [
+     "dass",
+     "that"
+    ],
+    [
+     "dein Knecht",
+     "your servant"
+    ],
+    [
+     "dich geleite",
+     "may escort, accompany you"
+    ]
+   ],
+   "notes": [
+    "herr-parsifal",
+    "knecht",
+    "poem-changes"
+   ],
+   "older": {
+    "corder": "Permit, my lord, thy servant hence to lead thee!",
+    "forman": "be granted, Lord, that hence thy server lead thee!",
+    "glyn": "Permit, my lord, that thy servant may lead thee!"
+   }
+  }
+ ],
+ "notes": {
+  "mitleid": {
+   "flag": "loaded word",
+   "text": "Mitleid, literally \"suffering with\", is the key word of the whole work: the promised fool is made wise durch Mitleid, \"through compassion\". Corder and Glyn say \"pity\", which can sound like looking down on someone. Forman's \"fellow-pain\" is the literal sense."
+  },
+  "salbe": {
+   "flag": "easy to get wrong",
+   "text": "salbe is not an order to Kundry. It is a wish about a third person: \"let Titurel's companion anoint\". Kundry has done the feet; Gurnemanz is to do the head."
+  },
+  "genoss": {
+   "flag": "old word",
+   "text": "Genoss, today Genosse, is a companion or comrade in arms. Titurel founded the Grail castle, and Gurnemanz served beside him. Today the word also suggests a party comrade, which is not meant."
+  },
+  "verhiessen": {
+   "flag": "loaded word",
+   "text": "verheissen is to promise in the way a prophecy or scripture promises, not the everyday versprechen. It points back to the Grail's promise of a pure fool, made wise through compassion."
+  },
+  "titles": {
+   "flag": "loaded word",
+   "text": "The three titles echo the promise about the reine Thor, the pure fool, durch Mitleid wissend, \"knowing through compassion\". Reiner, Mitleid and Wissender are its words. The fool, Thor, is the word left out. Corder's \"allknowing rescuer\" is not what the German says."
+  },
+  "heilthatvoll": {
+   "flag": "Wagner's own word",
+   "text": "A compound of Heil (healing, wholeness, salvation), That (deed) and voll (full). Heil means both cure and salvation, and English has to pick; \"healing\" stays nearest to the wound that has to be closed."
+  },
+  "erloesten": {
+   "flag": "disputed",
+   "text": "Wagner writes des Erlös'ten, the one who IS redeemed, not des Erlösers, the Redeemer. He does not say who that is. It is often taken as Amfortas, whose pain Parsifal felt in Act II. The line can also be heard as speaking of Parsifal's own head, since that is the head being anointed. We keep \"the redeemed one\" and \"his\", and do not settle it. The old versions differ too: Corder writes \"the sinner's sorrows\", Forman turns it round to \"his pangs whom thou redeemest\", and Glyn keeps \"the redeemed one's\"."
+  },
+  "amt": {
+   "flag": "loaded word",
+   "text": "Amt is an official duty, and also a church service. It is the same word Titurel and Amfortas use for serving the Grail, so Parsifal's first act as king is a priestly one."
+  },
+  "aue": {
+   "flag": "old word",
+   "text": "Aue is a poetic word for a green meadow, often one near water. Church songs use it too, for the green pastures of the psalm. It comes back at the end of the scene, when die Aue \"laughs\"."
+  },
+  "suechtig": {
+   "flag": "loaded word",
+   "text": "süchtig comes from Sucht, an old word for sickness that came to mean craving; today it means addicted. The flowers clung to him with a sick longing. \"Eager\" would be too mild."
+  },
+  "kindisch": {
+   "flag": "easy to get wrong",
+   "text": "Today kindisch means childish, as a reproach. Here it has its older sense, childlike, and is praise."
+  },
+  "wunderblumen": {
+   "flag": "loaded word",
+   "text": "He means the Flowermaidens of Klingsor's magic garden in Act II."
+  },
+  "charfreitag": {
+   "flag": "loaded word",
+   "text": "The Char- (today Kar-) in Charfreitag is an old word for grief or lament. The German name for the day is \"Friday of mourning\", not \"good\". That is why Parsifal answers with Wehe, \"woe\". Zauber is also the word for Klingsor's magic; here it is nature's."
+  },
+  "herr-parsifal": {
+   "flag": "a choice",
+   "text": "Herr can be \"sir\", \"lord\" or, of God, \"the Lord\". Gurnemanz is speaking to Parsifal, his new king, so we write \"lord\" with a small letter."
+  },
+  "waehnen": {
+   "flag": "loaded word",
+   "text": "wähnen is to believe something that may well be mistaken; Wahn, delusion, is one of Wagner's great words. Parsifal half knows that he may be wrong, and Gurnemanz then says so."
+  },
+  "question": {
+   "flag": "a choice",
+   "text": "The German has no \"not\": it says \"then should all things only mourn?\" and the score ends it with a question mark. We write \"should not\" because plain English needs it to carry the same sense."
+  },
+  "reue": {
+   "flag": "loaded word",
+   "text": "Reue is remorse for what one has done. Kundry has just been baptised and wept, so the general sentence also describes her. The German does not name her."
+  },
+  "der-thau": {
+   "flag": "easy to get wrong",
+   "text": "der is masculine and singular, so it points to the dew, der Thau, not to the tears."
+  },
+  "spur": {
+   "flag": "easy to get wrong",
+   "text": "sich freuen auf usually means \"look forward to\", but that needs a different ending. holder Spur says where: on the path or trace that the Redeemer has left."
+  },
+  "kreatur": {
+   "flag": "loaded word",
+   "text": "Kreatur is the church word for everything God made, not just animals. It is feminine, so all the later sie and ihr, \"she\" and \"her\", mean creation; English says \"it\"."
+  },
+  "mensch": {
+   "flag": "a choice",
+   "text": "der Mensch is the human being, women and men alike. The word is masculine in German. We use \"man\" in the old general sense because the sentence goes on with \"he\" and \"his foot\"."
+  },
+  "heil": {
+   "flag": "loaded word",
+   "text": "heil is whole, unhurt, and shares its root with Heil, salvation, and with heilen, to heal. Amfortas's open wound is the opposite of heil."
+  },
+  "sein-genitive": {
+   "flag": "easy to get wrong",
+   "text": "sein looks like \"his\" but is an old \"of him\", which sich erbarmen requires: God took pity on him, on man."
+  },
+  "da-sie": {
+   "flag": "sung text",
+   "text": "This vocal score clearly prints da sie entsündigte Natur, \"since it, nature cleansed of sin\". Wagner's 1877 poem and Glyn's 1904 vocal score both have da die entsündigte Natur, \"since nature, cleansed of sin\". So sie is probably a misprint here; the full score should settle it. We keep the print for now."
+  },
+  "lachen": {
+   "flag": "loaded word",
+   "text": "lachen with mir is a friendly laugh or smile, not mockery. The word matters: Kundry is cursed because she laughed at the suffering Christ. A few lines later it is the meadow that laughs. Corder's \"my scornful mockers\" takes it as mockery; Forman's \"who smiled on me\" is nearer."
+  },
+  "knecht": {
+   "flag": "loaded word",
+   "text": "Knecht is a servant or farmhand, a low word. Gurnemanz, the old knight, uses it humbly of himself. It is related to the English knight, but does not mean one."
+  },
+  "gruesen": {
+   "flag": "sung text",
+   "text": "The score prints grü- sen with one s, across a long note. That looks like a misprint for grüssen, \"to greet\", which is how the word is spelled a page earlier in grüsse. We keep the print."
+  },
+  "suendenlast": {
+   "flag": "sung text",
+   "text": "The poem printed in 1877 has Sünden-Angst, \"fear of sin\". The score has Sündenlast, \"burden of sin\", and so does Glyn's 1904 vocal score. We follow the score."
+  },
+  "poem-changes": {
+   "flag": "sung text",
+   "text": "Small differences between the 1877 poem and the sung words: the poem has Salbtest du mir auch die Füsse, \"if you anointed my feet too\" (sung: Du salbtest mir die Füsse); mitleidvoll (sung: Mitleidsvoll); O weh' (sung: Oh, Wehe); die mir lachten (sung: die einst mir lachten, \"who once\"); and dass dich dein Knecht geleite (sung: dass dein Knecht dich geleite)."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "(nimmt Kundry sanft das Fläschchen ab und reicht es Gurnemanz.)",
+   "english": "(gently takes the small flask from Kundry and hands it to Gurnemanz.)"
+  },
+  {
+   "bar": 13,
+   "beat": 0,
+   "german": "(Mit dem Folgenden schüttet Gurnemanz das Fläschchen vollends auf Parsifal's Haupt aus, reibt diess sanft und faltet dann die Hände darüber.)",
+   "english": "(During what follows Gurnemanz pours out the rest of the flask on Parsifal's head, rubs it gently and then folds his hands over it.)"
+  },
+  {
+   "bar": 44,
+   "beat": 0,
+   "german": "(schöpft unvermerkt Wasser aus dem Quelle, neigt sich zu der vor ihm noch knieenden Kundry und netzt ihr das Haupt).",
+   "english": "(unnoticed, draws water from the spring, bends down to Kundry, who is still kneeling before him, and wets her head.)"
+  },
+  {
+   "bar": 58,
+   "beat": 0,
+   "german": "(Kundry senkt das Haupt tief zur Erde; sie scheint heftig zu weinen.)",
+   "english": "(Kundry bows her head low to the ground; she seems to be weeping hard.)"
+  },
+  {
+   "bar": 68,
+   "beat": 0,
+   "german": "(Parsifal wendet sich um und blickt mit sanfter Entzückung auf Wald und Wiese, welche jetzt im Vormittagslichte leuchten.)",
+   "english": "(Parsifal turns round and looks with gentle delight at wood and meadow, which now glow in the morning light.)"
+  },
+  {
+   "bar": 202,
+   "beat": 0,
+   "german": "(Kundry hat langsam wieder das Haupt erhoben, und blickt feuchten Auges, ernst und ruhig bittend zu Parsifal auf.)",
+   "english": "(Kundry has slowly raised her head again and looks up at Parsifal with moist eyes, gravely and calmly pleading.)"
+  },
+  {
+   "bar": 232,
+   "beat": 0,
+   "german": "(Er küsst sie sanft auf die Stirne.)",
+   "english": "(He kisses her gently on the forehead.)"
+  },
+  {
+   "bar": 246,
+   "beat": 2,
+   "german": "(Gurnemanz hat seinen Gralsrittermantel herbeigeholt; er und Kundry bekleiden Parsifal damit. Parsifal ergreift feierlich den Speer und folgt mit Kundry dem langsam geleitenden Gurnemanz.)",
+   "english": "(Gurnemanz has fetched his Grail knight's cloak; he and Kundry put it on Parsifal. Parsifal solemnly takes up the spear and, with Kundry, follows Gurnemanz, who slowly leads the way.)"
+  },
+  {
+   "bar": 254,
+   "beat": 0,
+   "german": "(Die Gegend verwandelt sich sehr allmählich, ähnlicher Weise wie im ersten Aufzuge, nur von rechts nach links. Nachdem die Drei eine Zeitlang sichtbar geblieben, verschwinden sie gänzlich, als der Wald sich immer mehr verliert und dagegen Felsengewölbe näher rücken.)",
+   "english": "(The scenery changes very gradually, in a similar way as in the first act, only from right to left. After the three have stayed visible for a while, they disappear completely, as the wood recedes more and more and rocky vaults draw nearer in its place.)"
+  }
+ ]
+}

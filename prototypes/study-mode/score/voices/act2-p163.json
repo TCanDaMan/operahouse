@@ -1,0 +1,2425 @@
+{
+ "status": "draft, not reviewed",
+ "sources": {
+  "sung": "Words under the notes: vocal score, Schott, Mainz 1882, pp. 163-174 (archive.org/details/parsifaleinbhn00wage), read from the page image",
+  "poem": "Wagner's printed poem, Schott, Mainz 1877, archive.org/details/11359925bsb, read from the scan's machine text, not from the page image",
+  "corder": "H. L. and F. Corder, in the libretto dated 1880 by archive.org/details/parsifalfestival1880wagn",
+  "forman": "Alfred Forman, Parsifal in English Verse, 1899, archive.org/details/parsifalinenglis00wagn",
+  "glyn": "M. H. Glyn, vocal score arr. Klindworth, 1904, archive.org/details/parsifalstagecon00wagn (also parsifalsacredfe00wagnuoft)",
+  "older_note": "Read from the scans' machine text; unclear words were left out rather than guessed."
+ },
+ "poem_checked": true,
+ "older_checked": true,
+ "second_reading": {},
+ "statements": [
+  {
+   "passage": "The name",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Riefest du mich Namenlosen?",
+   "english": "Did you call me, the one without a name?",
+   "words": [
+    [
+     "Riefest du",
+     "did you call"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "Namenlosen",
+     "the nameless one"
+    ]
+   ],
+   "older": {
+    "corder": "Calledst thou me, who am nameless?",
+    "forman": "Me did'st thou call to, me the nameless?",
+    "glyn": "Calledst thou to me, the nameless?"
+   },
+   "notes": [
+    "namenlos"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Dich nannt' ich, thör'ger Reiner, „Fal parsi“ Dich, reinen Thoren: „ParsiFal“.",
+   "english": "I named you, foolish pure one, \"Fal parsi\"; you, the pure fool, \"Parsifal\".",
+   "words": [
+    [
+     "Dich",
+     "you"
+    ],
+    [
+     "nannt' ich",
+     "I named, I called"
+    ],
+    [
+     "thör'ger",
+     "foolish"
+    ],
+    [
+     "Reiner",
+     "pure one"
+    ],
+    [
+     "„Fal parsi“",
+     "(Wagner's supposed Arabic: fool, pure)"
+    ],
+    [
+     "Dich",
+     "you"
+    ],
+    [
+     "reinen",
+     "pure"
+    ],
+    [
+     "Thoren",
+     "fool"
+    ],
+    [
+     "„ParsiFal“",
+     "pure fool; the name Parsifal"
+    ]
+   ],
+   "older": {
+    "corder": "I named thee, foolish pure one, \"Fal parsi\", Thou, guileless Fool, art \"Parsifal\".",
+    "forman": "I named thee, thee the fool-like Pure, \"Fal parsi,\" the spotless Fool-like, \"Parsifal.\"",
+    "glyn": "Thee named I, foolish pure one, \"Fal parsi,\" thee pure in folly Parsifal!"
+   },
+   "notes": [
+    "thor",
+    "falparsi"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "So rief, als in arab'schem Land er verschied, dein Vater Gamuret dem Sohne zu, den er, im Mutterschoss verschlossen, mit diesen Namen sterbend grüsste;",
+   "english": "So your father Gamuret, when he passed away in an Arabian land, called to his son, whom, still enclosed in his mother's womb, he greeted, dying, with this name;",
+   "words": [
+    [
+     "So rief … zu",
+     "so called out to"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "in arab'schem Land",
+     "in an Arabian land"
+    ],
+    [
+     "er verschied",
+     "he departed, died"
+    ],
+    [
+     "dein Vater",
+     "your father"
+    ],
+    [
+     "Gamuret",
+     "Gamuret (name)"
+    ],
+    [
+     "dem Sohne",
+     "the son"
+    ],
+    [
+     "den er",
+     "whom he"
+    ],
+    [
+     "im Mutterschoss",
+     "in the mother's womb"
+    ],
+    [
+     "verschlossen",
+     "enclosed"
+    ],
+    [
+     "mit diesen Namen",
+     "with this name"
+    ],
+    [
+     "sterbend",
+     "dying"
+    ],
+    [
+     "grüsste",
+     "greeted"
+    ]
+   ],
+   "older": {
+    "corder": "'Twas by this name he, dying, called thee.",
+    "forman": "whom, in his mother's womb yet hidden, with name of Parsifal he greeted",
+    "glyn": "e'en so his unborn child he greeted, and as he named thee, died thy father"
+   },
+   "notes": [
+    "gamuret",
+    "greets",
+    "diesen"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "ihn dir zu künden, harrt' ich deiner hier:",
+   "english": "to make it known to you I have waited for you here:",
+   "words": [
+    [
+     "ihn",
+     "it (the name; der Name is masculine)"
+    ],
+    [
+     "dir",
+     "to you"
+    ],
+    [
+     "zu künden",
+     "to make known"
+    ],
+    [
+     "harrt' ich",
+     "I waited, I was waiting"
+    ],
+    [
+     "deiner",
+     "for you"
+    ],
+    [
+     "hier",
+     "here"
+    ]
+   ],
+   "older": {
+    "corder": "Here have I tarried this but to disclose",
+    "forman": "To thee to tell it here in wait I stayed",
+    "glyn": "and this to tell thee waiting thee I stayed"
+   },
+   "notes": [
+    "harren",
+    "kunde"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "was zog dich her, wenn nicht der Kunde Wunsch?",
+   "english": "what drew you here, if not the wish for tidings?",
+   "words": [
+    [
+     "was",
+     "what"
+    ],
+    [
+     "zog dich her",
+     "drew you here"
+    ],
+    [
+     "wenn nicht",
+     "if not"
+    ],
+    [
+     "der Kunde",
+     "of tidings, of knowledge"
+    ],
+    [
+     "Wunsch",
+     "wish, desire"
+    ]
+   ],
+   "older": {
+    "corder": "What drew thee here, if not desire to know?",
+    "forman": "what brought thee, were it not the tidings' need?",
+    "glyn": "what drew thee here, if not the wish to know?"
+   },
+   "notes": [
+    "kunde"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nie sah ich, nie träumte mir, was jetzt ich schau', und was mit Bangen mich erfüllt.",
+   "english": "Never have I seen, never did I dream, what I now behold and what fills me with dread.",
+   "words": [
+    [
+     "Nie",
+     "never"
+    ],
+    [
+     "sah ich",
+     "I saw"
+    ],
+    [
+     "nie",
+     "never"
+    ],
+    [
+     "träumte mir",
+     "did it come to me in a dream"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "jetzt",
+     "now"
+    ],
+    [
+     "ich schau'",
+     "I behold"
+    ],
+    [
+     "und was",
+     "and what"
+    ],
+    [
+     "mit Bangen",
+     "with dread, with anxious fear"
+    ],
+    [
+     "mich erfüllt",
+     "fills me"
+    ]
+   ],
+   "older": {
+    "corder": "I saw ne'er, I pictured ne'er what here I see, and which impresses me with awe.",
+    "forman": "I never yet beheld or dreamed what now I see, and what o'er-burdens me with dread.",
+    "glyn": "Ne'er saw I, ne'er dreamed yet, what now I view, and e'en with dread it filleth me."
+   },
+   "notes": [
+    "bangen"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Entblüh'test du auch diesem Blumenhaine?",
+   "english": "Did you too blossom from this grove of flowers?",
+   "words": [
+    [
+     "Entblüh'test du",
+     "did you bloom out of"
+    ],
+    [
+     "auch",
+     "too, also"
+    ],
+    [
+     "diesem",
+     "this"
+    ],
+    [
+     "Blumenhaine",
+     "grove of flowers"
+    ]
+   ],
+   "older": {
+    "corder": "And bloomest thou too in this flower-garden?",
+    "forman": "Hast thou too blossomed from the flower-thicket?",
+    "glyn": "And flow'rest thou too in this grove of flowers?"
+   },
+   "notes": [
+    "entbluehen"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nein, Parsifal, du thör'ger Reiner!",
+   "english": "No, Parsifal, you foolish pure one!",
+   "words": [
+    [
+     "Nein",
+     "no"
+    ],
+    [
+     "Parsifal",
+     "Parsifal"
+    ],
+    [
+     "du",
+     "you"
+    ],
+    [
+     "thör'ger",
+     "foolish"
+    ],
+    [
+     "Reiner",
+     "pure one"
+    ]
+   ],
+   "older": {
+    "corder": "Nay, Parsifal, thou foolish pure one!",
+    "forman": "No, Parsifal, thou fool-like Pure!",
+    "glyn": "thou foolish pure one!"
+   },
+   "notes": [
+    "thor"
+   ]
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Fern, fern ist meine Heimath.",
+   "english": "Far, far away is my home.",
+   "words": [
+    [
+     "Fern",
+     "far"
+    ],
+    [
+     "fern",
+     "far"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "meine",
+     "my"
+    ],
+    [
+     "Heimath",
+     "home, homeland"
+    ]
+   ],
+   "older": {
+    "corder": "Far, far from hence my home is",
+    "forman": "Wide, wide, from hence my home is",
+    "glyn": "Far, far away my"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Dass du mich fändest, verweilte ich nur hier;",
+   "english": "Only so that you should find me did I linger here;",
+   "words": [
+    [
+     "Dass",
+     "so that"
+    ],
+    [
+     "du",
+     "you"
+    ],
+    [
+     "mich",
+     "me"
+    ],
+    [
+     "fändest",
+     "might find"
+    ],
+    [
+     "verweilte ich",
+     "I lingered, stayed"
+    ],
+    [
+     "nur",
+     "only"
+    ],
+    [
+     "hier",
+     "here"
+    ]
+   ],
+   "older": {
+    "corder": "For thee to find me, I but tarried here.",
+    "forman": "for thee to find me only am I here.",
+    "glyn": "That thou might'st find me I tarried here awhile"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The name",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "von weit her kam ich, wo ich viel ersah.",
+   "english": "I came from far away, where I saw much.",
+   "words": [
+    [
+     "von weit her",
+     "from far away"
+    ],
+    [
+     "kam ich",
+     "I came"
+    ],
+    [
+     "wo",
+     "where"
+    ],
+    [
+     "ich",
+     "I"
+    ],
+    [
+     "viel",
+     "much"
+    ],
+    [
+     "ersah",
+     "saw, came to see"
+    ]
+   ],
+   "older": {
+    "corder": "I come from far lands, where I've noted much.",
+    "forman": "From farthest came I where I much beheld.",
+    "glyn": "from far hence came I, many a sight have seen."
+   },
+   "notes": []
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Ich sah das Kind an seiner Mutter Brust, sein erstes Lallen lacht mir noch im Ohr:",
+   "english": "I saw the child at its mother's breast; its first babbling still laughs in my ear:",
+   "words": [
+    [
+     "Ich sah",
+     "I saw"
+    ],
+    [
+     "das Kind",
+     "the child"
+    ],
+    [
+     "an seiner Mutter Brust",
+     "at its mother's breast"
+    ],
+    [
+     "sein erstes",
+     "its first"
+    ],
+    [
+     "Lallen",
+     "babbling"
+    ],
+    [
+     "lacht",
+     "laughs"
+    ],
+    [
+     "mir … im Ohr",
+     "in my ear"
+    ],
+    [
+     "noch",
+     "still"
+    ]
+   ],
+   "older": {
+    "corder": "Its infant lisping laughs yet in my ear",
+    "forman": "his lisping still is laughter on my ear",
+    "glyn": "its early lisp yet laugheth in mine ear"
+   },
+   "notes": [
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "das Leid im Herzen, wie lachte da auch Herzeleide, als ihren Schmerzen zujauchzte ihrer Augen Weide!",
+   "english": "with sorrow in her heart, how Herzeleide too then laughed, when the delight of her eyes shouted for joy to her pains!",
+   "words": [
+    [
+     "das Leid",
+     "the sorrow"
+    ],
+    [
+     "im Herzen",
+     "in the heart"
+    ],
+    [
+     "wie",
+     "how"
+    ],
+    [
+     "lachte",
+     "laughed"
+    ],
+    [
+     "da",
+     "then"
+    ],
+    [
+     "auch",
+     "too, even"
+    ],
+    [
+     "Herzeleide",
+     "Herzeleide, \"Heart's Sorrow\""
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "ihren Schmerzen",
+     "to her pains"
+    ],
+    [
+     "zujauchzte",
+     "shouted for joy"
+    ],
+    [
+     "ihrer Augen Weide",
+     "the pasture, the delight, of her eyes (her child)"
+    ]
+   ],
+   "older": {
+    "corder": "How laughed then even Heart's Affliction, When, shouting gladness, It gave her sorrows contradiction!",
+    "forman": "how laughed she too, at joy's behest, when ceased her smart and with the babe her eyes were blest!",
+    "glyn": "how laughed even then Heartsorrow, that 'mid her mourning new-wakened love her eyes did gladden!"
+   },
+   "notes": [
+    "herzeleide",
+    "augenweide",
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Gebettet sanft auf weichen Moosen, den hold geschläfert sie mit Kosen,",
+   "english": "Bedded softly on soft mosses, him whom she had sweetly lulled to sleep with caresses,",
+   "words": [
+    [
+     "Gebettet",
+     "bedded"
+    ],
+    [
+     "sanft",
+     "gently, softly"
+    ],
+    [
+     "auf weichen Moosen",
+     "on soft mosses"
+    ],
+    [
+     "den",
+     "him whom"
+    ],
+    [
+     "hold",
+     "sweetly, tenderly"
+    ],
+    [
+     "geschläfert sie",
+     "she (had) put to sleep"
+    ],
+    [
+     "mit Kosen",
+     "with caresses, fond words"
+    ]
+   ],
+   "older": {
+    "corder": "In beds of moss 'twas softly nested, She kissed it till in sleep it rested",
+    "forman": "On bedding mosses soft and deep, whom she had fondled into sleep",
+    "glyn": "In mossy hollow softly cradled, the babe she lulled asleep caressing"
+   },
+   "notes": [
+    "den-dem",
+    "hold"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "dem, bang in Sorgen, den Schlummer bewacht der Mutter Sehnen, den weckt' am Morgen der heisse Thau der Mutterthränen.",
+   "english": "whose slumber a mother's longing, anxious with cares, watched over, him the hot dew of a mother's tears woke in the morning.",
+   "words": [
+    [
+     "dem",
+     "whose, for whom"
+    ],
+    [
+     "bang",
+     "anxious"
+    ],
+    [
+     "in Sorgen",
+     "in cares, worries"
+    ],
+    [
+     "den Schlummer",
+     "the slumber"
+    ],
+    [
+     "bewacht",
+     "watched over"
+    ],
+    [
+     "der Mutter Sehnen",
+     "the mother's longing"
+    ],
+    [
+     "den",
+     "him"
+    ],
+    [
+     "weckt'",
+     "woke"
+    ],
+    [
+     "am Morgen",
+     "in the morning"
+    ],
+    [
+     "der heisse Thau",
+     "the hot dew"
+    ],
+    [
+     "der Mutterthränen",
+     "of the mother's tears"
+    ]
+   ],
+   "older": {
+    "corder": "It waked the morrow Beneath the dew of mother's weeping.",
+    "forman": "he woke the morrow with mother's-tears upon him burning",
+    "glyn": "at morn 'twas wakened by mother's tears like dew-drops falling"
+   },
+   "notes": [
+    "den-dem",
+    "sehnen"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nur Weinen war sie, Schmerzgebahren um deines Vater's Lieb' und Tod:",
+   "english": "She was nothing but weeping, a figure of pain, for your father's love and death:",
+   "words": [
+    [
+     "Nur",
+     "only, nothing but"
+    ],
+    [
+     "Weinen",
+     "weeping"
+    ],
+    [
+     "war sie",
+     "was she"
+    ],
+    [
+     "Schmerzgebahren",
+     "the bearing, the behaviour, of pain"
+    ],
+    [
+     "um",
+     "over, for"
+    ],
+    [
+     "deines Vater's",
+     "your father's"
+    ],
+    [
+     "Lieb'",
+     "love"
+    ],
+    [
+     "und",
+     "and"
+    ],
+    [
+     "Tod",
+     "death"
+    ]
+   ],
+   "older": {
+    "corder": "All tears was she, encased in anguish, Caused by thy father's death and love",
+    "forman": "She nothing was but woe and weeping about thy father's love and death",
+    "glyn": "So weeping ever, child of sorrow, she wailed thy father's love and death"
+   },
+   "notes": [
+    "gebahren"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "vor gleicher Noth dich zu bewahren, galt ihr als höchster Pflicht Gebot.",
+   "english": "to keep you from the same distress was to her the command of highest duty.",
+   "words": [
+    [
+     "vor",
+     "from, against"
+    ],
+    [
+     "gleicher",
+     "the same, like"
+    ],
+    [
+     "Noth",
+     "distress, need"
+    ],
+    [
+     "dich",
+     "you"
+    ],
+    [
+     "zu bewahren",
+     "to keep safe"
+    ],
+    [
+     "galt ihr als",
+     "counted to her as"
+    ],
+    [
+     "höchster Pflicht",
+     "of highest duty"
+    ],
+    [
+     "Gebot",
+     "command"
+    ]
+   ],
+   "older": {
+    "corder": "That through like hap thou shouldst not languish, Became her care all else above.",
+    "forman": "to hold thee scathless in her keeping was all for which she fed on breath",
+    "glyn": "to guard thee ever from like danger, she deemed the highest duty's"
+   },
+   "notes": [
+    "noth"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Den Waffen fern, der Männer Kampf und Wüthen, wollte sie still dich bergen und behüten.",
+   "english": "Far from weapons, from men's fighting and raging, she wanted quietly to shelter and protect you.",
+   "words": [
+    [
+     "Den Waffen",
+     "from (the) weapons"
+    ],
+    [
+     "fern",
+     "far"
+    ],
+    [
+     "der Männer",
+     "of the men"
+    ],
+    [
+     "Kampf",
+     "fighting"
+    ],
+    [
+     "und Wüthen",
+     "and raging"
+    ],
+    [
+     "wollte sie",
+     "she wanted"
+    ],
+    [
+     "still",
+     "quietly, in stillness"
+    ],
+    [
+     "dich",
+     "you"
+    ],
+    [
+     "bergen",
+     "to shelter, hide in safety"
+    ],
+    [
+     "und behüten",
+     "and protect"
+    ]
+   ],
+   "older": {
+    "corder": "Sought she to hide away with thee in quiet.",
+    "forman": "hidden and safe to see thee was her gladness",
+    "glyn": "would she in safety shelter and conceal thee"
+   },
+   "notes": [
+    "birgt"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Nur Sorgen war sie, ach! und Bangen: nie sollte Kunde zu dir hergelangen.",
+   "english": "She was nothing but care, ah! and dread: never should tidings reach you.",
+   "words": [
+    [
+     "Nur",
+     "only, nothing but"
+    ],
+    [
+     "Sorgen",
+     "care, worrying"
+    ],
+    [
+     "war sie",
+     "was she"
+    ],
+    [
+     "ach!",
+     "ah!"
+    ],
+    [
+     "und Bangen",
+     "and dread"
+    ],
+    [
+     "nie",
+     "never"
+    ],
+    [
+     "sollte",
+     "should"
+    ],
+    [
+     "Kunde",
+     "tidings, knowledge"
+    ],
+    [
+     "zu dir",
+     "to you"
+    ],
+    [
+     "hergelangen",
+     "reach, get here"
+    ]
+   ],
+   "older": {
+    "corder": "Never should aught of knowledge reach thy hearing.",
+    "forman": "of news to fence from thee the lightest bubble",
+    "glyn": "lest ever knowledge to thee should be given"
+   },
+   "notes": [
+    "kunde",
+    "bangen"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Hörst du nicht noch ihrer Klage Ruf, wann spät und fern du geweilt?",
+   "english": "Do you not still hear the cry of her lament, when you had stayed out late and far away?",
+   "words": [
+    [
+     "Hörst du",
+     "do you hear"
+    ],
+    [
+     "nicht",
+     "not"
+    ],
+    [
+     "noch",
+     "still"
+    ],
+    [
+     "ihrer Klage",
+     "of her lament"
+    ],
+    [
+     "Ruf",
+     "cry, call"
+    ],
+    [
+     "wann",
+     "when, whenever"
+    ],
+    [
+     "spät",
+     "late"
+    ],
+    [
+     "und fern",
+     "and far away"
+    ],
+    [
+     "du geweilt",
+     "you had stayed"
+    ]
+   ],
+   "older": {
+    "corder": "Hear'st thou not still her lamenting voice, When far and late thou didst roam?",
+    "forman": "Hear'st thou not still her wailing cry, if late and far thou wert away?",
+    "glyn": "Hear'st thou not still her distressful cry, when late and far thou hadst roamed?"
+   },
+   "notes": [
+    "klage"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Hei! was ihr das Lust und Lachen schuf, wann sie suchend dann dich ereilt;",
+   "english": "Ah! what joy and laughter it gave her, when in her searching she then caught up with you;",
+   "words": [
+    [
+     "Hei!",
+     "hey! ah! (a cry of joy)"
+    ],
+    [
+     "was",
+     "what, how much"
+    ],
+    [
+     "ihr",
+     "for her"
+    ],
+    [
+     "das",
+     "that"
+    ],
+    [
+     "Lust",
+     "joy, pleasure"
+    ],
+    [
+     "und Lachen",
+     "and laughter"
+    ],
+    [
+     "schuf",
+     "made, created"
+    ],
+    [
+     "wann",
+     "when, whenever"
+    ],
+    [
+     "sie suchend",
+     "she, searching"
+    ],
+    [
+     "dann",
+     "then"
+    ],
+    [
+     "dich ereilt",
+     "(had) caught up with you"
+    ]
+   ],
+   "older": {
+    "corder": "Ah! how she did laughingly rejoice To welcome thee hastening home!",
+    "forman": "How laughter flew to her mouth and her eye, when lo she found thee in thy play!",
+    "glyn": "What was her joy and laughing mirth, when she seeking found thee at last"
+   },
+   "notes": [
+    "lachen"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "wann dann ihr Arm dich wüthend umschlang, ward dir es wohl gar beim Küssen bang?",
+   "english": "when her arm then wildly clasped you, did you perhaps even grow afraid as she kissed you?",
+   "words": [
+    [
+     "wann dann",
+     "when then"
+    ],
+    [
+     "ihr Arm",
+     "her arm"
+    ],
+    [
+     "dich",
+     "you"
+    ],
+    [
+     "wüthend",
+     "raging, wildly"
+    ],
+    [
+     "umschlang",
+     "wound round, clasped"
+    ],
+    [
+     "ward dir es … bang",
+     "did you grow afraid"
+    ],
+    [
+     "wohl gar",
+     "perhaps even"
+    ],
+    [
+     "beim Küssen",
+     "at the kissing"
+    ]
+   ],
+   "older": {
+    "corder": "Wert thou of kisses so much afraid?",
+    "forman": "did'st thou shrink at her kisses as on thee they rained?",
+    "glyn": "didst thou then perchance her kisses fear?"
+   },
+   "notes": [
+    "kuessen-bang"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Doch, ihr Wehe du nicht vernahm'st, nicht ihrer Schmerzen Toben, als endlich du nicht wieder kam'st und deine Spur verstoben.",
+   "english": "But her woe you did not hear, nor the raging of her pains, when at last you did not come back and your trail had blown away.",
+   "words": [
+    [
+     "Doch",
+     "but"
+    ],
+    [
+     "ihr Wehe",
+     "her woe"
+    ],
+    [
+     "du nicht vernahm'st",
+     "you did not hear"
+    ],
+    [
+     "nicht",
+     "not, nor"
+    ],
+    [
+     "ihrer Schmerzen",
+     "of her pains"
+    ],
+    [
+     "Toben",
+     "raging"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "endlich",
+     "at last, in the end"
+    ],
+    [
+     "du nicht wieder kam'st",
+     "you did not come back"
+    ],
+    [
+     "und deine Spur",
+     "and your trace, trail"
+    ],
+    [
+     "verstoben",
+     "(was) scattered like dust"
+    ]
+   ],
+   "older": {
+    "corder": "But thou didst not behold her pain",
+    "forman": "Yet never reached thy ear her pain, her frantic toil to find thee",
+    "glyn": "But her wailing thou heardest not"
+   },
+   "notes": [
+    "wehe",
+    "verstoben",
+    "poem-story"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Sie harrte Nächt' und Tage. bis ihr verstummt die Klage, der Gram ihr zehrte den Schmerz, um stillen Tod sie warb:",
+   "english": "She waited nights and days, until her lament fell silent, grief wore away her pain, and she wooed a quiet death:",
+   "words": [
+    [
+     "Sie harrte",
+     "she waited"
+    ],
+    [
+     "Nächt' und Tage",
+     "nights and days"
+    ],
+    [
+     "bis",
+     "until"
+    ],
+    [
+     "ihr verstummt",
+     "fell silent for her"
+    ],
+    [
+     "die Klage",
+     "the lament"
+    ],
+    [
+     "der Gram",
+     "(the) grief"
+    ],
+    [
+     "ihr zehrte",
+     "consumed, wore away for her"
+    ],
+    [
+     "den Schmerz",
+     "the pain"
+    ],
+    [
+     "um … sie warb",
+     "she wooed, courted"
+    ],
+    [
+     "stillen Tod",
+     "quiet death"
+    ]
+   ],
+   "older": {
+    "corder": "For days and nights she waited, And then her cries abated; Her pain was dulled of its smart, And gently ebbed life's tide",
+    "forman": "through nights and days she waited, till words and wail abated, in grief was drowned her smart, for healing death she cried",
+    "glyn": "Through days and nights she waited, till quiet sank her moaning, as grief consumed her pain, on silent death she cried"
+   },
+   "notes": [
+    "harren",
+    "klage",
+    "gram",
+    "werben",
+    "print-stop"
+   ]
+  },
+  {
+   "passage": "Herzeleide",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "ihr brach das Leid das Herz, und Herzeleide starb.",
+   "english": "sorrow broke her heart, and Herzeleide died.",
+   "words": [
+    [
+     "ihr",
+     "for her, her"
+    ],
+    [
+     "brach",
+     "broke"
+    ],
+    [
+     "das Leid",
+     "(the) sorrow"
+    ],
+    [
+     "das Herz",
+     "the heart"
+    ],
+    [
+     "und",
+     "and"
+    ],
+    [
+     "Herzeleide",
+     "Herzeleide"
+    ],
+    [
+     "starb",
+     "died"
+    ]
+   ],
+   "older": {
+    "corder": "The anguish broke her heart, And Heart's Affliction died.",
+    "forman": "her sorrow broke her heart, and Herzeleide died.",
+    "glyn": "her sorrow brake her heart, and Heartsorrow died"
+   },
+   "notes": [
+    "herzeleide"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wehe! Wehe!",
+   "english": "Woe! Woe!",
+   "words": [
+    [
+     "Wehe!",
+     "woe!, alas!"
+    ],
+    [
+     "Wehe!",
+     "woe!"
+    ]
+   ],
+   "older": {
+    "corder": "Woe's me! Woe's me!",
+    "forman": "Sorrow! Sorrow!",
+    "glyn": "Woe me! Woe me!"
+   },
+   "notes": [
+    "wehe"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Was that ich? Wo war ich?",
+   "english": "What did I do? Where was I?",
+   "words": [
+    [
+     "Was",
+     "what"
+    ],
+    [
+     "that ich",
+     "did I do"
+    ],
+    [
+     "Wo",
+     "where"
+    ],
+    [
+     "war ich",
+     "was I"
+    ]
+   ],
+   "older": {
+    "corder": "What did I? Where was I?",
+    "forman": "What did I? Where was I?",
+    "glyn": "What did I? Where was I?"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Mutter! Süsse, holde Mutter!",
+   "english": "Mother! Sweet, gracious mother!",
+   "words": [
+    [
+     "Mutter!",
+     "mother!"
+    ],
+    [
+     "Süsse",
+     "sweet"
+    ],
+    [
+     "holde",
+     "lovely, gracious, dear"
+    ],
+    [
+     "Mutter!",
+     "mother!"
+    ]
+   ],
+   "older": {
+    "corder": "Mother! Sweetest, dearest mother!",
+    "forman": "Mother! Sweet, consoling mother!",
+    "glyn": "Mother! Gentle, loving mother!"
+   },
+   "notes": [
+    "hold"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Dein Sohn, dein Sohn musste dich morden?",
+   "english": "Your son, your son had to murder you?",
+   "words": [
+    [
+     "Dein Sohn",
+     "your son"
+    ],
+    [
+     "dein Sohn",
+     "your son"
+    ],
+    [
+     "musste",
+     "had to"
+    ],
+    [
+     "dich",
+     "you"
+    ],
+    [
+     "morden",
+     "murder"
+    ]
+   ],
+   "older": {
+    "corder": "Thy son, thy son must be thy murderer?",
+    "forman": "Thy son, thy son was it who slew thee?",
+    "glyn": "Thy son, thy son was thy murd'rer?"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "O Thor! Blöder, taumelnder Thor!",
+   "english": "O fool! Dull, staggering fool!",
+   "words": [
+    [
+     "O Thor!",
+     "o fool!"
+    ],
+    [
+     "Blöder",
+     "dull, dim-witted"
+    ],
+    [
+     "taumelnder",
+     "staggering, reeling"
+    ],
+    [
+     "Thor!",
+     "fool!"
+    ]
+   ],
+   "older": {
+    "corder": "Oh Fool! Thoughtless, shallow-brained Fool!",
+    "forman": "O fool! Blinded, staggering fool!",
+    "glyn": "Blind and blundering fool!"
+   },
+   "notes": [
+    "thor",
+    "bloede"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wo irrtest du hin, ihrer vergessend, deiner, deiner vergessend?",
+   "english": "Where did you stray, forgetting her, forgetting you, you?",
+   "words": [
+    [
+     "Wo … hin",
+     "where to"
+    ],
+    [
+     "irrtest du",
+     "did you wander, stray"
+    ],
+    [
+     "ihrer",
+     "her"
+    ],
+    [
+     "vergessend",
+     "forgetting"
+    ],
+    [
+     "deiner",
+     "you"
+    ],
+    [
+     "deiner",
+     "you"
+    ],
+    [
+     "vergessend",
+     "forgetting"
+    ]
+   ],
+   "older": {
+    "corder": "Where couldst thou have roved, thus to forget her? Thus, oh thus to forget thee",
+    "forman": "What led thee away lost and forgetful? Of thee, of thee forgetful",
+    "glyn": "Where wanderedst thou, her so forgetting"
+   },
+   "notes": [
+    "deiner"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Traute, theuerste Mutter!",
+   "english": "Beloved, dearest mother!",
+   "words": [
+    [
+     "Traute",
+     "beloved, dear and familiar"
+    ],
+    [
+     "theuerste",
+     "dearest"
+    ],
+    [
+     "Mutter!",
+     "mother!"
+    ]
+   ],
+   "older": {
+    "corder": "Faithful, fondest of mothers!",
+    "forman": "fondest, faithfullest mother?"
+   },
+   "notes": [
+    "poem-traute"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "War dir fremd noch der Schmerz, des Trostes Süsse labte nie auch dein Herz;",
+   "english": "If pain was still a stranger to you, the sweetness of comfort too never refreshed your heart;",
+   "words": [
+    [
+     "War",
+     "was (if … was)"
+    ],
+    [
+     "dir",
+     "to you"
+    ],
+    [
+     "fremd",
+     "strange, unknown"
+    ],
+    [
+     "noch",
+     "still"
+    ],
+    [
+     "der Schmerz",
+     "(the) pain"
+    ],
+    [
+     "des Trostes",
+     "of comfort"
+    ],
+    [
+     "Süsse",
+     "sweetness"
+    ],
+    [
+     "labte",
+     "refreshed, revived"
+    ],
+    [
+     "nie",
+     "never"
+    ],
+    [
+     "auch",
+     "also, too"
+    ],
+    [
+     "dein Herz",
+     "your heart"
+    ]
+   ],
+   "older": {
+    "corder": "Hadst thou ne'er been distrest, Then consolation Could not have cheered thy breast.",
+    "forman": "Wert thou still free from smart, the bliss of healing could not befall thy heart",
+    "glyn": "stranger to grief, then comfort's blessing gave thee ne'er its relief"
+   },
+   "notes": [
+    "trost",
+    "laben"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "das Wehe, das dich reu't, die Noth nun büsse im Trost, den Liebe dir beut.",
+   "english": "the woe that you repent, the distress, atone for it now in the comfort that love offers you.",
+   "words": [
+    [
+     "das Wehe",
+     "the woe"
+    ],
+    [
+     "das",
+     "that, which"
+    ],
+    [
+     "dich reu't",
+     "you repent, makes you sorry"
+    ],
+    [
+     "die Noth",
+     "the distress"
+    ],
+    [
+     "nun",
+     "now"
+    ],
+    [
+     "büsse",
+     "atone for"
+    ],
+    [
+     "im Trost",
+     "in the comfort"
+    ],
+    [
+     "den",
+     "which"
+    ],
+    [
+     "Liebe",
+     "love"
+    ],
+    [
+     "dir",
+     "to you"
+    ],
+    [
+     "beut",
+     "offers (old form of bietet)"
+    ]
+   ],
+   "older": {
+    "corder": "Let now thy bitter woe Find mitigation In joys that Love can shew!",
+    "forman": "the rue, that makes it sore, shall fade from thy feeling 'neath solace love can pour!",
+    "glyn": "let fall from thee thy want, thy woe distressing in comfort that Love now will grant."
+   },
+   "notes": [
+    "buessen",
+    "trost",
+    "noth",
+    "poem-beut"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Die Mutter, die Mutter Konnt' ich vergessen!",
+   "english": "My mother, my mother I could forget!",
+   "words": [
+    [
+     "Die Mutter",
+     "the mother, my mother"
+    ],
+    [
+     "die Mutter",
+     "my mother"
+    ],
+    [
+     "Konnt' ich",
+     "could I, I could"
+    ],
+    [
+     "vergessen",
+     "forget"
+    ]
+   ],
+   "older": {
+    "corder": "My mother, my mother! Could I forget her?",
+    "forman": "My mother, how had I heart to forget her?",
+    "glyn": "My mother, my mother, could I forget her?"
+   },
+   "notes": [
+    "print-konnt"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Ha! Was Alles vergass ich wohl noch?",
+   "english": "Ah! What else may I have forgotten?",
+   "words": [
+    [
+     "Ha!",
+     "ha!, ah!"
+    ],
+    [
+     "Was Alles",
+     "what all, what things"
+    ],
+    [
+     "vergass ich",
+     "did I forget"
+    ],
+    [
+     "wohl",
+     "perhaps, I wonder"
+    ],
+    [
+     "noch",
+     "besides, else"
+    ]
+   ],
+   "older": {
+    "corder": "Ah! must all be forgotten by me?",
+    "forman": "Is there aught I forgot not as well?",
+    "glyn": "Ha! What else may I now have forgot?"
+   },
+   "notes": []
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Wess' war ich je noch eingedenk?",
+   "english": "What have I ever yet been mindful of?",
+   "words": [
+    [
+     "Wess'",
+     "of what, of whom"
+    ],
+    [
+     "war ich",
+     "was I"
+    ],
+    [
+     "je",
+     "ever"
+    ],
+    [
+     "noch",
+     "yet"
+    ],
+    [
+     "eingedenk",
+     "mindful"
+    ]
+   ],
+   "older": {
+    "corder": "What have I e'er remembered yet?",
+    "forman": "What was I ever mindful of?",
+    "glyn": "What did I e'er remember yet?"
+   },
+   "notes": [
+    "eingedenk"
+   ]
+  },
+  {
+   "passage": "Parsifal's grief",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Nur dumpfe Thorheit lebt in mir!",
+   "english": "Only dull foolishness lives in me!",
+   "words": [
+    [
+     "Nur",
+     "only"
+    ],
+    [
+     "dumpfe",
+     "dull, muffled, numb"
+    ],
+    [
+     "Thorheit",
+     "foolishness, folly"
+    ],
+    [
+     "lebt",
+     "lives"
+    ],
+    [
+     "in mir",
+     "in me"
+    ]
+   ],
+   "older": {
+    "corder": "But senseless Folly dwells in me!",
+    "forman": "Of reckless foolhood I am full!",
+    "glyn": "'Tis only folly dwells in me."
+   },
+   "notes": [
+    "thor",
+    "poem-lebt"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Bekenntniss wird Schuld in Reue enden, Erkenntniss in Sinn die Thorheit wenden.",
+   "english": "Confession will end guilt in repentance, knowledge will turn foolishness into sense.",
+   "words": [
+    [
+     "Bekenntniss",
+     "confession"
+    ],
+    [
+     "wird",
+     "will"
+    ],
+    [
+     "Schuld",
+     "guilt"
+    ],
+    [
+     "in Reue",
+     "in repentance, remorse"
+    ],
+    [
+     "enden",
+     "end"
+    ],
+    [
+     "Erkenntniss",
+     "knowledge, recognition"
+    ],
+    [
+     "in Sinn",
+     "into sense"
+    ],
+    [
+     "die Thorheit",
+     "(the) foolishness"
+    ],
+    [
+     "wenden",
+     "turn"
+    ]
+   ],
+   "older": {
+    "corder": "Transgression When owned is quickly ended! Confession Hath Folly often mended.",
+    "forman": "To once have told it, from sin its burden takes; to plain behold it, of foolhood wisdom makes",
+    "glyn": "Acknowledge thy guilt"
+   },
+   "notes": [
+    "bekenntniss",
+    "poem-reue"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Die Liebe lerne kennen, die Gamuret umschloss, als Herzeleid's Entbrennen ihn sengend überfloss!",
+   "english": "Learn to know the love that embraced Gamuret when Herzeleide's burning passion flowed scorching over him!",
+   "words": [
+    [
+     "Die Liebe",
+     "the love"
+    ],
+    [
+     "lerne kennen",
+     "learn to know"
+    ],
+    [
+     "die",
+     "that, which"
+    ],
+    [
+     "Gamuret",
+     "Gamuret"
+    ],
+    [
+     "umschloss",
+     "enclosed, embraced"
+    ],
+    [
+     "als",
+     "when"
+    ],
+    [
+     "Herzeleid's",
+     "Herzeleide's"
+    ],
+    [
+     "Entbrennen",
+     "catching fire, burning"
+    ],
+    [
+     "ihn",
+     "him"
+    ],
+    [
+     "sengend",
+     "scorching"
+    ],
+    [
+     "überfloss",
+     "flowed over"
+    ]
+   ],
+   "older": {
+    "corder": "Of Love oh learn the fashion Which Gamuret once knew, When Heart's Affliction's passion Had fired his bosom through.",
+    "forman": "from love be not a flyer, which folded Gamuret, when Herzeleid' like fire her arms about him set",
+    "glyn": "to Gamuret that came from Heartsorrow burning, to fold him in the flame"
+   },
+   "notes": [
+    "gamuret"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "kun"
+   ],
+   "singers": "Kundry (soprano)",
+   "german": "Die Leib und Leben einst dir gegeben, der Tod und Thorheit weichen muss, sie beut dir heut' als Muttersegen's letzten Gruss der Liebe ersten Kuss!",
+   "english": "She who once gave you body and life, to whom death and foolishness must give way, she offers you today, as the last greeting of a mother's blessing, love's first kiss!",
+   "words": [
+    [
+     "Die",
+     "she who"
+    ],
+    [
+     "Leib und Leben",
+     "body and life"
+    ],
+    [
+     "einst",
+     "once"
+    ],
+    [
+     "dir gegeben",
+     "(has) given you"
+    ],
+    [
+     "der",
+     "to whom"
+    ],
+    [
+     "Tod und Thorheit",
+     "death and foolishness"
+    ],
+    [
+     "weichen muss",
+     "must yield"
+    ],
+    [
+     "sie",
+     "she"
+    ],
+    [
+     "beut",
+     "offers"
+    ],
+    [
+     "dir",
+     "to you"
+    ],
+    [
+     "heut'",
+     "today"
+    ],
+    [
+     "als",
+     "as"
+    ],
+    [
+     "Muttersegen's",
+     "of a mother's blessing"
+    ],
+    [
+     "letzten Gruss",
+     "last greeting"
+    ],
+    [
+     "der Liebe",
+     "of love, love's"
+    ],
+    [
+     "ersten Kuss",
+     "first kiss"
+    ]
+   ],
+   "older": {
+    "corder": "To thee Now she Sends benediction from above In this first kiss of Love.",
+    "forman": "through me it brings to thee, as latest mother's-blessing, this, its first and freshest kiss.",
+    "glyn": "she sends thee here, as mother's blessing last and dear, thy lover's first embrace!"
+   },
+   "notes": [
+    "die-leib",
+    "leib"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Amfortas!",
+   "english": "Amfortas!",
+   "words": [
+    [
+     "Amfortas!",
+     "Amfortas! (the Grail king)"
+    ]
+   ],
+   "older": {
+    "corder": "Amfortas!",
+    "forman": "Amfortas!",
+    "glyn": "Amfortas!"
+   },
+   "notes": []
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Die Wunde! die Wunde!",
+   "english": "The wound! The wound!",
+   "words": [
+    [
+     "Die Wunde!",
+     "the wound!"
+    ],
+    [
+     "die Wunde!",
+     "the wound!"
+    ]
+   ],
+   "older": {
+    "corder": "The spearwound! The spearwound!",
+    "forman": "The wound! The wound!",
+    "glyn": "The spear-wound! The spear-wound!"
+   },
+   "notes": [
+    "wunde"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Sie brennt in meinem Herzen.",
+   "english": "It burns in my heart.",
+   "words": [
+    [
+     "Sie",
+     "it (the wound; Wunde is feminine)"
+    ],
+    [
+     "brennt",
+     "burns"
+    ],
+    [
+     "in meinem Herzen",
+     "in my heart"
+    ]
+   ],
+   "older": {
+    "corder": "In me I feel it burning.",
+    "forman": "Amid my heart it blazes.",
+    "glyn": "In my heart is it burning"
+   },
+   "notes": [
+    "wunde"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Oh! Klage! Klage! Furchtbare Klage; aus tiefstem Herzen schreit sie mir auf.",
+   "english": "Oh! Lament! Lament! Terrible lament; from the depths of my heart it cries out.",
+   "words": [
+    [
+     "Oh!",
+     "oh!"
+    ],
+    [
+     "Klage!",
+     "lament!"
+    ],
+    [
+     "Klage!",
+     "lament!"
+    ],
+    [
+     "Furchtbare",
+     "terrible, fearful"
+    ],
+    [
+     "Klage",
+     "lament"
+    ],
+    [
+     "aus tiefstem Herzen",
+     "from the deepest heart"
+    ],
+    [
+     "schreit … auf",
+     "cries out"
+    ],
+    [
+     "sie",
+     "it (the lament)"
+    ],
+    [
+     "mir",
+     "in me, from me"
+    ]
+   ],
+   "older": {
+    "corder": "Oh; horror! horror! Direfullest horror! It shrieks from out the depth of my soul.",
+    "forman": "The woe-cry! The woe-cry! The shattering woe-cry! From deep within me leaps it aloft."
+   },
+   "notes": [
+    "klage",
+    "poem-herzen"
+   ]
+  },
+  {
+   "passage": "The kiss",
+   "lines": [
+    "par"
+   ],
+   "singers": "Parsifal (tenor)",
+   "german": "Oh! O! Elender! Jammervollster!",
+   "english": "Oh! O! Wretched one! Most pitiable one!",
+   "words": [
+    [
+     "Oh!",
+     "oh!"
+    ],
+    [
+     "O!",
+     "o!"
+    ],
+    [
+     "Elender!",
+     "wretched one!"
+    ],
+    [
+     "Jammervollster!",
+     "most pitiable, most full of misery"
+    ]
+   ],
+   "older": {
+    "corder": "Misery! Lamentation!",
+    "forman": "Thou wretchedest! Thou woefullest!"
+   },
+   "notes": [
+    "elender"
+   ]
+  }
+ ],
+ "notes": {
+  "namenlos": {
+   "flag": "loaded word",
+   "text": "Parsifal does not know his own name. In Act I he told Gurnemanz that he once had many names and has forgotten them all. Kundry now gives him one."
+  },
+  "thor": {
+   "flag": "loaded word",
+   "text": "Thor (now spelled Tor) is a fool, someone without knowledge of the world. It is the word of the prophecy, der reine Thor, \"the pure fool\". It has nothing to do with Tor, a gate."
+  },
+  "falparsi": {
+   "flag": "disputed",
+   "text": "Wagner took from the writer Joseph Görres the idea that fal parsi was Arabic for \"foolish pure one\". The derivation is not accepted today. The older name in Wolfram's poem, Parzival, was explained there as French, \"right through the middle\"."
+  },
+  "gamuret": {
+   "flag": "name",
+   "text": "Gamuret is Parsifal's father, a knight who died fighting in the East before his son was born. The name comes from Wolfram's Parzival (Gahmuret)."
+  },
+  "greets": {
+   "flag": "loaded word",
+   "text": "grüsste is plainly \"greeted\". The same word, Gruss, comes back in Kundry's last line before the kiss."
+  },
+  "diesen": {
+   "flag": "odd in the print",
+   "text": "The score has mit diesen Namen, which would be \"with these names\". Ordinary grammar wants mit diesem Namen, \"with this name\", and the printed poem of 1877 has diesem. Only one name is meant. We keep what the score prints and translate the sense."
+  },
+  "harren": {
+   "flag": "loaded word",
+   "text": "harren is an old, solemn word for waiting, and takes the \"of\" form: des Königs, dess'. Amfortas uses it again when he says who he is waiting for."
+  },
+  "kunde": {
+   "flag": "old word",
+   "text": "Kunde is news, tidings, and also knowledge. It is not der Kunde, a customer. künden, to make known, and Kundry's own name sound close to it."
+  },
+  "bangen": {
+   "flag": "loaded word",
+   "text": "bang and Bangen run through the whole story: anxious fear, a tightness of the heart. Here it is Parsifal's, later his mother's, and then his own again under her kisses."
+  },
+  "entbluehen": {
+   "flag": "no English word",
+   "text": "entblühen is to come into being by blooming out of something. Parsifal has just left the Flowermaidens and takes Kundry for another flower."
+  },
+  "lachen": {
+   "flag": "loaded word",
+   "text": "Laughter follows Kundry everywhere: she later tells how she once laughed at the suffering Saviour. Here she lets laughter sound tender."
+  },
+  "herzeleide": {
+   "flag": "name",
+   "text": "Herzeleide means \"sorrow of the heart\". Wagner plays on it: das Leid im Herzen, \"sorrow in the heart\", just before the name, and later das Leid das Herz. English cannot keep the play, so we leave the name as it is."
+  },
+  "augenweide": {
+   "flag": "loaded word",
+   "text": "Augenweide is an old word for a delight to look at, literally a pasture for the eyes. Here it is split, ihrer Augen Weide, and means her child, who shouts with joy while she is in pain. All three older versions lose it."
+  },
+  "den-dem": {
+   "flag": "hard to parse",
+   "text": "The sentence is built round the child: den, dem, den, \"him whom she lulled, whose sleep her longing watched, him her tears woke\". The main verb comes only at weckt'."
+  },
+  "hold": {
+   "flag": "loaded word",
+   "text": "hold is an old, poetic word: lovely, gracious, kind, dear. No single English word covers it."
+  },
+  "sehnen": {
+   "flag": "loaded word",
+   "text": "Sehnen is longing, a key word for Wagner. Here a mother's longing keeps watch over the sleeping child."
+  },
+  "gebahren": {
+   "flag": "easy to get wrong",
+   "text": "Schmerzgebahren is from sich gebaren, to behave, and not from gebären, to give birth: her whole bearing was pain."
+  },
+  "noth": {
+   "flag": "loaded word",
+   "text": "Noth (now Not) is need, distress, danger. \"Distress\" is the nearest single word here."
+  },
+  "birgt": {
+   "flag": "loaded word",
+   "text": "bergen is to hold in safety and also to hide. Both are meant: she kept him safe by keeping him hidden."
+  },
+  "klage": {
+   "flag": "loaded word",
+   "text": "Klage is a lament spoken or cried aloud. The mother's Klage in Kundry's story comes back in Parsifal's mouth after the kiss, now for Amfortas."
+  },
+  "kuessen-bang": {
+   "flag": "loaded word",
+   "text": "Kundry's question about being afraid when his mother kissed him prepares her own kiss, which she will call the last greeting of a mother's blessing."
+  },
+  "wehe": {
+   "flag": "loaded word",
+   "text": "Wehe is both a cry, \"woe!\", and a noun, woe or pain. Parsifal's first words after the story take it up from Kundry."
+  },
+  "verstoben": {
+   "flag": "a choice",
+   "text": "verstoben is from verstieben, to scatter like dust. The verb war, \"was\", is left out."
+  },
+  "gram": {
+   "flag": "hard to parse",
+   "text": "der Gram ihr zehrte den Schmerz: grief ate up even the pain, so that she felt nothing more. Gram is slow, silent grief, Schmerz sharp pain."
+  },
+  "werben": {
+   "flag": "loaded word",
+   "text": "um etwas werben is to woo or court, as one asks for a bride. She courts death. Corder's \"gently ebbed life's tide\" and Forman's \"healing death\" lose the image."
+  },
+  "print-stop": {
+   "flag": "print",
+   "text": "The vocal score prints a full stop after Tage, though the sentence runs on with bis, \"until\". We keep what is printed and translate it as one sentence."
+  },
+  "bloede": {
+   "flag": "easy to get wrong",
+   "text": "blöde today is \"stupid\" or \"silly\". The older sense is weak, dull, slow of sight or mind."
+  },
+  "deiner": {
+   "flag": "easy to get wrong",
+   "text": "deiner here is \"of you\", the form that vergessen used to need. After \"ihrer\", her, he turns and speaks to his mother: \"forgetting her, forgetting you\"."
+  },
+  "trost": {
+   "flag": "loaded word",
+   "text": "Trost is comfort, consolation. Kundry uses the word twice and sets it beside love; the choir of the Grail scene uses the same root in Tröstung."
+  },
+  "laben": {
+   "flag": "loaded word",
+   "text": "laben is to refresh and revive. It is the verb behind Labe, which is sung in the Grail scene."
+  },
+  "buessen": {
+   "flag": "loaded word",
+   "text": "büssen is to do penance, to atone. Kundry offers love as the atonement, which turns the church's word round."
+  },
+  "print-konnt": {
+   "flag": "print",
+   "text": "The vocal score prints Konnt' with a capital in the middle of the sentence. We keep it."
+  },
+  "eingedenk": {
+   "flag": "old word",
+   "text": "eingedenk is an old, solemn word, \"mindful of\". It takes the \"of\" form, wess'. wess' can be \"of whom\" or \"of what\"; we take \"of what\", after Was Alles just before."
+  },
+  "bekenntniss": {
+   "flag": "wordplay",
+   "text": "Bekenntniss and Erkenntniss, confession and knowledge, differ by one sound. Kundry makes them two steps of one road. Erkenntniss also has the biblical sense of knowing someone in love. None of the three older versions keeps the pair."
+  },
+  "die-leib": {
+   "flag": "a choice",
+   "text": "Die … sie can be love or the mother: \"the one who gave you body and life\". Grammar allows both, since Liebe and Mutter are both feminine, and Kundry leaves it open. \"She\" keeps both."
+  },
+  "leib": {
+   "flag": "loaded word",
+   "text": "Leib und Leben is a fixed pair, \"life and limb\". Leib is also the word for the body in the Communion words of the Grail scene."
+  },
+  "wunde": {
+   "flag": "loaded word",
+   "text": "Amfortas was wounded in the arms of Kundry. The kiss makes Parsifal feel that wound in himself, in the heart: this is the Mitleid, the suffering with another, by which the fool comes to know. Corder and Glyn write \"spear-wound\"; the German says only \"wound\"."
+  },
+  "elender": {
+   "flag": "a choice",
+   "text": "Elender! and Jammervollster! have no name with them. They can be meant for Amfortas, whom Parsifal has just called on, or for himself. We leave it open. Forman takes them as spoken to someone, \"Thou wretchedest!\"; Corder turns them into cries of misery."
+  },
+  "poem-reue": {
+   "flag": "sung text differs",
+   "text": "The printed poem has wird Schuld und Reue enden, \"will end guilt and repentance\". The vocal score has in Reue, \"in repentance\". Our line follows the score. The change alters the sense, so it should be checked against the full score."
+  },
+  "poem-herzen": {
+   "flag": "sung text differs",
+   "text": "The printed poem has Aus tiefstem Inner'n, \"from my innermost being\"; the score has aus tiefstem Herzen, \"from the deepest heart\"."
+  },
+  "poem-story": {
+   "flag": "sung text differs",
+   "text": "Small differences from the printed poem in Kundry's story, same sense. The poem has: da in arab'schem Land (score: als); Dir ihn (ihn dir); weilte (verweilte); bang' in Sorgen den Schlaf (den Schlummer); ihn weckt' (den weckt'); ihrer Klagen Ruf (ihrer Klage Ruf); wann fern und spät (wann spät und fern); wann suchend sie (wann sie suchend); Ihr Wehe doch (Doch, ihr Wehe)."
+  },
+  "poem-traute": {
+   "flag": "sung text differs",
+   "text": "In the printed poem \"Traute, theuerste Mutter\" belongs to the question before it. In the score the question ends first, and the words stand alone as a call."
+  },
+  "poem-beut": {
+   "flag": "sung text differs",
+   "text": "The printed poem has den Liebe beut, \"that love offers\"; the score adds dir, \"to you\"."
+  },
+  "poem-lebt": {
+   "flag": "sung text differs",
+   "text": "The printed poem has lebt' in mir, with an apostrophe, which would be the past, \"lived in me\". The score has lebt, \"lives\"."
+  }
+ },
+ "stage": [
+  {
+   "bar": 1,
+   "beat": 0,
+   "german": "(noch ferne stehend).",
+   "english": "(still standing at a distance)."
+  },
+  {
+   "bar": 131,
+   "beat": 0,
+   "german": "(immer ernsthafter, endlich furchtbar betroffen, sinkt, schmerzlich überwältigt, bei KUNDRY'S Füssen nieder).",
+   "english": "(more and more serious, at last terribly stricken, sinks down at Kundry's feet, overcome with pain)."
+  },
+  {
+   "bar": 162,
+   "beat": 2,
+   "german": "(im Trübsinn immer tiefer sich sinken lassend).",
+   "english": "(letting himself sink ever deeper into gloom)."
+  },
+  {
+   "bar": 171,
+   "beat": 0,
+   "german": "(KUNDRY, immer noch in liegender Stellung, beugt sich über PARSIFAL'S Haupt, fasst sanft seine Stirne und schlingt traulich den Arm um seinen Nacken.)",
+   "english": "(Kundry, still in a reclining position, bends over Parsifal's head, gently takes hold of his forehead and winds her arm fondly round his neck.)"
+  },
+  {
+   "bar": 198,
+   "beat": 0,
+   "german": "(Sie hat ihr Haupt völlig über das seinige geneigt und heftet nun ihre Lippen zu einem langen Kusse auf seinen Mund.)",
+   "english": "(She has bent her head right over his and now fastens her lips on his mouth in a long kiss.)"
+  },
+  {
+   "bar": 205,
+   "beat": 0,
+   "german": "(Hier fährt PARSIFAL plötzlich mit einer Gebärde des höchsten Schreckens auf: seine Haltung drückt eine furchtbare Veränderung aus; er stemmt seine Hände gewaltsam gegen das Herz, wie um einen zerreissenden Schmerz zu bewältigen).",
+   "english": "(Here Parsifal suddenly starts up with a gesture of the utmost terror: his bearing expresses a terrible change; he presses his hands hard against his heart, as if to master a rending pain.)"
+  }
+ ]
+}

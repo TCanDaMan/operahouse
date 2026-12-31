@@ -4,14 +4,14 @@ from fractions import Fraction as F
 PC=dict(C=0,D=2,E=4,F=5,G=7,A=9,B=11); ACC={'##':2,'#':1,'b':-1,'bb':-2,None:0}
 PIANO='RLAMBUSIDTG'; UPPER='RUAMDI'; LOWER='LTASBI'
 def midi(s):
-    m=re.fullmatch(r"([A-G])(##|#|bb|b)?(-?\d)",s.strip("^'"))
+    m=re.fullmatch(r"([A-G])(##|#|bb|b)?(-?\d)",s.strip("^'()"))
     if not m: raise ValueError('bad note '+s)
     return 12*(int(m[3])+1)+PC[m[1]]+ACC[m[2]]
 class Tok:   # one piano entry: bar, beat, length, voice, chords in order (lists of names), mode, tied, rolled, cross (changes staff)
     def __init__(s,**k): s.__dict__.update(k)
     def notes(s):   # (onset, length, [(name, tied)])
         n=len(s.ch)
-        for i,c in enumerate(s.ch): yield s.q+(s.d/n*i if s.seq else 0),(s.d/n if s.seq else s.d),[(x.strip("^'"),s.tied and i==0 or x[0]=='^') for x in c]
+        for i,c in enumerate(s.ch): yield s.q+(s.d/n*i if s.seq else 0),(s.d/n if s.seq else s.d),[(x.strip("^'()"),s.tied and i==0 or x[0]=='^') for x in c]
 def load(path):
     o=dict(T={1:F(4)},K={},W=[],M=[],N={},S=[],V={},P=[],grace=[],bad=[]); bad=o['bad']; same=[]
     for no,l in enumerate(open(path),1):

@@ -37,11 +37,16 @@ These are not in the project files, and the cloud container cannot open archive.
 - Check the list in `/mnt/project-files/study-mode/scans/` first: if the PDFs have been added since, use `pdftotext -layout`.
 
 ## Order of work
-1. Look at each page whole; count bars per system; write the `S` lines.
+1. Render your pages once, on the container's own disk (`pdftoppm -r 520 -gray -png -f <first+4> -l <last+4> <pdf> /tmp/pages/p`), and cut every view from those pictures.
+   Look at each page whole; count bars per system; write the `S` lines. In choir scenes also write down how many singers' staves each system has,
+   and who is on each, before typing: two staves in unison are easy to take for one.
 2. Zoom and read every system in three overlapping views, voice first, then piano. Look at anything doubtful again in a smaller view.
-3. Type the notes. Write what is printed. If the print looks wrong, enter the likely note and say so in a `#` comment above the bar.
+3. Type the notes, without marks. Write what is printed. If the print looks wrong, enter the likely note and say so in a `#` comment above the bar.
 4. Run `python3 check_stretch.py score/voices/<stretch>.txt`. Fix faults. Look at each "look" item again on the scan:
    a sung note outside the piano chord is often right (passing note), but it is where reading errors show up.
+   Then two separate passes over the pages, each on its own:
+   - words only: every sung word and stage direction, letter by letter. In one stretch the slips were in the words, not in the notes.
+   - marks only: loudness, hairpins with their ends, slurs, accents, dots, wedges, fermatas. Pedal signs are not needed.
 5. Second reading, by a DIFFERENT thread, never the one that typed the notes. The first thread commits, pushes and says it is ready; the coordinator picks a reader.
    The reader:
    - runs `python3 check_stretch.py score/voices/<stretch>.txt --draw`, which draws one bar in ten and says where each is printed. Opens nothing else of the first thread's work;
@@ -79,6 +84,17 @@ These are not in the project files, and the cloud container cannot open archive.
 - A piano voice that changes staff inside a bar: `/` before the first note on the upper staff, `\` before the first one back on the lower
   (`T1 5 | 0+1:C3 1+1:/G4 2+2:\E3`). It then counts as filling both staves in that bar.
 - Rests inside a run are fine: `.5+.5%:r,E3,F3,G3`.
+- Hairpins: `M 12 0 U <` where it opens, `M 12 3 U !` where it ends, also when a loudness mark follows.
+- Slurs: `M 12 0 R1 slur 13 2`, on the voice, from the bar and beat of its first note to the bar and beat of its last. Ties are not slurs.
+- On single notes: `accent` (>), `^`, `stacc` (dot), `wedge`, `tenuto`, on the voice: `M 12 1.5 L1 stacc`. A row of them: `M 12 0 L1 stacc-3.5`, up to and including the note at beat 3.5.
+- A singer in another metre than the piano (3/4 over 9/8, say): `T` follows the piano, and the singer's lengths are written as they fall against it,
+  so three quarters over a 9/8 bar of 4.5 are 1.5 each. Add `W <bar> 0 <singer>: 3/4 over 9/8` where it starts, and another where it ends.
+- Doubtful sharps, flats or notes: enter the likeliest and put `# ? bar 51 L1: last chord has no C4 in print` above the bar. `grep "^# ?" score/voices/*.txt` is the one list
+  for all stretches, to be settled later against the full score.
+- Optional notes, printed in brackets: `0+2:C3,(C4)`.
+- A choir line that divides: a second id for the lower part, the first id with `b` (`jten1`, `jten1b`), with its own `N` line and only the bars where it divides.
+  Add it to `lines` of the statement in the text file.
+- Bars where the piano or one staff is silent: leave them out, then run `check_stretch.py <file> --fill`, which writes the rests and lists them.
 - Fermata: `M 12 3 U fermata`, on U, L or a singer. Trill: `M 12 3 U1 tr`, on the voice that has it, with the upper note if a sign is printed (`tr Bb3`).
 - `G1`: bells or other stage instruments printed on a staff of their own, at sounding pitch.
 - A singer whose staff the print leaves out for some bars: write nothing for those bars. The checker takes them as rests and lists them, so that you can see that none was forgotten.
@@ -107,9 +123,9 @@ One statement per sentence or verse, in the order sung. For each line, its state
 - Grail scene bars 1-70 (about 7 pages): 40 minutes from first page to checked, engraved and recorded, tool building included. About 105 bars or 11 pages an hour.
 - Bars 41-70 alone: 12 minutes. About 145 bars or 13 pages an hour. These are slow, simple bars with one voice at a time.
 - Faster music with more notes will take longer per page. The Flowermaidens (up to 12 voices) are untested.
-- Error rate: NOT known. The checks find wrong lengths, words and many wrong notes, but nobody has made a second independent reading.
+- Error rate, second reading by another thread: act1-p008 2 wrong bars in 28 (one wrong note, one wrong length, both in the piano); act1-p089 0 in 10.
+  So about 1 bar in 20 so far, too few bars to be sure. The singers' lines had no differences.
   Two passages could be checked against other music (bars 1-30 against the prelude, the boys' verse against the youths'); both agreed.
-  Step 5 above will give the first real number.
 
 ## The split
 Vocal score, 260 pages. Each stretch runs from the first bar of its first page to the last bar of its last page, except where noted.
