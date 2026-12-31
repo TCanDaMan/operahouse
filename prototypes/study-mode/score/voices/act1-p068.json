@@ -6,9 +6,36 @@
  "older_checked": false,
  "poem_checked": false,
  "second_reading": {
-  "by": "not done yet: needs another thread",
-  "bars": [],
-  "differences": []
+  "by": "Transcribe Parsifal's walk to the Grail",
+  "bars": [
+   12,
+   23,
+   29,
+   35,
+   39,
+   51,
+   68,
+   78,
+   94,
+   103,
+   104,
+   129,
+   132,
+   146,
+   148,
+   152,
+   160,
+   176,
+   183
+  ],
+  "differences": [
+   {
+    "bar": 23,
+    "what": "right hand, first note: Cb4 (first), C4 (second). The print has no flat; the first reader says so in a comment and keeps the chord of bar 22. Left open for the full score",
+    "right": "first"
+   }
+  ],
+  "note": "Bars 12 and 183 were first read one bar too far along and typed again after the first reader's notes for them had come on screen, so those two are not fully independent. Marks: one p missing in bar 146, added. No note or word was wrong."
  },
  "own_check": {
   "by": "the first reader, so not an independent error rate",
@@ -1294,7 +1321,7 @@
   },
   "retter-start": {
    "flag": "begins earlier",
-   "text": "The sentence begins on the page before: \"Muss ich sterben, vom Retter ungeleitet?\" Only its last two words fall in this passage."
+   "text": "The sentence begins on the page before, at the end of act1-p056: \"Muss ich sterben, vom Retter ungeleitet?\" The whole sentence is \"Must I die, unguided by the deliverer?\""
   },
   "retter": {
    "flag": "a choice",
