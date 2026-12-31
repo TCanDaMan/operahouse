@@ -1222,5 +1222,54 @@
    "german": "(Die Gegend verwandelt sich sehr allmählich, ähnlicher Weise wie im ersten Aufzuge, nur von rechts nach links. Nachdem die Drei eine Zeitlang sichtbar geblieben, verschwinden sie gänzlich, als der Wald sich immer mehr verliert und dagegen Felsengewölbe näher rücken.)",
    "english": "(The scenery changes very gradually, in a similar way as in the first act, only from right to left. After the three have stayed visible for a while, they disappear completely, as the wood recedes more and more and rocky vaults draw nearer in its place.)"
   }
- ]
+ ],
+ "second_reading": {
+  "by": "Transcribe Kundry's story, Act II",
+  "bars": [
+   19,
+   24,
+   27,
+   31,
+   48,
+   65,
+   67,
+   90,
+   104,
+   111,
+   120,
+   121,
+   127,
+   134,
+   144,
+   162,
+   171,
+   175,
+   192,
+   199,
+   219,
+   225,
+   231,
+   249,
+   252,
+   255,
+   260
+  ],
+  "differences": [
+   {
+    "bar": 127,
+    "what": "upper staff, lower voice: the A on beat 1 is a quarter note, it was entered as a half",
+    "right": "second"
+   },
+   {
+    "bar": 111,
+    "what": "tremolo written as a tremolo by the first reader, as alternating notes by the second; same notes",
+    "right": "first"
+   },
+   {
+    "bar": 252,
+    "what": "half-note chord on beat 2: its lower notes were entered as struck again on beat 3; they are held",
+    "right": "second"
+   }
+  ]
+ }
 }
