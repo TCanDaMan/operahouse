@@ -1,0 +1,4 @@
+# Parsifal, Act II, act2-p117: the Flowermaidens rush in, 95 bars, the orchestra
+# Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 89 ff. (page table in ORCHESTRA.md).
+# One reader, 2026-12-31, not second-read yet. No slurs, no grace notes.
+# ? 7-11: bassoons are printed with a bass clef; the notes tied over the page only fit the tenor clef, so entered in that.
