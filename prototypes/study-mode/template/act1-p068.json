@@ -1,0 +1,9 @@
+{
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr. ride: balance moves [bar, dB].",
+ "ride": {},
+ "grace": [
+  {"parts": "vn1", "bar": 63, "when": "before", "notes": "d4 a4", "beat": 1},
+  {"parts": "vn1", "bar": 139, "when": "before", "notes": "g#3 f#4", "beat": 1},
+  {"parts": "vn1", "bar": 142, "when": "before", "notes": "b3 f#4", "beat": 1}
+ ]
+}
