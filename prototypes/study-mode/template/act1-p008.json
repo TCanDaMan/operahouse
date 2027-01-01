@@ -1,6 +1,6 @@
 {
- "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2026-12-31. ride: balance moves [bar, dB].",
- "ride": {},
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2026-12-31. ride: balance moves [bar, dB]; the basses came out 2 dB heavier against the cellos than in the prelude and the walk.",
+ "ride": {"cb": [[1, -2], [280, -2]]},
  "grace": [
   {"parts": "vc", "bar": 35, "when": "before", "notes": "g#3 f#3", "beat": 4},
   {"parts": "va", "bar": 36, "when": "before", "notes": "c#3 d#3", "beat": 1},
