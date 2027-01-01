@@ -230,7 +230,7 @@ private struct Details: View {
                     if Sound.hasLossless(player.piano ? .piano : .orchestra) {
                         VStack(alignment: .leading, spacing: 8) {
                             row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
-                            Text("Lossless covers the full recording, up to bar 110. Most Bluetooth headphones cannot carry the difference.").font(.system(size: 14)).foregroundStyle(Color.dim)
+                            Text("Lossless plays the recordings with nothing thrown away. Most Bluetooth headphones cannot carry the difference.").font(.system(size: 14)).foregroundStyle(Color.dim)
                         }
                     }
                     row("Players", slides: false) { Seats(player: player).frame(maxWidth: 430) }
@@ -243,9 +243,8 @@ private struct Details: View {
                         help("Tap a name or a seat", "Keep that player in front")
                     }.font(.system(size: 16))
                     Text("""
-                    In the prelude you hear our recording, made in Logic Pro with its own instruments. From bar 111 on, free sampled instruments play until that music is recorded too: \
-                    Versilian Studios Chamber Orchestra 2. There the oboe stands in for the English horn, the clarinet for the bass clarinet and the bassoon for the contrabassoon, \
-                    and instruments play the sung lines: a clarinet for Kundry and the first two squires, cellos for everyone else. \
+                    The orchestra is our recording, made in Logic Pro with its own instruments. The singers' lines are played by free sampled instruments from \
+                    Versilian Studios Chamber Orchestra 2: a clarinet for Kundry and the first two squires, cellos for everyone else. \
                     All notes and words were entered by hand from the printed scores. The piano version is by Joseph Rubinstein, 1882. \
                     Piano: Salamander Grand by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Notes engraved with Verovio.
                     """).font(.system(size: 14)).foregroundStyle(Color.dim).tint(.ink)

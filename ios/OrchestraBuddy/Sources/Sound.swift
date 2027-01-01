@@ -8,7 +8,7 @@ final class Sound {
 
     private var engine = AVAudioEngine()
     private var main = AVAudioPlayerNode()
-    /// The music after the recording: sampled instruments, in files of their own. See tools/scene.
+    /// The music after the prelude's recording: the scene's own, in files of its own. See tools/scene.
     private var later = AVAudioPlayerNode()
     private var laterFile: AVAudioFile?
     private let seam: Score.Seam
@@ -40,10 +40,10 @@ final class Sound {
     /// How long the recording is, with the last chord dying away.
     var length: Double {
         func seconds(_ f: AVAudioFile?) -> Double { f.map { Double($0.length) / $0.processingFormat.sampleRate } ?? 0 }
-        return laterFile == nil ? seconds(file) : seam.start + seconds(laterFile)
+        return laterFile == nil ? seconds(file) : seam.cut + seconds(laterFile)
     }
     static func has(_ v: Version) -> Bool { url(v.rawValue) != nil }
-    /// The same recording with nothing thrown away, where the app has it. What follows it, and the single lines, stay as they are.
+    /// The same recording with nothing thrown away, where the app has it. The single lines stay as they are, and so does what has no lossless file.
     static func hasLossless(_ v: Version) -> Bool { url("lossless/\(v.rawValue)") != nil }
     /// Takes effect with the next `use`.
     var lossless = false
@@ -78,7 +78,7 @@ final class Sound {
     }
     func use(_ v: Version) {
         guard let u = (lossless ? Sound.url("lossless/\(v.rawValue)") : nil) ?? Sound.url(v.rawValue), let f = try? AVAudioFile(forReading: u) else { return }
-        version = v; file = f; laterFile = Sound.url("scene/\(v.rawValue)").flatMap { try? AVAudioFile(forReading: $0) }
+        version = v; file = f; laterFile = ((lossless ? Sound.url("lossless/scene/\(v.rawValue)") : nil) ?? Sound.url("scene/\(v.rawValue)")).flatMap { try? AVAudioFile(forReading: $0) }
         if let l = laterFile { engine.disconnectNodeOutput(later); engine.connect(later, to: engine.mainMixerNode, format: l.processingFormat) }
         engine.disconnectNodeOutput(main); engine.connect(main, to: engine.mainMixerNode, format: f.processingFormat)
     }
@@ -111,7 +111,7 @@ final class Sound {
         silence(); hush()
         let rate = f.processingFormat.sampleRate, frame = AVAudioFramePosition(max(0, second) * rate)
         // the recording goes on into its concert ending, so it is stopped once it has faded
-        let goal = laterFile == nil ? f.length : min(f.length, AVAudioFramePosition((fade.upperBound + 0.2) * rate))
+        let goal = laterFile == nil ? f.length : min(f.length, AVAudioFramePosition((seam.fade[1] + 0.2) * rate))
         guard frame < goal || laterFile != nil && second < length else { return false }
         from = Double(frame) / rate; last = from
         // opening the files of many players takes a while, so the start is set once they are ready
@@ -123,10 +123,10 @@ final class Sound {
         }
         begun = now() + 0.04
         if let l = laterFile {
-            let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.start) * r)
+            let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.cut) * r)
             if skip < l.length {
                 // started together with the recording and counted in samples: by the machine's clock the two would drift apart over ten minutes
-                let wait = AVAudioTime(sampleTime: AVAudioFramePosition((max(0, seam.start - from) * r).rounded()), atRate: r)
+                let wait = AVAudioTime(sampleTime: AVAudioFramePosition((max(0, seam.cut - from) * r).rounded()), atRate: r)
                 later.scheduleSegment(l, startingFrame: skip, frameCount: AVAudioFrameCount(l.length - skip), at: wait); later.prepare(withFrameCount: 8192)
                 later.play(at: host(begun))
             }
@@ -147,15 +147,14 @@ final class Sound {
         for l in leads.values { l.feed.fill(l.node, to: t + 10) }
         if last >= length { ended?() }
     }
-    /// When the recording and the sampled instruments cross. The piano recording's harmony turns to its ending exactly at the cut, and the sampled piano begins there: a short crossing.
-    private var fade: ClosedRange<Double> { version == .piano ? seam.cut - 0.4...seam.cut - 0.02 : seam.fade[0]...seam.fade[1] }
+    /// The prelude's recording turns to its concert ending exactly at the cut, where the scene's recording begins: so the one is taken down just before.
     private func cross() {
-        var a: Float = 1, b: Float = 0
+        var a: Float = 1
         if laterFile != nil {
-            let q = clamp((position(at: now()) - fade.lowerBound) / (fade.upperBound - fade.lowerBound), 0, 1)
-            a = Float(cos(q * .pi / 2)); b = version == .piano ? 1 : Float(sin(q * .pi / 2))
+            let q = clamp((position(at: now()) - seam.fade[0]) / (seam.fade[1] - seam.fade[0]), 0, 1)
+            a = Float(cos(q * .pi / 2))
         }
-        main.volume = mainGain * a; later.volume = mainGain * b
+        main.volume = mainGain * a; later.volume = mainGain
     }
     func stop() { silence(); playing = false; doze() }
     /// Tastes still sounding, or still being read, are over.
@@ -230,7 +229,7 @@ final class Sound {
     func taste(_ id: String, at second: Double, for length: Double, loud: Float = 0.8) {
         guard wake(), version == .orchestra else { return }
         let turn = tastes, node = tasters[nextTaster]; nextTaster = (nextTaster + 1) % tasters.count
-        let after = second >= seam.line && laterFile != nil, key = after ? id + ", later" : id, begin = after ? second - seam.start : second
+        let after = second >= seam.cut && laterFile != nil, key = after ? id + ", later" : id, begin = after ? second - seam.cut : second
         reader.async { [self] in
             if tasterFiles[key] == nil { tasterFiles[key] = Sound.line(id, later: after) }
             guard let f = tasterFiles[key] else { return }
@@ -275,8 +274,8 @@ private final class Feed {
             runs.append(Run(readers: r, zero: zero, at: AVAudioFramePosition(max(0, a - zero) * rate), end: z.isFinite ? min(f.length, AVAudioFramePosition((z - zero) * rate)) : f.length))
         }
         if let seam {
-            if s < seam.line { run(one, s, seam.line, zero: 0) }
-            run(two, max(s, seam.line), .infinity, zero: seam.start)
+            if s < seam.cut { run(one, s, seam.cut, zero: 0) }
+            run(two, max(s, seam.cut), .infinity, zero: seam.cut)
         } else { run(one, s, .infinity, zero: 0) }
     }
     /// Hands over the pieces that begin before this moment of the recording.

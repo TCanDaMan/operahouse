@@ -9,7 +9,7 @@ from pathlib import Path
 web, act = Path(sys.argv[1]).resolve() / "prototypes/design", Path(sys.argv[2]).resolve()
 out = Path(__file__).resolve().parents[1] / "OrchestraBuddy/Resources/music.json"
 LAST = 393  # the end of "Morning in the forest"
-CUT = 111   # the recording hands over to the sampled instruments here: see tools/scene
+CUT = 111   # the prelude's recording hands over to the scene's here: see tools/scene
 
 D = json.loads(subprocess.check_output(["node", "-e", """
 const fs = require('fs'), [web, act] = process.argv.slice(1), read = (f, v) => new Function(fs.readFileSync(f, 'utf8') + ';return ' + v)()
@@ -113,10 +113,9 @@ assert all(a[0] < b[0] and a[1] < b[1] for a, b in zip(at, at[1:]))
 cut = B[CUT - 1][4]
 tape = lambda q: next(a[1] + (b[1] - a[1]) * (q - a[0]) / (b[0] - a[0]) for a, b in zip(clock, clock[1:]) if b[0] >= q)
 sec = tape(cut)
-clock = [c for c in clock if c[0] < cut] + [[cut, round(sec, 4)]]
-for b in B[CUT - 1:]:
-    sec += size(b) * 60 / b[3]
-    clock.append([b[4] + size(b), round(sec, 4)])
+scene = json.loads((Path(__file__).resolve().parent / "scene/clock.json").read_text())  # the scene's own recording, from the cut on
+assert abs(scene[-1][0] - (T - cut)) < 1e-6, (scene[-1], T - cut)
+clock = [c for c in clock if c[0] < cut] + [[round(cut + q, 4), round(sec + s, 4)] for q, s in scene]
 
 told = [(", and the violins finish the earlier climbing shape high up.", "."),
         ("This version ends with a concert ending, whereas in the theatre the music runs on into Act I.", "The music runs on into Act I.")]
@@ -132,7 +131,7 @@ wash = [(0, "f9e8c4"), (.17, "f6dcaf"), (.2, "ccd2d0"), (.32, "c3ccd0"), (.36, "
 data = dict(
     title="Prelude and first scene", work="Parsifal", composer="Richard Wagner", total=T, seconds=clock[-1][1],
     about=f"Parsifal, Act I. The prelude runs straight on into the first scene. Orchestra and singers' lines, {round(clock[-1][1] / 60)} minutes",
-    seam=dict(start=round(tape(B[CUT - 2][4]), 4), cut=round(tape(cut), 4), fade=[round(tape(cut - 2.5), 4), round(tape(cut - .5), 4)], line=round(tape(cut - 1.5), 4)),
+    seam=dict(cut=round(sec, 4), fade=[round(sec - .4, 4), round(sec - .02, 4)]),
     bars=[dict(num=b[0], den=b[1], key=b[2], bpm=b[3], start=b[4], x=v) for b, v in zip(B, x)],
     end=x[-1] + 20, map=at, clock=clock,
     tempo=[dict(bar=b, text=t.split(" (")[0], equal=e) for b, t, e in A["tempo"] if b <= LAST],

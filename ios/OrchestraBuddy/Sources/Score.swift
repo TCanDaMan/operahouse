@@ -123,8 +123,8 @@ final class Score {
     struct Syllable { let head: Int; let text: String; let goesOn: Bool; let over: Int }
     /// A part of the piece, with the players and singers it needs.
     struct Scene { let bar: Int; let name: String; let has: [Bool] }
-    /// Where the recording hands over to the sampled instruments, in seconds. Their files begin at `start`; the two cross between the ends of `fade`; a single line changes over at `line`.
-    struct Seam: Decodable { let start, cut: Double; let fade: [Double]; let line: Double }
+    /// Where the prelude's recording hands over to the scene's, in seconds: that one begins at `cut`, the other is taken down over `fade`.
+    struct Seam: Decodable { let cut: Double; let fade: [Double] }
     struct Seat: Identifiable { let id: String; let name: String; let lines: [Int] }
 
     final class Line {
