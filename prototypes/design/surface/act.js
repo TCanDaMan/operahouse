@@ -48,7 +48,7 @@ const TINT=[['#f9e8c4','#e7d3c4'],['#e3ead2','#f6e7bd'],['#f3e3bd','#ead0b4'],['
 const wash=scenes.flatMap(s=>[[s.t0/T,tint(s)[0]],[Math.min(1,s.t1/T-1e-6),tint(s)[1]]])
 /* ---------- sound: a recording where there is one (the prelude), the sampled players from there on */
 const SPECIAL={tr:{timpani:'timpaniRoll'},pizz:{celli:'celliPizz',basses:'celliPizz',violins:'violinsPizz'}} // as in sound.js
-/* tapes: the recordings, in order: first and last bar, clock [quarter notes from its start, seconds], files for each sound. singers: how strongly the sampled singers sing over it (a sampler's strength counts twice in dB). fade: it goes on beyond its last bar, so it is taken down there */
+/* tapes: the recordings, in order: first and last bar, clock [quarter notes from its start, seconds], files for each sound. singers: how strongly the sampled singers sing over it (a sampler's strength counts twice in dB). size: seconds in a piece, if not 20. fade: it goes on beyond its last bar, so it is taken down there */
 const engine=tapes=>m=>{
  const line=(c,v,i)=>{let a=1,b=c.length-1;while(a<b){const k=a+b>>1;c[k][i]<v?a=k+1:b=k}const p=c[a-1],n=c[a];return p[1-i]+(n[1-i]-p[1-i])*(v-p[i])/(n[i]-p[i])}
  const sec=[],R=tapes.map(r=>({...r,q0:B[r.a-1][4],q1:B[r.z-1][4]+size(r.z-1)}));let s=0
@@ -62,7 +62,7 @@ const engine=tapes=>m=>{
   at(v){const q=beat(v),b=this.bars[barAt(q)];return{bar:b.n,beat:q-b.start}}
   aim(q){this.from=this.sec(q)}
   usable(r){return!!r&&this.speed===1&&!this.broken&&!!r.files[this.sound]&&!this.part}
-  tracks(){return R.filter(r=>r.files[this.sound]).map(r=>({t0:r.t0,len:r.len,url:r.files[this.sound],fade:r.fade}))}
+  tracks(){return R.filter(r=>r.files[this.sound]).map(r=>({t0:r.t0,len:r.len,size:r.size||20,url:r.files[this.sound],fade:r.fade}))}
   // for one player: a little later and a little earlier, as notes are made ahead of time and ring on
   taped(id){const t=this.playing?this.pos():this.from,r=atS(t);return this.usable(r)&&(!id||plays(id)&&t<r.t0+r.len-2&&(t>r.t0+3||!r.t0))}
   needs(){return this.sound!=='piano'&&atS(this.from)&&!this.taped()?[...new Set(Object.values(m.VOICES).map(v=>v[0]).filter(v=>v!=='choir')),'timpaniRoll','celliPizz','violinsPizz']:['piano',...this.sound==='piano'?[]:this.players(this.from-1,this.from+20)]}
@@ -85,7 +85,8 @@ const engine=tapes=>m=>{
   sing(n,...a){const q=sings.has(n.line)&&atQ(n.t);if(q?.singers&&this.usable(q))n={...n,v:n.v*q.singers,w:n.w*q.singers}
    const r=plays(n.line)&&!this.lit?.includes(n.line)&&atQ(n.t)
    // a note tied over the end of a recording is held on by the samples
-   if(this.usable(r)&&a[0]<r.t0+r.len-1e-4){if(n.z<r.t0+r.len+.3)return;a[0]=r.t0+r.len}
+   // (unless the next recording begins right there and holds it itself)
+   if(this.usable(r)){let e=r.t0+r.len,x;while((x=atS(e+.001))&&this.usable(x))e=x.t0+x.len;if(a[0]<e-1e-4){if(n.z<e+.3)return;a[0]=e}}
    if(this.sound==='piano'||!n.marks.includes('fp')||a[0]!==n.a)return Plain.sing.call(this,n,...a)
    // fp: struck hard, soft at once
    const g=this.ctx.createGain(),at=Math.max(this.when(...a),this.ctx.currentTime)+.12;g.gain.setValueAtTime(1,at);g.gain.setTargetAtTime(.5,at,.12)

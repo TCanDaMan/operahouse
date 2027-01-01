@@ -1,7 +1,7 @@
-/* A finished recording under the score. It is cut into 20-second pieces that overlap by a tenth of a second, so it starts fast and any bar is close.
+/* A finished recording under the score. It is cut into pieces of 20 seconds (or r.size) that overlap by a tenth of a second, so it starts fast and any bar is close.
    It runs on the same clock as the sampled players (StudySound), so a line you hold can sound over it. clock: [quarter notes, seconds]. */
 const Tape=(clock,files)=>m=>{
-const LEN=20,LAP=.05,find=(v,i)=>{let a=1,b=clock.length-1;while(a<b){const k=a+b>>1;clock[k][i]<v?a=k+1:b=k}return a}
+const LAP=.05,find=(v,i)=>{let a=1,b=clock.length-1;while(a<b){const k=a+b>>1;clock[k][i]<v?a=k+1:b=k}return a}
 const line=(v,i,o)=>{const k=find(v,i),p=clock[k-1],q=clock[k];return p[o]+(q[o]-p[o])*(v-p[i])/(q[i]-p[i])}
 return class extends m.StudySound{
  constructor(...a){super(...a);for(const b of this.bars){b.sec=this.sec(b.start);b.spb=(this.sec(b.start+b.time[0])-b.sec)/b.time[0]}this.endSec=clock.at(-1)[1];this.cuts=new Map();this.rolling=[];this.main=this.ctx.createGain();this.main.connect(this.ctx.destination)}
@@ -10,14 +10,14 @@ return class extends m.StudySound{
  // a recording has everyone in it: slower, or with players left out, it hands over to the samples
  taped(){return this.speed===1&&!this.broken&&!!files[this.sound]&&!this.part}
  // the recordings there are, on the clock of the piece: where each starts, how long it lasts, its files. An act can have several (act.js)
- tracks(){return[{t0:0,len:this.endSec,url:files[this.sound]}]}
+ tracks(){return[{t0:0,size:20,len:this.endSec,url:files[this.sound]}]}
  cut(r,i){
-  const k=r.url+i;if(i<0||i*LEN>=r.len)return null;let c=this.cuts.get(k);if(c)return c
-  c={i,at:r.t0+Math.max(0,i*LEN-LAP),buf:null};c.ready=fetch(k+'.mp3').then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(b=>this.ctx.decodeAudioData(b)).then(b=>c.buf=b).catch(e=>{this.cuts.delete(k);throw e})
+  const k=r.url+i;if(i<0||i*r.size>=r.len)return null;let c=this.cuts.get(k);if(c)return c
+  c={i,at:r.t0+Math.max(0,i*r.size-LAP),buf:null};c.ready=fetch(k+'.mp3').then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(b=>this.ctx.decodeAudioData(b)).then(b=>c.buf=b).catch(e=>{this.cuts.delete(k);throw e})
   c.ready.catch(()=>{});this.cuts.set(k,c);while(this.cuts.size>5)this.cuts.delete(this.cuts.keys().next().value);return c
  }
  // the piece that sounds at one moment
- first(p){const r=this.tracks().find(r=>p>=r.t0&&p<r.t0+r.len);return r&&this.cut(r,Math.floor((p-r.t0)/LEN))}
+ first(p){const r=this.tracks().find(r=>p>=r.t0&&p<r.t0+r.len);return r&&this.cut(r,Math.floor((p-r.t0)/r.size))}
  load(o){const all=super.load.bind(this);if(this.taped())return Promise.resolve();return all(o)}
  async play(from,to,o={}){
   this.halt();if(o.speed)this.speed=o.speed;const a=this.bars[from-1],p=o.from?this.sec(a.start+o.from.beat):a.sec
@@ -34,10 +34,10 @@ return class extends m.StudySound{
    for(const n of this.notes){if(n.a>=p)break;if(n.z>p+.05)this.sing(n,p,0)}this.tick()}}
  // the last chord rings out: to the end of the recording, or a moment longer than the samples are held
  tick(){
-  if(this.whole&&this.taped()){const[r]=this.tracks(),c=this.cuts.get(r.url+Math.floor((r.len-.001)/LEN));if(c?.buf)this.Z=Math.max(this.endSec,c.at+c.buf.duration-.05)}
+  if(this.whole&&this.taped()){const[r]=this.tracks(),c=this.cuts.get(r.url+Math.floor((r.len-.001)/r.size));if(c?.buf)this.Z=Math.max(this.endSec,c.at+c.buf.duration-.05)}
   super.tick();if(!this.playing||this.speed!==1||this.broken||this.part)return
   const now=this.ctx.currentTime,p=this.pos()
-  for(const r of this.tracks()){const e=r.t0+r.len;for(let i=Math.floor(Math.max(0,p-r.t0)/LEN);i*LEN<r.len&&r.t0+i*LEN<p+LEN+4;i++){
+  for(const r of this.tracks()){const LEN=r.size,e=r.t0+r.len;for(let i=Math.floor(Math.max(0,p-r.t0)/LEN);i*LEN<r.len&&r.t0+i*LEN<p+LEN+4;i++){
    const c=this.cut(r,i);if(!c)break;if(!c.buf||c.at>p+4||p>=e||this.rolling.some(r=>r.c===c))continue
    const s=this.ctx.createBufferSource(),g=this.ctx.createGain();s.buffer=c.buf;s.connect(g).connect(this.main);const at=Math.max(now+.005,this.when(c.at,0)),off=(at-this.t0)*this.speed+this.u0-c.at;if(off>=c.buf.duration)continue
    if(i||off>.02){g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+(off<LAP?LAP*2-off:.03))}
