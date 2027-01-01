@@ -1,4 +1,4 @@
-"""a piano .mid -> mp3, with the Salamander grand (Alexander Holm, CC BY 3.0).  python3 render_piano.py midi/parsifal-prelude-piano.mid out.mp3"""
+"""a piano .mid -> mp3 (320 kbps) and FLAC (24-bit), with the Salamander grand (Alexander Holm, CC BY 3.0).  python3 render_piano.py midi/parsifal-prelude-piano.mid out.mp3"""
 import subprocess, sys, glob, re, numpy as np, mido
 SR=44100; HERE=__file__.rsplit('/',1)[0] if '/' in __file__ else '.'
 PC=dict(C=0,Ds=3,Fs=6,A=9)
@@ -36,5 +36,7 @@ def render(fn):
 def norm(y): end=np.nonzero(np.abs(y).max(1)>1e-4*np.abs(y).max())[0][-1]; y=y[:end]; y=y*(.89/np.abs(y).max()); f=int(1.5*SR); y[-f:]*=np.linspace(1,0,f)[:,None]; return y
 if __name__=='__main__':
     y=norm(render(sys.argv[1]))
-    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-b:a','192k','-metadata','title=Parsifal Prelude, piano version by Joseph Rubinstein (1882)','-metadata','comment=Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0. Bars 111-116 (concert ending) are our own reduction.',sys.argv[2]],input=y.astype(np.float32).tobytes(),check=True)
+    y=y.astype(np.float32); tag=['-metadata','title=Parsifal Prelude, piano version by Joseph Rubinstein (1882)','-metadata','comment=Piano samples: Salamander Grand Piano by Alexander Holm, CC BY 3.0. Bars 111-116 (concert ending) are our own reduction.']
+    out=sys.argv[2]; jobs=[(out,['-b:a','320k'])]+([(out[:-4]+'.flac',['-c:a','flac','-sample_fmt','s32','-bits_per_raw_sample','24'])] if out.endswith('.mp3') else [])
+    for o,how in jobs: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-',*how,*tag,o],input=y.tobytes(),check=True)
     db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9); print('length',round(len(y)/SR,1),'peak',round(float(np.abs(y).max()),2),'loudness per 10 s',[int(db(y[i:i+10*SR])) for i in range(0,len(y)-SR,10*SR)])

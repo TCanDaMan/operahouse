@@ -2,7 +2,8 @@
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
 import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L
-from multiprocessing import Pool
+from multiprocessing import get_context
+from concurrent.futures import ProcessPoolExecutor as Workers, as_completed      # a worker that dies stops the run instead of hanging it
 from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
 SECTIONS={'tp1':5,'tp2':6,'tp3':7,'tb1':8,'tb2':9,'tb3':10,'hn1':1,'hn2':2,'hn3':3,'hn4':4}     # file numbers of the orchestral players
@@ -55,11 +56,15 @@ def part(a):
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=3):
+    """sections of strings are several lines each: past 15 minutes of music they go one at a time and the others in pairs, or memory runs out"""
     if out: os.makedirs(out,exist_ok=True)
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
-    with Pool(jobs) as pool:
-        for p,e,fn in pool.imap_unordered(part,[(p,ld,bd,td,out) for p in ps]):
-            D=D+np.load(fn); os.remove(fn); fams.setdefault(fam(p),[]).append(10**(e/10)); print(p,'done',flush=True)
+    big=[p for p in ps if p in P.SECTION]; long=END>900
+    for some,n in ((([p for p in ps if p not in big],2),(big,1)) if long else ((ps,jobs),)):
+        if not some: continue
+        with Workers(n,mp_context=get_context('fork')) as pool:
+            for job in as_completed([pool.submit(part,(p,ld,bd,td,out)) for p in some]):
+                p,e,fn=job.result(); D=D+np.load(fn); os.remove(fn); fams.setdefault(fam(p),[]).append(10**(e/10)); print(p,'done',flush=True)
     return D,{k:10*np.log10(sum(v)+1e-10) for k,v in fams.items()}
 def limit(y,top):
     """turns the few loudest instants down smoothly (10 ms ahead, 200 ms back)"""
