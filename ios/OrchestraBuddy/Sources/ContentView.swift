@@ -223,7 +223,7 @@ private struct Details: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(p.name).font(.custom("Baskerville", size: 30))
                         Explained(text: p.text[player.depth], guide: guide).font(.system(size: 18)).lineSpacing(4)
-                        Choice(names: ["New to it", "More detail", "For musicians"], at: player.depth) { player.depth = $0 }
+                        if Set(p.text).count > 1 { Choice(names: ["New to it", "More detail", "For musicians"], at: player.depth) { player.depth = $0 } }  // the scenes have one text so far
                     }
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
                     if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
