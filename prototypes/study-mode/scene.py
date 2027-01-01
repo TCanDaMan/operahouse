@@ -40,6 +40,7 @@ def trills():
         if 'tr' not in n['marks'] or n['part'] in('timp','timp2','drum'): out.append(n); continue
         l,a,o=n['sound']; i=parse.STEP.index(l)+1; u=parse.STEP[i%7]; k=B.bars[n['bar']]['fifths']; al=1 if k>0 and u in parse.SHARPS[:k] else -1 if k<0 and u in parse.FLATS[:-k] else 0
         up=12*(o+i//7+1)+parse.SEMI[u]+al; up=n['midi']+(2 if up-n['midi']>2 or up<=n['midi'] else up-n['midi'])
+        for x in OWN.get('trills',[]): up=n['midi']+x['up'] if n['part'] in x['parts'].split() and n['bar'] in x['bars'] else up      # a flat or natural printed over the tr
         c=max(4,2*round(float(n['sus'])*60/BARS[n['bar']]['quarterBpm']*5.5)); d=n['sus']/c
         out+=[{**n,'id':f"{n['id']}t{j}",'t':n['t']+j*d,'sus':d,'midi':up if j%2 else n['midi'],'marks':[]} for j in range(c)]; B.MARKS['slurs'].append(dict(part=n['part'],div=n['div'],bar=n['bar'],beat=n['t']-B.t0[n['bar']],toBar=n['bar'],toBeat=n['t']+n['sus']-d-B.t0[n['bar']],toDiv=n['div']))
         print('trill',n['part'],'bar',n['bar'],n['midi'],up)
@@ -52,7 +53,7 @@ def graces():
             pit=[]
             for w in g['notes'].split(): l,a,o=re.match(r'([a-g])(##|#|bb|b|=)?(\d)',w).groups(); pit.append(12*(int(o)+1)+parse.SEMI[l]+{'##':2,'#':1,'bb':-2,'b':-1}.get(a,0)+parse.TR.get(parse.fam(p),(0,))[0])
             t=B.t0[g['bar']]+F(g['beat']).limit_denominator(12)-1 if g.get('beat') else None; own=[n for n in B.snd if n['part']==p and n['bar']==g['bar']]
-            own=[n for n in own if ('tr' in n['marks'] if g['when']=='after' else True) and (t is None or n['t']==t)]
+            own=[n for n in own if ('tr' in n['marks'] if g['when']=='after' else True) and (t is None or n['t']==t) and ('div' not in g or n['div']==g['div'])]
             if not own: print('NO PLACE for small notes',p,g); continue
             m=min(own,key=lambda n:abs(n['midi']-pit[-1])); d=min(G,m['sus']/(2*len(pit)) if g['when']=='after' else G); e=m['t']+m['sus'] if g['when']=='after' else m['t']
             if g['when']=='after' and m['midi']!=pit[-1]: print('check: small notes end on',pit[-1],'the trill is on',m['midi'],p,g)
