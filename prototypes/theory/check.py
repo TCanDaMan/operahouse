@@ -1,8 +1,9 @@
-"""Every chord of prelude.txt against the notes that sound: chord notes missing, bass, and what else is there. python3 check.py parsifal-prelude.json; for a scene of the opera: python3 check.py STUDY_DATA walk.txt act1-p056"""
+"""Every chord of prelude.txt against the notes that sound: chord notes missing, bass, and what else is there. python3 check.py parsifal-prelude.json; for a scene of the opera: python3 check.py STUDY_DATA walk.txt act1-p056, or two stretches as act1-p007+act1-p008"""
 import json,sys
 from chord import *;from table import table
 if len(sys.argv)>2:
-    import opera,pathlib;opera.D=pathlib.Path(sys.argv[1]);times,N=opera.stretch(sys.argv[3]);st=[0.]
+    import opera,pathlib;opera.D=pathlib.Path(sys.argv[1]);times,N=[],[];st=[0.]
+    for f in sys.argv[3].split('+'):t,n=opera.stretch(f);N+=[(x[0]+len(times),)+tuple(x[1:]) for x in n if x[0]<=len(t)];times+=t
     for x in times:st.append(st[-1]+x[0]*4/x[1])
     E=[(st[b-1]+q,st[b-1]+q+l,m,p) for b,q,l,m,p,_ in N if m and l>0 and b<=len(times)];S=lambda b:st[b-1];T=st[-1];keys,ch=table(sys.argv[2])
 else:

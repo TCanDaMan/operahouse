@@ -1,0 +1,489 @@
+# The first scene of Act I, the forest at daybreak (act1-p007 and act1-p008, 283 bars, counted from 1 here; add 110 for the bar in the act). Read by hand from our full score notes; same format as prelude.txt.
+# key BAR BEAT -   no settled key: the chords there have names and no numerals
+key 1 1 Ab
+1 1 Eb7 V7
+4 1 -
+6 4 Eb V
+7 3 Eb7 V7
+9 1 Ab I
+9 3 Fm vi
+9 4.5 Db IV
+10 3 Bbm ii
+10 4.5 Eb7/Bb V7
+11 1 Ab I
+12 3 Fm vi
+12 4.5 Bbm7/F ii7
+13 1 Eb V
+14 3 .
+14 6 -
+15 4 Ab I
+15 6 Fm/Ab vi6
+16 1 Eb V
+17 2 .
+17 6 -
+18 1 Fm vi
+18 3 Db/F IV6
+18 4 Ab I
+18 6 Db/F IV6
+19 1 Eb V
+19 2 Fm7/Eb vi7~
+19 3 Eb V
+19 4 Gb bVII
+19 6 Ebm v
+20 1 Db IV
+20 2 Ebm7/Db v7~
+20 3 Db IV
+20 4 Ab/C I6
+20 6 Fm vi
+21 1 Bbm7 ii7
+21 4 Eb7 V7
+21 5 Eb V
+22 3 Ab I
+22 5 Bbm ii
+22 6 Ab/C I6
+23 1 Db IV
+23 3 Ab/C I6
+23 4 Bbm7 ii7
+23 5 Dbmaj7/C IV7
+23 6 Db IV
+24 1 Eb V
+24 3 Db IV
+24 4 Ab/C I6
+24 5 Bbm/Db ii6
+24 6 Eb7 V7
+25 1 Fm vi
+25 3 Db/F IV6
+25 4 Ab I
+25 6 Db/F IV6
+26 1 Cm/Eb iii6
+26 3 Ab/Eb I6/4
+26 4 Db IV
+26 5 Ab/C I6
+26 6 Bbm7 ii7
+27 1 Ab/C I6
+27 3 Fm vi
+27 4 Bbm7 ii7
+28 1 Eb V
+29 1 Ab I
+29 3 Fm vi
+29 4.5 Db IV
+30 3 Bbm ii
+30 4.5 Eb7/Bb V7
+31 1 Ab I
+31 3 Fm vi
+31 4.5 Db IV
+32 3 Bbm ii
+32 4.5 Eb7/Bb V7
+33 1 Ab I
+34 1 Bbm7/Ab ii7
+34 4 Eb7/Ab V7
+35 1 Ab I
+36 2 -
+key 37 1 B
+37 1 C#m ii
+37 3 E IV
+37 4.5 -
+38 1 B I
+38 2 -
+38 4 E/B IV6/4
+39 1 C#m ii
+39 3 E IV
+39 4.5 F#7 V7
+40 1 B I
+40 2.5 E IV
+40 3 F#7 V7
+41 1 B I
+41 2 G+ bVI+
+41 4 B/D# I6
+42 1 F#7sus4 V7
+42 3 F#7/C# V7
+43 1 B I
+43 2 G+ bVI+
+44 1 G+/B bVI+
+key 45 1 C
+45 1 G7 V7
+45 2 Bh7/F viih7
+45 3 Bo7/F viio7
+46 1 Dm7/C ii7
+46 2 Bh7 viih7
+46 3 Bo7/Ab viio7
+47 1 G7 V7
+48 1 C/E I6
+48 2 C+/E I+
+48 4 C/E I6
+49 1 Dm7 ii7
+49 3 G7 V7
+50 1 -
+50 2 E7/G# V7/vi
+50 3 -
+51 4 F/A IV6
+52 1 -
+53 1 Bo7 viio7
+53 2 -
+54 1 C/E I6
+key 55 1 d
+55 1 Eb7 bII7
+55 3 -
+56 1 -
+58 1 Gm/D iv6/4
+59 1 A7/D V7
+key 60 1 c
+60 1 Dh7 iih7
+61 1 G7 V7
+62 3 F#o7/G viio7/V
+63 2 -
+key 64 1 d
+64 1 Dm/F i6
+64 3.5 -
+65 2.5 .
+65 3 Eh7/G iih7
+66 2 E7/G# V7/V
+66 3 -
+68 1 Eh7/A iih7
+69 4 A7 V7
+70 1 F/A III6
+71 1 Gm7 iv7
+71 4 Eo/G iio6
+72 1 Eb/G bII6
+73 1 A V
+73 2 -
+key 74 3 -
+74 3 Ab/C
+75 1 Bbh7/Db
+75 2.5 Go7/Db
+75 3 -
+75 4 Ebh7
+76 1 -
+76 2 Fbmaj7/Eb
+76 3 Eb
+key 76 4 d
+76 4 C#o7 viio7
+77 1 -
+77 2 C#o7/G viio7
+77 3 -
+80 1 Eh7/A iih7
+80 4 A7 V7
+81 1 F/A III6
+82 1 -
+82 3 .
+82 3.5 -
+key 83 1 -
+83 2 B7/F#
+84 2 F#h7
+85 1 .
+85 2 Bh7/F
+85 2.5 .
+85 3 -
+90 1 Dh7
+94 1 Bo7/D
+98 1 Bb
+98 1.5 B7/A
+98 3 C+/G#
+98 3.5 A#o7/G
+98 4.5 -
+key 99 1 b
+99 1 Bm/F# i6/4
+99 3 E#o7 viio7/V
+100 1 Bm/F# i6/4
+100 3 E#o7 viio7/V
+101 1 Bm/F# i6/4
+102 3 E#o7 viio7/V
+106 1 -
+106 2 Eh7/F# ivh7
+106 3.5 Eh7/Bb ivh7
+107 3.75 A#o7 viio7
+108 1 -
+110 3 Em/B iv6/4
+110 4 -
+111 3 C#h7 iih7
+key 113 1 g
+113 1 Eb7 VI7
+115 2 -
+115 4 .
+116 1 Gm/D i6/4
+117 3 Eb VI
+118 1 Cm iv
+118 4 Ao/C iio6
+120 1 -
+120 2 F#o7/A viio7
+120 4 Ah7 iih7
+key 121 1 -
+121 1 Ab
+122 1 Ao7/Gb
+122 3 Dbm/Fb
+key 124 1 g
+124 1 Eb7 VI7
+125 1 -
+126 1 Gm/D i6/4
+126 2 .
+126 4 -
+127 2 .
+127 3 -
+129 1.5 Bb+/D III+6
+129 5 -
+key 130 1.5 d
+130 1.5 Eh7/A iih7
+130 2 Eh7/G iih7
+130 5 -
+131 1.5 Eh7/D iih7
+132 3 C#o7 viio7
+132 4.5 A7/C# V7
+132 5 A7 V7
+133 1 Bbmaj7/F VI7
+133 3 Bbmaj7/D VI7
+133 5 Bbmaj7 VI7
+key 134 1 Db
+134 1 Ch7/Gb viih7
+135 1 Gb7/Fb IV7
+135 5 Ch7/Bb viih7
+136 1 Ch7/Gb viih7
+136 5 Gb7/Fb IV7
+137 1 Ch7/Eb viih7
+137 5 Ab7 V7
+138 1 Db I
+138 3 Gb IV
+138 4 Ab7/Eb V7
+138 5 Db/F I6
+138 6 Db I
+139 1 Ab V
+key 139 3 -
+139 3 Cm/G
+139 5 F#h7
+140 1 Em/G
+140 5 Cm/G
+141 1 C#o7
+141 2 -
+key 142 1 d
+142 5 C#o7 viio7
+143 1 -
+key 149 1 F
+149 1 F/A I6
+149 5.5 -
+149 6.5 .
+150 1 Gm7/Bb ii7
+150 3.5 -
+150 4 .
+151 1 C7 V7
+151 3.5 .
+151 4 -
+152 2 .
+key 154 1 d
+154 1 -
+154 1.5 F+/A III+6
+154 6 -
+key 155 1.5 a
+155 1.5 Bh7/D iih7
+155 5 Bbmaj7 bII7
+155 5.5 -
+156 1.5 E7/A V7
+156 3 E7/G# V7
+156 5 E7 V7
+key 157 1 d
+157 1 F+/A III+6
+157 3 F+ III+
+157 6 -
+158 1.5 F+/A III+6
+158 3 F+ III+
+158 6.5 -
+key 159 1 Bb
+159 1 F7 V7
+159 2 Ah7/Eb viih7
+159 5 F#o7/C viio7/vi
+159 6 Cb7 bII7~
+160 1.5 Ch7/Bb iih7
+160 2 Cm7/Bb ii7
+160 3 Ah7 viih7
+160 5 Ao7/Gb viio7
+160 6 Ch7/Gb iih7
+161 1 F7 V7
+162 1 Bb/F I6/4
+170 1 F7 V7
+170 4 Gm7/F vi7
+170 5 F V
+170 6.5 Bb/F I6/4
+171 1 F7 V7
+172 1 Eo7/F viio7/V
+172 3 F7 V7
+172 5 Eo7/F viio7/V
+172 6.5 Bb/F I6/4
+key 173 1 Gb
+173 1 Gb+/Bb I+
+173 3 Gb+ I+
+174 1 Gb/Db I6/4
+174 3 Ao7/Db viio7/iii
+174 4.5 Gb/Db I6/4
+175 1 Abm ii
+175 5 Abm/Cb ii6
+176 1 Db V
+177 1 Gb I
+179 1 .
+179 2 -
+179 4 .
+key 180 1 eb
+180 1 Bb7/F V7
+180 4.5 .
+181 1 -
+181 2.5 .
+181 3 -
+182 1 Bb7/F V7
+182 2 -
+key 185 4 bb
+185 4 Ao7 viio7
+186 1 .
+186 1.5 -
+187 4 F7 V7
+187 4.5 .
+188 1 Gb7 VI7
+188 3.5 -
+189 1 .
+190 1 -
+190 3 Ch7/F iih7
+191 3 -
+192 1 Ebm iv
+193 1 Db III
+193 2.5 Bbm i
+193 4.5 Ch7/Bb iih7
+194 1 -
+194 2 F/A V6
+194 3 -
+key 195 1 -
+195 1 Bo7/F
+199 1 Fb
+200 4 Abm/Eb
+201 1 Bo7/D
+204 1 Db7
+206 1 Fm/C
+207 1 Bbm
+207 3.5 -
+key 210 1 d
+210 1 Eh7/A iih7
+210 4 A7/E V7
+211 1 F/A III6
+212 1 .
+212 2 -
+212 4 .
+212 4.5 -
+213 4 .
+214 2 -
+215 1 Gm7 iv7
+215 4 Eh7/G iih7
+216 1 Eb/G bII6
+217 3 .
+217 4 -
+218 2 .
+218 3 -
+219 1 A7/E V7
+key 220 1 g
+220 1 Ch7/Eb ivh7
+221 1 Gm/D i6/4
+222 1 Ah7/C iih7
+223 1 -
+223 4.5 .
+224 3 -
+224 4 Bo7/D viio7/iv
+225 1 Cm/G iv6/4
+225 3 -
+225 4 Bb+/D III+6
+226 1 Ah7 iih7
+226 3 Ah7/C iih7
+226 4.5 -
+key 227 1 -
+227 1 Cb7
+228 1 Gb
+228 3 -
+228 4 Cb/Eb
+229 1 Abm
+230 1 Bo7/F
+230 4 Fh7
+231 1 E
+233 1 G#o7/D
+234 1 -
+234 2 Bo7/D
+235 3 Dh7
+236 1.75 Bo7/D
+236 2.75 -
+key 239 1 b
+239 1 A#o7/E viio7
+241 1 C#h7/E iih7
+241 4 A#o7/E viio7
+242 1 F#7 V7
+243 1 B/F# I6/4
+244 1 C#h7/E iih7
+244 3 A#o7/E viio7
+key 245 1 -
+245 1 Eb7
+246 1 A#o7/C#
+246 3 C7
+key 247 1 E
+247 1 E/B I6/4
+248 1 F#m7 ii7
+249 1 -
+249 4.5 .
+key 250 1 -
+250 1 Dh7
+250 3.75 Bo7/D
+251 1 Bb
+251 3.5 -
+252 1 -
+252 2.75 Bo7
+252 4 Bb7
+253 2 -
+253 4 .
+254 1 -
+254 3 .
+key 255 4 d
+255 4 -
+256 1 F+/A III+6
+256 3 F+ III+
+256 6 -
+key 257 1.5 a
+257 1.5 Bh7/D iih7
+257 5 Bbmaj7 bII7
+257 5.5 -
+key 258 1.5 F
+258 1.5 Eh7/A viih7
+258 3.5 Bbh7/Ab ivh7
+258 5 Eo7/G viio7
+258 5.5 C7/G V7
+258 6.5 -
+259 1.5 F/A I6
+259 3.5 F+ I+
+259 6 -
+260 1.5 F+/A I+
+260 2.5 F/A I6
+260 3.5 Bh7/F #ivh7
+260 6 -
+261 2 Eh7/D viih7
+261 3 C7 V7
+261 6 -
+262 2 Eh7/D viih7
+262 3 C7/Bb V7
+262 6 -
+263 1 F/C I6/4
+265 3 F I
+key 266 5 Bb
+266 5 Dm7 iii7
+266 6 Bb/D I6
+267 1 Bb/F I6/4
+key 273 1 Gb
+273 1 Abm ii
+273 3 Fb bVII
+274 1 Cb IV
+274 3 Abm ii
+274 4.5 Db7/Ab V7
+275 1 Gb I
+276 1 -
+276 2.5 Gb/Bb I6
+276 4 Cb/Eb IV6
+277 1 Cb/Gb IV6/4
+key 277 4 b
+277 4 E#o7/F# viio7/V
+278 1 F#7 V7
+278 2 B#o7/F# viio7/ii
+278 3 F#7 V7
+278 4 B#o7/F# viio7/ii
+279 1 Bm/F# i6/4
+key 282 1 -
+282 1 Dh7/F
+282 2.75 Bo7/F
+282 4.5 -
