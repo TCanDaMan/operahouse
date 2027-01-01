@@ -34,7 +34,7 @@ final class Sound {
     var ended: (() -> Void)?
 
     static func url(_ name: String) -> URL? {
-        for ext in ["m4a", "flac", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
+        for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
         return nil
     }
     /// How long the recording is, with the last chord dying away.
@@ -121,16 +121,19 @@ final class Sound {
             main.scheduleSegment(f, startingFrame: frame, frameCount: AVAudioFrameCount(goal - frame), at: nil)
             main.prepare(withFrameCount: 8192)
         }
-        begun = now() + 0.04
+        var goesOn = false
         if let l = laterFile {
             let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.cut) * r)
             if skip < l.length {
                 // started together with the recording and counted in samples: by the machine's clock the two would drift apart over ten minutes
                 let wait = AVAudioTime(sampleTime: AVAudioFramePosition((max(0, seam.cut - from) * r).rounded()), atRate: r)
                 later.scheduleSegment(l, startingFrame: skip, frameCount: AVAudioFrameCount(l.length - skip), at: wait); later.prepare(withFrameCount: 8192)
-                later.play(at: host(begun))
+                goesOn = true
             }
         }
+        // the moment to start is set last, when everybody is ready: whoever gets it too late starts late and stays late
+        begun = now() + 0.04
+        if goesOn { later.play(at: host(begun)) }
         main.play(at: host(begun)); playing = true
         for l in leads.values { l.node.play(at: host(begun)) }
         settle(1)

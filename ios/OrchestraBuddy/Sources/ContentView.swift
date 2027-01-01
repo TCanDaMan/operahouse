@@ -163,7 +163,7 @@ private struct Foot: View {
                     Text(player.wide ? player.score.about : p.text[player.depth])
                         .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 5).multilineTextAlignment(.leading)
                 }.contentShape(.rect)
-            }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits")
+            }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits").accessibilityIdentifier("details")
             if seats { Spacer(minLength: 0); Seats(player: player).frame(maxWidth: 430) }
         }.padding(.horizontal, seats ? 32 : 16).padding(.top, low ? 8 : 18).frame(maxHeight: .infinity, alignment: .top)
     }
@@ -228,10 +228,7 @@ private struct Details: View {
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
                     if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
                     if Sound.hasLossless(player.piano ? .piano : .orchestra) {
-                        VStack(alignment: .leading, spacing: 8) {
-                            row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
-                            Text("Lossless plays the recordings with nothing thrown away. Most Bluetooth headphones cannot carry the difference.").font(.system(size: 14)).foregroundStyle(Color.dim)
-                        }
+                        row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
                     }
                     row("Players", slides: false) { Seats(player: player).frame(maxWidth: 430) }
                     Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 18, verticalSpacing: 8) {
