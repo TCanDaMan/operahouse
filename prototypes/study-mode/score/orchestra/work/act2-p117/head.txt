@@ -1,6 +1,6 @@
 # Parsifal, Act II, act2-p117: the Flowermaidens rush in, 95 bars, the orchestra
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen02wagn, images 89 ff. (page table in ORCHESTRA.md).
-# One reader, then completely second-read by another thread, 2026-12-31: 1 bar wrong (81, clarinet 1, rhythm), corrected. Bassoon 2 has a rest, not C sharp, at the start of bar 53 (found while typing the slurs). Slurs, swells, tempo and words by one reader, not second-read; not typed: grace notes (they were left out, the print has some).
+# One reader, then completely second-read by another thread, 2026-12-31: 1 bar wrong (81, clarinet 1, rhythm), corrected. Bassoon 2 has a rest, not C sharp, at the start of bar 53 (found while typing the slurs). Slurs, swells, tempo and words by one reader, not second-read; not typed: grace notes (any in the print were left out, no list was kept).
 # ? 7-11: bassoons are printed with a bass clef; the notes tied over the page only fit the tenor clef, so entered in that.
 # ? Bars 53-57: the scan of vol. 2 image 110 ends at the cellos' staff; double basses, if printed there, are cut off. Entered as silent, as in bars 44-52 and 58.
 # ? Bar 58, clarinets 1 and 2, beat 4: seven notes printed as a sextuplet whose last third is a triplet; the last three (each 1/9 of a beat) are entered as two 32nd triplets and a 16th triplet. The same in bar 94, violin 2, last three notes.
