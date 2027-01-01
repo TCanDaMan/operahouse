@@ -81,10 +81,13 @@ def plucked():
     for who,b,q,text in words():
         for how in re.findall('pizz|Bogen|arco|stacc',text):
             for k in who: w.setdefault(k,[]).append((B.t0[b]+beat(q),how))
-    for p,b,q in OWN.get('bogen',[]): w.setdefault((p,''),[]).append((B.t0[b]+F(q).limit_denominator(12)-1,'Bogen'))      # read later than the words file
+    for p,b,q,*how in OWN.get('bogen',[]):      # read later than the words file; a fourth item says "pizz", or "none" for a typed word that stands elsewhere
+        at=B.t0[b]+F(q).limit_denominator(12)-1; how=how[0] if how else 'Bogen'; l=w.setdefault((p,''),[])
+        if how=='none': l[:]=[i for i in l if i[0]!=at]
+        else: l.append((at,how))
     k=0; last={}
     for n in sorted(B.snd,key=lambda n:n['t']):
-        key=n['part']; x=sorted(w.get((key,''),[])+(w.get((key,n['div']),[]) if n['div'] else []))
+        key=n['part']; x=sorted(i for (p,v),l in w.items() if p==key and (not v or not n['div'] or v==n['div']) for i in l)      # a word for one half also counts once the section plays together again
         t0,how=next(((t,h) for t,h in reversed(x) if t<=n['t'] and h!='stacc'),(0,''))
         after=next((h for t,h in x if t>t0 and h!='stacc'),'')
         if any(h=='stacc' and B.t0[n['bar']]==t for t,h in x): n['sus']=n['sus']/2

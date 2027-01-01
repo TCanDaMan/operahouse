@@ -5,5 +5,6 @@
   {"parts": "vn1", "bar": 63, "when": "before", "notes": "d4 a4", "beat": 1},
   {"parts": "vn1", "bar": 139, "when": "before", "notes": "g#3 f#4", "beat": 1},
   {"parts": "vn1", "bar": 142, "when": "before", "notes": "b3 f#4", "beat": 1}
- ]
+ ],
+ "bogen": [["vn2", 42, 1.5]]
 }

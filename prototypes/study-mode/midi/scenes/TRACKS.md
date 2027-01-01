@@ -38,7 +38,7 @@ mono: 35, 38, 42, 46, 47, 49
 
 ## act1-p068, orchestra: 43 tracks, 11.8 min
 1-3 Flute Solo, 4-6 Oboe, 7 English Horn, 8-10 Clarinet Solo, 11 Bass Clarinet if Logic has one, otherwise Clarinet Solo, 12-15 Bassoon Solo, 16-19 French Horn Solo, 20-21 Trumpets, 22-24 Trombones, 25 Tuba, 26 Timpani, 27-28 Studio Violins 1, 29 Studio Strings, tremolo, 30-31 Studio Violins 2, 32 Studio Strings, tremolo, 33 Studio Strings, pizzicato, 34-35 Studio Violas, 36 Studio Strings, tremolo, 37-38 Studio Cellos, 39 Studio Strings, tremolo, 40-41 Studio Double Basses, 42 Studio Strings, tremolo, 43 Studio Strings, pizzicato
-mono: 27, 28, 30, 31, 34, 37, 38, 40, 41, 43
+mono: 27, 28, 30, 31, 33, 34, 37, 38, 40, 41, 43
 
 ## act1-p068, strings: 10 tracks, 11.8 min
 1-2 Violins 1, 3-4 Violins 2, 5-6 Violas, 7-8 Cellos, 9-10 Basses

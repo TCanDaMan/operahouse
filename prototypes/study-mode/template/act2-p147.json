@@ -39,5 +39,6 @@
   {"parts": "vn1", "bar": 62, "when": "after", "notes": "d#5 e5", "beat": 2},
   {"parts": "vn1", "bar": 62, "when": "after", "notes": "c##5 d#5", "beat": 3},
   {"parts": "vn1", "bar": 63, "when": "after", "notes": "c#5 d#5", "beat": 3}
- ]
+ ],
+ "bogen": [["vc", 13, 1]]
 }
