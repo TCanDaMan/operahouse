@@ -200,4 +200,16 @@ final class HandsTests: XCTestCase {
         app.buttons["Done"].tap(); wait(1.2); XCTAssert(playing, "it plays on")
         let most = Int(Date().timeIntervalSince(began) / 4) + 2; XCTAssert((b + 2...b + most).contains(bar), "bar \(b), then \(bar)"); shot("after-switching")
     }
+    /// The musicians' level tells the story and then the music, and the closed player keeps its room for the score. Where there is one text only, there are no levels to choose.
+    func testMusiciansLevel() {
+        open(0.2); slide(to: 0); wait(0.8); XCTAssertEqual(bar, 1); let high = score.frame.height
+        app.buttons["details"].firstMatch.tap(); wait(1.2); app.buttons["For musicians"].tap(); wait(0.5); shot("musicians-open")
+        app.swipeUp(velocity: 600); wait(1); shot("musicians-open-2"); let word = app.links.firstMatch
+        for _ in 0..<4 where !word.isHittable { app.swipeDown(velocity: 600); wait(0.6) }
+        word.tap(); wait(1.2); XCTAssert(app.buttons["Close"].exists, "an underlined word opens its card"); shot("musicians-word"); app.buttons["Close"].firstMatch.tap(); wait(1)
+        app.buttons["Done"].tap(); wait(1.5); XCTAssertEqual(score.frame.height, high, accuracy: 1, "the score keeps its room"); shot("musicians")
+        for (i, x) in [0.0177, 0.0466, 0.0887, 0.1054, 0.1387, 0.2169, 0.2546].enumerated() { slide(to: x); wait(0.8); shot("musicians-\(i + 2)") }
+        slide(to: 0.302); wait(1); shot("musicians-scene"); app.buttons["details"].firstMatch.tap(); wait(1.2); shot("scene-open")
+        XCTAssert(app.buttons["Done"].exists); XCTAssertFalse(app.buttons["For musicians"].exists, "one text, no levels")
+    }
 }

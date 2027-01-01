@@ -160,8 +160,9 @@ private struct Foot: View {
                         Spacer(minLength: 0)
                         Image(systemName: "chevron.up").font(.system(size: 16, weight: .semibold)).frame(width: 44, height: 44).background(Color.ink.opacity(0.06), in: .circle)
                     }
-                    Text(player.wide ? player.score.about : p.text[player.depth])
-                        .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 5).multilineTextAlignment(.leading)
+                    // the first paragraph: what follows it, the music for musicians, is in the sheet
+                    Text(player.wide ? player.score.about : p.text[player.depth].components(separatedBy: "\n\n")[0])
+                        .font(.system(size: 17)).lineSpacing(3).lineLimit(low ? 1 : 6).multilineTextAlignment(.leading)
                 }.contentShape(.rect)
             }.buttonStyle(.plain).frame(maxWidth: 760, alignment: .leading).accessibilityHint("Opens the settings and credits").accessibilityIdentifier("details")
             if seats { Spacer(minLength: 0); Seats(player: player).frame(maxWidth: 430) }

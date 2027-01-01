@@ -64,4 +64,16 @@ final class ShelfTests: XCTestCase {
         app.terminate(); app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]; app.launch(); wait(2); shot("large-text"); app.swipeUp(); wait(1); shot("large-text-2")
     }
     func testLandscape() { XCUIDevice.shared.orientation = .landscapeLeft; wait(1.5); shot("landscape"); XCUIDevice.shared.orientation = .portrait }
+    /// The first underlined word in sight under a thing opens its card.
+    func word(below e: XCUIElement) {
+        guard let w = app.links.allElementsBoundByIndex.first(where: { $0.isHittable && $0.frame.minY > e.frame.maxY }) else { return }
+        w.tap(); wait(1.2); XCTAssert(app.buttons["Close"].exists, "card for \(w)"); app.buttons["Close"].firstMatch.tap(); wait(1)
+    }
+    /// The musicians' text on a tune's page: the story, then the music.
+    func testTuneForMusicians() {
+        for id in ["open", "grail", "faith"] {
+            find(app.buttons["card-" + id]).tap(); wait(1); find(app.buttons["Musicians"]).tap(); wait(0.6); app.swipeUp(velocity: 300); wait(1); shot(id + "-for-musicians"); word(below: app.buttons["Musicians"])
+            XCTAssert(app.buttons["Musicians"].isSelected); app.navigationBars.buttons.firstMatch.tap(); wait(1)
+        }
+    }
 }
