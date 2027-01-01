@@ -39,12 +39,23 @@ def lines(ld,sd,_,want=None):
         if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
+def thunder(y,folder):
+    """the thunder machine (Act II's end): thunder_astra.py makes its sound, soft at first and then harder; "thunder" in the piece's file = dB against the orchestra where it is loudest"""
+    if not J.get('thunder') or (only and 'thunder' not in only): return y
+    import tempfile; a,z=J['thunder']; d=tempfile.mkdtemp(); subprocess.run([sys.executable,S.HERE+'/thunder_astra.py'],cwd=d,check=True)
+    w=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',d+'/thunder.wav','-ac','1','-ar',str(X.SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+    n=int((z-a)*X.SR); ring=int(2.5*X.SR); i=int(a*X.SR); hard=max(0,min(int(6*X.SR)-n//2,len(w)-n-ring)); w=w[hard:hard+n+ring]; t=np.arange(len(w))/n
+    g=10**(np.interp(t,[0,.25,.6,1],[-14,-12,0,0])/20)*np.clip(t*n/(.3*X.SR),0,1)*np.where(t>1,10**(-(t-1)*n/X.SR*24/20),1)
+    w=(w*g).astype(np.float32); loud=slice(int(.6*n),n); o=y[i:i+n][loud]; w*=np.sqrt((o**2).mean())/np.sqrt((w[loud]**2).mean())*10**(X.PIECE.get('thunder',-4)/20)
+    late=int(.011*X.SR); st=np.stack([w,np.concatenate([np.zeros(late,np.float32),w[:-late]])],1); e=min(len(y),i+len(st)); only_=np.zeros_like(y); only_[i:e]=st[:e-i]
+    if folder: X.save(only_,folder+'/thunder.mp3')
+    print('thunder from',a,'to',z); return y+only_
 if __name__=='__main__':
     ld,sd,out=sys.argv[3:6]; folder=sys.argv[6] if len(sys.argv)>6 else None
     for d,rows in((ld,J['orchestra']),(sd,J['strings'])):
         gone=[f"{r['track']:02d} {r['name']}" for r in rows if (not only or r['part'] in only) and len(glob.glob(f"{d}/{r['track']:02d}[!0-9]*"))!=1]
         if gone: sys.exit(f'{d}: no single file for {gone}')
     if only: X.LINES=[x for x in M.LINES if x[0] in only]
-    y,f=X.mix(ld,sd,None,folder); X.report(f); top=P.TEMPLATE['master']; peak=abs(y).max(); print('peak before limiting',round(20*np.log10(peak),1),'dB'); y=X.limit(y,top['peak']); y*=min(1,.95/abs(y).max()); a=3*X.SR; y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
+    y,f=X.mix(ld,sd,None,folder); X.report(f); y=thunder(y,folder); top=P.TEMPLATE['master']; peak=abs(y).max(); print('peak before limiting',round(20*np.log10(peak),1),'dB'); y=X.limit(y,top['peak']); y*=min(1,.95/abs(y).max()); a=3*X.SR; y[-a:]*=np.linspace(1,0,a,dtype=np.float32)[:,None]
     print('LUFS',X.lufs(y),'seconds',round(len(y)/X.SR)); X.save(y,out)
     if folder: json.dump(J['barStarts'],open(folder+'/bar-times.json','w'))

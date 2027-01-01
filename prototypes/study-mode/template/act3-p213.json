@@ -1,0 +1,20 @@
+{
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: how far up the upper note lies, in half steps. ride: balance moves [bar, dB].",
+ "ride": {},
+ "trills": [
+  {"parts": "va", "bars": [89], "up": 1, "beat": 1},
+  {"parts": "vn1", "bars": [91], "up": 2, "beat": 2},
+  {"parts": "vn2", "bars": [91], "up": 2, "beat": 2},
+  {"parts": "va", "bars": [298], "up": 1, "beat": 3},
+  {"parts": "ob3", "bars": [26], "up": 2, "beat": 4.5},
+  {"parts": "cl3", "bars": [26], "up": 2, "beat": 4.5},
+  {"parts": "va", "bars": [26], "up": 2, "beat": 4.5}
+ ],
+ "bogen": [["cb", 10, 1], ["cb", 27, 1], ["vn2", 56, 1.5], ["va", 56, 1.5], ["vc", 96, 3], ["cb", 98, 3], ["cb", 104, 1], ["vc", 137, 1.5], ["vn1", 149, 3.5], ["va", 149, 1], ["vc", 149, 1], ["cb", 152, 2], ["vn2", 154, 1.5], ["vc", 181, 1], ["cb", 181, 1], ["vn1", 187, 2], ["vn2", 187, 2], ["va", 187, 4], ["vn2", 200, 1], ["vc", 200, 1], ["cb", 200, 1], ["cb", 237, 1], ["va", 241, 1], ["cb", 245, 1], ["vn2", 246, 1], ["cb", 262, 1], ["cb", 286, 1], ["va", 286, 1], ["vn2", 286, 3]],
+ "grace": [
+  {"parts": "va", "bar": 89, "when": "after", "notes": "g#3 a3", "beat": 1, "main": "a3"},
+  {"parts": "vn1", "bar": 91, "when": "after", "notes": "a#3 b3", "beat": 2, "main": "b3", "div": "b"},
+  {"parts": "vn2", "bar": 91, "when": "after", "notes": "a#3 b3", "beat": 2, "main": "b3"},
+  {"parts": "va", "bar": 298, "when": "after", "notes": "a3 b3", "beat": 3, "main": "b3"}
+ ]
+}

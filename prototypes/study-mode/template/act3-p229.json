@@ -1,12 +1,25 @@
 {
- "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr (or a natural earlier in the bar). ride: balance moves [bar, dB].",
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: how far up the upper note lies, in half steps. ride: balance moves [bar, dB].",
  "ride": {},
- "trills": [],
+ "trills": [
+  {"parts": "vn1", "bars": [139], "up": 2, "beat": 1},
+  {"parts": "vn2", "bars": [185], "up": 1, "beat": 1},
+  {"parts": "va", "bars": [185], "up": 1, "beat": 1},
+  {"parts": "vn2", "bars": [189], "up": 1, "beat": 1},
+  {"parts": "va", "bars": [189], "up": 1, "beat": 1},
+  {"parts": "vn1", "bars": [141], "up": 2, "beat": 1},
+  {"parts": "vn1", "bars": [142], "up": 2, "beat": 1},
+  {"parts": "vn1", "bars": [143], "up": 2, "beat": 1},
+  {"parts": "vn1", "bars": [143], "up": 2, "beat": 3},
+  {"parts": "fl1", "bars": [143], "up": 2, "beat": 1},
+  {"parts": "fl1", "bars": [143], "up": 2, "beat": 3}
+ ],
+ "bogen": [["vc", 67, 1], ["cb", 67, 1], ["cb", 68, 1], ["cb", 140, 1], ["cb", 150, 2], ["cb", 193, 1]],
  "grace": [
-  {"parts": "vn1", "bar": 139, "when": "after", "notes": "a#5 b5 c#6", "beat": 1},
-  {"parts": "va", "bar": 185, "when": "after", "notes": "b3 c#4", "beat": 1},
-  {"parts": "vn2", "bar": 185, "when": "after", "notes": "b4 c#5", "beat": 1},
-  {"parts": "va", "bar": 189, "when": "after", "notes": "b3 c#4", "beat": 1},
-  {"parts": "vn2", "bar": 189, "when": "after", "notes": "b4 c#5", "beat": 1}
+  {"parts": "vn1", "bar": 139, "when": "after", "notes": "a#5 b5 c#6", "beat": 1, "main": "b5"},
+  {"parts": "vn2", "bar": 185, "when": "after", "notes": "b4 c#5", "beat": 1, "main": "c#5"},
+  {"parts": "va", "bar": 185, "when": "after", "notes": "b3 c#4", "beat": 1, "main": "c#4"},
+  {"parts": "vn2", "bar": 189, "when": "after", "notes": "b4 c#5", "beat": 1, "main": "c#5"},
+  {"parts": "va", "bar": 189, "when": "after", "notes": "b3 c#4", "beat": 1, "main": "c#4"}
  ]
 }

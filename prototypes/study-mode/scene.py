@@ -20,14 +20,18 @@ for m in('fp','sfp','mfp'): parse.DYN.setdefault(m,parse.DYN['p'])
 beat=lambda s:F(s or '1').limit_denominator(12)-1                        # printed beats count from 1
 OWN=f'{HERE}/template/{NAME}.json'; OWN=json.load(open(OWN)) if os.path.exists(OWN) else {}
 notes=parse.notes
+def words():
+    """the printed words one at a time: a line of the file may hold several ("3:2 dim. 5 cresc.")"""
+    for raw in open(parse.MARKFILE):
+        m=re.match(r'words (.+?) \|(.*)',raw)
+        if not m: continue
+        for x in re.finditer(r'(?<=\s)(\d+)(?::([\d.]+))?(?:/\w+)? (?=\D)(.*?)(?=\s\d+(?::[\d.]+)?(?:/\w+)? \D|$)',m[2].split(' #')[0]): yield [q for tok in m[1].split() for q in parse.players(tok)],int(x[1]),x[2] or '',x[3]
 def with_words():
     """printed words that change the loudness count as wedges: cresc., abnehmend, dim."""
     bars,cells,ns,mk=notes(); wedge=[]
-    for raw in open(parse.MARKFILE):
-        m=re.match(r'words (.+?) \| (\d+):?([\d.]*)\S* (.*(?:cresc|abnehm|dim).*)',raw)
-        if not m: continue
-        for tok in m[1].split():
-            for p,d in parse.players(tok): wedge.append(dict(part=p,div=d,bar=int(m[2]),beat=beat(m[3]),mark='<' if 'cresc' in m[4] else '>'))
+    for who,b,q,text in words():
+        m=re.search('cresc|abnehm|dim',text)
+        if m: wedge+=[dict(part=p,div=d,bar=b,beat=beat(q),mark='<' if 'cresc' in text else '>') for p,d in who]
     full={(x['part'],x['bar'],x['beat']) for x in mk if x['mark'] in '<>'}
     wedge+=[dict(part=p,div='',bar=b,beat=F(q),mark=m) for p,b,q,m in OWN.get('wedges',[])]
     return bars,cells,ns,mk+[w for w in wedge if (w['part'],w['bar'],w['beat']) not in full]
@@ -35,6 +39,7 @@ parse.notes=with_words; import build as B; parse.notes=notes
 EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1'),('hp','Harp','bell2'),('hp1','Harp 1','hp'),('hp2','Harp 2','hp1')]
 for p,n,after in EXTRA:
     if p not in [x[0] for x in B.NAMES]: B.NAMES.insert([x[0] for x in B.NAMES].index(after)+1,(p,n,0))
+THUNDER=[(n['t'],n['t']+n['sus']) for n in B.snd if n['part']=='thunder']
 if any(n['part']=='thunder' for n in B.snd): print('thunder machine: not for Logic, its own sound is added in the mix'); B.snd=[n for n in B.snd if n['part']!='thunder']
 here={n['part'] for n in B.snd}; missing=here-{x[0] for x in B.NAMES}
 if missing: sys.exit(f'no name, seat and sound yet for: {sorted(missing)}')
@@ -56,13 +61,14 @@ def graces():
     G=F(1,11); k=0
     for g in OWN.get('grace',[]):
         for p in g['parts'].split():
-            pit=[]
-            for w in g['notes'].split(): l,a,o=re.match(r'([a-g])(##|#|bb|b|=)?(\d)',w).groups(); pit.append(12*(int(o)+1)+parse.SEMI[l]+{'##':2,'#':1,'bb':-2,'b':-1}.get(a,0)+parse.TR.get(parse.fam(p),(0,))[0])
+            pit=[]; main=g.get('main')
+            for w in g['notes'].split()+([main] if main else []): l,a,o=re.match(r'([a-g])(##|#|bb|b|=)?(\d)',w).groups(); pit.append(12*(int(o)+1)+parse.SEMI[l]+{'##':2,'#':1,'bb':-2,'b':-1}.get(a,0)+parse.TR.get(parse.fam(p),(0,))[0])
+            aim=pit.pop() if main else pit[-1]
             t=B.t0[g['bar']]+F(g['beat']).limit_denominator(12)-1 if g.get('beat') else None; own=[n for n in B.snd if n['part']==p and n['bar']==g['bar']]
-            own=[n for n in own if ('tr' in n['marks'] if g['when']=='after' else True) and (t is None or n['t']==t) and ('div' not in g or n['div']==g['div'])]
+            own=[n for n in own if ('tr' in n['marks'] if g['when']=='after' else True) and (t is None or n['t']==t) and ('div' not in g or n['div'] in(g['div'],''))]
             if not own: print('NO PLACE for small notes',p,g); continue
-            m=min(own,key=lambda n:abs(n['midi']-pit[-1])); d=min(G,m['sus']/(2*len(pit)) if g['when']=='after' else G); e=m['t']+m['sus'] if g['when']=='after' else m['t']
-            if g['when']=='after' and m['midi']!=pit[-1]: print('check: small notes end on',pit[-1],'the trill is on',m['midi'],p,g)
+            m=min(own,key=lambda n:abs(n['midi']-aim)); d=min(G,m['sus']/(2*len(pit)) if g['when']=='after' else G); e=m['t']+m['sus'] if g['when']=='after' else m['t']
+            if g['when']=='after' and m['midi']!=aim: print('check: small notes end on',pit[-1],'the trill is on',m['midi'],p,g)
             s=e-d*len(pit)
             for n in B.snd:
                 if n['part']==p and n['div']==m['div'] and n['t']<s<n['t']+n['sus']<=e+F(1,99) and (n is m or n['midi']!=m['midi'] or g['when']=='before') and (n is m or 'tr' not in n['marks']): n['sus']=s-n['t']
@@ -72,19 +78,20 @@ graces(); B.snd=trills()
 def plucked():
     """"pizz." and "Bogen" are printed as words: every note between them is plucked; "stacc." shortens the notes of its bar"""
     w={}
-    for raw in open(parse.MARKFILE):
-        m=re.match(r'words (.+?) \| (\d+):?([\d.]*)\S* (pizz|Bogen|arco|stacc)',raw)
-        for tok in (m[1].split() if m else ()):
-            for p,d in parse.players(tok): w.setdefault((p,d),[]).append((B.t0[int(m[2])]+beat(m[3]),m[4]))
+    for who,b,q,text in words():
+        for how in re.findall('pizz|Bogen|arco|stacc',text):
+            for k in who: w.setdefault(k,[]).append((B.t0[b]+beat(q),how))
+    for p,b,q in OWN.get('bogen',[]): w.setdefault((p,''),[]).append((B.t0[b]+F(q).limit_denominator(12)-1,'Bogen'))      # read later than the words file
     k=0; last={}
     for n in sorted(B.snd,key=lambda n:n['t']):
         key=n['part']; x=sorted(w.get((key,''),[])+(w.get((key,n['div']),[]) if n['div'] else []))
         t0,how=next(((t,h) for t,h in reversed(x) if t<=n['t'] and h!='stacc'),(0,''))
+        after=next((h for t,h in x if t>t0 and h!='stacc'),'')
         if any(h=='stacc' and B.t0[n['bar']]==t for t,h in x): n['sus']=n['sus']/2
         if how!='pizz': continue
-        # where no "Bogen" is entered, the bow comes back with a held, trembling or trilled note, or after two bars of rest
+        # where no "Bogen" is entered, the bow comes back with a held, trembling or trilled note, or after two bars of rest if the next word is not "Bogen"
         was=last.get(key)
-        if was and was[0]==t0 and (was[2] or n['t']-was[1]>8 or n['sus']>=2 or 'trem' in n['marks'] or re.search(r't\d+$',n['id'])):
+        if was and was[0]==t0 and (was[2] or n['t']-was[1]>8 and after!='Bogen' or n['sus']>=2 or 'trem' in n['marks'] or re.search(r't\d+$',n['id'])):
             if not was[2]: print('bow assumed back:',n['part']+n['div'],'bar',n['bar'],'(plucked from bar',next(q for q in sorted(B.t0) if B.t0[q]+B.bars[q]['beats']>t0),')')
             last[key]=(t0,n['t'],True); continue
         last[key]=(t0,n['t'],False)
@@ -147,5 +154,5 @@ if __name__=='__main__':
     ck=P.Clock(NAME,1,LAST); q,s=zip(*ck.pts); at=lambda x:next(b+(c-b)*(x-a)/(d-a) if d>a else b for (a,b),(d,c) in zip(ck.pts,ck.pts[1:]) if x<=d)
     T=P.TEMPLATE['families']; fam=lambda p:p if p in T else p.rstrip('0123456789')
     row=lambda i,x,kind:dict(track=i,part=x[0],name=x[1]+(' (divided)' if x[3] else '')+(f' ({x[4]})' if x[4] else ''),patch=('Studio Strings, '+x[4]) if x[4] else T[fam(x[0])]['patches'].get(kind) or next(iter(T[fam(x[0])]['patches'].values())),seat=P.seat(x[0]),**({'check':T[fam(x[0])]['check']} if 'check' in T[fam(x[0])] else {}))
-    json.dump(dict(scene=NAME,phrased=True,bars=LAST,seconds=round(ck.pts[-1][1],2),orchestra=[row(i+1,x,'section' if fam(x[0]) in('tp','tb') else 'now') for i,x in enumerate(full)],strings=[row(i+1,x,'section') for i,x in enumerate(second)],barStarts=[round(at(float(B.t0[b])),3) for b in range(1,LAST+1)]),open(o+'.json','w'),indent=1)
+    json.dump(dict(scene=NAME,phrased=True,bars=LAST,seconds=round(ck.pts[-1][1],2),orchestra=[row(i+1,x,'section' if fam(x[0]) in('tp','tb') else 'now') for i,x in enumerate(full)],strings=[row(i+1,x,'section') for i,x in enumerate(second)],barStarts=[round(at(float(B.t0[b])),3) for b in range(1,LAST+1)],**({'thunder':[round(at(float(THUNDER[0][0])),3),round(at(float(THUNDER[-1][1])),3)]} if THUNDER else {})),open(o+'.json','w'),indent=1)
     print(len(full),'tracks and',len(second),'string tracks')

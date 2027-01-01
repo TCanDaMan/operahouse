@@ -1,0 +1,38 @@
+{
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: how far up the upper note lies, in half steps. ride: balance moves [bar, dB].",
+ "ride": {},
+ "trills": [
+  {"parts": "vc", "bars": [70], "up": 2, "beat": 1},
+  {"parts": "va", "bars": [71], "up": 2, "beat": 1},
+  {"parts": "vn2", "bars": [72], "up": 2, "beat": 1},
+  {"parts": "vn2", "bars": [72], "up": 1, "beat": 1},
+  {"parts": "va", "bars": [72], "up": 2, "beat": 1},
+  {"parts": "vn2", "bars": [73], "up": 2, "beat": 1},
+  {"parts": "va", "bars": [73], "up": 1, "beat": 1},
+  {"parts": "vn2", "bars": [74], "up": 1, "beat": 1},
+  {"parts": "va", "bars": [74], "up": 1, "beat": 1},
+  {"parts": "vn2", "bars": [76], "up": 2, "beat": 4},
+  {"parts": "va", "bars": [76], "up": 1, "beat": 4},
+  {"parts": "vn1", "bars": [77], "up": 2, "beat": 4},
+  {"parts": "vc", "bars": [77], "up": 2, "beat": 1},
+  {"parts": "vn2", "bars": [78], "up": 1, "beat": 1}
+ ],
+ "bogen": [["vc", 61, 2.5], ["cb", 62, 1], ["vc", 70, 1], ["vn2", 71, 2], ["cb", 71, 2], ["vn2", 95, 1], ["va", 95, 1], ["cb", 95, 1], ["vc", 121, 1], ["va", 138, 1], ["cb", 138, 1], ["vn2", 141, 2], ["vc", 159, 1], ["cb", 159, 1], ["vc", 179, 3], ["cb", 180, 1], ["vn2", 191, 1], ["va", 191, 1], ["vc", 191, 1], ["cb", 196, 1], ["cb", 211, 1], ["vn2", 221, 1], ["va", 221, 1], ["vc", 221, 1], ["cb", 231, 1]],
+ "grace": [
+  {"parts": "vc", "bar": 70, "when": "after", "notes": "c3 db3", "beat": 1, "main": "db3"},
+  {"parts": "va", "bar": 71, "when": "after", "notes": "g3 ab3", "beat": 1, "main": "ab3"},
+  {"parts": "vn2", "bar": 72, "when": "after", "notes": "ab4", "beat": 1, "main": "bb4", "div": "a"},
+  {"parts": "vn2", "bar": 72, "when": "after", "notes": "f4", "beat": 1, "main": "g4", "div": "b"},
+  {"parts": "va", "bar": 72, "when": "after", "notes": "c4", "beat": 1, "main": "db4"},
+  {"parts": "vn2", "bar": 73, "when": "after", "notes": "g4", "beat": 1, "main": "ab4"},
+  {"parts": "va", "bar": 73, "when": "after", "notes": "b3", "beat": 1, "main": "c4"},
+  {"parts": "vn2", "bar": 74, "when": "after", "notes": "f#4 g4", "beat": 1, "main": "g4"},
+  {"parts": "va", "bar": 74, "when": "after", "notes": "a#3 b3", "beat": 1, "main": "b3"},
+  {"parts": "vn2", "bar": 76, "when": "after", "notes": "d4 eb4", "beat": 4, "main": "eb4"},
+  {"parts": "va", "bar": 76, "when": "after", "notes": "f#3 g3", "beat": 4, "main": "g3"},
+  {"parts": "vn1", "bar": 77, "when": "after", "notes": "a4 bb4", "beat": 4, "main": "bb4"},
+  {"parts": "vc", "bar": 77, "when": "after", "notes": "g2 ab2", "beat": 1, "main": "ab2"},
+  {"parts": "vn2", "bar": 78, "when": "after", "notes": "a#3 b3", "beat": 1, "main": "b3"},
+  {"parts": "vc", "bar": 89, "when": "before", "notes": "e3 f3 g3", "beat": 3, "main": "f3"}
+ ]
+}

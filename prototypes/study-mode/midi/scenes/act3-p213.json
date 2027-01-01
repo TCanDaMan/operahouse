@@ -217,111 +217,118 @@
   },
   {
    "track": 31,
+   "part": "vn1",
+   "name": "Violins 1 (pizzicato)",
+   "patch": "Studio Strings, pizzicato",
+   "seat": 32
+  },
+  {
+   "track": 32,
    "part": "vn2",
    "name": "Violins 2",
    "patch": "Studio Violins 2",
    "seat": 47
   },
   {
-   "track": 32,
+   "track": 33,
    "part": "vn2",
    "name": "Violins 2 (divided)",
    "patch": "Studio Violins 2",
    "seat": 47
   },
   {
-   "track": 33,
+   "track": 34,
    "part": "vn2",
    "name": "Violins 2 (tremolo)",
    "patch": "Studio Strings, tremolo",
    "seat": 47
   },
   {
-   "track": 34,
+   "track": 35,
    "part": "vn2",
    "name": "Violins 2 (pizzicato)",
    "patch": "Studio Strings, pizzicato",
    "seat": 47
   },
   {
-   "track": 35,
+   "track": 36,
    "part": "va",
    "name": "Violas",
    "patch": "Studio Violas",
    "seat": 78
   },
   {
-   "track": 36,
+   "track": 37,
    "part": "va",
    "name": "Violas (divided)",
    "patch": "Studio Violas",
    "seat": 78
   },
   {
-   "track": 37,
+   "track": 38,
    "part": "va",
    "name": "Violas (tremolo)",
    "patch": "Studio Strings, tremolo",
    "seat": 78
   },
   {
-   "track": 38,
+   "track": 39,
    "part": "va",
    "name": "Violas (pizzicato)",
    "patch": "Studio Strings, pizzicato",
    "seat": 78
   },
   {
-   "track": 39,
+   "track": 40,
    "part": "vc",
    "name": "Cellos",
    "patch": "Studio Cellos",
    "seat": 88
   },
   {
-   "track": 40,
+   "track": 41,
    "part": "vc",
    "name": "Cellos (divided)",
    "patch": "Studio Cellos",
    "seat": 88
   },
   {
-   "track": 41,
+   "track": 42,
    "part": "vc",
    "name": "Cellos (tremolo)",
    "patch": "Studio Strings, tremolo",
    "seat": 88
   },
   {
-   "track": 42,
+   "track": 43,
    "part": "vc",
    "name": "Cellos (pizzicato)",
    "patch": "Studio Strings, pizzicato",
    "seat": 88
   },
   {
-   "track": 43,
+   "track": 44,
    "part": "cb",
    "name": "Basses",
    "patch": "Studio Double Basses",
    "seat": 98
   },
   {
-   "track": 44,
+   "track": 45,
    "part": "cb",
    "name": "Basses (divided)",
    "patch": "Studio Double Basses",
    "seat": 98
   },
   {
-   "track": 45,
+   "track": 46,
    "part": "cb",
    "name": "Basses (tremolo)",
    "patch": "Studio Strings, tremolo",
    "seat": 98
   },
   {
-   "track": 46,
+   "track": 47,
    "part": "cb",
    "name": "Basses (pizzicato)",
    "patch": "Studio Strings, pizzicato",
