@@ -111,7 +111,7 @@ final class HandsTests: XCTestCase {
         }
         app.buttons["Playing now"].exists ? app.buttons["Playing now"].tap() : app.buttons["Now"].tap()
         wait(2.2); shot("playing-now")
-        app.buttons.matching(NSPredicate(format: "label CONTAINS 'Bars '")).firstMatch.tap(); wait(1.2); shot("details")
+        app.buttons["details"].firstMatch.tap(); wait(1.2); shot("details")
         XCTAssert(app.buttons["Done"].exists); app.buttons["Ribbons"].firstMatch.tap(); wait(0.5); app.buttons["Done"].tap(); wait(1.5); shot("ribbons")
     }
     /// The prelude runs on into the first scene: the recording ends in bar 110, the sampled instruments take over, and the singers' rows come in at bar 114.
@@ -179,7 +179,7 @@ final class HandsTests: XCTestCase {
     /// The setting starts the music anew where it was, and is remembered. Needs the lossless recording in Audio.
     func testLossless() {
         func quality(_ name: String) -> XCUIElement {
-            app.buttons.matching(NSPredicate(format: "label CONTAINS 'Bars '")).firstMatch.tap(); wait(1.2)
+            app.buttons["details"].firstMatch.tap(); wait(1.2)
             let b = app.buttons[name]; for _ in 0..<6 where !(b.exists && b.isHittable) { app.swipeUp(velocity: 900); wait(0.5) }
             XCTAssert(b.exists && b.isHittable, name); return b
         }
@@ -188,5 +188,16 @@ final class HandsTests: XCTestCase {
         app.buttons["Done"].tap(); wait(1.2); XCTAssert(playing, "it plays on"); XCTAssert((b...b + 6).contains(bar), "bar \(b), then \(bar)")
         app.terminate(); app.launch(); XCTAssert(score.waitForExistence(timeout: 20)); wait(1); at(0.4, 0.4).tap(); wait(4)
         it = quality("Lossless"); XCTAssert(it.isSelected, "remembered"); app.buttons["320 kbps"].tap(); wait(1); XCTAssertFalse(it.isSelected)
+    }
+    /// Orchestra, piano and both qualities in turn while it plays: always the same place. The piano in lossless has another sample rate than everything else.
+    func testSwitchingWhilePlaying() {
+        at(0.2, 0.4).tap(); wait(5); let b = bar, began = Date()
+        app.buttons["details"].firstMatch.tap(); wait(1.2)
+        for name in ["Lossless", "Piano", "320 kbps", "Lossless", "Orchestra", "Piano", "Orchestra", "320 kbps"] {
+            let it = app.buttons[name]; for _ in 0..<6 where !(it.exists && it.isHittable) { app.swipeUp(velocity: 900); wait(0.5) }
+            it.tap(); wait(5); XCTAssert(it.isSelected, name)
+        }
+        app.buttons["Done"].tap(); wait(1.2); XCTAssert(playing, "it plays on")
+        let most = Int(Date().timeIntervalSince(began) / 4) + 2; XCTAssert((b + 2...b + most).contains(bar), "bar \(b), then \(bar)"); shot("after-switching")
     }
 }

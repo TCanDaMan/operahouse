@@ -4,5 +4,6 @@
 set -e
 mkdir -p "$3/lossless"
 afconvert -f m4af -d aac -b 320000 -s 0 -q 127 "$2" "$3/$1.m4a"
-cp "$2" "$3/lossless/$1.flac"
-rm -f "$3/$1.mp3"
+# Apple Lossless (3: 24 bits) holds the same samples. In a FLAC file Apple's reader looks for a place from the beginning on, and the recording then starts up to a fifth of a second late.
+afconvert -f m4af -d alac/3 "$2" "$3/lossless/$1.m4a"
+rm -f "$3/$1.mp3" "$3/lossless/$1.flac"
