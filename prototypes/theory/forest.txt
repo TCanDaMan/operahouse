@@ -190,7 +190,6 @@ key 99 1 b
 102 3 E#o7 viio7/V
 106 1 -
 106 2 Eh7/F# ivh7
-106 3.5 Eh7/Bb ivh7
 107 3.75 A#o7 viio7
 108 1 -
 110 3 Em/B iv6/4
