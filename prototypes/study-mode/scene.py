@@ -8,7 +8,12 @@ from fractions import Fraction as F
 HERE=os.path.dirname(os.path.abspath(__file__)); NAME,ST=sys.argv[1],os.path.abspath(sys.argv[2])
 sys.path[:0]=[ST]; sys.path.append(HERE); import parse
 D=json.load(open(f'{ST}/data/parsifal-{NAME}.json')); BARS={b['bar']:b for b in D['bars']}
-tmp=tempfile.mkdtemp(); one=lambda s:re.sub(r'\btimp1\b','timp',s)           # the first of two timpanists has one name
+tmp=tempfile.mkdtemp()
+def one(s):
+    """one name for each player: the first of two timpanists, a single staff of bells, and the harp where there are two in other bars"""
+    s=re.sub(r'\btimp1\b','timp',s); s=re.sub(r'\bbell\b(?=[@ ,|])','bell1',s)
+    return re.sub(r'\bhp\b(?=[@ ,|])','hp1',s) if TWO else s
+TWO='hp1@' in open(f'{ST}/score/orchestra/{NAME}.txt').read()
 def copy(fn): t=f'{tmp}/{os.path.basename(fn)}'; open(t,'w').write(one(open(fn).read()) if os.path.exists(fn) else ''); return t
 parse.FILES=[copy(f'{ST}/score/orchestra/{NAME}.txt')]; parse.MARKFILE=copy(f'{ST}/score/orchestra/{NAME}-marks.txt')
 for m in('fp','sfp','mfp'): parse.DYN.setdefault(m,parse.DYN['p'])
@@ -27,9 +32,10 @@ def with_words():
     wedge+=[dict(part=p,div='',bar=b,beat=F(q),mark=m) for p,b,q,m in OWN.get('wedges',[])]
     return bars,cells,ns,mk+[w for w in wedge if (w['part'],w['bar'],w['beat']) not in full]
 parse.notes=with_words; import build as B; parse.notes=notes
-EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1'),('hp','Harp','bell2')]
+EXTRA=[('bcl','Bass clarinet','cl3'),('tb4','Trombone 4','tb3'),('timp2','Timpani 2','timp'),('stp','Stage trumpets','timp2'),('stb1','Stage trombones 1','stp'),('stb2','Stage trombones 2','stb1'),('drum','Side drum','stb2'),('bell1','Grail bells 1','drum'),('bell2','Grail bells 2','bell1'),('hp','Harp','bell2'),('hp1','Harp 1','hp'),('hp2','Harp 2','hp1')]
 for p,n,after in EXTRA:
     if p not in [x[0] for x in B.NAMES]: B.NAMES.insert([x[0] for x in B.NAMES].index(after)+1,(p,n,0))
+if any(n['part']=='thunder' for n in B.snd): print('thunder machine: not for Logic, its own sound is added in the mix'); B.snd=[n for n in B.snd if n['part']!='thunder']
 here={n['part'] for n in B.snd}; missing=here-{x[0] for x in B.NAMES}
 if missing: sys.exit(f'no name, seat and sound yet for: {sorted(missing)}')
 B.NAMES[:]=[x for x in B.NAMES if x[0] in here]
@@ -40,7 +46,7 @@ def trills():
         if 'tr' not in n['marks'] or n['part'] in('timp','timp2','drum'): out.append(n); continue
         l,a,o=n['sound']; i=parse.STEP.index(l)+1; u=parse.STEP[i%7]; k=B.bars[n['bar']]['fifths']; al=1 if k>0 and u in parse.SHARPS[:k] else -1 if k<0 and u in parse.FLATS[:-k] else 0
         up=12*(o+i//7+1)+parse.SEMI[u]+al; up=n['midi']+(2 if up-n['midi']>2 or up<=n['midi'] else up-n['midi'])
-        for x in OWN.get('trills',[]): up=n['midi']+x['up'] if n['part'] in x['parts'].split() and n['bar'] in x['bars'] else up      # a flat or natural printed over the tr
+        for x in OWN.get('trills',[]): up=n['midi']+x['up'] if n['part'] in x['parts'].split() and n['bar'] in x['bars'] and ('beat' not in x or abs(n['t']-B.t0[n['bar']]-x['beat']+1)<.05) else up      # a flat or natural printed over the tr
         c=max(4,2*round(float(n['sus'])*60/BARS[n['bar']]['quarterBpm']*5.5)); d=n['sus']/c
         out+=[{**n,'id':f"{n['id']}t{j}",'t':n['t']+j*d,'sus':d,'midi':up if j%2 else n['midi'],'marks':[]} for j in range(c)]; B.MARKS['slurs'].append(dict(part=n['part'],div=n['div'],bar=n['bar'],beat=n['t']-B.t0[n['bar']],toBar=n['bar'],toBeat=n['t']+n['sus']-d-B.t0[n['bar']],toDiv=n['div']))
         print('trill',n['part'],'bar',n['bar'],n['midi'],up)
@@ -59,7 +65,7 @@ def graces():
             if g['when']=='after' and m['midi']!=pit[-1]: print('check: small notes end on',pit[-1],'the trill is on',m['midi'],p,g)
             s=e-d*len(pit)
             for n in B.snd:
-                if n['part']==p and n['div']==m['div'] and n['t']<s<n['t']+n['sus']<=e+F(1,99) and (n is m or n['midi']!=m['midi'] or g['when']=='before'): n['sus']=s-n['t']
+                if n['part']==p and n['div']==m['div'] and n['t']<s<n['t']+n['sus']<=e+F(1,99) and (n is m or n['midi']!=m['midi'] or g['when']=='before') and (n is m or 'tr' not in n['marks']): n['sus']=s-n['t']
             for j,x in enumerate(pit): B.snd.append({**m,'id':f"{m['id']}g{g['when'][0]}{j}",'t':s+j*d,'sus':d,'midi':x,'marks':[]}); k+=1
     if k: print(k,'small notes')
 graces(); B.snd=trills()
@@ -88,13 +94,13 @@ plucked()
 for n in B.snd:
     if n['part'][:4]=='bell': n['sus']=max(n['sus'],F(3))            # bells ring on
     if n['part']=='drum': n['midi']=38
-    if n['part']=='hp': n['sus']=max(n['sus'],F(4))                    # harp strings ring on
+    if n['part'] in('hp','hp1','hp2'): n['sus']=max(n['sus'],F(4))                    # harp strings ring on
 LAST=max(BARS); change=[b for b in sorted(BARS) if b==1 or BARS[b]['time']!=BARS[b-1]['time'] or BARS[b]['keyFifths']!=BARS[b-1]['keyFifths']]
 def tempo(b,x):
     """the scene's own speeds, going over smoothly inside a bar that is much slower than the one before"""
     return BARS[b]['quarterBpm']
 B.tempo=tempo; sys.path.insert(0,HERE); import perform as P
-P.DRUMS|={'timp2','drum','bell1','bell2','hp'}; P.SPEAK['timp2']=.004; P.SECTIONS[:]=change+[LAST+1]
+P.DRUMS|={'timp2','drum','bell1','bell2','hp','hp1','hp2'}; P.SPEAK['timp2']=.004; P.SECTIONS[:]=change+[LAST+1]
 def lean(name,b,x):
     """four-bar breathing, and a little room before each new section"""
     f=1+.03*math.sin(2*math.pi*((b-1+x)%4)/4-.6); z=next(s for s in P.SECTIONS if s>b)

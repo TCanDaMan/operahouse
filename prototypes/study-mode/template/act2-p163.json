@@ -1,0 +1,18 @@
+{
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr (or a natural earlier in the bar). ride: balance moves [bar, dB].",
+ "ride": {},
+ "trills": [{"parts": "vn2", "bars": [105, 184], "up": 2},
+  {"parts": "va", "bars": [105], "up": 1}],
+ "grace": [
+  {"parts": "va", "bar": 105, "when": "after", "notes": "a##3 b#3", "beat": 4},
+  {"parts": "vn2", "bar": 105, "when": "after", "notes": "e#4 f#4", "beat": 4},
+  {"parts": "va", "bar": 183, "when": "after", "notes": "g#3 a3", "beat": 4, "div": "a"},
+  {"parts": "va", "bar": 183, "when": "after", "notes": "e#3 f#3", "beat": 4, "div": "b"},
+  {"parts": "vn2", "bar": 183, "when": "after", "notes": "c##4 d#4", "beat": 4},
+  {"parts": "vn2", "bar": 184, "when": "after", "notes": "b#3 c#4", "beat": 2.5},
+  {"parts": "vn2", "bar": 185, "when": "after", "notes": "c#4 d4", "beat": 1},
+  {"parts": "vn2", "bar": 185, "when": "after", "notes": "e#4 f#4", "beat": 4},
+  {"parts": "vn2", "bar": 186, "when": "after", "notes": "e#4 f#4", "beat": 2.5},
+  {"parts": "vn1", "bar": 207, "when": "after", "notes": "f##4 g#4", "beat": 4.5}
+ ]
+}

@@ -34,7 +34,7 @@ class Clock:
     def __init__(s,name,a,z):
         s.t0=float(B.t0[a]); s.pts=[]; sec=0.0; s.tempo=[]
         for b in range(a,z+1):
-            n=B.bars[b]['beats']*2
+            n=int(B.bars[b]['beats']*2)
             for i in range(n):
                 q=float(B.t0[b])-s.t0+i/2; bpm=B.tempo(b,i/n)*lean(name,b,i/n)
                 s.pts.append((q,sec)); s.tempo.append((q,bpm)); sec+=30/bpm
@@ -173,7 +173,7 @@ def run(name,a,z,only=None,STUDIO=STUDIO,out=None):
     assert not groups,groups.keys()
     mf=mido.MidiFile(ticks_per_beat=PPQ,type=1); head=[]; prev=None
     for b in range(a,z+1):
-        if B.bars[b]['beats']!=prev: prev=B.bars[b]['beats']; head.append((float(B.t0[b])-lo,mido.MetaMessage('time_signature',numerator=prev,denominator=4)))
+        if B.bars[b]['beats']!=prev: prev=B.bars[b]['beats']; head.append((float(B.t0[b])-lo,mido.MetaMessage('time_signature',**(dict(numerator=int(prev),denominator=4) if prev==int(prev) else dict(numerator=int(prev*2),denominator=8)))))
     head+=[(q,mido.MetaMessage('set_tempo',tempo=int(6e7/bpm))) for q,bpm in ck.tempo]
     rank=lambda m:0 if m.type=='note_off' else 2 if m.type=='note_on' else 1
     for nm,ev in [(f'Parsifal {name}',head)]+tracks:
