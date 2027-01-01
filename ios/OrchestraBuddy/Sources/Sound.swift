@@ -259,7 +259,7 @@ final class Sound {
 /// one reader alone would see nothing to jump over.
 /// A player has one file from the recording and one for the music after it, or only one of the two.
 private final class Feed {
-    private struct Run { let readers: [AVAudioFile]; let zero: Double; var at, end: AVAudioFramePosition; var turn = 0 }
+    private struct Run { let readers: [AVAudioFile]; let zero: Double; var at, end: AVAudioFramePosition; var turn = 0; var falls = AVAudioFramePosition.max }
     let format: AVAudioFormat
     private let one, two: [AVAudioFile], seam: Score.Seam?
     private var runs: [Run] = [], second = 0.0
@@ -277,9 +277,22 @@ private final class Feed {
             runs.append(Run(readers: r, zero: zero, at: AVAudioFramePosition(max(0, a - zero) * rate), end: z.isFinite ? min(f.length, AVAudioFramePosition((z - zero) * rate)) : f.length))
         }
         if let seam {
-            if s < seam.cut { run(one, s, seam.cut, zero: 0) }
+            if s < seam.fade[1], let f = one.first {
+                run(one, s, seam.fade[1], zero: 0); runs[0].falls = AVAudioFramePosition(seam.fade[0] * f.processingFormat.sampleRate)
+            }
             run(two, max(s, seam.cut), .infinity, zero: seam.cut)
         } else { run(one, s, .infinity, zero: 0) }
+    }
+    /// The end of the prelude's line, taken down like the prelude's recording: cut off while it sounds, it would click. Read by a reader of its own, as the others may be busy.
+    private static func falling(_ u: URL, from at: AVAudioFramePosition, count: AVAudioFramePosition, over f: ClosedRange<AVAudioFramePosition>) -> AVAudioPCMBuffer? {
+        guard let r = try? AVAudioFile(forReading: u), let b = AVAudioPCMBuffer(pcmFormat: r.processingFormat, frameCapacity: AVAudioFrameCount(count)) else { return nil }
+        r.framePosition = at
+        guard (try? r.read(into: b, frameCount: AVAudioFrameCount(count))) != nil, let d = b.floatChannelData else { return nil }
+        for i in 0..<Int(b.frameLength) {
+            let g = Float(cos(Double(at - f.lowerBound + AVAudioFramePosition(i)) / Double(f.upperBound - f.lowerBound) * .pi / 2))
+            for c in 0..<Int(b.format.channelCount) { d[c][i] *= g }
+        }
+        return b
     }
     /// Hands over the pieces that begin before this moment of the recording.
     func fill(_ node: AVAudioPlayerNode, to limit: Double) {
@@ -287,8 +300,10 @@ private final class Feed {
             let rate = r.readers[0].processingFormat.sampleRate
             if r.at >= r.end { runs.removeFirst(); continue }
             if r.zero + Double(r.at) / rate >= limit { return }
-            let n = min(AVAudioFramePosition(rate * 2), r.end - r.at), shift = AVAudioFramePosition(((r.zero - second) * rate).rounded())
-            node.scheduleSegment(r.readers[r.turn], startingFrame: r.at, frameCount: AVAudioFrameCount(n), at: AVAudioTime(sampleTime: r.at + shift, atRate: rate))
+            let n = min(AVAudioFramePosition(rate * 2), (r.at < r.falls ? min(r.falls, r.end) : r.end) - r.at), shift = AVAudioFramePosition(((r.zero - second) * rate).rounded())
+            let time = AVAudioTime(sampleTime: r.at + shift, atRate: rate)
+            if r.at < r.falls { node.scheduleSegment(r.readers[r.turn], startingFrame: r.at, frameCount: AVAudioFrameCount(n), at: time) }
+            else if let b = Feed.falling(r.readers[0].url, from: r.at, count: n, over: r.falls...r.end) { node.scheduleBuffer(b, at: time) }
             r.at += n; r.turn = 1 - r.turn; runs[0] = r
         }
     }
