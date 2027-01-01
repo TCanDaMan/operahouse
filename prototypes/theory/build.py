@@ -3,7 +3,7 @@ python3 opera.py STUDY_DATA > opera.json; python3 build.py opera.json parsifal-p
 import json,pathlib,re,sys
 from chord import *;from table import table
 H=pathlib.Path(__file__).resolve().parent;
-SCENES=[('act1',1072,184,'walk.txt','facts-walk.txt','walk')] # act, its first bar there, how many bars, chords, facts, the name in neon-output-NAME.json and fixes-NAME.json
+SCENES=[('act1',111,283,'forest.txt','facts-forest.txt','forest'),('act1',1072,184,'walk.txt','facts-walk.txt','walk')] # act, its first bar there, how many bars, chords, facts, the name in neon-output-NAME.json and fixes-NAME.json
 ROM={'i':0,'ii':1,'iii':2,'iv':3,'v':4,'vi':5,'vii':6}
 SCALE={'M':[0,2,4,5,7,9,11],'m':[0,2,3,5,7,8,11]} # the seventh step is the raised one, as in viio7
 def root(num,key):
