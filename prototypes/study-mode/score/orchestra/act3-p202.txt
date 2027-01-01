@@ -1,6 +1,6 @@
 # Parsifal, Act III, act3-p202: prelude, Kundry found, Parsifal arrives, 239 bars, the orchestra
 # Source: Schott study score, 1906, plate 27200, archive.org parsifaleinbhnen03wagn, images 8 ff. (page table in ORCHESTRA.md).
-# Second-read by another thread, 2026-12-31, all 239 bars: 1 wrong (bar 31, a tie in the English horn that is not printed), corrected; bar 118 cellos respelled F double sharp. Slurs, wedges, words and tempo marks typed after that (one reader); that pass also found the cellos' plucked F of bar 190, which had been left out. No grace notes.
+# Second-read by another thread, 2026-12-31, all 239 bars: 1 wrong (bar 31, a tie in the English horn that is not printed), corrected; bar 118 cellos respelled F double sharp. Slurs, wedges, words and tempo marks typed after that (one reader); that pass also found the cellos' plucked F of bar 190, which had been left out. Not typed: grace notes (they were left out, the print has some).
 # The second reading saw the same in the spots marked ? below: bars 12, 44, 59-60, 83, 120, 209, 231.
 # Horns printed in the old bass clef are entered an octave higher: horn 2 bars 58-59, horn 4 (E) bars 98-102.
 # ? bar 44, cellos: a natural is printed before the low E (E natural); the vocal score's data has E flat.
