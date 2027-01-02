@@ -17,7 +17,13 @@ def gain(p,n):
         out[i]=last if last>=0 else top[on[0]]
         if top[i]<0 and on[nxt[i]]-i<=int(.15*HZ) and on[nxt[i]]>=i: out[i]=top[on[nxt[i]]]
     return np.interp(np.arange(n)/M.SR,np.arange(len(top))/HZ,K.smooth(np.interp(out,x,y),Q['glide'])).astype(np.float32)
-def quiet(y,p): return y*(10**(gain(p,len(y))/20)).astype(np.float32)[:,None]
+def plucked(p,n):
+    """soft plucked notes: Logic's pizzicato at p is as loud as its bowed mf"""
+    g=np.zeros(K.N+1)
+    for a,z,m,d,e,k in K.notes(p):
+        if 'pizz' in k and d<.55: g[max(0,int((a-.04)*HZ)):int((z+.5)*HZ)]=Q.get('pizz',0)
+    return np.interp(np.arange(n)/M.SR,np.arange(len(g))/HZ,K.smooth(g,.08)) if g.any() else 0
+def quiet(y,p): return y*(10**((gain(p,len(y))+plucked(p,len(y)))/20)).astype(np.float32)[:,None]
 def back(y,p):
     """what comes straight from a string section: a little less, and without the edge of the bow, which air and a hall take away"""
     if p not in P.SECTION: return y
@@ -53,3 +59,57 @@ def even(y,p,say=False):
     if not g.any(): return y
     w=np.hanning(9)[1:-1]; g=np.convolve(np.pad(g,3,'edge'),w/w.sum(),'valid'); return y*(10**(np.interp(np.arange(len(y)),np.arange(n)*h+h/2,g)/20)).astype(np.float32)[:,None]
 def hall(p): return D['hall'] if p in P.SECTION else 0
+U={}
+def _unison(f):
+    """Players of one family who play the very same note come from the same recorded samples: added up they don't sound like a group, they blare (+6 dB where they are in step) or waver like a flanger.
+    So in the sum one of them plays for all, louder by what a real group would be.  Tyler, 2027-01-02, on the trombones of act bar 113: "the first note is blaring ... then held notes are like flanging with loudness"."""
+    if f in U: return U[f]
+    ps=[l['id'] for l in K.D['lines'] if M.fam(l['id'])==f]; n=K.N+1; pit={p:np.zeros(n,int) for p in ps}; on={p:np.full(n,1e9) for p in ps}; end={p:np.zeros(n) for p in ps}; G={p:np.zeros(n) for p in ps}
+    for p in ps:
+        for a,z,m,*_ in K.notes(p):
+            s=slice(int(a*HZ),min(n,int(z*HZ))); q=pit[p][s]; pit[p][s]=np.where(q==0,m,-1); on[p][s]=a; end[p][s]=z       # a player with a chord (-1) is left alone
+    if len(ps)>1:
+        A=np.stack([pit[p] for p in ps]); O=np.stack([np.round(on[p]/.08) for p in ps]); E=np.stack([end[p] for p in ps]); last=np.zeros(len(ps))
+        for t in range(n):
+            g=np.full(len(ps),np.nan); c=A[:,t]
+            for m in set(c[c>0]):
+                who=np.flatnonzero(c==m); lead=min(who,key=lambda i:(O[i,t],-E[i,t],i)); g[who]=-60. ; g[lead]=10*np.log10(len(who))
+            g=np.where(np.isnan(g),np.where(c<0,0.,last),g); last=g                       # the ring of a note stays as the note was
+            for i,p in enumerate(ps): G[p][t]=g[i]
+    U[f]=G; return G
+def share(y,p):
+    if p in P.SECTION or M.fam(p) in ('timp','hp','bell','drum') : return y
+    g=_unison(M.fam(p)).get(p)                                            # None: not in the list of lines (it never plays)
+    if g is None: return y
+    g=10**(g/20)
+    if (g==1).all(): return y
+    w=np.hanning(5)[1:-1]; g=np.convolve(np.pad(g,1,'edge'),w/w.sum(),'valid'); return y*np.interp(np.arange(len(y))/M.SR,np.arange(len(g))/HZ,g).astype(np.float32)[:,None]
+_B=[]
+def alone(y,p):
+    """strong swells without the brass are smaller than the climaxes: everyone but the brass steps back from mf upwards, strings most, unless three or more brass players join in strongly.
+    Tyler, 2027-01-02: "the forte swells are still a bit too loud when the strings are alone in the beginning and passages like that"."""
+    A=Q.get('alone'); f=M.fam(p)
+    if not A or f in A['brass']+['timp','drum','bell']: return y
+    n=K.N+1
+    if not _B:
+        b=np.zeros(n)
+        for l in K.D['lines']:
+            if M.fam(l['id']) in A['brass']:
+                v=np.zeros(n)
+                for a,z,m,d,e,_ in K.notes(l['id']): i,j=int(a*HZ),min(n,int(z*HZ)); v[i:j]=np.maximum(v[i:j],np.linspace(d,e,max(0,j-i)))
+                b+=np.clip((v-.45)/.2,0,1)
+        _B.append(K.smooth(np.clip(b/3,0,1),1.5))
+    v=np.zeros(n)
+    for a,z,m,d,e,_ in K.notes(p): i,j=int(a*HZ),min(n,int(z*HZ)); v[i:j]=np.maximum(v[i:j],np.linspace(d,e,max(0,j-i)))
+    on=np.flatnonzero(v>0)
+    if not len(on): return y
+    v=np.interp(np.arange(n),on,v[on]); x,t=np.array(A['strings' if p in P.SECTION else 'others'],float).T; g=K.smooth(np.interp(v,x,t)*(1-_B[0]),.8)
+    return y*(10**(np.interp(np.arange(len(y))/M.SR,np.arange(n)/HZ,g)/20)).astype(np.float32)[:,None]
+def offstage(y,p,piece,at):
+    """players behind the scene ("offstage" in the piece's file: players, from and to in bars, direct and hall in dB, tone in Hz): hardly any straight sound, duller, mostly hall.  Returns (straight, for the hall)"""
+    far=y
+    for o in piece.get('offstage',()):
+        if M.fam(p) not in o['players'] and p not in o['players']: continue
+        t=np.arange(0,len(y)+4800,4800)/M.SR; w=np.interp(t,[at(o['from'])-.3,at(o['from'])-.1,at(o['to']),at(o['to'])+.5],[0,1,1,0]); w=np.interp(np.arange(len(y)),t*M.SR,w).astype(np.float32)[:,None]; d=Z.lowpass(y,o['tone'],1).astype(np.float32)
+        y,far=y*(1-w)+d*w*np.float32(10**(o['direct']/20)),far*(1-w)+d*w*np.float32(10**(o['hall']/20))
+    return y,far

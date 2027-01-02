@@ -65,17 +65,18 @@ def part(a):
         b,g=np.array(PIECE['ride'][r],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
     g=K.gain(p)
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
-    y=moves(Q.quiet(Q.even(y,p,True),p),p); far=y; y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
+    y=moves(Q.alone(Q.quiet(Q.even(y,p,True),p),p),p); y,far=Q.offstage(y,p,PIECE,at); y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
+    y=Q.share(y,p)                                                          # one plays for all who share a note: only in the sum, not in the player's own file
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=4):
-    """sections of strings are several lines each: past 15 minutes of music they go one at a time and the others in pairs, or memory runs out"""
+    """sections of strings are several lines each: past 7 minutes of music they go in pairs and past 15 one at a time, or memory runs out"""
     if out: os.makedirs(out,exist_ok=True)
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
-    big=[p for p in ps if p in P.SECTION]; long=END>900
-    for some,n in ((([p for p in ps if p not in big],2),(big,1)) if long else ((ps,jobs),)):
+    big=[p for p in ps if p in P.SECTION]; rest=[p for p in ps if p not in big]
+    for some,n in (((rest,2),(big,1)) if END>900 else ((rest,3),(big,2)) if END>400 else ((ps,jobs),)):
         if not some: continue
         with Workers(n,mp_context=get_context('fork')) as pool:
             for job in as_completed([pool.submit(part,(p,ld,bd,td,out)) for p in some]):

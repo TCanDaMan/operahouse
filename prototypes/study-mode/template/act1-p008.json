@@ -1,5 +1,7 @@
 {
  "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2026-12-31. ride: balance moves [bar, dB]; the basses came out 2 dB heavier against the cellos than in the prelude and the walk.",
+ "offstage_about": "the morning call of trombones and trumpets comes from the Grail castle, printed \"auf der Bühne\", bars 1 to 9, 11 to 15 and 26 to 28",
+ "offstage": [{"players": ["tp","tb"], "from": 1, "to": 30, "direct": -13, "hall": -3, "tone": 1800}],
  "ride": {"cb": [[1, -2], [280, -2]]},
  "grace": [
   {"parts": "vc", "bar": 35, "when": "before", "notes": "g#3 f#3", "beat": 4},
