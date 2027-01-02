@@ -143,5 +143,616 @@
    ]
   ]
  },
- "ride_about": "all: the opening melody (bars 1 to 5, again 20 to 24) well under the climaxes (Tyler, 2027-01-02: \"really loud, and takes away from the other genuinely grand moments\")"
+ "ride_about": "all: the opening melody (bars 1 to 5, again 20 to 24) well under the climaxes (Tyler, 2027-01-02: \"really loud, and takes away from the other genuinely grand moments\")",
+ "moves_about": "Astra's corrections, 2027-01-02, from the measured loudness of every note in mix v8 (project files, study-mode/astra-balance); the drums' at half strength",
+ "moves": [
+  {
+   "player": "cl1",
+   "bar": 92,
+   "from": 4.89,
+   "to": 5.57,
+   "dB": -5,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 93,
+   "from": 0,
+   "to": 0.5,
+   "dB": -5,
+   "kind": "spike"
+  },
+  {
+   "player": "cl3",
+   "bar": 36,
+   "from": 2.39,
+   "to": 5.26,
+   "dB": -7,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl3",
+   "bar": 36,
+   "from": 5.26,
+   "to": 17.28,
+   "dB": -5,
+   "kind": "last note"
+  },
+  {
+   "player": "timp",
+   "bar": 6,
+   "from": 2.82,
+   "to": 7.61,
+   "dB": -3.5,
+   "kind": "first note"
+  },
+  {
+   "player": "timp",
+   "bar": 106,
+   "from": 0,
+   "to": 2.2,
+   "dB": -3.0,
+   "kind": "first note"
+  },
+  {
+   "player": "cl1",
+   "bar": 17,
+   "from": 0.48,
+   "to": 6.2,
+   "dB": -5,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl1",
+   "bar": 18,
+   "from": 0.47,
+   "to": 4.66,
+   "dB": -5,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "vn2",
+   "bar": 105,
+   "from": 0,
+   "to": 0.48,
+   "dB": -6,
+   "kind": "last note"
+  },
+  {
+   "player": "eh",
+   "bar": 82,
+   "from": 0,
+   "to": 0.45,
+   "dB": -5,
+   "kind": "spike"
+  },
+  {
+   "player": "vn1",
+   "bar": 89,
+   "from": 0,
+   "to": 0.75,
+   "dB": -6,
+   "kind": "spike"
+  },
+  {
+   "player": "vn2",
+   "bar": 89,
+   "from": 0,
+   "to": 0.75,
+   "dB": -5,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 98,
+   "from": 5.07,
+   "to": 5.85,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 98,
+   "from": 1.38,
+   "to": 2.08,
+   "dB": 5,
+   "kind": "drop"
+  },
+  {
+   "player": "timp",
+   "bar": 25,
+   "from": 2.82,
+   "to": 7.61,
+   "dB": -2.0,
+   "kind": "first note"
+  },
+  {
+   "player": "hn1",
+   "bar": 14,
+   "from": 0,
+   "to": 3.1,
+   "dB": -4,
+   "kind": "last note"
+  },
+  {
+   "player": "timp",
+   "bar": 78,
+   "from": 0,
+   "to": 22.34,
+   "dB": -2.0,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "tp1",
+   "bar": 31,
+   "from": 0.69,
+   "to": 1.05,
+   "dB": -4,
+   "kind": "first note"
+  },
+  {
+   "player": "cl2",
+   "bar": 63,
+   "from": 0,
+   "to": 0.38,
+   "dB": -5,
+   "kind": "last note"
+  },
+  {
+   "player": "cl3",
+   "bar": 60,
+   "from": 0,
+   "to": 2.83,
+   "dB": -5,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl3",
+   "bar": 60,
+   "from": 2.83,
+   "to": 3.3,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl2",
+   "bar": 111,
+   "from": 3.18,
+   "to": 4.87,
+   "dB": 5,
+   "kind": "drop"
+  },
+  {
+   "player": "cl1",
+   "bar": 23,
+   "from": 2.6,
+   "to": 6.04,
+   "dB": 5,
+   "kind": "drop"
+  },
+  {
+   "player": "cl1",
+   "bar": 21,
+   "from": 4.66,
+   "to": 5.3,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 22,
+   "from": 0,
+   "to": 0.43,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "hn3",
+   "bar": 85,
+   "from": 3.39,
+   "to": 6.46,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "vn2",
+   "bar": 9,
+   "from": 3.41,
+   "to": 5.02,
+   "dB": -4,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl1",
+   "bar": 98,
+   "from": 2.08,
+   "to": 2.8,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 73,
+   "from": 4.23,
+   "to": 4.69,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 73,
+   "from": 3.77,
+   "to": 4.23,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "fl1",
+   "bar": 28,
+   "from": 0.32,
+   "to": 0.64,
+   "dB": -5,
+   "kind": "first note"
+  },
+  {
+   "player": "va",
+   "bar": 56,
+   "from": 5,
+   "to": 5.35,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "va",
+   "bar": 16,
+   "from": 3.64,
+   "to": 7.75,
+   "dB": -4,
+   "kind": "last note"
+  },
+  {
+   "player": "va",
+   "bar": 35,
+   "from": 4.35,
+   "to": 7.74,
+   "dB": -5,
+   "kind": "last note"
+  },
+  {
+   "player": "cl1",
+   "bar": 54,
+   "from": 5.76,
+   "to": 9,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "cl2",
+   "bar": 54,
+   "from": 5.76,
+   "to": 9,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "cl3",
+   "bar": 54,
+   "from": 5.76,
+   "to": 9,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "bn1",
+   "bar": 82,
+   "from": 2.82,
+   "to": 5.57,
+   "dB": -4,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl2",
+   "bar": 82,
+   "from": 2.82,
+   "to": 5.57,
+   "dB": 5,
+   "kind": "too soft in chord"
+  },
+  {
+   "player": "cl3",
+   "bar": 11,
+   "from": 0.45,
+   "to": 5.13,
+   "dB": -4,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "vc",
+   "bar": 71,
+   "from": 4.66,
+   "to": 5.06,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "tb1",
+   "bar": 73,
+   "from": 0,
+   "to": 0.4,
+   "dB": -4,
+   "kind": "last note"
+  },
+  {
+   "player": "tp1",
+   "bar": 39,
+   "from": 0.0,
+   "to": 2.88,
+   "dB": 5,
+   "kind": "too soft in chord"
+  },
+  {
+   "player": "fl1",
+   "bar": 59,
+   "from": 5.07,
+   "to": 5.55,
+   "dB": -3,
+   "kind": "first note"
+  },
+  {
+   "player": "ob1",
+   "bar": 59,
+   "from": 5.07,
+   "to": 6.14,
+   "dB": 4,
+   "kind": "too soft in chord"
+  },
+  {
+   "player": "hn1",
+   "bar": 89,
+   "from": 0,
+   "to": 0.7,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "hn3",
+   "bar": 89,
+   "from": 0,
+   "to": 0.45,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "cl1",
+   "bar": 3,
+   "from": 3.32,
+   "to": 5.59,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "bn1",
+   "bar": 31,
+   "from": 1.17,
+   "to": 1.78,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl2",
+   "bar": 62,
+   "from": 4.69,
+   "to": 5.65,
+   "dB": -4,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl1",
+   "bar": 60,
+   "from": 0,
+   "to": 0.35,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 73,
+   "from": 0.95,
+   "to": 1.33,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl2",
+   "bar": 94,
+   "from": 0,
+   "to": 0.43,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "vn1",
+   "bar": 94,
+   "from": 0,
+   "to": 0.55,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "vn2",
+   "bar": 94,
+   "from": 0,
+   "to": 4.17,
+   "dB": -3,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "tp1",
+   "bar": 33,
+   "from": 0,
+   "to": 0.5,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "tb1",
+   "bar": 41,
+   "from": 4.35,
+   "to": 6.46,
+   "dB": -4,
+   "kind": "last note"
+  },
+  {
+   "player": "cbn",
+   "bar": 55,
+   "from": 0.0,
+   "to": 10.72,
+   "dB": -4,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "hn1",
+   "bar": 55,
+   "from": 0,
+   "to": 2.65,
+   "dB": -3,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl2",
+   "bar": 61,
+   "from": 4.56,
+   "to": 4.94,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "fl3",
+   "bar": 13,
+   "from": 0.95,
+   "to": 1.91,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "vn2",
+   "bar": 31,
+   "from": 3.12,
+   "to": 3.47,
+   "dB": -4,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 12,
+   "from": 1.84,
+   "to": 3.7,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "vn2",
+   "bar": 21,
+   "from": 4.66,
+   "to": 4.98,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "bn1",
+   "bar": 4,
+   "from": 0.63,
+   "to": 0.94,
+   "dB": -3,
+   "kind": "spike"
+  },
+  {
+   "player": "cl1",
+   "bar": 1,
+   "from": 5.23,
+   "to": 6.94,
+   "dB": 3,
+   "kind": "drop"
+  },
+  {
+   "player": "cl1",
+   "bar": 18,
+   "from": 4.66,
+   "to": 10.78,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "vc",
+   "bar": 35,
+   "from": 4.17,
+   "to": 4.72,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "fl1",
+   "bar": 17,
+   "from": 0.48,
+   "to": 0.87,
+   "dB": -3,
+   "kind": "first note"
+  },
+  {
+   "player": "fl2",
+   "bar": 94,
+   "from": 4.17,
+   "to": 4.65,
+   "dB": -4,
+   "kind": "first note"
+  },
+  {
+   "player": "vn2",
+   "bar": 66,
+   "from": 0.0,
+   "to": 0.92,
+   "dB": 4,
+   "kind": "too soft in chord"
+  },
+  {
+   "player": "cl1",
+   "bar": 62,
+   "from": 0.35,
+   "to": 0.92,
+   "dB": 4,
+   "kind": "drop"
+  },
+  {
+   "player": "cl1",
+   "bar": 59,
+   "from": 5.07,
+   "to": 6.14,
+   "dB": -3,
+   "kind": "first note"
+  },
+  {
+   "player": "hn1",
+   "bar": 97,
+   "from": 3.39,
+   "to": 5.43,
+   "dB": -3,
+   "kind": "too loud in chord"
+  },
+  {
+   "player": "cl2",
+   "bar": 43,
+   "from": 0,
+   "to": 0.58,
+   "dB": -3,
+   "kind": "last note"
+  },
+  {
+   "player": "eh",
+   "bar": 23,
+   "from": 0.64,
+   "to": 0.94,
+   "dB": -3,
+   "kind": "spike"
+  }
+ ]
 }

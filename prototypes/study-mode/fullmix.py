@@ -51,6 +51,12 @@ def played(p,ld,bd,td):
     y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p))
     if f: os.makedirs(c,exist_ok=True); np.save(f+'.part.npy',y); os.replace(f+'.part.npy',f)
     return y
+def moves(y,p):
+    """single corrections of this piece ("moves" in its file): player, bar, from and to in seconds after the bar line, dB.  Eased in over 60 ms and out over 250 ms, longer inside a held note"""
+    m=[x for x in PIECE.get('moves',()) if x['player']==p]; n=len(y)//480+2; t=np.arange(n)*480/SR; g=np.zeros(n)
+    for x in m:
+        a,z=at(x['bar'])+x['from'],at(x['bar'])+x['to']; out=.25 if x['dB']<0 else .4; w=np.clip(np.minimum((t-a+.06)/.06,(z+out-t)/out),0,1); g+=x['dB']*(.5-.5*np.cos(np.pi*w))
+    return y*dB(np.interp(np.arange(len(y))/SR,t,g)).astype(np.float32)[:,None] if m else y
 def part(a):
     """one player or section: played, polished, seated and heard in the hall -> its own file, and a raw copy for the sum"""
     p,ld,bd,td,out=a; n=int(END*SR); y=played(p,ld,bd,td); k=fam(p); y=H.shape(F.fades(y,p),p,PIECE.get('keep',()))      # held notes die away together, lines breathe
@@ -59,7 +65,7 @@ def part(a):
         b,g=np.array(PIECE['ride'][r],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
     g=K.gain(p)
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
-    y=Q.quiet(Q.even(y,p,True),p); far=y; y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
+    y=moves(Q.quiet(Q.even(y,p,True),p),p); far=y; y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
