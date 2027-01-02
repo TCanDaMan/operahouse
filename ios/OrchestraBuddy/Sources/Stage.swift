@@ -495,9 +495,11 @@ final class Stage {
                     case "alto": ("E05C", 2, -1)
                     case "tenor": ("E05C", 1, 1)
                     case "treble8": ("E052", 3, 0)
+                    case "drum": ("", 0, 0)
                     default: ("E050", 3, 0)
                     }
-                    if let g = score.glyph(sign) { p.glyph(g, max(gut + small * 0.5, 5), first + at * small, small, .ink) }
+                    if sign.isEmpty { for x in [1.1, 1.9] { p.rect(gut + x * small, first + small, 0.45 * small, 2 * small, .ink) } }
+                    else if let g = score.glyph(sign) { p.glyph(g, max(gut + small * 0.5, 5), first + at * small, small, .ink) }
                     let f = score.key(l, bar: bar)
                     if f != 0, let g = score.glyph(f < 0 ? "E260" : "E262") {
                         for j in 0..<min(7, abs(f)) {

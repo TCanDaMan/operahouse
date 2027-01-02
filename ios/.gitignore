@@ -9,3 +9,6 @@ OrchestraBuddy/Audio/*
 *.p8
 *.mobileprovision
 *.env
+Downloader/Info.plist
+*.entitlements
+*.aar

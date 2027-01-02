@@ -1,50 +1,103 @@
 #!/usr/bin/env python3
 """The app's files for the scenes after the prelude, from bar 111 on, from the Logic recordings and the sampled singers.
-  python3 join.py SCENES VOICES OUT
-SCENES: study-mode/scenes of the project files (the ones named in clock.json: mix.flac and one file for each player). VOICES: what render.cjs wrote.
-Writes OUT/lossless/scene/orchestra.flac (the recording with the singers on top), OUT/lossless/scene/piano.flac and OUT/scene/lines/. tools/encode.sh makes the 320 kbps files on a Mac."""
+  python3 join.py SCENES OUT VOICES[=SCENE] ...          or, to see how loud the singers stand in each scene:  python3 join.py --measure SCENES OUT VOICES[=SCENE] ...
+SCENES: study-mode/scenes of the project files (the ones named in clock.json: mix.flac and one file for each player). VOICES: what render.cjs wrote, one folder for each stretch, with the scene it begins with (none: the first).
+Writes OUT/lossless/scene/orchestra.flac (the recording with the singers on top), OUT/lossless/scene/piano.flac and OUT/scene/lines/. tools/encode.sh makes the 320 kbps files on a Mac.
+An act is two hours long: everything is done scene by scene, and the two long tracks lie on disk (OUT/work, 5 GB, can go afterwards)."""
 import json, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
-scenes, voices, out = map(Path, sys.argv[1:4]); RATE = 48000
+args = sys.argv[1:]; measure = args[0] == "--measure"; args = args[measure:]
+scenes, out = map(Path, args[:2]); RATE = 48000
 starts = json.loads((Path(__file__).parent / "clock.json").read_text())["starts"]
-parts = [(scenes / name, second) for name, second in starts.items()]
-SING = {"act1-p007": -3, "act1-p008": -3, "act1-p022": 3}  # dB for the singers in each recording, by measurement: they then stand 1 to 4 dB above the orchestra in most places
-TOP = 10 ** (-.4 / 20)
-
-def read(f): return np.frombuffer(bytearray(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "2", "-ar", str(RATE), "-f", "f32le", "-"], capture_output=True, check=True).stdout), np.float32).reshape(-1, 2)
-def write(x, f, *how):
-    f.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "2", "-i", "-", *how, str(f)], input=x.astype(np.float32).tobytes(), check=True)
-def joined(name):
-    """the recordings one after the other, each ringing on into the next"""
-    have = [(read(d / name), round(t * RATE)) for d, t in parts if (d / name).exists()]
-    o = np.zeros((long, 2), np.float32)
-    for x, a in have: o[a:a + len(x)] += x[:long - a]
-    return o
+parts = [(scenes / name, round(second * RATE)) for name, second in starts.items()]
+stretches = [(Path(p), round(starts[n or next(iter(starts))] * RATE)) for p, _, n in (a.partition("=") for a in args[2:])]
+# dB for the singers in each recording, by measurement (--measure): they then stand 1 to 4 dB above the orchestra in most places
+SING = {"act1-p007": -3, "act1-p008": -3, "act1-p022": 3}
+TOP = 10 ** (-.4 / 20); N = RATE // 100
 AAC = ["-c:a", "aac", "-b:a", "256k", "-aac_pns", "0", "-aac_tns", "0", "-aac_is", "0", "-movflags", "+faststart"]  # Apple's decoder drops packets of files that use them
 
-long = round(parts[-1][1] * RATE) + len(read(parts[-1][0] / "mix.flac"))
-mix, sung = joined("mix.flac"), sorted((voices / "lines").glob("*.flac"))
-a = np.array([t for _, t in parts]); d = np.array([SING[p.name] for p, _ in parts], float)
-loud = (10 ** (np.interp(np.arange(long) / RATE, np.ravel(np.c_[a[1:] - .5, a[1:]]), np.ravel(np.c_[d[:-1], d[1:]])) / 20)).astype(np.float32)[:, None]
-voice = np.zeros_like(mix)
-for f in sung:
-    x = read(f)[:long]; x = x * loud[:len(x)]; voice[:len(x)] += x; write(x, out / "scene/lines" / (f.stem + ".m4a"), *AAC)
+def read(f): return np.frombuffer(bytearray(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "2", "-ar", str(RATE), "-f", "f32le", "-"], capture_output=True, check=True).stdout), np.float32).reshape(-1, 2)
+def write(blocks, f, *how):
+    f.parent.mkdir(parents=True, exist_ok=True)
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "2", "-i", "-", *how, str(f)], stdin=subprocess.PIPE)
+    for b in blocks: p.stdin.write(b.astype(np.float32).tobytes())
+    p.stdin.close(); assert p.wait() == 0, f
+def joined(files):
+    """the recordings one after the other, each ringing on into the next: [(file, first sample)], in blocks"""
+    at, tail = 0, np.zeros((0, 2), np.float32)
+    for i, (f, a) in enumerate([*files, (None, long)]):
+        while at < a:  # what rings on, then silence
+            n = min(a - at, max(len(tail), 1) if len(tail) else RATE * 60); b = np.zeros((n, 2), np.float32); k = min(n, len(tail)); b[:k] = tail[:k]; tail = tail[k:]; at += n; yield b
+        if f is None: return
+        x = read(f)[:long - a]; m = max(len(x), len(tail)); b = np.zeros((m, 2), np.float32); b[:len(x)] = x; b[:len(tail)] += tail; tail = b
+def spans(size=RATE * 30): return [(a, min(long, a + size)) for a in range(0, long, size)]
+def track(name):
+    (out / "work").mkdir(parents=True, exist_ok=True); return np.memmap(out / "work" / name, np.float32, "w+", shape=(long, 2))
+
+long = parts[-1][1] + len(read(parts[-1][0] / "mix.flac"))
+ends = [a for _, a in parts[1:]] + [long]
+mix = track("mix"); at = 0
+for b in joined([(d / "mix.flac", a) for d, a in parts]): mix[at:at + len(b)] = b; at += len(b)
+assert at == long
+sung = sorted({f.stem for d, _ in stretches for f in (d / "lines").glob("*.flac")})
+ids = sorted({f.stem for d, _ in parts for f in d.glob("*.m4a")}); assert not set(ids) & set(sung), set(ids) & set(sung)
+def voiced(i): return joined([(d / "lines" / (i + ".flac"), a) for d, a in stretches if (d / "lines" / (i + ".flac")).exists()])
+
+if measure:
+    voice = track("voice")
+    for i in sung:
+        at = 0
+        for b in voiced(i):
+            if b.any(): voice[at:at + len(b)] += b
+            at += len(b)
+    w = RATE // 5
+    for (d, a), z in zip(parts, ends):
+        k = (z - a) // w; rms = lambda x: np.array([np.sqrt(np.mean(np.square(x[a + j * w:a + j * w + w], dtype=np.float64))) for j in range(k)]) + 1e-9
+        m, v = rms(mix), rms(voice); on = v > 10 ** (-50 / 20); r = 20 * np.log10(v / m)[on]
+        if on.sum() > 9: print(f"{d.name:20} singers sound {on.sum() * .2:6.0f} s, against the orchestra: a quarter below {np.percentile(r, 25):5.1f}, middle {np.median(r):5.1f}, a quarter above {np.percentile(r, 75):5.1f} dB")
+        else: print(d.name, "nobody sings")
+    sys.exit()
+
+x = np.ravel(np.c_[np.array(ends[:-1]) - RATE // 2, ends[:-1]]); d = np.array([SING[p.name] for p, _ in parts], float); y = np.ravel(np.c_[d[:-1], d[1:]])
+def gained(i):
+    at = 0
+    for b in voiced(i):
+        yield b * (10 ** (np.interp(np.arange(at, at + len(b)), x, y) / 20)).astype(np.float32)[:, None] if b.any() else b
+        at += len(b)
+voice = track("voice")
+def sing(i):
+    write(gained(i), out / "scene/lines" / (i + ".m4a"), *AAC)
+with ThreadPoolExecutor(4) as pool: list(pool.map(sing, sung))
+for i in sung:
+    at = 0
+    for b in gained(i):
+        if b.any(): voice[at:at + len(b)] += b
+        at += len(b)
 # where the orchestra and the singers together would be too loud, the singers give way for a moment; the recording itself is never touched
-n = RATE // 100; k = -(-long // n); need = np.ones(k, np.float32)
-if np.abs(mix).max() > TOP: sys.exit("the recordings alone are too loud")
-for i in range(k):
-    m, v = mix[i * n:(i + 1) * n], voice[i * n:(i + 1) * n]
-    if np.abs(m + v).max() > TOP: room = (TOP - np.sign(v) * m) / np.maximum(np.abs(v), 1e-9); need[i] = min(1, room.min())
+k = -(-long // N); need = np.ones(k, np.float32)
+for a, z in spans():
+    m, v = np.array(mix[a:z]), np.array(voice[a:z])
+    if np.abs(m).max() > TOP: sys.exit(f"the recording alone is too loud after {a / RATE} s")
+    if np.abs(m + v).max() <= TOP: continue
+    for i in range(0, z - a, N):
+        p, q = m[i:i + N], v[i:i + N]
+        if np.abs(p + q).max() > TOP: need[(a + i) // N] = min(1, ((TOP - np.sign(q) * p) / np.maximum(np.abs(q), 1e-9)).min())
 low = np.array([need[max(0, i - 10):i + 11].min() for i in range(k)]); low = np.convolve(np.pad(low, 10, "edge"), np.hanning(23)[1:-1] / np.hanning(23).sum(), "valid")
-print("the singers give way in", (need < 1).sum() / 100, "s, by", round(-20 * np.log10(need.min()), 1), "dB at most")
-mix += voice * np.interp(np.arange(long), np.arange(k) * n + n / 2, low).astype(np.float32)[:, None]
-print("peak", round(20 * np.log10(np.abs(mix).max()), 2), "dB")
-write(mix, out / "lossless/scene/orchestra.flac", "-c:a", "flac", "-sample_fmt", "s32", "-bits_per_raw_sample", "24")
-ids = {f.stem for d, _ in parts for f in d.glob("*.m4a")}; assert not ids & {f.stem for f in sung}, ids
-for i in sorted(ids): write(joined(i + ".m4a"), out / "scene/lines" / (i + ".m4a"), *AAC)
+for (d_, a), z in zip(parts, ends):
+    n = need[a // N:z // N]; print(d_.name, "the singers give way in", (n < 1).sum() / 100, "s, by", round(-20 * np.log10(n.min()), 1), "dB at most")
+peak = 0
+def whole():
+    global peak
+    for a, z in spans():
+        b = mix[a:z] + voice[a:z] * np.interp(np.arange(a, z), np.arange(k) * N + N / 2, low).astype(np.float32)[:, None]; peak = max(peak, np.abs(b).max()); yield b
+write(whole(), out / "lossless/scene/orchestra.flac", "-c:a", "flac", "-sample_fmt", "s32", "-bits_per_raw_sample", "24"); print("peak", round(20 * np.log10(peak), 2), "dB")
 # the sampled piano is louder than the prelude's, most of all where it is very soft, as at bar 111: so it comes in 16 dB down and rises to 6.5 dB down over 26 seconds
-p = read(voices / "piano.flac")[:long]; p *= (10 ** ((-16 + 9.5 * np.clip(np.arange(len(p)) / RATE / 26, 0, 1)) / 20))[:, None].astype(np.float32)
-write(p, out / "lossless/scene/piano.flac", "-c:a", "flac", "-sample_fmt", "s16")
+def piano():
+    at = 0
+    for b in joined([(d / "piano.flac", a) for d, a in stretches]):
+        yield b * (10 ** ((-16 + 9.5 * np.clip(np.arange(at, at + len(b)) / RATE / 26, 0, 1)) / 20))[:, None].astype(np.float32); at += len(b)
+write(piano(), out / "lossless/scene/piano.flac", "-c:a", "flac", "-sample_fmt", "s16")
+with ThreadPoolExecutor(3) as pool: list(pool.map(lambda i: write(joined([(d / (i + ".m4a"), a) for d, a in parts if (d / (i + ".m4a")).exists()]), out / "scene/lines" / (i + ".m4a"), *AAC), ids))
 print(len(ids), "players,", len(sung), "singers,", round(long / RATE, 2), "s")

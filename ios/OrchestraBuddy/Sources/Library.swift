@@ -112,8 +112,12 @@ enum Stop: Hashable { case opera, words, act(String), tune(String), path(Int) }
         let b = UserDefaults.standard.integer(forKey: "left"); left = b > 1 && b <= player.score.bars.count ? b : nil
     }
 
-    /// The music in the app so far is the first act up to the last bar of the score.
-    func plays(_ act: String, _ bar: Int) -> Bool { act == "act1" && bar >= 1 && bar <= player.score.bars.count }
+    enum Reach { case here, away, none }
+    /// The music in the app so far is the first act up to the last bar of the score. All of it but the prelude is downloaded.
+    func reach(_ act: String, _ bar: Int) -> Reach {
+        guard act == "act1", bar >= 1, bar <= player.score.bars.count else { return .none }
+        return player.score.seconds(player.score.bars[bar - 1].start) < player.score.seam.cut - 0.05 || player.store.act.state == .here ? .here : .away
+    }
     func enter(_ bar: Int, lines: [String] = []) { hush(); player.enter(bar: bar, lines: lines); open = true }
     /// Back from the player to the page.
     func close() {

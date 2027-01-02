@@ -29,6 +29,7 @@ struct ContentView: View {
         }
         .background(Color.paper).foregroundStyle(Color.ink)
         .sheet(isPresented: $details) { Details(player: player) }
+        .onChange(of: player.missed) { details = true }
     }
 }
 
@@ -183,18 +184,20 @@ struct Seats: View {
     @State private var down: String?
     var body: some View {
         VStack(spacing: 4) {
-            ForEach(player.score.seats.indices, id: \.self) { r in
-                HStack(spacing: 4) { ForEach(player.score.seats[r]) { seat($0) } }
+            let rows = player.score.scenes[player.scene].seats, high = [36.0, 36, 36, 36, 36, 29, 24][min(6, rows.count)]
+            ForEach(rows.indices, id: \.self) { r in
+                HStack(spacing: 4) { ForEach(rows[r]) { seat($0, high) } }
             }
         }.padding(8).background(Color(Ink(0x211917)), in: .rect(cornerRadius: 18))
     }
-    private func seat(_ s: Score.Seat) -> some View {
+    private func seat(_ s: Score.Seat, _ high: Double) -> some View {
         let on = !s.lines.isEmpty && s.lines.allSatisfy(player.front.contains), c = Color(Stage.colours[player.score.lines[s.lines[0]].kind]!)
-        return VStack(spacing: 4) {
-            HStack(spacing: 4) { ForEach(s.lines, id: \.self) { Light(player: player, line: $0) } }.frame(height: 7)
+        return VStack(spacing: high < 29 ? 1 : 4) {
+            // a large choir shares four lights
+            HStack(spacing: 4) { ForEach(0..<min(4, s.lines.count), id: \.self) { i in Light(player: player, lines: stride(from: i, to: s.lines.count, by: 4).map { s.lines[$0] }) } }.frame(height: 7)
             Text(s.name).font(.system(size: 13)).lineLimit(1).minimumScaleFactor(0.8)
         }
-        .foregroundStyle(on ? Color(Ink(0x211917)) : Color(Ink(0xefe0cd))).frame(maxWidth: .infinity, minHeight: player.score.seats.count > 4 ? 29 : 36)
+        .foregroundStyle(on ? Color(Ink(0x211917)) : Color(Ink(0xefe0cd))).frame(maxWidth: .infinity, minHeight: high)
         .background(on ? Color(Ink(0xfff6e4)) : Color(Ink(0x362a26)), in: .rect(cornerRadius: 9))
         .overlay(RoundedRectangle(cornerRadius: 9).strokeBorder(c, lineWidth: on ? 3 : 0)).contentShape(.rect)
         .onLongPressGesture(minimumDuration: 0.26, maximumDistance: 60) { down = s.id; player.hold(Set(s.lines)) } onPressingChanged: { if !$0, down == s.id { down = nil; player.hold([]) } }
@@ -204,9 +207,9 @@ struct Seats: View {
     }
 }
 private struct Light: View {
-    let player: Player, line: Int
+    let player: Player, lines: [Int]
     var body: some View {
-        let v = Double(player.lights[line])
+        let v = Double(lines.map { player.lights[$0] }.max() ?? 0)
         Circle().fill(Color(Ink(0x7a6a60))).frame(width: 7, height: 7)
             .overlay(Circle().inset(by: -1).fill(Color(Ink(0xffc861))).shadow(color: Color(Ink(0xffb847)).opacity(0.8), radius: 5).opacity(v))
     }
@@ -221,6 +224,7 @@ private struct Details: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
+                    if player.store.act.state != .here { PackRow(store: player.store, pack: player.store.act) }
                     VStack(alignment: .leading, spacing: 8) {
                         Text(p.name).font(.custom("Baskerville", size: 30))
                         Explained(text: p.text[player.depth], guide: guide).font(.system(size: 18)).lineSpacing(4)
@@ -228,8 +232,9 @@ private struct Details: View {
                     }
                     row("The page shows") { Choice(names: ["Notes", "Notes and ribbons", "Ribbons"], at: player.look.rawValue) { player.look = Look(rawValue: $0)! } }
                     if Sound.has(.piano) { row("You hear") { Choice(names: ["Orchestra", "Piano"], at: player.piano ? 1 : 0) { player.piano = $0 == 1 } } }
-                    if Sound.hasLossless(player.piano ? .piano : .orchestra) {
-                        row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
+                    row("Sound quality") { Choice(names: ["320 kbps", "Lossless"], at: player.lossless ? 1 : 0) { player.lossless = $0 == 1 } }
+                    if !player.store.act.inside {
+                        row("Recordings", slides: false) { VStack(spacing: 0) { if player.store.act.state == .here { PackRow(store: player.store, pack: player.store.act) }; PackRow(store: player.store, pack: player.store.lossless) } }
                     }
                     row("Players", slides: false) { Seats(player: player).frame(maxWidth: 430) }
                     Grid(alignment: .leadingFirstTextBaseline, horizontalSpacing: 18, verticalSpacing: 8) {
@@ -242,7 +247,7 @@ private struct Details: View {
                     }.font(.system(size: 16))
                     Text("""
                     The orchestra is our recording, made in Logic Pro with its own instruments. The singers' lines are played by free sampled instruments from \
-                    Versilian Studios Chamber Orchestra 2: a clarinet for Kundry and the first two squires, cellos for everyone else. \
+                    Versilian Studios Chamber Orchestra 2: cellos for the low voices, violas for Parsifal and the tenors, a clarinet for Kundry and the other women, a flute for the boys. \
                     All notes and words were entered by hand from the printed scores. The piano version is by Joseph Rubinstein, 1882. \
                     Piano: Salamander Grand by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Notes engraved with Verovio.
                     """).font(.system(size: 14)).foregroundStyle(Color.dim).tint(.ink)

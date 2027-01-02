@@ -36,7 +36,7 @@ private struct Raw: Decodable {
             at = try c.decode(Double.self); colour = UInt32(try c.decode(String.self), radix: 16) ?? 0xffffff
         }
     }
-    struct Scene: Decodable { let bar: Int; let name: String; let lines: [String] }
+    struct Scene: Decodable { let bar: Int; let name: String; let lines: [String]; let seats: [[Seat]] }
     struct Seat: Decodable { let name: String; let lines: [String] }
     struct Place: Decodable { let bar: Int; let name: String }
     struct Passage: Decodable { let bar: Int; let name: String; let text: [String] }
@@ -52,7 +52,6 @@ private struct Raw: Decodable {
     let lines: [Line]
     let places: [Place]
     let passages: [Passage]
-    let seats: [[Seat]]
 }
 
 /// What is wrong with a music file, and where.
@@ -73,7 +72,7 @@ extension Raw {
         try must(scenes.first?.bar == 1 && scenes.allSatisfy { known.contains($0.bar) && ids.isSuperset(of: $0.lines) }, "scenes: a bar or a player that is not there")
         try must(passages.first?.bar == 1 && passages.allSatisfy { known.contains($0.bar) && $0.text.count == 3 }, "passages: three texts each, the first at bar 1")
         try must(places.allSatisfy { known.contains($0.bar) } && tempo.allSatisfy { known.contains($0.bar) }, "a place or tempo at a bar that is not there")
-        for s in seats.joined() { try must(!s.lines.isEmpty && ids.isSuperset(of: s.lines), "seat \(s.name): a player that is not there") }
+        for s in scenes.flatMap({ $0.seats.joined() }) { try must(!s.lines.isEmpty && ids.isSuperset(of: s.lines), "seat \(s.name): a player that is not there") }
         for l in lines {
             func ok(_ o: Bool, _ what: String) throws { try must(o, "\(l.id): \(what)") }
             func sign(_ d: Double) -> Bool { d >= 0 && Int(d) < glyphs.count }
@@ -121,8 +120,8 @@ final class Score {
     struct Passage { let bar: Int; let name: String; let text: [String] }
     /// One syllable of the sung text under its note. `over`: the last note it is held over.
     struct Syllable { let head: Int; let text: String; let goesOn: Bool; let over: Int }
-    /// A part of the piece, with the players and singers it needs.
-    struct Scene { let bar: Int; let name: String; let has: [Bool] }
+    /// A part of the piece, with the players and singers it needs and where they sit.
+    struct Scene { let bar: Int; let name: String; let has: [Bool]; let seats: [[Seat]] }
     /// Where the prelude's recording hands over to the scene's, in seconds: that one begins at `cut`, the other is taken down over `fade`.
     struct Seam: Decodable { let cut: Double; let fade: [Double] }
     struct Seat: Identifiable { let id: String; let name: String; let lines: [Int] }
@@ -180,7 +179,6 @@ final class Score {
     let tempo: [Tempo]
     let places: [Place]
     let passages: [Passage]
-    let seats: [[Seat]]
     private let map, clock: [(Double, Double)]
     private let glyphIndex: [String: Int]
 
@@ -198,9 +196,10 @@ final class Score {
         places = r.places.map { Place(bar: $0.bar, name: $0.name) }
         passages = r.passages.map { Passage(bar: $0.bar, name: $0.name, text: $0.text) }
         lines = r.lines.map(Line.init)
-        scenes = r.scenes.map { s in Scene(bar: s.bar, name: s.name, has: r.lines.map { s.lines.contains($0.id) }) }
         let index = Dictionary(uniqueKeysWithValues: r.lines.enumerated().map { ($1.id, $0) })
-        seats = r.seats.map { $0.map { s in Seat(id: s.name, name: s.name, lines: s.lines.compactMap { index[$0] }) } }
+        scenes = r.scenes.map { s in
+            Scene(bar: s.bar, name: s.name, has: r.lines.map { s.lines.contains($0.id) }, seats: s.seats.map { $0.map { Seat(id: $0.name, name: $0.name, lines: $0.lines.compactMap { index[$0] }) } })
+        }
         for (line, raw) in zip(lines, r.lines) {
             // [at, sounding length, pitch, glyph, x, y, index of the note it runs into, loudness]
             var place = [Int](repeating: -1, count: raw.notes.count)

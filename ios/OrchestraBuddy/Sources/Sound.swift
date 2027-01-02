@@ -1,4 +1,5 @@
 import AVFoundation
+import os
 import QuartzCore
 
 /// The recording, and each player's own line from the same recording. A held line plays over the rest, which gets softer.
@@ -34,18 +35,34 @@ final class Sound {
     var ended: (() -> Void)?
 
     static func url(_ name: String) -> URL? {
+        if let u = within(name) { return u }
+        return folders.withLock { $0.values.lazy.map { $0.appending(path: name + ".m4a") }.first { FileManager.default.fileExists(atPath: $0.path) } }
+    }
+    private static func within(_ name: String) -> URL? {
+        #if DEBUG || PROBE
+        // for the tests: launched with `-bare YES`, the app has only what it has before anything was downloaded
+        if UserDefaults.standard.bool(forKey: "bare"), name.contains("/") { return nil }
+        #endif
         for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
         return nil
     }
+    /// Is this recording part of the app itself?
+    static func inside(_ name: String) -> Bool { within(name) != nil }
+    /// The folders of downloaded recordings. Read from the reader's thread too.
+    private static let folders = OSAllocatedUnfairLock(initialState: [String: URL]())
+    static func know(_ id: String, _ u: URL) { folders.withLock { $0[id] = u } }
+    static func forget(_ id: String) { _ = folders.withLock { $0.removeValue(forKey: id) } }
+    /// Does the music go on after the prelude?
+    var goesOn: Bool { laterFile != nil }
+    /// After a download or a removal: every file is looked for anew.
+    func renew() { reader.async { [self] in tasterFiles = [:] }; use(version) }
     /// How long the recording is, with the last chord dying away.
     var length: Double {
         func seconds(_ f: AVAudioFile?) -> Double { f.map { Double($0.length) / $0.processingFormat.sampleRate } ?? 0 }
         return laterFile == nil ? seconds(file) : seam.cut + seconds(laterFile)
     }
     static func has(_ v: Version) -> Bool { url(v.rawValue) != nil }
-    /// The same recording with nothing thrown away, where the app has it. The single lines stay as they are, and so does what has no lossless file.
-    static func hasLossless(_ v: Version) -> Bool { url("lossless/\(v.rawValue)") != nil }
-    /// Takes effect with the next `use`.
+    /// The same recordings with nothing thrown away, where they are on the device. The single lines stay as they are, and so does what has no lossless file. Takes effect with the next `use`.
     var lossless = false
 
     init(seam: Score.Seam) {
@@ -121,19 +138,19 @@ final class Sound {
             main.scheduleSegment(f, startingFrame: frame, frameCount: AVAudioFrameCount(goal - frame), at: nil)
             main.prepare(withFrameCount: 8192)
         }
-        var goesOn = false
+        var follows = false
         if let l = laterFile {
             let r = l.processingFormat.sampleRate, skip = AVAudioFramePosition(max(0, from - seam.cut) * r)
             if skip < l.length {
                 // started together with the recording and counted in samples: by the machine's clock the two would drift apart over ten minutes
                 let wait = AVAudioTime(sampleTime: AVAudioFramePosition((max(0, seam.cut - from) * r).rounded()), atRate: r)
                 later.scheduleSegment(l, startingFrame: skip, frameCount: AVAudioFrameCount(l.length - skip), at: wait); later.prepare(withFrameCount: 8192)
-                goesOn = true
+                follows = true
             }
         }
         // the moment to start is set last, when everybody is ready: whoever gets it too late starts late and stays late
         begun = now() + 0.04
-        if goesOn { later.play(at: host(begun)) }
+        if follows { later.play(at: host(begun)) }
         main.play(at: host(begun)); playing = true
         for l in leads.values { l.node.play(at: host(begun)) }
         settle(1)

@@ -8,6 +8,8 @@ import SwiftUI
     @State private var straight = UserDefaults.standard.bool(forKey: "straight-in")
     init() {
         let p = Bundle.main.url(forResource: "music", withExtension: "json").flatMap { try? Score(url: $0) }.map { Player(score: $0) }
+        // and with `-at-bar 109` too, at that bar
+        if let p, case let b = UserDefaults.standard.integer(forKey: "at-bar"), p.score.bars.indices.contains(b - 1) { p.pos = p.score.bars[b - 1].start }
         _player = State(initialValue: p); _guide = State(initialValue: p.flatMap { Guide(player: $0) })
     }
     var body: some Scene {

@@ -57,13 +57,13 @@ private struct Pill: View {
 private struct Going: View {
     let guide: Guide, name: String, act: String, bar: Int; var lines: [String] = [], meta = ""
     var body: some View {
-        let on = guide.plays(act, bar)
-        Button { guide.enter(bar, lines: lines) } label: {
+        let reach = guide.reach(act, bar), on = reach != .none
+        Button { if reach == .here { guide.enter(bar, lines: lines) } else { guide.path.append(.act(act)) } } label: {
             HStack(spacing: 14) {
-                Image(systemName: "play.fill").font(.footnote).frame(width: 40, height: 40).background(Color.ink.opacity(0.07), in: .circle).opacity(on ? 1 : 0)
+                Image(systemName: reach == .away ? "arrow.down" : "play.fill").font(.footnote).frame(width: 40, height: 40).background(Color.ink.opacity(0.07), in: .circle).opacity(on ? 1 : 0)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(name).font(.body.weight(.medium)).multilineTextAlignment(.leading)
-                    if !on { Text("Not in the app yet").font(.footnote).foregroundStyle(Color.dim) }
+                    if reach != .here { Text(on ? "Not downloaded" : "Not in the app yet").font(.footnote).foregroundStyle(Color.dim) }
                 }
                 Spacer(minLength: 8)
                 if !meta.isEmpty { Text(meta).font(.subheadline).foregroundStyle(Color.dim) }
@@ -168,8 +168,8 @@ private struct Opera: View {
             Titled(title: "Scene by scene") {
                 VStack(spacing: 0) {
                     ForEach(l.acts) { a in
-                        let n = a.scenes.filter { guide.plays(a.id, $0.from) }.count
-                        Onward(name: a.name, to: .act(a.id), meta: n == 0 ? "Not in the app yet" : "\(n) of \(a.scenes.count) scenes play")
+                        let n = a.scenes.filter { guide.reach(a.id, $0.from) == .here }.count, none = guide.reach(a.id, a.scenes.first?.from ?? 1) == .none
+                        Onward(name: a.name, to: .act(a.id), meta: none ? "Not in the app yet" : "\(n) of \(a.scenes.count) scenes play")
                     }
                 }
             }
@@ -312,7 +312,7 @@ private struct Shape_: View {
 private struct TunePage: View {
     let guide: Guide, tune: Library.Tune
     var body: some View {
-        let l = guide.library, here = tune.spots.filter { guide.plays($0.act, $0.bar) }, ringing = guide.ringing == tune.id
+        let l = guide.library, here = tune.spots.filter { guide.reach($0.act, $0.bar) == .here }, ringing = guide.ringing == tune.id
         Page(title: tune.name) {
             VStack(alignment: .leading, spacing: 18) {
                 Text(tune.name).font(serif(40, .largeTitle)).accessibilityAddTraits(.isHeader)
@@ -325,7 +325,7 @@ private struct TunePage: View {
                 Print(name: "story").aspectRatio(1360.0 / 384, contentMode: .fit).overlay {
                     GeometryReader { g in
                         ForEach(tune.spots.indices, id: \.self) { i in
-                            let s = tune.spots[i], on = guide.plays(s.act, s.bar)
+                            let s = tune.spots[i], on = guide.reach(s.act, s.bar) == .here
                             Circle().fill(on ? Color(tune.colour) : Color.pill).stroke(on ? Color.pill : Color(tune.colour), lineWidth: 2).frame(width: 11, height: 11)
                                 .position(x: (l.along(s.act, s.bar) ?? 0) * g.size.width, y: g.size.height * 0.4)
                         }
@@ -345,7 +345,7 @@ private struct TunePage: View {
     }
     /// The bars of one scene where the tune sounds: buttons where the app can play them, plain text where it cannot yet.
     @ViewBuilder private func scene(_ a: Library.Act, _ i: Int) -> some View {
-        let bars = tune.spots.filter { $0.act == a.id && $0.scene == i }.map(\.bar), on = bars.filter { guide.plays(a.id, $0) }, off = bars.filter { !guide.plays(a.id, $0) }
+        let bars = tune.spots.filter { $0.act == a.id && $0.scene == i }.map(\.bar), on = bars.filter { guide.reach(a.id, $0) == .here }, off = bars.filter { guide.reach(a.id, $0) != .here }
         if !bars.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
                 HStack(alignment: .firstTextBaseline) { Text(a.scenes[i].name).font(.body.weight(.medium)); Text(a.name).font(.subheadline).foregroundStyle(Color.dim) }
@@ -356,7 +356,7 @@ private struct TunePage: View {
                         }
                     }
                 }
-                if !off.isEmpty { Text((off.count == 1 ? "Bar " : "Bars ") + off.map(String.init).formatted(.list(type: .and)) + ". Not in the app yet.").font(.subheadline).foregroundStyle(Color.dim) }
+                if !off.isEmpty { Text((off.count == 1 ? "Bar " : "Bars ") + off.map(String.init).formatted(.list(type: .and)) + (guide.reach(a.id, off[0]) == .away ? ". Not downloaded." : ". Not in the app yet.")).font(.subheadline).foregroundStyle(Color.dim) }
             }.padding(.vertical, 4)
         }
     }
@@ -367,11 +367,14 @@ private struct ActPage: View {
     var body: some View {
         Page(title: act.name) {
             Text(act.name).font(serif(40, .largeTitle)).accessibilityAddTraits(.isHeader)
+            if act.id == "act1", !guide.player.store.act.inside {
+                Titled(title: "Recordings") { VStack(spacing: 0) { PackRow(store: guide.player.store, pack: guide.player.store.act); PackRow(store: guide.player.store, pack: guide.player.store.lossless) } }.frame(maxWidth: 680)
+            }
             ForEach(act.scenes.indices, id: \.self) { i in
-                let s = act.scenes[i], on = guide.plays(act.id, s.from)
+                let s = act.scenes[i], reach = guide.reach(act.id, s.from), on = reach == .here
                 VStack(alignment: .leading, spacing: 10) {
                     Text(s.name).font(serif(25, .title2)).accessibilityAddTraits(.isHeader)
-                    Text("Bars \(s.from) to \(s.to)" + (on ? "" : ". Not in the app yet.")).font(.subheadline).foregroundStyle(Color.dim)
+                    Text("Bars \(s.from) to \(s.to)" + (on ? "" : reach == .away ? ". Not downloaded." : ". Not in the app yet.")).font(.subheadline).foregroundStyle(Color.dim)
                     if !s.text.isEmpty { Explained(text: s.text, guide: guide).font(.body).lineSpacing(3) }
                     if on { Pill(name: "Play this scene", icon: "play.fill") { guide.enter(s.from) } }
                 }.frame(maxWidth: 680, alignment: .leading)

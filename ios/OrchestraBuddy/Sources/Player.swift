@@ -9,6 +9,7 @@ import SwiftUI
     @ObservationIgnored let score: Score
     @ObservationIgnored let stage: Stage
     @ObservationIgnored let sound: Sound
+    @ObservationIgnored let store = Store()
     @ObservationIgnored weak var surface: ScoreSurface?
     @ObservationIgnored private let kept = UserDefaults.standard
     @ObservationIgnored private var fresh = true
@@ -22,6 +23,9 @@ import SwiftUI
     private(set) var loud = 0.0
     private(set) var progress = 0.0
     private(set) var passage = 0
+    private(set) var scene = 0
+    /// Counts how often music was asked for that is not on the device: the page then shows what can be downloaded.
+    private(set) var missed = 0
     private(set) var lights: [Float]
     private(set) var above: [Int] = []
     private(set) var below: [Int] = []
@@ -50,13 +54,23 @@ import SwiftUI
         sound.interrupted = { [weak self] in self?.halt() }
         sound.ended = { [weak self] in self?.finish() }
         remote()
+        store.changed = { [weak self] in self?.stocked() }
+        store.look()
     }
 
     // MARK: playing
 
+    /// Recordings have come or gone. What plays from a file that is still there plays on, and the new ones are used from the next start.
+    private func stocked() { if playing, sound.goesOn || store.act.state != .here { stop() }; stale = true; if !playing { restock() } }
+    @ObservationIgnored private var stale = false
+    private func restock() { if stale { stale = false; sound.renew() } }
+    /// Without the scenes' recording the music ends with the prelude.
+    private func time(_ s: Double) -> Double { score.time(seconds: sound.goesOn ? s : min(s, score.seam.cut - 0.01)) }
+
     func toggle() { playing ? stop() : { if wide { dive() }; start() }() }
     func start() {
         if pos >= score.total - 0.1 { pos = 0 }
+        if !sound.goesOn, score.seconds(pos) >= score.seam.cut - 0.05 { missed += 1; return }
         guard sound.play(from: score.seconds(pos), front: ids(front)) else { say("The sound could not start. Tap to try again.", 5); return }
         playing = true; stage.on = true; fresh = false; quiet()
         UIApplication.shared.isIdleTimerDisabled = true
@@ -65,8 +79,8 @@ import SwiftUI
     func stop() {
         guard playing else { return }
         // no frames are drawn while the screen is locked, so the place is taken from the sound
-        pos = score.time(seconds: sound.place)
-        sound.stop(); playing = false; stage.on = false
+        pos = time(sound.place)
+        sound.stop(); playing = false; stage.on = false; restock()
         UIApplication.shared.isIdleTimerDisabled = false
         card(); surface?.need()
     }
@@ -75,12 +89,17 @@ import SwiftUI
     /// Headphones pulled out, a call, or pause on the lock screen: stop, and stay stopped when the finger leaves the glass.
     private func halt() { halts += 1; stop() }
     /// The notes are over before the hall is: the last chord rings out.
-    private func finish() { guard playing else { return }; stop(); pos = score.total; card() }
+    private func finish() {
+        guard playing else { return }
+        let all = sound.goesOn; stop()
+        if all { pos = score.total } else if sound.goesOn { pos = score.time(seconds: score.seam.cut); start(); return }  // the rest came in the meantime
+        card()
+    }
     /// Called before every frame.
     func tick(now: Double, dt: Double) {
         if playing {
             let s = sound.heard
-            if s >= max(score.lastSecond, sound.length) { finish() } else { pos = score.time(seconds: s) }
+            if s >= (sound.goesOn ? max(score.lastSecond, sound.length) : sound.length) { finish() } else { pos = time(s) }
             sound.settle(dt)
         }
         regroup()
@@ -92,6 +111,7 @@ import SwiftUI
         lastSlow = now
         let p = pos / score.total; if abs(p - progress) > 0.0004 { progress = p }
         let bar = score.bar(pos) + 1, i = score.passages.lastIndex { $0.bar <= bar } ?? 0; if i != passage { passage = i }
+        let n = score.scene(bar: bar - 1); if n != scene { scene = n }
         var next = [Float](repeating: 0, count: score.lines.count), most: Float = 0
         if playing || stage.dragging {
             for (i, l) in score.lines.enumerated() {

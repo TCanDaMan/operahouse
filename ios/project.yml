@@ -1,5 +1,5 @@
 name: OrchestraBuddy
-options: { bundleIdPrefix: app.orchestrabuddy, deploymentTarget: { iOS: "18.0" }, createIntermediateGroups: true }
+options: { bundleIdPrefix: app.orchestrabuddy, deploymentTarget: { iOS: "26.4" }, createIntermediateGroups: true }
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -17,6 +17,10 @@ targets:
       - { path: OrchestraBuddy/Resources/Library, buildPhase: resources }
       - OrchestraBuddy/PrivacyInfo.xcprivacy
       - { path: OrchestraBuddy/Audio, type: folder, buildPhase: resources }
+    dependencies: [{ target: Downloader }]
+    entitlements:
+      path: OrchestraBuddy/OrchestraBuddy.entitlements
+      properties: { com.apple.security.application-groups: [group.app.orchestrabuddy.ios] }
     settings:
       base:
         # The permanent ID. The shown name can change at any time, this cannot.
@@ -35,9 +39,32 @@ targets:
         UIApplicationSupportsIndirectInputEvents: true
         CADisableMinimumFrameDurationOnPhone: true
         UILaunchScreen: { UIColorName: Paper }
+        # Apple keeps the recordings that are too big for the app (Store.swift). No other key of this kind may be here.
+        BAAppGroupID: group.app.orchestrabuddy.ios
+        BAHasManagedAssetPacks: true
+        BAUsesAppleHosting: true
         LSApplicationCategoryType: public.app-category.music
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+  Downloader:
+    type: extensionkit-extension
+    platform: iOS
+    sources: [{ path: Downloader, excludes: [Info.plist, "*.entitlements"] }]
+    entitlements:
+      path: Downloader/Downloader.entitlements
+      properties: { com.apple.security.application-groups: [group.app.orchestrabuddy.ios] }
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.orchestrabuddy.ios.downloader
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+    info:
+      path: Downloader/Info.plist
+      properties:
+        CFBundleDisplayName: Orchestra Buddy
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        EXAppExtensionAttributes: { EXExtensionPointIdentifier: com.apple.background-asset-downloader-extension }
   OrchestraBuddyUITests:
     type: bundle.ui-testing
     platform: iOS

@@ -47,11 +47,12 @@ private struct Explanation: View {
                     }
                 }
                 if let at = entry.at {
-                    if guide.plays(at.act, at.bar) {
+                    let reach = guide.reach(at.act, at.bar)
+                    if reach == .here {
                         Button { leave { guide.enter(at.bar, lines: at.line.map { [$0] } ?? []) } } label: {
                             Label(entry.hear, systemImage: "play.fill").font(.callout.weight(.semibold)).padding(.horizontal, 20).padding(.vertical, 8).frame(minHeight: 50).foregroundStyle(Color.pill).background(Color.red_, in: .capsule)
                         }
-                    } else { Text("Its music is not in the app yet.").font(.subheadline).foregroundStyle(Color.dim) }
+                    } else { Text(reach == .away ? "Its music is not downloaded." : "Its music is not in the app yet.").font(.subheadline).foregroundStyle(Color.dim) }
                 }
             }
             .buttonStyle(.plain).padding(22).frame(maxWidth: .infinity, alignment: .leading)

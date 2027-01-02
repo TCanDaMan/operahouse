@@ -114,31 +114,33 @@ final class HandsTests: XCTestCase {
         app.buttons["details"].firstMatch.tap(); wait(1.2); shot("details")
         XCTAssert(app.buttons["Done"].exists); app.buttons["Ribbons"].firstMatch.tap(); wait(0.5); app.buttons["Done"].tap(); wait(1.5); shot("ribbons")
     }
+    /// At a bar, on the page.
+    func begin(at b: Int) { app.terminate(); app.launchArguments += ["-at-bar", "\(b)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 30)); wait(1) }
     /// The prelude runs on into the first scene: the scene's recording takes over from the prelude's at bar 111, and the singers' rows come in at bar 114.
     func testRunsOnIntoTheScene() {
-        shot("whole-with-scene"); open(0.2)
-        slide(to: 0.1569); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
-        app.buttons["Play"].tap(); wait(12); shot("crossing"); wait(26); XCTAssert(playing); XCTAssertGreaterThan(bar, 114); shot("first-scene")
-        slide(to: 0.1708); wait(3); XCTAssert(playing); shot("singers")
-        // three voices close together: two squires and Gurnemanz
-        slide(to: 0.2760); wait(3); XCTAssert(playing); shot("squires")
+        begin(at: 109); XCTAssertEqual(bar, 109); app.buttons["Play"].tap(); wait(12); shot("crossing"); wait(26); XCTAssert(playing); XCTAssertGreaterThan(bar, 114); shot("first-scene")
+        // along the strip while it plays
+        slide(to: 0.13); wait(3); XCTAssert(playing); XCTAssertGreaterThan(bar, 150); shot("squires")
         at(0.6, 0.4).tap(); wait(1); shot("singers-stopped")
     }
-    /// The second scene follows the first without a stop, in bar 394.
-    func testRunsOnIntoTheStory() {
-        open(0.5); slide(to: 0.562); wait(0.6); XCTAssert((388...393).contains(bar), "bar \(bar)")
-        app.buttons["Play"].tap(); wait(30); XCTAssert(playing); XCTAssertGreaterThan(bar, 393); shot("story")
-        slide(to: 0.775); wait(3); XCTAssert(playing); shot("story-relics")
-        slide(to: 0.99); wait(3); XCTAssert(playing); shot("promise")
+    /// From one scene into the next without a stop, all through the act. The pictures show the players of each scene.
+    func testRunsOnThroughTheAct() {
+        for (i, b) in [394, 742, 1072, 1256, 1440, 1575].enumerated() {
+            begin(at: b - 1); app.buttons["Play"].tap(); wait(14); XCTAssert(playing, "bar \(b)"); XCTAssertGreaterThanOrEqual(bar, b); shot("scene-\(i + 3)")
+        }
     }
     func testStopsAtTheEnd() {
-        open(0.5)
-        let strip = app.descendants(matching: .any)["Place in the piece"]
-        // it can be touched 7 points beyond its ends
-        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.001 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertGreaterThan(bar, 739)
-        app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
-        XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
+        begin(at: 1665); app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
+        XCTAssert(app.buttons["Play"].waitForExistence(timeout: 40), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
+    }
+    /// Before anything is downloaded the music ends with the prelude, and asking for more shows what there is to download. Needs PROBE, for `-bare`.
+    func testNothingDownloaded() {
+        app.launchArguments += ["-bare", "YES"]; begin(at: 109); app.buttons["Play"].tap(); wait(2); XCTAssert(playing)
+        let get = app.buttons["Download, Act I"]
+        begin(at: 300); app.buttons["Play"].tap(); XCTAssert(get.waitForExistence(timeout: 5)); XCTAssertFalse(playing); shot("nothing-downloaded")
+        get.tap(); wait(20); shot("download-asked-for")  // a simulator has no TestFlight: it waits or says that it stopped, and nothing else breaks
+        app.buttons["Done"].tap(); wait(1); begin(at: 1); app.buttons["Play"].tap(); wait(3); XCTAssert(playing)
     }
     func again(_ what: String, after s: Int) { app.terminate(); app.launchArguments += ["-\(what)-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
     /// Headphones pulled out while a finger moves the music: letting go must not start it through the loudspeaker.
@@ -215,8 +217,8 @@ final class HandsTests: XCTestCase {
         for _ in 0..<4 where !word.isHittable { app.swipeDown(velocity: 600); wait(0.6) }
         word.tap(); wait(1.2); XCTAssert(app.buttons["Close"].exists, "an underlined word opens its card"); shot("musicians-word"); app.buttons["Close"].firstMatch.tap(); wait(1)
         app.buttons["Done"].tap(); wait(1.5); XCTAssertEqual(score.frame.height, high, accuracy: 1, "the score keeps its room"); shot("musicians")
-        for (i, x) in [0.0100, 0.0264, 0.0502, 0.0596, 0.0784, 0.1227, 0.1440].enumerated() { slide(to: x); wait(0.8); shot("musicians-\(i + 2)") }
-        slide(to: 0.1708); wait(1); shot("musicians-scene"); app.buttons["details"].firstMatch.tap(); wait(1.2); shot("scene-open")
+        for (i, x) in [0.0047, 0.0124, 0.0236, 0.0281, 0.0369, 0.0578, 0.0678].enumerated() { slide(to: x); wait(0.8); shot("musicians-\(i + 2)") }
+        slide(to: 0.0804); wait(1); shot("musicians-scene"); app.buttons["details"].firstMatch.tap(); wait(1.2); shot("scene-open")
         XCTAssert(app.buttons["Done"].exists); XCTAssertFalse(app.buttons["For musicians"].exists, "one text, no levels")
     }
 }
