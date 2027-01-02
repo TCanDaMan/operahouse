@@ -1,6 +1,6 @@
 {
- "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr. ride: balance moves [bar, dB].",
- "ride": {},
+ "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr. ride: balance moves [bar, dB]; bars 55 to 70 (immer pp) came out 15 dB under everything around them, so the winds are lifted there by 8 dB.",
+ "ride": {"fl": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "ob": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "eh": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "cl": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "bcl": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "bn": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]], "hn": [[1, 0], [54, 0], [55, 8], [70, 8], [71, 0], [135, 0]]},
  "grace": [
   {"parts": "vc", "bar": 88, "when": "after", "notes": "c2 d2", "beat": 4},
   {"parts": "vn1", "bar": 123, "when": "after", "notes": "g5 ab5", "beat": 1}
