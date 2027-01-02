@@ -39,12 +39,16 @@ def even(y,p,say=False):
     for a,z,m,d,_,k in K.notes(p):
         if 'pizz' in k or 'trem' in k: continue
         q=by.setdefault(round(a,2),[a,z,d,False]); q[1]=max(q[1],z); q[2]=max(q[2],d); q[3]|='^' in k
+    strong=lambda a,z,d:L[int(a*100):max(int(a*100)+5,min(int(z*100)+3,int(a*100)+45,n))].max()-H.db(d)*.6; line=[(a,z,strong(a,z,d)) for a,z,d,_ in sorted(by.values()) if a*100+6<n]
     for r in H.runs(sorted(by.values())):
         r=[x for x in r if x[0]*100+6<n]
-        if len(r)>=3:
-            v=np.array([L[int(a*100):max(int(a*100)+5,min(int(z*100)+3,int(a*100)+45,n))].max() for a,z,*_ in r])-np.array([H.db(x[2]) for x in r])*.6
+        if len(r)>=3 or len(r) and len(line)>4:
+            v=np.array([strong(*x[:3]) for x in r])
             for i,(a,z,d,acc) in enumerate(r):
-                nb=np.concatenate([v[max(0,i-4):i],v[i+1:i+5]]); x=v[i]-np.median(nb)
+                nb=np.concatenate([v[max(0,i-4):i],v[i+1:i+5]])
+                if len(nb)<4: nb=np.array([w for b,e,w in sorted(line,key=lambda q:abs(q[0]-a))[1:9] if abs(b-a)<10])      # a short call: compared with what the same player does just before and after
+                if len(nb)<3: continue
+                x=v[i]-np.median(nb)
                 hard=acc or d==.68                                                      # an accent or sf may stand out, but not by more than "accent" dB
                 if not hard and x<-E['over'] and 0<i<len(r)-1 and i+1<len(r) and r[i+1][2]>=d-.02:        # a hole inside a line is filled a little: samples differ from pitch to pitch
                     i0,i1=int(a*100)-2,min(n,int(z*100)); g[max(0,i0):i1]=min(E['up'],-x-E['leave'])

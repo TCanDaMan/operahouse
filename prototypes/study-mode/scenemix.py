@@ -5,7 +5,7 @@ import sys, os, re, json, glob, subprocess
 only=sys.argv.pop(sys.argv.index('--only')+1).split(',') if '--only' in sys.argv else None
 if only: sys.argv.remove('--only')
 import scene as S
-import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G, join as L
+import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G, join as L, level as V
 O=f'{S.HERE}/midi/scenes/{S.NAME}'; J=json.load(open(O+'.json')); FULL=P.order(); STR={r['part']+('b' if '(divided)' in r['name'] else ''):r['track'] for r in J['strings']}
 if [r['part'] for r in J['orchestra']]!=[x[0] for x in FULL]: sys.exit('the notes have changed since the MIDI was made: record the MIDI that belongs to them, or run scene.py again')
 Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; X.PIECE=json.load(open(own)) if os.path.exists(own) else {'ride':{}}
@@ -32,7 +32,7 @@ def clang(y):
 def lines(ld,sd,_,want=None):
     for i,(p,_n,_g,div,how) in enumerate(FULL):
         if want and p!=want: continue
-        f=X.T[M.fam(p)]; y=file(ld,i+1); long=p in P.SECTION and not how; sung=lambda y:L.sing(y,Z.NOTES[i],p)
+        f=X.T[M.fam(p)]; y=V.level(file(ld,i+1),Z.NOTES[i],J['orchestra'][i]['patch'],X.SR); long=p in P.SECTION and not how; sung=lambda y:L.sing(y,Z.NOTES[i],p)
         if long: y=sung(y)                                     # strings: no holes between the bows
         if f['sound']=='blend' and not how: y=(y+alone(sung(file(sd,STR[p+div]))*X.dB(f.get('match',0)),p,f))*X.dB(-3)
         if not how and M.fam(p) in L.T['ease']['players']: y=L.ease(y,Z.NOTES[i])       # nobody starts harder than they go on

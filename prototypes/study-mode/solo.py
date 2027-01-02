@@ -26,12 +26,19 @@ def sing(w):
             else: out.append([a,z,p])
     return out
 def track(w,ch):
-    w,_,swell=w.partition(":"); ns=sing(w); rnd=random.Random(w); ph=[]
+    w,_,swell=w.partition(":"); breath=swell=='breath'; swell=swell=='swell'; ns=sing(w); rnd=random.Random(w); ph=[]
     for n in ns:
         if not ph or n[0]-ph[-1][-1][1]>=1: ph.append([])
         ph[-1].append(n)
     ev=[(0,0,mido.Message('control_change',control=1,value=0,channel=ch)),(0,0,mido.Message('control_change',control=11,value=80,channel=ch))]
     for p in ph:
+        lean=[]
+        if breath:                                                       # one breath: a repeated pitch stays down and is only leaned on again
+            k=[list(p[0])]
+            for n in p[1:]:
+                if n[2]==k[-1][2] and n[0]==k[-1][1]: lean.append(float(n[0])); k[-1][1]=n[1]
+                else: k.append(list(n))
+            p[:]=k
         a,z=p[0][0],p[-1][1]; lo,hi=min(n[2] for n in p),max(n[2] for n in p)
         top=max(p,key=lambda n:(n[2]-lo)/(hi-lo+4)+.25*min(2,float(n[1]-n[0]))-(.3 if n is p[-1] and len(p)>2 else 0)); c=float(top[0]+top[1])/2
         def loud(q):
@@ -41,7 +48,9 @@ def track(w,ch):
             if d>=1: x+=.07*math.sin(math.pi*min(1,(q-float(n[0]))/d))
             return x+.10*(n[2]-lo)/(hi-lo+4)
         q=float(a)-.05
-        while q<float(z)+.02: ev.append((q,1,mido.Message('control_change',control=11,value=max(30,min(125,round(56+62*loud(max(q,float(a)))))),channel=ch))); swell and ev.append((q,1,mido.Message('control_change',control=1,value=max(20,min(120,round(28+80*loud(max(q,float(a)))))),channel=ch))); q+=1/16
+        while breath and q<float(z)+.02:                                 # loudness from the breath alone
+            x=max(q,float(a)); g=loud(x)*(.55+.45*min(1,(x-float(a))/.35))*min([1.]+[1-.34*math.exp(-((q-j)/.07)**2) for j in lean])*(1-.5*max(0,1-(float(z)-x)/.5)); ev.append((q,1,mido.Message('control_change',control=11,value=max(22,min(122,round(34+80*g))),channel=ch))); q+=1/32
+        while not breath and q<float(z)+.02: ev.append((q,1,mido.Message('control_change',control=11,value=max(30,min(125,round(56+62*loud(max(q,float(a)))))),channel=ch))); swell and ev.append((q,1,mido.Message('control_change',control=1,value=max(20,min(120,round(28+80*loud(max(q,float(a)))))),channel=ch))); q+=1/16
         for i,n in enumerate(p):
             nx=p[i+1] if i+1<len(p) else None; d=float(n[1]-n[0]); on=float(n[0])+(rnd.uniform(0,.025) if i else .0)
             n.append(on)
@@ -51,6 +60,8 @@ def track(w,ch):
             elif nx: off=float(n[1])-.03
             else: off=float(n[1])+.05
             v=58+34*loud(float(n[0])+.05)-(10 if i and p[i-1][1]==n[0] else 0)+(4 if float(n[0])%2==0 else 0)+rnd.gauss(0,2)
+            if breath: v=66                                              # one gentle touch: velocity also picks the recording (Logic's Trombones: soft up to 88, blaring from 89)
+            if breath and nx and nx[0]==n[1]: off=nx[3]+.12
             ev+=[(n[3],3,mido.Message('note_on',note=n[2],velocity=max(30,min(110,round(v))),channel=ch)),(off,2,mido.Message('note_off',note=n[2],channel=ch))]
     t=mido.MidiTrack(); t.append(mido.MetaMessage('track_name',name=w)); t.append(mido.Message('program_change',program=40,channel=ch)); now=0
     for q,_,m in sorted(ev,key=lambda e:(round(max(0,e[0])*PPQ),e[1])): k=round(max(0,q)*PPQ); t.append(m.copy(time=k-now)); now=k
