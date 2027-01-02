@@ -10,7 +10,7 @@ const pieces = A.pieces.map(([a, z], i) => [a, z, i]).filter(p => p[0] <= last &
 const sings = new Set(A.groups.filter(g => !['piano', 'bells'].includes(g[0])).flatMap(g => g[3].split(' ')))
 
 // seconds from the start of the files
-const clock = JSON.parse(fs.readFileSync(path.join(__dirname, 'clock.json'))), cut = B[cutBar - 1][4], stopAt = B[last - 1][4] + size(last - 1), end = clock.at(-1)[1]
+const clock = JSON.parse(fs.readFileSync(path.join(__dirname, 'clock.json'))).clock, cut = B[cutBar - 1][4], stopAt = B[last - 1][4] + size(last - 1), end = clock.at(-1)[1]
 if (Math.abs(clock.at(-1)[0] - (stopAt - cut)) > 1e-6) throw Error(`the clock is ${clock.at(-1)[0]} quarter notes long, the bars ${stopAt - cut}`)
 const time = q => { const t = q - cut, i = Math.min(clock.length - 1, Math.max(1, clock.findIndex(c => c[0] >= t - 1e-9))), [a, b] = [clock[i - 1], clock[i]]; return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]) }
 

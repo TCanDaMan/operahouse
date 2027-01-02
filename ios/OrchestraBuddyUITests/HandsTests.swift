@@ -117,18 +117,25 @@ final class HandsTests: XCTestCase {
     /// The prelude runs on into the first scene: the scene's recording takes over from the prelude's at bar 111, and the singers' rows come in at bar 114.
     func testRunsOnIntoTheScene() {
         shot("whole-with-scene"); open(0.2)
-        slide(to: 0.2775); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
+        slide(to: 0.1569); wait(0.6); XCTAssert((108...111).contains(bar), "bar \(bar)"); shot("before-the-scene")
         app.buttons["Play"].tap(); wait(12); shot("crossing"); wait(26); XCTAssert(playing); XCTAssertGreaterThan(bar, 114); shot("first-scene")
-        slide(to: 0.302); wait(3); XCTAssert(playing); shot("singers")
+        slide(to: 0.1708); wait(3); XCTAssert(playing); shot("singers")
         // three voices close together: two squires and Gurnemanz
-        slide(to: 0.488); wait(3); XCTAssert(playing); shot("squires")
+        slide(to: 0.2760); wait(3); XCTAssert(playing); shot("squires")
         at(0.6, 0.4).tap(); wait(1); shot("singers-stopped")
+    }
+    /// The second scene follows the first without a stop, in bar 394.
+    func testRunsOnIntoTheStory() {
+        open(0.5); slide(to: 0.562); wait(0.6); XCTAssert((388...393).contains(bar), "bar \(bar)")
+        app.buttons["Play"].tap(); wait(30); XCTAssert(playing); XCTAssertGreaterThan(bar, 393); shot("story")
+        slide(to: 0.775); wait(3); XCTAssert(playing); shot("story-relics")
+        slide(to: 0.99); wait(3); XCTAssert(playing); shot("promise")
     }
     func testStopsAtTheEnd() {
         open(0.5)
         let strip = app.descendants(matching: .any)["Place in the piece"]
         // it can be touched 7 points beyond its ends
-        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.001 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertGreaterThan(bar, 391)
+        strip.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 0.5)).withOffset(CGVector(dx: -7 - 0.001 * strip.frame.width, dy: 0)).tap(); wait(0.6); XCTAssertGreaterThan(bar, 739)
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
         XCTAssert(app.buttons["Play"].waitForExistence(timeout: 15), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
@@ -208,8 +215,8 @@ final class HandsTests: XCTestCase {
         for _ in 0..<4 where !word.isHittable { app.swipeDown(velocity: 600); wait(0.6) }
         word.tap(); wait(1.2); XCTAssert(app.buttons["Close"].exists, "an underlined word opens its card"); shot("musicians-word"); app.buttons["Close"].firstMatch.tap(); wait(1)
         app.buttons["Done"].tap(); wait(1.5); XCTAssertEqual(score.frame.height, high, accuracy: 1, "the score keeps its room"); shot("musicians")
-        for (i, x) in [0.0177, 0.0466, 0.0887, 0.1054, 0.1387, 0.2169, 0.2546].enumerated() { slide(to: x); wait(0.8); shot("musicians-\(i + 2)") }
-        slide(to: 0.302); wait(1); shot("musicians-scene"); app.buttons["details"].firstMatch.tap(); wait(1.2); shot("scene-open")
+        for (i, x) in [0.0100, 0.0264, 0.0502, 0.0596, 0.0784, 0.1227, 0.1440].enumerated() { slide(to: x); wait(0.8); shot("musicians-\(i + 2)") }
+        slide(to: 0.1708); wait(1); shot("musicians-scene"); app.buttons["details"].firstMatch.tap(); wait(1.2); shot("scene-open")
         XCTAssert(app.buttons["Done"].exists); XCTAssertFalse(app.buttons["For musicians"].exists, "one text, no levels")
     }
 }

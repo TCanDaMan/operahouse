@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turns the opening of Act I (the prelude and the first scene after it) into one file the app reads.
+"""Turns the opening of Act I (the prelude and the scenes after it, as far as they are recorded) into one file the app reads.
   python3 ios/tools/make_data.py WEB ACT_DIR
 WEB: a checkout of the web player's branch. ACT_DIR: what its surface/acts wrote for the act (act1.js, act1-0.json ..., reach.js).
 Run again whenever the notes or the engraving change."""
@@ -8,7 +8,7 @@ from pathlib import Path
 
 web, act = Path(sys.argv[1]).resolve() / "prototypes/design", Path(sys.argv[2]).resolve()
 out = Path(__file__).resolve().parents[1] / "OrchestraBuddy/Resources/music.json"
-LAST = 393  # the end of "Morning in the forest"
+LAST = 741  # the end of "Gurnemanz’s story", the last scene recorded so far
 CUT = 111   # the prelude's recording hands over to the scene's here: see tools/scene
 
 D = json.loads(subprocess.check_output(["node", "-e", """
@@ -18,7 +18,8 @@ A.reach = new Function(src + ';return ACT1')().reach
 for (const id in A.reach) { const o = Sky.open(A.reach[id], A.bars.length); A.reach[id] = [o.u0, o.u1, o.d0, o.d1].map(a => [...a]) }
 console.log(JSON.stringify({ A, about: read(web + '/merged/about.js', 'ABOUT').prelude, where: read(web + '/surface/where.js', 'WHERE').act1, clock: read(web + '/surface/tape-data.js', 'PRELUDE_CLOCK') }))
 """, str(web), str(act)], cwd="/"))
-A, about, where, clock = D["A"], D["about"], D["where"]["Morning in the forest"], D["clock"]
+A, about, where, clock = D["A"], D["about"], D["where"], D["clock"]
+scenes = [s for s in A["scenes"] if s["a"] <= LAST]; assert scenes[-1]["z"] == LAST
 B = A["bars"][:LAST]
 size = lambda b: b[0] * 4 / b[1]
 T = B[-1][4] + size(B[-1])
@@ -91,8 +92,8 @@ for l in order:
         assert b[0] == b[6] and b[2] == b[4]
         beams.append([b[0], (b[1] + b[7]) / 2, b[2], (b[3] + b[5]) / 2, abs(b[7] - b[1])])
     # how the key signature is written, bar by bar: a horn or a bass clarinet may change its crook
-    hands = [[h[0], h[2]] for h in l.get("hands") or [[1, 0, l["shift"]]]]
-    lines.append(dict(id=l["id"], name=l["name"], short=short(l["id"]), kind=KIND[re.sub(r"\d", "", l["id"])], clef=l["clef"], clefs=[c[:3] for c in l["cl"]],
+    hands = [[h[0], h[2]] for h in l.get("hands") or [[1, 0, l["shift"]]] if h[0] <= LAST]
+    lines.append(dict(id=l["id"], name=l["name"], short=short(l["id"]), kind=KIND[re.sub(r"\d", "", l["id"])], clef=l["clef"], clefs=[c[:3] for c in l["cl"] if c[0] <= LAST],
                       shifts=[h for i, h in enumerate(hands) if i == 0 or h[1] != hands[i - 1][1]], reach=[r[:LAST] for r in A["reach"][l["id"]]], notes=notes,
                       glyphs=sorted(E["g"], key=lambda g: g[1]), strokes=sorted(E["l"]), beams=beams, slurs=E["s"], hairpins=E["p"], dots=sorted(E["d"]),
                       words=[dict(x=t[0], y=t[1], s=t[2]) for t in sorted(E["t"])], sung=sung))
@@ -113,7 +114,7 @@ assert all(a[0] < b[0] and a[1] < b[1] for a, b in zip(at, at[1:]))
 cut = B[CUT - 1][4]
 tape = lambda q: next(a[1] + (b[1] - a[1]) * (q - a[0]) / (b[0] - a[0]) for a, b in zip(clock, clock[1:]) if b[0] >= q)
 sec = tape(cut)
-scene = json.loads((Path(__file__).resolve().parent / "scene/clock.json").read_text())  # the scene's own recording, from the cut on
+scene = json.loads((Path(__file__).resolve().parent / "scene/clock.json").read_text())["clock"]  # the scenes' own recordings, from the cut on
 assert abs(scene[-1][0] - (T - cut)) < 1e-6, (scene[-1], T - cut)
 clock = [c for c in clock if c[0] < cut] + [[round(cut + q, 4), round(sec + s, 4)] for q, s in scene]
 
@@ -122,24 +123,28 @@ told = [(", and the violins finish the earlier climbing shape high up.", "."),
 def runs_on(s):  # the prelude's texts tell of its concert ending; here the music goes on instead
     for a, b in told: s = s.replace(a, b)
     return re.sub(r" In 111 and 112 .*closes it\.$", " The music runs on into Act I.", s)
-moments = dict(A["scenes"][1]["moments"])
-forest = [(114, "Morning in the forest", where["t"])] + [(int(b) + 113, moments[int(b) + 113], v[1]) for b, v in where["m"].items() if int(b) + 113 in moments]
-assert len(forest) == len(moments) + 1, set(moments) - {f[0] for f in forest}
+told_, marks = [], []  # the scenes after the prelude: what happens, and where; who is there is not said
+for s in scenes[1:]:
+    w, names, a = where[s["name"]], dict(s["moments"]), s["a"]
+    here = {int(b) + a - 1: v[1] for b, v in w["m"].items()}
+    assert set(names) <= set(here) | {a}, set(names) - set(here)
+    if a not in here or a not in names: told_.append((a, s["name"], w["t"]))
+    told_ += [(b, names[b], t) for b, t in sorted(here.items()) if b in names]
+    marks += [(a, s["name"])] + [(b, n) for b, n in names.items() if b > a + 6]
 
 share = B[113][4] / T
 wash = [(0, "f9e8c4"), (.17, "f6dcaf"), (.2, "ccd2d0"), (.32, "c3ccd0"), (.36, "f8ebc6"), (.62, "fbe6b4"), (.7, "e7d3c4"), (1, "d9d8d2")]
 data = dict(
-    title="Prelude and first scene", work="Parsifal", composer="Richard Wagner", total=T, seconds=clock[-1][1],
-    about=f"Parsifal, Act I. The prelude runs straight on into the first scene. Orchestra and singers' lines, {round(clock[-1][1] / 60)} minutes",
+    title="Act I", work="Parsifal", composer="Richard Wagner", total=T, seconds=clock[-1][1],
+    about=f"Parsifal, Act I. The prelude and the first two scenes after it, without a break. Orchestra and singers' lines, {round(clock[-1][1] / 60)} minutes",
     seam=dict(cut=round(sec, 4), fade=[round(sec - .4, 4), round(sec - .02, 4)]),
     bars=[dict(num=b[0], den=b[1], key=b[2], bpm=b[3], start=b[4], x=v) for b, v in zip(B, x)],
     end=x[-1] + 20, map=at, clock=clock,
     tempo=[dict(bar=b, text=t.split(" (")[0], equal=e) for b, t, e in A["tempo"] if b <= LAST],
     glyphs=[dict(name=A["glyphs"][g][0], path=A["glyphs"][g][1]) for g in used], lines=lines,
-    scenes=[dict(bar=s["a"], name=s["name"], lines=[l["id"] for l in lines if l["id"] in s["who"]]) for s in A["scenes"][:2]],
-    places=[dict(bar=b, name=n) for b, n in [(1, "Prelude"), (20, "In C minor"), (39, "Grail"), (44, "Faith"), (78, "Tune in pieces"), (114, "Morning in the forest"),
-                                             *[m for m in moments.items() if m[0] > 120]]],
-    passages=[dict(bar=p[0], name=p[1], text=[runs_on(t) for t in p[2:5]]) for p in about] + [dict(bar=b, name=n, text=[t] * 3) for b, n, t in forest],
+    scenes=[dict(bar=s["a"], name=s["name"], lines=[l["id"] for l in lines if l["id"] in s["who"]]) for s in scenes],
+    places=[dict(bar=b, name=n) for b, n in [(1, "Prelude"), (20, "In C minor"), (39, "Grail"), (44, "Faith"), (78, "Tune in pieces"), *marks]],
+    passages=[dict(bar=p[0], name=p[1], text=[runs_on(t) for t in p[2:5]]) for p in about] + [dict(bar=b, name=n, text=[t] * 3) for b, n, t in told_],
     wash=[[round(p * share, 4), c] for p, c in wash] + [[round(share + .01, 4), "e3ead2"], [1, "f6e7bd"]],
     seats=[[dict(name=n, lines=i.split()) for n, i in row] for row in [
         [("Gurnemanz", "gur"), ("Kundry", "kun"), ("Amfortas", "amf"), ("Squires", "kn1 kn2 kn3 kn4"), ("Knights", "rit1 rit2")],
@@ -150,7 +155,7 @@ data = dict(
 ids = {l["id"] for l in lines}
 seated = {i for r in data["seats"] for s in r for i in s["lines"]}
 assert ids == seated, ids ^ seated
-for s, z in zip(data["scenes"], [data["scenes"][1]["bar"], 10 ** 9]):  # nobody plays unseen
+for s, z in zip(data["scenes"], [s["bar"] for s in data["scenes"][1:]] + [10 ** 9]):  # nobody plays unseen
     a, z = B[s["bar"] - 1][4], B[z - 1][4] if z < LAST else T
     s["lines"] = [l["id"] for l in lines if any(a <= n[0] < z for n in l["notes"])]
 assert all(len(p["text"]) == 3 for p in data["passages"])
