@@ -65,6 +65,7 @@ def even(y,p,say=False):
     w=np.hanning(9)[1:-1]; g=np.convolve(np.pad(g,3,'edge'),w/w.sum(),'valid'); return y*(10**(np.interp(np.arange(len(y)),np.arange(n)*h+h/2,g)/20)).astype(np.float32)[:,None]
 def hall(p): return D['hall'] if p in P.SECTION else 0
 U={}
+BOLD=[]     # 'bold' in a piece's template: [family, first bar, last bar]: a unison Tyler loves, as strong as the recordings added up, but without the waver
 def _unison(f):
     """Players of one family who play the very same note come from the same recorded samples: added up they don't sound like a group, they blare (+6 dB where they are in step) or waver like a flanger.
     So in the sum one of them plays for all, louder by what a real group would be.  Tyler, 2027-01-02, on the trombones of act bar 113: "the first note is blaring ... then held notes are like flanging with loudness"."""
@@ -78,7 +79,7 @@ def _unison(f):
         for t in range(n):
             g=np.full(len(ps),np.nan); c=A[:,t]
             for m in set(c[c>0]):
-                who=np.flatnonzero(c==m); lead=min(who,key=lambda i:(O[i,t],-E[i,t],i)); g[who]=-60. ; g[lead]=10*np.log10(len(who))
+                who=np.flatnonzero(c==m); lead=min(who,key=lambda i:(O[i,t],-E[i,t],i)); g[who]=-60. ; g[lead]=(20 if any(f==x and a<=t/HZ<z for x,a,z in BOLD) else 10)*np.log10(len(who))
             g=np.where(np.isnan(g),np.where(c<0,0.,last),g); last=g                       # the ring of a note stays as the note was
             for i,p in enumerate(ps): G[p][t]=g[i]
     U[f]=G; return G

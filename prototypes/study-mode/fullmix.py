@@ -69,7 +69,7 @@ def part(a):
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
-    y=Q.share(y,p)                                                          # one plays for all who share a note: only in the sum, not in the player's own file
+    Q.BOLD[:]=[(f,at(a),at(z+1)) for f,a,z in PIECE.get('bold',())]; y=Q.share(y,p)                                                          # one plays for all who share a note: only in the sum, not in the player's own file
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=4):
     """sections of strings are several lines each: past 7 minutes of music they go in pairs and past 15 one at a time, or memory runs out"""
