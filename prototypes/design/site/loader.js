@@ -5,7 +5,7 @@ export async function unpack(env,most=3){let n=0,left=0
   if(n>=most){left++;continue}
   const r=await env.ASSETS.fetch('https://x/'+name);if(!r.ok)throw Error(name+' '+r.status)
   const b=await r.arrayBuffer(),k=new DataView(b).getUint32(0),list=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,k)));let at=4+k
-  for(const[key,size]of list){await env.MEDIA.put(key,new Uint8Array(b,at,size));at+=size}
+  for(const[key,size]of list){if(!await env.MEDIA.head(key))await env.MEDIA.put(key,new Uint8Array(b,at,size));at+=size} // never over a file that is there: a late run once put an old page file back
   if(at!==b.byteLength)throw Error(name+' is cut short')
   await env.MEDIA.put(mark,String(list.length));n++}
  return left}
