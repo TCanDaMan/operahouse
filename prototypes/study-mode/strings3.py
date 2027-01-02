@@ -10,6 +10,8 @@ def swap(old,d,p,div,read):
     """the new recording in place of the older one (old: as the older chain leaves it), as loud as that was from moment to moment: a gain that moves slowly, over about 2.5 seconds, the way opening number 5 was made"""
     g=T['gain'][p]; y=read(f'{d}/{p}{div}-studio.flac')*np.float32(10**(g[0]/20))+read(f'{d}/{p}{div}-section.flac')*np.float32(10**(g[1]/20))
     a,b=10*np.log10(_env(old)+1e-10),10*np.log10(_env(y)+1e-10); c=a-b; on=a>max(-75,a.max()-45); m=np.median(c[on]) if on.any() else 0; c=np.clip(c,m-14,m+10)
+    short=a-b-c; w=np.flatnonzero((a>max(-60,a.max()-30))&(abs(short)>7))      # places the new recording can't follow: a note missing in one of the two?
+    if len(w): print(p+div,'not as loud as before at',[f'{x*.1:.0f}s {short[x]:+.0f}' for k,x in enumerate(w) if not k or x-w[k-1]>20][:12])
     return y*(10**(np.interp(np.arange(len(y)),np.arange(len(c))*4800+2400,c)/20)).astype(np.float32)[:,None]
 def soft(y):
     """tremolo and plucked notes keep the older recording: without the edge of the bow, which air and a hall take away"""

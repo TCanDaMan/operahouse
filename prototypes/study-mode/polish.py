@@ -61,7 +61,8 @@ def gentle(y,i,A):
     c=np.ones(len(y),np.float32); dark=lowpass(y,A['start_tone'],1).astype(np.float32); d=np.zeros(len(y),np.float32)
     for k,s in enumerate(on):
         a=max(0,int((s-.03)*SR)); z=min(len(y),int((on[k+1]-.03 if k+1<len(on) else s+2)*SR)); z=min(z,a+int(1*SR)); q=t[a:z]; low=A['start'] if not joined[k] else 1-(1-A['start'])*.45
-        g=start_curve(q,[s],low,A['bloom']); g[q<s]=np.interp(q[q<s],[s-.03,s],[1,low]) if (q<s).any() else 1; c[a:z]=g; d[a:z]=np.clip(1-(q-s)/(A['bloom']*2),0,1)*np.clip((q-s+.03)/.03,0,1)
+        was=float(c[a-1]) if a else 1.; wd=float(d[a-1]) if a else 0.      # in a very fast run the last note is still opening: go on from there, or the wave jumps (a click)
+        g=start_curve(q,[s],low,A['bloom']); g[q<s]=np.interp(q[q<s],[s-.03,s],[was,low]) if (q<s).any() else 1; c[a:z]=g; k=np.clip((q-s+.03)/.03,0,1); d[a:z]=np.clip(1-(q-s)/(A['bloom']*2),0,1)*k+wd*(1-k)
     o=(y*(1-d)[:,None]+dark*d[:,None])*c[:,None]; o=lowpass(o,A['tone'],1).astype(np.float32)
     h=2400; m=len(o)//h; e=20*np.log10(np.sqrt((o[:m*h]**2).reshape(m,h,2).mean((1,2)))+1e-6); e=np.convolve(np.pad(e,4,'edge'),np.hanning(11)[1:-1]/np.hanning(11).sum(),'valid'); top=A['squeeze_above']; r=np.where(e>top,-(e-top)*A['squeeze'],0)
     return o*(10**(np.interp(np.arange(len(o)),np.arange(m)*h+h/2,r)/20)).astype(np.float32)[:,None]

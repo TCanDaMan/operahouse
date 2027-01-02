@@ -94,7 +94,8 @@ def mix(ld,bd,td,out=None,jobs=4):
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
     big=[p for p in ps if p in P.SECTION]; rest=[p for p in ps if p not in big]
     # string sections need 6 MB a second of music each (7 GB for 18 minutes), a single player about a third: what runs side by side must fit into 15 GB
-    for some in ([(ps,jobs)],) if END<=400 else ([(big,2),(rest,1)],) if END<=700 else ([(big,1),(rest,2)],) if END<=950 else ([(rest,2)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
+    side=int(min(3,(11.5-.006*END)/(.002*END)))
+    for some in ([(ps,jobs)],) if END<=400 else ([(big,2),(rest,1)],) if END<=700 else ([(big,1),(rest,side)],) if side else ([(rest,3)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
     return D,{k:10*np.log10(sum(v)+1e-10) for k,v in fams.items()}
 def _run(some,D,fams,ld,bd,td,out):
     pools=[(x,Workers(n,mp_context=get_context('fork'))) for x,n in some if x]
