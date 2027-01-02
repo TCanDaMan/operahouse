@@ -26,7 +26,8 @@ return class extends m.StudySound{
   if(o.stale?.())return
   if(o.lines)this.setLines(o.lines);this.loop=false;this.A=a.sec;this.Z=this.endSec+1.5;this.whole=true;this.ctx.resume();this.playing=true;this.replan(p);this.frame()
  }
- still(){for(const r of this.rolling){r.g.gain.cancelScheduledValues(0);r.g.gain.setTargetAtTime(0,this.ctx.currentTime,.02);try{r.s.stop(this.ctx.currentTime+.12)}catch{}}this.rolling=[]}
+ // taken down on a gain of its own, so that a fade under way goes on and nothing jumps
+ still(){const t=this.ctx.currentTime;for(const r of this.rolling){r.o.gain.setTargetAtTime(0,t,.015);try{r.s.stop(t+.15)}catch{}}this.rolling=[]}
  halt(){super.halt();if(this.rolling)this.still()}
  replan(p){if(!this.keep)this.still();super.replan(p)}
  // only the sampled players change; the recording runs on underneath, softer
@@ -39,11 +40,14 @@ return class extends m.StudySound{
   const now=this.ctx.currentTime,p=this.pos()
   for(const r of this.tracks()){const LEN=r.size,e=r.t0+r.len;for(let i=Math.floor(Math.max(0,p-r.t0)/LEN);i*LEN<r.len&&r.t0+i*LEN<p+LEN+4;i++){
    const c=this.cut(r,i);if(!c)break;if(!c.buf||c.at>p+4||p>=e||this.rolling.some(r=>r.c===c))continue
-   const s=this.ctx.createBufferSource(),g=this.ctx.createGain();s.buffer=c.buf;s.connect(g).connect(this.main);const at=Math.max(now+.005,this.when(c.at,0)),off=(at-this.t0)*this.speed+this.u0-c.at;if(off>=c.buf.duration)continue
-   if(i||off>.02){g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+(off<LAP?LAP*2-off:.03))}
-   const next=(i+1)*LEN<r.len,out=this.when(next?r.t0+(i+1)*LEN-LAP:e,0);if(next&&out>at+.1){g.gain.setValueAtTime(1,out);g.gain.linearRampToValueAtTime(0,out+LAP*2)}
-   if(!next&&r.fade){g.gain.setTargetAtTime(0,Math.max(out,at+.05),.5)}
-   s.start(at,Math.max(0,off));const x={c,s,g};this.rolling.push(x);s.onended=()=>{this.rolling=this.rolling.filter(y=>y!==x);g.disconnect()}}}
+   const at=Math.max(now+.005,this.when(c.at,0)),off=(at-this.t0)*this.speed+this.u0-c.at,dur=c.buf.duration,next=(i+1)*LEN<r.len,out=this.when(next?r.t0+(i+1)*LEN-LAP:e,0),last=at+dur-off
+   // every start, join and end has a short fade: a wave that begins or stops at once is heard as a pop
+   if(off>=dur-.06||next&&at>out-.05)continue // too little left of this piece, the next one begins here
+   const s=this.ctx.createBufferSource(),g=this.ctx.createGain(),o=this.ctx.createGain();s.buffer=c.buf;s.connect(g).connect(o).connect(this.main)
+   g.gain.value=0;g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+(i&&off<LAP?LAP*2-off:i||off>.02?.03:.012))
+   if(next){g.gain.setValueAtTime(1,out);g.gain.linearRampToValueAtTime(0,out+LAP*2)}
+   else{const from=Math.max(out,at+.05),low=r.fade&&last-.02>from;if(low)g.gain.setTargetAtTime(0,from,.5);g.gain.setValueAtTime(low?Math.exp((from-last+.02)/.5):1,last-.02);g.gain.linearRampToValueAtTime(0,last)}
+   s.start(at,Math.max(0,off));const x={c,s,g,o};this.rolling.push(x);s.onended=()=>{this.rolling=this.rolling.filter(y=>y!==x);g.disconnect();o.disconnect()}}}
  }
  sing(n,...a){if(this.taped()&&!this.level(n.line))return;return super.sing(n,...a)}
 }}

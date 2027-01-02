@@ -3,7 +3,7 @@ OUT/parsifal/SCENE/VERSION/mix-320/N.mp3 and bar-times.json, as they stand in R2
 import concurrent.futures as cf, math, pathlib, shutil, subprocess, sys
 M = 'study-mode/'; S = M + 'scenes/'
 # name on the artifact page: (scene, version, lossless file, seconds in a piece, where the sound ends if the file goes on)
-R = {'orch7v': ('prelude', 'v7', M + 'Parsifal Prelude Orchestra v7 (lossless).flac', 20, 688.25), 'piano3v': ('prelude-piano', 'v3', M + 'Parsifal Prelude Piano v3 (lossless).flac', 20, 0),
+R = {'orch7v': ('prelude', 'v11', M + 'Parsifal Prelude Orchestra v11 (lossless).flac', 20, 688.25), 'piano3v': ('prelude-piano', 'v3', M + 'Parsifal Prelude Piano v3 (lossless).flac', 20, 0),
  'open2': ('act1-p007', 'v2', S + 'act1-p007/mix.flac', 80, 0), 'morningv': ('act1-p008', 'v1', S + 'act1-p008/mix.flac', 80, 0), 'storyv': ('act1-p022', 'v1', S + 'act1-p022/mix.flac', 80, 0),
  'swan': ('act1-p040', 'v1', S + 'act1-p040/mix.flac', 80, 0), 'walk4v': ('act1-p056', 'v4', M + 'Walk to the Grail castle v4 (lossless).flac', 80, 0), 'amfortas': ('act1-p068', 'v1', S + 'act1-p068/mix.flac', 80, 0),
  'grail': ('grail-nehmet-hin', 'v1', S + 'grail-nehmet-hin/mix.flac', 80, 0), 'close': ('act1-p089', 'v1', S + 'act1-p089/mix.flac', 80, 0),
