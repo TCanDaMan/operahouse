@@ -14,11 +14,11 @@ starts = json.loads((Path(__file__).parent / "clock.json").read_text())["starts"
 parts = [(scenes / name, round(second * RATE)) for name, second in starts.items()]
 stretches = [(Path(p), round(starts[n or next(iter(starts))] * RATE)) for p, _, n in (a.partition("=") for a in args[2:])]
 # dB for the singers in each recording, by measurement (--measure): they then stand 1 to 4 dB above the orchestra in most places
-SING = {"act1-p007": -3, "act1-p008": -3, "act1-p022": 3}
+SING = {"act1-p007": -3, "act1-p008": -3, "act1-p022": 3, "act1-p040": 1, "act1-p056": -3, "act1-p068": 5, "grail-nehmet-hin": 2, "act1-p089": -3}
 TOP = 10 ** (-.4 / 20); N = RATE // 100
 AAC = ["-c:a", "aac", "-b:a", "256k", "-aac_pns", "0", "-aac_tns", "0", "-aac_is", "0", "-movflags", "+faststart"]  # Apple's decoder drops packets of files that use them
 
-def read(f): return np.frombuffer(bytearray(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "2", "-ar", str(RATE), "-f", "f32le", "-"], capture_output=True, check=True).stdout), np.float32).reshape(-1, 2)
+def read(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "2", "-ar", str(RATE), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
 def write(blocks, f, *how):
     f.parent.mkdir(parents=True, exist_ok=True)
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "2", "-i", "-", *how, str(f)], stdin=subprocess.PIPE)
@@ -29,9 +29,11 @@ def joined(files):
     at, tail = 0, np.zeros((0, 2), np.float32)
     for i, (f, a) in enumerate([*files, (None, long)]):
         while at < a:  # what rings on, then silence
-            n = min(a - at, max(len(tail), 1) if len(tail) else RATE * 60); b = np.zeros((n, 2), np.float32); k = min(n, len(tail)); b[:k] = tail[:k]; tail = tail[k:]; at += n; yield b
+            n = min(a - at, RATE * 30); b = np.zeros((n, 2), np.float32); k = min(n, len(tail)); b[:k] = tail[:k]; tail = tail[k:]; at += n; yield b
         if f is None: return
-        x = read(f)[:long - a]; m = max(len(x), len(tail)); b = np.zeros((m, 2), np.float32); b[:len(x)] = x; b[:len(tail)] += tail; tail = b
+        x = read(f)[:long - a]
+        if len(tail): m = max(len(x), len(tail)); b = np.zeros((m, 2), np.float32); b[:len(x)] = x; b[:len(tail)] += tail; x = b
+        tail = x
 def spans(size=RATE * 30): return [(a, min(long, a + size)) for a in range(0, long, size)]
 def track(name):
     (out / "work").mkdir(parents=True, exist_ok=True); return np.memmap(out / "work" / name, np.float32, "w+", shape=(long, 2))
@@ -69,7 +71,7 @@ def gained(i):
 voice = track("voice")
 def sing(i):
     write(gained(i), out / "scene/lines" / (i + ".m4a"), *AAC)
-with ThreadPoolExecutor(4) as pool: list(pool.map(sing, sung))
+with ThreadPoolExecutor(2) as pool: list(pool.map(sing, sung))
 for i in sung:
     at = 0
     for b in gained(i):
@@ -99,5 +101,5 @@ def piano():
     for b in joined([(d / "piano.flac", a) for d, a in stretches]):
         yield b * (10 ** ((-16 + 9.5 * np.clip(np.arange(at, at + len(b)) / RATE / 26, 0, 1)) / 20))[:, None].astype(np.float32); at += len(b)
 write(piano(), out / "lossless/scene/piano.flac", "-c:a", "flac", "-sample_fmt", "s16")
-with ThreadPoolExecutor(3) as pool: list(pool.map(lambda i: write(joined([(d / (i + ".m4a"), a) for d, a in parts if (d / (i + ".m4a")).exists()]), out / "scene/lines" / (i + ".m4a"), *AAC), ids))
+with ThreadPoolExecutor(2) as pool: list(pool.map(lambda i: write(joined([(d / (i + ".m4a"), a) for d, a in parts if (d / (i + ".m4a")).exists()]), out / "scene/lines" / (i + ".m4a"), *AAC), ids))
 print(len(ids), "players,", len(sung), "singers,", round(long / RATE, 2), "s")

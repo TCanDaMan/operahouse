@@ -368,7 +368,7 @@ private struct ActPage: View {
         Page(title: act.name) {
             Text(act.name).font(serif(40, .largeTitle)).accessibilityAddTraits(.isHeader)
             if act.id == "act1", !guide.player.store.act.inside {
-                Titled(title: "Recordings") { VStack(spacing: 0) { PackRow(store: guide.player.store, pack: guide.player.store.act); PackRow(store: guide.player.store, pack: guide.player.store.lossless) } }.frame(maxWidth: 680)
+                Titled(title: "Recordings") { VStack(spacing: 0) { ForEach(guide.player.store.offered) { PackRow(store: guide.player.store, pack: $0) } } }.frame(maxWidth: 680)
             }
             ForEach(act.scenes.indices, id: \.self) { i in
                 let s = act.scenes[i], reach = guide.reach(act.id, s.from), on = reach == .here

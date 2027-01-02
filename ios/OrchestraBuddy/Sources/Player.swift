@@ -54,14 +54,14 @@ import SwiftUI
         sound.interrupted = { [weak self] in self?.halt() }
         sound.ended = { [weak self] in self?.finish() }
         remote()
-        store.changed = { [weak self] in self?.stocked() }
+        store.changed = { [weak self] gone in self?.stocked(gone) }
         store.look()
     }
 
     // MARK: playing
 
     /// Recordings have come or gone. What plays from a file that is still there plays on, and the new ones are used from the next start.
-    private func stocked() { if playing, sound.goesOn || store.act.state != .here { stop() }; stale = true; if !playing { restock() } }
+    private func stocked(_ gone: Bool) { if gone { stop() }; stale = true; if !playing { restock() } }
     @ObservationIgnored private var stale = false
     private func restock() { if stale { stale = false; sound.renew() } }
     /// Without the scenes' recording the music ends with the prelude.

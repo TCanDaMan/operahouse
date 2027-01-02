@@ -21,8 +21,10 @@ import System
         fileprivate var wanted: Bool { get { UserDefaults.standard.bool(forKey: "fetch-" + id) } set { UserDefaults.standard.set(newValue, forKey: "fetch-" + id) } }
     }
     let act = Pack("parsifal-act1", "Act I", sign: "scene/orchestra"), lossless = Pack("parsifal-act1-lossless", "Act I, lossless", sign: "lossless/scene/orchestra")
-    /// The recordings in reach are not the same as before.
-    @ObservationIgnored var changed: (() -> Void)?
+    /// The recordings on the device are not the same as before: more of them, or (true) fewer.
+    @ObservationIgnored var changed: ((Bool) -> Void)?
+    /// Lossless is for those who have the act: the separate lines are only there.
+    var offered: [Pack] { act.state == .here || lossless.state != .away ? [act, lossless] : [act] }
 
     /// What is on the device already, and what was on its way when the app was closed.
     func look() {
@@ -58,7 +60,7 @@ import System
     func cancel(_ p: Pack) { p.turn += 1; p.wanted = false; p.progress?.cancel(); p.work?.cancel(); p.progress = nil; p.state = .away }
     func remove(_ p: Pack) {
         guard p.state == .here, !p.inside else { return }
-        p.turn += 1; p.state = .away; Sound.forget(p.id); changed?()
+        p.turn += 1; p.state = .away; Sound.forget(p.id); changed?(true)
         Task { do { try await AssetPackManager.shared.remove(assetPackWithID: p.id) } catch { print("store:", error) } }
     }
     /// The folder is asked for, not each file: asked for a file, the system can refuse what it has (developer.apple.com/forums/thread/796356).
@@ -67,7 +69,7 @@ import System
         guard turn == p.turn else { return }
         p.progress = nil; p.wanted = false
         guard let folder, FileManager.default.fileExists(atPath: folder.appending(path: p.sign + ".m4a").path) else { p.state = .failed; return }
-        Sound.know(id, folder); p.state = .here; changed?()
+        Sound.know(id, folder); p.state = .here; changed?(false)
     }
 }
 
