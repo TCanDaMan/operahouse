@@ -112,13 +112,15 @@ function hands(g,cv){
  cv.onpointerdown=e=>{
   e.preventDefault();cv.focus({preventScroll:true});try{cv.setPointerCapture(e.pointerId)}catch{}if(!F.size){on=P.s.on||k().loading||!!spin&&was;was=moved=false}release();g.land();const p=xy(e);F.set(e.pointerId,{p,line:null});shut();quiet()
   if(e.pointerType==='pen'&&g.v.a>.7){const h=g.grabAt(...p);if(h){grab={...h,b:h.n.b||0,y:p[1]};mode='bend';P.s.bendNote(h.l,h.n,grab.b,true);learned('pen');return}}
-  if(F.size===1){mode='wait';start=p;t0=performance.now();vel=0;lastX=p[0];lastT=t0;g.view();far=g.v.a<.35&&!P.act;clearTimeout(timer);timer=setTimeout(()=>{if(mode==='wait'){mode='hold';hold(e.pointerId,F.get(e.pointerId).p,e)}},230)}
+  if(F.size===1){mode='wait';start=p;t0=performance.now();vel=0;lastX=p[0];lastT=t0;g.view();far=g.v.a<.35&&!P.act;clearTimeout(timer);timer=setTimeout(()=>{if(mode==='wait'){mode='hold';hold(e.pointerId,F.get(e.pointerId).p,e)}},on?600:230)}
   else if(mode==='hold')hold(e.pointerId,p,e)
   else{clearTimeout(timer);if(mode==='drag')endDrag(false);mode='pinch';way=null}
  }
  cv.onpointermove=e=>{
   const f=F.get(e.pointerId);if(!f)return;const p=xy(e),o=f.p;f.p=p
   if(mode==='bend'){const b=Math.max(-7,Math.min(7,grab.b+Math.round((grab.y-p[1])/Math.max(g.cam.sp/2,7))));if(b!==(grab.n.b||0))P.s.bendNote(grab.l,grab.n,b);return}
+  // while the music plays, bringing a line forward makes the rest softer: so it takes a longer rest, and a finger that then moves is moving the page. In silence it slides from note to note
+  if(mode==='hold'&&on&&F.size===1&&Math.hypot(p[0]-start[0],p[1]-start[1])>=12){drop();mode='wait';moved=true}
   if(mode==='hold')return hold(e.pointerId,p,e)
   // two fingers: apart or together changes the size around the point between them, up or down moves the score
   if(mode==='pinch'&&F.size>1){const q=[...F].find(([i])=>i!==e.pointerId)[1].p,f=Math.hypot(p[0]-q[0],p[1]-q[1])/Math.max(24,Math.hypot(o[0]-q[0],o[1]-q[1]));way??={};
