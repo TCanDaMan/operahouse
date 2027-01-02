@@ -50,7 +50,7 @@ def lines(ld,bd,td,only=None):
         if not how and k in L.T['ease']['players']: y=L.untouched(L.ease(y,Z.NOTES[i]),y,skip)       # nobody starts harder than they go on
         if POLISH: y=Z.polish(y,i,p,how)
         if p in P.SECTION and how: y=N3.soft(y)
-        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:seg(f,0,END).astype(np.float32))
+        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:seg(f,0,END).astype(np.float32),Z.NOTES[i])
         yield p,div,how,y*dB(GAIN[k])
 def played(p,ld,bd,td):
     """all lines of one player, seated.  LINECACHE=folder keeps them, so that trying another balance needs seconds and not minutes"""

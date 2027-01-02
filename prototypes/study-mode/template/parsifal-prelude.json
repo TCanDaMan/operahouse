@@ -769,6 +769,22 @@
    "to": 2.8,
    "dB": -3,
    "kind": "the notes after it"
+  },
+  {
+   "player": "fl2",
+   "bar": 13,
+   "from": 0.93,
+   "to": 1.38,
+   "dB": -4,
+   "why": "Astra, by ear in mix v11: a high flute note sticks out of the chord"
+  },
+  {
+   "player": "timp",
+   "bar": 14,
+   "from": -0.1,
+   "to": 0.14,
+   "dB": -9,
+   "why": "Astra, by ear in mix v11: a short hollow pop as the bass comes in; the first stroke of the soft roll now rises out of nothing"
   }
  ]
 }

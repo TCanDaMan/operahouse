@@ -40,7 +40,7 @@ def lines(ld,sd,_,want=None):
         if M.fam(p)=='tb': y=L.untouched(L.hold(y,Z.NOTES[i],lambda t,p=p:L.printed(p,t)),y,[(J['barStarts'][a-1],J['barStarts'][z]) for k,a,z in X.PIECE.get('bold',()) if k==M.fam(p)])   # Logic's trombones swell on every long note by themselves (Tyler: "a horn or two sticking out")
         if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
         y=Z.polish(y,i,p,how); y=N3.soft(y) if p in P.SECTION and how else y
-        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:X.seg(f,0,X.END).astype(np.float32))
+        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:X.seg(f,0,X.END).astype(np.float32),Z.NOTES[i])
         yield p,div,how,y*X.dB(f['gain'])
 X.lines=lines
 def thunder(y,folder):
