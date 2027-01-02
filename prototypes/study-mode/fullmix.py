@@ -94,7 +94,7 @@ def mix(ld,bd,td,out=None,jobs=4):
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
     big=[p for p in ps if p in P.SECTION]; rest=[p for p in ps if p not in big]
     # measured at their highest: a string section 5.6 MB a second of music, anybody else 4.3.  Singles play beside the strings as far as memory goes, the rest of them after the strings
-    side=int(min(3,(14-.0056*END)/(.0043*END))); after=int(np.clip(13.5/(.0043*END),1,4)); k=14*side
+    side=int(min(3,(float(os.environ.get('OPERA_MEM',14))-.0056*END)/(.0043*END))); after=int(np.clip((float(os.environ.get('OPERA_MEM',14))-.5)/(.0043*END),1,4)); k=14*side
     for some in ([(ps,jobs)],) if END<=400 else ([(big,1),(rest[:k],side)],[(rest[k:],after)]) if side else ([(rest,after)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
     return D,{k:10*np.log10(sum(v)+1e-10) for k,v in fams.items()}
 def _run(some,D,fams,ld,bd,td,out):
