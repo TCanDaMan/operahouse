@@ -18,9 +18,10 @@ def sing(w):
     out=[]
     for m in re.finditer(rf'^V {w} (\d+) \| (.*)$',open(VO).read(),re.M):
         for tok in (m[2].split() if int(m[1])<=LASTBAR else []):
-            x=re.match(r'([\d./]+)\+([\d./]+):(r|([A-G])(#|b)?(\d))(?:=(.*))?$',tok); assert x,tok
+            if '+g:' in tok: continue                     # a grace note: left to the ear
+            x=re.match(r'([\d./]+)\+([\d./]+):(r|([A-G])(##|bb|#|b|x)?(\d))(?:=(.*))?$',tok); assert x,tok
             if x[3]=='r': continue
-            a=bar0(int(m[1]))+F(x[1]); z=a+F(x[2]); p=12*(int(x[6])+1)+STEP[x[4]]+{'#':1,'b':-1}.get(x[5],0)
+            a=bar0(int(m[1]))+F(x[1]); z=a+F(x[2]); p=12*(int(x[6])+1)+STEP[x[4]]+{'#':1,'b':-1,'##':2,'x':2,'bb':-2}.get(x[5],0)
             if x[7]=='~' and out and out[-1][1]==a and out[-1][2]==p: out[-1][1]=z
             else: out.append([a,z,p])
     return out

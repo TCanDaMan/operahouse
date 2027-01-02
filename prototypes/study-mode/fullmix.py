@@ -57,6 +57,14 @@ def moves(y,p):
     for x in m:
         a,z=at(x['bar'])+x['from'],at(x['bar'])+x['to']; out=.25 if x['dB']<0 else .4; w=np.clip(np.minimum((t-a+.06)/.06,(z+out-t)/out),0,1); g+=x['dB']*(.5-.5*np.cos(np.pi*w))
     return y*dB(np.interp(np.arange(len(y))/SR,t,g)).astype(np.float32)[:,None] if m else y
+def again(y,p,total=False):
+    """a passage whose finished sound Tyler picked from several ("again" in the piece's file: players, file, from and to in seconds, dB): it takes the place of what the players did there.  In the sum the first of them plays for all"""
+    for a in PIECE.get('again',()):
+        if p not in a['players']: continue
+        i,n=int(a['from']*SR),int((a['to']-a['from'])*SR); new=seg(P.HERE+'/template/'+a['file'],0,a['to']-a['from']).astype(np.float32)[:n]*np.float32(dB(a['dB'])); w=np.ones(n,np.float32); k=int(.2*SR); w[-k:]=np.linspace(1,0,k)
+        if total and p!=a['players'][0]: new=new*0
+        y=y.copy(); y[i:i+n]=y[i:i+n]*(1-w)[:,None]+np.pad(new,((0,n-len(new)),(0,0)))*w[:,None]
+    return y
 def part(a):
     """one player or section: played, polished, seated and heard in the hall -> its own file, and a raw copy for the sum"""
     p,ld,bd,td,out=a; n=int(END*SR); y=played(p,ld,bd,td); k=fam(p); y=H.shape(F.fades(y,p),p,PIECE.get('keep',()))      # held notes die away together, lines breathe
@@ -68,8 +76,9 @@ def part(a):
     y=moves(Q.alone(Q.quiet(Q.even(y,p,True),p),p),p); y,far=Q.offstage(y,p,PIECE,at); y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
     y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
+    y=again(y,p)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
-    Q.BOLD[:]=[(f,at(a),at(z+1)) for f,a,z in PIECE.get('bold',())]; y=Q.share(y,p)                                                          # one plays for all who share a note: only in the sum, not in the player's own file
+    Q.BOLD[:]=[(f,at(a),at(z+1)) for f,a,z in PIECE.get('bold',())]; y=Q.share(y,p); y=again(y,p,True)                                                          # one plays for all who share a note: only in the sum, not in the player's own file
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
 def mix(ld,bd,td,out=None,jobs=4):
     """sections of strings are several lines each: past 7 minutes of music they go in pairs and past 15 one at a time, or memory runs out"""

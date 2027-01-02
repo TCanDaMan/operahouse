@@ -36,6 +36,7 @@ def lines(ld,sd,_,want=None):
         if long: y=sung(y)                                     # strings: no holes between the bows
         if f['sound']=='blend' and not how: y=(y+alone(sung(file(sd,STR[p+div]))*X.dB(f.get('match',0)),p,f))*X.dB(-3)
         if not how and M.fam(p) in L.T['ease']['players']: y=L.ease(y,Z.NOTES[i])       # nobody starts harder than they go on
+        if M.fam(p)=='tb': y=L.untouched(L.hold(y,Z.NOTES[i],lambda t,p=p:L.printed(p,t)),y,[(J['barStarts'][a-1],J['barStarts'][z]) for k,a,z in X.PIECE.get('bold',()) if k==M.fam(p)])   # Logic's trombones swell on every long note by themselves (Tyler: "a horn or two sticking out")
         if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
         yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
 X.lines=lines
