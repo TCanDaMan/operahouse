@@ -76,12 +76,17 @@ def mix(ld,bd,td,out=None,jobs=4):
     if out: os.makedirs(out,exist_ok=True)
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
     big=[p for p in ps if p in P.SECTION]; rest=[p for p in ps if p not in big]
-    for some,n in (((rest,2),(big,1)) if END>900 else ((rest,3),(big,2)) if END>400 else ((ps,jobs),)):
-        if not some: continue
-        with Workers(n,mp_context=get_context('fork')) as pool:
-            for job in as_completed([pool.submit(part,(p,ld,bd,td,out)) for p in some]):
-                p,e,fn=job.result(); D=D+np.load(fn); os.remove(fn); fams.setdefault(fam(p),[]).append(10**(e/10)); print(p,'done',flush=True)
+    # string sections need 6 MB a second of music each (7 GB for 18 minutes), a single player about a third: what runs side by side must fit into 15 GB
+    for some in ([(ps,jobs)],) if END<=400 else ([(big,2),(rest,1)],) if END<=700 else ([(big,1),(rest,2)],) if END<=950 else ([(rest,2)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
     return D,{k:10*np.log10(sum(v)+1e-10) for k,v in fams.items()}
+def _run(some,D,fams,ld,bd,td,out):
+    pools=[(x,Workers(n,mp_context=get_context('fork'))) for x,n in some if x]
+    try:
+        for job in as_completed([w.submit(part,(p,ld,bd,td,out)) for x,w in pools for p in x]):
+            p,e,fn=job.result(); D=D+np.load(fn); os.remove(fn); fams.setdefault(fam(p),[]).append(10**(e/10)); print(p,'done',flush=True)
+    finally:
+        for _,w in pools: w.shutdown(cancel_futures=True)
+    return D
 def limit(y,top):
     """turns the few loudest instants down smoothly (10 ms ahead, 200 ms back)"""
     h=240; n=len(y)//h+1; e=np.zeros(n); q=abs(y).max(1); q=np.pad(q,(0,n*h-len(q))).reshape(n,h).max(1); g=np.minimum(1,top/np.maximum(q,1e-9))
