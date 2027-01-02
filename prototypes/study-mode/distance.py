@@ -31,7 +31,7 @@ def back(y,p):
     s=D['soft']; return ((y*(1-s)+Z.lowpass(y,D['tone'],1).astype(np.float32)*s)*10**(D['direct']/20)).astype(np.float32)
 def heard(x):
     """as the ear weighs it: less low end, more of the 2 to 5 kHz where high violins and a blaring trombone cut through"""
-    N=Z.fast(len(x)); f=np.fft.rfftfreq(N,1/M.SR); return np.fft.irfft(np.fft.rfft(x,N)*(f**2/(f**2+150**2))*(1+.9*(f/2000)**2/(1+(f/2000)**2)),N)[:len(x)]
+    N=Z.fast(len(x)); f=np.fft.rfftfreq(N,1/M.SR); return np.fft.irfft(np.fft.rfft(x.astype(np.float32),N)*((f**2/(f**2+150**2))*(1+.9*(f/2000)**2/(1+(f/2000)**2))).astype(np.float32),N)[:len(x)]
 def even(y,p,say=False):
     """no note jumps out of its line: a note much louder than its neighbours, beyond what the marking asks for, is turned down (never up).  Accents stay.  And a fast string figure trails off where it ends.
     Tyler, 2027-01-02: "a stick out instrument suddenly loud on the first note, but then regular for the rest of the phrase"; the violas' arpeggio "sort of arpeggiating and trailing off"."""

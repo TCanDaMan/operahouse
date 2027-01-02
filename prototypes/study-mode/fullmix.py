@@ -12,7 +12,7 @@ PIECE=json.load(open(P.HERE+'/template/parsifal-prelude.json'))
 END=at(LAST+1)+5; POLISH=True
 def convolve(x,ir):
     """overlap-add, one channel"""
-    n=len(ir); N=2**18; h=N-n+1; H=np.fft.rfft(ir,N); y=np.zeros(len(x)+N,np.float32)
+    n=len(ir); N=2**18; h=N-n+1; H=np.fft.rfft(ir.astype(np.float32),N); x=x.astype(np.float32); y=np.zeros(len(x)+N,np.float32)
     for i in range(0,len(x),h): y[i:i+N]+=np.fft.irfft(np.fft.rfft(x[i:i+h],N)*H,N)[:len(y)-i].astype(np.float32)
     return y[:len(x)]
 ROOM=logic_hall()
@@ -93,9 +93,9 @@ def mix(ld,bd,td,out=None,jobs=4):
     if out: os.makedirs(out,exist_ok=True)
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}
     big=[p for p in ps if p in P.SECTION]; rest=[p for p in ps if p not in big]
-    # string sections need 6 MB a second of music each (7 GB for 18 minutes), a single player about a third: what runs side by side must fit into 15 GB
-    side=int(min(3,(11.5-.006*END)/(.002*END)))
-    for some in ([(ps,jobs)],) if END<=400 else ([(big,2),(rest,1)],) if END<=700 else ([(big,1),(rest,side)],) if side else ([(rest,3)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
+    # measured at their highest: a string section 5.6 MB a second of music, anybody else 4.3.  Singles play beside the strings as far as memory goes, the rest of them after the strings
+    side=int(min(3,(14-.0056*END)/(.0043*END))); after=int(np.clip(13.5/(.0043*END),1,4)); k=14*side
+    for some in ([(ps,jobs)],) if END<=400 else ([(big,1),(rest[:k],side)],[(rest[k:],after)]) if side else ([(rest,after)],[(big,1)]): D=_run(some,D,fams,ld,bd,td,out)
     return D,{k:10*np.log10(sum(v)+1e-10) for k,v in fams.items()}
 def _run(some,D,fams,ld,bd,td,out):
     pools=[(x,Workers(n,mp_context=get_context('fork'))) for x,n in some if x]

@@ -32,7 +32,7 @@ def runs(i,quick=.3,least=10):
     return out
 def fast(n): return min(m*2**int(np.ceil(np.log2(n/m))) for m in(1,3,5,9,15))
 def lowpass(y,fc,order=2):
-    N=fast(len(y)+4096); f=np.fft.rfftfreq(N,1/SR); H=1/np.sqrt(1+(f/fc)**(2*order)); return np.stack([np.fft.irfft(np.fft.rfft(y[:,c],N)*H,N)[:len(y)] for c in(0,1)],1)
+    N=fast(len(y)+4096); f=np.fft.rfftfreq(N,1/SR); H=(1/np.sqrt(1+(f/fc)**(2*order))).astype(np.float32 if y.dtype==np.float32 else float); return np.stack([np.fft.irfft(np.fft.rfft(y[:,c],N)*H,N)[:len(y)] for c in(0,1)],1)
 def smear(sec,seed):
     """a short cloud, no first hit: several desks that never change note at quite the same instant"""
     g=np.random.default_rng(seed); L=int(sec*3*SR); t=np.arange(L)/SR; e=(1-np.exp(-t/.02))*np.exp(-t/(sec/2.2)); ir=g.normal(size=(L,2))*e[:,None]; F=np.fft.rfftfreq(L,1/SR); ir=np.fft.irfft(np.fft.rfft(ir,axis=0)/(1+(F/3500)**2)[:,None],L,axis=0); return ir/np.sqrt((ir**2).sum(0))
