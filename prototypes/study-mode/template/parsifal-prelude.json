@@ -753,6 +753,22 @@
    "to": 0.94,
    "dB": -3,
    "kind": "spike"
+  },
+  {
+   "player": "tp1",
+   "bar": 11,
+   "from": -0.02,
+   "to": 1.42,
+   "dB": -7,
+   "kind": "Tyler: a blaring trumpet, out of place"
+  },
+  {
+   "player": "tp1",
+   "bar": 11,
+   "from": 1.42,
+   "to": 2.8,
+   "dB": -3,
+   "kind": "the notes after it"
   }
  ]
 }

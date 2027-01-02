@@ -5,7 +5,7 @@ import sys, os, re, json, glob, subprocess
 only=sys.argv.pop(sys.argv.index('--only')+1).split(',') if '--only' in sys.argv else None
 if only: sys.argv.remove('--only')
 import scene as S
-import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G, join as L, level as V
+import numpy as np, build as B, perform as P, polish as Z, fullmix as X, mix as M, carry as K, bells as G, join as L, level as V, strings3 as N3, layer as Y
 O=f'{S.HERE}/midi/scenes/{S.NAME}'; J=json.load(open(O+'.json')); FULL=P.order(); STR={r['part']+('b' if '(divided)' in r['name'] else ''):r['track'] for r in J['strings']}
 if [r['part'] for r in J['orchestra']]!=[x[0] for x in FULL]: sys.exit('the notes have changed since the MIDI was made: record the MIDI that belongs to them, or run scene.py again')
 Z.NOTES[:]=Z._load(O+'-orchestra.mid'); own=f'{S.HERE}/template/{S.NAME}.json'; X.PIECE=json.load(open(own)) if os.path.exists(own) else {'ride':{}}
@@ -32,13 +32,16 @@ def clang(y):
 def lines(ld,sd,_,want=None):
     for i,(p,_n,_g,div,how) in enumerate(FULL):
         if want and p!=want: continue
-        f=X.T[M.fam(p)]; y=V.level(file(ld,i+1),Z.NOTES[i],J['orchestra'][i]['patch'],X.SR); long=p in P.SECTION and not how; sung=lambda y:L.sing(y,Z.NOTES[i],p)
+        new=os.path.join(os.path.dirname(os.path.abspath(ld)),'strings3')
+        f=X.T[M.fam(p)]; y=V.level(file(ld,i+1),Z.NOTES[i],J['orchestra'][i]['patch'],X.SR); y=Y.one_tone(y,Z.NOTES[i],J['orchestra'][i]['patch'],X.SR,[(J['barStarts'][a-1],J['barStarts'][z]) for k,a,z in X.PIECE.get('bold',()) if k==M.fam(p)]); long=p in P.SECTION and not how; sung=lambda y:L.sing(y,Z.NOTES[i],p)
         if long: y=sung(y)                                     # strings: no holes between the bows
         if f['sound']=='blend' and not how: y=(y+alone(sung(file(sd,STR[p+div]))*X.dB(f.get('match',0)),p,f))*X.dB(-3)
         if not how and M.fam(p) in L.T['ease']['players']: y=L.ease(y,Z.NOTES[i])       # nobody starts harder than they go on
         if M.fam(p)=='tb': y=L.untouched(L.hold(y,Z.NOTES[i],lambda t,p=p:L.printed(p,t)),y,[(J['barStarts'][a-1],J['barStarts'][z]) for k,a,z in X.PIECE.get('bold',()) if k==M.fam(p)])   # Logic's trombones swell on every long note by themselves (Tyler: "a horn or two sticking out")
         if M.fam(p)=='bell': y=G.deepen(y,Z.NOTES[i],f.get('version',1)); y=clang(y)
-        yield p,div,how,Z.polish(y,i,p,how)*X.dB(f['gain'])
+        y=Z.polish(y,i,p,how); y=N3.soft(y) if p in P.SECTION and how else y
+        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:X.seg(f,0,X.END).astype(np.float32))
+        yield p,div,how,y*X.dB(f['gain'])
 X.lines=lines
 def thunder(y,folder):
     """the thunder machine (Act II's end): thunder_astra.py makes its sound, soft at first and then harder; "thunder" in the piece's file = dB against the orchestra where it is loudest"""

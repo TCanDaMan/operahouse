@@ -2,7 +2,7 @@
 Tyler, 2027-01-02: "all strings are too loud - they can sound more distant, more in a hall, they're somewhat abrasive. piano is like an almost forte. it can be wayyyyy softer" and, of the
 prelude's opening, "really loud, and takes away from the other genuinely grand moments".  Measured: Logic's strings played p at -25 dB, where the brass play f; between p and ff lay 11 dB."""
 import numpy as np, perform as P, mix as M, carry as K, polish as Z, fades as F, phrase as H
-Q=P.TEMPLATE['quiet']; D=P.TEMPLATE['distance']; HZ=K.HZ
+Q=P.TEMPLATE['quiet']; D=P.TEMPLATE['distance']; HZ=K.HZ; NEW=P.TEMPLATE.get('strings3') if P.TEMPLATE.get('strings_room')=='logic' else None
 def gain(p,n):
     """dB for each moment, by the marking the player is at"""
     tab=Q['players'].get(M.fam(p)) or Q['strings' if p in P.SECTION else 'others']; x,y=np.array(tab,float).T; top=np.full(K.N+1,-1.); steps={(round(f[0],2),round(f[1],2)) for f in F.falls(p)}
@@ -27,6 +27,7 @@ def quiet(y,p): return y*(10**((gain(p,len(y))+plucked(p,len(y)))/20)).astype(np
 def back(y,p):
     """what comes straight from a string section: a little less, and without the edge of the bow, which air and a hall take away"""
     if p not in P.SECTION: return y
+    if NEW: return (y*10**(NEW['direct']/20)).astype(np.float32)          # strings3.py: the tone is made in Logic
     s=D['soft']; return ((y*(1-s)+Z.lowpass(y,D['tone'],1).astype(np.float32)*s)*10**(D['direct']/20)).astype(np.float32)
 def heard(x):
     """as the ear weighs it: less low end, more of the 2 to 5 kHz where high violins and a blaring trombone cut through"""
@@ -67,7 +68,7 @@ def even(y,p,say=False):
                 i=max(j,i+1)
     if not g.any(): return y
     w=np.hanning(9)[1:-1]; g=np.convolve(np.pad(g,3,'edge'),w/w.sum(),'valid'); return y*(10**(np.interp(np.arange(len(y)),np.arange(n)*h+h/2,g)/20)).astype(np.float32)[:,None]
-def hall(p): return D['hall'] if p in P.SECTION else 0
+def hall(p): return (NEW['hall'] if NEW else D['hall']) if p in P.SECTION else 0
 U={}
 BOLD=[]     # 'bold' in a piece's template: [family, first bar, last bar]: a unison Tyler loves, as strong as the recordings added up, but without the waver
 def _unison(f):

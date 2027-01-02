@@ -1,10 +1,10 @@
 """The whole prelude from the separately exported lines.  python3 fullmix.py <lines dir> <brass trial dir> <strings and winds dir> out.mp3 [folder for one file per line]
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
-import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L, distance as Q
+import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L, distance as Q, strings3 as N3
 from multiprocessing import get_context
 from concurrent.futures import ProcessPoolExecutor as Workers, as_completed      # a worker that dies stops the run instead of hanging it
-from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
+from mix import logic_hall, SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
 T=P.TEMPLATE['families']; GAIN={k:v['gain'] for k,v in T.items()}
 SECTIONS={'tp1':5,'tp2':6,'tp3':7,'tb1':8,'tb2':9,'tb3':10,'hn1':1,'hn2':2,'hn3':3,'hn4':4}     # file numbers of the orchestral players
 NEW={('fl1',''):1,('fl2',''):2,('fl3',''):3,('cl1',''):4,('cl2',''):5,('cl3',''):6,('vn1',''):7,('vn1','b'):8,('vn2',''):9,('vn2','b'):10,('va',''):11,('va','b'):12,('vc',''):13,('vc','b'):14,('cb',''):15,('timp',''):16}
@@ -15,6 +15,11 @@ def convolve(x,ir):
     n=len(ir); N=2**18; h=N-n+1; H=np.fft.rfft(ir,N); y=np.zeros(len(x)+N,np.float32)
     for i in range(0,len(x),h): y[i:i+N]+=np.fft.irfft(np.fft.rfft(x[i:i+h],N)*H,N)[:len(y)-i].astype(np.float32)
     return y[:len(x)]
+ROOM=logic_hall()
+def in_hall(x,p):
+    """strings in Logic's hall, everyone else in ours: Tyler tried all in one hall and liked it less (2027-01-02)"""
+    if not(p in P.SECTION and P.TEMPLATE.get('strings_room')=='logic'): return np.stack([convolve(x[:,c],IR[:,c]) for c in(0,1)],1)
+    return np.stack([convolve(x[:,0],ROOM[0][:,c])+convolve(x[:,1],ROOM[1][:,c]) for c in(0,1)],1)
 def rms(y): return 20*np.log10(np.sqrt((y**2).mean())+1e-9)
 def spans(p): return [(at(n['bar'],float(n['beat'])),at(n['bar'],float(n['beat']))+0,n) for n in B.snd if n['part']==p]
 def when(q): return float(np.interp(float(q),*np.array([(x+0,y) for x,y in P.Clock('whole',1,LAST).pts]).T))
@@ -35,6 +40,7 @@ def lines(ld,bd,td,only=None):
     skip=[(at(a,b),at(c,d)) for (a,b),(c,d) in PIECE.get('keep',())]
     for i,(p,div,how) in enumerate(LINES):
         if not p or only and p!=only: continue
+        new=os.path.join(os.path.dirname(os.path.abspath(ld)),'strings3')
         k=fam(p); snd=T[k]['sound'] if not how else 'now'; g1=lambda d,j:seg(glob.glob(f'{d}/{j:02d}*')[0],0,END).astype(np.float32); y=0
         sing=lambda y:L.sing(y,Z.NOTES[i],p,skip) if p in P.SECTION and not how else y     # strings: one long line
         if snd!='section': y=sing(g1(ld,i+1))
@@ -43,6 +49,8 @@ def lines(ld,bd,td,only=None):
         if p=='cbn': y=low_bassoon(ld)
         if not how and k in L.T['ease']['players']: y=L.untouched(L.ease(y,Z.NOTES[i]),y,skip)       # nobody starts harder than they go on
         if POLISH: y=Z.polish(y,i,p,how)
+        if p in P.SECTION and how: y=N3.soft(y)
+        if p in P.SECTION and not how and N3.has(new,p,div): y=N3.swap(y,new,p,div,lambda f:seg(f,0,END).astype(np.float32))
         yield p,div,how,y*dB(GAIN[k])
 def played(p,ld,bd,td):
     """all lines of one player, seated.  LINECACHE=folder keeps them, so that trying another balance needs seconds and not minutes"""
@@ -61,7 +69,7 @@ def again(y,p,total=False):
     """a passage whose finished sound Tyler picked from several ("again" in the piece's file: players, file, from and to in seconds, dB): it takes the place of what the players did there.  In the sum the first of them plays for all"""
     for a in PIECE.get('again',()):
         if p not in a['players']: continue
-        i,n=int(a['from']*SR),int((a['to']-a['from'])*SR); new=seg(P.HERE+'/template/'+a['file'],0,a['to']-a['from']).astype(np.float32)[:n]*np.float32(dB(a['dB'])); w=np.ones(n,np.float32); k=int(.2*SR); w[-k:]=np.linspace(1,0,k)
+        i,n=int(a['from']*SR),int((a['to']-a['from'])*SR); new=seg(P.HERE+'/template/'+a['file'],0,a['to']-a['from']).astype(np.float32)[:n]*np.float32(dB(a['dB'])); w=np.ones(n,np.float32); k=int(.2*SR); w[-k:]=np.linspace(1,0,k); w[:960]=np.linspace(0,1,960)
         if total and p!=a['players'][0]: new=new*0
         y=y.copy(); y[i:i+n]=y[i:i+n]*(1-w)[:,None]+np.pad(new,((0,n-len(new)),(0,0)))*w[:,None]
     return y
@@ -75,7 +83,7 @@ def part(a):
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
     y=moves(Q.alone(Q.quiet(Q.even(y,p,True),p),p),p); y,far=Q.offstage(y,p,PIECE,at); y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
     e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
-    y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
+    y=(y*np.float32(dB(T[k].get('direct',0)))+in_hall(far*np.float32(w),p))*np.float32(m)
     y=again(y,p)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     Q.BOLD[:]=[(f,at(a),at(z+1)) for f,a,z in PIECE.get('bold',())]; y=Q.share(y,p); y=again(y,p,True)                                                          # one plays for all who share a note: only in the sum, not in the player's own file

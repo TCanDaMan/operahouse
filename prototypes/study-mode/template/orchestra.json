@@ -710,5 +710,33 @@
   "hall": 4,
   "tone": 3000,
   "soft": 0.65
+ },
+ "strings_room": "logic",
+ "strings3": {
+  "about": "strings3.py. gain: [studio, section] dB, so that both orchestras are as strong against each other as in the older recording; direct, hall: dB, measured from Logic's own sends",
+  "direct": 2.4,
+  "hall": -2.8,
+  "gain": {
+   "vn1": [
+    0,
+    0
+   ],
+   "vn2": [
+    0,
+    0
+   ],
+   "va": [
+    0,
+    0
+   ],
+   "vc": [
+    0,
+    0
+   ],
+   "cb": [
+    0,
+    0
+   ]
+  }
  }
 }

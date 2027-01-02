@@ -1,5 +1,5 @@
 """Mixes the separately exported Logic lines: seats, one shared hall, balance.  Used for the instrument soundboard and to compare players."""
-import subprocess, re, glob, numpy as np, build as B, perform as P
+import os, subprocess, re, glob, numpy as np, build as B, perform as P
 from concurrent.futures import ThreadPoolExecutor
 SR=48000
 LAST=max(B.t0); CK=P.Clock('whole',1,LAST); _q,_s=np.array(CK.pts).T
@@ -19,6 +19,11 @@ def hall(seed=5,sec=3.2):
     for i in range(9): out[int(g.uniform(.0,.05)*SR),i%2]+=g.choice([-1,1])*.16*.85**i
     return np.vstack([np.zeros((int(.028*SR),2)),out])
 IR=hall()
+def logic_hall():
+    """the hall Tyler picked (2027-01-02, strings number 3): what Logic's own two hall sends on its Violins and Violas patches give back for a click on the left and one on the right, without the click.  In: left, right; out: left, right.  Energy 1 for each side"""
+    import subprocess
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',os.path.join(os.path.dirname(os.path.abspath(__file__)),'template/logic-hall.flac'),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2,2).transpose(1,0,2)*2
+    return x
 def wet(y):
     n=len(y)+len(IR); N=2**int(np.ceil(np.log2(n))); return np.fft.irfft(np.fft.rfft(y,N,axis=0)*np.fft.rfft(IR,N,axis=0),N,axis=0)[:len(y)]
 def pan(y,p):

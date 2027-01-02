@@ -64,7 +64,12 @@ def fades(y,p):
         g=10**(g/20)
         if rest>=.3 and not roll: g=g*np.sin(np.clip((z+more-a-t)/T['release'],0,1)*np.pi/2)**1.5                                            # one last taper, the same for all; the hall does the rest
         if tone: q=(v*T['darken'])[:,None]; x=x*(1-q)+Z.lowpass(x,T['soft_tone'],1)*q         # brass lose their edge as they get softer
-        y[i:i+w]=(x*g[:,None]).astype(y.dtype)
+        x=x*g[:,None]
+        if rest<.3 and not roll: k=min(int(.03*SR),w//4); r=np.linspace(0,1,k)[:,None]; x[-k:]=x[-k:]*(1-r)+y[i+w-k:i+w]*r                       # back to the player without a jump: a jump in the wave is a pop (Tyler, 2027-01-02, "like when you connect headphones")
+        y[i:i+w]=x.astype(y.dtype)
         if roll: y[i+w:i+w+int(2.5*SR)]*=np.linspace(g[-1],1,int(2.5*SR),dtype=np.float32)[:len(y)-i-w,None]; continue
-        if rest>=.3: y[i+w:max(i+w,min(int((z+rest-.05)*SR),i+w+4*SR))]=0
+        if rest>=.3:
+            e=min(len(y),max(i+w,min(int((z+rest-.05)*SR),i+w+4*SR))); y[i+w:e]=0; k=min(int(.03*SR),e-i-w,len(y)-e)
+            if e>i+w and k>0: y[e:e+k]*=np.linspace(0,1,k,dtype=np.float32)[:,None]
+            elif e==i+w: k=min(int(.03*SR),len(y)-e); y[e:e+k]*=np.linspace(0,1,k,dtype=np.float32)[:,None]
     return y
