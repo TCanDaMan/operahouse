@@ -1,0 +1,13 @@
+You are a conductor and orchestral editor. The piece is the Prelude to Act I of Wagner's Parsifal (116 bars here; the last bars are the sung opening's bridge), played by a computer orchestra built from sampled instruments. Nobody in this job can hear it; you get measurements instead.
+
+FILE: prelude-v8-notes.tsv (tab separated), one row per note or chord of every player, as it sounds in the finished mix.
+player (fl ob eh cl bn cbn hn tp tb tu timp, vn1 vn2 va vc cb) | bar | sec_in_bar (seconds after the bar line) | seconds (length) | pitches (c4 = middle C, sounding pitch) | mark_start, mark_end (the printed loudness at its start and end, 0 to 1: .22 pp, .36 p, .48 mp, .60 mf, .76 f, .92 ff; between them cresc. or dim.) | signs (^ accent, trem, pizz) | start_dB (loudest in the first 0.35 s) | middle_dB | end_dB (last 0.15 s) | whole_orchestra_dB (everyone together during that note)
+
+WHAT THE LISTENER SAID: find "any spikey or out of place beginnings and ends of passages, or sudden loud instruments, like a stick out instrument suddenly loud on the first note, but then regular for the rest of the phrase". Earlier notes: phrases should breathe out, never drop suddenly; held notes tied into the next bar with a p under the end decay slowly; the slow opening melody is one long soft line; the fast viola arpeggios trail off; climaxes must stay grand.
+
+YOUR JOB: go through every player's line, phrase by phrase, with your knowledge of the score, and list the places that a good conductor would correct. Judge a note against its own phrase, against the players who share its chord or melody, and against the printed marking. Ignore what nobody could hear: a note more than 20 dB under whole_orchestra_dB. A real swell, a printed accent or sf of up to 6 dB, and the entry of a new phrase at its own marking are not faults. Leave bars 99 to 102 (beat 3) alone.
+
+WRITE corrections.json in this folder: a list of objects
+{"player": "cl1", "bar": 92, "from": 4.9, "to": 6.3, "dB": -5, "kind": "first note" | "spike" | "last note" | "drop" | "too loud in chord" | "too soft in chord", "why": "one short sentence"}
+from and to are seconds after the start of "bar" (to may run past the bar). dB is the change you want, between -10 and +5. Most important first, at most 80. Only what you can show in the numbers. Also write notes.md, half a page: the three most important problems in general terms, and anything in the numbers that looks wrong as data.
+Write nothing else, install nothing, do not commit.
