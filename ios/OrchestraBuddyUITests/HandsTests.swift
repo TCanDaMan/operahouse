@@ -41,6 +41,13 @@ final class HandsTests: XCTestCase {
         app.buttons["Stop"].tap(); wait(0.5); XCTAssertFalse(playing)
         app.buttons["Whole piece"].tap(); wait(1.8); XCTAssertFalse(app.buttons["Whole piece"].exists)
     }
+    func testQuickTaps() {
+        at(0.4, 0.4).tap(); wait(1); XCTAssert(playing)
+        for _ in 0..<6 { at(0.4, 0.4).doubleTap() }  // twelve in quick succession: an even number
+        wait(1.5); if !playing { at(0.4, 0.4).tap(); wait(1) }
+        XCTAssert(playing); let b = bar; wait(5); XCTAssertNotEqual(bar, b, "it plays on after many quick taps")
+        at(0.6, 0.4).tap(); wait(0.6); XCTAssertFalse(playing)
+    }
     func testTapRightAfterLaunch() {
         for _ in 0..<3 { app.terminate(); app.launch(); at(0.4, 0.4).tap(); wait(2.5); XCTAssert(playing, "the first tap is heard") }
     }

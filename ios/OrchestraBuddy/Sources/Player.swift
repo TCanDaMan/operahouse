@@ -136,7 +136,24 @@ import SwiftUI
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [self] in
             piano = kept.bool(forKey: "probe-piano"); pos = score.time(seconds: kept.double(forKey: "probe-from")); dive()
             if let ids = kept.string(forKey: "probe-line")?.split(separator: ",").map(String.init) { pin(score.lines.indices.filter { ids.contains(score.lines[$0].id) }) }
-            start()
+            if kept.bool(forKey: "probe-join") { sound.alone(); DispatchQueue.main.asyncAfter(deadline: .now() + 4) { [self] in sound.join() } }  // the scenes arrive four seconds later
+            sound.mark("start"); start()
+            // `-probe-seeks 300,6392` jumps there, one every 1.7 seconds (or `-probe-pace 0.05`), and then stops; `-probe-tastes YES` moves through the music by hand after that
+            let to = kept.string(forKey: "probe-seeks")?.split(separator: ",").compactMap { Double($0) } ?? []
+            // `-probe-sleep YES` stops after three seconds, lets the engine go to sleep and starts again
+            if kept.bool(forKey: "probe-sleep") {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 3) { [self] in stop() }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 36) { [self] in pos = score.time(seconds: 405.3); sound.mark("start"); start() }
+            }
+            guard !to.isEmpty else { return }
+            let pace = kept.object(forKey: "probe-pace") == nil ? 1.7 : kept.double(forKey: "probe-pace")
+            for (i, t) in to.enumerated() { DispatchQueue.main.asyncAfter(deadline: .now() + pace * Double(i + 1)) { [self] in sound.mark("seek"); seek(score.time(seconds: t)) } }
+            DispatchQueue.main.asyncAfter(deadline: .now() + pace * Double(to.count) + 1.7) { [self] in
+                sound.mark("stop"); stop()
+                guard kept.bool(forKey: "probe-tastes") else { return }
+                let ids = (kept.string(forKey: "probe-line") ?? "vn1,va1,vc1").split(separator: ",").map(String.init), at = score.seconds(pos)
+                for i in 0..<30 { DispatchQueue.main.asyncAfter(deadline: .now() + 1 + 0.1 * Double(i)) { [self] in for id in ids { sound.taste(id, at: at + 0.1 * Double(i), for: 0.45, loud: 0.6) } } }
+            }
         }
     }
     #endif
