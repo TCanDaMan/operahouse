@@ -83,7 +83,7 @@ final class HandsTests: XCTestCase {
         score.scroll(byDeltaX: 0, deltaY: -250); wait(1.2); XCTAssertEqual(bar, b); shot("trackpad-down")
         score.scroll(byDeltaX: 0, deltaY: 250); wait(1.2); XCTAssertEqual(bar, b)
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); let c = bar
-        score.scroll(byDeltaX: -200, deltaY: -120); wait(0.3); XCTAssert(playing); XCTAssertLessThanOrEqual(abs(bar - c), 1, "a slanting scroll does not move the music")
+        score.scroll(byDeltaX: -200, deltaY: -120); wait(0.3); XCTAssert(playing); XCTAssert((0...2).contains(bar - c), "a slanting scroll does not move the music: it only plays on")
         let d = bar; score.scroll(byDeltaX: 500, deltaY: 10); wait(1); XCTAssert(playing); XCTAssertGreaterThan(bar, d + 1, "a sideways one does")
     }
     func testPinch() {
@@ -128,19 +128,23 @@ final class HandsTests: XCTestCase {
         for (i, b) in [394, 742, 1072, 1256, 1440, 1575].enumerated() {
             begin(at: b - 1); app.buttons["Play"].tap(); wait(14); XCTAssert(playing, "bar \(b)"); XCTAssertGreaterThanOrEqual(bar, b); shot("scene-\(i + 3)")
         }
+        // the walk needs the most rows of seats
+        begin(at: 1072); app.buttons["details"].firstMatch.tap(); wait(1); let bells = app.buttons["Bells"].firstMatch; for _ in 0..<8 where !bells.isHittable { app.swipeUp(velocity: 600); wait(0.6) }; shot("seats-in-the-walk")
     }
     func testStopsAtTheEnd() {
         begin(at: 1665); app.buttons["Play"].tap(); wait(1); XCTAssert(playing)
         XCTAssert(app.buttons["Play"].waitForExistence(timeout: 40), "it stops by itself")
         app.buttons["Play"].tap(); wait(1); XCTAssert(playing); XCTAssertLessThan(bar, 3, "and starts over")
     }
-    /// Before anything is downloaded the music ends with the prelude, and asking for more shows what there is to download. Needs PROBE, for `-bare`.
+    /// Before anything is downloaded the music ends with the prelude, and asking for more shows what there is to download. Needs PROBE, for `-bare`,
+    /// and a signed build (`CODE_SIGN_IDENTITY=-` is enough): without the app group Apple's downloader ends the app.
     func testNothingDownloaded() {
         app.launchArguments += ["-bare", "YES"]; begin(at: 109); app.buttons["Play"].tap(); wait(2); XCTAssert(playing)
         let get = app.buttons["Download, Act I"]
         begin(at: 300); app.buttons["Play"].tap(); XCTAssert(get.waitForExistence(timeout: 5)); XCTAssertFalse(playing); shot("nothing-downloaded")
         get.tap(); wait(20); shot("download-asked-for")  // a simulator has no TestFlight: it waits or says that it stopped, and nothing else breaks
         app.buttons["Done"].tap(); wait(1); begin(at: 1); app.buttons["Play"].tap(); wait(3); XCTAssert(playing)
+        app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]; begin(at: 300); app.buttons["Play"].tap(); XCTAssert(get.waitForExistence(timeout: 5)); shot("nothing-downloaded-large"); get.tap(); wait(8); shot("download-large")
     }
     func again(_ what: String, after s: Int) { app.terminate(); app.launchArguments += ["-\(what)-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
     /// Headphones pulled out while a finger moves the music: letting go must not start it through the loudspeaker.

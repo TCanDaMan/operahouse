@@ -108,6 +108,11 @@ final class Stage {
         let j = y < 80 ? rows[k].up : rows[k].down
         guard !wide, j >= 0 else { return true }
         let l = score.lines[j], b = max(0, seek(score.bars, x) { $0.x } - 1)
+        // nor does a mark go through the words sung above it
+        if y < 80, l.sings, -y / unit + 0.5 + rows[j].words - 4 > rows[k].y - rows[j].y - 4 {
+            let end = b + 1 < score.bars.count ? score.bars[b + 1].start : score.total, q = seek(l.sung, score.bars[b].start) { l.heads[$0.head].at }
+            if q < l.sung.count, l.heads[l.sung[q].head].at < end { return false }
+        }
         return y < 80 ? -y / unit + (word ? 1.5 : 0.9) + Double((word ? l.marksDown : l.notesDown)[b]) / 2 <= rows[k].y - rows[j].y - 4 + 0.1
             : (y - 160) / unit + 0.4 + Double((word ? l.marksUp : l.notesUp)[b]) / 2 <= rows[j].y - rows[k].y - 4 + 0.1
     }
@@ -546,7 +551,9 @@ final class Stage {
                 p.rect(x, y - 12, 1.5, 14 + (short ? 0 : Double(j) * 18), .ink); p.text(name, .sans, size, from, y, .ink)
             }
             var late: [(name: String, x: Double, from: Double, to: Double)] = []
-            for s in (phone ? score.scenes.map { Score.Place(bar: $0.bar, name: $0.name) } : score.places).reversed() {
+            // the passages by name where there are few, else the scenes: a whole act of names would stand in front of the music
+            let scenes = phone || score.places.filter { (0..<W).contains(barX($0.bar - 1)) }.count > 12
+            for s in (scenes ? score.scenes.map { Score.Place(bar: $0.bar, name: $0.name) } : score.places).reversed() {
                 let x = barX(s.bar - 1), wide = p.width(s.name, .sans, size)
                 if x < W, x + 5 + wide > W - 6, xAt(score.total) <= W { late.append((s.name, x, x - 5 - wide, x - 5)); continue }
                 place(s.name, x, x + 5, x + 5 + wide, placed.filter { $0.x < x + 11 + wide }.map { $0.j + 1 }.max() ?? 0)

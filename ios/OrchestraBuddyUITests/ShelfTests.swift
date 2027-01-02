@@ -26,7 +26,7 @@ final class ShelfTests: XCTestCase {
         app.buttons["Close the music"].tap(); wait(1.2); shot("back-at-the-place")
         if y < 200 { XCTAssertEqual(app.buttons["The forest"].frame.minY, y, accuracy: 1, "at the same height") }
         XCTAssert(app.staticTexts["Act I: the forest"].exists, "the page is as it was left")
-        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'The swan'")).firstMatch.exists, "what cannot play is not a button")
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Gurnemanz finds Kundry'")).firstMatch.exists, "what cannot play is not a button")
     }
     func testTune() {
         find(app.buttons["card-grail"]).tap(); wait(1); shot("tune")

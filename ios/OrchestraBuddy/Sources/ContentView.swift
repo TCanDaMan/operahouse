@@ -85,6 +85,8 @@ private struct Knob: View {
                 .frame(width: 60, height: 60).background(Color.red_, in: .circle)
                 .background(Circle().fill(Color.red_.opacity(0.22)).scaleEffect(1 + player.loud * 0.6))
                 .shadow(color: Color(Ink(0x5a1a0a)).opacity(0.27), radius: 7, y: 3)
+                // a near miss still counts: beside it stand the players' names, and a tap there brings one forward
+                .contentShape(.rect.inset(by: -8))
         }.buttonStyle(.plain).accessibilityLabel(player.playing ? "Stop" : "Play")
     }
 }
