@@ -40,8 +40,8 @@ final class Sound {
     }
     private static func within(_ name: String) -> URL? {
         #if DEBUG || PROBE
-        // for the tests: launched with `-bare YES`, the app has only what it has before anything was downloaded
-        if UserDefaults.standard.bool(forKey: "bare"), name.contains("/") { return nil }
+        // for the tests: launched with `-bare YES`, the app has only what it has before anything was downloaded; with `-bare lossless`, all but lossless
+        if let bare = UserDefaults.standard.string(forKey: "bare"), name.contains("/"), bare != "lossless" || name.hasPrefix("lossless/") { return nil }
         #endif
         for ext in ["m4a", "mp3"] { if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio") { return u } }
         return nil
@@ -93,9 +93,10 @@ final class Sound {
         reader.async { [self] in tasterFiles = [:] }
         use(version)
     }
+    private func scenes(_ v: Version) -> AVAudioFile? { ((lossless ? Sound.url("lossless/scene/\(v.rawValue)") : nil) ?? Sound.url("scene/\(v.rawValue)")).flatMap { try? AVAudioFile(forReading: $0) } }
     func use(_ v: Version) {
         guard let u = (lossless ? Sound.url("lossless/\(v.rawValue)") : nil) ?? Sound.url(v.rawValue), let f = try? AVAudioFile(forReading: u) else { return }
-        version = v; file = f; laterFile = ((lossless ? Sound.url("lossless/scene/\(v.rawValue)") : nil) ?? Sound.url("scene/\(v.rawValue)")).flatMap { try? AVAudioFile(forReading: $0) }
+        version = v; file = f; laterFile = scenes(v)
         if let l = laterFile { engine.disconnectNodeOutput(later); engine.connect(later, to: engine.mainMixerNode, format: l.processingFormat) }
         engine.disconnectNodeOutput(main); engine.connect(main, to: engine.mainMixerNode, format: f.processingFormat)
     }
@@ -158,6 +159,15 @@ final class Sound {
         crossing = Timer(timeInterval: 0.02, repeats: true) { [weak self] _ in self?.beat() }
         RunLoop.main.add(crossing!, forMode: .common)
         return true
+    }
+    /// The scenes' recording came while the prelude plays: it lines up behind it, and nothing stops. Not with players in front (their own lines would end with the prelude), nor once the concert ending has begun.
+    func join() {
+        guard playing, engine.isRunning, laterFile == nil, leads.isEmpty, position(at: now()) < seam.fade[0] - 0.5, let l = scenes(version) else { return }
+        engine.disconnectNodeOutput(later); engine.connect(later, to: engine.mainMixerNode, format: l.processingFormat)
+        later.volume = mainGain
+        let r = l.processingFormat.sampleRate, t = now() + 0.1
+        later.scheduleSegment(l, startingFrame: 0, frameCount: AVAudioFrameCount(l.length), at: AVAudioTime(sampleTime: AVAudioFramePosition(((seam.cut - position(at: t)) * r).rounded()), atRate: r))
+        later.prepare(withFrameCount: 8192); later.play(at: host(t)); laterFile = l
     }
     /// Fifty times a second while the music plays, also when the screen is locked.
     private func beat() {

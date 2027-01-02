@@ -146,6 +146,15 @@ final class HandsTests: XCTestCase {
         app.buttons["Done"].tap(); wait(1); begin(at: 1); app.buttons["Play"].tap(); wait(3); XCTAssert(playing)
         app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]; begin(at: 300); app.buttons["Play"].tap(); XCTAssert(get.waitForExistence(timeout: 5)); shot("nothing-downloaded-large"); get.tap(); wait(8); shot("download-large")
     }
+    /// Lossless is fetched when it is chosen, the music plays on meanwhile, and after Cancel the choice stands at 320 kbps again.
+    func testLosslessNotDownloaded() {
+        app.launchArguments += ["-bare", "lossless"]; begin(at: 300); app.buttons["Play"].tap(); wait(2); XCTAssert(playing); app.buttons["details"].firstMatch.tap(); wait(1.2)
+        func see(_ name: String) -> XCUIElement { let b = app.buttons[name]; for _ in 0..<6 where !(b.exists && b.isHittable) { app.swipeUp(velocity: 900); wait(0.5) }; return b }
+        XCTAssert(see("320 kbps").isSelected); see("Lossless").tap(); let stop = app.buttons["Cancel, Act I, lossless"]; wait(0.5)
+        if stop.exists { XCTAssert(app.buttons["Lossless"].isSelected); shot("lossless-asked-for"); see("Cancel, Act I, lossless").tap(); wait(0.5) }  // a simulator has no TestFlight: it waits or has failed already
+        XCTAssert(see("320 kbps").isSelected); XCTAssertFalse(app.buttons["Lossless"].isSelected); shot("lossless-cancelled")
+        app.buttons["Done"].tap(); wait(1.2); XCTAssert(playing, "it plays on")
+    }
     func again(_ what: String, after s: Int) { app.terminate(); app.launchArguments += ["-\(what)-after", "\(s)"]; app.launch(); XCTAssert(score.waitForExistence(timeout: 20)) }
     /// Headphones pulled out while a finger moves the music: letting go must not start it through the loudspeaker.
     func testUnpluggedWhileDragging() {

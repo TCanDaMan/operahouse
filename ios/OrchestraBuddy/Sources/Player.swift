@@ -38,7 +38,7 @@ import SwiftUI
     var piano = false { didSet { if piano != oldValue { let was = playing; stop(); sound.use(piano ? .piano : .orchestra); if was { start() } } } }
 
     /// Off until it is asked for: the full recording in lossless instead of 320 kbps.
-    var lossless: Bool { didSet { if lossless != oldValue { kept.set(lossless, forKey: "lossless"); let was = playing; stop(); sound.lossless = lossless; sound.use(piano ? .piano : .orchestra); if was { start() } } } }
+    var lossless: Bool { didSet { if lossless != oldValue { kept.set(lossless, forKey: "lossless"); sound.lossless = lossless; if store.lossless.state == .here { let was = playing; stop(); sound.use(piano ? .piano : .orchestra); if was { start() } } } } }
 
     var front: Set<Int> { held.isEmpty ? pins : held }
     @ObservationIgnored var pos = 0.0 { didSet { pos = clamp(pos, 0, score.total - 0.01); stage.pos = pos } }
@@ -64,7 +64,7 @@ import SwiftUI
     // MARK: playing
 
     /// Recordings have come or gone. What plays from a file that is still there plays on, and the new ones are used from the next start.
-    private func stocked(_ gone: Bool) { if gone { stop() }; stale = true; if !playing { restock() } }
+    private func stocked(_ gone: Bool) { if gone { stop() }; stale = true; if playing { sound.join(); if sound.goesOn { sound.lean(ids(front)) } } else { restock() } }
     @ObservationIgnored private var stale = false
     private func restock() { if stale { stale = false; sound.renew() } }
     /// Without the scenes' recording the music ends with the prelude.
@@ -102,7 +102,7 @@ import SwiftUI
     func tick(now: Double, dt: Double) {
         if playing {
             let s = sound.heard
-            // the act came while the prelude played: it takes over where the prelude's recording would turn to its concert ending
+            // the act came while the prelude played, and could not line up behind it (Sound.join): it takes over where the prelude's recording would turn to its concert ending
             if stale, !sound.goesOn, store.act.state == .here, s >= score.seam.fade[0] - 0.3 { stop(); start(); return regroup() }
             if s >= (sound.goesOn ? max(score.lastSecond, sound.length) : sound.length) { finish() } else { pos = time(s) }
             sound.settle(dt)
