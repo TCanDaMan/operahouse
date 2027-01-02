@@ -12,10 +12,10 @@ It shares the viewer, notes and art in `../merged` and adds only what is here.
 - `build.py OUT_DIR TAPE_DIR ACT_DIR`: puts the folder to publish together. `ACT_DIR` is the output of `acts/refresh.sh`. `TAPE_DIR` is not in git (22 MB).
 
 ## Cutting the recordings
-From the project files `study-mode/Parsifal Prelude Orchestra v7 (lossless).flac` and `Parsifal Prelude Piano v3 (lossless).flac`, for N = 0 to 34:
-start at N x 20 - 0.05 s (0 for the first), length 20.1 s (the last orchestra piece 8.3 s, up to where the sound ends; give -ss after -i), 320 kbit/s mp3, named `orch7-N.mp3` and `piano3-N.mp3`.
-
-Scenes of Act I recorded in Logic (project files `study-mode/scenes/*/`) are cut the same way, from bar 1 of the scene, but from the lossless mix.flac at 320 kbit/s, never from an mp3: `walk4-0` to `walk4-41`. Bars 111 to 113 are `open2-0`; bars 114 to 393 `morning-0` to `morning-27`, in pieces of 40 s (`size:40`, start at N x 40 - 0.05, length 40.1), because the page may hold 512 files. Bars 394 to 741 are `story-0` to `story-25`, in pieces of 60 s (`size:60`). The swan (742 to 1071, `swan-0` to `10`), Amfortas (1256 to 1439, `amfortas-0` to `8`), the Grail scene (1440 to 1574, `grail-0` to `7`) and the end of the act (1575 to 1666, `close-0` to `5`) are in pieces of 80 s; use 80 s for the other acts too. The clock comes from `acts/clock.py SCENE-orchestra.mid bar-times.json OUT.json`. A changed recording gets a new file name, so that no browser plays the old one. Which bars they cover and their clocks: `ACT1_TAPES` in `tape-data.js`.
+The page may hold 512 files and 256 MB in all, so recordings are mp3 at LAME's top variable quality (`-c:a libmp3lame -q:a 0`, 150 to 230 kbit/s here), always from the lossless FLAC, never from an mp3, no limiter. Piece N starts at N x size - 0.05 s (0 for the first) and is size + 0.1 s long; give -ss after -i.
+Prelude (20 s pieces, so it starts fast): `orch7v-N`, `piano3v-N` from the project files `study-mode/Parsifal Prelude Orchestra v7 (lossless).flac` and `Parsifal Prelude Piano v3 (lossless).flac`; the last orchestra piece is 8.3 s, up to where the sound ends.
+Scenes (80 s pieces, `size:80`) from `study-mode/scenes/*/mix.flac`: `open2` (bars 111 to 113), `morningv` (114 to 393), `storyv` (394 to 741), `swan` (742 to 1071), `walk4v` (1072 to 1255, from the v4 FLAC), `amfortas` (1256 to 1439), `grail` (1440 to 1574), `close` (1575 to 1666). Clocks come from `acts/clock.py SCENE-orchestra.mid bar-times.json OUT.json` and stand in `tape-data.js` with the bars (`ACT1_TAPES`). A changed recording gets a new file name, so that no browser plays the old one.
+Act I with the prelude fills the page (about 247 MB). Acts II and III need another place for their sound, or a lower bitrate.
 
 ## Keep on the page
 Alexander Holm's piano credit (CC BY 3.0), and the note that bars 111 to 116 of the piano version are our own arrangement.
