@@ -1,0 +1,7 @@
+{
+  "name": "orchestrabuddy", "main": "worker.js", "compatibility_date": "2026-12-01",
+  "workers_dev": true, "preview_urls": false,
+  "r2_buckets": [{"binding": "MEDIA", "bucket_name": "orchestrabuddy-media"}],
+  "vars": {"SITE": "v1"}
+  // ALLOWED (who may come in) is a secret on Cloudflare, never in this public repository
+}
