@@ -14,7 +14,7 @@ return class extends m.StudySound{
  cut(r,i){
   const k=r.url+i;if(i<0||i*r.size>=r.len)return null;let c=this.cuts.get(k);if(c)return c
   c={i,at:r.t0+Math.max(0,i*r.size-LAP),buf:null};c.ready=fetch(k+'.mp3').then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(b=>this.ctx.decodeAudioData(b)).then(b=>c.buf=b).catch(e=>{this.cuts.delete(k);throw e})
-  c.ready.catch(()=>{});this.cuts.set(k,c);while(this.cuts.size>5)this.cuts.delete(this.cuts.keys().next().value);return c
+  c.ready.catch(()=>{});this.cuts.set(k,c);while(this.cuts.size>(r.size>40?3:5))this.cuts.delete(this.cuts.keys().next().value);return c
  }
  // the piece that sounds at one moment
  first(p){const r=this.tracks().find(r=>p>=r.t0&&p<r.t0+r.len);return r&&this.cut(r,Math.floor((p-r.t0)/r.size))}
