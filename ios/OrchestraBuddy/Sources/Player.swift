@@ -58,6 +58,9 @@ import SwiftUI
         store.look()
     }
 
+    /// Lossless is fetched when it is chosen; until it is here 320 kbps plays. Without it, or after Cancel, the choice stands at 320 kbps.
+    func quality(lossless on: Bool) { lossless = on; if on, store.lossless.standing == .away { store.fetch(store.lossless) } }
+
     // MARK: playing
 
     /// Recordings have come or gone. What plays from a file that is still there plays on, and the new ones are used from the next start.
@@ -99,6 +102,8 @@ import SwiftUI
     func tick(now: Double, dt: Double) {
         if playing {
             let s = sound.heard
+            // the act came while the prelude played: it takes over where the prelude's recording would turn to its concert ending
+            if stale, !sound.goesOn, store.act.state == .here, s >= score.seam.fade[0] - 0.3 { stop(); start(); return regroup() }
             if s >= (sound.goesOn ? max(score.lastSecond, sound.length) : sound.length) { finish() } else { pos = time(s) }
             sound.settle(dt)
         }

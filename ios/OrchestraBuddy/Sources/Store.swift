@@ -12,6 +12,8 @@ import System
         let id, name: String, sign: String
         fileprivate(set) var state = State.away
         fileprivate(set) var size: Int?
+        /// The same in three words, for those who do not care how far a download has come.
+        var standing: State { if case .loading = state { .waiting } else { state == .failed ? .away : state } }
         /// It came inside the app, as in a build for testing: nothing to fetch, nothing to remove.
         fileprivate(set) var inside = false
         @ObservationIgnored fileprivate var progress: Progress?

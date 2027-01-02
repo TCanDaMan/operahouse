@@ -71,8 +71,10 @@ def gained(i):
         yield b * (10 ** (np.interp(np.arange(at, at + len(b)), x, y) / 20)).astype(np.float32)[:, None] if b.any() else b
         at += len(b)
 voice = track("voice")
+# a Mac takes riT1 (a tenor of the knights' choir) and rit1 (a knight) for one file name: make_data.py renames him too
+NAMES = {"riT1": "ritT1", "riT2": "ritT2"}
 def sing(i):
-    write(gained(i), out / "scene/lines" / (i + ".m4a"), *AAC)
+    write(gained(i), out / "scene/lines" / (NAMES.get(i, i) + ".m4a"), *AAC)
 with ThreadPoolExecutor(2) as pool: list(pool.map(sing, only or sung))
 for i in sung:
     at = 0

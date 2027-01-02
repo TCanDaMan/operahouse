@@ -169,5 +169,9 @@ for s in data["scenes"]:
     up = [n for n in here if not any(n in r for r in ROWS)]; k = (len(up) + 1) // 2 if len(up) > 5 else 5
     s["seats"] = [[dict(name=n, lines=here[n]) for n in r if n in here] for r in [up[:k], up[k:], *ROWS]]; s["seats"] = [r for r in s["seats"] if r]
 assert all(len(p["text"]) == 3 for p in data["passages"])
-out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+# the knights' tenors: on a Mac riT1.m4a and rit1.m4a (a knight) are one file, and the second silently takes the place of the first. tools/scene/join.py does the same
+for a, b in [("riT1", "ritT1"), ("riT2", "ritT2")]: text = text.replace(f'"{a}"', f'"{b}"')
+low = [l["id"].lower() for l in json.loads(text)["lines"]]; assert len(low) == len(set(low)), "two lines would share one file name on a Mac"
+out.write_text(text)
 print(out, out.stat().st_size // 1024, "KB,", len(lines), "lines,", len(B), "bars, T =", T, "clock ends", clock[-1], data["seam"], [len(s["lines"]) for s in data["scenes"]])
