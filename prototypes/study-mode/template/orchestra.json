@@ -15,21 +15,135 @@
   "trumpet_bloom": 0.16
  },
  "fades": {
-  "about": "fades.py; Tyler, 2026-12-31: natural diminuendos, players stop together, no single brass note jumps out. hold: share of the note before it starts to fade. per_mark: dB for a drop of 1.0 in marking (ff .92 to p .36 = .56). release: seconds of the last taper. below/edge: a trombone note marked softer than this with this much sound above 2 kHz is the blaring sample",
-  "drop": 0.19, "at_least": 1.8, "hold": 0.3, "per_mark": 27, "release": 0.55, "even_over": 0.5,
-  "cut": 0.78, "carry_tone": ["hn", "tp", "tb", "tu"], "soft_tone": 900, "darken": 0.75,
-  "brassy": {"families": ["tb"], "below": 0.85, "edge": -20, "tone": 900}
+  "about": "fades.py; Tyler, 2026-12-31: natural diminuendos, players stop together, no single brass note jumps out. hold: share of the note before it starts to fade. per_mark: dB for a drop of 1.0 in marking (ff .92 to p .36 = .56). release: seconds of the last taper. below/edge: a trombone note marked softer than this with this much sound above 2 kHz is the blaring sample. 2027-01-02: longer = seconds a note may last past its end when a rest follows; deepest = the most dB a held note sinks",
+  "drop": 0.1,
+  "at_least": 1.0,
+  "hold": 0.32,
+  "per_mark": 27,
+  "release": 0.55,
+  "even_over": 0.5,
+  "cut": 0.78,
+  "carry_tone": [
+   "hn",
+   "tp",
+   "tb",
+   "tu"
+  ],
+  "soft_tone": 900,
+  "darken": 0.75,
+  "brassy": {
+   "families": [
+    "tb"
+   ],
+   "below": 0.85,
+   "edge": -20,
+   "tone": 900
+  },
+  "longer": 0.4,
+  "deepest": 13
  },
  "phrase": {
   "about": "phrase.py; Tyler, 2026-12-31: a breath exhaling, not loud sound made soft; model = prelude bars 99-102. step/steep: a fall of this many dB at more than this many dB a second is drawn in; draw_in: seconds it starts sooner (and .7 of that later) for an 8 dB fall; lean: dB toward the top of a slur; exhale: dB for the last sound before a rest, more for longer ones; last_chord: dB and seconds for the very last chord of a piece, which sinks into the hall; round: how much of the rounder tone is mixed in when 12 dB softer",
-  "marking_db": [[0.12, -61], [0.22, -54], [0.36, -46], [0.48, -42], [0.6, -39], [0.76, -35], [0.92, -33]],
-  "downbeat": 0.8, "accent_breath": 1.5, "step": 3.5, "steep": 3, "draw_in": 3, "late": 3, "lean": 1.2, "exhale": 1.5, "exhale_most": 8, "short": 0.55, "last_taper": 0.4, "last_chord": [11, 2.2],
-  "round": 0.7, "soft_tone": {"other": 1800, "hn": 900, "tp": 1400, "tb": 900, "tu": 600},
-  "drums": ["timp", "drum", "bell", "hp"], "roll_out": 9, "no_lean": ["cb"]
+  "marking_db": [
+   [
+    0.12,
+    -61
+   ],
+   [
+    0.22,
+    -54
+   ],
+   [
+    0.36,
+    -46
+   ],
+   [
+    0.48,
+    -42
+   ],
+   [
+    0.6,
+    -39
+   ],
+   [
+    0.76,
+    -35
+   ],
+   [
+    0.92,
+    -33
+   ]
+  ],
+  "downbeat": 0.8,
+  "accent_breath": 1.5,
+  "step": 3.5,
+  "steep": 3,
+  "draw_in": 3,
+  "late": 3,
+  "lean": 1.2,
+  "exhale": 1.5,
+  "exhale_most": 8,
+  "short": 0.55,
+  "last_taper": 0.4,
+  "last_chord": [
+   11,
+   2.2
+  ],
+  "round": 0.7,
+  "soft_tone": {
+   "other": 1800,
+   "hn": 900,
+   "tp": 1400,
+   "tb": 900,
+   "tu": 600
+  },
+  "drums": [
+   "timp",
+   "drum",
+   "bell",
+   "hp"
+  ],
+  "roll_out": 9,
+  "no_lean": [
+   "cb"
+  ]
  },
- "join": {"about": "join.py; Tyler, 2026-12-31: laaa la laaa, a building wall of sound without breaks. gap: seconds of silence between two notes that still count as joined; dip_same, dip_other: dB the line may dip at a new bow on the same or another pitch; short: notes shorter than this many seconds are lifted, at most short_lift dB, to short_under dB below their long neighbours", "gap": 0.16, "dip_same": 4, "dip_other": 1.5, "short": 0.4, "short_lift": 6, "short_under": 1,
-  "hold": {"about": "inside a line of strings the level is drawn to its own slow course (course: seconds) by this share, at most down/up dB; not where the printed marking moves by more than moves", "course": 2.4, "share": 0.85, "down": 7, "up": 5, "moves": 0.14},
-  "ease": {"about": "softer front ends: the first seconds (over) of a note stay this many dB (cap) around its own body, turned down at most (most) dB; tone: Hz above which the bow noise of a start is softened; strings: share of the start that is; players: families that get the level part only (trombones stay as Tyler loves them)", "over": 0.16, "cap": -1, "most": 6, "tone": 1500, "strings": 0.6, "players": ["fl", "ob", "eh", "cl", "bn", "bcl", "cbn", "hn", "tp"]}},
+ "join": {
+  "about": "join.py; Tyler, 2026-12-31: laaa la laaa, a building wall of sound without breaks. gap: seconds of silence between two notes that still count as joined; dip_same, dip_other: dB the line may dip at a new bow on the same or another pitch; short: notes shorter than this many seconds are lifted, at most short_lift dB, to short_under dB below their long neighbours",
+  "gap": 0.16,
+  "dip_same": 4,
+  "dip_other": 1.5,
+  "short": 0.4,
+  "short_lift": 6,
+  "short_under": 1,
+  "hold": {
+   "about": "inside a line of strings the level is drawn to its own slow course (course: seconds) by this share, at most down/up dB; not where the printed marking moves by more than moves",
+   "course": 2.4,
+   "share": 0.85,
+   "down": 7,
+   "up": 5,
+   "moves": 0.14
+  },
+  "ease": {
+   "about": "softer front ends: the first seconds (over) of a note stay this many dB (cap) around its own body, turned down at most (most) dB; tone: Hz above which the bow noise of a start is softened; strings: share of the start that is; players: families that get the level part only (trombones stay as Tyler loves them)",
+   "over": 0.16,
+   "cap": -1,
+   "most": 6,
+   "tone": 1500,
+   "strings": 0.6,
+   "players": [
+    "fl",
+    "ob",
+    "eh",
+    "cl",
+    "bn",
+    "bcl",
+    "cbn",
+    "hn",
+    "tp"
+   ]
+  }
+ },
  "polish": {
   "about": "done after Logic, in polish.py; tuned from Tyler's notes of 2026-12-31",
   "trumpets": {
@@ -70,19 +184,123 @@
  "carry": {
   "about": "horns carry over the strings, also at the same marking (Tyler, 2026-12-31); carry.py. lift: [marking 0 to 1, dB]; without_strings: the share of the lift where no strings play",
   "lift": {
-   "hn": [[0.2, 6], [0.36, 9], [0.6, 7], [0.76, 4.5], [0.92, 2.5]]
+   "hn": [
+    [
+     0.2,
+     6
+    ],
+    [
+     0.36,
+     9
+    ],
+    [
+     0.6,
+     7
+    ],
+    [
+     0.76,
+     4.5
+    ],
+    [
+     0.92,
+     2.5
+    ]
+   ]
   },
   "unison": -3,
   "tremolo": -5,
   "without_strings": 0.4
  },
  "families": {
-  "bcl": {"name": "Bass clarinet", "sound": "now", "patches": {"now": "Bass Clarinet if Logic has one, otherwise Clarinet Solo"}, "check": "patch name", "players": 1, "picked": "Claude, waits for Tyler", "seat": 60, "hall": -6.5, "gain": 0, "control": "CC11 is loudness and tone; CC1 stays at 0"},
-  "stp": {"name": "Stage trumpets (six in unison)", "sound": "section", "patches": {"section": "Trumpets"}, "players": 1, "picked": "Claude, waits for Tyler", "seat": 22, "hall": 4, "direct": -7, "gain": -5, "place": "behind the scene: mostly hall, little direct sound", "control": "CC11 is loudness and tone; CC1 stays at 0"},
-  "stb": {"name": "Stage trombones (six in unison)", "sound": "section", "patches": {"section": "Trombones"}, "players": 2, "picked": "Claude, waits for Tyler", "seat": 16, "hall": 4, "direct": -7, "gain": 1, "place": "behind the scene: mostly hall, little direct sound", "control": "CC11 is loudness and tone; CC1 stays at 0"},
-  "drum": {"name": "Side drum on stage", "sound": "section", "patches": {"section": "snare of an orchestral drum kit"}, "check": "patch name, and the key that plays the snare (written as 38)", "players": 1, "picked": "Claude, waits for Tyler", "seat": 24, "hall": 4, "direct": -6, "gain": -6, "control": "touch is loudness; the roll is written as about 13 strokes a second"},
-  "bell": {"name": "Grail bells", "sound": "now", "patches": {"now": "Tubular Bells"}, "checked": "2026-12-31: Tubular Bells sounds down to E2", "version": 2, "players": 2, "picked": "Tyler, 2026-12-31: more body, out of four versions (bells.py)", "seat": 104, "hall": 2, "direct": -2, "gain": -4, "place": "high up in the dome: far away, long hall", "control": "touch is loudness; notes ring on"},
-  "hp": {"name": "Harp", "sound": "now", "patches": {"now": "Harp"}, "players": 1, "picked": "Claude, waits for Tyler", "seat": 40, "hall": -4, "gain": 0, "control": "touch is loudness; strings ring on"},
+  "bcl": {
+   "name": "Bass clarinet",
+   "sound": "now",
+   "patches": {
+    "now": "Bass Clarinet if Logic has one, otherwise Clarinet Solo"
+   },
+   "check": "patch name",
+   "players": 1,
+   "picked": "Claude, waits for Tyler",
+   "seat": 60,
+   "hall": -6.5,
+   "gain": 0,
+   "control": "CC11 is loudness and tone; CC1 stays at 0"
+  },
+  "stp": {
+   "name": "Stage trumpets (six in unison)",
+   "sound": "section",
+   "patches": {
+    "section": "Trumpets"
+   },
+   "players": 1,
+   "picked": "Claude, waits for Tyler",
+   "seat": 22,
+   "hall": 4,
+   "direct": -7,
+   "gain": -5,
+   "place": "behind the scene: mostly hall, little direct sound",
+   "control": "CC11 is loudness and tone; CC1 stays at 0"
+  },
+  "stb": {
+   "name": "Stage trombones (six in unison)",
+   "sound": "section",
+   "patches": {
+    "section": "Trombones"
+   },
+   "players": 2,
+   "picked": "Claude, waits for Tyler",
+   "seat": 16,
+   "hall": 4,
+   "direct": -7,
+   "gain": 1,
+   "place": "behind the scene: mostly hall, little direct sound",
+   "control": "CC11 is loudness and tone; CC1 stays at 0"
+  },
+  "drum": {
+   "name": "Side drum on stage",
+   "sound": "section",
+   "patches": {
+    "section": "snare of an orchestral drum kit"
+   },
+   "check": "patch name, and the key that plays the snare (written as 38)",
+   "players": 1,
+   "picked": "Claude, waits for Tyler",
+   "seat": 24,
+   "hall": 4,
+   "direct": -6,
+   "gain": -6,
+   "control": "touch is loudness; the roll is written as about 13 strokes a second"
+  },
+  "bell": {
+   "name": "Grail bells",
+   "sound": "now",
+   "patches": {
+    "now": "Tubular Bells"
+   },
+   "checked": "2026-12-31: Tubular Bells sounds down to E2",
+   "version": 2,
+   "players": 2,
+   "picked": "Tyler, 2026-12-31: more body, out of four versions (bells.py)",
+   "seat": 104,
+   "hall": 2,
+   "direct": -2,
+   "gain": -4,
+   "place": "high up in the dome: far away, long hall",
+   "control": "touch is loudness; notes ring on"
+  },
+  "hp": {
+   "name": "Harp",
+   "sound": "now",
+   "patches": {
+    "now": "Harp"
+   },
+   "players": 1,
+   "picked": "Claude, waits for Tyler",
+   "seat": 40,
+   "hall": -4,
+   "gain": 0,
+   "control": "touch is loudness; strings ring on"
+  },
   "fl": {
    "name": "Flutes",
    "sound": "now",
@@ -322,5 +540,119 @@
  "master": {
   "gain": -2.7,
   "peak": 0.89
+ },
+ "quiet": {
+  "about": "distance.py; [marking 0 to 1, dB]: how much softer each player is at each marking than Logic played it. glide: seconds",
+  "glide": 0.5,
+  "strings": [
+   [
+    0.12,
+    -14
+   ],
+   [
+    0.22,
+    -12
+   ],
+   [
+    0.36,
+    -10
+   ],
+   [
+    0.48,
+    -8
+   ],
+   [
+    0.6,
+    -6
+   ],
+   [
+    0.76,
+    -4
+   ],
+   [
+    0.92,
+    -2.5
+   ]
+  ],
+  "others": [
+   [
+    0.12,
+    -5
+   ],
+   [
+    0.22,
+    -5
+   ],
+   [
+    0.36,
+    -4
+   ],
+   [
+    0.48,
+    -3
+   ],
+   [
+    0.6,
+    -2
+   ],
+   [
+    0.76,
+    -1
+   ],
+   [
+    0.92,
+    0
+   ]
+  ],
+  "players": {
+   "hn": [
+    [
+     0.12,
+     -7
+    ],
+    [
+     0.22,
+     -7
+    ],
+    [
+     0.36,
+     -6
+    ],
+    [
+     0.48,
+     -5
+    ],
+    [
+     0.6,
+     -3.5
+    ],
+    [
+     0.76,
+     -2
+    ],
+    [
+     0.92,
+     -0.5
+    ]
+   ]
+  },
+  "even": {
+   "about": "over: dB above its neighbours before a note counts as sticking out; leave: dB it may keep; most: dB at most; run: fast notes in a row that make a figure; trail: dB and seconds it sinks at its end",
+   "over": 3.5,
+   "leave": 1.5,"accent":6,
+   "most": 9,
+   "run": 8,
+   "trail": [
+    8,
+    2.2
+   ]
+  }
+ },
+ "distance": {
+  "about": "distance.py; strings only. direct: dB on what comes straight from them; hall: dB more sent to the hall; tone: Hz above which the bow is softened; soft: how much of that softened sound is used",
+  "direct": -3,
+  "hall": 4,
+  "tone": 3000,
+  "soft": 0.65
  }
 }

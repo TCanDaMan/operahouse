@@ -29,28 +29,42 @@ def step(p,a,z,d,e):
     k=next((k for k in((p,''),(p,'1')) if k in M.B.curves),None) or next(k for k in M.B.curves if k[0]==p); t=np.linspace(a,z-.02,400)
     L=np.array([M.B.level(k,float(np.interp(x,M._s,M._q))) for x in t]); hi=t[L>=d-.05*(d-e)][-1]; lo=t[L<=e+.05*(d-e)]
     return hi if len(lo) and lo[0]-hi<.3 and hi>a+.5*(z-a) else None
-def held(p):
-    """notes that go from loud to soft without a hairpin and are followed by a rest"""
-    ns=sorted(set(q[:5]+(tuple(q[5]),) for q in K.notes(p)))
+def falls(p):
+    """every held note whose marking drops while it sounds: a step (a whole note tied to an eighth that is marked p) or a dim.  Yields start, end, both markings, marks, the seconds at which the
+    print begins to fall, and the rest after the note.  Tyler, 2027-01-02: that p "is to signal decay, and to hold a bit longer, not suddenly go softer"."""
+    ns=sorted(set(q[:5]+(tuple(q[5]),) for q in K.notes(p))); key=next((k for k in((p,''),(p,'a'),(p,'1')) if k in M.B.curves),None) or next(k for k in M.B.curves if k[0]==p)
     for a,z,m,d,e,k in ns:
-        if d-e>=T['drop'] and z-a>=T['at_least'] and 'trem' not in k and not any(z-.05<=q[0]<z+.3 for q in ns) and step(p,a,z,d,e) is not None: yield a,z,d,e,k
+        if d-e<T['drop'] or z-a<T['at_least'] or 'trem' in k: continue
+        t=np.linspace(a,z-.02,400); L=np.array([M.B.level(key,float(np.interp(x,M._s,M._q))) for x in t]); hi=t[L>=d-.05*(d-e)]; hi=hi[-1] if len(hi) else (a+z)/2
+        nx=min([q[0] for q in ns if q[0]>a+.05],default=1e9); rest=nx-z
+        if rest<-.3: continue                                  # the same player already has another note: a chord that comes apart
+        yield a,z,d,e,k,hi,rest
+def held(p):
+    """those that end in a rest"""
+    for a,z,d,e,k,hi,rest in falls(p):
+        if rest>=.3: yield a,z,d,e,k
 def carried(x,c):
     """the held tone from before sample c, laid end to end with long crossfades, in place of what came after c"""
-    n=len(x); f=int(.5*SR); src=x[max(int(.3*n),c-int(1.6*SR)):c].copy()
+    n=len(x); src=x[max(int(.15*n),c-int(1.6*SR)):c].copy(); f=min(int(.5*SR),len(src)//3)
+    if f<SR//50: return x
     while c<n:
         q=c-f; m=min(len(src),n-q); k=min(f,m); g=np.linspace(0,1,f)[:k,None]; new=src[:m].copy(); new[:k]=new[:k]*np.sqrt(g)+x[q:q+k]*np.sqrt(1-g); x[q:q+m]=new; c=q+m
     return x
 def fades(y,p):
-    y=brassy(y,p); ns=list(K.notes(p)); tone=M.fam(p) in T['carry_tone']
-    for a,z,d,e,k in dict.fromkeys(held(p)):
-        i=int(a*SR); n=int(z*SR)-i; x=y[i:i+n].copy(); roll='tr' in k; t=np.arange(n)/SR; u=t/(z-a); H=T['hold']
-        if tone and not roll: x=carried(x,int(min(T['cut']*(z-a),step(p,a,z,d,e)-a-.06)*SR))   # copy only what was played before the drop
-        L=level(x,T['even_over']); ref=np.median(L[int(.12*len(L)):int((H+.15)*len(L))]); v=np.clip((u-H)/(1-H),0,1)
-        want=-T['per_mark']*(d-e)*v**1.25                                                    # an even dying away, a little slower to begin
-        now=np.clip(np.interp(t,(np.arange(len(L))+.5)/100,L)-ref,-14,9); g=np.clip((u-H*.4)/(H*.6),0,1)*(want-now)
-        g=10**(g/20)*(1 if roll else np.sin(np.clip((z-a-t)/T['release'],0,1)*np.pi/2)**1.5)                    # one last taper, the same for all; the hall does the rest
+    y=brassy(y,p); tone=M.fam(p) in T['carry_tone']; seen=set()
+    for a,z,d,e,k,hi,rest in falls(p):
+        if (round(a,2),round(z,2)) in seen: continue
+        seen.add((round(a,2),round(z,2))); roll='tr' in k; more=min(T['longer'],max(0,rest-.15)) if rest>=.3 and not roll else 0           # a little longer than written, where there is room
+        i=int(a*SR); n=int(z*SR)-i; w=min(int((z+more)*SR)-i,len(y)-i); 
+        if n<SR//2 or i+n>len(y): continue
+        x=y[i:i+w].copy(); t=np.arange(w)/SR; H=min(T['hold'],.8*(hi-a)/(z-a)+.05); u=t/(z+more-a)
+        if not roll and (tone or more): x=carried(x,int(max(.35*(z-a),min(T['cut']*(z-a),hi-a-.06))*SR))                                   # only the tone from before the drop
+        L=level(x,T['even_over']); ref=np.median(L[int(.1*len(L)):max(int(.1*len(L))+5,int((H+.1)*len(L)))]); v=np.clip((u-H)/(1-H),0,1)
+        want=-min(T['deepest'],T['per_mark']*(d-e))*v**1.3; now=np.clip(np.interp(t,(np.arange(len(L))+.5)/100,L)-ref,-14,9); g=np.clip((u-H*.4)/(H*.6+.01),0,1)*(want-now)
+        g=10**(g/20)
+        if rest>=.3 and not roll: g=g*np.sin(np.clip((z+more-a-t)/T['release'],0,1)*np.pi/2)**1.5                                            # one last taper, the same for all; the hall does the rest
         if tone: q=(v*T['darken'])[:,None]; x=x*(1-q)+Z.lowpass(x,T['soft_tone'],1)*q         # brass lose their edge as they get softer
-        y[i:i+n]=(x*g[:,None]).astype(y.dtype)
-        if roll: y[i+n:i+n+int(2.5*SR)]*=np.linspace(g[-1],1,int(2.5*SR),dtype=np.float32)[:len(y)-i-n,None]; continue
-        nx=min([q[0] for q in ns if q[0]>z],default=len(y)/SR); y[i+n:min(int((nx-.05)*SR),i+n+4*SR)]=0
+        y[i:i+w]=(x*g[:,None]).astype(y.dtype)
+        if roll: y[i+w:i+w+int(2.5*SR)]*=np.linspace(g[-1],1,int(2.5*SR),dtype=np.float32)[:len(y)-i-w,None]; continue
+        if rest>=.3: y[i+w:max(i+w,min(int((z+rest-.05)*SR),i+w+4*SR))]=0
     return y

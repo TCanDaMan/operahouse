@@ -1,7 +1,7 @@
 """The whole prelude from the separately exported lines.  python3 fullmix.py <lines dir> <brass trial dir> <strings and winds dir> out.mp3 [folder for one file per line]
 Who plays, where they sit and how loud: template/orchestra.json.  Balance moves for this piece: template/parsifal-prelude.json.
 Players, chosen by ear on the soundboard (Tyler, 2026-12-31): individual horns, trumpet SECTION, trombone SECTION (the Studio brass sounded jazzy)."""
-import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L
+import sys, os, json, glob, tempfile, subprocess, numpy as np, build as B, perform as P, polish as Z, carry as K, fades as F, phrase as H, join as L, distance as Q
 from multiprocessing import get_context
 from concurrent.futures import ProcessPoolExecutor as Workers, as_completed      # a worker that dies stops the run instead of hanging it
 from mix import SR, LAST, LINES, IR, seg, pan, dB, lufs, DEPTH, fam, at
@@ -44,18 +44,27 @@ def lines(ld,bd,td,only=None):
         if not how and k in L.T['ease']['players']: y=L.untouched(L.ease(y,Z.NOTES[i]),y,skip)       # nobody starts harder than they go on
         if POLISH: y=Z.polish(y,i,p,how)
         yield p,div,how,y*dB(GAIN[k])
+def played(p,ld,bd,td):
+    """all lines of one player, seated.  LINECACHE=folder keeps them, so that trying another balance needs seconds and not minutes"""
+    c=os.environ.get('LINECACHE'); f=c and f'{c}/{p}.npy'
+    if f and os.path.exists(f): return np.load(f)
+    y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p))
+    if f: os.makedirs(c,exist_ok=True); np.save(f+'.part.npy',y); os.replace(f+'.part.npy',f)
+    return y
 def part(a):
     """one player or section: played, polished, seated and heard in the hall -> its own file, and a raw copy for the sum"""
-    p,ld,bd,td,out=a; n=int(END*SR); y=sum(pan(v,p).astype(np.float32) for *_,v in lines(ld,bd,td,p)); k=fam(p); y=H.shape(F.fades(y,p),p,PIECE.get('keep',()))      # held notes die away together, lines breathe
-    if k in PIECE['ride']:
-        b,g=np.array(PIECE['ride'][k],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
+    p,ld,bd,td,out=a; n=int(END*SR); y=played(p,ld,bd,td); k=fam(p); y=H.shape(F.fades(y,p),p,PIECE.get('keep',()))      # held notes die away together, lines breathe
+    for r in ('all',k):                                                      # "all": the whole orchestra together
+        if r not in PIECE['ride']: continue
+        b,g=np.array(PIECE['ride'][r],float).T; y*=dB(np.interp(np.arange(n)/SR,[at(int(x)) for x in b],g)).astype(np.float32)[:,None]
     g=K.gain(p)
     if g is not None: y*=dB(np.interp(np.arange(n)/SR,np.arange(len(g))/K.HZ,g)).astype(np.float32)[:,None]   # horns over strings
-    e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1)]); w=dB(DEPTH[k]); m=dB(P.TEMPLATE['master']['gain'])
-    y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(y[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
+    y=Q.quiet(Q.even(y,p,True),p); far=y; y=Q.back(y,p)                     # soft is soft; strings sit back: less straight from them, more from the hall
+    e=np.array([10*np.log10((y[int(at(b)*SR):int(at(b+1)*SR)]**2).sum(1).mean()+1e-10) for b in range(1,LAST+1) if at(b+1)<=END]); w=dB(DEPTH[k]+Q.hall(p)); m=dB(P.TEMPLATE['master']['gain'])
+    y=(y*np.float32(dB(T[k].get('direct',0)))+np.stack([convolve(far[:,c]*np.float32(w),IR[:,c]) for c in(0,1)],1))*np.float32(m)
     if out: subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','aac','-b:a','192k','-aac_tns','0','-aac_pns','0','-aac_is','0',f'{out}/{p}.m4a'],input=np.clip(y,-1,1).astype(np.float32).tobytes(),check=True)
     fn=tempfile.mktemp('.npy'); np.save(fn,y.astype(np.float32)); return p,e,fn
-def mix(ld,bd,td,out=None,jobs=3):
+def mix(ld,bd,td,out=None,jobs=4):
     """sections of strings are several lines each: past 15 minutes of music they go one at a time and the others in pairs, or memory runs out"""
     if out: os.makedirs(out,exist_ok=True)
     ps=list(dict.fromkeys(x[0] for x in LINES if x[0])); D=0; fams={}

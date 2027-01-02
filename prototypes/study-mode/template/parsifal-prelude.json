@@ -1,5 +1,16 @@
 {
- "keep": [[[99, 0], [102, 2]]],
+ "keep": [
+  [
+   [
+    99,
+    0
+   ],
+   [
+    102,
+    2
+   ]
+  ]
+ ],
  "keep_about": "phrase.py leaves these bars as they were: Tyler loves them (2026-12-31)",
  "about": "Balance moves that belong to this piece only: [bar, dB], joined by straight lines.",
  "ride": {
@@ -36,6 +47,101 @@
     35,
     0
    ]
+  ],
+  "all": [
+   [
+    1,
+    -3
+   ],
+   [
+    2,
+    -6
+   ],
+   [
+    4,
+    -6
+   ],
+   [
+    5,
+    -2
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    11,
+    -3
+   ],
+   [
+    12,
+    -3
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    20,
+    -3
+   ],
+   [
+    21,
+    -6
+   ],
+   [
+    23,
+    -5
+   ],
+   [
+    24,
+    -2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    28,
+    0
+   ],
+   [
+    30,
+    -2
+   ],
+   [
+    31,
+    -2
+   ],
+   [
+    33,
+    0
+   ],
+   [
+    103,
+    0
+   ],
+   [
+    105,
+    4
+   ],
+   [
+    106,
+    1
+   ],
+   [
+    108,
+    0
+   ]
   ]
- }
+ },
+ "ride_about": "all: the opening melody (bars 1 to 5, again 20 to 24) well under the climaxes (Tyler, 2027-01-02: \"really loud, and takes away from the other genuinely grand moments\")"
 }
