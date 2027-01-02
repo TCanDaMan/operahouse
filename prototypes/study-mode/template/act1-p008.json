@@ -1,7 +1,8 @@
 {
  "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2026-12-31. ride: balance moves [bar, dB]; the basses came out 2 dB heavier against the cellos than in the prelude and the walk.",
  "offstage_about": "the morning call of trombones and trumpets comes from the Grail castle, printed \"auf der Bühne\", bars 1 to 9, 11 to 15 and 26 to 28",
- "offstage": [{"players": ["tp","tb"], "from": 1, "to": 30, "direct": -13, "hall": -3, "tone": 1800}],
+ "moves": [{"player": "vc", "bar": 4, "from": -0.05, "to": 1.7, "dB": -4}, {"player": "tb1", "bar": 1, "from": 0, "to": 2.3, "dB": -3}, {"player": "tb2", "bar": 1, "from": 0, "to": 2.3, "dB": -3}, {"player": "tb3", "bar": 1, "from": 0, "to": 2.3, "dB": -3}, {"player": "tb1", "bar": 2, "from": 4.05, "to": 12, "dB": -2}, {"player": "tb2", "bar": 2, "from": 4.05, "to": 12, "dB": -2}, {"player": "tb3", "bar": 2, "from": 4.05, "to": 6, "dB": -2}, {"player": "tb2", "bar": 6, "from": 0, "to": 2.3, "dB": -3}, {"player": "hn1", "bar": 10, "from": 0.0, "to": 0.9, "dB": -3}, {"player": "vn1", "bar": 38, "from": 0.0, "to": 1.0, "dB": -4}, {"player": "cb", "bar": 42, "from": 0.0, "to": 1.0, "dB": -3}, {"player": "vn2", "bar": 15, "from": 2.98, "to": 4.18, "dB": -3}, {"player": "vn1", "bar": 15, "from": 2.98, "to": 4.18, "dB": -3}, {"player": "cl1", "bar": 28, "from": 0.0, "to": 1.0, "dB": -2}],
+ "offstage": [{"players": ["tp","tb"], "from": 1, "to": 30, "direct": -13, "hall": -4, "tone": 1100}],
  "ride": {"cb": [[1, -2], [280, -2]]},
  "grace": [
   {"parts": "vc", "bar": 35, "when": "before", "notes": "g#3 f#3", "beat": 4},

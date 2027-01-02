@@ -1,6 +1,6 @@
 {
  "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: how far up the upper note lies, in half steps. ride: balance moves [bar, dB].",
- "level": -2.3,
+ "level": 0,
  "ride": {},
  "trills": [
   {"parts": "cl3", "bars": [96, 97, 98], "up": 2},

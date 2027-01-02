@@ -1,6 +1,6 @@
 {
  "about": "What belongs to this scene only. grace: small notes in written pitch, read from the 1906 study score on 2027-01-01. trills: a sign is printed over the tr (or a natural earlier in the bar). ride: balance moves [bar, dB].",
- "level": -1.2,
+ "level": 0,
  "ride": {},
  "trills": [{"parts": "vn2", "bars": [105, 184], "up": 2},
   {"parts": "va", "bars": [105], "up": 1}],

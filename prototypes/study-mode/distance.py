@@ -28,10 +28,13 @@ def back(y,p):
     """what comes straight from a string section: a little less, and without the edge of the bow, which air and a hall take away"""
     if p not in P.SECTION: return y
     s=D['soft']; return ((y*(1-s)+Z.lowpass(y,D['tone'],1).astype(np.float32)*s)*10**(D['direct']/20)).astype(np.float32)
+def heard(x):
+    """as the ear weighs it: less low end, more of the 2 to 5 kHz where high violins and a blaring trombone cut through"""
+    N=Z.fast(len(x)); f=np.fft.rfftfreq(N,1/M.SR); return np.fft.irfft(np.fft.rfft(x,N)*(f**2/(f**2+150**2))*(1+.9*(f/2000)**2/(1+(f/2000)**2)),N)[:len(x)]
 def even(y,p,say=False):
     """no note jumps out of its line: a note much louder than its neighbours, beyond what the marking asks for, is turned down (never up).  Accents stay.  And a fast string figure trails off where it ends.
     Tyler, 2027-01-02: "a stick out instrument suddenly loud on the first note, but then regular for the rest of the phrase"; the violas' arpeggio "sort of arpeggiating and trailing off"."""
-    E=Q['even']; SR=M.SR; h=SR//100; n=len(y)//h; e=np.convolve((y[:n*h]**2).reshape(n,h,-1).mean((1,2)),np.ones(6)/6,'same'); L=10*np.log10(e+1e-12); g=np.zeros(n); by={}
+    E=Q['even']; SR=M.SR; h=SR//100; n=len(y)//h; e=np.convolve((heard(y.mean(1))[:n*h]**2).reshape(n,h).mean(1),np.ones(6)/6,'same'); L=10*np.log10(e+1e-12); g=np.zeros(n); by={}
     if M.fam(p) in H.T['drums'] or M.fam(p)=='timp': return y
     for a,z,m,d,_,k in K.notes(p):
         if 'pizz' in k or 'trem' in k: continue
@@ -43,6 +46,8 @@ def even(y,p,say=False):
             for i,(a,z,d,acc) in enumerate(r):
                 nb=np.concatenate([v[max(0,i-4):i],v[i+1:i+5]]); x=v[i]-np.median(nb)
                 hard=acc or d==.68                                                      # an accent or sf may stand out, but not by more than "accent" dB
+                if not hard and x<-E['over'] and 0<i<len(r)-1 and i+1<len(r) and r[i+1][2]>=d-.02:        # a hole inside a line is filled a little: samples differ from pitch to pitch
+                    i0,i1=int(a*100)-2,min(n,int(z*100)); g[max(0,i0):i1]=min(E['up'],-x-E['leave'])
                 if x>(E['accent'] if hard else E['over']):
                     c=min(E['most'],x-(E['accent'] if hard else E['leave'])); i0,i1=int(a*100)-2,min(n,int(z*100)); g[max(0,i0):i1]=np.minimum(g[max(0,i0):i1],-c)
                     if say: print(f'{p} bar {F.bar(a)}: {x:.1f} dB over its line, turned down {c:.1f}')
