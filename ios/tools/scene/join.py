@@ -9,12 +9,14 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 args = sys.argv[1:]; measure = args[0] == "--measure"; args = args[measure:]
+only = args.pop(0)[7:].split(",") if args[0].startswith("--only=") else None  # --only=tit,amf: after a change of level, these singers and the mix again, and nothing else
 scenes, out = map(Path, args[:2]); RATE = 48000
 starts = json.loads((Path(__file__).parent / "clock.json").read_text())["starts"]
 parts = [(scenes / name, round(second * RATE)) for name, second in starts.items()]
 stretches = [(Path(p), round(starts[n or next(iter(starts))] * RATE)) for p, _, n in (a.partition("=") for a in args[2:])]
 # dB for the singers in each recording, by measurement (--measure): they then stand 1 to 4 dB above the orchestra in most places
 SING = {"act1-p007": -3, "act1-p008": -3, "act1-p022": 3, "act1-p040": 1, "act1-p056": -3, "act1-p068": 5, "grail-nehmet-hin": 2, "act1-p089": -3}
+ALONE = {("act1-p068", "tit"): -2}  # who sings there without the orchestra, and would stand out at the level the others need: Titurel, from the vault
 TOP = 10 ** (-.4 / 20); N = RATE // 100
 AAC = ["-c:a", "aac", "-b:a", "256k", "-aac_pns", "0", "-aac_tns", "0", "-aac_is", "0", "-movflags", "+faststart"]  # Apple's decoder drops packets of files that use them
 
@@ -62,16 +64,16 @@ if measure:
         else: print(d.name, "nobody sings")
     sys.exit()
 
-x = np.ravel(np.c_[np.array(ends[:-1]) - RATE // 2, ends[:-1]]); d = np.array([SING[p.name] for p, _ in parts], float); y = np.ravel(np.c_[d[:-1], d[1:]])
+x = np.ravel(np.c_[np.array(ends[:-1]) - RATE // 2, ends[:-1]])
 def gained(i):
-    at = 0
+    at, d = 0, np.array([ALONE.get((p.name, i), SING[p.name]) for p, _ in parts], float); y = np.ravel(np.c_[d[:-1], d[1:]])
     for b in voiced(i):
         yield b * (10 ** (np.interp(np.arange(at, at + len(b)), x, y) / 20)).astype(np.float32)[:, None] if b.any() else b
         at += len(b)
 voice = track("voice")
 def sing(i):
     write(gained(i), out / "scene/lines" / (i + ".m4a"), *AAC)
-with ThreadPoolExecutor(2) as pool: list(pool.map(sing, sung))
+with ThreadPoolExecutor(2) as pool: list(pool.map(sing, only or sung))
 for i in sung:
     at = 0
     for b in gained(i):
@@ -95,6 +97,7 @@ def whole():
     for a, z in spans():
         b = mix[a:z] + voice[a:z] * np.interp(np.arange(a, z), np.arange(k) * N + N / 2, low).astype(np.float32)[:, None]; peak = max(peak, np.abs(b).max()); yield b
 write(whole(), out / "lossless/scene/orchestra.flac", "-c:a", "flac", "-sample_fmt", "s32", "-bits_per_raw_sample", "24"); print("peak", round(20 * np.log10(peak), 2), "dB")
+if only: sys.exit()
 # the sampled piano is louder than the prelude's, most of all where it is very soft, as at bar 111: so it comes in 16 dB down and rises to 6.5 dB down over 26 seconds
 def piano():
     at = 0
